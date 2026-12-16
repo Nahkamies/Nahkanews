@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-16-suurnopeuskamerat-paljastavat-painepesurin-vesisuihku-ei",
+  "title": "Suurnopeuskamerat paljastavat: painepesurin vesisuihku ei pysäytä luotia",
+  "summary": "Ballistic High-Speed -kanavan tuoreella videolla testattiin, voiko noin 240 baarin painepesurin vesisuihku kääntää .45-kaliiperin luodin lentorataa. Kokeessa luoti ammuttiin yhä kapeampien suuttimien (40, 25, 15 ja 0 astetta) läpi, ja kuvausta tehtiin jopa 300 000 kuvaa sekunnissa, jolloin vesisuihkun nopeudeksi laskettiin lähes 200 metriä sekunnissa. Tulokset osoittivat, että luoti jatkoi matkaansa lähes häiriöttä ja lentorata kääntyi vain yhdestä kahteen astetta ylöspäin; jopa pistemäinen nolla-asteen suihku muutti osumapistettä noin 15 metrin matkalla vain aavistuksen. Ratkaiseva tekijä ei ole paine vaan lyhyt impulssiaika: kapea vesisuihku vaikuttaa luotiin niin lyhyen hetken, ettei luotiin ehdi siirtyä merkittävää liikemäärää. Johtopäätös on, ettei painepesurilla voi torjua luoteja, vaikka kuvaus tarjosi harvinaisen selkeää tietoa alisoonisen luodin aerodynamiikasta.",
+  "created_at": "2026-12-16T23:20:44Z",
+  "date": "2026-12-16",
+  "time": "20:25",
+  "published_at": "2026-12-16T20:25:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-16_fdda3df7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-16",
+      "time": "20:25",
+      "url": "https://high.fi/rd.cfm?rid=1587&sid=3287364943&src=rss",
+      "text": "Voiko painepesurin suihku kääntää luodin lentoradan? Suurnopeuskamerat paljastavat totuuden\nPainepesuri irrottaa terassilta pinttyneen lian ja varomattomalta käyttäjältä maalit tai ihon – mutta riittääkö vesisuihkun voima torjumaan pistoolin luodin?\nHyvä että kysyitte, koska nyt siihen on tarjolla ainakin jonkinlainen vastaus! Suurnopeuskuvauksistaan tunnettu Ballistic High-Speed -kanava laittoi tuoreella videollaan noin 240 baarin painepesurin ja hitaan, raskaan .45-kaliiperin luodin vastakkain.\nKoeasetelma on yksinkertainen: ensin ammutaan vertailulaukaus ilman vettä, minkä jälkeen luoti ammutaan yhä kapeampien suuttimien – 40, 25, 15 ja lopulta neulamaisen 0 asteen – läpi. Kuvanopeus nostetaan 100 000:sta aina 300 000 kuvaan sekunnissa, jolloin vesisuihkun lähtönopeudeksi pystytään laskemaan lähes 200 metriä sekunnissa, eli yli puolet äänen nopeudesta.\nTestiä voi ihastella alla olevalta videolta.\nVaikka vesi liikkuu hurjaa vauhtia, lopputulos ei ole ihan sellainen, mitä se voisi olla toimintaleffoissa.\nPaljaalla silmällä luoti näyttää jatkavan matkaansa häiriöttä, ja vasta vertailulaukauksen päällekkäiskuvaus paljastaa lentoradan kääntyvän ylöspäin vaivaiset yhden tai kahden asteen verran. Jopa pistemäinen nolla-asteen suihku muuttaa osumapistettä noin 15 metrin matkalla vain aavistuksen.\nTylsä vastaus kysymykseen on siis ei: painepesurilla ei voi taistella luotisadetta vastaan!\nTeknisesti kiinnostavinta antia videossa on ilmiön fysiikka. Kun seisova vesi pysäyttää luodin vajaassa metrissä, miksi kova painesuihku hädin tuskin horjuttaa sitä? Ratkaiseva tekijä ei ole paine vaan impulssiaika: kapea vesisuihku ehtii vaikuttaa luotiin niin lyhyen sekunnin murto-osan, ettei luotiin ehdi siirtyä merkittävää liikemäärää. Lisäksi 300 000 kuvan sekuntinopeudella tallentuu harvinaisen selkeästi alisoonisen luodin aerodynamiikka – ilman terävää paineaaltoa osumassa höyrystyneet vesipisarat imeytyvät suoraan luodin perässä seuraavaan alipaineiseen vanaveteen.\nJos siis suunnittelit korvaavasi luotiliivit pihapesurilla, kannattaa ehkä miettiä vielä kerran. Painepesurikokeiluita voi kuitenkin jatkaa myös perehtymällä TM:ssä tänä vuonna ilmestyneeseen edullisten painepesureiden vertailuun.",
+      "original_title": "Voiko painepesurin suihku kääntää luodin lentoradan? Suurnopeuskamerat paljastavat totuuden (Tekniikan Maailma)",
+      "file": "highfitiede_2026-12-16_fdda3df7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi neutraalisti ja faktapohjaisesti suurnopeuskamerakokeen tuloksista ja fysikaalisesta selityksestä ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi neutraalisti ja faktapohjaisesti suurnopeuskamerakokeen tuloksista ja fysikaalisesta selityksestä ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ballistic missile",
+        "url": "https://en.wikipedia.org/wiki/Ballistic_missile"
+      },
+      {
+        "title": "Tekniikan Maailma",
+        "url": "https://en.wikipedia.org/wiki/Tekniikan_Maailma"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Noin 240 baarin painepesurin ja hitaan, raskaan .45-kaliiperin luodin välillä tehtiin koe.",
+        "Kokeessa ammuttiin ensin vertailulaukaus ilman vettä ja sen jälkeen luoti yhä kapeampien suuttimien (40, 25, 15 ja 0 asteen) läpi.",
+        "Kuvanopeus nostettiin 100 000:sta 300 000 kuvaan sekunnissa, ja vesisuihkun lähtönopeudeksi laskettiin lähes 200 metriä sekunnissa.",
+        "Vertailulaukauksen päällekkäiskuvaus paljasti luodin lentoradan kääntyvän ylöspäin yhden tai kahden asteen verran.",
+        "Pistemäinen nolla-asteen suihku muutti osumapistettä noin 15 metrin matkalla vain aavistuksen."
+      ],
+      "queries": [
+        "240 bar pressure washer vs .45 caliber bullet test",
+        "bullet fired through water nozzles 40 25 15 degrees",
+        "high speed camera 300000 fps water jet velocity",
+        "bullet trajectory deflection upward comparison shot",
+        "zero degree water jet bullet impact point"
+      ],
+      "results": [
+        {
+          "title": "Can a Pressure Washer Deflect a Bullet? - Ballistic High ...Can a Pressure Washer Deflect a Bullet? High-Speed ... - TikTok⚠️ Can a Pressure Washer Stop a Bullet? The SHOCKING Test!Can a Pressure Washer Deflect a Bullet? Ballistic High-Speed ...Can A Pressure Washer Deflect a Bullet? – Ballistic Hig",
+          "url": "https://www.youtube.com/watch?v=dkgYjQHCN_Q",
+          "snippet": "Jul 30, 2026 · Is that enough to deflect or change the path of a bullet? We use high-speed cameras to observe the path of the bullets before and after impact with the water stream and see exactly what happens. The question of whether a pressure washer can deflect a bullet is a fascinating one, and a high-speed experiment provides a detailed look at the physics involved. Aug 11, 2026 · The SHOCKING Test! ⚠️ Can a Pressure Washer Stop a Bullet? The SHOCKING Test! We fire a live round at a high‑pre"
+        },
+        {
+          "title": "Can a Pressure Washer Deflect a Bullet? High-Speed ... - TikTok",
+          "url": "https://www.tiktok.com/@user3632158502497/video/7671579376026193183",
+          "snippet": "The question of whether a pressure washer can deflect a bullet is a fascinating one, and a high-speed experiment provides a detailed look at the physics involved."
+        },
+        {
+          "title": "⚠️ Can a Pressure Washer Stop a Bullet? The SHOCKING Test!Can a Pressure Washer Deflect a Bullet? Ballistic High-Speed ...Can A Pressure Washer Deflect a Bullet? – Ballistic High ...Can a Pressure Washer Deflect a... - Ballistic High-Speed ...Can a pressure washer deflect a bullet?? A surprisingly .",
+          "url": "https://www.youtube.com/watch?v=w7yIyor9Awc",
+          "snippet": "Aug 11, 2026 · The SHOCKING Test! ⚠️ Can a Pressure Washer Stop a Bullet? The SHOCKING Test! We fire a live round at a high‑pressure washer to see if it can deflect the bullet. Watch the... Lead This ballistic high-speed experiment asks a simple question: can a pressure washer deflect a bullet? The test captures the interaction in slow motion to show whether the water jet, nozzle, or pressure-washer components change a projectile’s path or stop it. Aug 7, 2026 · Ballistic High-Speed investigates"
+        },
+        {
+          "title": "Can a Pressure Washer Deflect a Bullet? Ballistic High-Speed ...",
+          "url": "https://www.tiktok.com/@vanation.guard/video/7669085863715867934",
+          "snippet": "Lead This ballistic high-speed experiment asks a simple question: can a pressure washer deflect a bullet? The test captures the interaction in slow motion to show whether the water jet, nozzle, or pressure-washer components change a projectile’s path or stop it."
+        },
+        {
+          "title": "Can A Pressure Washer Deflect a Bullet? – Ballistic High ...",
+          "url": "https://www.shockmansion.com/2026/08/07/can-a-pressure-washer-deflect-a-bullet-ballistic-high-speed-have-now-answered-this-question/",
+          "snippet": "Aug 7, 2026 · Ballistic High-Speed investigates if a 3500 PSI pressure washer can alter the trajectory of a .45 caliber bullet. Using high-speed cameras capable of hundreds."
+        }
+      ],
+      "comparison": "**1. Tukea saavat väittämät:** Lähteet vahvistavat, että Ballistic High-Speed -kanava testasi painepesurin ja .45-kaliiperin luodin vuorovaikutusta suurnopeuskameroilla ja että kysymys oli luodin lentoradan muuttamisesta. Lähde 5 mainitsee 3500 PSI:n (n. 240 baaria) painepesurin ja .45-kaliiperin, mikä täsmää artikkeliin.\n\n**2. Ristiriidat:** Ei suoria ristiriitoja. Lähteet eivät kuitenkaan vahvista artikkelin yksityiskohtia (suutinkoot 40/25/15/0, kuvanopeudet 100 000–300 000 fps, 1–2 asteen poikkeama, 15 metrin osumapiste, vesisuihkun n. 200 m/s).\n\n**3. Puuttuvaa:** Lähteet eivät mainitse artikkelin fysiikkaa selittäviä kohtia (impulssiaika, alipaineinen vanavesi, pisaroiden imeytyminen) eivätkä TM:n painepesurivertailua. Toisaalta artikkelin lopputulos (\"ei voi pysäyttää\") jää lähteissä avoimeksi – ne vain kuvaavat testin.\n\n**4. Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään hyvin samankaltaisia, lähinnä saman videon otsikoita ja kuvauksia; ne eivät juuri lisää itsenäistä vahvistusta.\n\n**5. Yleisarvio:** Artikkeli on pääosin uskottava ja linjassa lähteiden kanssa perusväittämissään, mutta sen tarkat mittaustulokset ja fysikaaliset selitykset jäävät lähteissä vahvistamatta. Luotettavuus kohtalainen–hyvä; yksityiskohdat kannattaa tarkistaa alkuperäisvideolta."
+    }
+  }
+}

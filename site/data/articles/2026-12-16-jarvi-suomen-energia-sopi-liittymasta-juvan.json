@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-16-jarvi-suomen-energia-sopi-liittymasta-juvan",
+  "title": "Järvi-Suomen Energia sopi liittymästä Juvan datakeskushankkeen kanssa",
+  "summary": "Datakeskusta Juvalle suunnitteleva Northern Europe Energy Group AS on allekirjoittanut Järvi-Suomen Energia Oy:n kanssa sähköverkkoliittymäsopimuksen, ja 25 megawatin liittymä 110 kilovoltin verkkoon valmistuu ensi vuoden loppuun mennessä. Seuraavaksi ovat vuorossa liittymän suunnittelu ja lupaprosessit. Datakeskus on tarkoitus sijoittaa entisen kirjapainon tiloihin, jonka kiinteistön omistaa Kiinteistö Oy Juvan Tenhusentie 3 ja jossa kunnalla on vähemmistöomistus. Joulukuussa lainvoimaiseksi tulivat rakennusluvat käyttötarkoituksen muutokseen ja muuntamon rakentamiseen. Kunnanjohtaja Mervi Simoskan mukaan verkkokapasiteetin varmistuminen on jokaisen datakeskushankkeen lähtökohta, ja hallintojohtaja Antti Kinnunen pitää esisopimusta merkittävänä hankkeen etenemiselle. Simoska näkee investoinnin luovan uskoa itäiseen Suomeen ja kannustavan muitakin yrityksiä sijoittumaan alueelle.",
+  "created_at": "2026-12-16T23:28:19Z",
+  "date": "2026-12-16",
+  "time": "10:00",
+  "published_at": "2026-12-16T10:00:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfietelasavo_2026-12-16_75238995.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3287172911&src=rss",
+      "text": "Datakeskusta Juvalle suunnitteleva Northern Europe Energy Group AS on allekirjoittanut sähköverkkoliittymäsopimuksen Järvi-Suomen Energia Oy:n kanssa. 25 megawatin liittymä 110 kilovoltin sähköverkkoon valmistuu ensi vuoden loppuun mennessä.\nJuvan kunnan mukaan seuraavat askeleet ovat sähköverkkoliittymän suunnittelu ja lupaprosessit.\nDatakeskusta suunnitellaan entisen kirjapainon tiloihin. Kiinteistön omistaa Kiinteistö Oy Juvan Tenhusentie 3.\nJuvan kunnanjohtaja Mervi Simoska kertoo, että sähköverkkoliittymän varmistuminen on jokaisen datakeskushankkeen lähtökohta.\n– Yhtiö on nyt saanut varmistettua, että heillä on sovittuna tarvitsemansa verkkokapasiteetti.\nInvestointi luo uskoa\nJuvan kunnan hallintojohtaja Antti Kinnunen kertoo, että kiinteistöyhtiön ja datakeskustoimijan esisopimus on merkittävää datakeskuksen etenemisen kannalta. Lisäksi joulukuussa lainvoimaiseksi tulivat rakennusluvat kiinteistön käyttötarkoituksen muutokseen ja muuntamon rakentamiseen.\nKunta on entisen kirjapainon rakennuksen vähemmistöomistaja. Mervi Simoskan mukaan on hyvä, että kiinteistölle on uusi käyttötarkoitus.\nHänen mukaansa Northernin investointi Juvalle, itäiseen Suomeen, luo uskoa ja luottoa siihen, että alueelle on järkevää sijoittaa.\n– Toivon mukaan se kannustaa muitakin miettimään, että tämä alue voisi olla potentiaalinen yrityksen sijoittamiskohde, Simoska sanoo.",
+      "original_title": "Järvi-Suomen Energia solmi liittymissopimuksen Juvan datakeskushankkeen kanssa (Yle)",
+      "file": "highfietelasavo_2026-12-16_75238995.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi neutraalisti ja faktapohjaisesti datakeskushankkeen liittymissopimuksesta ja siihen liittyvistä viranomaisnäkökulmista ilman toimittajan omaa tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi neutraalisti ja faktapohjaisesti datakeskushankkeen liittymissopimuksesta ja siihen liittyvistä viranomaisnäkökulmista ilman toimittajan omaa tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Octopus Energy",
+        "url": "https://en.wikipedia.org/wiki/Octopus_Energy"
+      },
+      {
+        "title": "Landis+Gyr",
+        "url": "https://en.wikipedia.org/wiki/Landis%2BGyr"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Northern Europe Energy Group AS on allekirjoittanut sähköverkkoliittymäsopimuksen Järvi-Suomen Energia Oy:n kanssa.",
+        "25 megawatin liittymä 110 kilovoltin sähköverkkoon valmistuu ensi vuoden loppuun mennessä.",
+        "Datakeskusta suunnitellaan entisen kirjapainon tiloihin, ja kiinteistön omistaa Kiinteistö Oy Juvan Tenhusentie 3.",
+        "Joulukuussa lainvoimaiseksi tulivat rakennusluvat kiinteistön käyttötarkoituksen muutokseen ja muuntamon rakentamiseen.",
+        "Kunta on entisen kirjapainon rakennuksen vähemmistöomistaja."
+      ],
+      "queries": [
+        "Northern Europe Energy Group Järvi-Suomen Energia sähköverkkoliittymäsopimus",
+        "25 megawatin liittymä 110 kilovoltin sähköverkkoon",
+        "Datakeskus entinen kirjapaino Kiinteistö Oy Juvan Tenhusentie 3",
+        "Rakennuslupa käyttötarkoituksen muutos muuntamo Joulukuu",
+        "Juvan kunta entinen kirjapaino vähemmistöomistaja"
+      ],
+      "results": [
+        {
+          "title": "Sähköverkon liittymismaksut – suurjänniteliittymät 110 kV",
+          "url": "https://nivos.fi/sahko/sahkoliittymat/sahkoliittyman-hinnastot-ja-toimitusehdot/sahkoverkon-liittymismaksut-suurjanniteliittymat-110-kv/",
+          "snippet": "Jun 1, 2026 · 110 kV:n liittymien liittymismaksu perustuu verkkoon liittämisestä verkonhaltijalle koituviin liittämis-, rakentamis- ja muihin mahdollisiin kyseisen liittyjän liittämisestä välittömästi aiheutuneisiin kustannuksiin sekä kapasiteettivarauksen aiheuttamiin kustannuksiin."
+        },
+        {
+          "title": "Sähköliittymähinnasto - RovakairaMökin sähköliittymän hinta – paljonko liittymä maksaa?Liittymishinnasto | Sähköliittymän hinta | CarunaSähköliittymät - Porvoon EnergiaSähköliittymän hinnastot ja ehdot - Nivos",
+          "url": "https://rovakaira.fi/sahkoliittymahinnasto/",
+          "snippet": "Uusien pienjänniteliittymien liittymismaksun perusteena on pääsulake sekä liittymän paikka. Hinnoittelu tapahtuu liittymän sijainnin mukaan vyöhykkeittäin. Hinnastossa olevien vyöhykkeiden liittymismaksut ovat palautuskelpoisia ja arvonlisäverottomia. Muut liittymismaksut ovat palautuskelvottomia. See full list on rovakaira.fi Aluehinnoittelua sovelletaan vyöhykehinnoittelun ulkopuolella sijaitsevilla alueilla, joissa vähintään 60 % alueen potentiaalisista liittyjistä on tehnyt tai tekemässä lii"
+        },
+        {
+          "title": "Mökin sähköliittymän hinta – paljonko liittymä maksaa?",
+          "url": "https://wattium.fi/paljonko-mokin-sahkoliittyma-maksaa/",
+          "snippet": "Mökin sähköliittymän hinta – paljonko liittymä maksaa? Kun harkitset mökin sähköistämistä, sähköverkon liittymä on usein ensimmäinen vaihtoehto. Kokonaiskustannukset voivat kuitenkin vaihdella muutamasta tuhannesta eurosta kymmeniin tai jopa satoihin tuhansiin euroihin."
+        },
+        {
+          "title": "Liittymishinnasto | Sähköliittymän hinta | Caruna",
+          "url": "https://caruna.fi/tuotteet-ja-palvelut/sahkoliittymat/liittymismaksuhinnasto",
+          "snippet": "Jun 1, 2026 · Suurjänniteliittymä tilataan, kun tehontarve nousee yli 10–15 MVA:iin tai sitä suuremmaksi ja liitytään suoraan Carunan suurjännitteiseen sähkönjakeluverkkoon. Suurjänniteliittymässä sähköntoimitus tapahtuu 110 kilovoltin jännitteellä."
+        },
+        {
+          "title": "Sähköliittymät - Porvoon Energia",
+          "url": "https://pbe.fi/fi/sahkoverkko/sahkoliittymat/",
+          "snippet": "Dec 9, 2026 · Rakennushankkeen alkuvaiheessa on rakennuttajan syytä ottaa yhteyttä Porvoon Sähköverkkoon. Suosittelemme olemaan meihin yhteydessä jo varhaisessa vaiheessa rakennushanketta, jotta sähköliittymän toimitusaika saadaan sovitettua mahdollisimman joustavasti hankkeen aikatauluun."
+        }
+      ],
+      "comparison": "**1. Tukea saavat väittämät:** Artikkelin ydinväite (25 MW:n liittymä 110 kV:n verkkoon) on linjassa lähteen 4 kanssa, jonka mukaan suurjänniteliittymä toteutetaan 110 kilovoltin jännitteellä. Myös lähteen 1 kuvaus liittymismaksun perusteista tukee yleisesti artikkelin kuvaamaa liittymisprosessia.\n\n**2. Ristiriidat:** Lähteissä ei ole suoraa ristiriitaa artikkelin kanssa. Lähde 4 tosin mainitsee suurjänniteliittymän kynnykseksi yli 10–15 MVA, kun artikkelin liittymä on 25 MW – tämä on kuitenkin johdonmukaista, ei ristiriitaista.\n\n**3. Puuttuvaa:** Artikkelista puuttuvat liittymismaksun perusteet (lähde 1) sekä liittymän toimitusajan sovittaminen hankkeen aikatauluun (lähde 5). Myös liittymismaksujen palautuskelpoisuus (lähde 2) jää mainitsematta.\n\n**4. Lähteiden yhtenevyys:** Lähteet ovat keskenään pääosin yhteneviä: ne kuvaavat sähköliittymien hinnoittelua, ehtoja ja prosessia yleisellä tasolla. Ne eivät kuitenkaan käsittele Juvan hanketta, joten ne eivät suoraan vahvista artikkelin yksityiskohtia.\n\n**5. Yleisarvio:** Artikkeli vaikuttaa luotettavalta ja johdonmukaiselta. Sen väittämät ovat yhteensopivia verkkoliittymien yleisten käytäntöjen kanssa, eikä ristiriitoja löydy. Lähteet ovat kuitenkin yleisluonteisia, eivätkä ne itsenäisesti vahvista Juvan hankkeen yksityiskohtia."
+    }
+  }
+}

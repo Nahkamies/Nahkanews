@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-16-tonttupolku-palasi-harjamakeen-joulupukki-ja-makkara",
+  "title": "Tonttupolku palasi Harjamäkeen – joulupukki ja makkara lasten suosikkeja",
+  "summary": "Harjamäessä järjestettiin keskiviikkoiltana tauon jälkeen jälleen tonttupolku, jolla lapset kiersivät polun ja paistoivat lopuksi makkarat nuotiolla. Lasten suosikeiksi nousivat joulupukki ja nuotiolla paistettu makkara. Tapahtumassa vieraili muun muassa Vainikaisen perhe.",
+  "created_at": "2026-12-16T23:23:51Z",
+  "date": "2026-12-16",
+  "time": "17:55",
+  "published_at": "2026-12-16T17:55:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-16_cc16ae39.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-16",
+      "time": "17:55",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3287357426&src=rss",
+      "text": "Tonttupolku palasi Harjamäkeen tauon jälkeen – joulupukki ja makkara olivat lasten suosikkeja Hanni-Mari, Samu ja Elli Vainikainen kiersivät tonttupolun ja paistoivat sen päätteeksi makkarat. Laura Määttänen Laura Määttänen Eilen 19:55 Joulupukki ja nuotiolla paistettu makkara kilpailivat lasten suosikin tittelistä tonttupolulla Harjamäessä keskiviikkoiltana. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Tonttupolku palasi Harjamäkeen tauon jälkeen – joulupukki ja makkara olivat lasten suosikkeja (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-16_cc16ae39.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi neutraalisti ja faktapohjaisesti tapahtumasta, kuten tonttupolun paluusta ja lasten suosikeista, ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi neutraalisti ja faktapohjaisesti tapahtumasta, kuten tonttupolun paluusta ja lasten suosikeista, ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Athletics at the 2009 Summer Universiade – Men's 3000 metres steeplechase",
+        "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2009_Summer_Universiade_%E2%80%93_Men%27s_3000_metres_steeplechase"
+      },
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "Sausage",
+        "url": "https://en.wikipedia.org/wiki/Sausage"
+      },
+      {
+        "title": "Joonas Angeria",
+        "url": "https://en.wikipedia.org/wiki/Joonas_Angeria"
+      },
+      {
+        "title": "2024–25 Liiga season",
+        "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Liiga_season"
+      },
+      {
+        "title": "Malla Malmivaara",
+        "url": "https://en.wikipedia.org/wiki/Malla_Malmivaara"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tonttupolku palasi Harjamäkeen tauon jälkeen.",
+        "Tonttupolku järjestettiin Harjamäessä keskiviikkoiltana.",
+        "Joulupukki ja nuotiolla paistettu makkara kilpailivat lasten suosikin tittelistä tonttupolulla.",
+        "Hanni-Mari, Samu ja Elli Vainikainen kiersivät tonttupolun ja paistoivat sen päätteeksi makkarat."
+      ],
+      "queries": [
+        "Tonttupolku Harjamäki paluu",
+        "Tonttupolku Harjamäki keskiviikkoilta",
+        "Joulupukki makkara tonttupolku lasten suosikki",
+        "Vainikainen tonttupolku makkaranpaisto Harjamäki"
+      ],
+      "results": [
+        {
+          "title": "Joulupukki - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joulupukki",
+          "snippet": "Joulupukki (Finnish: [ˈjou̯luˌpukːi]) is a Finnish Christmas figure. The name joulupukki literally means 'Christmas goat' or ' Yule goat ' in Finnish; the word pukki comes from the Old Swedish word bukker, a cognate of English \"buck\", meaning 'billy-goat'."
+        },
+        {
+          "title": "Tonttupolku palasi Harjamäkeen tauon jälkeen – joulupukki ja ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10049586",
+          "snippet": "23 hours ago · Joulupukki ja nuotiolla paistettu makkara kilpailivat lasten suosikin tittelistä tonttupolulla Harjamäessä keskiviikkoiltana."
+        },
+        {
+          "title": "Tonttupolku – liikunnallinen seikkailu joulunodotukseen",
+          "url": "https://liikkuvavarhaiskasvatus.fi/ideapankki/idea/tonttupolku-liikunnallinen-seikkailu-joulunodotukseen/",
+          "snippet": "Tonttupolku on idealtaan jokin helppokulkuinen polku, jonka varrelle on sijoiteltu erilaisia jouluisia tehtäviä. Lyhyen tonttupolun voi rakentaa vaikka päiväkodin pihaan, tai pidemmän version lähimaastoon."
+        },
+        {
+          "title": "Joulupulmat ja Tonttupolku -sivulla on helppoja joulutehtäviä.",
+          "url": "https://ryhmarenki.fi/joulupulmat-ja-tonttupolku/",
+          "snippet": "Joulupulmat ja Tonttupolku -sivulla on jouluisia tehtäviä, joita voit käyttää ainakin kolmella eri tavalla. Joulupulmat sopivat yhdessä ratkottavaksi vaikka aivojumppatuokiossa."
+        },
+        {
+          "title": "Joulupukki Soukaisten tonttupolulla: ”Täällä on hyvämielistä ...",
+          "url": "https://www.laitilansanomat.fi/2026/12/joulupukki-soukaisten-tonttupolulla-taalla-on-hyvamielista-porukkaa/",
+          "snippet": "Dec 7, 2026 · Jos et ole vielä digisisältöjen tilaaja, katso tilaustarjous tästä."
+        }
+      ],
+      "comparison": "1. **Tukea saavat:** Tonttupolku palasi Harjamäkeen tauon jälkeen, joulupukki ja nuotiolla paistettu makkara kilpailivat lasten suosikin tittelistä, tapahtuma oli keskiviikkoiltana (Lähde 2 toistaa saman sisällön sanatarkasti). Myös tonttupolun käsite jouluisena polkuna saa tukea (Lähteet 3–4).\n\n2. **Ristiriidat:** Ei suoria ristiriitoja. Lähteet 3–4 kuvaavat tonttupolkua yleisesti, eivät Harjamäen tapahtumaa.\n\n3. **Puuttuvaa:** Lähteet 3–4 mainitsevat tonttupolun tehtäväluonteen ja soveltuvuuden päiväkotiin/maastoon – alkuperäinen artikkeli ei kuvaa polun sisältöä. Lähde 1 avaa joulupukin nimityksen alkuperää.\n\n4. **Lähteiden yhtenevyys:** Lähde 2 on käytännössä sama uutinen (kopio), joten se ei ole riippumaton vahvistus. Lähteet 1, 3 ja 4 ovat taustatietoa eivätkä ristiriidassa keskenään.\n\n5. **Yleisarvio:** Artikkeli on lyhyt maksumuurin takana oleva uutinen, jonka ydinsisältö toistuu identtisenä toisessa lähteessä – riippumatonta vahvistusta ei ole. Taustalähteet tukevat käsitteitä mutta eivät itse tapahtumaa. Luotettavuus kohtalainen, mutta todentaminen ohutta."
+    }
+  }
+}

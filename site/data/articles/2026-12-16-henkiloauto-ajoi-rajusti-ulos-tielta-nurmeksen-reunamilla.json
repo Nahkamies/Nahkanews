@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-16-henkiloauto-ajoi-rajusti-ulos-tielta-nurmeksen-reunamilla",
+  "title": "Henkilöauto ajoi rajusti ulos tieltä Nurmeksen reunamilla",
+  "summary": "Henkilöauto ajoi rajusti ulos tieltä keskiviikkona Pohjois-Karjalan ja Pohjois-Savon maakuntarajan tuntumassa Nurmeksen reunamilla. Kuljettaja oli väistänyt eläintä, eikä hän loukkaantunut tilanteessa.",
+  "created_at": "2026-12-16T23:24:44Z",
+  "date": "2026-12-16",
+  "time": "17:33",
+  "published_at": "2026-12-16T17:33:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-16_997e736c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-16",
+      "time": "17:33",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3287353085&src=rss",
+      "text": "Nurmeksen reunamilla raju ulosajo Aihekuva. Mikko Makkonen Eläintä väistänyt kuljettaja ei loukkaantunut tilanteessa. Renne Ohtonen Eilen 19:33 Henkilöauto ajoi rajusti ulos tieltä Pohjois-Karjalan ja Pohjois-Savon maakuntarajan tuntumassa keskiviikkona. Kirjautuneille Tämä juttu on maksuton Pääset lukemaan jutun kirjautumalla tai luomalla maksuttoman tunnuksen. Luo tunnus",
+      "original_title": "Nurmeksen reunamilla raju ulosajo (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-16_997e736c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi neutraalisti ja faktapohjaisesti liikenneonnettomuudesta ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi neutraalisti ja faktapohjaisesti liikenneonnettomuudesta ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Nurmes",
+        "url": "https://en.wikipedia.org/wiki/Nurmes"
+      },
+      {
+        "title": "HIM (Finnish band)",
+        "url": "https://en.wikipedia.org/wiki/HIM_(Finnish_band)"
+      },
+      {
+        "title": "Kalle Kaijomaa",
+        "url": "https://en.wikipedia.org/wiki/Kalle_Kaijomaa"
+      },
+      {
+        "title": "North Karelia",
+        "url": "https://en.wikipedia.org/wiki/North_Karelia"
+      },
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      },
+      {
+        "title": "FC Sääripotku",
+        "url": "https://en.wikipedia.org/wiki/FC_S%C3%A4%C3%A4ripotku"
+      },
+      {
+        "title": "Elain Harwood",
+        "url": "https://en.wikipedia.org/wiki/Elain_Harwood"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Henkilöauto ajoi rajusti ulos tieltä keskiviikkona.",
+        "Ulosajo tapahtui Pohjois-Karjalan ja Pohjois-Savon maakuntarajan tuntumassa.",
+        "Kuljettaja väisti eläintä.",
+        "Kuljettaja ei loukkaantunut tilanteessa."
+      ],
+      "queries": [
+        "Henkilöauto ulosajo keskiviikkona",
+        "Ulosajo Pohjois-Karjala Pohjois-Savo maakuntaraja",
+        "Kuljettaja väisti eläintä ulosajo",
+        "Kuljettaja loukkaantumatta ulosajo"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
