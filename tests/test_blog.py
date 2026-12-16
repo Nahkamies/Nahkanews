@@ -210,15 +210,14 @@ class BlogBuildTests(unittest.TestCase):
         posts = load_posts(self.blog_dir, today=date(2026, 12, 18))
         self.assertEqual([post.slug for post in posts], ["2026-12-18-tuleva"])
 
-    def test_repository_starts_with_an_empty_blog_and_a_private_template(self) -> None:
+    def test_repository_blog_data_is_valid_and_template_is_not_published(self) -> None:
         payload = json.loads((ROOT / "site" / "data" / "blog.json").read_text(encoding="utf-8"))
-        self.assertEqual(payload["count"], 0)
-        self.assertEqual(payload["posts"], [])
+        self.assertEqual(payload["count"], len(payload["posts"]))
         self.assertTrue((ROOT / "blogi" / "_pohja.md").is_file())
-        self.assertEqual(
-            load_posts(ROOT / "blogi", today=date(2026, 12, 17)),
-            [],
-        )
+        posts = load_posts(ROOT / "blogi", today=date(2026, 12, 17))
+        self.assertTrue(posts)
+        self.assertNotIn("_pohja", [post.slug for post in posts])
+        self.assertEqual([post["slug"] for post in payload["posts"]], [post.slug for post in posts])
 
 
 if __name__ == "__main__":

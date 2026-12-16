@@ -1,11 +1,9 @@
-Tämä on testi
-markdown
-
-
 ---
 title: Ensimmäinen blogikirjoitus
 excerpt: Lyhyt kuvaus, joka näkyy blogin etusivulla.
 ---
+
+Tämä on testi.
 
 Tähän tulee kirjoituksen ensimmäinen kappale.
 

@@ -1,6 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T22:42:39Z",
-  "count": 0,
-  "posts": []
+  "generated_at": "2026-12-16T23:45:10Z",
+  "count": 1,
+  "posts": [
+    {
+      "slug": "2026-12-17-ensimmainen-blogikirjoitus",
+      "title": "Ensimmäinen blogikirjoitus",
+      "date": "2026-12-17",
+      "excerpt": "Lyhyt kuvaus, joka näkyy blogin etusivulla.",
+      "html": "<p>Tämä on testi.</p>\n<p>Tähän tulee kirjoituksen ensimmäinen kappale.</p>\n<h2>Ensimmäinen väliotsikko</h2>\n<p>Lisää tekstiä. Voit käyttää <strong>lihavointia</strong>, <em>kursiivia</em>, <code>koodia</code><br>\nja <a href=\"https://example.fi\" target=\"_blank\" rel=\"noopener noreferrer\">linkkejä</a>.</p>\n<ul><li>Ensimmäinen listan kohta</li><li>Toinen kohta</li></ul>\n<blockquote><p>Lainaus erottuu omaksi kappaleekseen.</p></blockquote>",
+      "reading_time_minutes": 1
+    }
+  ]
 }
