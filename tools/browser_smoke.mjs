@@ -374,10 +374,10 @@ try {
 
   await step("Juttusivu avautuu ja näyttää tiivistelmän, lähteet ja analyysit", async () => {
     await evaluate("document.querySelector('.story-card--lead .story-link').click()");
-    await waitFor("location.hash.startsWith('#/juttu/') && !document.querySelector('#article-shell').hidden", 10000);
+    await waitFor("location.pathname.startsWith('/juttu/') && !document.querySelector('#article-shell').hidden", 10000);
     await sleep(400);
     const data = await evaluate(`({
-      hash: location.hash,
+      path: location.pathname,
       title: document.querySelector('#article-title').textContent,
       summary: document.querySelector('#article-summary').textContent,
       sources: document.querySelectorAll('#originals-list .source-item').length,
@@ -453,7 +453,7 @@ try {
     assert(saved.pressed === "true" && saved.label === "Tallennettu", "juttu ei tallentunut");
     assert(saved.count === "1" && saved.stored.length === 1, "tallennusmäärä tai localStorage väärin");
 
-    await evaluate("location.hash = '#/tallennetut'");
+    await evaluate("history.pushState(null, '', '/tallennetut'); dispatchEvent(new PopStateEvent('popstate'))");
     await waitFor("!document.querySelector('#view-saved').hidden && document.querySelectorAll('#saved-grid .story-card').length === 1");
     await sleep(400);
     await evaluate("document.querySelector('#toast').classList.remove('is-visible')");
@@ -478,7 +478,7 @@ try {
   });
 
   await step("Linkin kopiointi antaa palautteen", async () => {
-    await evaluate("location.hash = '#/'");
+    await evaluate("history.pushState(null, '', '/'); dispatchEvent(new PopStateEvent('popstate'))");
     await waitFor("!document.querySelector('#view-home').hidden");
     await evaluate("document.querySelector('#story-card')?.scrollIntoView(); document.querySelector('#story-grid .story-card--lead .story-link').click()");
     await waitFor("!document.querySelector('#article-shell').hidden");
@@ -511,11 +511,11 @@ try {
       clipboard: await navigator.clipboard.readText().catch((error) => 'VIRHE: ' + error.message)
     }))()`);
     assert(toast.visible && toast.text.includes("Linkki"), `kopiointipalaute puuttui: ${toast.text}`);
-    assert(toast.clipboard.includes("#/juttu/"), `leikepöydällä oli ${toast.clipboard}`);
+    assert(toast.clipboard.includes("/juttu/") && !toast.clipboard.includes("#/"), `leikepöydällä oli ${toast.clipboard}`);
   });
 
   await step("Tietoa-sivu ja tuntematon reitti toimivat", async () => {
-    await evaluate("location.hash = '#/tietoa'");
+    await evaluate("history.pushState(null, '', '/tietoa'); dispatchEvent(new PopStateEvent('popstate'))");
     await waitFor("!document.querySelector('#view-about').hidden");
     await sleep(400);
     await evaluate("document.querySelector('#toast').classList.remove('is-visible')");
@@ -533,7 +533,7 @@ try {
     assert(!/julkaisu githubissa/i.test(about.text), "julkaisu GitHubissa -osuus on yhä sivulla");
     assert(about.overflow, "tietoa-sivulla on vaakavieritys");
     await screenshot("about-light-desktop-full.png", { fullPage: true });
-    await evaluate("location.hash = '#/sivua-ei-ole'");
+    await evaluate("history.pushState(null, '', '/sivua-ei-ole'); dispatchEvent(new PopStateEvent('popstate'))");
     await waitFor("!document.querySelector('#view-notfound').hidden");
     assert((await evaluate("document.querySelector('#view-notfound h1').textContent")).includes("ei löytynyt"), "404-näkymä puuttuu");
   });
@@ -542,7 +542,7 @@ try {
     const blogResponse = await fetch(new URL("data/blog.json", BASE_URL), { cache: "no-store" });
     assert(blogResponse.ok, `blog.json-palvelin vastasi ${blogResponse.status}`);
     const blog = await blogResponse.json();
-    await evaluate("location.hash = '#/blogi'");
+    await evaluate("history.pushState(null, '', '/blogi'); dispatchEvent(new PopStateEvent('popstate'))");
     await waitFor("!document.querySelector('#view-blog').hidden");
     const activeNav = await evaluate(`[...document.querySelectorAll('[data-nav][aria-current="page"]')].map((node) => node.dataset.nav)`);
     assert(activeNav.length >= 1 && activeNav.every((name) => name === "blog"), `blogin navigaatio väärin: ${activeNav.join(',')}`);
@@ -561,7 +561,7 @@ try {
       assert(empty.errorHidden && empty.text.includes("Ensimmäinen kirjoitus"), "blogin tyhjä tila puuttuu");
       assert(empty.overflow, "blogisivulla on vaakavieritys");
       await screenshot("blog-empty-desktop.png");
-      await evaluate("location.hash = '#/blogi/2026-12-18-ei-ole'");
+      await evaluate("history.pushState(null, '', '/blogi/2026-12-18-ei-ole'); dispatchEvent(new PopStateEvent('popstate'))");
       await waitFor("!document.querySelector('#view-notfound').hidden");
       assert((await evaluate("document.querySelector('#view-notfound h1').textContent")).includes("ei löytynyt"), "tuntematon blogikirjoitus ei näytä 404-näkymää");
       return;
@@ -594,7 +594,7 @@ try {
     assert(post.metaTitle.includes(blog.posts[0].title), "blogikirjoituksen dokumentin otsikko puuttuu");
     assert(post.overflow, "blogikirjoituksessa on vaakavieritys");
     await screenshot("blog-post-desktop.png");
-    await evaluate("location.hash = '#/blogi'");
+    await evaluate("history.pushState(null, '', '/blogi'); dispatchEvent(new PopStateEvent('popstate'))");
     await waitFor("!document.querySelector('#view-blog').hidden && !document.querySelector('#blog-list').hidden");
     await waitFor("document.querySelectorAll('#blog-list .blog-entry').length > 0");
   });
@@ -619,7 +619,7 @@ try {
 
   await step("Mobiilin juttusivu on luettava eikä vuoda sivusuunnassa", async () => {
     const id = await evaluate("document.querySelector('#story-grid .story-card--lead .story-link').getAttribute('href')");
-    await evaluate(`location.hash = ${JSON.stringify(id)}`);
+    await evaluate(`history.pushState(null, '', ${JSON.stringify(id)}); dispatchEvent(new PopStateEvent('popstate'))`);
     await waitFor("!document.querySelector('#article-shell').hidden");
     await sleep(400);
     const overflow = await overflowReport();
@@ -666,7 +666,7 @@ try {
     );
     await screenshot("home-light-mobile360-top.png");
     await navigate(
-      `${BASE_URL}#/juttu/2026-07-13-poliisi-kiristi-ylinopeusvalvontaa-liikennevirhemaksut-lisaantyivat`
+      new URL("/juttu/2026-07-13-poliisi-kiristi-ylinopeusvalvontaa-liikennevirhemaksut-lisaantyivat", BASE_URL).href
     );
     await waitFor("!document.querySelector('#article-shell').hidden");
     await sleep(400);

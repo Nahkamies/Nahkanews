@@ -241,8 +241,17 @@ def validate() -> Problems:
     for tag in re.findall(r"<(?:script|link|img)\b[^>]*>", html, flags=re.IGNORECASE):
         for attribute in ("src", "href"):
             match = re.search(rf'\b{attribute}="([^"]+)"', tag, flags=re.IGNORECASE)
-            if match and not match.group(1).startswith(("assets/", "#")):
+            if match and not match.group(1).startswith(("/assets/", "/data/", "assets/", "#")):
                 problems.add(f"index.html sisältää ulkoisen tai odottamattoman resurssin: {match.group(0)}")
+    fallback = (SITE / "404.html").read_text(encoding="utf-8")
+    problems.check(
+        fallback == html,
+        "404.html pitää olla sama kuin index.html, jotta suorat linkit toimivat GitHub Pagesissa.",
+    )
+    problems.check(
+        not re.search(r'href=["\']#/', html),
+        "index.html sisältää yhä hash-reitityksen (#/) linkin.",
+    )
     for asset in ("site/assets/styles.css", "site/assets/app.js"):
         text = (ROOT / asset).read_text(encoding="utf-8")
         problems.check(

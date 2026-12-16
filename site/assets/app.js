@@ -9,6 +9,7 @@ const DEFAULT_DESCRIPTION = "Nahkanews tiivistää päivän uutiset selkeiksi ju
 const ARTICLE_ID_PATTERN = /^[a-z0-9][a-z0-9-]{0,120}$/;
 const BLOG_SLUG_PATTERN = /^[a-z0-9][a-z0-9-]{0,100}$/;
 const SVG_NS = "http://www.w3.org/2000/svg";
+const SITE_BASE = new URL("/", window.location.origin);
 
 const ICON_PATHS = {
   arrow: ["M5 12h14", "M13 6l6 6-6 6"],
@@ -265,7 +266,7 @@ function readingTimeLabel(text) {
 }
 
 function articleHref(id) {
-  return `#/juttu/${encodeURIComponent(id)}`;
+  return `/juttu/${encodeURIComponent(id)}`;
 }
 
 function prefersReducedMotion() {
@@ -447,8 +448,8 @@ async function copyText(text) {
 }
 
 function currentShareUrl() {
-  if (state.route?.name !== "article") return window.location.href.split("#")[0];
-  return new URL(articleHref(state.route.id), `${window.location.origin}${window.location.pathname}`).href;
+  if (state.route?.name !== "article") return window.location.href;
+  return new URL(articleHref(state.route.id), SITE_BASE).href;
 }
 
 async function copyCurrentLink() {
@@ -504,7 +505,7 @@ function sortEntries(entries, mode) {
 }
 
 async function fetchIndex() {
-  const response = await fetch(new URL("data/index.json", document.baseURI), {
+  const response = await fetch(new URL("data/index.json", SITE_BASE), {
     cache: "no-cache",
   });
   if (!response.ok) throw new Error(`Indeksin lataus epäonnistui (HTTP ${response.status}).`);
@@ -1278,7 +1279,7 @@ async function loadArticle(id, version) {
   if (!data) {
     try {
       const response = await fetch(
-        new URL(`data/articles/${encodeURIComponent(id)}.json`, document.baseURI),
+        new URL(`data/articles/${encodeURIComponent(id)}.json`, SITE_BASE),
         { cache: "no-cache" }
       );
       if (response.status === 404) {
@@ -1349,7 +1350,7 @@ async function fetchBlog() {
   if (state.blog) return state.blog;
   if (!state.blogPromise) {
     state.blogPromise = (async () => {
-      const response = await fetch(new URL("data/blog.json", document.baseURI), {
+      const response = await fetch(new URL("data/blog.json", SITE_BASE), {
         cache: "no-cache",
       });
       if (!response.ok) {
@@ -1376,7 +1377,7 @@ async function fetchBlog() {
 }
 
 function makeBlogEntry(post) {
-  const href = `#/blogi/${encodeURIComponent(post.slug)}`;
+  const href = `/blogi/${encodeURIComponent(post.slug)}`;
   return el(
     "article",
     { class: "blog-entry" },
@@ -1513,17 +1514,19 @@ async function loadBlogPost(slug, version) {
    -------------------------------------------------------------------------- */
 
 function parseRoute() {
-  const raw = window.location.hash.replace(/^#\/?/, "");
+  const raw = window.location.pathname.replace(/^\/+|\/+$/g, "");
   const parts = raw
-    .split("/")
-    .filter(Boolean)
-    .map((part) => {
-      try {
-        return decodeURIComponent(part);
-      } catch (error) {
-        return "";
-      }
-    });
+    ? raw
+        .split("/")
+        .filter(Boolean)
+        .map((part) => {
+          try {
+            return decodeURIComponent(part);
+          } catch (error) {
+            return "";
+          }
+        })
+    : [];
   if (parts.length === 0) return { name: "home" };
   if (parts[0] === "juttu" && parts.length === 2 && ARTICLE_ID_PATTERN.test(parts[1])) {
     return { name: "article", id: parts[1] };
@@ -1539,6 +1542,17 @@ function parseRoute() {
   if (parts[0] === "tallennetut" && parts.length === 1) return { name: "saved" };
   if (parts[0] === "tietoa" && parts.length === 1) return { name: "about" };
   return { name: "notfound" };
+}
+
+function redirectLegacyHashRoute() {
+  if (!window.location.hash.startsWith("#/")) return false;
+  try {
+    const legacy = new URL(window.location.hash.slice(1), window.location.origin);
+    window.history.replaceState(null, "", `${legacy.pathname}${legacy.search}`);
+    return true;
+  } catch (error) {
+    return false;
+  }
 }
 
 function showView(name) {
@@ -1778,6 +1792,33 @@ function bindStaticEvents() {
     }
   });
 
+  document.addEventListener("click", (event) => {
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+    const anchor = event.target.closest("a[href]");
+    if (!anchor || (anchor.target && anchor.target !== "_self") || anchor.hasAttribute("download")) {
+      return;
+    }
+    const url = new URL(anchor.href, window.location.href);
+    if (url.origin !== window.location.origin || url.hash) return;
+    const current = new URL(window.location.href);
+    if (url.pathname === current.pathname && url.search === current.search) {
+      event.preventDefault();
+      return;
+    }
+    event.preventDefault();
+    window.history.pushState(null, "", `${url.pathname}${url.search}`);
+    route().catch(handleFatal);
+  });
+
   document.addEventListener("keydown", (event) => {
     if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) return;
     const target = event.target;
@@ -1792,8 +1833,11 @@ function bindStaticEvents() {
     }
   });
 
-  window.addEventListener("hashchange", () => {
+  window.addEventListener("popstate", () => {
     route().catch(handleFatal);
+  });
+  window.addEventListener("hashchange", () => {
+    if (redirectLegacyHashRoute()) route().catch(handleFatal);
   });
 }
 
@@ -1820,6 +1864,7 @@ async function init() {
   } else {
     renderLatest();
   }
+  redirectLegacyHashRoute();
   await route();
 }
 

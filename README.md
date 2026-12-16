@@ -21,7 +21,7 @@ The project is a web version of `koostajatiivistagoogleduck7.py`, rebuilt as a s
 
 The browser adds search, topic filters, sorting, pagination ("Näytä lisää"), reading view with source texts, local bookmarks, light/dark themes and a mobile layout. There are no cookies, analytics, accounts or external fonts. Article fetching and AI processing happen only in GitHub Actions, never in the visitor's browser.
 
-There is also a **blog** at `#/blogi`. Posts are ordinary Markdown files in [`blogi/`](blogi/); the workflow compiles them into the site's JSON, so publishing a post requires no server or third-party service. See [Writing blog posts](#writing-blog-posts).
+There is also a **blog** at `/blogi`. Posts are ordinary Markdown files in [`blogi/`](blogi/); the workflow compiles them into the site's JSON, so publishing a post requires no server or third-party service. See [Writing blog posts](#writing-blog-posts).
 
 ## How it fits together
 
@@ -60,7 +60,7 @@ The committed website is self-contained. JavaScript never calls an AI API or a n
 
    This folder is already a Git repository with an initial commit. If you copy the files elsewhere instead, run `git init -b main`, `git add .` and `git commit -m "Initial Nahkanews site"` first.
 
-2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Relative asset paths mean the site works both at `https://NAME.github.io/` and at `https://NAME.github.io/REPO/`.
+2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The site uses root-relative assets and clean paths, so publish it at a domain root (a custom domain or a `<name>.github.io` user site).
 
 3. In **Settings → Secrets and variables → Actions**, add a repository secret named `DEEPSEEK_API_KEY` with a DeepSeek API key ([platform.deepseek.com](https://platform.deepseek.com/)). The fetch step runs without it; the summariser needs it as soon as there are pending articles. Adding it before the first run is recommended, because the fetch step will normally find new articles immediately.
 
@@ -175,7 +175,7 @@ The scheduled fetch is daily by default. For more frequent updates, change the `
 
 ## Writing blog posts
 
-The blog lives at `#/blogi` and starts with an empty state. To publish a post, add a Markdown file to [`blogi/`](blogi/) and commit it to `main`. The workflow rebuilds `site/data/blog.json` and deploys the site automatically. The file [`blogi/_pohja.md`](blogi/_pohja.md) is a copyable template; files whose names start with `_` or `.` are never published.
+The blog lives at `/blogi` and starts with an empty state. To publish a post, add a Markdown file to [`blogi/`](blogi/) and commit it to `main`. The workflow rebuilds `site/data/blog.json` and deploys the site automatically. The file [`blogi/_pohja.md`](blogi/_pohja.md) is a copyable template; files whose names start with `_` or `.` are never published.
 
 Use a lowercase filename with a date prefix, for example `2026-12-18-ensimmainen-kirjoitus.md`. The date is read from the filename unless the front matter has a `date:` line. The title and body are required:
 
@@ -229,7 +229,7 @@ The compiled format is:
 }
 ```
 
-The blog page fetches `data/blog.json` only when a visitor opens `#/blogi` or a post, so the news front page stays light.
+The blog page fetches `data/blog.json` only when a visitor opens `/blogi` or a post, so the news front page stays light.
 
 ## Demo content
 
@@ -259,9 +259,9 @@ python -m unittest discover -s tests -v
 # Validate the committed site data and dependencies
 python scripts/validate_site.py
 
-# Preview the static site
-python -m http.server 8765 --directory site
-# open http://127.0.0.1:8765/
+# Preview the static site with clean-URL fallback
+python tools/dev_server.py --port 8765
+# open http://127.0.0.1:8765/blogi
 ```
 
 Try fetching locally into a temporary folder (no API key needed):
@@ -322,6 +322,7 @@ blogi/                        published blog posts as YYYY-MM-DD-topic.md
 tools/
   seed_demo.py                recreate the 12 demo stories
   browser_smoke.mjs           optional local browser test
+  dev_server.py               local preview with History API fallback
 scripts/validate_site.py      CI gate for data, assets and secret patterns
 uutiset/lahteet.json          RSS source list (the ten high.fi category feeds)
 uutiset/                      fetched and manually added *.txt articles
@@ -395,6 +396,6 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 ## Design notes
 
 - **Light by construction:** no React/Vue, no CSS framework, no web fonts, no photos or icon fonts. One HTML file, one CSS file, one ES module and a tiny local SVG favicon; feed cards are rendered only as far as needed (9 per page). System font stacks give the editorial look without network requests. The heavier RSS/HTML-extraction libraries run only in GitHub Actions, never in the browser bundle.
-- **Progressive URLs:** hash routes (`#/juttu/<id>`, `#/tallennetut`, `#/tietoa`) need no server rewrite rules, which is why the site works on GitHub Pages project paths.
+- **Clean URLs:** real paths such as `/juttu/<id>`, `/blogi/<slug>`, `/tallennetut` and `/tietoa` use the History API. GitHub Pages serves `site/404.html` for direct deep links; it is a copy of `index.html`, so the app renders the right view. Old `#/…` links are redirected to the clean path.
 - **Resilience:** the feed loads first; if a story is missing, the site shows a 404 view. The home view keeps your filters/page when you open a story and restores your scroll position when you come back.
 - **Finnish-first:** copy, labels and prompts are Finnish. The prompts are in [`pipeline/prompts.py`](pipeline/prompts.py), so another language edition can be made by translating them and the strings in [`site/index.html`](site/index.html) and [`site/assets/app.js`](site/assets/app.js).

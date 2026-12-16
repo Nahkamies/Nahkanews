@@ -9,8 +9,8 @@
   <meta property="og:description" content="Tekoäly lukee, ryhmittelee ja tiivistää. Sinä näet oleellisen – ja sen, mihin se perustuu.">
   <meta property="og:type" content="website">
   <title>Nahkanews – uutiset ilman klikkiotsikoita</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
   <script>
     try {
       var tema = localStorage.getItem("nahkanews:theme");
@@ -25,15 +25,15 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#/" aria-label="Nahkanews – etusivulle">
+      <a class="brand" href="/" aria-label="Nahkanews – etusivulle">
         <span class="brand-mark" aria-hidden="true">N</span>
         <span class="brand-name">Nahkanews<span class="brand-stop">.</span></span>
       </a>
       <nav class="primary-nav" aria-label="Päävalikko">
-        <a href="#/" data-nav="home">Uutiset</a>
-        <a href="#/blogi" data-nav="blog">Blogi</a>
-        <a href="#/tallennetut" data-nav="saved">Tallennetut <span class="nav-count" data-saved-count hidden>0</span></a>
-        <a href="#/tietoa" data-nav="about">Miten tämä syntyy</a>
+        <a href="/" data-nav="home">Uutiset</a>
+        <a href="/blogi" data-nav="blog">Blogi</a>
+        <a href="/tallennetut" data-nav="saved">Tallennetut <span class="nav-count" data-saved-count hidden>0</span></a>
+        <a href="/tietoa" data-nav="about">Miten tämä syntyy</a>
       </nav>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Vaihda tummaan teemaan">
         <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path></svg>
@@ -50,7 +50,7 @@
           <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>Päivän uutiset yhdellä silmäyksellä</p>
           <h1>Uutiset <em>ilman</em><br>klikkiotsikoita.</h1>
           <p class="hero-lead">Nahkanews kokoaa päivän uutiset, ryhmittelee samat aiheet ja tiivistää oleellisen. Sinä näet jutut, lähteet ja taustat.</p>
-          <a class="hero-link" href="#/" data-scroll-feed>
+          <a class="hero-link" href="/" data-scroll-feed>
             Selaa tuoreimpia
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
           </a>
@@ -146,14 +146,14 @@
           <p>Tiedosto voi puuttua tai verkkoyhteys katkesi. Palaa etusivulle ja yritä uudelleen.</p>
           <div class="button-row">
             <button class="btn btn--solid" id="article-retry" type="button">Yritä uudelleen</button>
-            <a class="btn btn--outline" href="#/">Etusivulle</a>
+            <a class="btn btn--outline" href="/">Etusivulle</a>
           </div>
         </div>
       </div>
 
       <article class="page-width article-shell" id="article-shell" hidden>
         <nav class="breadcrumbs" aria-label="Murupolku">
-          <a href="#/">Etusivu</a>
+          <a href="/">Etusivu</a>
           <span aria-hidden="true">/</span>
           <span id="article-crumb-category">Juttu</span>
         </nav>
@@ -253,7 +253,7 @@
         </div>
 
         <div class="article-bottom-nav">
-          <a class="back-link" href="#/">← Takaisin kaikkiin juttuihin</a>
+          <a class="back-link" href="/">← Takaisin kaikkiin juttuihin</a>
           <button class="btn btn--quiet" type="button" data-copy-link>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 14.5 14.5 9.5M8.2 16.7l-1.5 1.5a3.1 3.1 0 0 1-4.4-4.4l2.8-2.8a3.1 3.1 0 0 1 4.4 0M15.8 7.3l1.5-1.5a3.1 3.1 0 0 1 4.4 4.4l-2.8 2.8a3.1 3.1 0 0 1-4.4 0"></path></svg>
             <span>Kopioi linkki</span>
@@ -306,16 +306,16 @@
           <p>Tarkista verkkoyhteys ja yritä uudelleen.</p>
           <div class="button-row">
             <button class="btn btn--solid" type="button" data-blog-retry>Yritä uudelleen</button>
-            <a class="btn btn--outline" href="#/blogi">Takaisin blogiin</a>
+            <a class="btn btn--outline" href="/blogi">Takaisin blogiin</a>
           </div>
         </div>
       </div>
 
       <article class="page-width blog-post-shell" id="blog-post-shell" hidden>
         <nav class="breadcrumbs" aria-label="Murupolku">
-          <a href="#/">Etusivu</a>
+          <a href="/">Etusivu</a>
           <span aria-hidden="true">/</span>
-          <a href="#/blogi">Blogi</a>
+          <a href="/blogi">Blogi</a>
           <span aria-hidden="true">/</span>
           <span id="blog-post-crumb">Kirjoitus</span>
         </nav>
@@ -335,7 +335,7 @@
         </div>
 
         <div class="article-bottom-nav">
-          <a class="back-link" href="#/blogi">← Takaisin blogiin</a>
+          <a class="back-link" href="/blogi">← Takaisin blogiin</a>
         </div>
       </article>
     </section>
@@ -351,7 +351,7 @@
           <p class="overline">Vielä tyhjää</p>
           <h2>Ei tallennettuja juttuja.</h2>
           <p>Painamalla jutun kirjanmerkkiä se ilmestyy tänne. Tallennukset eivät lähde laitteeltasi.</p>
-          <a class="btn btn--solid" href="#/">Selaa uutisia</a>
+          <a class="btn btn--solid" href="/">Selaa uutisia</a>
         </div>
       </div>
     </section>
@@ -446,7 +446,7 @@
             <p class="overline">Lue rauhassa</p>
             <h2>Seuraava hyvä uutinen odottaa.</h2>
           </div>
-          <a class="btn btn--light" href="#/">Palaa etusivulle <span aria-hidden="true">→</span></a>
+          <a class="btn btn--light" href="/">Palaa etusivulle <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -458,7 +458,7 @@
           <p class="overline">404</p>
           <h1>Tätä sivua ei löytynyt.</h1>
           <p>Osoite voi olla vanhentunut tai juttu on poistunut arkistosta.</p>
-          <a class="btn btn--solid" href="#/">Palaa etusivulle</a>
+          <a class="btn btn--solid" href="/">Palaa etusivulle</a>
         </div>
       </div>
     </section>
@@ -467,7 +467,7 @@
   <footer class="site-footer">
     <div class="page-width footer-grid">
       <div class="footer-brand">
-        <a class="brand brand--footer" href="#/" aria-label="Nahkanews – etusivulle">
+        <a class="brand brand--footer" href="/" aria-label="Nahkanews – etusivulle">
           <span class="brand-mark" aria-hidden="true">N</span>
           <span class="brand-name">Nahkanews<span class="brand-stop">.</span></span>
         </a>
@@ -475,10 +475,10 @@
       </div>
       <div class="footer-col">
         <p class="footer-label">Sivusto</p>
-        <a href="#/">Kaikki jutut</a>
-        <a href="#/blogi">Blogi</a>
-        <a href="#/tallennetut">Tallennetut</a>
-        <a href="#/tietoa">Miten tämä syntyy</a>
+        <a href="/">Kaikki jutut</a>
+        <a href="/blogi">Blogi</a>
+        <a href="/tallennetut">Tallennetut</a>
+        <a href="/tietoa">Miten tämä syntyy</a>
       </div>
       <div class="footer-col footer-col--note">
         <p class="footer-label">Muista tämä</p>
@@ -492,19 +492,19 @@
   </footer>
 
   <nav class="mobile-nav" aria-label="Päävalikko mobiilissa">
-    <a href="#/" data-nav="home">
+    <a href="/" data-nav="home">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h11.5v14H5zM8.5 9.5h4.5M8.5 13h4.5M16.5 9.5h2.5v10H8.5"></path></svg>
       <span>Uutiset</span>
     </a>
-    <a href="#/blogi" data-nav="blog">
+    <a href="/blogi" data-nav="blog">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5h13v13h-13zM8.5 9h7M8.5 12.3h7M8.5 15.6h4.5"></path></svg>
       <span>Blogi</span>
     </a>
-    <a href="#/tallennetut" data-nav="saved">
+    <a href="/tallennetut" data-nav="saved">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.8-5.5 3.8z"></path></svg>
       <span>Tallennetut</span>
     </a>
-    <a href="#/tietoa" data-nav="about">
+    <a href="/tietoa" data-nav="about">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 10.8v5.7M12 7.5h.01"></path></svg>
       <span>Miten syntyy</span>
     </a>
@@ -512,8 +512,8 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   <noscript>
-    <div class="noscript">Nahkanews tarvitsee JavaScriptin, jotta jutut voidaan hakea ja näyttää. Voit lukea dataa suoraan <a href="data/index.json">index.json-tiedostosta</a>.</div>
+    <div class="noscript">Nahkanews tarvitsee JavaScriptin, jotta jutut voidaan hakea ja näyttää. Voit lukea dataa suoraan <a href="/data/index.json">index.json-tiedostosta</a>.</div>
   </noscript>
-  <script type="module" src="assets/app.js"></script>
+  <script type="module" src="/assets/app.js"></script>
 </body>
 </html>

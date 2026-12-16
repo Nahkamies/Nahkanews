@@ -3,34 +3,517 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Sivua ei löytynyt – Nahkanews</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <style>
-    :root { color-scheme: light; --bg:#f3efe5; --ink:#17241d; --muted:#68746b; --line:#b7ad99; --accent:#d65332; --font:"Iowan Old Style","Palatino Linotype",Georgia,serif; }
-    @media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg:#101712; --ink:#f1ebdf; --muted:#96a198; --line:#48594d; --accent:#ee7655; } }
-    * { box-sizing: border-box; }
-    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; background:var(--bg); color:var(--ink); font-family:"Segoe UI",system-ui,sans-serif; }
-    main { max-width:560px; text-align:center; }
-    p { color:var(--muted); font-size:.76rem; letter-spacing:.16em; text-transform:uppercase; font-weight:700; }
-    h1 { margin:14px 0 18px; font-family:var(--font); font-weight:600; font-size:clamp(2.4rem,8vw,4.5rem); line-height:1; letter-spacing:-.04em; }
-    a { display:inline-flex; margin-top:18px; padding:12px 18px; border:1px solid var(--line); border-radius:3px; color:inherit; text-decoration:none; font-weight:700; font-size:.88rem; }
-    a:hover { border-color:var(--accent); color:var(--accent); }
-  </style>
+  <meta name="theme-color" content="#f3efe5">
+  <meta name="description" content="Nahkanews tiivistää päivän uutiset selkeiksi jutuiksi ja näyttää, lähteisiin ja taustoihin. Kevyt, staattinen uutiskooste.">
+  <meta property="og:title" content="Nahkanews – uutiset ilman klikkiotsikoita">
+  <meta property="og:description" content="Tekoäly lukee, ryhmittelee ja tiivistää. Sinä näet oleellisen – ja sen, mihin se perustuu.">
+  <meta property="og:type" content="website">
+  <title>Nahkanews – uutiset ilman klikkiotsikoita</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script>
+    try {
+      var tema = localStorage.getItem("nahkanews:theme");
+      if (tema === "dark" || (!tema && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch (error) {}
+  </script>
 </head>
 <body>
-  <main>
-    <p>404 · Nahkanews</p>
-    <h1>Tätä sivua ei löytynyt.</h1>
-    <a id="home-link" href="./">Palaa etusivulle</a>
+  <a class="skip-link" href="#main">Siirry sisältöön</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Nahkanews – etusivulle">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-name">Nahkanews<span class="brand-stop">.</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Päävalikko">
+        <a href="/" data-nav="home">Uutiset</a>
+        <a href="/blogi" data-nav="blog">Blogi</a>
+        <a href="/tallennetut" data-nav="saved">Tallennetut <span class="nav-count" data-saved-count hidden>0</span></a>
+        <a href="/tietoa" data-nav="about">Miten tämä syntyy</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Vaihda tummaan teemaan">
+        <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path></svg>
+        <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ETUSIVU -->
+    <section class="view" id="view-home" data-view="home">
+      <div class="home-hero page-width">
+        <div class="hero-copy">
+          <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>Päivän uutiset yhdellä silmäyksellä</p>
+          <h1>Uutiset <em>ilman</em><br>klikkiotsikoita.</h1>
+          <p class="hero-lead">Nahkanews kokoaa päivän uutiset, ryhmittelee samat aiheet ja tiivistää oleellisen. Sinä näet jutut, lähteet ja taustat.</p>
+          <a class="hero-link" href="/" data-scroll-feed>
+            Selaa tuoreimpia
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+        </div>
+
+        <aside class="latest-card" aria-labelledby="latest-heading">
+          <div class="latest-head">
+            <h2 id="latest-heading">Tuoreimmat</h2>
+            <span class="latest-signal" aria-hidden="true"><span></span>Päivitetty</span>
+          </div>
+          <ol class="latest-list" id="latest-list">
+            <li class="latest-placeholder">Ladataan tuoreimpia juttuja…</li>
+          </ol>
+          <div class="latest-foot">
+            <span id="last-updated">–</span>
+            <span id="total-count"></span>
+          </div>
+        </aside>
+      </div>
+
+      <section class="feed page-width" id="feed" aria-labelledby="feed-heading">
+        <div class="section-heading">
+          <div>
+            <p class="overline">Arkisto</p>
+            <h2 id="feed-heading">Kaikki jutut</h2>
+          </div>
+          <p class="section-heading-note">Hae, suodata ja lue. Jokaisen tiivistelmän alta löydät alkuperäiset jutut ja taustat.</p>
+        </div>
+
+        <form class="search-panel" id="search-form" role="search">
+          <label class="visually-hidden" for="search-input">Hae jutuista</label>
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.2"></circle><path d="m15.4 15.4 4.6 4.6"></path></svg>
+          <input id="search-input" name="q" type="search" placeholder="Hae aihetta, otsikkoa tai lähdettä…" autocomplete="off" spellcheck="false">
+          <kbd class="search-shortcut" aria-hidden="true">/</kbd>
+          <button class="search-clear" id="search-clear" type="button" hidden>Tyhjennä</button>
+        </form>
+
+        <div class="filter-row">
+          <div class="chips" id="category-chips" role="group" aria-label="Suodata aiheryhmän mukaan"></div>
+          <div class="sort-wrap">
+            <label for="sort-select">Järjestä</label>
+            <select id="sort-select">
+              <option value="newest">Uusimmat ensin</option>
+              <option value="oldest">Vanhimmat ensin</option>
+              <option value="sources">Eniten lähteitä</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="feed-status">
+          <p id="result-count" aria-live="polite">Ladataan juttuja…</p>
+          <button class="text-button" id="reset-filters" type="button" hidden>Tyhjennä suodattimet</button>
+        </div>
+
+        <div class="story-grid" id="story-grid" aria-live="polite" aria-busy="true">
+          <div class="story-skeleton story-skeleton--lead" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="story-skeleton" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="story-skeleton" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="story-skeleton" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+
+        <div class="state-box" id="empty-state" hidden>
+          <p class="overline">Hakusanat hukassa?</p>
+          <h3 id="empty-title">Ei osumia.</h3>
+          <p id="empty-text">Kokeile lyhyempää hakusanaa tai poista suodattimia.</p>
+          <button class="btn btn--solid" id="empty-clear" type="button">Näytä kaikki jutut</button>
+        </div>
+
+        <div class="state-box state-box--error" id="feed-error" hidden>
+          <p class="overline">Yhteysvirhe</p>
+          <h3>Juttuja ei saatu ladattua.</h3>
+          <p>Tarkista verkkoyhteys ja yritä uudelleen. Sivusto tarvitsee vain staattiset tiedostot.</p>
+          <button class="btn btn--solid" id="retry-load" type="button">Yritä uudelleen</button>
+        </div>
+
+        <div class="load-more-wrap">
+          <button class="btn btn--outline" id="load-more" type="button" hidden>Näytä lisää juttuja</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- JUTTU -->
+    <section class="view" id="view-article" data-view="article" hidden>
+      <div class="page-width article-loading" id="article-loading">
+        <p class="overline">Avataan juttua</p>
+        <p>Ladataan tiivistelmää…</p>
+      </div>
+
+      <div class="page-width" id="article-error" hidden>
+        <div class="state-box state-box--error">
+          <p class="overline">Yhteysvirhe</p>
+          <h1>Juttua ei saatu ladattua.</h1>
+          <p>Tiedosto voi puuttua tai verkkoyhteys katkesi. Palaa etusivulle ja yritä uudelleen.</p>
+          <div class="button-row">
+            <button class="btn btn--solid" id="article-retry" type="button">Yritä uudelleen</button>
+            <a class="btn btn--outline" href="/">Etusivulle</a>
+          </div>
+        </div>
+      </div>
+
+      <article class="page-width article-shell" id="article-shell" hidden>
+        <nav class="breadcrumbs" aria-label="Murupolku">
+          <a href="/">Etusivu</a>
+          <span aria-hidden="true">/</span>
+          <span id="article-crumb-category">Juttu</span>
+        </nav>
+
+        <header class="article-header">
+          <div class="article-kicker">
+            <span class="kicker-category" id="article-category"></span>
+            <span class="meta-dot" aria-hidden="true">•</span>
+            <time id="article-date"></time>
+            <span class="meta-dot" aria-hidden="true">•</span>
+            <span id="article-reading-time"></span>
+          </div>
+          <h1 id="article-title" tabindex="-1"></h1>
+          <div class="article-byline">
+            <div class="byline-mark" aria-hidden="true">N</div>
+            <div class="byline-text">
+              <p class="byline-strong">Nahkanews-toimitus <span class="ai-tag">AI-avusteinen</span></p>
+              <p class="byline-small"><span id="article-source-count"></span> · päivitetty <span id="article-updated"></span></p>
+            </div>
+            <div class="article-actions">
+              <button class="btn btn--quiet" id="save-article" type="button" data-bookmark="" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h12v16l-6-4.2-6 4.2z"></path></svg>
+                <span data-bookmark-label>Tallenna</span>
+              </button>
+              <button class="btn btn--quiet" type="button" data-copy-link>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 14.5 14.5 9.5M8.2 16.7l-1.5 1.5a3.1 3.1 0 0 1-4.4-4.4l2.8-2.8a3.1 3.1 0 0 1 4.4 0M15.8 7.3l1.5-1.5a3.1 3.1 0 0 1 4.4 4.4l-2.8 2.8a3.1 3.1 0 0 1-4.4 0"></path></svg>
+                <span>Kopioi linkki</span>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <div class="article-layout">
+          <div class="article-main">
+            <section class="article-section" id="summary-section" aria-labelledby="summary-heading">
+              <p class="section-label">Tiivistelmä</p>
+              <h2 class="visually-hidden" id="summary-heading">Tiivistelmä</h2>
+              <p class="article-summary" id="article-summary"></p>
+            </section>
+
+            <section class="article-section" id="originals-section" aria-labelledby="originals-heading">
+              <div class="section-row">
+                <div>
+                  <p class="section-label">Alkuperäiset jutut</p>
+                  <h2 id="originals-heading">Lähteet tälle tiivistelmälle</h2>
+                </div>
+                <span class="count-pill" id="originals-count"></span>
+              </div>
+              <p class="section-intro">Avaa lähde ja vertaa itse. Jutun alkuperäinen teksti on mukana, kun se on tuotu sivustolle.</p>
+              <div class="originals-list" id="originals-list"></div>
+            </section>
+
+            <section class="article-section" id="fact-check" aria-labelledby="fact-check-heading">
+              <p class="section-label">Faktatarkistus</p>
+              <h2 id="fact-check-heading">Mitä väitteille kävi?</h2>
+              <p class="section-intro">AI poimi jutun keskeiset väitteet ja etsi niille verkkolähteitä. Vertailu on keskustelunavaus, ei lopullinen tuomio.</p>
+              <div id="fact-check-content"></div>
+            </section>
+
+            <section class="article-section" id="tone" aria-labelledby="tone-heading">
+              <p class="section-label">Sävyarvio</p>
+              <h2 id="tone-heading">Uutinen vai mielipide?</h2>
+              <div id="tone-content"></div>
+            </section>
+
+            <section class="article-section" id="wikipedia" aria-labelledby="wikipedia-heading">
+              <p class="section-label">Taustaksi</p>
+              <h2 id="wikipedia-heading">Wikipediasta</h2>
+              <div id="wikipedia-content"></div>
+            </section>
+
+            <div class="article-disclaimer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 10.7v6M12 7.3h.01"></path></svg>
+              <p><strong>Tämä on koneellisesti tuotettu tiivistelmä.</strong> Tekoäly voi tiivistää väärin, yhdistää asioita tai jättää jotain oleellista pois. Tarkista tärkeät tiedot alkuperäisistä jutusta.</p>
+            </div>
+          </div>
+
+          <aside class="article-aside" aria-label="Jutun pikaohje">
+            <div class="aside-sticky">
+              <div class="aside-card">
+                <p class="aside-title">Tässä jutussa</p>
+                <nav class="toc" aria-label="Jutun osiot">
+                  <button type="button" class="toc-link" data-scroll-target="summary-section"><span>01</span>Tiivistelmä</button>
+                  <button type="button" class="toc-link" data-scroll-target="originals-section"><span>02</span>Alkuperäiset jutut</button>
+                  <button type="button" class="toc-link" data-scroll-target="fact-check"><span>03</span>Faktatarkistus</button>
+                  <button type="button" class="toc-link" data-scroll-target="tone"><span>04</span>Sävyarvio</button>
+                  <button type="button" class="toc-link" data-scroll-target="wikipedia"><span>05</span>Wikipediasta</button>
+                </nav>
+              </div>
+              <div class="aside-card aside-card--tinted">
+                <p class="aside-title">Lue lähde itse</p>
+                <p class="aside-note">Tiivistelmä auttaa hahmottamaan kokonaisuuden. Alkuperäinen juttu säilyttää aina sanatarkan kontekstin.</p>
+                <a class="aside-source-link" id="aside-primary-source" href="#" target="_blank" rel="noopener noreferrer">Avaa alkuperäinen juttu <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="article-bottom-nav">
+          <a class="back-link" href="/">← Takaisin kaikkiin juttuihin</a>
+          <button class="btn btn--quiet" type="button" data-copy-link>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 14.5 14.5 9.5M8.2 16.7l-1.5 1.5a3.1 3.1 0 0 1-4.4-4.4l2.8-2.8a3.1 3.1 0 0 1 4.4 0M15.8 7.3l1.5-1.5a3.1 3.1 0 0 1 4.4 4.4l-2.8 2.8a3.1 3.1 0 0 1-4.4 0"></path></svg>
+            <span>Kopioi linkki</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- BLOGI -->
+    <section class="view" id="view-blog" data-view="blog" hidden>
+      <div class="page-width inner-page blog-page">
+        <header class="blog-header">
+          <p class="overline">Nahkanews</p>
+          <h1 id="blog-title" tabindex="-1">Blogi</h1>
+          <p class="page-lead">Pidempiä ajatuksia uutisista, mediasta ja kaikesta siltä väliltä.</p>
+        </header>
+
+        <div class="blog-loading" id="blog-loading">
+          <p>Ladataan kirjoituksia…</p>
+        </div>
+
+        <div class="state-box state-box--error" id="blog-error" hidden>
+          <p class="overline">Yhteysvirhe</p>
+          <h2>Blogia ei saatu ladattua.</h2>
+          <p>Tarkista verkkoyhteys ja yritä uudelleen.</p>
+          <button class="btn btn--solid" type="button" data-blog-retry>Yritä uudelleen</button>
+        </div>
+
+        <div class="state-box blog-empty" id="blog-empty" hidden>
+          <p class="overline">Blogin ensimmäinen kirjoitus</p>
+          <h2>Ensimmäinen kirjoitus on vielä työn alla.</h2>
+          <p>Tänne ilmestyy pidempiä ajatuksia, kun niiden aika on.</p>
+        </div>
+
+        <div class="blog-list" id="blog-list" hidden></div>
+      </div>
+    </section>
+
+    <!-- BLOGIKIRJOITUS -->
+    <section class="view" id="view-blog-post" data-view="blogPost" hidden>
+      <div class="page-width article-loading" id="blog-post-loading">
+        <p class="overline">Blogi</p>
+        <p>Ladataan kirjoitusta…</p>
+      </div>
+
+      <div class="page-width" id="blog-post-error" hidden>
+        <div class="state-box state-box--error">
+          <p class="overline">Yhteysvirhe</p>
+          <h1>Kirjoitusta ei saatu ladattua.</h1>
+          <p>Tarkista verkkoyhteys ja yritä uudelleen.</p>
+          <div class="button-row">
+            <button class="btn btn--solid" type="button" data-blog-retry>Yritä uudelleen</button>
+            <a class="btn btn--outline" href="/blogi">Takaisin blogiin</a>
+          </div>
+        </div>
+      </div>
+
+      <article class="page-width blog-post-shell" id="blog-post-shell" hidden>
+        <nav class="breadcrumbs" aria-label="Murupolku">
+          <a href="/">Etusivu</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blogi">Blogi</a>
+          <span aria-hidden="true">/</span>
+          <span id="blog-post-crumb">Kirjoitus</span>
+        </nav>
+
+        <header class="blog-post-header">
+          <p class="overline">Blogi</p>
+          <h1 id="blog-post-title" tabindex="-1"></h1>
+          <div class="blog-post-meta">
+            <time id="blog-post-date"></time>
+            <span class="meta-dot" aria-hidden="true">•</span>
+            <span id="blog-post-reading"></span>
+          </div>
+        </header>
+
+        <div class="blog-post-layout">
+          <div class="blog-content" id="blog-post-body"></div>
+        </div>
+
+        <div class="article-bottom-nav">
+          <a class="back-link" href="/blogi">← Takaisin blogiin</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- TALLENNETUT -->
+    <section class="view" id="view-saved" data-view="saved" hidden>
+      <div class="page-width inner-page">
+        <p class="overline">Oma arkisto</p>
+        <h1>Tallennetut jutut</h1>
+        <p class="page-lead">Jutut, jotka päätit lukea myöhemmin tai palata niihin myöhemmin. Tallennukset säilyvät vain tässä selaimessa.</p>
+        <div class="story-grid story-grid--saved" id="saved-grid"></div>
+        <div class="state-box" id="saved-empty" hidden>
+          <p class="overline">Vielä tyhjää</p>
+          <h2>Ei tallennettuja juttuja.</h2>
+          <p>Painamalla jutun kirjanmerkkiä se ilmestyy tänne. Tallennukset eivät lähde laitteeltasi.</p>
+          <a class="btn btn--solid" href="/">Selaa uutisia</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIETOA -->
+    <section class="view" id="view-about" data-view="about" hidden>
+      <div class="page-width inner-page about-page">
+        <header class="about-header">
+          <p class="overline">Miten tämä syntyy</p>
+          <h1>Vähemmän kohinaa.<br><em>Enemmän kontekstia.</em></h1>
+          <p class="page-lead page-lead--wide">Nahkanews on kevyt uutiskooste, joka kokoaa samasta aiheesta kertovat jutut yhteen ja tekee niistä yhden selkeän tiivistelmän. Tarkoitus on auttaa hahmottamaan päivän puheenaiheet ilman klikkiotsikoita – ja jättää lukijalle tilaa ajatella itse.</p>
+        </header>
+
+        <ol class="how-grid" aria-label="Nahkanewsin vaiheet">
+          <li class="how-step">
+            <span class="how-number">01</span>
+            <h2>Jutut talteen</h2>
+            <p>Uudet artikkelit haetaan automaattisesti, ja niiden leipäteksti poimitaan talteen. Jokaisessa jutussa näkyvät lähde, julkaisuaika ja linkki alkuperäiseen tekstiin.</p>
+          </li>
+          <li class="how-step">
+            <span class="how-number">02</span>
+            <h2>Samat aiheet yhteen</h2>
+            <p>Käsittely vertailee otsikoita ja tekstin alkua. Samasta tapahtumasta kertovat jutut päätyvät samaan aiheryhmään.</p>
+          </li>
+          <li class="how-step">
+            <span class="how-number">03</span>
+            <h2>Tiivistelmä ja taustat</h2>
+            <p>Kielimalli kirjoittaa otsikon ja tiivistelmän. Lisäksi se arvioi sävyn, poimii väitteet, hakee tausta­tietoa ja vertaa lähteitä.</p>
+          </li>
+        </ol>
+
+        <section class="about-section" aria-labelledby="principles-heading">
+          <p class="overline">Läpinäkyvyys</p>
+          <h2 id="principles-heading">Kolme asiaa, joista emme tingi</h2>
+          <div class="principles-grid">
+            <article class="principle-card">
+              <span class="principle-mark" aria-hidden="true">A</span>
+              <h3>Lähde näkyviin</h3>
+              <p>Jokaisen tiivistelmän lopusta löydät alkuperäiset jutut ja niiden linkit. Voit aina palata sanatarkkaan tekstiin.</p>
+            </article>
+            <article class="principle-card">
+              <span class="principle-mark" aria-hidden="true">B</span>
+              <h3>AI merkitään aina</h3>
+              <p>Tiivistelmä, sävyarvio ja faktatarkistus ovat koneen tekemiä. Ne auttavat hahmottamaan kokonaisuutta, eivät korvaa journalistista arviota.</p>
+            </article>
+            <article class="principle-card">
+              <span class="principle-mark" aria-hidden="true">C</span>
+              <h3>Kevyt ja rauhallinen</h3>
+              <p>Ei mainoksia, ei seurantaa, ei raskaita kirjastoja. Ei myöskään loputtonta uutisvirtaa, joka vaatii huomiotasi.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="about-section" aria-labelledby="format-heading">
+          <p class="overline">Lukemisen puolesta</p>
+          <h2 id="format-heading">Uutisia, ei uutisvirtaa.</h2>
+          <div class="about-manifesto">
+            <p>Nahkanews ei yritä kertoa kaikkea heti. Se poimii päivän aiheet, kokoaa niistä olennaisen ja jättää sinulle tilaa ajatella.</p>
+            <p>Jokainen tiivistelmä perustuu alkuperäisiin juttuihin. Voit aina palata lähteisiin ja lukea ne itse.</p>
+          </div>
+        </section>
+
+        <section class="about-section" aria-labelledby="faq-heading">
+          <p class="overline">Hyvä tietää</p>
+          <h2 id="faq-heading">Usein kysytyt kysymykset</h2>
+          <div class="faq-list">
+            <details>
+              <summary>Mistä jutut tulevat?</summary>
+              <p>Nahkanews seuraa suomalaisia uutislähteitä ja kokoaa niiden uudet artikkelit. Jokaisesta jutusta poimitaan leipäteksti talteen, minkä jälkeen samasta aiheesta kertovat artikkelit ryhmitellään ja tiivistetään yhdeksi kokonaisuudeksi.</p>
+            </details>
+            <details>
+              <summary>Onko tiivistelmä luotettava?</summary>
+              <p>Tiivistelmä on parhaimmillaan nopea tapa hahmottaa aihe, mutta kielimalli voi tehdä virheitä. Siksi jokaisen jutun yhteydessä näytetään alkuperäiset lähteet ja faktatarkistuksen keskustelunavaus. Tarkista tärkeät tiedot aina alkuperäisestä jutusta.</p>
+            </details>
+            <details>
+              <summary>Mitä faktatarkistus oikeasti tekee?</summary>
+              <p>Kielimalli poimii jutusta enintään viisi väitettä, muodostaa niistä hakulauseita ja tekee verkkohaun. Se vertaa löydettyjä katkelmia alkuperäiseen tekstiin. Haku voi epäonnistua tai osua huonosti aiheeseen – siksi tulokset näytetään lähteineen, eikä niitä pidä lukea lopullisena totuutena.</p>
+            </details>
+            <details>
+              <summary>Kerätäänkö minusta tietoja?</summary>
+              <p>Ei. Sivustolla ei ole käyttäjätilejä, mainoksia, analytiikkaa eikä evästeitä. Tallennetut jutut ja teemavalinta säilyvät ainoastaan oman selaimesi muistissa.</p>
+            </details>
+            <details>
+              <summary>Miksi samasta aiheesta kertovat jutut ovat yhdessä?</summary>
+              <p>Kun useampi lähde kertoo samasta tapahtumasta, niiden keskeiset tiedot kootaan yhdeksi kokonaisuudeksi. Näin voit lukea aiheen yhdellä kertaa ja vertailla alkuperäisiä lähteitä keskenään.</p>
+            </details>
+          </div>
+        </section>
+
+        <div class="about-cta">
+          <div>
+            <p class="overline">Lue rauhassa</p>
+            <h2>Seuraava hyvä uutinen odottaa.</h2>
+          </div>
+          <a class="btn btn--light" href="/">Palaa etusivulle <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUNTEMATON REITTI -->
+    <section class="view" id="view-notfound" data-view="notfound" hidden>
+      <div class="page-width inner-page">
+        <div class="state-box state-box--notfound">
+          <p class="overline">404</p>
+          <h1>Tätä sivua ei löytynyt.</h1>
+          <p>Osoite voi olla vanhentunut tai juttu on poistunut arkistosta.</p>
+          <a class="btn btn--solid" href="/">Palaa etusivulle</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <script>
-    (function () {
-      try {
-        var base = location.pathname.replace(/[^/]*$/, "");
-        document.getElementById("home-link").href = base + "#/";
-      } catch (error) {}
-    })();
-  </script>
+
+  <footer class="site-footer">
+    <div class="page-width footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="/" aria-label="Nahkanews – etusivulle">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span class="brand-name">Nahkanews<span class="brand-stop">.</span></span>
+        </a>
+        <p>Uutiset ilman klikkiotsikoita. Kevyt, avoin ja lähdelähtöinen uutiskooste.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Sivusto</p>
+        <a href="/">Kaikki jutut</a>
+        <a href="/blogi">Blogi</a>
+        <a href="/tallennetut">Tallennetut</a>
+        <a href="/tietoa">Miten tämä syntyy</a>
+      </div>
+      <div class="footer-col footer-col--note">
+        <p class="footer-label">Muista tämä</p>
+        <p>Tiivistelmät ja analyysit ovat tekoälyn tuottamia. Alkuperäiset lähteet löydät jokaisesta jutusta.</p>
+      </div>
+    </div>
+    <div class="page-width footer-bottom">
+      <span>© <span id="year">2026</span> Nahkanews</span>
+      <span>Staattinen sivusto · Ei seurantaa · Ei evästeitä</span>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Päävalikko mobiilissa">
+    <a href="/" data-nav="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h11.5v14H5zM8.5 9.5h4.5M8.5 13h4.5M16.5 9.5h2.5v10H8.5"></path></svg>
+      <span>Uutiset</span>
+    </a>
+    <a href="/blogi" data-nav="blog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5h13v13h-13zM8.5 9h7M8.5 12.3h7M8.5 15.6h4.5"></path></svg>
+      <span>Blogi</span>
+    </a>
+    <a href="/tallennetut" data-nav="saved">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.8-5.5 3.8z"></path></svg>
+      <span>Tallennetut</span>
+    </a>
+    <a href="/tietoa" data-nav="about">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 10.8v5.7M12 7.5h.01"></path></svg>
+      <span>Miten syntyy</span>
+    </a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript>
+    <div class="noscript">Nahkanews tarvitsee JavaScriptin, jotta jutut voidaan hakea ja näyttää. Voit lukea dataa suoraan <a href="/data/index.json">index.json-tiedostosta</a>.</div>
+  </noscript>
+  <script type="module" src="/assets/app.js"></script>
 </body>
 </html>
