@@ -130,6 +130,7 @@ class NvidiaNIM:
                 ],
                 "temperature": 0.3,
                 "max_tokens": max_tokens,
+                "stream": False,
             }
             request = Request(
                 f"{self.settings.base_url.rstrip('/')}/chat/completions",
@@ -165,7 +166,13 @@ class NvidiaNIM:
                     LOG.warning("NIM-kiintiö täynnä, odotetaan %s s.", wait)
                     self.sleep(wait)
                     continue
-                LOG.error("NIM API -virhe (HTTP %s): %s", exc.code, exc.reason)
+                detail = _http_error_detail(exc)
+                LOG.error(
+                    "NIM API -virhe (HTTP %s): %s%s",
+                    exc.code,
+                    exc.reason,
+                    f" – {detail}" if detail else "",
+                )
                 return None
             except (URLError, TimeoutError, OSError) as exc:
                 if attempt < self.settings.max_retries:
@@ -189,3 +196,30 @@ def _retry_after_seconds(exc: HTTPError) -> float | None:
         return max(0.0, min(float(value), 120.0))
     except (TypeError, ValueError):
         return None
+
+
+def _http_error_detail(exc: HTTPError) -> str:
+    """Extract a short, non-secret error message from an NIM error response."""
+    try:
+        raw = exc.read(2048)
+    except Exception:
+        return ""
+    if not raw:
+        return ""
+    text = raw.decode("utf-8", "replace")
+    try:
+        payload = json.loads(text)
+    except ValueError:
+        payload = None
+    if isinstance(payload, dict):
+        value = (
+            payload.get("detail")
+            or payload.get("message")
+            or payload.get("title")
+            or payload.get("error")
+            or text
+        )
+        if isinstance(value, (dict, list)):
+            value = json.dumps(value, ensure_ascii=False)
+        text = str(value)
+    return " ".join(text.split())[:300]

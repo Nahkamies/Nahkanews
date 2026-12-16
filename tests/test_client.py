@@ -158,6 +158,7 @@ class NvidiaClientTests(unittest.TestCase):
         self.assertEqual(request["payload"]["model"], self.settings().model)
         self.assertEqual(request["payload"]["max_tokens"], 123)
         self.assertEqual(request["payload"]["temperature"], 0.3)
+        self.assertIs(request["payload"]["stream"], False)
         self.assertEqual(
             request["payload"]["messages"],
             [

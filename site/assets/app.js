@@ -7,6 +7,7 @@ const SCROLL_FEED_KEY = "nahkanews:scroll-feed";
 const DEFAULT_TITLE = "Nahkanews – uutiset ilman klikkiotsikoita";
 const DEFAULT_DESCRIPTION = "Nahkanews tiivistää päivän uutiset selkeiksi jutuiksi ja näyttää, lähteisiin ja taustoihin. Kevyt, staattinen uutiskooste.";
 const ARTICLE_ID_PATTERN = /^[a-z0-9][a-z0-9-]{0,120}$/;
+const BLOG_SLUG_PATTERN = /^[a-z0-9][a-z0-9-]{0,100}$/;
 const SVG_NS = "http://www.w3.org/2000/svg";
 
 const ICON_PATHS = {
@@ -53,6 +54,9 @@ const state = {
   indexError: null,
   saved: new Set(),
   detailCache: new Map(),
+  blog: null,
+  blogError: null,
+  blogPromise: null,
   filters: { query: "", category: "all", sort: "newest", limit: PAGE_SIZE },
   route: null,
   routeVersion: 0,
@@ -1269,6 +1273,204 @@ async function loadArticle(id, version) {
 }
 
 /* --------------------------------------------------------------------------
+   Blog
+   -------------------------------------------------------------------------- */
+
+const BLOG_DESCRIPTION =
+  "Nahkanewsin blogi: pidempiä ajatuksia uutisista, mediasta ja kaikesta siltä väliltä.";
+
+function normalizedBlogPosts(payload) {
+  if (!payload || !Array.isArray(payload.posts)) return [];
+  const posts = [];
+  for (const raw of payload.posts) {
+    if (!raw || typeof raw !== "object") continue;
+    const slug = asText(raw.slug);
+    const title = asText(raw.title);
+    const html = asText(raw.html);
+    const date = asText(raw.date);
+    if (!BLOG_SLUG_PATTERN.test(slug) || !title || !html || !date) continue;
+    posts.push({
+      slug,
+      title,
+      date,
+      excerpt: asText(raw.excerpt),
+      html,
+      reading_time_minutes: Math.max(
+        1,
+        Math.round(Number(raw.reading_time_minutes) || 1)
+      ),
+    });
+  }
+  posts.sort(
+    (a, b) => b.date.localeCompare(a.date) || b.slug.localeCompare(a.slug)
+  );
+  return posts;
+}
+
+async function fetchBlog() {
+  if (state.blog) return state.blog;
+  if (!state.blogPromise) {
+    state.blogPromise = (async () => {
+      const response = await fetch(new URL("data/blog.json", document.baseURI), {
+        cache: "no-cache",
+      });
+      if (!response.ok) {
+        throw new Error(`Blogin lataus epäonnistui (HTTP ${response.status}).`);
+      }
+      const payload = await response.json();
+      if (!payload || !Array.isArray(payload.posts)) {
+        throw new Error("Blogin muoto oli odottamaton.");
+      }
+      return payload;
+    })();
+  }
+  try {
+    const payload = await state.blogPromise;
+    state.blog = payload;
+    state.blogError = null;
+    return payload;
+  } catch (error) {
+    state.blogError = error;
+    return null;
+  } finally {
+    state.blogPromise = null;
+  }
+}
+
+function makeBlogEntry(post) {
+  const href = `#/blogi/${encodeURIComponent(post.slug)}`;
+  return el(
+    "article",
+    { class: "blog-entry" },
+    el("time", {
+      class: "blog-entry-date",
+      datetime: post.date,
+      text: formatDate(post.date) || post.date,
+    }),
+    el(
+      "div",
+      { class: "blog-entry-main" },
+      el("span", { class: "blog-entry-kicker", text: "Blogi" }),
+      el(
+        "h2",
+        { class: "blog-entry-title" },
+        el("a", { class: "blog-entry-link", href, text: post.title })
+      ),
+      post.excerpt
+        ? el("p", { class: "blog-entry-excerpt", text: post.excerpt })
+        : null,
+      el(
+        "div",
+        { class: "blog-entry-footer" },
+        el("span", {
+          text: `${post.reading_time_minutes} min luku`,
+        }),
+        el("span", {
+          class: "blog-entry-arrow",
+          "aria-hidden": "true",
+          text: "→",
+        })
+      )
+    )
+  );
+}
+
+function renderBlogIndex(payload) {
+  const loading = $("#blog-loading");
+  const error = $("#blog-error");
+  const empty = $("#blog-empty");
+  const list = $("#blog-list");
+  const posts = normalizedBlogPosts(payload);
+  loading.hidden = true;
+  error.hidden = true;
+  if (posts.length === 0) {
+    empty.hidden = false;
+    list.hidden = true;
+    list.replaceChildren();
+  } else {
+    empty.hidden = true;
+    list.hidden = false;
+    list.replaceChildren(...posts.map(makeBlogEntry));
+  }
+  setMeta("Blogi – Nahkanews", BLOG_DESCRIPTION);
+  focusRouteTarget("#blog-title");
+}
+
+async function loadBlogIndex(version) {
+  const loading = $("#blog-loading");
+  const error = $("#blog-error");
+  const empty = $("#blog-empty");
+  const list = $("#blog-list");
+  loading.hidden = false;
+  error.hidden = true;
+  empty.hidden = true;
+  list.hidden = true;
+  setMeta("Blogi – Nahkanews", BLOG_DESCRIPTION);
+
+  const payload = state.blog || (await fetchBlog());
+  if (version !== state.routeVersion) return;
+  if (!payload) {
+    loading.hidden = true;
+    error.hidden = false;
+    setMeta("Blogia ei saatu ladattua – Nahkanews", BLOG_DESCRIPTION);
+    focusRouteTarget();
+    return;
+  }
+  renderBlogIndex(payload);
+}
+
+function showBlogPostNotFound(version) {
+  if (version !== state.routeVersion) return;
+  showView("notfound");
+  setActiveNav("notfound");
+  setMeta("Sivua ei löytynyt – Nahkanews", "Haettua blogikirjoitusta ei löytynyt.");
+  scrollInstantly(0);
+  focusRouteTarget();
+}
+
+function fillBlogPost(post) {
+  $("#blog-post-crumb").textContent = post.title;
+  $("#blog-post-title").textContent = post.title;
+  const dateNode = $("#blog-post-date");
+  dateNode.textContent = formatDate(post.date) || post.date;
+  dateNode.setAttribute("datetime", post.date);
+  $("#blog-post-reading").textContent = `${post.reading_time_minutes} min luku`;
+  // Generated by pipeline/blog.py, which escapes text and only emits safe links.
+  $("#blog-post-body").innerHTML = post.html;
+}
+
+async function loadBlogPost(slug, version) {
+  const loading = $("#blog-post-loading");
+  const error = $("#blog-post-error");
+  const shell = $("#blog-post-shell");
+  loading.hidden = false;
+  error.hidden = true;
+  shell.hidden = true;
+  setMeta("Ladataan kirjoitusta – Nahkanews", BLOG_DESCRIPTION);
+
+  const payload = state.blog || (await fetchBlog());
+  if (version !== state.routeVersion) return;
+  if (!payload) {
+    loading.hidden = true;
+    error.hidden = false;
+    setMeta("Blogia ei saatu ladattua – Nahkanews", BLOG_DESCRIPTION);
+    focusRouteTarget();
+    return;
+  }
+  const post = normalizedBlogPosts(payload).find((item) => item.slug === slug);
+  if (!post) {
+    showBlogPostNotFound(version);
+    return;
+  }
+  fillBlogPost(post);
+  loading.hidden = true;
+  error.hidden = true;
+  shell.hidden = false;
+  setMeta(`${post.title} – Blogi – Nahkanews`, post.excerpt || BLOG_DESCRIPTION);
+  focusRouteTarget("#blog-post-title");
+}
+
+/* --------------------------------------------------------------------------
    Routing
    -------------------------------------------------------------------------- */
 
@@ -1288,6 +1490,14 @@ function parseRoute() {
   if (parts[0] === "juttu" && parts.length === 2 && ARTICLE_ID_PATTERN.test(parts[1])) {
     return { name: "article", id: parts[1] };
   }
+  if (parts[0] === "blogi" && parts.length === 1) return { name: "blog" };
+  if (
+    parts[0] === "blogi" &&
+    parts.length === 2 &&
+    BLOG_SLUG_PATTERN.test(parts[1])
+  ) {
+    return { name: "blogPost", slug: parts[1] };
+  }
   if (parts[0] === "tallennetut" && parts.length === 1) return { name: "saved" };
   if (parts[0] === "tietoa" && parts.length === 1) return { name: "about" };
   return { name: "notfound" };
@@ -1300,7 +1510,9 @@ function showView(name) {
 }
 
 function setActiveNav(name) {
-  const active = name === "article" ? "home" : name;
+  let active = name;
+  if (name === "article") active = "home";
+  if (name === "blogPost") active = "blog";
   for (const link of $$("[data-nav]")) {
     if (link.dataset.nav === active) {
       link.setAttribute("aria-current", "page");
@@ -1347,7 +1559,8 @@ async function route() {
         $("#feed")?.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
       });
     } else if (
-      previous?.name === "article" &&
+      previous &&
+      ["article", "blog", "blogPost"].includes(previous.name) &&
       typeof state.homeScrollY === "number" &&
       state.homeScrollY >= 0
     ) {
@@ -1363,6 +1576,18 @@ async function route() {
   if (next.name === "article") {
     scrollInstantly(0);
     await loadArticle(next.id, version);
+    return;
+  }
+
+  if (next.name === "blog") {
+    scrollInstantly(0);
+    await loadBlogIndex(version);
+    return;
+  }
+
+  if (next.name === "blogPost") {
+    scrollInstantly(0);
+    await loadBlogPost(next.slug, version);
     return;
   }
 
@@ -1472,6 +1697,14 @@ function bindStaticEvents() {
   });
 
   document.addEventListener("click", (event) => {
+    const blogRetry = event.target.closest("[data-blog-retry]");
+    if (blogRetry) {
+      event.preventDefault();
+      state.blog = null;
+      state.blogError = null;
+      route().catch(handleFatal);
+      return;
+    }
     const copyButton = event.target.closest("[data-copy-link]");
     if (copyButton) {
       event.preventDefault();

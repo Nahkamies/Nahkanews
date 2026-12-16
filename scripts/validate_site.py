@@ -65,6 +65,7 @@ def validate() -> Problems:
         SITE / "404.html",
         SITE / ".nojekyll",
         DATA / "index.json",
+        DATA / "blog.json",
     ]
     for path in required:
         problems.check(path.is_file(), f"Puuttuva tiedosto: {path.relative_to(ROOT)}")
@@ -168,6 +169,72 @@ def validate() -> Problems:
                 path.stem in seen_ids,
                 f"Indeksistä puuttuva artikkelitiedosto: {path.name}",
             )
+
+    # Blog JSON is generated from blogi/*.md by pipeline.blog.
+    try:
+        blog = json.loads((DATA / "blog.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        problems.add(f"data/blog.json ei ole kelvollista JSONia: {exc}")
+        blog = None
+    if isinstance(blog, dict):
+        posts = blog.get("posts")
+        problems.check(isinstance(posts, list), "Blogista puuttuu posts-lista.")
+        if isinstance(posts, list):
+            problems.check(blog.get("count") == len(posts), "Blogin count ei täsmää.")
+            problems.check(
+                is_iso_timestamp(blog.get("generated_at")),
+                "Blogin generated_at puuttuu tai on virheellinen.",
+            )
+            blog_slugs: set[str] = set()
+            for number, post in enumerate(posts):
+                prefix = f"Blogi[{number}]"
+                if not isinstance(post, dict):
+                    problems.add(f"{prefix}: kirjoituksen pitää olla objekti.")
+                    continue
+                slug = post.get("slug")
+                problems.check(
+                    isinstance(slug, str) and bool(ID_PATTERN.fullmatch(slug)),
+                    f"{prefix}: virheellinen slug {slug!r}.",
+                )
+                problems.check(
+                    isinstance(slug, str) and slug not in blog_slugs,
+                    f"{prefix}: slug {slug!r} esiintyy kahdesti.",
+                )
+                blog_slugs.add(str(slug))
+                for field in ("title", "date", "excerpt", "html"):
+                    problems.check(
+                        isinstance(post.get(field), str) and bool(post.get(field, "").strip()),
+                        f"{prefix}: {field} puuttuu tai on tyhjä.",
+                    )
+                problems.check(
+                    isinstance(post.get("reading_time_minutes"), int)
+                    and post.get("reading_time_minutes", 0) >= 1,
+                    f"{prefix}: reading_time_minutes on virheellinen.",
+                )
+                html = str(post.get("html", ""))
+                problems.check(
+                    not re.search(
+                        r"<\s*/?\s*(?:script|iframe|object|embed|style)\b",
+                        html,
+                        flags=re.IGNORECASE,
+                    ),
+                    f"{prefix}: blogin HTML sisältää kielletyn tagin.",
+                )
+                problems.check(
+                    not re.search(r"\son[a-z]+\s*=", html, flags=re.IGNORECASE),
+                    f"{prefix}: blogin HTML sisältää tapahtumakäsittelijän.",
+                )
+                for href in re.findall(r'href="([^"]+)"', html, flags=re.IGNORECASE):
+                    problems.check(
+                        is_http_url(href),
+                        f"{prefix}: blogilinkki ei ole http(s)-osoite: {href[:80]}",
+                    )
+                problems.check(
+                    "<a " not in html or "rel=\"noopener noreferrer\"" in html,
+                    f"{prefix}: blogilinkistä puuttuu noopener-suoja.",
+                )
+    elif blog is not None:
+        problems.add("Blogin juuren pitää olla objekti.")
 
     # The static page must stay dependency-free: no remote CSS, fonts or JS.
     html = (SITE / "index.html").read_text(encoding="utf-8")

@@ -13,13 +13,15 @@ The project is a web version of `koostajatiivistagoogleduck7.py`, rebuilt as a s
 | Fetches `high.fi` RSS feeds and article pages with `feedparser`, `requests` and `trafilatura` | Built-in `pipeline/fetcher.py`, configured by `uutiset/lahteet.json`; runs automatically before summarisation |
 | Reads `uutiset/*.txt` | Reads `uutiset/*.txt` in the repository |
 | Groups similar articles with RapidFuzz `token_sort_ratio` | Same algorithm and greedy grouping, with a configurable threshold (default `0.50`) |
-| Asks an LLM for a headline and summary | Same Finnish prompts, NVIDIA NIM `meta/llama-4-maverick-17b-128e-instruct` by default |
+| Asks an LLM for a headline and summary | Same Finnish prompts, NVIDIA NIM `z-ai/glm-5.3-flash` by default |
 | Classifies tone, extracts claims, searches DuckDuckGo and compares sources | Stored as structured analysis and shown as expandable sections on every story |
 | Looks up English Wikipedia keywords | Done through the public MediaWiki API, without a browser package |
 | Respects request/token windows | Same sliding-window rate limits, implemented without extra libraries |
 | Writes `.txt` summaries and HTML pages | Writes small JSON files; GitHub Pages serves the static site |
 
 The browser adds search, topic filters, sorting, pagination ("Näytä lisää"), reading view with source texts, local bookmarks, light/dark themes and a mobile layout. There are no cookies, analytics, accounts or external fonts. Article fetching and AI processing happen only in GitHub Actions, never in the visitor's browser.
+
+There is also a **blog** at `#/blogi`. Posts are ordinary Markdown files in [`blogi/`](blogi/); the workflow compiles them into the site's JSON, so publishing a post requires no server or third-party service. See [Writing blog posts](#writing-blog-posts).
 
 ## How it fits together
 
@@ -72,7 +74,7 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NIM_MODEL` | `meta/llama-4-maverick-17b-128e-instruct` | Alternative NVIDIA NIM model ID |
+| `NIM_MODEL` | `z-ai/glm-5.3-flash` | Alternative NVIDIA NIM model ID |
 | `NIM_BASE_URL` | `https://integrate.api.nvidia.com/v1` | OpenAI-compatible API base URL |
 | `NAHKANEWS_FETCH` | `1` | Set to `0` to disable automatic RSS fetching entirely |
 | `NAHKANEWS_FETCH_MAX_NEW` | `30` | Pending-summary budget: new articles are fetched only while fewer than this many `.txt` files await summarisation. Keep it at or below `NAHKANEWS_MAX_ARTICLES`. |
@@ -148,13 +150,14 @@ kappaleita ja rivinvaihtoja.
 2. Pending articles — fetched or manually added — are grouped with the same greedy headline-plus-first-200-characters comparison as the original script.
 3. For each group, the model writes an `OTSIKKO:` / `TIIVISTELMÄ:` pair. Then it classifies tone (`UUTINEN`, `ANALYYSI` or `MIELIPIDE`), suggests Wikipedia keywords, extracts up to five claims, turns them into search queries, looks them up on DuckDuckGo and writes a short source comparison.
 4. A new JSON story is added, `site/data/index.json` is rebuilt, and the source filenames are marked in `state/processed.json`.
-5. The workflow validates the site, commits fetched articles and generated data to the same branch, then uploads `site/` to GitHub Pages.
+5. `python -m pipeline.blog` compiles Markdown blog posts into `site/data/blog.json`.
+6. The workflow validates the site, commits fetched articles and generated data to the same branch, then uploads `site/` to GitHub Pages.
 
 If the summary call fails for a group, that group is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
 
 The workflow (fetch + summarise + deploy) starts on:
 
-- a push to `main` touching `uutiset/`, the pipeline, tests, the validator, workflow file or front-end source;
+- a push to `main` touching `uutiset/`, `blogi/`, the pipeline, tests, the validator, workflow file or front-end source;
 - a daily schedule at `05:17 UTC`;
 - a manual **Run workflow**.
 
@@ -169,6 +172,64 @@ The scheduled fetch is daily by default. For more frequent updates, change the `
 - To delete a published story: delete its JSON file from `site/data/articles/` and rebuild the index by running the workflow (or `python -m pipeline --rebuild-index` locally). You can also remove its raw `.txt` file from `uutiset/`. Its source filename stays in the processed state unless you remove it, and its source URL stays in `state/processed_urls.txt` unless you remove that too.
 - Fetched articles use the same reprocessing steps. To fetch one again, see [Changing the feeds](#changing-the-feeds).
 - Do not hand-edit files under `site/data/` unless you also intend to maintain them; the next run can overwrite the index and generated story files.
+
+## Writing blog posts
+
+The blog lives at `#/blogi` and starts with an empty state. To publish a post, add a Markdown file to [`blogi/`](blogi/) and commit it to `main`. The workflow rebuilds `site/data/blog.json` and deploys the site automatically. The file [`blogi/_pohja.md`](blogi/_pohja.md) is a copyable template; files whose names start with `_` or `.` are never published.
+
+Use a lowercase filename with a date prefix, for example `2026-12-18-ensimmainen-kirjoitus.md`. The date is read from the filename unless the front matter has a `date:` line. The title and body are required:
+
+```markdown
+---
+title: Ensimmäinen kirjoitus
+excerpt: Lyhyt kuvaus, joka näkyy blogin etusivulla.
+---
+
+Tämä on ensimmäinen kappale.
+
+## Aloitus
+
+Voit käyttää **lihavointia**, *kursiivia*, `koodia` ja [linkkejä](https://example.fi).
+
+- Ensimmäinen kohta
+- Toinen kohta
+
+> Lainaus erottuu leipätekstistä.
+```
+
+Front matter fields:
+
+- `title` — required; shown as the post title.
+- `date: YYYY-MM-DD` — optional when the filename starts with the date.
+- `excerpt` — optional; a short summary for the blog list. If omitted, one is derived from the first text.
+- `draft: true` — optional; hides the post while you are still writing it.
+- Posts dated in the future stay hidden until that date (Europe/Helsinki) and appear on the first workflow run of the day.
+
+Supported Markdown: headings with `#`/`##`/`###` (rendered as page subheadings), paragraphs and line breaks, **bold**, *italic*, inline code, fenced code blocks, ordered/unordered lists, blockquotes, horizontal rules and `http(s)` links. Raw HTML is escaped, so scripts or embedded HTML are not passed through. Images are not part of the renderer; link to an external image/page instead.
+
+The slug is the filename without `.md`. It may contain only lowercase letters `a–z`, digits and hyphens. Malformed posts stop the workflow with a clear error in the **Rakenna blogi** step. Edit a file and push again to update a published post.
+
+The compiled format is:
+
+```json
+{
+  "version": 1,
+  "generated_at": "2026-12-18T08:00:00Z",
+  "count": 1,
+  "posts": [
+    {
+      "slug": "2026-12-18-ensimmainen-kirjoitus",
+      "title": "Ensimmäinen kirjoitus",
+      "date": "2026-12-18",
+      "excerpt": "Lyhyt kuvaus, joka näkyy blogin etusivulla.",
+      "reading_time_minutes": 1,
+      "html": "<p>Tämä on ensimmäinen kappale.</p>"
+    }
+  ]
+}
+```
+
+The blog page fetches `data/blog.json` only when a visitor opens `#/blogi` or a post, so the news front page stays light.
 
 ## Demo content
 
@@ -230,6 +291,7 @@ Useful commands:
 | `python -m pipeline` | Process all pending articles, or explain that there are none |
 | `python -m pipeline --date 2026-07-22` | Limit to one date |
 | `python -m pipeline --rebuild-index` | Rebuild `data/index.json` from article JSON files, without LLM calls |
+| `python -m pipeline.blog` | Rebuild `site/data/blog.json` from `blogi/*.md` |
 | `python scripts/validate_site.py` | Check JSON contract, local assets and accidental key leaks |
 | `node tools/browser_smoke.mjs` | Optional headless-Chrome smoke test (start the local server first); writes screenshots and a report to `shots/` |
 
@@ -238,6 +300,7 @@ Useful commands:
 - `tests/test_processor.py` covers input parsing, LLM-response parsing, grouping, deduplication, date filtering, idempotence, failure handling and disabled search.
 - `tests/test_client.py` covers the sliding-window rate limiter, the NVIDIA client against a local mock HTTP server, and Wikipedia filtering without external network access.
 - `tests/test_fetcher.py` covers feed-list validation, round-robin fetching, text-file format, URL memory, duplicate handling, rejection filters, retry behaviour and feed failures using fake HTTP sessions and RSS feeds — no external network.
+- `tests/test_blog.py` covers front-matter parsing, the safe Markdown renderer, draft/future handling, sorting, empty blog data and stable rebuilds.
 - `tools/browser_smoke.mjs` drives headless Chrome over the DevTools protocol. It checks the home feed, search, category filter, sort, load-more, theme persistence, article view, source accordions, fact-check details, local bookmarks, link copying, info/404 routes, mobile layout at 360–390 px, intermediate widths and horizontal overflow. Screenshots are written to the ignored `shots/` folder. Set `CHROME_PATH` if Chrome is not at its default location and `SITE_URL` if the server is not on `http://127.0.0.1:8765/`.
 
 ## Project layout
@@ -247,12 +310,15 @@ Useful commands:
 pipeline/
   __main__.py                 python -m pipeline
   fetcher.py                  RSS fetch, trafilatura extraction, URL memory
+  blog.py                     Markdown -> safe HTML -> site/data/blog.json
   client.py                   NVIDIA NIM client + sliding-window limiter
   processor.py                parsing, grouping, analysis, JSON persistence
   prompts.py                  Finnish/English prompts from the original script
   research.py                 DuckDuckGo wrapper + MediaWiki API lookup
   settings.py                 environment configuration, defaults and limits
 tests/                        unittest suites; no network
+blogi/_pohja.md               copyable blog-post template (underscore = ignored)
+blogi/                        published blog posts as YYYY-MM-DD-topic.md
 tools/
   seed_demo.py                recreate the 12 demo stories
   browser_smoke.mjs           optional local browser test
@@ -266,6 +332,7 @@ site/                         the complete static website (deployed as-is)
   404.html
   assets/                     styles.css, app.js, favicon.svg (no frameworks)
   data/index.json             lightweight feed index
+  data/blog.json              compiled blog list and post HTML
   data/articles/<id>.json     full story, sources and analysis
 docs/preview-desktop.png      README preview image (desktop)
 docs/preview-mobile.png       README preview image (mobile)
@@ -300,6 +367,7 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 - The workflow has `contents: write` so it can commit fetched articles, generated JSON and state files, plus Pages permissions. The RSS fetch step runs in its own process and does not receive `NVIDIA_API_KEY`; the secret is only exposed to the summarisation step. If `main` is protected, allow GitHub Actions to bypass the rule or adapt the workflow to open a pull request.
 - RSS feeds and fetched pages are external, untrusted content. Only `http(s)` URLs from the configured feed list are requested. Extraction filters reject common paywall/dynamic stubs, but a publisher can still return unexpected or malicious content; nothing from those pages is rendered as HTML by the site.
 - Everything in the article files is untrusted input. Prompts may be affected by prompt injection in article text, so treat generated summaries as leads, not facts. The front end inserts dynamic text with `textContent`, not HTML, and only allows `http(s)` links with `noopener noreferrer`.
+- Blog post HTML is generated at build time by the repository's own Markdown renderer. Text and raw HTML are escaped, links are limited to `http(s)`, and the validator rejects scripts, iframes, event-handler attributes and unsafe blog link URLs before deployment.
 - The fact-check section is explicitly a machine-generated comparison, not a verdict. AI can summarise incorrectly, merge claims or omit context. Read the original linked reporting before relying on or sharing a detail.
 - No visitor data is sent anywhere by the site itself. Bookmarks and theme preference stay in `localStorage`; the site has no backend, cookies or analytics.
 - DuckDuckGo can rate-limit or change its HTML without notice. If search fails, stories still publish with an explanatory fact-check note.
@@ -310,6 +378,9 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 | --- | --- |
 | Workflow fails with `Get Pages site failed` | Enable **Settings → Pages → Source: GitHub Actions**, then re-run the job |
 | `NVIDIA_API_KEY puuttuu` | Add the repository secret, or make sure there really are pending articles |
+| `NIM API -virhe (HTTP 410)` | The configured model reached end of life. Choose a current model from `https://integrate.api.nvidia.com/v1/models` and set it as the `NIM_MODEL` repository variable |
+| `NIM API -virhe (HTTP 401)` | Check that `NVIDIA_API_KEY` contains a complete, current `nvapi-…` key from build.nvidia.com without quotes or a `Bearer ` prefix. If the key is correct, check that NVIDIA has enabled **Public API Endpoints** for your NVIDIA personal organisation |
+| Blogi-step fails with a filename error | Use a lowercase slug such as `2026-12-18-aihe.md`; files starting with `_` are templates and skipped |
 | No new articles were fetched | Check the **Hae uudet artikkelit RSS-lähteistä** step log. A URL is skipped when it is in `state/processed_urls.txt`; feeds may have no new items; `NAHKANEWS_FETCH=0` disables fetching. Remove an URL from the memory file to allow a retry. |
 | Fetch fails with a feed-list error | Check that `uutiset/lahteet.json` is valid JSON with `nimi` and an `http(s)` `rss` for every source |
 | Fetched page was rejected | Pages under 250 characters, paywall/dynamic stubs, non-HTML pages and extraction failures are skipped. The URL is not remembered, so it is retried while it remains in the feed. |

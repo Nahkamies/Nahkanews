@@ -525,6 +525,67 @@ try {
     assert((await evaluate("document.querySelector('#view-notfound h1').textContent")).includes("ei löytynyt"), "404-näkymä puuttuu");
   });
 
+  await step("Blogi-sivu ja blogikirjoituksen reitti toimivat", async () => {
+    const blogResponse = await fetch(new URL("data/blog.json", BASE_URL), { cache: "no-store" });
+    assert(blogResponse.ok, `blog.json-palvelin vastasi ${blogResponse.status}`);
+    const blog = await blogResponse.json();
+    await evaluate("location.hash = '#/blogi'");
+    await waitFor("!document.querySelector('#view-blog').hidden");
+    const activeNav = await evaluate(`[...document.querySelectorAll('[data-nav][aria-current="page"]')].map((node) => node.dataset.nav)`);
+    assert(activeNav.length >= 1 && activeNav.every((name) => name === "blog"), `blogin navigaatio väärin: ${activeNav.join(',')}`);
+    if (!Array.isArray(blog.posts) || blog.posts.length === 0) {
+      await waitFor("!document.querySelector('#blog-empty').hidden && document.querySelector('#blog-loading').hidden");
+      await sleep(350);
+      const empty = await evaluate(`({
+        title: document.title,
+        heading: document.querySelector('#blog-title').textContent,
+        text: document.querySelector('#blog-empty').textContent,
+        errorHidden: document.querySelector('#blog-error').hidden,
+        overflow: document.documentElement.scrollWidth <= window.innerWidth + 1
+      })`);
+      assert(empty.heading === "Blogi", "blogin otsikko puuttuu");
+      assert(empty.title.includes("Blogi"), "blogin dokumentin otsikko puuttuu");
+      assert(empty.errorHidden && empty.text.includes("Ensimmäinen kirjoitus"), "blogin tyhjä tila puuttuu");
+      assert(empty.overflow, "blogisivulla on vaakavieritys");
+      await screenshot("blog-empty-desktop.png");
+      await evaluate("location.hash = '#/blogi/2026-12-18-ei-ole'");
+      await waitFor("!document.querySelector('#view-notfound').hidden");
+      assert((await evaluate("document.querySelector('#view-notfound h1').textContent")).includes("ei löytynyt"), "tuntematon blogikirjoitus ei näytä 404-näkymää");
+      return;
+    }
+    await waitFor(`document.querySelectorAll('#blog-list .blog-entry').length === ${blog.posts.length}`);
+    await sleep(350);
+    const entries = await evaluate(`({
+      count: document.querySelectorAll('#blog-list .blog-entry').length,
+      firstTitle: document.querySelector('#blog-list .blog-entry-title').textContent,
+      hasExcerpt: Boolean(document.querySelector('#blog-list .blog-entry-excerpt')?.textContent),
+      listVisible: !document.querySelector('#blog-list').hidden
+    })`);
+    assert(entries.count === blog.posts.length && entries.listVisible, "blogin kirjoituslista puuttuu");
+    assert(entries.firstTitle === blog.posts[0].title && entries.hasExcerpt, "blogin ensimmäinen kirjoitus tai tiivistelmä puuttuu");
+    await screenshot("blog-list-desktop.png");
+    await evaluate("document.querySelector('#blog-list .blog-entry-link').click()");
+    await waitFor("!document.querySelector('#blog-post-shell').hidden");
+    await sleep(400);
+    const post = await evaluate(`({
+      title: document.querySelector('#blog-post-title').textContent,
+      body: document.querySelector('#blog-post-body').innerHTML,
+      date: document.querySelector('#blog-post-date').textContent,
+      reading: document.querySelector('#blog-post-reading').textContent,
+      metaTitle: document.title,
+      overflow: document.documentElement.scrollWidth <= window.innerWidth + 1
+    })`);
+    assert(post.title === blog.posts[0].title, "blogikirjoituksen otsikko väärin");
+    assert(post.body.includes("<p>") && post.body === blog.posts[0].html, "blogikirjoituksen sisältö ei täsmää JSON-dataan");
+    assert(/\d{4}/.test(post.date) && post.reading.includes("min"), "blogikirjoituksen päivä tai lukuaika puuttuu");
+    assert(post.metaTitle.includes(blog.posts[0].title), "blogikirjoituksen dokumentin otsikko puuttuu");
+    assert(post.overflow, "blogikirjoituksessa on vaakavieritys");
+    await screenshot("blog-post-desktop.png");
+    await evaluate("location.hash = '#/blogi'");
+    await waitFor("!document.querySelector('#view-blog').hidden && !document.querySelector('#blog-list').hidden");
+    await waitFor("document.querySelectorAll('#blog-list .blog-entry').length > 0");
+  });
+
   await step("Mobiilinäkymä ei vuoda sivusuunnassa ja mobiilinavigaatio näkyy", async () => {
     await viewport(390, 844, "light", true);
     await navigate(BASE_URL);

@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "uutiset/**"
+      - "blogi/**"
       - "pipeline/**"
       - "scripts/validate_site.py"
       - "requirements.txt"
@@ -88,6 +89,9 @@ jobs:
             args+=(--date "$TARGET_DATE")
           fi
           python -m pipeline "${args[@]}"
+
+      - name: Rakenna blogi
+        run: python -m pipeline.blog
 
       - name: Tarkista sivuston data
         run: python scripts/validate_site.py

@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
-DEFAULT_MODEL = "meta/llama-4-maverick-17b-128e-instruct"
+DEFAULT_MODEL = "z-ai/glm-5.3-flash"
 DEFAULT_BASE_URL = "https://integrate.api.nvidia.com/v1"
 
 

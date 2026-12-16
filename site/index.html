@@ -31,6 +31,7 @@
       </a>
       <nav class="primary-nav" aria-label="Päävalikko">
         <a href="#/" data-nav="home">Uutiset</a>
+        <a href="#/blogi" data-nav="blog">Blogi</a>
         <a href="#/tallennetut" data-nav="saved">Tallennetut <span class="nav-count" data-saved-count hidden>0</span></a>
         <a href="#/tietoa" data-nav="about">Miten tämä syntyy</a>
       </nav>
@@ -261,6 +262,84 @@
       </article>
     </section>
 
+    <!-- BLOGI -->
+    <section class="view" id="view-blog" data-view="blog" hidden>
+      <div class="page-width inner-page blog-page">
+        <header class="blog-header">
+          <p class="overline">Nahkanews</p>
+          <h1 id="blog-title" tabindex="-1">Blogi</h1>
+          <p class="page-lead">Pidempiä ajatuksia uutisista, mediasta ja kaikesta siltä väliltä.</p>
+        </header>
+
+        <div class="blog-loading" id="blog-loading">
+          <p>Ladataan kirjoituksia…</p>
+        </div>
+
+        <div class="state-box state-box--error" id="blog-error" hidden>
+          <p class="overline">Yhteysvirhe</p>
+          <h2>Blogia ei saatu ladattua.</h2>
+          <p>Tarkista verkkoyhteys ja yritä uudelleen.</p>
+          <button class="btn btn--solid" type="button" data-blog-retry>Yritä uudelleen</button>
+        </div>
+
+        <div class="state-box blog-empty" id="blog-empty" hidden>
+          <p class="overline">Blogin ensimmäinen kirjoitus</p>
+          <h2>Ensimmäinen kirjoitus on vielä työn alla.</h2>
+          <p>Tänne ilmestyy pidempiä ajatuksia, kun niiden aika on.</p>
+        </div>
+
+        <div class="blog-list" id="blog-list" hidden></div>
+      </div>
+    </section>
+
+    <!-- BLOGIKIRJOITUS -->
+    <section class="view" id="view-blog-post" data-view="blogPost" hidden>
+      <div class="page-width article-loading" id="blog-post-loading">
+        <p class="overline">Blogi</p>
+        <p>Ladataan kirjoitusta…</p>
+      </div>
+
+      <div class="page-width" id="blog-post-error" hidden>
+        <div class="state-box state-box--error">
+          <p class="overline">Yhteysvirhe</p>
+          <h1>Kirjoitusta ei saatu ladattua.</h1>
+          <p>Tarkista verkkoyhteys ja yritä uudelleen.</p>
+          <div class="button-row">
+            <button class="btn btn--solid" type="button" data-blog-retry>Yritä uudelleen</button>
+            <a class="btn btn--outline" href="#/blogi">Takaisin blogiin</a>
+          </div>
+        </div>
+      </div>
+
+      <article class="page-width blog-post-shell" id="blog-post-shell" hidden>
+        <nav class="breadcrumbs" aria-label="Murupolku">
+          <a href="#/">Etusivu</a>
+          <span aria-hidden="true">/</span>
+          <a href="#/blogi">Blogi</a>
+          <span aria-hidden="true">/</span>
+          <span id="blog-post-crumb">Kirjoitus</span>
+        </nav>
+
+        <header class="blog-post-header">
+          <p class="overline">Blogi</p>
+          <h1 id="blog-post-title" tabindex="-1"></h1>
+          <div class="blog-post-meta">
+            <time id="blog-post-date"></time>
+            <span class="meta-dot" aria-hidden="true">•</span>
+            <span id="blog-post-reading"></span>
+          </div>
+        </header>
+
+        <div class="blog-post-layout">
+          <div class="blog-content" id="blog-post-body"></div>
+        </div>
+
+        <div class="article-bottom-nav">
+          <a class="back-link" href="#/blogi">← Takaisin blogiin</a>
+        </div>
+      </article>
+    </section>
+
     <!-- TALLENNETUT -->
     <section class="view" id="view-saved" data-view="saved" hidden>
       <div class="page-width inner-page">
@@ -413,6 +492,7 @@ poimitaan automaattisesti alkuperäiseltä sivulta.</code></pre>
       <div class="footer-col">
         <p class="footer-label">Sivusto</p>
         <a href="#/">Kaikki jutut</a>
+        <a href="#/blogi">Blogi</a>
         <a href="#/tallennetut">Tallennetut</a>
         <a href="#/tietoa">Miten tämä syntyy</a>
       </div>
@@ -431,6 +511,10 @@ poimitaan automaattisesti alkuperäiseltä sivulta.</code></pre>
     <a href="#/" data-nav="home">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h11.5v14H5zM8.5 9.5h4.5M8.5 13h4.5M16.5 9.5h2.5v10H8.5"></path></svg>
       <span>Uutiset</span>
+    </a>
+    <a href="#/blogi" data-nav="blog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5h13v13h-13zM8.5 9h7M8.5 12.3h7M8.5 15.6h4.5"></path></svg>
+      <span>Blogi</span>
     </a>
     <a href="#/tallennetut" data-nav="saved">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h11v15l-5.5-3.8-5.5 3.8z"></path></svg>
