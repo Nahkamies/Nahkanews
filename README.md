@@ -153,17 +153,17 @@ kappaleita ja rivinvaihtoja.
 5. `python -m pipeline.blog` compiles Markdown blog posts into `site/data/blog.json`.
 6. The workflow validates the site, commits fetched articles and generated data to the same branch, then uploads `site/` to GitHub Pages.
 
-If the summary call fails for a group, that group is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If the whole summary step fails (for example, because the NVIDIA API is down), the workflow still compiles the blog, commits fetched articles and the URL memory, deploys the existing site, and marks the run failed at the end so the problem is visible and the pending articles are kept. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
+If the summary call fails for a group, that group is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If the whole summary step fails (for example, because the DeepSeek API is down), the workflow still compiles the blog, commits fetched articles and the URL memory, deploys the existing site, and marks the run failed at the end so the problem is visible and the pending articles are kept. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
 
 The workflow (fetch + summarise + deploy) starts on:
 
 - a push to `main` touching `uutiset/`, `blogi/`, the pipeline, tests, the validator, workflow file or front-end source;
-- a daily schedule at `05:17 UTC`;
+- an hourly schedule at minute 17 of every hour (`17 * * * *`, UTC);
 - a manual **Run workflow**.
 
 Commits made by the workflow's own `github-actions[bot]` identity do not re-trigger it (guarded by the job condition, `[skip ci]` and the path filter).
 
-The scheduled fetch is daily by default. For more frequent updates, change the `cron` expression in `.github/workflows/pages.yml` (for example `17 */6 * * *` for every six hours). Every extra run consumes GitHub Actions minutes and NVIDIA API quota.
+The scheduled fetch runs hourly at `:17` UTC (for example 07:17 and 08:17 in Finland depending on daylight saving). To change the frequency, edit the `cron` expression in `.github/workflows/pages.yml` (for example `17 */6 * * *` for every six hours). Every run where new articles are found consumes DeepSeek credit; a run with no new articles makes no model calls. Fetched URLs and pending filenames are remembered, so an article is not fetched or summarised twice.
 
 ### Re-running, editing and removing stories
 

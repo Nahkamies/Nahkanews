@@ -16,8 +16,8 @@ on:
       - "site/assets/**"
       - ".github/workflows/pages.yml"
   schedule:
-    # Päivittäinen varapolku: käsittelee jonoon jääneet artikkelit.
-    - cron: "17 5 * * *"
+    # Tunneittain: hakee uudet artikkelit ja käsittelee jonoon jääneet.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       date:
