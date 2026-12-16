@@ -153,7 +153,7 @@ kappaleita ja rivinvaihtoja.
 5. `python -m pipeline.blog` compiles Markdown blog posts into `site/data/blog.json`.
 6. The workflow validates the site, commits fetched articles and generated data to the same branch, then uploads `site/` to GitHub Pages.
 
-If the summary call fails for a group, that group is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
+If the summary call fails for a group, that group is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If the whole summary step fails (for example, because the NVIDIA API is down), the workflow still compiles the blog, commits fetched articles and the URL memory, deploys the existing site, and marks the run failed at the end so the problem is visible and the pending articles are kept. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
 
 The workflow (fetch + summarise + deploy) starts on:
 
@@ -306,7 +306,7 @@ Useful commands:
 ## Project layout
 
 ```text
-.github/workflows/pages.yml   test → fetch RSS → summarise → validate → commit → deploy
+.github/workflows/pages.yml   test → fetch RSS → build blog → summarise → validate → commit → deploy
 pipeline/
   __main__.py                 python -m pipeline
   fetcher.py                  RSS fetch, trafilatura extraction, URL memory
@@ -379,7 +379,7 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 | Workflow fails with `Get Pages site failed` | Enable **Settings → Pages → Source: GitHub Actions**, then re-run the job |
 | `NVIDIA_API_KEY puuttuu` | Add the repository secret, or make sure there really are pending articles |
 | `NIM API -virhe (HTTP 410)` | The configured model reached end of life. Choose a current model from `https://integrate.api.nvidia.com/v1/models` and set it as the `NIM_MODEL` repository variable |
-| `NIM API -virhe (HTTP 401)` | Check that `NVIDIA_API_KEY` contains a complete, current `nvapi-…` key from build.nvidia.com without quotes or a `Bearer ` prefix. If the key is correct, check that NVIDIA has enabled **Public API Endpoints** for your NVIDIA personal organisation |
+| `NIM API -virhe (HTTP 401)` with `Invalid JWT serialization: Missing dot delimiter(s)` | Check that `NVIDIA_API_KEY` contains a complete, current `nvapi-…` key from build.nvidia.com without quotes or a `Bearer ` prefix. If the key is correct, your NVIDIA personal organisation probably lacks the **Public API Endpoints** entitlement; NVIDIA Support has to enable it server-side (see the [NVIDIA forum thread](https://forums.developer.nvidia.com/t/391310)) |
 | Blogi-step fails with a filename error | Use a lowercase slug such as `2026-12-18-aihe.md`; files starting with `_` are templates and skipped |
 | No new articles were fetched | Check the **Hae uudet artikkelit RSS-lähteistä** step log. A URL is skipped when it is in `state/processed_urls.txt`; feeds may have no new items; `NAHKANEWS_FETCH=0` disables fetching. Remove an URL from the memory file to allow a retry. |
 | Fetch fails with a feed-list error | Check that `uutiset/lahteet.json` is valid JSON with `nimi` and an `http(s)` `rss` for every source |

@@ -73,7 +73,14 @@ jobs:
           NAHKANEWS_FEEDS_FILE: ${{ vars.NAHKANEWS_FEEDS_FILE }}
         run: python -m pipeline.fetcher
 
+      - name: Rakenna blogi
+        run: python -m pipeline.blog
+
       - name: Koosta uudet tiivistelmät
+        id: summarize
+        # Keep fetched articles and publish existing content even while the
+        # NVIDIA API is temporarily unavailable; the job still fails at the end.
+        continue-on-error: true
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           NIM_MODEL: ${{ vars.NIM_MODEL }}
@@ -89,9 +96,6 @@ jobs:
             args+=(--date "$TARGET_DATE")
           fi
           python -m pipeline "${args[@]}"
-
-      - name: Rakenna blogi
-        run: python -m pipeline.blog
 
       - name: Tarkista sivuston data
         run: python scripts/validate_site.py
@@ -121,3 +125,9 @@ jobs:
       - name: Julkaise GitHub Pagesissa
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Merkitse tiivistysvaihe epäonnistuneeksi
+        if: ${{ steps.summarize.outcome == 'failure' }}
+        run: |
+          echo "Tiivistysten luonti epäonnistui. Sivusto ja artikkelijono päivitettiin silti." >&2
+          exit 1
