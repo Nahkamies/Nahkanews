@@ -13,7 +13,7 @@ The project is a web version of `koostajatiivistagoogleduck7.py`, rebuilt as a s
 | Fetches `high.fi` RSS feeds and article pages with `feedparser`, `requests` and `trafilatura` | Built-in `pipeline/fetcher.py`, configured by `uutiset/lahteet.json`; runs automatically before summarisation |
 | Reads `uutiset/*.txt` | Reads `uutiset/*.txt` in the repository |
 | Groups similar articles with RapidFuzz `token_sort_ratio` | Same algorithm and greedy grouping, with a configurable threshold (default `0.50`) |
-| Asks an LLM for a headline and summary | Same Finnish prompts, NVIDIA NIM `z-ai/glm-5.3-flash` by default |
+| Asks an LLM for a headline and summary | Same Finnish prompts, DeepSeek `deepseek-flash` by default (thinking mode disabled) |
 | Classifies tone, extracts claims, searches DuckDuckGo and compares sources | Stored as structured analysis and shown as expandable sections on every story |
 | Looks up English Wikipedia keywords | Done through the public MediaWiki API, without a browser package |
 | Respects request/token windows | Same sliding-window rate limits, implemented without extra libraries |
@@ -33,7 +33,7 @@ pipeline/fetcher.py ──► article pages (requests + trafilatura) ──► u
                                                                     │
 manually added uutiset/*.txt ───────────────────────────────────────┤
                                                                     ▼
-GitHub Actions ──► pipeline/processor.py ──► NVIDIA NIM + DuckDuckGo + Wikipedia
+GitHub Actions ──► pipeline/processor.py ──► DeepSeek API + DuckDuckGo + Wikipedia
      │
      ├──► site/data/articles/<id>.json
      ├──► site/data/index.json
@@ -62,7 +62,7 @@ The committed website is self-contained. JavaScript never calls an AI API or a n
 
 2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Relative asset paths mean the site works both at `https://NAME.github.io/` and at `https://NAME.github.io/REPO/`.
 
-3. In **Settings → Secrets and variables → Actions**, add a repository secret named `NVIDIA_API_KEY` with an NVIDIA NIM API key ([build.nvidia.com](https://build.nvidia.com)). The fetch step runs without it; the summariser needs it as soon as there are pending articles. Adding it before the first run is recommended, because the fetch step will normally find new articles immediately.
+3. In **Settings → Secrets and variables → Actions**, add a repository secret named `DEEPSEEK_API_KEY` with a DeepSeek API key ([platform.deepseek.com](https://platform.deepseek.com/)). The fetch step runs without it; the summariser needs it as soon as there are pending articles. Adding it before the first run is recommended, because the fetch step will normally find new articles immediately.
 
 4. Open the **Actions** tab, select **Koosta ja julkaise sivusto** and choose **Run workflow**. The first successful run publishes the site at the URL shown in the deployment job and in **Settings → Pages**. If the first attempt fails before Pages is enabled, enable the Pages source above and re-run the workflow.
 
@@ -74,8 +74,8 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NIM_MODEL` | `z-ai/glm-5.3-flash` | Alternative NVIDIA NIM model ID |
-| `NIM_BASE_URL` | `https://integrate.api.nvidia.com/v1` | OpenAI-compatible API base URL |
+| `NAHKANEWS_MODEL` | `deepseek-flash` | DeepSeek model ID (`deepseek-v4-pro` is the stronger alternative) |
+| `NAHKANEWS_API_BASE` | `https://api.deepseek.com` | OpenAI-compatible API base URL |
 | `NAHKANEWS_FETCH` | `1` | Set to `0` to disable automatic RSS fetching entirely |
 | `NAHKANEWS_FETCH_MAX_NEW` | `30` | Pending-summary budget: new articles are fetched only while fewer than this many `.txt` files await summarisation. Keep it at or below `NAHKANEWS_MAX_ARTICLES`. |
 | `NAHKANEWS_FETCH_MAX_PER_FEED` | `20` | Maximum RSS entries examined per feed and run |
@@ -106,7 +106,7 @@ The feed list lives in [uutiset/lahteet.json](uutiset/lahteet.json) and contains
 
 The summariser then runs on the pending `.txt` files as usual. If a feed or page fails, the error is logged and the other feeds continue; an unsuccessful URL is not marked as processed, so it can be retried while it still appears in the feed. Duplicate same-day content from the same source is saved only once. Fetched `.txt` files, the URL memory and the published JSON are all committed back to the repository, so pending articles survive between runs.
 
-The fetch step runs without `NVIDIA_API_KEY` in its environment; the secret is only exposed to the later summarisation step. Only `http(s)` feed and article URLs are accepted.
+The fetch step runs without `DEEPSEEK_API_KEY` in its environment; the secret is only exposed to the later summarisation step. Only `http(s)` feed and article URLs are accepted.
 
 ### Changing the feeds
 
@@ -275,7 +275,7 @@ The first run saves at most two articles. Because pending files reserve the fetc
 Try the real pipeline locally without committing results:
 
 ```powershell
-$env:NVIDIA_API_KEY = "your-key-here"
+$env:DEEPSEEK_API_KEY = "your-key-here"
 python -m pipeline --fetch --date 2026-07-22 --articles uutiset --site site
 ```
 
@@ -298,7 +298,7 @@ Useful commands:
 ### Tests
 
 - `tests/test_processor.py` covers input parsing, LLM-response parsing, grouping, deduplication, date filtering, idempotence, failure handling and disabled search.
-- `tests/test_client.py` covers the sliding-window rate limiter, the NVIDIA client against a local mock HTTP server, and Wikipedia filtering without external network access.
+- `tests/test_client.py` covers the sliding-window rate limiter, the OpenAI-compatible client against a local mock HTTP server, DeepSeek thinking-mode switching, and Wikipedia filtering without external network access.
 - `tests/test_fetcher.py` covers feed-list validation, round-robin fetching, text-file format, URL memory, duplicate handling, rejection filters, retry behaviour and feed failures using fake HTTP sessions and RSS feeds — no external network.
 - `tests/test_blog.py` covers front-matter parsing, the safe Markdown renderer, draft/future handling, sorting, empty blog data and stable rebuilds.
 - `tools/browser_smoke.mjs` drives headless Chrome over the DevTools protocol. It checks the home feed, search, category filter, sort, load-more, theme persistence, article view, source accordions, fact-check details, local bookmarks, link copying, info/404 routes, mobile layout at 360–390 px, intermediate widths and horizontal overflow. Screenshots are written to the ignored `shots/` folder. Set `CHROME_PATH` if Chrome is not at its default location and `SITE_URL` if the server is not on `http://127.0.0.1:8765/`.
@@ -311,7 +311,7 @@ pipeline/
   __main__.py                 python -m pipeline
   fetcher.py                  RSS fetch, trafilatura extraction, URL memory
   blog.py                     Markdown -> safe HTML -> site/data/blog.json
-  client.py                   NVIDIA NIM client + sliding-window limiter
+  client.py                   OpenAI-compatible DeepSeek client + sliding-window limiter
   processor.py                parsing, grouping, analysis, JSON persistence
   prompts.py                  Finnish/English prompts from the original script
   research.py                 DuckDuckGo wrapper + MediaWiki API lookup
@@ -362,9 +362,9 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 
 ## Security, privacy and accuracy
 
-- **Rotate the old API key.** The original Python file contains a hard-coded NVIDIA key. It is not included here and must not be committed. Revoke it in your NVIDIA account and create a new key, then store the new one only as the GitHub secret `NVIDIA_API_KEY` (or a local environment variable).
+- **Rotate the old API key.** The original Python file contains a hard-coded NVIDIA key. It is not included here and must not be committed. Revoke it in your NVIDIA account and create a new key, then store the new one only as a local environment variable if you use that provider.
 - `scripts/validate_site.py` blocks common leaked-key patterns in the repository. `.env` and browser-test output are ignored.
-- The workflow has `contents: write` so it can commit fetched articles, generated JSON and state files, plus Pages permissions. The RSS fetch step runs in its own process and does not receive `NVIDIA_API_KEY`; the secret is only exposed to the summarisation step. If `main` is protected, allow GitHub Actions to bypass the rule or adapt the workflow to open a pull request.
+- The workflow has `contents: write` so it can commit fetched articles, generated JSON and state files, plus Pages permissions. The RSS fetch step runs in its own process and does not receive `DEEPSEEK_API_KEY`; the secret is only exposed to the summarisation step. If `main` is protected, allow GitHub Actions to bypass the rule or adapt the workflow to open a pull request.
 - RSS feeds and fetched pages are external, untrusted content. Only `http(s)` URLs from the configured feed list are requested. Extraction filters reject common paywall/dynamic stubs, but a publisher can still return unexpected or malicious content; nothing from those pages is rendered as HTML by the site.
 - Everything in the article files is untrusted input. Prompts may be affected by prompt injection in article text, so treat generated summaries as leads, not facts. The front end inserts dynamic text with `textContent`, not HTML, and only allows `http(s)` links with `noopener noreferrer`.
 - Blog post HTML is generated at build time by the repository's own Markdown renderer. Text and raw HTML are escaped, links are limited to `http(s)`, and the validator rejects scripts, iframes, event-handler attributes and unsafe blog link URLs before deployment.
@@ -377,9 +377,9 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 | Symptom | Likely fix |
 | --- | --- |
 | Workflow fails with `Get Pages site failed` | Enable **Settings → Pages → Source: GitHub Actions**, then re-run the job |
-| `NVIDIA_API_KEY puuttuu` | Add the repository secret, or make sure there really are pending articles |
-| `NIM API -virhe (HTTP 410)` | The configured model reached end of life. Choose a current model from `https://integrate.api.nvidia.com/v1/models` and set it as the `NIM_MODEL` repository variable |
-| `NIM API -virhe (HTTP 401)` with `Invalid JWT serialization: Missing dot delimiter(s)` | Check that `NVIDIA_API_KEY` contains a complete, current `nvapi-…` key from build.nvidia.com without quotes or a `Bearer ` prefix. If the key is correct, your NVIDIA personal organisation probably lacks the **Public API Endpoints** entitlement; NVIDIA Support has to enable it server-side (see the [NVIDIA forum thread](https://forums.developer.nvidia.com/t/391310)) |
+| `LLM API -avain puuttuu` | Add the repository secret `DEEPSEEK_API_KEY`, or make sure there really are pending articles |
+| `LLM API -virhe (HTTP 401)` | Check that `DEEPSEEK_API_KEY` contains a complete, current DeepSeek key from platform.deepseek.com without quotes or a `Bearer ` prefix |
+| `LLM API -virhe (HTTP 402)` | The DeepSeek account balance is empty. Top up the account or lower the number of articles processed per run with `NAHKANEWS_MAX_ARTICLES` |
 | Blogi-step fails with a filename error | Use a lowercase slug such as `2026-12-18-aihe.md`; files starting with `_` are templates and skipped |
 | No new articles were fetched | Check the **Hae uudet artikkelit RSS-lähteistä** step log. A URL is skipped when it is in `state/processed_urls.txt`; feeds may have no new items; `NAHKANEWS_FETCH=0` disables fetching. Remove an URL from the memory file to allow a retry. |
 | Fetch fails with a feed-list error | Check that `uutiset/lahteet.json` is valid JSON with `nimi` and an `http(s)` `rss` for every source |
