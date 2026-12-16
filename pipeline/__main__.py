@@ -6,6 +6,7 @@ import argparse
 import logging
 import sys
 from datetime import date
+from pathlib import Path
 
 from .client import NvidiaNIM
 from .processor import ConfigurationError, NewsProcessor, normalize_date
@@ -39,6 +40,11 @@ def _parser() -> argparse.ArgumentParser:
         help="Rakenna data/index.json uudelleen ilman LLM-kutsuja.",
     )
     parser.add_argument(
+        "--fetch",
+        action="store_true",
+        help="Hae ensin uudet artikkelit RSS-syötteistä ennen tiivistämistä.",
+    )
+    parser.add_argument(
         "--verbose", action="store_true", help="Näytä yksityiskohtaisempi loki."
     )
     return parser
@@ -63,6 +69,23 @@ def main(argv: list[str] | None = None) -> int:
         target_date = None
 
     settings = Settings.from_env(args.articles, args.site)
+    if args.fetch:
+        from .fetcher import FetcherError, FetchSettings, NewsFetcher
+
+        fetch_settings = FetchSettings.from_env(articles_dir=Path(args.articles))
+        try:
+            fetch_report = NewsFetcher(fetch_settings).run()
+        except FetcherError as exc:
+            log.error("%s", exc)
+            return 2
+        except Exception:
+            log.exception("Artikkelien haku kaatui odottamattomaan virheeseen.")
+            return 1
+        print(
+            f"Haettu {fetch_report.saved} uutta artikkelia "
+            f"({fetch_report.attempted} yritystä)."
+        )
+
     if args.rebuild_index:
         processor = NewsProcessor(settings)
         changed = processor.rebuild_index()

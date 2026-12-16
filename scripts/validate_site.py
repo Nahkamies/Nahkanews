@@ -7,6 +7,7 @@ Run by CI before anything is committed or deployed:
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from datetime import datetime
@@ -14,6 +15,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 SITE = ROOT / "site"
 DATA = SITE / "data"
 ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]{0,120}$")
@@ -185,6 +188,26 @@ def validate() -> Problems:
         and "cdn." not in html.lower(),
         "Sivusto yrittää ladata ulkoisia kirjastoja.",
     )
+
+    # RSS sources are optional only when fetching has explicitly been disabled.
+    feeds_path = ROOT / "uutiset" / "lahteet.json"
+    fetch_disabled = (os.getenv("NAHKANEWS_FETCH") or "1").strip().lower() in {
+        "0",
+        "false",
+        "no",
+        "off",
+        "disabled",
+    }
+    if feeds_path.exists():
+        try:
+            from pipeline.fetcher import FetcherError, load_feed_sources
+
+            sources = load_feed_sources(feeds_path)
+            problems.check(len(sources) > 0, "uutiset/lahteet.json on tyhjä.")
+        except FetcherError as exc:
+            problems.add(f"RSS-lähdeluettelo on virheellinen: {exc}")
+    elif not fetch_disabled:
+        problems.add("RSS-lähdeluettelo uutiset/lahteet.json puuttuu.")
 
     # Never allow an API key pasted from the original script into the repo.
     skip_dirs = {".git", "__pycache__", ".venv"}

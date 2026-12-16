@@ -35,6 +35,8 @@ concurrency:
 
 jobs:
   build-and-deploy:
+    # Data commits made by this job must not trigger another fetch/summarise loop.
+    if: ${{ !(github.event_name == 'push' && github.actor == 'github-actions[bot]') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -57,6 +59,18 @@ jobs:
 
       - name: Aja testit
         run: python -m unittest discover -s tests -v
+
+      - name: Hae uudet artikkelit RSS-lähteistä
+        # A dated manual run only retries/processes existing files for that date.
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.date == '' }}
+        env:
+          NAHKANEWS_FETCH: ${{ vars.NAHKANEWS_FETCH }}
+          NAHKANEWS_FETCH_MAX_NEW: ${{ vars.NAHKANEWS_FETCH_MAX_NEW }}
+          NAHKANEWS_FETCH_MAX_PER_FEED: ${{ vars.NAHKANEWS_FETCH_MAX_PER_FEED }}
+          NAHKANEWS_FETCH_DELAY: ${{ vars.NAHKANEWS_FETCH_DELAY }}
+          NAHKANEWS_FETCH_TIMEOUT: ${{ vars.NAHKANEWS_FETCH_TIMEOUT }}
+          NAHKANEWS_FEEDS_FILE: ${{ vars.NAHKANEWS_FEEDS_FILE }}
+        run: python -m pipeline.fetcher
 
       - name: Koosta uudet tiivistelmät
         env:
@@ -82,12 +96,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A site/data state
+          git add -A site/data state uutiset
           if git diff --cached --quiet; then
             echo "Ei päivitettävää."
             exit 0
           fi
-          git commit -m "Päivitä uutiskoosteet [skip ci]"
+          git commit -m "Päivitä uutiset ja sivusto [skip ci]"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
 

@@ -1,6 +1,6 @@
 # Nahkanews
 
-A lightweight Finnish news digest that reads, groups and summarises articles — and shows its sources. The website is plain HTML, CSS and JavaScript, hosted for free on GitHub Pages. The newsroom work runs in GitHub Actions, so there is no server to maintain.
+A lightweight Finnish news digest that fetches, groups and summarises articles — and shows its sources. The website is plain HTML, CSS and JavaScript, hosted for free on GitHub Pages. The newsroom work runs in GitHub Actions, so there is no server to maintain.
 
 ![Nahkanews desktop preview](docs/preview-desktop.png)
 
@@ -10,6 +10,7 @@ The project is a web version of `koostajatiivistagoogleduck7.py`, rebuilt as a s
 
 | Original script | In this project |
 | --- | --- |
+| Fetches `high.fi` RSS feeds and article pages with `feedparser`, `requests` and `trafilatura` | Built-in `pipeline/fetcher.py`, configured by `uutiset/lahteet.json`; runs automatically before summarisation |
 | Reads `uutiset/*.txt` | Reads `uutiset/*.txt` in the repository |
 | Groups similar articles with RapidFuzz `token_sort_ratio` | Same algorithm and greedy grouping, with a configurable threshold (default `0.50`) |
 | Asks an LLM for a headline and summary | Same Finnish prompts, NVIDIA NIM `meta/llama-4-maverick-17b-128e-instruct` by default |
@@ -18,28 +19,33 @@ The project is a web version of `koostajatiivistagoogleduck7.py`, rebuilt as a s
 | Respects request/token windows | Same sliding-window rate limits, implemented without extra libraries |
 | Writes `.txt` summaries and HTML pages | Writes small JSON files; GitHub Pages serves the static site |
 
-The browser adds search, topic filters, sorting, pagination ("Näytä lisää"), reading view with source texts, local bookmarks, light/dark themes and a mobile layout. There are no cookies, analytics, accounts or external fonts.
+The browser adds search, topic filters, sorting, pagination ("Näytä lisää"), reading view with source texts, local bookmarks, light/dark themes and a mobile layout. There are no cookies, analytics, accounts or external fonts. Article fetching and AI processing happen only in GitHub Actions, never in the visitor's browser.
 
 ## How it fits together
 
 ```text
-uutiset/*.txt
-     │  git push to main  (or daily/manual GitHub Actions run)
+high.fi RSS feeds (uutiset/lahteet.json)
+     │  feedparser
      ▼
-GitHub Actions ──► pipeline/ ──► NVIDIA NIM + DuckDuckGo + Wikipedia
+pipeline/fetcher.py ──► article pages (requests + trafilatura) ──► uutiset/*.txt
+                                                                    │
+manually added uutiset/*.txt ───────────────────────────────────────┤
+                                                                    ▼
+GitHub Actions ──► pipeline/processor.py ──► NVIDIA NIM + DuckDuckGo + Wikipedia
      │
      ├──► site/data/articles/<id>.json
      ├──► site/data/index.json
      ├──► state/processed.json   (what has already been handled)
+     ├──► state/processed_urls.txt  (fetched URLs)
      │
-     ├──► commit generated data back to main as github-actions[bot]
+     ├──► commit fetched articles, generated data and state back to main as github-actions[bot]
      └──► deploy site/ as a GitHub Pages artifact
 
                                  GitHub Pages (static files only)
                                  └── browser loads index.json, then one story JSON
 ```
 
-The committed website is self-contained. JavaScript never calls an AI API from the visitor's browser; the API key exists only as a GitHub Actions secret.
+The committed website is self-contained. JavaScript never calls an AI API or a news feed from the visitor's browser; the API key exists only as a GitHub Actions secret.
 
 ## Put it online
 
@@ -54,7 +60,7 @@ The committed website is self-contained. JavaScript never calls an AI API from t
 
 2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Relative asset paths mean the site works both at `https://NAME.github.io/` and at `https://NAME.github.io/REPO/`.
 
-3. In **Settings → Secrets and variables → Actions**, add a repository secret named `NVIDIA_API_KEY` with an NVIDIA NIM API key ([build.nvidia.com](https://build.nvidia.com)). The key is only needed when there are pending articles.
+3. In **Settings → Secrets and variables → Actions**, add a repository secret named `NVIDIA_API_KEY` with an NVIDIA NIM API key ([build.nvidia.com](https://build.nvidia.com)). The fetch step runs without it; the summariser needs it as soon as there are pending articles. Adding it before the first run is recommended, because the fetch step will normally find new articles immediately.
 
 4. Open the **Actions** tab, select **Koosta ja julkaise sivusto** and choose **Run workflow**. The first successful run publishes the site at the URL shown in the deployment job and in **Settings → Pages**. If the first attempt fails before Pages is enabled, enable the Pages source above and re-run the workflow.
 
@@ -68,6 +74,12 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 | --- | --- | --- |
 | `NIM_MODEL` | `meta/llama-4-maverick-17b-128e-instruct` | Alternative NVIDIA NIM model ID |
 | `NIM_BASE_URL` | `https://integrate.api.nvidia.com/v1` | OpenAI-compatible API base URL |
+| `NAHKANEWS_FETCH` | `1` | Set to `0` to disable automatic RSS fetching entirely |
+| `NAHKANEWS_FETCH_MAX_NEW` | `30` | Pending-summary budget: new articles are fetched only while fewer than this many `.txt` files await summarisation. Keep it at or below `NAHKANEWS_MAX_ARTICLES`. |
+| `NAHKANEWS_FETCH_MAX_PER_FEED` | `20` | Maximum RSS entries examined per feed and run |
+| `NAHKANEWS_FETCH_DELAY` | `1.0` | Delay in seconds between article downloads |
+| `NAHKANEWS_FETCH_TIMEOUT` | `15` | HTTP timeout in seconds for each feed or article request |
+| `NAHKANEWS_FEEDS_FILE` | `uutiset/lahteet.json` | Alternative RSS source-list path |
 | `NAHKANEWS_MAX_ARTICLES` | `30` | Maximum pending articles handled in one run (newest first) |
 | `NAHKANEWS_SIMILARITY_THRESHOLD` | `0.50` | `token_sort_ratio` cut-off from `0` to `1`; higher means stricter grouping |
 | `NAHKANEWS_SEARCH` | `1` | Set to `0` to skip DuckDuckGo searches and the source comparison |
@@ -75,9 +87,43 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 
 The original script used a similarity threshold of `0.35`. The default here is `0.50` because `0.35` grouped unrelated Finnish news based on common words alone. Lower it if you want broader groups.
 
+## Automatic article fetching
+
+Every workflow run starts by fetching new articles from RSS, before summarisation. This is the web version of the original `feedparser` + `trafilatura` fetcher.
+
+The feed list lives in [uutiset/lahteet.json](uutiset/lahteet.json) and contains the same ten high.fi category feeds as the original script: **Politiikka, Lifestyle, Viihde, Tiede, Ulkomaat, Kotimaa, Ukraina, Etelä-Savo, Keski-Suomi and Pohjois-Savo**. The feed names such as `highfikotimaa` are displayed as readable category labels on the site.
+
+### What the fetch step does
+
+1. Checks how many `.txt` files are still pending (not in `state/processed.json`). They reserve part of the 30-article budget, so failed summary groups get retried before new articles can crowd them out.
+2. Reads every feed with `requests` and parses it with `feedparser` (up to `20` newest entries per feed), skipping links already listed in `state/processed_urls.txt`. Feeds are visited **round-robin**, so the remaining budget is spread across categories instead of being used entirely by the first feed.
+3. Downloads each new article page and extracts its main text with `trafilatura` (with a BeautifulSoup fallback, like the original script). RSS titles are used when the page has no usable title.
+4. Rejects pages shorter than 250 characters and dynamic/paywalled stubs containing phrases from the original filter (`kameraone`, `seuranta`, `sisältöä ladataan`, `tämä artikkeli on vain tilaajille`).
+5. Saves each accepted article as `uutiset/<source>_<date>_<content-hash>.txt` with the normal `Lähde / Päivä / Kello / Linkki / Otsikko` header and the full body. Publication time comes from the RSS item and is converted to Europe/Helsinki time.
+6. Remembers the URL in `state/processed_urls.txt` and stops when pending files plus newly saved articles reach the budget of `30` (or when the candidate entries run out). A one-second delay is kept between article downloads.
+
+The summariser then runs on the pending `.txt` files as usual. If a feed or page fails, the error is logged and the other feeds continue; an unsuccessful URL is not marked as processed, so it can be retried while it still appears in the feed. Duplicate same-day content from the same source is saved only once. Fetched `.txt` files, the URL memory and the published JSON are all committed back to the repository, so pending articles survive between runs.
+
+The fetch step runs without `NVIDIA_API_KEY` in its environment; the secret is only exposed to the later summarisation step. Only `http(s)` feed and article URLs are accepted.
+
+### Changing the feeds
+
+Edit [uutiset/lahteet.json](uutiset/lahteet.json). Each item needs `nimi` (the source identifier written to `Lähde`, and used as the filename prefix) and `rss` (an RSS or Atom URL):
+
+```json
+[
+  { "nimi": "highfikotimaa", "rss": "https://high.fi/kotimaa/rss" },
+  { "nimi": "omaurheilu", "rss": "https://example.fi/urheilu/rss" }
+]
+```
+
+Pushing a change to this file triggers the workflow. A wrapped `{"lahteet": [...]}` object is also accepted. To pause fetching without editing the file, set the repository variable `NAHKANEWS_FETCH` to `0`.
+
+To let a previously fetched URL be fetched again, remove its line from `state/processed_urls.txt` (and delete the old raw article file if you want a fresh copy). Removing only the `.txt` file is not enough because the URL stays remembered.
+
 ## Adding articles
 
-Put one UTF-8 text file per article directly in `uutiset/` (not in a subfolder) and push it to `main`. A file named like `2026-07-22-kotimaa-esimerkki.txt` is easy to spot later.
+Automatic fetching is the default, but you can still add an article manually. Put one UTF-8 `.txt` file directly in `uutiset/` (not in a subfolder) and push it to `main`. A file named like `2026-07-22-kotimaa-esimerkki.txt` is easy to spot later.
 
 ```text
 Lähde: kotimaa
@@ -92,32 +138,36 @@ kappaleita ja rivinvaihtoja.
 
 - `Otsikko:` and the text after it are required. `Lähde`, `Päivä`, `Kello` and `Linkki` are optional, but fill them in for a useful source card.
 - `Päivä` may be `YYYY-MM-DD` or `22.7.2026`; `Kello` may be `10:15` or `10.15`.
-- `Lähde` values `kotimaa`, `etelasavo` and `keskisuomi` are displayed as **Kotimaa**, **Etelä-Savo** and **Keski-Suomi**. Other values are shown as-is, with `highfi` removed.
-- The optional manual workflow date (`YYYY-MM-DD`) limits a run to files whose `Päivä` matches or whose filename contains that date.
+- `Lähde` values `kotimaa`, `etelasavo` and `keskisuomi` are displayed as **Kotimaa**, **Etelä-Savo** and **Keski-Suomi**. The fetched `highfi…` names map to their categories (`highfipolitiikka` → **Politiikka**, `highfitiede` → **Tiede**, and so on). Other values are shown as-is, with `highfi` removed.
+- The optional manual workflow date (`YYYY-MM-DD`) limits summarisation to files whose `Päivä` matches or whose filename contains that date. In that dated mode the RSS fetch step is skipped, so it only works on existing files.
 - Up to 30 pending files are processed per run, newest first. The rest stay pending for the next run.
 
 ### What happens on a run
 
-1. Pending articles are grouped with the same greedy headline-plus-first-200-characters comparison as the original script.
-2. For each group, the model writes an `OTSIKKO:` / `TIIVISTELMÄ:` pair. Then it classifies tone (`UUTINEN`, `ANALYYSI` or `MIELIPIDE`), suggests Wikipedia keywords, extracts up to five claims, turns them into search queries, looks them up on DuckDuckGo and writes a short source comparison.
-3. A new JSON story is added, `site/data/index.json` is rebuilt, and the source filenames are marked in `state/processed.json`.
-4. The workflow runs tests and `scripts/validate_site.py`, commits the new data to the same branch, then uploads `site/` to GitHub Pages.
+1. Tests run, then the RSS fetch step creates or skips `uutiset/*.txt` files as described above.
+2. Pending articles — fetched or manually added — are grouped with the same greedy headline-plus-first-200-characters comparison as the original script.
+3. For each group, the model writes an `OTSIKKO:` / `TIIVISTELMÄ:` pair. Then it classifies tone (`UUTINEN`, `ANALYYSI` or `MIELIPIDE`), suggests Wikipedia keywords, extracts up to five claims, turns them into search queries, looks them up on DuckDuckGo and writes a short source comparison.
+4. A new JSON story is added, `site/data/index.json` is rebuilt, and the source filenames are marked in `state/processed.json`.
+5. The workflow validates the site, commits fetched articles and generated data to the same branch, then uploads `site/` to GitHub Pages.
 
 If the summary call fails for a group, that group is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
 
-The workflow starts on:
+The workflow (fetch + summarise + deploy) starts on:
 
 - a push to `main` touching `uutiset/`, the pipeline, tests, the validator, workflow file or front-end source;
 - a daily schedule at `05:17 UTC`;
 - a manual **Run workflow**.
 
-Generated data commits do not re-trigger the workflow (`[skip ci]` plus the path filter).
+Commits made by the workflow's own `github-actions[bot]` identity do not re-trigger it (guarded by the job condition, `[skip ci]` and the path filter).
+
+The scheduled fetch is daily by default. For more frequent updates, change the `cron` expression in `.github/workflows/pages.yml` (for example `17 */6 * * *` for every six hours). Every extra run consumes GitHub Actions minutes and NVIDIA API quota.
 
 ### Re-running, editing and removing stories
 
 - **Editing a source article does not regenerate it.** Processed files are tracked by filename in `state/processed.json` and also by `source_files` in the published JSON.
 - To reprocess an article: delete its generated `site/data/articles/<id>.json` (find `<id>` via `site/data/index.json`), remove its filename from `state/processed.json`, commit, then run the workflow manually. The index is rebuilt automatically.
-- To delete a published story: delete its JSON file from `site/data/articles/` and rebuild the index by running the workflow (or `python -m pipeline --rebuild-index` locally). Its source filename stays in the processed state unless you remove it.
+- To delete a published story: delete its JSON file from `site/data/articles/` and rebuild the index by running the workflow (or `python -m pipeline --rebuild-index` locally). You can also remove its raw `.txt` file from `uutiset/`. Its source filename stays in the processed state unless you remove it, and its source URL stays in `state/processed_urls.txt` unless you remove that too.
+- Fetched articles use the same reprocessing steps. To fetch one again, see [Changing the feeds](#changing-the-feeds).
 - Do not hand-edit files under `site/data/` unless you also intend to maintain them; the next run can overwrite the index and generated story files.
 
 ## Demo content
@@ -129,8 +179,8 @@ The 12 initial stories are condensed from the earlier local `output/` HTML archi
 To start with an empty archive:
 
 1. Delete the JSON files in `site/data/articles/` and `site/data/index.json`.
-2. Leave `state/processed.json` with `"processed": {}`.
-3. Commit and run the workflow, or run `python -m pipeline --rebuild-index` locally to create an empty index.
+2. Leave `state/processed.json` with `"processed": {}`. Keep `state/processed_urls.txt` if you do not want already fetched URLs to be downloaded again; delete it to start fetching from scratch.
+3. Commit and run the workflow (or `python -m pipeline --rebuild-index` locally for an empty index). With fetching enabled and an API key configured, the same run starts filling the archive with current articles. Set `NAHKANEWS_FETCH=0` first if you want to stay empty.
 
 ## Local development
 
@@ -153,19 +203,30 @@ python -m http.server 8765 --directory site
 # open http://127.0.0.1:8765/
 ```
 
+Try fetching locally into a temporary folder (no API key needed):
+
+```powershell
+python -m pipeline.fetcher --articles shots/test-uutiset --feeds-file uutiset/lahteet.json --url-state shots/test-urls.txt --max-new 2 --max-per-feed 3 --delay 0
+```
+
+The first run saves at most two articles. Because pending files reserve the fetch budget, delete `shots/test-uutiset/` and `shots/test-urls.txt` before repeating this small experiment.
+
 Try the real pipeline locally without committing results:
 
 ```powershell
 $env:NVIDIA_API_KEY = "your-key-here"
-python -m pipeline --date 2026-07-22 --articles uutiset --site site
+python -m pipeline --fetch --date 2026-07-22 --articles uutiset --site site
 ```
 
-The pipeline writes JSON just as the Action would. Work in a branch or point `--site` at a temporary folder if you want to experiment.
+`--fetch` first runs the RSS fetcher, then summarises. The pipeline writes raw `.txt` files, URL memory and JSON just as the Action would. Work in a branch or point `--site` (and fetcher arguments) at a temporary folder if you want to experiment.
 
 Useful commands:
 
 | Command | What it does |
 | --- | --- |
+| `python -m pipeline.fetcher` | Fetch new RSS articles into `uutiset/` without summarising |
+| `python -m pipeline.fetcher --max-new 2 --delay 0 --articles shots/test-uutiset --feeds-file uutiset/lahteet.json --url-state shots/test-urls.txt` | Small fetch test into a temporary folder (first run only while those files are pending) |
+| `python -m pipeline --fetch` | Fetch first, then process all pending articles |
 | `python -m pipeline` | Process all pending articles, or explain that there are none |
 | `python -m pipeline --date 2026-07-22` | Limit to one date |
 | `python -m pipeline --rebuild-index` | Rebuild `data/index.json` from article JSON files, without LLM calls |
@@ -176,14 +237,16 @@ Useful commands:
 
 - `tests/test_processor.py` covers input parsing, LLM-response parsing, grouping, deduplication, date filtering, idempotence, failure handling and disabled search.
 - `tests/test_client.py` covers the sliding-window rate limiter, the NVIDIA client against a local mock HTTP server, and Wikipedia filtering without external network access.
+- `tests/test_fetcher.py` covers feed-list validation, round-robin fetching, text-file format, URL memory, duplicate handling, rejection filters, retry behaviour and feed failures using fake HTTP sessions and RSS feeds — no external network.
 - `tools/browser_smoke.mjs` drives headless Chrome over the DevTools protocol. It checks the home feed, search, category filter, sort, load-more, theme persistence, article view, source accordions, fact-check details, local bookmarks, link copying, info/404 routes, mobile layout at 360–390 px, intermediate widths and horizontal overflow. Screenshots are written to the ignored `shots/` folder. Set `CHROME_PATH` if Chrome is not at its default location and `SITE_URL` if the server is not on `http://127.0.0.1:8765/`.
 
 ## Project layout
 
 ```text
-.github/workflows/pages.yml   test → process → validate → commit → deploy
+.github/workflows/pages.yml   test → fetch RSS → summarise → validate → commit → deploy
 pipeline/
   __main__.py                 python -m pipeline
+  fetcher.py                  RSS fetch, trafilatura extraction, URL memory
   client.py                   NVIDIA NIM client + sliding-window limiter
   processor.py                parsing, grouping, analysis, JSON persistence
   prompts.py                  Finnish/English prompts from the original script
@@ -194,8 +257,10 @@ tools/
   seed_demo.py                recreate the 12 demo stories
   browser_smoke.mjs           optional local browser test
 scripts/validate_site.py      CI gate for data, assets and secret patterns
-uutiset/                      drop new *.txt articles here
+uutiset/lahteet.json          RSS source list (the ten high.fi category feeds)
+uutiset/                      fetched and manually added *.txt articles
 state/processed.json          filenames already handled
+state/processed_urls.txt      URLs already fetched (created on first fetch)
 site/                         the complete static website (deployed as-is)
   index.html
   404.html
@@ -232,7 +297,8 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 
 - **Rotate the old API key.** The original Python file contains a hard-coded NVIDIA key. It is not included here and must not be committed. Revoke it in your NVIDIA account and create a new key, then store the new one only as the GitHub secret `NVIDIA_API_KEY` (or a local environment variable).
 - `scripts/validate_site.py` blocks common leaked-key patterns in the repository. `.env` and browser-test output are ignored.
-- The workflow has `contents: write` so it can commit generated JSON, plus Pages permissions. If `main` is protected, allow GitHub Actions to bypass the rule or adapt the workflow to open a pull request.
+- The workflow has `contents: write` so it can commit fetched articles, generated JSON and state files, plus Pages permissions. The RSS fetch step runs in its own process and does not receive `NVIDIA_API_KEY`; the secret is only exposed to the summarisation step. If `main` is protected, allow GitHub Actions to bypass the rule or adapt the workflow to open a pull request.
+- RSS feeds and fetched pages are external, untrusted content. Only `http(s)` URLs from the configured feed list are requested. Extraction filters reject common paywall/dynamic stubs, but a publisher can still return unexpected or malicious content; nothing from those pages is rendered as HTML by the site.
 - Everything in the article files is untrusted input. Prompts may be affected by prompt injection in article text, so treat generated summaries as leads, not facts. The front end inserts dynamic text with `textContent`, not HTML, and only allows `http(s)` links with `noopener noreferrer`.
 - The fact-check section is explicitly a machine-generated comparison, not a verdict. AI can summarise incorrectly, merge claims or omit context. Read the original linked reporting before relying on or sharing a detail.
 - No visitor data is sent anywhere by the site itself. Bookmarks and theme preference stay in `localStorage`; the site has no backend, cookies or analytics.
@@ -244,16 +310,20 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 | --- | --- |
 | Workflow fails with `Get Pages site failed` | Enable **Settings → Pages → Source: GitHub Actions**, then re-run the job |
 | `NVIDIA_API_KEY puuttuu` | Add the repository secret, or make sure there really are pending articles |
-| A new file was ignored | It must be a `.txt` directly in `uutiset/` with a non-empty `Otsikko:` header and body; its filename must not already be in `state/processed.json` |
+| No new articles were fetched | Check the **Hae uudet artikkelit RSS-lähteistä** step log. A URL is skipped when it is in `state/processed_urls.txt`; feeds may have no new items; `NAHKANEWS_FETCH=0` disables fetching. Remove an URL from the memory file to allow a retry. |
+| Fetch fails with a feed-list error | Check that `uutiset/lahteet.json` is valid JSON with `nimi` and an `http(s)` `rss` for every source |
+| Fetched page was rejected | Pages under 250 characters, paywall/dynamic stubs, non-HTML pages and extraction failures are skipped. The URL is not remembered, so it is retried while it remains in the feed. |
+| A new manual file was ignored | It must be a `.txt` directly in `uutiset/` with a non-empty `Otsikko:` header and body; its filename must not already be in `state/processed.json` |
 | No new commit after a scheduled run | That is expected when there are no pending articles or data changes |
 | `git push` rejected | Branch protection or a concurrent push; allow the Actions bot or pull/rebase manually and re-run |
 | The scheduled workflow stopped | GitHub disables schedules in inactive repositories after about 60 days; re-enable the workflow or use a manual run |
 | Everything grouped into too few stories | Raise `NAHKANEWS_SIMILARITY_THRESHOLD` (for example to `0.60`) |
-| A source link looks long | The demo uses the original `high.fi` redirect links that were present in the old archive; new runs store the `Linkki:` value from each article file |
+| A source link looks long | Fetched articles keep the RSS item's `high.fi` redirect link; the browser follows it to the publisher. Manually added files store their own `Linkki:` value. |
+| The summary queue grows | `NAHKANEWS_FETCH_MAX_NEW` is higher than `NAHKANEWS_MAX_ARTICLES`, or the API is failing. Pending files reserve fetch budget, but a lower summary limit still processes fewer than the budget per run. Keep both at 30 by default and check the summary step log. |
 
 ## Design notes
 
-- **Light by construction:** no React/Vue, no CSS framework, no web fonts, no photos or icon fonts. One HTML file, one CSS file, one ES module and a tiny local SVG favicon; feed cards are rendered only as far as needed (9 per page). System font stacks give the editorial look without network requests.
+- **Light by construction:** no React/Vue, no CSS framework, no web fonts, no photos or icon fonts. One HTML file, one CSS file, one ES module and a tiny local SVG favicon; feed cards are rendered only as far as needed (9 per page). System font stacks give the editorial look without network requests. The heavier RSS/HTML-extraction libraries run only in GitHub Actions, never in the browser bundle.
 - **Progressive URLs:** hash routes (`#/juttu/<id>`, `#/tallennetut`, `#/tietoa`) need no server rewrite rules, which is why the site works on GitHub Pages project paths.
 - **Resilience:** the feed loads first; if a story is missing, the site shows a 404 view. The home view keeps your filters/page when you open a story and restores your scroll position when you come back.
 - **Finnish-first:** copy, labels and prompts are Finnish. The prompts are in [`pipeline/prompts.py`](pipeline/prompts.py), so another language edition can be made by translating them and the strings in [`site/index.html`](site/index.html) and [`site/assets/app.js`](site/assets/app.js).

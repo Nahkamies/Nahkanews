@@ -48,7 +48,7 @@
         <div class="hero-copy">
           <p class="kicker"><span class="kicker-line" aria-hidden="true"></span>Päivän uutiset yhdellä silmäyksellä</p>
           <h1>Uutiset <em>ilman</em><br>klikkiotsikoita.</h1>
-          <p class="hero-lead">Tekoäly lukee, ryhmittelee ja tiivistää päivän puheenaiheet. Sinä näet oleellisen – ja sen, mihin tiivistelmä perustuu.</p>
+          <p class="hero-lead">Nahkanews hakee uutiset RSS-syötteistä, ryhmittelee samat aiheet ja tiivistää oleellisen. Sinä näet jutut, lähteet ja taustat.</p>
           <a class="hero-link" href="#/" data-scroll-feed>
             Selaa tuoreimpia
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
@@ -290,7 +290,7 @@
           <li class="how-step">
             <span class="how-number">01</span>
             <h2>Jutut talteen</h2>
-            <p>Uudet artikkelit tuodaan repoon tavallisina tekstitiedostoina. Jokaisessa on lähde, aika, linkki, otsikko ja leipäteksti.</p>
+            <p>Uudet artikkelit haetaan automaattisesti RSS-syötteistä, luetaan talteen ja tallennetaan repoon tavallisina tekstitiedostoina. Jokaisessa on lähde, aika, linkki, otsikko ja leipäteksti.</p>
           </li>
           <li class="how-step">
             <span class="how-number">02</span>
@@ -334,20 +334,20 @@
         <section class="about-section about-two-col" aria-labelledby="format-heading">
           <div>
             <p class="overline">Sisällöntuotanto</p>
-            <h2 id="format-heading">Yksi tekstitiedosto riittää</h2>
-            <p>Artikkelit lisätään repoon <code>uutiset/</code>-kansioon. Käsittely käynnistyy, kun muutos viedään <code>main</code>-haaraan – tai kun työ kuljetetaan käsin GitHub Actionsissa.</p>
+            <h2 id="format-heading">RSS-syötteistä tekstiksi</h2>
+            <p>Lähdeluettelo on tiedostossa <code>uutiset/lahteet.json</code>. GitHub Actions hakee syötteiden uusimmat artikkelit, poimii niiden leipätekstin ja tallentaa ne <code>uutiset/</code>-kansioon. Voit myös lisätä oman tekstitiedoston samaan kansioon.</p>
             <p>Käsittely on idempotenttinen: jo julkaistuja artikkeleita ei lähetetä mallille uudelleen. Jos tiivistelmän luonti epäonnistuu, artikkeli jää odottamaan seuraavaa ajoa.</p>
           </div>
           <div class="code-card" aria-label="Esimerkki artikkelitiedoston muodosta">
-            <div class="code-card-head"><span>uutiset/2026-07-22-esimerkki.txt</span><span class="code-dots" aria-hidden="true">● ● ●</span></div>
-            <pre><code>Lähde: kotimaa
-Päivä: 2026-07-22
-Kello: 10:15
+            <div class="code-card-head"><span>uutiset/highfikotimaa_2026-12-16_a1b2c3d4.txt</span><span class="code-dots" aria-hidden="true">● ● ●</span></div>
+            <pre><code>Lähde: highfikotimaa
+Päivä: 2026-12-16
+Kello: 20:05
 Linkki: https://example.fi/juttu
-Otsikko: Jutun alkuperäinen otsikko
+Otsikko: Jutun otsikko RSS-syötteestä
 
-Tähän jutun leipäteksti. Voit kirjoittaa
-useita kappaleita ja rivinvaihtoja.</code></pre>
+Tähän jutun leipäteksti. Artikkelin teksti
+poimitaan automaattisesti alkuperäiseltä sivulta.</code></pre>
           </div>
         </section>
 
@@ -355,6 +355,10 @@ useita kappaleita ja rivinvaihtoja.</code></pre>
           <p class="overline">Hyvä tietää</p>
           <h2 id="faq-heading">Usein kysytyt kysymykset</h2>
           <div class="faq-list">
+            <details>
+              <summary>Mistä jutut tulevat?</summary>
+              <p>Nahkanews hakee otsikot ja linkit high.fi-palvelun RSS-syötteistä. GitHub Actions avaa jokaisen uuden artikkelin, poimii päätekstin talteen ja tallentaa sen repoon. Haku on ajastettu ja käynnistyy myös käsin tai uusien lähteiden muokkauksen yhteydessä.</p>
+            </details>
             <details>
               <summary>Onko tiivistelmä luotettava?</summary>
               <p>Tiivistelmä on parhaimmillaan nopea tapa hahmottaa aihe, mutta kielimalli voi tehdä virheitä. Siksi jokaisen jutun yhteydessä näytetään alkuperäiset lähteet ja faktatarkistuksen keskustelunavaus. Tarkista tärkeät tiedot aina alkuperäisestä jutusta.</p>
@@ -369,7 +373,7 @@ useita kappaleita ja rivinvaihtoja.</code></pre>
             </details>
             <details>
               <summary>Voiko sivuston julkaista omalla GitHub-tilillä?</summary>
-              <p>Kyllä. Repo sisältää valmiin GitHub Actions -työnkulun, joka käsittelee uudet artikkelit, tallentaa JSON-datan ja julkaisee staattisen sivuston GitHub Pagesiin. Tarvitset vain NVIDIA API -avaimen GitHubin salaisuuksiin.</p>
+              <p>Kyllä. Repo sisältää valmiin GitHub Actions -työnkulun, joka hakee uudet artikkelit RSS-syötteistä, tiivistää ne, tallentaa JSON-datan ja julkaisee staattisen sivuston GitHub Pagesiin. Tarvitset vain NVIDIA API -avaimen GitHubin salaisuuksiin.</p>
             </details>
           </div>
         </section>

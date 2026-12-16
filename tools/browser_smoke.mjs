@@ -516,7 +516,7 @@ try {
       faq: document.querySelectorAll('.faq-list details').length,
       overflow: document.documentElement.scrollWidth <= window.innerWidth + 1
     })`);
-    assert(about.steps === 4 && about.faq === 4, "tietoa-sivun sisältö puuttuu");
+    assert(about.steps === 4 && about.faq === 5, "tietoa-sivun sisältö puuttuu");
     assert(about.title.includes("Miten tämä syntyy"), "tietoa-sivun otsikko puuttuu");
     assert(about.overflow, "tietoa-sivulla on vaakavieritys");
     await screenshot("about-light-desktop-full.png", { fullPage: true });
