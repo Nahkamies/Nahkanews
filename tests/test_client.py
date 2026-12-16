@@ -159,6 +159,7 @@ class NvidiaClientTests(unittest.TestCase):
         self.assertEqual(request["payload"]["max_tokens"], 123)
         self.assertEqual(request["payload"]["temperature"], 0.3)
         self.assertIs(request["payload"]["stream"], False)
+        self.assertNotIn("thinking", request["payload"])
         self.assertEqual(
             request["payload"]["messages"],
             [
@@ -183,6 +184,28 @@ class NvidiaClientTests(unittest.TestCase):
         client = NvidiaNIM(self.settings(api_key=""))
         self.assertIsNone(client.complete("S", "U"))
         self.assertEqual(_NimHandler.requests, [])
+
+    def test_deepseek_requests_disable_thinking_mode(self) -> None:
+        captured: dict = {}
+
+        def opener(request, timeout=0):
+            captured["url"] = request.full_url
+            captured["payload"] = json.loads(request.data.decode("utf-8"))
+            return FakeResponse(
+                {
+                    "choices": [{"message": {"content": "Vastaus"}}],
+                    "usage": {"total_tokens": 12},
+                }
+            )
+
+        client = NvidiaNIM(
+            Settings(api_key="test-secret", base_url="https://api.deepseek.com"),
+            opener=opener,
+        )
+        self.assertEqual(client.complete("S", "U"), "Vastaus")
+        self.assertEqual(captured["url"], "https://api.deepseek.com/chat/completions")
+        self.assertEqual(captured["payload"]["model"], "deepseek-flash")
+        self.assertEqual(captured["payload"]["thinking"], {"type": "disabled"})
 
 
 if __name__ == "__main__":

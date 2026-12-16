@@ -54,7 +54,7 @@ class PipelineError(RuntimeError):
 
 
 class ConfigurationError(PipelineError):
-    """Required configuration (usually NVIDIA_API_KEY) is missing."""
+    """Required configuration (usually NAHKANEWS_API_KEY or DEEPSEEK_API_KEY) is missing."""
 
 
 @dataclass(frozen=True)
@@ -423,7 +423,7 @@ class NewsProcessor:
     # ---- LLM helpers ----------------------------------------------------
     def _complete(self, system_prompt: str, user_prompt: str, max_tokens: int) -> str | None:
         if self.llm is None:
-            raise ConfigurationError("NVIDIA_API_KEY puuttuu; tiivistämistä ei voi tehdä.")
+            raise ConfigurationError("LLM API -avain puuttuu; tiivistämistä ei voi tehdä.")
         try:
             return self.llm.complete(system_prompt, user_prompt, max_tokens=max_tokens)
         except Exception as exc:
@@ -663,8 +663,9 @@ class NewsProcessor:
             return report
         if self.llm is None:
             raise ConfigurationError(
-                "NVIDIA_API_KEY puuttuu. Lisää se ympäristömuuttujaan tai GitHub "
-                "Actions -salaisuuksiin."
+                "LLM API -avain puuttuu. Lisää DEEPSEEK_API_KEY tai "
+                "NAHKANEWS_API_KEY ympäristömuuttujaan tai GitHub Actions "
+                "-salaisuuksiin."
             )
 
         processed = self.load_state()

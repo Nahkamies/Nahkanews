@@ -79,12 +79,12 @@ jobs:
       - name: Koosta uudet tiivistelmät
         id: summarize
         # Keep fetched articles and publish existing content even while the
-        # NVIDIA API is temporarily unavailable; the job still fails at the end.
+        # LLM API is temporarily unavailable; the job still fails at the end.
         continue-on-error: true
         env:
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-          NIM_MODEL: ${{ vars.NIM_MODEL }}
-          NIM_BASE_URL: ${{ vars.NIM_BASE_URL }}
+          NAHKANEWS_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          NAHKANEWS_MODEL: ${{ vars.NAHKANEWS_MODEL }}
+          NAHKANEWS_API_BASE: ${{ vars.NAHKANEWS_API_BASE }}
           NAHKANEWS_MAX_ARTICLES: ${{ vars.NAHKANEWS_MAX_ARTICLES }}
           NAHKANEWS_SIMILARITY_THRESHOLD: ${{ vars.NAHKANEWS_SIMILARITY_THRESHOLD }}
           NAHKANEWS_SEARCH: ${{ vars.NAHKANEWS_SEARCH }}

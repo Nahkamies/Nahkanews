@@ -7,8 +7,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
-DEFAULT_MODEL = "z-ai/glm-5.3-flash"
-DEFAULT_BASE_URL = "https://integrate.api.nvidia.com/v1"
+DEFAULT_MODEL = "deepseek-flash"
+DEFAULT_BASE_URL = "https://api.deepseek.com"
 
 
 @dataclass(frozen=True)
@@ -51,9 +51,22 @@ class Settings:
             articles_dir=Path(articles_dir),
             site_dir=Path(site_dir),
             state_path=Path(os.getenv("NAHKANEWS_STATE", "state/processed.json")),
-            api_key=os.getenv("NVIDIA_API_KEY", "").strip(),
-            base_url=(os.getenv("NIM_BASE_URL") or DEFAULT_BASE_URL).strip(),
-            model=(os.getenv("NIM_MODEL") or DEFAULT_MODEL).strip(),
+            api_key=(
+                os.getenv("NAHKANEWS_API_KEY")
+                or os.getenv("DEEPSEEK_API_KEY")
+                or os.getenv("NVIDIA_API_KEY")
+                or ""
+            ).strip(),
+            base_url=(
+                os.getenv("NAHKANEWS_API_BASE")
+                or os.getenv("NIM_BASE_URL")
+                or DEFAULT_BASE_URL
+            ).strip(),
+            model=(
+                os.getenv("NAHKANEWS_MODEL")
+                or os.getenv("NIM_MODEL")
+                or DEFAULT_MODEL
+            ).strip(),
             max_articles=max_articles,
             similarity_threshold=threshold,
             search_enabled=os.getenv("NAHKANEWS_SEARCH", "1").strip().lower()

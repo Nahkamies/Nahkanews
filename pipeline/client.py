@@ -1,4 +1,4 @@
-"""Small NVIDIA NIM client using only the Python standard library."""
+"""Small OpenAI-compatible chat client using only the Python standard library."""
 
 from __future__ import annotations
 
@@ -91,7 +91,11 @@ class RateLimiter:
 
 
 class NvidiaNIM:
-    """OpenAI-compatible chat completion client for NVIDIA's NIM endpoint."""
+    """OpenAI-compatible chat completion client.
+
+    The historical class name is kept for API compatibility. It supports
+    DeepSeek (the default) and other OpenAI-compatible endpoints.
+    """
 
     def __init__(
         self,
@@ -113,7 +117,7 @@ class NvidiaNIM:
     ) -> str | None:
         """Return the assistant text, or ``None`` after a handled API error."""
         if not self.settings.api_key:
-            LOG.error("NVIDIA_API_KEY puuttuu.")
+            LOG.error("LLM API -avain puuttuu (NAHKANEWS_API_KEY / DEEPSEEK_API_KEY).")
             return None
 
         for attempt in range(1, self.settings.max_retries + 1):
@@ -132,6 +136,11 @@ class NvidiaNIM:
                 "max_tokens": max_tokens,
                 "stream": False,
             }
+            if "api.deepseek.com" in self.settings.base_url.lower():
+                # DeepSeek V4 thinking mode is on by default. These prompts
+                # need short structured answers, so non-thinking is faster,
+                # cheaper and returns the whole budget as ``content``.
+                payload["thinking"] = {"type": "disabled"}
             request = Request(
                 f"{self.settings.base_url.rstrip('/')}/chat/completions",
                 data=json.dumps(payload).encode("utf-8"),
@@ -163,12 +172,12 @@ class NvidiaNIM:
                 retry_after = _retry_after_seconds(exc)
                 if exc.code == 429 and attempt < self.settings.max_retries:
                     wait = retry_after if retry_after is not None else 30
-                    LOG.warning("NIM-kiintiö täynnä, odotetaan %s s.", wait)
+                    LOG.warning("LLM API -kiintiö täynnä, odotetaan %s s.", wait)
                     self.sleep(wait)
                     continue
                 detail = _http_error_detail(exc)
                 LOG.error(
-                    "NIM API -virhe (HTTP %s): %s%s",
+                    "LLM API -virhe (HTTP %s): %s%s",
                     exc.code,
                     exc.reason,
                     f" – {detail}" if detail else "",
@@ -177,13 +186,13 @@ class NvidiaNIM:
             except (URLError, TimeoutError, OSError) as exc:
                 if attempt < self.settings.max_retries:
                     wait = min(2**attempt, 10)
-                    LOG.warning("NIM-yhteysvirhe (%s), yritetään uudelleen.", exc)
+                    LOG.warning("LLM API -yhteysvirhe (%s), yritetään uudelleen.", exc)
                     self.sleep(wait)
                     continue
-                LOG.error("NIM-yhteysvirhe: %s", exc)
+                LOG.error("LLM API -yhteysvirhe: %s", exc)
                 return None
             except (KeyError, IndexError, TypeError, ValueError) as exc:
-                LOG.error("NIM-vastauksen muoto oli odottamaton: %s", exc)
+                LOG.error("LLM API -vastauksen muoto oli odottamaton: %s", exc)
                 return None
         return None
 
