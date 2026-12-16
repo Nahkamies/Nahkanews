@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-14-aleksanteri-kivimaki-pysyy-etsintakuulutettuna",
+  "title": "Aleksanteri Kivimäki pysyy etsintäkuulutettuna, vaikka ottaisi yhteyttä viranomaisiin",
+  "summary": "Rikosseuraamuslaitoksen mukaan Aleksanteri Kivimäki pysyy etsintäkuulutettuna, vaikka hän ottaisi yhteyttä viranomaisiin. Etsintäkuulutus puretaan vasta, kun hänet tavoitetaan fyysisesti tai hän saapuu vankilaan. Rikosseuraamuslaitoksella on tällä hetkellä noin 60 kansainvälistä etsintäkuulutusta.",
+  "created_at": "2026-07-14T20:15:00Z",
+  "date": "2026-07-14",
+  "time": "11:10",
+  "published_at": "2026-07-14T11:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Kotimaa",
+      "original_title": "Aleksanteri Kivimäki pysyy etsintäkuulutettuna, vaikka hän ottaisi yhteyttä viranomaisiin.",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3223705860&src=rss",
+      "date": "2026-07-14",
+      "time": "11:10",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu siteeraa Rikosseuraamuslaitoksen virkamiehen selvitystä etsintäkuulutuksen ehdoista ja esittää asian ilman omaa kannanottoa.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Aleksanteri Kivimäki",
+        "url": "https://en.wikipedia.org/wiki/Aleksanteri_Kivim%C3%A4ki"
+      },
+      {
+        "title": "Vastaamo data breach",
+        "url": "https://en.wikipedia.org/wiki/Vastaamo_data_breach"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kivimäki pysyy etsintäkuulutettuna, vaikka ottaisi yhteyttä viranomaisiin.",
+        "Etsintäkuulutus puretaan vasta, kun hänet tavoitetaan fyysisesti tai hän saapuu vankilaan.",
+        "Rikosseuraamuslaitoksella on noin 60 kansainvälistä etsintäkuulutusta."
+      ],
+      "queries": [
+        "Aleksanteri Kivimäki etsintäkuulutus",
+        "Rikosseuraamuslaitos kansainväliset etsintäkuulutukset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

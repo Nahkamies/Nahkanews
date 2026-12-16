@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-14-hikisia-oita-luvassa-lampo-ei-helita-edes-yolla",
+  "title": "Hikisiä öitä luvassa – lämpö ei hellitä kaikkialla edes yöllä",
+  "summary": "Sää on poutaista suurimmassa osassa Suomea, ja päivälämpötilat kohoavat 20–26 asteeseen etelärannikolta Etelä-Lappiin. Pohjoisessa on pilvisempää, ja päivälämpötilat jäävät enimmäkseen 15–20 asteeseen. Lämpimien vesistöjen lähellä voi esiintyä trooppisia öitä.",
+  "created_at": "2026-07-14T20:15:00Z",
+  "date": "2026-07-14",
+  "time": "06:37",
+  "published_at": "2026-07-14T06:37:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Kotimaa",
+      "original_title": "Hikisiä öitä luvassa – näillä alueilla lämpö ei hellitä edes yöllä",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3223623389&src=rss",
+      "date": "2026-07-14",
+      "time": "06:37",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Sääennuste ja lämpötila-arviot esitetään neutraalisti ilman kirjoittajan omaa kantaa.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Trooppinen yö",
+        "url": "https://fi.wikipedia.org/wiki/Trooppinen_y%C3%B6"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suurimmassa osassa Suomea päivälämpötilat ovat 20–26 astetta.",
+        "Pohjoisessa päivälämpötilat jäävät enimmäkseen 15–20 asteeseen.",
+        "Trooppisia öitä voi esiintyä lämpimien vesistöjen lähellä."
+      ],
+      "queries": [
+        "trooppiset yöt Suomi ennuste heinäkuu 2026",
+        "lämpötilaennuste 20–26 astetta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-14-vr-myy-yksityisille-toimijoille-ison-eran-kalustoa",
+  "title": "VR myy yksityisille raideliikenteen toimijoille ison erän kalustoa syksyllä",
+  "summary": "VR myy syksyllä 33 dieselveturia, 8 sähköveturia ja 41 tavaravaunua. Ostajaehdokkaita on ilmoittautunut kymmenkunta, ja monet heistä ovat logistiikka-alan yrityksiä. VR on myynyt kalustoa kolmen vuoden ajan, ja edellinen huutokauppa järjestettiin viime syksynä. Yhtiö on hankkinut tilalle 60 uudempaa veturia.",
+  "created_at": "2026-07-14T20:15:00Z",
+  "date": "2026-07-14",
+  "time": "08:07",
+  "published_at": "2026-07-14T08:07:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Etelä-Savo",
+      "original_title": "VR myy yksityisille raideliikenteen toimijoille ison erän kalustoa syksyllä",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3223654976&src=rss",
+      "date": "2026-07-14",
+      "time": "08:07",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu luettelee kalustomyynnin määrät ja aikataulun sekä taustoittaa ostajaehdokkaita neutraalisti.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "VR-yhtymä",
+        "url": "https://fi.wikipedia.org/wiki/VR-yhtym%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "VR myy 33 dieselveturia, 8 sähköveturia ja 41 tavaravaunua.",
+        "Ostajaehdokkaita on ilmoittautunut kymmenkunta.",
+        "VR on myynyt kalustoa kolmen vuoden ajan."
+      ],
+      "queries": [
+        "VR kaluston myynti 2026",
+        "VR huutokauppa veturit"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

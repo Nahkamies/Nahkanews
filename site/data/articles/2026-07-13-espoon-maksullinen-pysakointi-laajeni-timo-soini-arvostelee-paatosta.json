@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-13-espoon-maksullinen-pysakointi-laajeni-timo-soini-arvostelee-paatosta",
+  "title": "Espoon maksullinen pysäköinti laajeni – Timo Soini arvostelee päätöstä",
+  "summary": "Espoon kaupunginhallitus on laajentanut maksullista tienvarsipysäköintiä viiteen kaupunkikeskukseen sekä metro- ja junaradan varren asemien ympäristöihin. Entinen ulkoministeri Timo Soini ilmoitti blogissaan olevansa päätöksestä hyvin vihainen ja vaati maksullisesta pysäköinnistä luopumista. Soini syytti Espoon kokoomuslaista johtoa punavihreiden kelkkaan lähtemisestä ja kertoi aikomuksestaan välttää maksullisia parkkipaikkoja.",
+  "created_at": "2026-07-13T20:15:00Z",
+  "date": "2026-07-13",
+  "time": "21:39",
+  "published_at": "2026-07-13T21:39:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Kotimaa",
+      "original_title": "Espoon liikennemerkki herätti Timo Soinin raivostumisen",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3223483314&src=rss",
+      "date": "2026-07-13",
+      "time": "21:39",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu raportoi kaupunginhallituksen päätöksestä ja Soinin julkisesta reaktiosta. Suorat sitaatit nostavat sävyä, mutta kirjoittaja ei esitä omaa arviotaan.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Espoo",
+        "url": "https://fi.wikipedia.org/wiki/Espoo"
+      },
+      {
+        "title": "Timo Soini",
+        "url": "https://fi.wikipedia.org/wiki/Timo_Soini"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Maksullinen tienvarsipysäköinti laajeni Espoossa viiteen kaupunkikeskukseen.",
+        "Timo Soini vaatii maksullisesta pysäköinnistä luopumista.",
+        "Soini arvosteli päätöksestä Espoon kokoomuslaista johtoa."
+      ],
+      "queries": [
+        "Espoo maksullinen pysäköinti 2026",
+        "Timo Soini pysäköinti Espoo"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

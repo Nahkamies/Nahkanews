@@ -1,0 +1,222 @@
+"""Validate the JSON contract, local assets and accidental secret leaks.
+
+Run by CI before anything is committed or deployed:
+    python scripts/validate_site.py
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = ROOT / "site"
+DATA = SITE / "data"
+ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]{0,120}$")
+SECRET_PATTERNS = [
+    re.compile(r"nvapi-[A-Za-z0-9_-]{16,}"),
+    re.compile(r"sk-[A-Za-z0-9_-]{24,}"),
+]
+
+
+def is_http_url(value: object) -> bool:
+    if not isinstance(value, str) or not value.strip():
+        return False
+    parsed = urlparse(value)
+    return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+
+
+def is_iso_timestamp(value: object) -> bool:
+    if not isinstance(value, str) or not value:
+        return False
+    try:
+        datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return True
+    except ValueError:
+        return False
+
+
+class Problems:
+    def __init__(self) -> None:
+        self.items: list[str] = []
+
+    def add(self, message: str) -> None:
+        self.items.append(message)
+
+    def check(self, condition: bool, message: str) -> None:
+        if not condition:
+            self.add(message)
+
+
+def validate() -> Problems:
+    problems = Problems()
+    required = [
+        SITE / "index.html",
+        SITE / "assets" / "styles.css",
+        SITE / "assets" / "app.js",
+        SITE / "assets" / "favicon.svg",
+        SITE / "404.html",
+        SITE / ".nojekyll",
+        DATA / "index.json",
+    ]
+    for path in required:
+        problems.check(path.is_file(), f"Puuttuva tiedosto: {path.relative_to(ROOT)}")
+    if problems.items:
+        return problems
+
+    try:
+        index = json.loads((DATA / "index.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        problems.add(f"data/index.json ei ole kelvollista JSONia: {exc}")
+        return problems
+    problems.check(isinstance(index, dict), "Indeksin juuren pitää olla objekti.")
+    if not isinstance(index, dict):
+        return problems
+    entries = index.get("articles")
+    problems.check(isinstance(entries, list), "Indeksistä puuttuu articles-lista.")
+    if not isinstance(entries, list):
+        return problems
+    problems.check(index.get("count") == len(entries), "Indeksin count ei täsmää.")
+    problems.check(is_iso_timestamp(index.get("generated_at")), "generated_at puuttuu tai on virheellinen.")
+
+    seen_ids: set[str] = set()
+    for number, entry in enumerate(entries):
+        prefix = f"Indeksi[{number}]"
+        if not isinstance(entry, dict):
+            problems.add(f"{prefix}: jutun pitää olla objekti.")
+            continue
+        article_id = entry.get("id", "")
+        problems.check(bool(ID_PATTERN.fullmatch(str(article_id))), f"{prefix}: virheellinen id {article_id!r}.")
+        if article_id in seen_ids:
+            problems.add(f"{prefix}: id {article_id!r} esiintyy kahdesti.")
+        seen_ids.add(str(article_id))
+        for field in ("title", "summary", "category"):
+            problems.check(
+                isinstance(entry.get(field), str) and bool(str(entry.get(field)).strip()),
+                f"{prefix}: {field} puuttuu tai on tyhjä.",
+            )
+        problems.check(
+            isinstance(entry.get("source_count"), int) and int(entry["source_count"]) >= 1,
+            f"{prefix}: source_count on virheellinen.",
+        )
+        detail_path = DATA / "articles" / f"{article_id}.json"
+        if not detail_path.is_file():
+            problems.add(f"{prefix}: artikkelitiedosto puuttuu: {detail_path.name}")
+            continue
+        try:
+            article = json.loads(detail_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            problems.add(f"{prefix}: artikkelitiedosto ei ole JSONia: {exc}")
+            continue
+        if not isinstance(article, dict):
+            problems.add(f"{prefix}: artikkelin juuri ei ole objekti.")
+            continue
+        problems.check(article.get("id") == article_id, f"{prefix}: artikkelin id ei täsmää indeksiin.")
+        problems.check(article.get("title") == entry.get("title"), f"{prefix}: otsikko ei täsmää indeksiin.")
+        problems.check(article.get("summary") == entry.get("summary"), f"{prefix}: tiivistelmä ei täsmää indeksiin.")
+        problems.check(is_iso_timestamp(article.get("created_at")), f"{prefix}: created_at puuttuu tai on virheellinen.")
+        sources = article.get("sources")
+        problems.check(isinstance(sources, list) and len(sources) > 0, f"{prefix}: lähteet puuttuvat.")
+        if isinstance(sources, list):
+            problems.check(len(sources) == entry.get("source_count"), f"{prefix}: lähdemäärä ei täsmää.")
+            for source_number, source in enumerate(sources):
+                if not isinstance(source, dict):
+                    problems.add(f"{prefix}: lähde {source_number + 1} ei ole objekti.")
+                    continue
+                problems.check(
+                    bool(str(source.get("original_title") or source.get("title") or "").strip()),
+                    f"{prefix}: lähteen {source_number + 1} otsikko puuttuu.",
+                )
+                if source.get("url"):
+                    problems.check(
+                        is_http_url(source.get("url")),
+                        f"{prefix}: lähteen {source_number + 1} linkki ei ole http(s)-osoite.",
+                    )
+        analysis = article.get("analysis")
+        problems.check(isinstance(analysis, dict), f"{prefix}: analysis puuttuu.")
+        if isinstance(analysis, dict):
+            fact = analysis.get("fact_check")
+            problems.check(isinstance(fact, dict), f"{prefix}: fact_check puuttuu.")
+            if isinstance(fact, dict):
+                problems.check(isinstance(fact.get("claims"), list), f"{prefix}: claims ei ole lista.")
+                problems.check(isinstance(fact.get("queries"), list), f"{prefix}: queries ei ole lista.")
+                for result_number, result in enumerate(fact.get("results") or []):
+                    if isinstance(result, dict) and result.get("url"):
+                        problems.check(
+                            is_http_url(result.get("url")),
+                            f"{prefix}: hakutuloksen {result_number + 1} linkki on virheellinen.",
+                        )
+            for link in analysis.get("wikipedia") or []:
+                if isinstance(link, dict) and link.get("url"):
+                    problems.check(
+                        is_http_url(link.get("url")),
+                        f"{prefix}: Wikipedia-linkki on virheellinen.",
+                    )
+
+    # Orphan article JSON files are not served but signal a broken index.
+    detail_dir = DATA / "articles"
+    if detail_dir.exists():
+        for path in sorted(detail_dir.glob("*.json")):
+            problems.check(
+                path.stem in seen_ids,
+                f"Indeksistä puuttuva artikkelitiedosto: {path.name}",
+            )
+
+    # The static page must stay dependency-free: no remote CSS, fonts or JS.
+    html = (SITE / "index.html").read_text(encoding="utf-8")
+    for tag in re.findall(r"<(?:script|link|img)\b[^>]*>", html, flags=re.IGNORECASE):
+        for attribute in ("src", "href"):
+            match = re.search(rf'\b{attribute}="([^"]+)"', tag, flags=re.IGNORECASE)
+            if match and not match.group(1).startswith(("assets/", "#")):
+                problems.add(f"index.html sisältää ulkoisen tai odottamattoman resurssin: {match.group(0)}")
+    for asset in ("site/assets/styles.css", "site/assets/app.js"):
+        text = (ROOT / asset).read_text(encoding="utf-8")
+        problems.check(
+            not re.search(r"https?://", text)
+            or (asset.endswith("app.js") and set(re.findall(r"https?://[^\s'\"`)]+", text)) <= {"http://www.w3.org/2000/svg"}),
+            f"{asset} sisältää ulkoisen URL:n.",
+        )
+    problems.check(
+        "fonts.googleapis" not in html
+        and "cdn." not in html.lower(),
+        "Sivusto yrittää ladata ulkoisia kirjastoja.",
+    )
+
+    # Never allow an API key pasted from the original script into the repo.
+    skip_dirs = {".git", "__pycache__", ".venv"}
+    checked_suffixes = {".py", ".md", ".yml", ".yaml", ".json", ".js", ".html", ".css", ".txt"}
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or any(part in skip_dirs for part in path.parts):
+            continue
+        if path.suffix.lower() not in checked_suffixes:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (OSError, UnicodeError):
+            continue
+        for pattern in SECRET_PATTERNS:
+            if pattern.search(text):
+                problems.add(f"Mahdollinen API-avain tiedostossa {path.relative_to(ROOT)}. Poista avain reposta!")
+                break
+
+    return problems
+
+
+def main() -> int:
+    problems = validate()
+    if problems.items:
+        print("Sivuston validointi epäonnistui:", file=sys.stderr)
+        for item in problems.items:
+            print(f"  - {item}", file=sys.stderr)
+        return 1
+    index = json.loads((DATA / "index.json").read_text(encoding="utf-8"))
+    print(f"OK: {index['count']} juttua, JSON-rakenne ja paikalliset assetit kunnossa.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

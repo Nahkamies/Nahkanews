@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-13-autiotalossa-asuva-laura-sai-vihdoin-naapurin",
+  "title": "Autiotalossa asuva Laura sai vihdoin naapurin",
+  "summary": "Laura Kankaanpää asui vuoden ajan kerrostalossa ilman naapuria. Nyt hän ja hänen puolisonsa ovat päässeet muuttamaan uuteen asuntoon, jossa on naapureita. Taloyhtiö nousi aiemmin otsikoihin, koska sen 109 asunnosta vain yksi oli asuttuna. Kankaanpää ja hänen puolisonsa asuvat asunnossa vuokralla, ja hänen vanhempansa omistavat sen.",
+  "created_at": "2026-07-13T20:15:00Z",
+  "date": "2026-07-13",
+  "time": "20:10",
+  "published_at": "2026-07-13T20:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Kotimaa",
+      "original_title": "Autiotalossa asuva Laura sai vihdoin naapurin",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3223465409&src=rss",
+      "date": "2026-07-13",
+      "time": "20:10",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu kertoo yksittäisen asukkaan kokemuksesta ja antaa taustatietoa asuntomarkkinatilanteesta ilman kirjoittajan omaa kannanottoa.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Tapanila",
+        "url": "https://fi.wikipedia.org/wiki/Tapanila"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Laura Kankaanpää asui vuoden ajan kerrostalossa ilman naapuria.",
+        "Taloyhtiön 109 asunnosta vain yksi oli ollut asuttuna.",
+        "Kankaanpää ja hänen puolisonsa asuvat asunnossa vuokralla, ja hänen vanhempansa omistavat sen."
+      ],
+      "queries": [
+        "Tapanila tyhjä kerrostalo 109 asuntoa",
+        "Laura Kankaanpää Tapanila naapuri"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

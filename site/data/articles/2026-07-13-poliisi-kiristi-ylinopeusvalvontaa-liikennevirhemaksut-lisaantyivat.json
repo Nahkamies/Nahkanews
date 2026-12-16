@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-13-poliisi-kiristi-ylinopeusvalvontaa-liikennevirhemaksut-lisaantyivat",
+  "title": "Poliisi kiristi ylinopeusvalvontaa – liikennevirhemaksut lisääntyivät yli 80 prosenttia",
+  "summary": "Poliisi kiristi viime kesänä ylinopeuksien valvontaa, minkä jälkeen määrättyjen liikennevirhemaksujen määrä kasvoi yli 82 prosenttia. Valvontaa tehostettiin erityisesti koulujen ja päiväkotien lähistöllä. Liikkuvien yksiköiden määrä yli kaksinkertaistui, ja niiden seurauksena määrättyjen maksujen määrä kasvoi lähes 123 prosenttia.",
+  "created_at": "2026-07-13T20:15:00Z",
+  "date": "2026-07-13",
+  "time": "18:40",
+  "published_at": "2026-07-13T18:40:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Keski-Suomi",
+      "original_title": "Poliisi kiristi ylinopeuksien valvontaa - seurauksena kasvu liikennevirhemaksujen määrässä",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3223414005&src=rss",
+      "date": "2026-07-13",
+      "time": "18:40",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu nojaa poliisin lukuihin valvonnan tehostamisesta ja sen seurauksista. Tulkinta on vähäistä ja sävy on raportoiva.",
+      "raw": null
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Liikennevirhemaksujen määrä kasvoi yli 82 prosenttia valvonnan kiristämisen jälkeen.",
+        "Liikkuvien yksiköiden määrä yli kaksinkertaistui.",
+        "Valvontaa tehostettiin erityisesti koulujen ja päiväkotien lähellä."
+      ],
+      "queries": [
+        "liikennevirhemaksut kasvu 82 prosenttia",
+        "poliisi liikkuvat valvontayksiköt 2025"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

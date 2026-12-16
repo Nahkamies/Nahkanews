@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-22-poliisi-takavarikoi-mikkelissa-15-kiloa-epailtya-amfetamiinia",
+  "title": "Poliisi takavarikoi Mikkelissä 1,5 kiloa epäiltyä amfetamiinia",
+  "summary": "Etelä-Suomen poliisi on takavarikoinut Mikkelissä 1,5 kilogrammaa epäiltyä amfetamiinia. Määrä vastaa noin 15 000 käyttöannosta. Tapausta tutkitaan törkeänä huumausainerikoksena, ja sama henkilö on vangittu myös ampumistapauksen vuoksi.",
+  "created_at": "2026-07-22T20:15:00Z",
+  "date": "2026-07-22",
+  "time": "22:22",
+  "published_at": "2026-07-22T22:22:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Etelä-Savo",
+      "original_title": "Etelä-Suomen poliisi teki Mikkelissä merkittävän huumetakavarikon",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3226602062&src=rss",
+      "date": "2026-07-22",
+      "time": "22:22",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu esittää poliisin tiedot takavarikon määrästä, rikosnimikkeestä ja tutkinnan etenemisestä ilman arvioivia ilmauksia.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Mikkeli",
+        "url": "https://fi.wikipedia.org/wiki/Mikkeli"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mikkelistä takavarikoitiin 1,5 kilogrammaa epäiltyä amfetamiinia.",
+        "Takavarikon määrä vastaa noin 15 000 käyttöannosta.",
+        "Tapausta tutkitaan törkeänä huumausainerikoksena."
+      ],
+      "queries": [
+        "Mikkeli amfetamiini takavarikko heinäkuu 2026",
+        "Etelä-Suomen poliisi Mikkeli huumetakavarikko"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

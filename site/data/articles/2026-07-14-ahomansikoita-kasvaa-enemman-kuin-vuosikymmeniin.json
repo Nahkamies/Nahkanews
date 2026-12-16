@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-14-ahomansikoita-kasvaa-enemman-kuin-vuosikymmeniin",
+  "title": "Ahomansikoita kasvaa enemmän kuin vuosikymmeniin",
+  "summary": "Tänä kesänä ahomansikoita kasvaa enemmän kuin vuosikymmeniin. Kasvitutkijan pihassa satoa on riittänyt jopa jääkaappiin asti. Pohjoisimmat kasvupaikat sijaitsevat Keski-Lapissa, joten satokausi jatkuu Suomessa vielä pitkään. Lajin määrä on kuitenkin ollut vähenemään päin jo pitkään.",
+  "created_at": "2026-07-14T20:15:00Z",
+  "date": "2026-07-14",
+  "time": "10:10",
+  "published_at": "2026-07-14T10:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Kotimaa",
+      "original_title": "Ahomansikoita kasvaa enemmän kuin vuosikymmeniin",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3223690045&src=rss",
+      "date": "2026-07-14",
+      "time": "10:10",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu kertoo ajankohtaisesta marjasatotilanteesta ja nojaa asiantuntijan havaintoihin. Se ei esitä kirjoittajan omaa kantaa.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Ahomansikka",
+        "url": "https://fi.wikipedia.org/wiki/Ahomansikka"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ahomansikoita kasvaa tänä kesänä enemmän kuin vuosikymmeniin.",
+        "Pohjoisimmat ahomansikat kasvavat Keski-Lapissa.",
+        "Ahomansikoiden määrä on vähentynyt pitkällä aikavälillä."
+      ],
+      "queries": [
+        "ahomansikka sato 2026",
+        "ahomansikka elinympäristö väheneminen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-14-saynatsalon-kinkosalmen-sillan-korjaus-alkaa-heinakuussa",
+  "title": "Säynätsalon Kinkosalmen sillan korjaus alkaa heinäkuussa",
+  "summary": "Säynätsalon Kinkosalmen sillan korjaus alkaa heinäkuussa. Työmaan valmistelutyöt käynnistyvät keskiviikkona 15.7., ja muuttuneet liikennejärjestelyt tulevat voimaan maanantaista 20.7. alkaen Kinkovuorentiellä. Sillalta korjataan betonirakenteita ja kannen vesieristeitä sekä uusitaan kaiteita. Jyväskylän kaupungin tilaaman urakan toteuttaa Oteran Oy.",
+  "created_at": "2026-07-14T20:15:00Z",
+  "date": "2026-07-14",
+  "time": "10:07",
+  "published_at": "2026-07-14T10:07:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Keski-Suomi",
+      "original_title": "Säynätsalon Kinkosalmen sillan korjaus alkaa 20.7. ja vaikuttaa sillan liikennejärjestelyihin (Jyväskylän kaupunki)",
+      "url": "https://high.fi/rd.cfm?rid=1787&sid=3223689933&src=rss",
+      "date": "2026-07-14",
+      "time": "10:07",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Juttu välittää viranomaisen tiedot korjausaikataulusta ja liikennejärjestelyistä suoraan ilman toimituksellista tulkintaa.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Säynätsalo",
+        "url": "https://fi.wikipedia.org/wiki/S%C3%A4yn%C3%A4tsalo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sillan korjauksen valmistelutyöt alkavat 15.7.",
+        "Muuttuneet liikennejärjestelyt tulevat voimaan 20.7.",
+        "Urakan toteuttaa Oteran Oy."
+      ],
+      "queries": [
+        "Kinkosalmen silta korjaus 2026",
+        "Säynätsalo Kinkovuorentie liikennejärjestelyt"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

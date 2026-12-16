@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-17-alinopeus-on-kirjoittajan-mukaan-vaarallisempaa-kuin-ylinopeus",
+  "title": "Alinopeus on vaarallisempaa kuin ylinopeus",
+  "summary": "Mielipidekirjoitus ottaa kantaa liikennekeskusteluun ja väittää, että alinopeus on vaarallisempaa kuin ylinopeus. Kirjoittaja viittaa poliisitarkastaja Heikki Ihalaisen arvioon ja perää puuttumista alinopeuteen liikenteessä.",
+  "created_at": "2026-07-17T20:15:00Z",
+  "date": "2026-07-17",
+  "time": "01:47",
+  "published_at": "2026-07-17T01:47:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Keski-Suomi",
+      "original_title": "Alinopeus on vaarallisempaa kuin ylinopeus. Ylinopeus aiheuttaa paljon paljon liikennevahinkoa, kun taas alinopeus aiheuttaa harvaa liikennevahinkoa.",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3224511500&src=rss",
+      "date": "2026-07-17",
+      "time": "01:47",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on selvästi kannanotto, joka rakentuu kirjoittajan omalle väitteelle alinopeuden vaarallisuudesta. Se ei ole neutraali uutisraportti.",
+      "raw": null
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Kirjoituksen mukaan alinopeus on vaarallisempaa kuin ylinopeus.",
+        "Kirjoittaja vetoaa poliisitarkastaja Heikki Ihalaisen arvioon."
+      ],
+      "queries": [
+        "Heikki Ihalainen alinopeus ylinopeus",
+        "alinopeuden vaarallisuus liikenteessä"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

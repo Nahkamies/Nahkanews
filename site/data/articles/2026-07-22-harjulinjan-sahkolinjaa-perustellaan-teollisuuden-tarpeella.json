@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-22-harjulinjan-sahkolinjaa-perustellaan-teollisuuden-tarpeella",
+  "title": "Harjulinjan sähkölinjaa perustellaan teollisuuden ja datakeskusten tarpeella",
+  "summary": "Suunnitteilla oleva Harjulinja kulkisi Kymenlaaksosta pohjoiseen ja välittäisi sähköä muun muassa datakeskuksille ja teollisuudelle. Hanketta vastustava yhdistys pelkää, että linja raivaisi metsää ja muuttaisi maaseudun maisemaa liikaa, ja toivoo asiasta kunnallisia kansanäänestyksiä. Suunnittelun kerrotaan herättäneen runsaasti vastustusta.",
+  "created_at": "2026-07-22T20:15:00Z",
+  "date": "2026-07-22",
+  "time": "22:23",
+  "published_at": "2026-07-22T22:23:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Keski-Suomi",
+      "original_title": "Harjulinjaa, joka halkoisi Suomen Kymenlaaksosta pohjoiseen, tulee tyydyttää datakeskusten ja teollisuuden sähköntarve.",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3226717778&src=rss",
+      "date": "2026-07-22",
+      "time": "22:23",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Juttu taustoittaa sähkölinjahanketta ja asettaa vastustajien pelot rakentamistarpeen rinnalle. Kokonaisuus on neutraali, mutta taustoittava ote tekee siitä analyysin.",
+      "raw": null
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Harjulinja kulkisi Kymenlaaksosta pohjoiseen.",
+        "Hankkeen on tarkoitus välittää sähköä datakeskuksille ja teollisuudelle.",
+        "Linjaa vastustava yhdistys haluaa kunnallisia kansanäänestyksiä."
+      ],
+      "queries": [
+        "Harjulinja sähkölinja Kymenlaakso",
+        "Harjulinja kansanäänestys datakeskukset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,191 @@
+"""Small NVIDIA NIM client using only the Python standard library."""
+
+from __future__ import annotations
+
+import json
+import logging
+import time
+from collections import deque
+from dataclasses import dataclass
+from typing import Callable
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
+from .settings import Settings
+
+LOG = logging.getLogger(__name__)
+
+
+@dataclass(frozen=True)
+class RateLimitDecision:
+    allowed: bool
+    reason: str = ""
+
+
+class RateLimiter:
+    """Sliding-window limits for requests and tokens.
+
+    The limits mirror the original script, but use a monotonic clock so system
+    clock changes cannot leave the worker waiting forever.
+    """
+
+    def __init__(
+        self,
+        settings: Settings,
+        *,
+        clock: Callable[[], float] = time.monotonic,
+        sleep: Callable[[float], None] = time.sleep,
+    ) -> None:
+        self.settings = settings
+        self.clock = clock
+        self.sleep = sleep
+        self.request_times: deque[float] = deque()
+        self.token_times: deque[tuple[float, int]] = deque()
+
+    def _prune(self, window: float) -> None:
+        cutoff = self.clock() - window
+        while self.request_times and self.request_times[0] <= cutoff:
+            self.request_times.popleft()
+        while self.token_times and self.token_times[0][0] <= cutoff:
+            self.token_times.popleft()
+
+    def wait_for_slot(self) -> RateLimitDecision:
+        """Wait until a request fits the per-minute window.
+
+        Returns ``allowed=False`` when a daily budget has been exhausted.
+        """
+        while True:
+            self._prune(86_400)
+            if len(self.request_times) >= self.settings.max_requests_per_day:
+                return RateLimitDecision(False, "Päivän pyyntöraja saavutettu.")
+            tokens_today = sum(n for _, n in self.token_times)
+            if tokens_today >= self.settings.max_tokens_per_day:
+                return RateLimitDecision(False, "Päivän token-raja saavutettu.")
+
+            self._prune(60)
+            now = self.clock()
+            wait_for = 0.0
+            if len(self.request_times) >= self.settings.max_requests_per_minute:
+                wait_for = max(wait_for, 60 - (now - self.request_times[0]) + 0.05)
+            tokens_minute = sum(n for _, n in self.token_times)
+            # The original reserved 500 tokens for the next call. Keep that
+            # conservative reservation so a single call cannot overshoot the
+            # limit before its usage is known.
+            if tokens_minute + 500 >= self.settings.max_tokens_per_minute:
+                if self.token_times:
+                    wait_for = max(
+                        wait_for, 60 - (now - self.token_times[0][0]) + 0.05
+                    )
+                elif self.request_times:
+                    wait_for = max(wait_for, 60 - (now - self.request_times[0]) + 0.05)
+
+            if wait_for <= 0:
+                return RateLimitDecision(True)
+            LOG.info("Nopeusraja: odotetaan %.1f s", wait_for)
+            self.sleep(wait_for)
+
+    def record(self, tokens_used: int) -> None:
+        now = self.clock()
+        self.request_times.append(now)
+        self.token_times.append((now, max(0, int(tokens_used or 0))))
+
+
+class NvidiaNIM:
+    """OpenAI-compatible chat completion client for NVIDIA's NIM endpoint."""
+
+    def __init__(
+        self,
+        settings: Settings,
+        *,
+        limiter: RateLimiter | None = None,
+        sleep: Callable[[float], None] = time.sleep,
+        opener: Callable[..., object] = urlopen,
+    ) -> None:
+        self.settings = settings
+        self.limiter = limiter or RateLimiter(
+            settings, sleep=sleep
+        )
+        self.sleep = sleep
+        self.opener = opener
+
+    def complete(
+        self, system_prompt: str, user_prompt: str, max_tokens: int = 500
+    ) -> str | None:
+        """Return the assistant text, or ``None`` after a handled API error."""
+        if not self.settings.api_key:
+            LOG.error("NVIDIA_API_KEY puuttuu.")
+            return None
+
+        for attempt in range(1, self.settings.max_retries + 1):
+            decision = self.limiter.wait_for_slot()
+            if not decision.allowed:
+                LOG.error("%s Käsittely keskeytetään.", decision.reason)
+                return None
+
+            payload = {
+                "model": self.settings.model,
+                "messages": [
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+                "temperature": 0.3,
+                "max_tokens": max_tokens,
+            }
+            request = Request(
+                f"{self.settings.base_url.rstrip('/')}/chat/completions",
+                data=json.dumps(payload).encode("utf-8"),
+                headers={
+                    "Authorization": f"Bearer {self.settings.api_key}",
+                    "Content-Type": "application/json",
+                    "Accept": "application/json",
+                    "User-Agent": "Nahkanews/1.0 (+static GitHub Pages site)",
+                },
+                method="POST",
+            )
+            try:
+                with self.opener(
+                    request, timeout=self.settings.request_timeout
+                ) as response:
+                    body = json.loads(response.read().decode("utf-8"))
+                usage = body.get("usage") or {}
+                total_tokens = usage.get(
+                    "total_tokens",
+                    int(usage.get("prompt_tokens", 0))
+                    + int(usage.get("completion_tokens", 0)),
+                )
+                self.limiter.record(total_tokens)
+                content = body["choices"][0]["message"]["content"]
+                if not isinstance(content, str) or not content.strip():
+                    raise ValueError("Tyhjä vastaus LLM:ltä")
+                return content.strip()
+            except HTTPError as exc:
+                retry_after = _retry_after_seconds(exc)
+                if exc.code == 429 and attempt < self.settings.max_retries:
+                    wait = retry_after if retry_after is not None else 30
+                    LOG.warning("NIM-kiintiö täynnä, odotetaan %s s.", wait)
+                    self.sleep(wait)
+                    continue
+                LOG.error("NIM API -virhe (HTTP %s): %s", exc.code, exc.reason)
+                return None
+            except (URLError, TimeoutError, OSError) as exc:
+                if attempt < self.settings.max_retries:
+                    wait = min(2**attempt, 10)
+                    LOG.warning("NIM-yhteysvirhe (%s), yritetään uudelleen.", exc)
+                    self.sleep(wait)
+                    continue
+                LOG.error("NIM-yhteysvirhe: %s", exc)
+                return None
+            except (KeyError, IndexError, TypeError, ValueError) as exc:
+                LOG.error("NIM-vastauksen muoto oli odottamaton: %s", exc)
+                return None
+        return None
+
+
+def _retry_after_seconds(exc: HTTPError) -> float | None:
+    try:
+        value = exc.headers.get("Retry-After") if exc.headers else None
+        if value is None:
+            return None
+        return max(0.0, min(float(value), 120.0))
+    except (TypeError, ValueError):
+        return None

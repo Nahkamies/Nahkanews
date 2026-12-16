@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-07-22-helsingin-poliisi-vastasi-aiempaa-useampiin-tehtaviin",
+  "title": "Helsingin poliisi vastasi aiempaa useampiin tehtäviin alkuvuonna",
+  "summary": "Helsingin poliisin hälytystehtäviä oli tammi–kesäkuussa noin 81 000, mikä on 5,2 prosenttia enemmän kuin edellisvuonna. Poliisin mukaan tutkinta-aikoja on lyhennetty ja yli 55 prosenttia rikoslakirikoksista on selvitetty. Valvontaa on lisätty alueilla, joilla häiriöitä ja rikollisuutta on eniten.",
+  "created_at": "2026-07-22T20:15:00Z",
+  "date": "2026-07-22",
+  "time": "22:29",
+  "published_at": "2026-07-22T22:29:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [],
+  "sources": [
+    {
+      "source": "Kotimaa",
+      "original_title": "Helsingin rikollisuus kasvaa, poliisi on toiminut tehokkaammin",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3226650943&src=rss",
+      "date": "2026-07-22",
+      "time": "22:29",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Juttu yhdistää poliisin tilastolukuja ja tulkintaa siitä, että poliisi on toiminut aiempaa tehokkaammin. Sävy on asiallinen, mutta tehokkuusväite on toimituksellinen päätelmä.",
+      "raw": null
+    },
+    "wikipedia": [
+      {
+        "title": "Helsingin poliisilaitos",
+        "url": "https://fi.wikipedia.org/wiki/Helsingin_poliisilaitos"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin poliisin hälytystehtäviä oli tammi–kesäkuussa noin 81 000.",
+        "Hälytystehtävien määrä kasvoi 5,2 prosenttia edellisvuodesta.",
+        "Yli 55 prosenttia rikoslakirikoksista on selvitetty."
+      ],
+      "queries": [
+        "Helsingin poliisi hälytystehtävät 2026",
+        "Helsingin poliisi selvitysprosentti 2026"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
