@@ -205,6 +205,39 @@ function formatDateTime(value) {
   return date ? DATE_TIME_FORMAT.format(date) : "";
 }
 
+function formatPublicationDate(entry, { short = false } = {}) {
+  const dateValue = asText(entry?.date);
+  const timeValue = asText(entry?.time);
+  if (dateValue) {
+    const date = parseDate(dateValue);
+    if (date) {
+      const dateLabel = (short ? SHORT_DATE_FORMAT : DATE_FORMAT).format(date);
+      return timeValue
+        ? `${dateLabel} klo ${timeValue.replace(":", ".")}`
+        : dateLabel;
+    }
+  }
+  const publishedValue = asText(entry?.published_at);
+  if (publishedValue) {
+    const date = parseDate(publishedValue);
+    if (date) {
+      const dateLabel = (short ? SHORT_DATE_FORMAT : DATE_FORMAT).format(date);
+      const timeLabel = `${String(date.getHours()).padStart(2, "0")}:${String(
+        date.getMinutes()
+      ).padStart(2, "0")}`.replace(":", ".");
+      return `${dateLabel} klo ${timeLabel}`;
+    }
+  }
+  return "";
+}
+
+function publicationDatetime(entry) {
+  const dateValue = asText(entry?.date);
+  const timeValue = asText(entry?.time);
+  if (dateValue) return timeValue ? `${dateValue}T${timeValue}:00` : dateValue;
+  return asText(entry?.published_at) || "";
+}
+
 function formatUpdated(value) {
   const date = parseDate(value);
   return date ? FULL_DATE_TIME_FORMAT.format(date) : "";
@@ -514,7 +547,7 @@ function renderLatest() {
     list.append(el("li", { class: "latest-placeholder", text: "Ensimmäiset jutut odottavat vielä julkaisua." }));
   }
   top.forEach((entry, index) => {
-    const meta = [entry.category, formatDate(entry.date || entry.published_at)]
+    const meta = [entry.category, formatPublicationDate(entry, { short: true })]
       .filter(Boolean)
       .join(" · ");
     list.append(
@@ -637,13 +670,14 @@ function makeBookmarkButton(id, title) {
 
 function storyFooter(entry) {
   const count = Number(entry.source_count) || 1;
-  const date = formatDate(entry.date || entry.published_at);
+  const date = formatPublicationDate(entry, { short: true });
+  const timestamp = publicationDatetime(entry);
   return el(
     "div",
     { class: "story-footer" },
     el("span", { text: pluralLahde(count) }),
     date ? el("span", { "aria-hidden": "true", text: "·" }) : null,
-    date ? el("time", { datetime: entry.date || "", text: date }) : null,
+    date ? el("time", { datetime: timestamp, text: date }) : null,
     el("span", { class: "story-arrow", "aria-hidden": "true", text: "→" })
   );
 }
@@ -742,7 +776,7 @@ function renderFeed() {
     emptyState.hidden = false;
     $("#empty-title").textContent = "Ensimmäiset jutut ovat vielä matkalla.";
     $("#empty-text").textContent =
-      "Kun uusia artikkeleita viedään repoon, tiivistelmät ilmestyvät tänne automaattisesti.";
+      "Kun uusia artikkeleita saapuu, tiivistelmät ilmestyvät tänne automaattisesti.";
     emptyClear.hidden = true;
     return;
   }
@@ -1183,12 +1217,16 @@ function fillArticle(data) {
   const sourceCount = sources.length || Math.max(1, Number(data.source_count) || 1);
   const category = asText(data.category, "Juttu");
   const summary = asText(data.summary, "Tiivistelmää ei ole saatavilla.");
-  const date = data.date || data.published_at;
+  const date = formatPublicationDate(data);
   const updated = formatUpdated(data.created_at);
 
   $("#article-category").textContent = category;
   $("#article-crumb-category").textContent = category;
-  $("#article-date").textContent = formatDate(date) || "Ajankohta ei tiedossa";
+  const articleDate = $("#article-date");
+  articleDate.textContent = date || "Ajankohta ei tiedossa";
+  const dateTime = publicationDatetime(data);
+  if (dateTime) articleDate.setAttribute("datetime", dateTime);
+  else articleDate.removeAttribute("datetime");
   $("#article-reading-time").textContent = readingTimeLabel(summary);
   $("#article-title").textContent = asText(data.title, "Nimetön juttu");
   $("#article-summary").textContent = summary;
@@ -1600,7 +1638,7 @@ async function route() {
   }
 
   if (next.name === "about") {
-    setMeta("Miten tämä syntyy – Nahkanews", "Näin Nahkanews koostaa uutiset, arvioi sävyn ja tarkistaa väitteitä. Kevyt staattinen sivusto GitHub Pagesissa.");
+    setMeta("Miten tämä syntyy – Nahkanews", "Näin Nahkanews kokoaa uutiset, arvioi sävyn ja tarkistaa väitteitä. Kevyt ja rauhallinen uutiskooste.");
     scrollInstantly(0);
     focusRouteTarget();
     return;

@@ -2389,7 +2389,7 @@ blockquote {
 
 .how-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   margin: 0;
   padding: 0;
   border-top: 1px solid var(--line-strong);
@@ -2446,6 +2446,17 @@ blockquote {
   letter-spacing: -0.034em;
   line-height: 1.08;
   text-wrap: balance;
+}
+
+.about-manifesto {
+  max-width: 64ch;
+  color: var(--ink-soft);
+  font-size: clamp(1rem, 1.25vw, 1.08rem);
+  line-height: 1.82;
+}
+
+.about-manifesto p + p {
+  margin-top: 1em;
 }
 
 .principles-grid {

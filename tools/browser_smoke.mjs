@@ -253,6 +253,9 @@ try {
       category: document.querySelector('.story-card--lead .story-category')?.textContent,
       total: document.querySelector('#total-count').textContent,
       more: document.querySelector('#load-more').textContent,
+      latestMeta: document.querySelector('#latest-list .latest-meta').textContent,
+      cardTime: document.querySelector('#story-grid .story-card .story-footer time')?.textContent || '',
+      heroMentionsRss: /rss/i.test(document.querySelector('.hero-lead').textContent),
       overflow: document.documentElement.scrollWidth <= window.innerWidth + 1
     })`);
     assert(state.cards === 9, `kortteja ${state.cards}, odotettiin 9`);
@@ -261,6 +264,9 @@ try {
     assert(state.category.includes("Kotimaa"), "leadin kategorian pitää olla Kotimaa");
     assert(state.total === "12 juttua", `kokonaismäärä oli ${state.total}`);
     assert(state.more.includes("(3)"), `lisää-painikkeen teksti oli ${state.more}`);
+    assert(/klo \d{2}\.\d{2}/.test(state.latestMeta), `tuoreimpien kellonaika puuttuu: ${state.latestMeta}`);
+    assert(/klo \d{2}\.\d{2}/.test(state.cardTime), `juttukortin kellonaika puuttuu: ${state.cardTime}`);
+    assert(!state.heroMentionsRss, "etusivun esittely mainitsee yhä RSS-syötteet");
     assert(state.overflow, "työpöytänäkymässä on vaakavieritys");
   });
   await screenshot("home-light-desktop-top.png");
@@ -380,6 +386,8 @@ try {
       wiki: document.querySelectorAll('.wiki-card').length,
       sourceLink: document.querySelector('.source-link')?.href,
       externalRel: document.querySelector('.source-link')?.rel,
+      articleDate: document.querySelector('#article-date').textContent,
+      articleDateAttr: document.querySelector('#article-date').getAttribute('datetime') || '',
       docTitle: document.title
     })`);
     assert(data.title.startsWith("Helsingin poliisi vastasi"), `väärä juttu: ${data.title}`);
@@ -390,6 +398,8 @@ try {
     assert(data.wiki === 1, "Wikipedia-kortteja pitää olla yksi");
     assert(data.sourceLink.startsWith("https://high.fi/"), "lähdelinkki puuttuu");
     assert(data.externalRel.includes("noopener"), "ulkoisesta linkistä puuttuu noopener");
+    assert(/klo \d{2}\.\d{2}/.test(data.articleDate), `julkaisun kellonaika puuttuu: ${data.articleDate}`);
+    assert(data.articleDateAttr.includes("T"), "julkaisuajan datetime-attribuutti puuttuu");
     assert(data.docTitle.includes("Helsingin poliisi"), "dokumentin otsikko ei päivittynyt");
   });
   await screenshot("article-light-desktop-top.png");
@@ -514,10 +524,13 @@ try {
       title: document.title,
       steps: document.querySelectorAll('.how-step').length,
       faq: document.querySelectorAll('.faq-list details').length,
+      text: document.querySelector('#view-about').textContent,
       overflow: document.documentElement.scrollWidth <= window.innerWidth + 1
     })`);
-    assert(about.steps === 4 && about.faq === 5, "tietoa-sivun sisältö puuttuu");
+    assert(about.steps === 3 && about.faq === 5, "tietoa-sivun sisältö puuttuu");
     assert(about.title.includes("Miten tämä syntyy"), "tietoa-sivun otsikko puuttuu");
+    assert(!/github|rss/i.test(about.text), "tietoa-sivulla on yhä GitHub- tai RSS-maininta");
+    assert(!/julkaisu githubissa/i.test(about.text), "julkaisu GitHubissa -osuus on yhä sivulla");
     assert(about.overflow, "tietoa-sivulla on vaakavieritys");
     await screenshot("about-light-desktop-full.png", { fullPage: true });
     await evaluate("location.hash = '#/sivua-ei-ole'");
