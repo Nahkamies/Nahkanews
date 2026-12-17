@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-savolaisessa-pikkukaupungissa-jarjestetaan-viikoittaisia",
+  "title": "Savolaisessa pikkukaupungissa järjestetään viikoittaisia \"tissitorstai\"-tapahtumia",
+  "summary": "Alle 20 000 asukkaan itäsuomalaisessa teollisuuskaupungissa on vietetty viikoittaisia \"tissitorstai\"-tapahtumia jo 20 vuoden ajan. Alueella kamppaillaan väestökadon, korkean työttömyyden sekä päihde- ja mielenterveysongelmien kanssa, ja kyseiset tapahtumat tarjoavat paikallista viihdettä, jossa esiintyjät pukeutuvat seksikkäästi ja riisuuntuvat illan edetessä.",
+  "created_at": "2026-12-17T19:18:44Z",
+  "date": "2026-12-17",
+  "time": "18:05",
+  "published_at": "2026-12-17T18:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-17_7c987210.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-17",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3287743047&src=rss",
+      "text": "Alle 20 000 asukkaan teollisuuskaupunki Itä-Suomessa kärsii väestökadosta, korkeasta työttömyysasteesta sekä päihde- ja mielenterveysongelmien kasautumisesta. Kerran viikossa siellä kuitenkin tapahtuu jotain poikkeuksellista.\n”Itseään saa kosketella, kunhan sen tekee sivistyneesti.”\nKuulutus kaikuu vähän ennen kuin esiin tepastelee seksikkääksi poroksi sonnustautunut nainen. Hän on käynyt täällä monesti ennenkin ja palaa mieluusti aina uudelleen.\nNainen tietää olevansa halun kohde. Illan päätteeksi hän on täysin alasti.",
+      "original_title": "”Tissitorstaita” on vietetty savolaisessa pikkukaupungissa jo 20 vuotta – tältä se näyttää (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-17_7c987210.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on kuvaileva raportti tietystä tapahtumasta ja paikasta, eikä se sisällä kirjoittajan omia mielipiteitä tai analyyttistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on kuvaileva raportti tietystä tapahtumasta ja paikasta, eikä se sisällä kirjoittajan omia mielipiteitä tai analyyttistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Itä-Suomessa on alle 20 000 asukkaan teollisuuskaupunki.",
+        "Kyseinen kaupunki kärsii väestökadosta.",
+        "Kaupungissa on korkea työttömyysaste.",
+        "Kaupungissa on päihde- ja mielenterveysongelmien kasautumista."
+      ],
+      "queries": [
+        "Itä-Suomen teollisuuskaupungit alle 20 000 asukasta",
+        "Itä-Suomen kaupungit väestökato",
+        "Itä-Suomen kaupungit korkea työttömyysaste",
+        "Itä-Suomen kaupungit päihde- ja mielenterveysongelmien kasautuminen"
+      ],
+      "results": [
+        {
+          "title": "Luokka:Suomen teollisuusalueet – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Luokka:Suomen_teollisuusalueet",
+          "snippet": "Sivut, jotka ovat luokassa ”Suomen teollisuusalueet” Seuraavat 53 sivua kuuluvat tähän luokkaan. Sivujen kokonaismäärä luokassa on 53."
+        },
+        {
+          "title": "Suomen kaupungistuminen – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomen_kaupungistuminen",
+          "snippet": "Nykyään Suomessa niin kuin muuallakin länsimaissa (esimerkiksi Detroit tai Ruhrin alue) perinteiset teollisuuskaupungit ovat kärsineet teollisuuden toimintojen supistuksista."
+        },
+        {
+          "title": "Itä-Suomen aluekatsaus 2023 - Finnvera",
+          "url": "https://www.finnvera.fi/sites/finnvera.fi/files/2024-03/Aluekatsaus_Ita_Suomi_1-12_2023.pdf",
+          "snippet": "Itä-Suomi kärsii tällä hetkellä maantieteellisen sijaintinsa vuoksi Venäjän aggressioiden seurauksista ja siksi质性kia yritysten investointien ja kasvun esteitä tulisi määrätietoisesti karsia ja alueen vetovoimaa kasvattaa. Positiivista virettäkin on näkyvillä."
+        },
+        {
+          "title": "Pienestä ”pläntistä” kasvoi Suomen suurin teollisuuskaupunki ...",
+          "url": "https://yle.fi/a/74-20162648",
+          "snippet": "Jun 4, 2025 · Sata vuotta sitten Tampere oli Suomen suurin teollisuuskaupunki. Tässä jutussa kerromme, miten teollisuus Suomessa alkoi ja mitä tehtaille sitten tapahtui."
+        },
+        {
+          "title": "”Tissitorstaita” on vietetty savolaisessa pikkukaupungissa jo ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012438368.html",
+          "snippet": "19 hours ago · Alle 20 000 asukkaan teollisuuskaupunki Itä-Suomessa kärsii väestökadosta, korkeasta työttömyysasteesta sekä päihde- ja mielenterveysongelmien kasautumisesta. Kerran viikossa siellä kuitenkin tapahtuu jotain poikkeuksellista."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 5 tukee sanasta sanaan artikkelin väitteitä kaupungin koosta (alle 20 000 asukasta), sijainnista (Itä-Suomi), teollisuusluonteesta sekä väestökadosta, työttömyydestä ja terveysongelmista.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin väitteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse kaupungin nimeä, vaikka Lähde 5 viittaa samaan aiheeseen. Muut lähteet (1–4) ovat yleisluontoisia tai käsittelevät eri alueita (Tampere, Venäjän vaikutukset), eivätkä ne tuo uutta spesifiä tietoa juuri tästä tapahtumasta.\n4. **Lähteiden yhtenevyys:** Lähde 5 on täysin yhtenevä artikkelin alun kanssa. Lähteet 1–4 ovat kontekstuaalisesti kaukaisia, mutta eivät kiistämättä ristiriidassa yleisten teollisuuskaupunkien trendien kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta suhteessa Lähde 5:een, joka on todennäköisesti sama uutisjuttu tai sen tiivistelmä. Artikkeli on kuitenkin luonteeltaan kuvaileva ja viihteellinen, eikä se tarjoa faktuaalista tarkkuutta (kuten kaupungin nimeä) tässä otteessa."
+    }
+  }
+}

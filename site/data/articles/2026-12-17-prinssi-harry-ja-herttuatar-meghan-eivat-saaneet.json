@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-prinssi-harry-ja-herttuatar-meghan-eivat-saaneet",
+  "title": "Prinssi Harry ja herttuatar Meghan eivät saaneet majoitusta kuninkaallisista kiinteistöistä",
+  "summary": "Prinssi Harry ja herttuatar Meghan pyysivät hovin henkilökunnalta lupaa yöpyä kuninkaallisessa majoituksessa Lontoossa keskiviikkona 16. joulukuuta välttääkseen pitkän kotimatkan Cotswoldsiin. Pyyntö tyrmättiin, ja pariskunnalle ilmoitettiin, ettei tilaa ollut Buckinghamin, Kensingtonin tai St. Jamesin palatseissa, Clarence Housessa eikä Windsorin linnassa. Perhe vietti illan Lontoossa ja yöpyi lopulta yksityisessä asumuksessa.",
+  "created_at": "2026-12-17T19:20:00Z",
+  "date": "2026-12-17",
+  "time": "17:35",
+  "published_at": "2026-12-17T17:35:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-17_a110fcc1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-17",
+      "time": "17:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3287733750&src=rss",
+      "text": "Prinssi Harryn ja herttuatar Meghanin perheelle ei löytynyt yösijaa kuninkaallisten kiinteistöistä Lontoossa.\nLontoossa keskiviikkona 16. joulukuuta lastensa kanssa vierailleet prinssi Harry ja herttuatar Meghan eivät saaneet lupaa yöpyä yhdessäkään kuninkaallisessa kiinteistössä, kertoo People.\nLähteiden mukaan Harry ja Meghan olivat lähettäneet viikkoja etukäteen hovin henkilökunnalle pyynnön, saisivatko he yöpyä yhden yön ajan lastensa Archien, 7, ja Lilibetin, 5, kanssa jossain kuninkaallisten omistamassa majoituksessa, kun he saapuivat yhdeksi illaksi Lontooseen tunnelmoimaan joulua.\nTarkoituksena oli välttää pitkä öinen kotimatka takaisin Cotswoldsiin, missä perhe on asustellut loppukesästä lähtien muutettuaan Yhdysvalloista takaisin Isoon-Britanniaan.\nLähteet kertovat, että pyyntö kohtasi kylmän vastaanoton. Kertoman mukaan pariskunnalle ilmoitettiin, ettei Buckinghamin palatsissa, Kensingtonin palatsissa, St. Jamesin palatsissa, Clarence Housessa tai edes Windsorin linnassa olisi tilaa tuolloin.\nLopulta Harry ja Meghan lapsineen yöpyivät yksityisessä asumuksessa. Perhe vietti illan Lontoossa käyden katsomassa muun muassa -musikaalia.",
+      "original_title": "Prinssi Harry ja herttuatar Meghan tekivät pyynnön kuninkaallisille – tyly tyrmäys (MTV Uutiset)",
+      "file": "highfiviihde_2026-12-17_a110fcc1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tietystä tapahtumasta ja viittaa lähteeseen ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tietystä tapahtumasta ja viittaa lähteeseen ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "List of Harry Potter translations",
+        "url": "https://en.wikipedia.org/wiki/List_of_Harry_Potter_translations"
+      },
+      {
+        "title": "Archie",
+        "url": "https://en.wikipedia.org/wiki/Archie"
+      },
+      {
+        "title": "Princess Lilibet of Sussex",
+        "url": "https://en.wikipedia.org/wiki/Princess_Lilibet_of_Sussex"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Prinssi Harry ja herttuatar Meghan vierailivat Lontoossa lastensa kanssa keskiviikkona 16. joulukuuta.",
+        "Harry ja Meghan pyysivät hovin henkilökunnalta lupaa yöpyä yhdessä kuninkaallisessa kiinteistössä.",
+        "Pyyntö yöpyä Buckinghamin palatsissa, Kensingtonin palatsissa, St. Jamesin palatsissa, Clarence Housessa tai Windsorin linnassa evättiin.",
+        "Perhe on asunut Cotswoldsissa loppukesästä lähtien muutettuaan Yhdysvalloista takaisin Isoon-Britanniaan.",
+        "Harry ja Meghan yöpyivät vierailunsa aikana yksityisessä asumuksessa."
+      ],
+      "queries": [
+        "Prince Harry Meghan London visit December 16",
+        "Harry Meghan request royal property overnight stay",
+        "Harry Meghan Buckingham Palace Kensington Palace stay denied",
+        "Prince Harry Meghan move back UK Cotswolds",
+        "Prince Harry Meghan private accommodation London visit"
+      ],
+      "results": [
+        {
+          "title": "Meghan Markle, Prince Harry pictured on London outing with ...",
+          "url": "https://pagesix.com/2026/12/16/royal-family/meghan-markle-prince-harry-pictured-attending-london-outing-with-kids-just-2-miles-from-royal-familys-pre-christmas-celebrations/",
+          "snippet": "23 hours ago · Meghan Markle and Prince Harry took their kids — Archie, 7, and Lilibet, 5 — to see \"Matilda the Musical\" at Cambridge Theater in London."
+        },
+        {
+          "title": "Meghan Markle and Prince Harry Denied Stay at Royal Residence ...",
+          "url": "https://people.com/meghan-markle-prince-harry-denied-stay-royal-residence-london-reports-12386826",
+          "snippet": "22 hours ago · Meghan Markle and Prince Harry were reportedly turned down when they requested to stay at a royal residence during their visit to London with their children."
+        },
+        {
+          "title": "Prince Harry and Meghan Markle take Archie and Lilibet to ...",
+          "url": "https://www.hellomagazine.com/royalty/941397/prince-harry-meghan-markle-theatre-trip-king-charles-lunch-out-in-the-cold/",
+          "snippet": "23 hours ago · While senior members of the royal family were at King Charles' pre-Christmas lunch, Prince Harry and Meghan Markle were at the theatre. Our royal editor shares her thoughts..."
+        },
+        {
+          "title": "Prince Harry and Meghan denied stay at royal residences for ...",
+          "url": "https://www.telegraph.co.uk/royal-family/2026/12/16/prince-harry-meghan-denied-stay-at-royal-residences-london/",
+          "snippet": "1 day ago · Prince Harry and Meghan refused permission to stay at royal palaces Snubbed Duke and Duchess of Sussex stay with friends after family trip to London to see Christmas ..."
+        },
+        {
+          "title": "Meghan Markle, Prince Harry & Kids Spotted ... - Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-kids-073038813.html?fr=sycsrp_catchall",
+          "snippet": "19 hours ago · Meghan Markle and Prince Harry were spotted just two miles from the royal family’s pre-Christmas gathering on December 16. The Duchess of Sussex and their kids, Archie and Lilibet, attended a ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Harry ja Meghan vierailivat Lontoossa 16. joulukuuta lastensa (Archie, 7 ja Lilibet, 5) kanssa, katsoivat musikaalin ja heiltä evättiin yöpyminen kuninkaallisissa kiinteistöissä.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää perheen muuttaneen Yhdysvalloista takaisin Isoon-Britanniaan ja asustavan Cotswoldsissa. Mikään annetuista lähteistä ei vahvista tätä väitettä; ne mainitsevat vain vierailun Lontoossa.\n3. **Puuttuvat tiedot:** Lähteissä mainitaan tarkemmin, että perhe katsoi nimenomaan *Matilda*-musikaalin ja että vierailu ajoittui samaan aikaan kuningas Charlesin joululounaan kanssa. Lähde 4 mainitsee heidän yöpyneen ystäviensä luona.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä perusasioissa (vierailu, musikaali, majoituskielto).\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava koskien tapahtuman kulkua, mutta se sisältää vahvan väitteen perheen pysyvästä muutosta Isoon-Britanniaan, jolle ei löydy tukea annetuista lähteistä. Tämän kohdan suhteen artikkeli on kyseenalainen."
+    }
+  }
+}

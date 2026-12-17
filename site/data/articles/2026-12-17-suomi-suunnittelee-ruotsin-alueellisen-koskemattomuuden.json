@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-suomi-suunnittelee-ruotsin-alueellisen-koskemattomuuden",
+  "title": "Suomi suunnittelee Ruotsin alueellisen koskemattomuuden turvaamista yhteistyössä",
+  "summary": "Suomi kaavailee toimia Ruotsin alueellisen koskemattomuuden turvaamiseksi korostaen maiden välistä kykyä toimia yhdessä. Asiaa käsitellään Demokraatti-lehden artikkelissa, jossa pohditaan maiden välistä turvallisuusyhteistyötä.",
+  "created_at": "2026-12-17T19:18:57Z",
+  "date": "2026-12-17",
+  "time": "17:56",
+  "published_at": "2026-12-17T17:56:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-17_69d080bc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-17",
+      "time": "17:56",
+      "url": "https://high.fi/rd.cfm?rid=1583&sid=3287741126&src=rss",
+      "text": "Demokraatti\npäätoimittaja: Petri Korhonen\nLähetä juttuvinkki →\nToimitus: PL 338, 00531 Helsinki, puh. 09 701 041\nArbetarbladet\nchefredaktör: Topi Lappalainen\nKontakt →\nRedaktion: Broholmsgatan 18-20 C, 00531 Helsingfors\nTilaa Demokraatti\nDemokraatti on politiikkaan, työelämään ja kulttuuriin erikoistunut aikakauslehti, joka on perustettu Työmies-nimellä vuonna 1895.\nKaikki ei ole sitä miltä näyttää.\nTilaa demokraatti →",
+      "original_title": "Suomi kaavailee turvaavansa Ruotsin alueellista koskemattomuutta – ”Maillamme on kyky toimia yhdessä” (Demokraatti.fi)",
+      "file": "highfipolitiikka_2026-12-17_69d080bc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on uutisotsikko, joka raportoi faktapohjaisesti Suomen ja Ruotsin välisestä turvallisuusyhteistyöstä ilman näkyvää mielipidevaikutetta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on uutisotsikko, joka raportoi faktapohjaisesti Suomen ja Ruotsin välisestä turvallisuusyhteistyöstä ilman näkyvää mielipidevaikutetta."
+    },
+    "wikipedia": [
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Sweden",
+        "url": "https://en.wikipedia.org/wiki/Sweden"
+      },
+      {
+        "title": "Demokraatti",
+        "url": "https://en.wikipedia.org/wiki/Demokraatti"
+      },
+      {
+        "title": "Arbetarbladet",
+        "url": "https://en.wikipedia.org/wiki/Arbetarbladet"
+      },
+      {
+        "title": "Juha Korhonen",
+        "url": "https://en.wikipedia.org/wiki/Juha_Korhonen"
+      },
+      {
+        "title": "Ostrobothnians",
+        "url": "https://en.wikipedia.org/wiki/Ostrobothnians"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Annettu teksti ei sisällä uutisartikkelia, vaan ainoastaan lehden yhteystiedot ja esittelytekstin. Artikkelin sisältö puuttuu, joten siitä ei voida listata väittämiä."
+      ],
+      "queries": [
+        "No claims were provided in the input text to convert into search queries. Please provide the news article or the list of claims."
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

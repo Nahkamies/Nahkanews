@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-yk-n-paasihteeri-tuomitsee-israelin-erehdyksessa-tehdyn",
+  "title": "YK:n pääsihteeri tuomitsee Israelin erehdyksessä tehdyn iskun Syyrian YK-tukikohtaan",
+  "summary": "YK:n pääsihteeri Antonio Guterres on tuominnut voimakkaasti Israelin keskiviikkona tekemänsä vahinkoiskun Etelä-Syyriassa sijaitsevaan YK-tukikohtaan. Israelin mukaan tykistöammus osui kohteeseen erehdyksessä, mikä johti neljän nepalilaisen rauhanturvaajan kuolemaan ja noin kymmenen muun henkilön haavoittumiseen. YK:n joukot valvovat Golanin ylängöllä sijaitsevaa puskurivyöhykettä ja tarkkailevat Syyrian ja Israelin välistä tulitaukoa.",
+  "created_at": "2026-12-17T19:21:59Z",
+  "date": "2026-12-17",
+  "time": "17:11",
+  "published_at": "2026-12-17T17:11:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-17_082a46d4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-17",
+      "time": "17:11",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3287733333&src=rss",
+      "text": "YK:n pääsihteeri tuomitsee Israelin kuolettavan vahinkoiskun Syyriassa\n\t\t\t\t\t\t\t\t\tLähi-itä\n\t\t\t\t\t\nYK:n pääsihteeri Antonio Guterres tuomitsee voimakkaasti Israelin keskiviikkoisen kuolettavan vahinkoiskun Syyriassa.\nIsrael kertoi keskiviikkona iskeneensä erehdyksessä YK-tukikohtaan Etelä-Syyriassa. \nTykistöammuksen osumassa kuoli neljä YK-joukkojen rauhanturvaajaa ja kymmenkunta haavoittui. Kaikkien kuolonuhrien kerrottiin olleen nepalilaisia.\nGuterresin edustaja sanoi lausunnossa, että kenenkään ei pitäisi kuolla palvellessaan rauhan puolesta.\nYK:n joukot valvovat Syyrian ja Israelin välistä puskurivyöhykettä Golanin ylängöllä ja tarkkailevat maiden välistä tulitaukoa.",
+      "original_title": "YK:n pääsihteeri tuomitsee Israelin kuolettavan vahinkoiskun Syyriassa (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-17_082a46d4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "António Guterres",
+        "url": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Guterres"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Martti Ahtisaari",
+        "url": "https://en.wikipedia.org/wiki/Martti_Ahtisaari"
+      },
+      {
+        "title": "YK",
+        "url": "https://en.wikipedia.org/wiki/YK"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "YK:n pääsihteeri Antonio Guterres tuomitsee Israelin keskiviikkona Syyriassa tekemänsä iskun.",
+        "Israel kertoi iskeneensä erehdyksessä YK-tukikohtaan Etelä-Syyriassa.",
+        "Tykistöammuksen osumassa kuoli neljä YK-joukkojen rauhanturvaajaa ja kymmenkunta haavoittui.",
+        "Kaikki kuolonuhrit olivat nepalilaisia.",
+        "YK:n joukot valvovat Golanin ylängöllä sijaitsevaa Syyrian ja Israelin välistä puskurivyöhykettä ja tulitaukoa."
+      ],
+      "queries": [
+        "Antonio Guterres Israel Syria strike condemnation",
+        "Israel accidental strike UN base South Syria",
+        "UN peacekeepers killed Israel Syria artillery strike",
+        "Nepali UN peacekeepers killed Syria strike",
+        "UN forces Golan Heights buffer zone monitoring"
+      ],
+      "results": [
+        {
+          "title": "Israeli artillery shell strikes UN facility in southern Syria",
+          "url": "https://apnews.com/article/israel-syria-united-nations-assad-sharaa-b49c46a551c63afd2408e6856d735e7c",
+          "snippet": "1 day ago · Israeli artillery fire has hit a United Nations facility in southern Syria, killing four U.N. personnel including U.N. peacekeepers from Nepal. Others were wounded."
+        },
+        {
+          "title": "Israeli artillery fire kills four UN peacekeepers in Syria",
+          "url": "https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl",
+          "snippet": "1 day ago · An Israeli artillery shell hit a United Nations facility in southern Syria and killed four Nepalese peacekeepers, sparking condemnation and calls for an investigation from Kathmandu."
+        },
+        {
+          "title": "Four Nepalese peacekeepers killed after Israeli military ...",
+          "url": "https://news.un.org/en/story/2026/12/1169017",
+          "snippet": "1 day ago · Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces."
+        },
+        {
+          "title": "IDF halts artillery fire in southern Syria after deadly hit ...",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-918487",
+          "snippet": "19 hours ago · Jerusalem Post / Israel News / Defense News IDF Northern Command halts artillery fire in southern Syria after deadly strike on UN peacekeeper An IDF artillery shell mistakenly struck a United ..."
+        },
+        {
+          "title": "Israeli artillery hits a UN facility in Syria, killing 4 UN ...",
+          "url": "https://www.yahoo.com/news/world/articles/israeli-artillery-shell-strikes-un-152613786.html?fr=sycsrp_catchall",
+          "snippet": "1 day ago · JERUSALEM (AP) — Israeli artillery fire hit a U. facility in southern Syria on Wednesday, killing four U."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Israelin tykistöammus osui erehdyksessä YK-tukikohtaan Etelä-Syyriassa keskiviikkona. Neljä nepalilaista rauhanturvaajaa kuoli ja muita haavoittui. Myös YK:n roolin Golanin ylängöllä valvovana osapuolena voi päätellä lähteistä.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puuttuvat tiedot:** Alkuperäisessä artikkelissa ei mainita Katmandun (Nepalin) vaatimuksia tutkinnasta tai sitä, että IDF:n pohjoinen komentaja keskeytti tykistötulen iskun jälkeen.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneväisiä ja vahvistavat samat perustiedot tapahtumasta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se raportoi faktat tarkasti ja neutraalisti, ja sen tiedot täsmäävät kansainvälisiin uutislähteisiin.\n\nHuomio: Vaikka lähteissä ei suoraan lainata Guterresin sanoja, ne mainitsevat \"tuomitsemisen\" (condemnation), mikä tukee artikkelin väitettä pääsihteerin reaktiosta."
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-brittilainen-tutkimus-paljasti-metodologisia-puutteita",
+  "title": "Brittiläinen tutkimus paljasti metodologisia puutteita Joulupukin lasten luokittelutavassa",
+  "summary": "The BMJ -tiedejulkaisun joulunumerossa julkaistussa tutkimuksessa brittiläinen tutkijaryhmä analysoi tietokonesimulaatioiden avulla Joulupukin tapaa luokitella lapset kiltteihin ja tuhmiin. Tutkijat havaitsivat kolme vakavaa tilastollista virhettä: dikotomisoinnin, jossa jatkuva muuttuja jaetaan kahteen luokkaan, riippumattomien arvioijien puutteen sekä regression kohti keskiarvoa. Esimerkiksi dikotomisoinnin vuoksi noin kolmannes käyttäytymiseen liittyvästä informaatiosta menetettiin. Tutkijat ehdottavat ratkaisuksi pistemääräiseen järjestelmään siirtymistä, jossa lahjan koko suhteutettaisiin lapsen saamaan pistemäärään, samalla tavalla kuin lääketieteessä säädetään lääkeannoksia.",
+  "created_at": "2026-12-17T19:09:30Z",
+  "date": "2026-12-17",
+  "time": "20:56",
+  "published_at": "2026-12-17T20:56:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-17_9324cd9b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-17",
+      "time": "20:56",
+      "url": "https://high.fi/rd.cfm?rid=1587&sid=3287793646&src=rss",
+      "text": "Joulupukin toiminnasta löytyi tutkimuksessa vakavia metodologisia puutteita\nTekstiLassi Kivikangas\nJoulupukki syyllistyy lapsia kiltteihin ja tuhmiin luokitellessaan kolmeen tilastolliseen virheeseen, jotka ovat yleisiä myös lääketieteellisessä tutkimuksessa, esittää brittiläinen tutkijaryhmä The BMJ -tiedejulkaisun joulunumerossa. Tutkimuksesta kerrotaan Medical Xpress -sivustolla julkaistussa tiedotteessa.\nTutkijat selvittivät tietokonesimulaatioiden ja kuvitteellisen lapsijoukon avulla, kuinka luotettava joulupukin lista todellisuudessa on. Tarkasteluun otettiin niin listan laatiminen, sen tarkistaminen kahteen kertaan kuin päivittäminen seuraavana vuonna.\nEnsimmäinen ongelma liittyy jatkuvan muuttujan jakamiseen kahteen luokkaan eli dikotomisointiin.\nKäytökseltään lähes identtiset lapset saattavat päätyä eri puolille kiltteyden ja tuhmuuden rajaa. Samaan aikaan kaikkein kiltein lapsi ja juuri ja juuri kilttien joukkoon yltänyt lapsi luokitellaan keskenään samanlaisiksi.\nTutkijoiden mallissa parhaassakin mahdollisessa tapauksessa, jossa puolet lapsista luokiteltiin kilteiksi ja puolet tuhmiksi, menetettiin noin kolmannes lasten käyttäytymistä koskevasta tilastollisesta informaatiosta.\nLääketieteessä vastaavia raja-arvoja käytetään esimerkiksi verenpaineen ja painoindeksin arvioinnissa.\nTutkijat ehdottavatkin, että joulupukki säilyttäisi jokaisen lapsen saaman pistemäärän ja suhteuttaisi lahjan koon siihen samaan tapaan kuin lääkäri säätää lääkeannosta.\nToinen virhe tapahtuu, kun joulupukki pyytää päätonttua laatimaan oman listansa tuhmista lapsista puolueettomuuden varmistamiseksi.\nMikäli molemmat käyttävät samaa lasten käyttäytymisestä pidettyä päiväkirjaa, päätonttu ei pysty korjaamaan alkuperäisiin havaintoihin mahdollisesti sisältyviä virheitä.\nSimulaatiossa samaa päiväkirjaa lukeneet arvioijat olivat yhtä mieltä 89 prosentissa tapauksista. Todella tuhmien lasten osuus tuhmien listalla kasvoi kuitenkin vain 63 prosentista 65 prosenttiin.\nKun arvioijat tekivät omat havaintonsa toisistaan riippumatta, yksimielisyys laski 80 prosenttiin, mutta todella tuhmien lasten osuus listalla nousi 72 prosenttiin.\nKolmas virhe liittyy tilastolliseen ilmiöön, jota kutsutaan regressioksi kohti keskiarvoa.\nTutkijoiden 400 lapsen simulaatiossa kaikkein tuhmimmiksi luokitelluista 61 lapsesta peräti 30 päätyi seuraavana vuonna kilttien listalle, vaikka yhdenkään lapsen perimmäinen taipumus käyttäytyä tietyllä tavalla ei muuttunut.\nJoulupukki saattaisi siis erheellisesti tulkita kasvatusmenetelmänsä tehokkaiksi.\nVastaavasti sairaalaosastolla käyttöön otettu kaatumisten ehkäisyohjelma saatetaan julistaa menestykseksi kaatumisten vähennyttyä, vaikka sama kehitys olisi voinut toteutua ilman ohjelmaakin. Asian selvittäminen edellyttäisi vertailukelpoista verrokkiosastoa.",
+      "original_title": "Joulupukin toiminnasta löytyi tutkimuksessa vakavia metodologisia puutteita (Tekniikan Maailma)",
+      "file": "highfitiede_2026-12-17_9324cd9b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tiedejulkaisussa ilmestyneestä tutkimuksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tiedejulkaisussa ilmestyneestä tutkimuksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "The BMJ",
+        "url": "https://en.wikipedia.org/wiki/The_BMJ"
+      },
+      {
+        "title": "Phys.org",
+        "url": "https://en.wikipedia.org/wiki/Phys.org"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Brittiläinen tutkijaryhmä on julkaissut The BMJ -tiedejulkaisun joulunumerossa tutkimuksen Joulupukin toiminnan metodologisista puutteista.",
+        "Tutkimuksesta on kerrottu Medical Xpress -sivustolla julkaistussa tiedotteessa.",
+        "Tutkijat käyttivät tutkimuksessaan tietokonesimulaatioita ja kuvitteellista lapsijoukkoa.",
+        "Tutkimuksen mukaan jatkuvan muuttujan jakaminen kahteen luokkaan (dikotomisointi) johti simulaatiossa noin kolmasosan tilastollisen informaation menettämiseen parhaassa mahdollisessa tapauksessa.",
+        "Tutkimuksessa analysoitiin listan laatimista, sen tarkistamista kahteen kertaan sekä päivittämistä."
+      ],
+      "queries": [
+        "The BMJ Christmas issue Santa Claus study",
+        "Medical Xpress Santa Claus methodological flaws",
+        "dichotomization loss of statistical information simulation",
+        "Santa Claus list checking statistical analysis study"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
