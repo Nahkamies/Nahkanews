@@ -47,8 +47,9 @@ class ProviderDiscoveryTests(unittest.TestCase):
             ["openrouter", "gemini", "zai", "cloudflare", "groq", "deepseek"],
         )
         self.assertEqual(providers[0].id, "openrouter")
-        self.assertEqual(providers[0].model, "nvidia/nemotron-3-ultra-550b-a55b:free")
+        self.assertEqual(providers[0].model, "nvidia/nemotron-3.5-super-vl:free")
         self.assertEqual(providers[0].request_options, {"reasoning": {"enabled": False}})
+        self.assertEqual(providers[2].request_options, {"thinking": {"type": "disabled"}})
         self.assertEqual(providers[1].model, "gemini-3.5-flash-lite")
         self.assertEqual(providers[2].model, "glm-4.7-flash")
         self.assertEqual(providers[3].model, "@cf/google/gemma-4-26b-a4b-it")
@@ -186,6 +187,35 @@ class ProviderPoolTests(unittest.TestCase):
             pool._clients[0].extra_payload,
             {"reasoning": {"enabled": False}},
         )
+
+    def test_temporary_failure_cools_down_then_retries_before_the_backup(self) -> None:
+        class Clock:
+            value = 1000.0
+
+            def now(self):
+                return self.value
+
+        clock = Clock()
+        clients = {
+            "model-one": ScriptedClient(
+                [FailureInfo("server", 503), "Vastaus ykköseltä"]
+            ),
+            "model-two": ScriptedClient(["Vastaus kakkoselta", "Vastaus kakkoselta"]),
+        }
+        pool = ProviderPool(
+            Settings(),
+            self.specs[:2],
+            client_factory=lambda settings: clients[settings.model],
+            clock=clock.now,
+        )
+        self.assertEqual(pool.complete("S", "U"), "Vastaus kakkoselta")
+        self.assertEqual(clients["model-one"].calls, 1)
+        self.assertEqual(pool.complete("S", "U"), "Vastaus kakkoselta")
+        self.assertEqual(clients["model-one"].calls, 1)
+        clock.value += 61
+        self.assertEqual(pool.complete("S", "U"), "Vastaus ykköseltä")
+        self.assertEqual(clients["model-one"].calls, 2)
+        self.assertEqual(clients["model-two"].calls, 2)
 
 
 if __name__ == "__main__":

@@ -104,7 +104,7 @@ Supported provider secrets and variables:
 
 | Provider | GitHub secret(s) | Optional model variable | Default model |
 | --- | --- | --- | --- |
-| OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODEL` | `nvidia/nemotron-3-ultra-550b-a55b:free` |
+| OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODEL` | `nvidia/nemotron-3.5-super-vl:free` |
 | Cloudflare Workers AI | `CLOUDFLARE_API_TOKEN` + variable `CLOUDFLARE_ACCOUNT_ID` | `CLOUDFLARE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` |
 | Google Gemini | `GEMINI_API_KEY` | `GEMINI_MODEL` | `gemini-3.5-flash-lite` |
 | Z.AI | `ZAI_API_KEY` | `ZAI_MODEL` | `glm-4.7-flash` |
@@ -113,7 +113,9 @@ Supported provider secrets and variables:
 
 Only providers whose credentials are present are loaded. Add the secret under **Settings → Secrets and variables → Actions → Secrets**; add variable overrides such as `CLOUDFLARE_ACCOUNT_ID` and `NAHKANEWS_PROVIDER_ORDER` under **Variables**. The default priority is `openrouter,gemini,zai,cloudflare,groq,deepseek`, so the paid DeepSeek key is only used when the free providers above it fail. Every configured provider is still used in that order.
 
-The default OpenRouter model is the top-ranked free chat model from its free-models collection. It supports reasoning, so requests explicitly disable reasoning; otherwise a short 200–600-token answer budget can be spent entirely on hidden reasoning and return no summary text. Set `OPENROUTER_MODEL` to another `:free` model if desired, but verify that the replacement works with reasoning disabled.
+The default OpenRouter model is the fast NVIDIA Nemotron 3.5 Super VL chat model from its free-models collection; it returned a correct Finnish title and summary from a 4,000-character test prompt in about 1.5 seconds. The top-ranked, much larger Nemotron 3 Ultra free variant was also tested and took over three minutes without an answer, so it is not the default. The OpenRouter request explicitly disables reasoning; otherwise a short 200–600-token answer budget can be spent entirely on hidden reasoning and return no summary text. Set `OPENROUTER_MODEL` to another `:free` model if desired, but verify that the replacement works with reasoning disabled.
+
+Quota/auth errors, rate limits and missing keys disable a provider for the rest of the current run. Temporary failures (server errors, timeouts, malformed or empty responses) put that provider on a one-to-five-minute cooldown instead, so another provider handles the current call and the failed one is retried later in the same run if it recovers. Z.AI requests also disable thinking explicitly.
 
 Each configured provider keeps its own request-rate limiter inside the summariser. The default per-run limits are deliberately below the published free-tier limits. When a provider fails, the log shows a line beginning `LLM-pooli:` and names the provider without printing any key. API keys are passed only to the summarisation step, never to the fetch step or the browser.
 

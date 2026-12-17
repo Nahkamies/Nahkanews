@@ -3,8 +3,9 @@
 Each provider is a normal OpenAI-compatible chat-completions endpoint. The
 pool works through the configured providers in order and keeps using the
 first one that answered. A provider that runs out of credit, has an invalid
-key or otherwise fails is skipped for the rest of the current process, so the
-remaining groups are handled by the next provider.
+key or hits a rate limit is skipped for the rest of the current process.
+Temporary failures get a short cooldown instead, so they can recover later
+in the same run. Remaining groups are handled by the next provider.
 
 The pool intentionally keeps no state between workflow runs. An exhausted
 provider may be retried once on the next hourly run; if its credit has been
@@ -15,6 +16,7 @@ from __future__ import annotations
 
 import logging
 import os
+import time
 from dataclasses import dataclass, field, replace
 from typing import Any, Callable, Mapping, Sequence
 
@@ -54,7 +56,8 @@ def _env(env: Mapping[str, str], name: str, default: str = "") -> str:
 def provider_specs_from_env(env: Mapping[str, str] | None = None) -> list[ProviderSpec]:
     """Return the configured providers in priority order.
 
-    Provider IDs: ``deepseek``, ``cloudflare``, ``gemini``, ``zai``, ``groq``.
+    Provider IDs: ``openrouter``, ``gemini``, ``zai``, ``cloudflare``,
+    ``groq``, ``deepseek``.
     Only providers whose credentials are present are returned. An optional
     ``NAHKANEWS_PROVIDER_ORDER`` (comma-separated IDs) changes the priority;
     all configured providers are still included after the named ones.
@@ -116,7 +119,7 @@ def provider_specs_from_env(env: Mapping[str, str] | None = None) -> list[Provid
             model=_env(
                 source,
                 "OPENROUTER_MODEL",
-                "nvidia/nemotron-3-ultra-550b-a55b:free",
+                "nvidia/nemotron-3.5-super-vl:free",
             ),
             api_key=openrouter_key,
             requests_per_minute=15,
@@ -134,6 +137,7 @@ def provider_specs_from_env(env: Mapping[str, str] | None = None) -> list[Provid
             model=_env(source, "ZAI_MODEL", "glm-4.7-flash"),
             api_key=zai_key,
             requests_per_minute=8,
+            request_options={"thinking": {"type": "disabled"}},
         )
 
     groq_key = _env(source, "GROQ_API_KEY")
@@ -173,7 +177,15 @@ def _provider_settings(settings: Settings, spec: ProviderSpec) -> Settings:
 
 
 class ProviderPool:
-    """Use one provider until it fails, then fall through to the next one."""
+    """Use the first available provider, with failover and soft cooldowns."""
+
+    HARD_FAILURES = {"quota", "auth", "rate_limit", "missing_key", "budget"}
+    SOFT_COOLDOWNS = {
+        "server": 60.0,
+        "network": 300.0,
+        "bad_response": 120.0,
+        "http": 300.0,
+    }
 
     def __init__(
         self,
@@ -181,6 +193,7 @@ class ProviderPool:
         providers: Sequence[ProviderSpec],
         *,
         client_factory: Callable[[Settings], object] | None = None,
+        clock: Callable[[], float] = time.monotonic,
     ) -> None:
         self.settings = settings
         self.providers = tuple(providers)
@@ -197,7 +210,9 @@ class ProviderPool:
                 client_factory(_provider_settings(settings, spec))
                 for spec in self.providers
             ]
-        self._active = 0
+        self._clock = clock
+        self._hard_disabled: set[int] = set()
+        self._cooldown_until: dict[int, float] = {}
         self._reported_exhausted = False
 
     def describe(self) -> str:
@@ -206,23 +221,39 @@ class ProviderPool:
     def complete(
         self, system_prompt: str, user_prompt: str, max_tokens: int = 500
     ) -> str | None:
-        while self._active < len(self._clients):
-            spec = self.providers[self._active]
-            client = self._clients[self._active]
+        now = self._clock()
+        for index, (spec, client) in enumerate(zip(self.providers, self._clients)):
+            if index in self._hard_disabled:
+                continue
+            if self._cooldown_until.get(index, 0.0) > now:
+                continue
             text = client.complete(
                 system_prompt, user_prompt, max_tokens=max_tokens
             )
             if text is not None:
+                self._reported_exhausted = False
                 return text
             failure = getattr(client, "last_failure", None)
             reason = failure.kind if failure is not None else "tuntematon virhe"
-            LOG.warning(
-                "LLM-pooli: %s ei vastannut käyttökelpoisesti (%s). "
-                "Siirrytään seuraavaan API-avaimeen.",
-                spec.name,
-                reason,
-            )
-            self._active += 1
+            if reason in self.HARD_FAILURES:
+                self._hard_disabled.add(index)
+                LOG.warning(
+                    "LLM-pooli: %s ei ole käytettävissä (%s). "
+                    "Siirrytään seuraavaan API-avaimeen.",
+                    spec.name,
+                    reason,
+                )
+            else:
+                cooldown = self.SOFT_COOLDOWNS.get(reason, 120.0)
+                self._cooldown_until[index] = now + cooldown
+                LOG.warning(
+                    "LLM-pooli: %s epäonnistui väliaikaisesti (%s). "
+                    "Siirrytään seuraavaan API-avaimeen, yritetään uudelleen "
+                    "%s sekunnin kuluttua.",
+                    spec.name,
+                    reason,
+                    int(cooldown),
+                )
         if not self._reported_exhausted:
             LOG.error(
                 "LLM-pooli: kaikki API-avaimet ovat käytössä loppuun tai "
