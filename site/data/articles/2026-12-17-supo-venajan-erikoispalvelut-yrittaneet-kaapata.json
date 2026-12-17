@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-supo-venajan-erikoispalvelut-yrittaneet-kaapata",
+  "title": "Supo: Venäjän erikoispalvelut yrittäneet kaapata suomalaisten pikaviestitilejä",
+  "summary": "Suojelupoliisin mukaan Venäjän erikoispalvelut ovat tämän vuoden aikana lisänneet tiedonhankintaa pikaviestisovelluksissa ja pyrkineet useissa tietojenkalastelukampanjoissa tunkeutumaan suomalaisten tileille. Uhka kohdistuu erityisesti Signalia käyttäviin valtionhallinnon työntekijöihin ulko- ja turvallisuuspolitiikan alalla, yhteiskunnallisiin vaikuttajiin sekä ulkomaista tiedustelua kiinnostaviin yksityisen sektorin toimijoihin, kuten puolustusalan yritysten johtoon. Supo muistuttaa, etteivät pikaviestikeskustelut ole turvassa, jos koko tilin hallinta päätyy ulkopuoliselle: kaapatulta tililtä voi saada haltuun yhteystietoja, tunnistaa omistajan verkostoja ja lähettää uskottavia tietojenkalasteluviestejä tutuille.",
+  "created_at": "2026-12-17T10:22:08Z",
+  "date": "2026-12-17",
+  "time": "11:31",
+  "published_at": "2026-12-17T11:31:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-17_6bc9ed05.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-17",
+      "time": "11:31",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3287623370&src=rss",
+      "text": "Supo: Venäjä pyrkinyt kaappaamaan suomalaisten pikaviestitilejä\nSuojelupoliisin (supo) tietojen mukaan Venäjän erikoispalvelut ovat pyrkineet kaappaamaan suomalaisten pikaviestitilejä.\nUhka kohdistuu erityisesti pikaviestisovellus Signalia käyttäviin valtionhallinnon työntekijöihin ulko- ja turvallisuuspolitiikan alalla sekä ulkomaista tiedustelua kiinnostaviin yksityisen sektorin toimijoihin, supo kertoo.\nSupon havaintojen mukaan suomalaisiin valtionhallinnon työntekijöihin, yhteiskunnallisiin vaikuttajiin ja ulkomaista tiedustelua kiinnostaviin yksityisiin yrityksiin kohdistuva tiedonhankinta pikaviestisovelluksissa on lisääntynyt tämän vuoden aikana.\nSuojelupoliisi kertoo, että sen tiedossa on useita tietojenkalastelukampanjoita, joissa Venäjän erikoispalvelut ovat pyrkineet tunkeutumaan suomalaisten käyttämien pikaviestipalveluiden tileille.\nYksityisellä sektorilla uhka on kohdistunut erityisesti puolustusalan yritysten johtoon.\nSupon mukaan tiedonhankintaa on suunnattu etenkin Signalin käyttäjiin.\n– Signal on viime vuosina saanut maineen luotettavana pikaviestisovelluksena sen hyvänä pidetyn salauksen ja riippumattoman taustan ansiosta. Pikaviestisovelluksilla käytävät keskustelut eivät kuitenkaan ole turvassa, jos koko tilin hallinta päätyy ulkopuoliselle, supo sanoo tiedotteessa.\nVaikka pikaviestisovelluksissa ei käsittelisi luottamuksellista tietoa, on kaapatulta tililtä mahdollista saada haltuun muiden ihmisten yhteystietoja sekä tunnistaa tilin omistajan verkostoja.\nKaapatulta tililtä voi myös lähettää uskottavia tietojenkalasteluviestejä toisille ihmisille, joiden kanssa tilin omistaja on aiemmin ollut yhteydessä, supo huomauttaa.",
+      "original_title": "Supo: Venäjä pyrkinyt kaappaamaan suomalaisten pikaviestitilejä (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-17_6bc9ed05.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli välittää neutraalisti Suojelupoliisin tiedotteen sisällön ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli välittää neutraalisti Suojelupoliisin tiedotteen sisällön ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Security and Intelligence Service",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjän erikoispalvelut ovat pyrkineet kaappaamaan suomalaisten pikaviestitilejä.",
+        "Uhka kohdistuu erityisesti Signalia käyttäviin valtionhallinnon työntekijöihin ulko- ja turvallisuuspolitiikan alalla sekä ulkomaista tiedustelua kiinnostaviin yksityisen sektorin toimijoihin.",
+        "Tiedonhankinta pikaviestisovelluksissa on lisääntynyt tämän vuoden aikana.",
+        "Supolla on tiedossa useita tietojenkalastelukampanjoita, joissa Venäjän erikoispalvelut ovat pyrkineet tunkeutumaan suomalaisten pikaviestipalveluiden tileille.",
+        "Yksityisellä sektorilla uhka on kohdistunut erityisesti puolustusalan yritysten johtoon."
+      ],
+      "queries": [
+        "Venäjän erikoispalvelut kaappaavat suomalaisten pikaviestitilejä",
+        "Signalin käyttäjät valtionhallinto ulko- ja turvallisuuspolitiikka",
+        "pikaviestisovellusten tiedonhankinta lisääntynyt 2024",
+        "Supo tietojenkalastelukampanjat Venäjän erikoispalvelut pikaviestitilit",
+        "puolustusalan yritysten johto Venäjän kyberuhka"
+      ],
+      "results": [
+        {
+          "title": "Signal – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Signal",
+          "snippet": "Signal käyttää tunnisteina tavanomaisia matkapuhelinnumeroita ja käyttää päästä päähän -salausta sen käyttäjien välisen tietoliikenteen suojaamiseksi. Sovellukset sisältävät mekanismeja, joiden avulla käyttäjät voivat itsenäisesti tarkistaa yhteyshenkilöidensä identiteetin ja datakanavan eheyden."
+        },
+        {
+          "title": "Ulko- ja turvallisuuspolitiikan valtionavustukset",
+          "url": "https://um.fi/ulko-ja-turvallisuuspolitiikka-valtionavustukset",
+          "snippet": "Ulko- ja turvallisuuspolitiikan valtionavustukset Ulkoministeriö myöntää avustuksia ulko- ja turvallisuuspolitiikan alalla toimiville kansalaisjärjestöille, rauhanvälitykseen sekä ihmisoikeuksien edistämiseen."
+        },
+        {
+          "title": "HS: Näin Suomen valtiojohto saa käyttää kohuttua Signalia ...",
+          "url": "https://www.tivi.fi/uutiset/a/e9660c37-4bca-4412-8f5b-8def91649b76",
+          "snippet": "Mar 28, 2025 · Valtioneuvoston turvallisuusjohto suosittelee Signalin käyttöä julkiseen viestintään. Turvallisuusasioista viestimiseen sovellusta ei sen sijaan saisi käyttää."
+        },
+        {
+          "title": "Supo: Venäläiset pyrkivät kaappaamaan Suomen valtionjohdon ...",
+          "url": "https://www.aamulehti.fi/kotimaa/art-2000012485719.html",
+          "snippet": "48 minutes ago · Supon mukaan uhka kohdistuu erityisesti Signalia käyttäviin valtionhallinnon työntekijöihin ulko- ja turvallisuuspoliitiikan alalla."
+        },
+        {
+          "title": "Keskusteletko tästä aiheesta Signalissa tai Whatsappissa ...",
+          "url": "https://www.iltalehti.fi/politiikka/a/94629cc4-fedc-4a72-9c2a-912acf758b44",
+          "snippet": "10 hours ago · Suojelupoliisi varoittaa, että uhka kohdistuu erityisesti ulko- ja turvallisuuspolitiikkaa ja puolustusteollisuutta koskeviin keskusteluihin, tarkemmin sanottuna sellaisia käyviin ihmisiin. Uhka myös kohdistuu ennen muuta Signal-käyttäjiin, vaikka virasto puhuukin myös yleisesti pikaviestisovelluksista."
+        }
+      ],
+      "comparison": "1. **Tukea saavat**: Supon varoitus Venäjän pyrkimyksistä kaapata Signalin käyttäjätilejä (Lähde 4, 5); uhka kohdistuu erityisesti ulko- ja turvallisuuspolitiikan valtionhallinnon työntekijöihin (Lähde 4, 5); puolustusteollisuus mainitaan kohteena (Lähde 5); Signalin salaus ja identiteetin tarkistus (Lähde 1).\n\n2. **Ristiriitaa**: Ei suoria ristiriitoja. Lähde 3 kuitenkin täsmentää, että Signalia suositellaan julkiseen viestintään, ei turvallisuusasioihin – alkuperäinen artikkeli ei tätä erottelua tee, mutta ei väitä vastaankaan.\n\n3. **Puuttuu**: Valtioneuvoston turvallisuusjohdon suositus Signalin käytöstä julkiseen viestintään ja varoitus turvallisuusasioista (Lähde 3). Myös maininta puolustusteollisuudesta keskustelujen kohteena (Lähde 5) on alkuperäisessä vain yritysten johtoon kohdistuvana.\n\n4. **Lähteet keskenään**: Yhteneviä Supon varoituksen osalta (Lähde 4, 5). Lähde 3 tuo lisänäkökulman käyttösuosituksiin. Lähde 1 ja 2 ovat taustatietoa, eivät ristiriidassa.\n\n5. **Yleisarvio**: Alkuperäinen artikkeli on luotettava ja linjassa muiden lähteiden kanssa. Se vaikuttaa suoralta Supon tiedotteen referoinnilta. Pieni puute on valtioneuvoston käyttösuosituksen puuttuminen."
+    }
+  }
+}

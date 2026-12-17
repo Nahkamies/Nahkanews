@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-omakotitalo-tuhoutui-tulipalossa-hirvensalmella",
+  "title": "Omakotitalo tuhoutui tulipalossa Hirvensalmella",
+  "summary": "Hirvensalmella syttyi aamulla hieman kello 9 jälkeen omakotitalon tulipalo, jonka seurauksena talo tuhoutuu asuinkelvottomaksi. Etelä-Savon pelastuslaitos sai hälytyksen ja sammutustyöt ovat käynnissä, niiden arvioidaan kestävän useita tunteja.",
+  "created_at": "2026-12-17T10:26:05Z",
+  "date": "2026-12-17",
+  "time": "10:45",
+  "published_at": "2026-12-17T10:45:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfietelasavo_2026-12-17_ca5f3739.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-17",
+      "time": "10:45",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3287605965&src=rss",
+      "text": "Omakotitalo on tulessa Hirvensalmella, kertoo Etelä-Savon pelastuslaitos.\nPelastuslaitoksen mukaan omakotitalo tuhoutuu asuinkelvottomaksi.\nPelastuslaitos sai hälytyksen tulipalosta aamulla hieman kello 9 jälkeen.\nSammutustyöt ovat käynnissä ja ne tulevat kestämään useita tunteja, kertoo pelastuslaitos.\nUutinen päivittyy",
+      "original_title": "Omakotitalo palaa asuinkelvottomaksi Hirvensalmella (Yle)",
+      "file": "highfietelasavo_2026-12-17_ca5f3739.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli välittää pelastuslaitoksen faktatietoja tulipalosta ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli välittää pelastuslaitoksen faktatietoja tulipalosta ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Hirvensalmi",
+        "url": "https://en.wikipedia.org/wiki/Hirvensalmi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Omakotitalo on tulessa Hirvensalmella.",
+        "Pelastuslaitoksen mukaan omakotitalo tuhoutuu asuinkelvottomaksi.",
+        "Pelastuslaitos sai hälytyksen tulipalosta aamulla hieman kello 9 jälkeen.",
+        "Sammutustyöt ovat käynnissä ja tulevat kestämään useita tunteja."
+      ],
+      "queries": [
+        "Hirvensalmi omakotitalo tulipalo",
+        "Hirvensalmi tulipalo pelastuslaitos asuinkelvoton",
+        "Hirvensalmi tulipalo hälytys aamulla",
+        "Hirvensalmi tulipalo sammutustyöt käynnissä"
+      ],
+      "results": [
+        {
+          "title": "Hirvensalmella raju tulipalo, jossa paloi vajaa hehtaari ...",
+          "url": "https://yle.fi/a/74-20031893",
+          "snippet": "May 15, 2023 · Hirvensalmella raju tulipalo, jossa paloi vajaa hehtaari maastoa ja kaksi piharakennusta Hälytys maastopalosta tuli pelastuslaitokselle kahden aikaan iltapäivällä. Palosta ei aiheutunut henkilövahinkoja."
+        },
+        {
+          "title": "Hirvensalmi tilannehuone — viimeisimmät hälytykset | Missä Palaa",
+          "url": "https://missapalaa.fi/kunta/hirvensalmi",
+          "snippet": "Hirvensalmi tilannehuone — seuraa pelastuslaitoksen hälytyksiä reaaliajassa. Viimeisimmät tulipalo-, rakennuspalo- ja liikenneonnettomuushälytykset Hirvensalmi alueella. Päivittyy jatkuvasti."
+        },
+        {
+          "title": "Tilannehuone Hirvensalmi - Viimeisimmät hälytykset | Paloasema.fi",
+          "url": "https://www.paloasema.fi/hirvensalmi",
+          "snippet": "Aug 1, 2026 · Tilannehuone Hirvensalmi - Viimeisimmät hälytykset Tältä sivulta näet viimeisimmät hälytykset Hirvensalmella ja lähialueilla. Listalta löytyvät kaikki tuoreimmat pelastutoimen mediapalvelun raportoimat onnettomuudet ja muut pelastuslaitoksen tehtävät noin 30 kilometrin säteellä."
+        },
+        {
+          "title": "Hirvensalmen sopimuspalokunta | Etelä-Savon pelastuslaitos",
+          "url": "https://pelastustoimi.fi/etela-savo/sopimuspalokunnat/hirvensalmen-sopimuspalokunta",
+          "snippet": "Kotona oli syttynyt tulipalo, kun vanhemmat olivat kaupassa käymässä. 13-vuotias ohjasi muut asukkaat ulos ja sammutti palon jauhesammuttimella, hälytti palokunnan ja sulki huoneiston sekä ohjasi palokunnan paikalle. Poika palkittiin kylällä pidettävässä ensisammutusharjoituksessa neuvokkaasta toiminnasta."
+        },
+        {
+          "title": "Tilannehuone.fi - Hirvensalmi: tulipalo muu: pieni, 15.09. ...",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=c5eb275c204647ea0380f934ee994e09",
+          "snippet": "Sep 15, 2025 · tulipalo muu: pieni Hirvensalmen kunnan omistuksessa oleva laavu paloi maan tasalle Mäknistönlahdessa. Laavu oli tuhoutunut täysin pelastuslaitoksen yksikön tulessa paikalle. Syttymissyytä ei tiedetä tässä vaiheessa. Pelastuslaitos kasteli rauniot ja ympäristön. Hälytyksen teki kaksi nuorta, jotka olivat tulleet makkaranpaistoon."
+        }
+      ],
+      "comparison": "**1. Tuetut väittämät:** Artikkelin ydintieto (omakotitalo palaa Hirvensalmella, pelastuslaitos tiedottaa) on sinänsä uskottava, mutta yksikään löydetyistä lähteistä ei suoraan vahvista juuri tätä tapausta, kellonaikaa (n. klo 9) tai asuinkelvottomuutta.\n\n**2. Ristiriidat:** Lähde 1 kuvaa eri tapahtumaa: maastopaloa ja kahta piharakennusta, hälytys iltapäivällä klo 14. Lähde 5 koskee laavun paloa 2025. Nämä eivät tue artikkelin väitteitä, mutta eivät suoraan kumoa niitäkään – kyse on eri tapauksista.\n\n**3. Puuttuva tieto:** Lähteet korostavat henkilövahinkojen puuttumista ja tarkempia yksityiskohtia (paloalue, rakennukset), joita alkuperäisessä ei mainita. Alkuperäinen on kesken (\"Uutinen päivittyy\").\n\n**4. Lähteet keskenään:** Löydetyt lähteet ovat keskenään eri tapauksia eri ajankohdilta; ne eivät ole yhteneviä eivätkä muodosta yhtenäistä vahvistusta.\n\n**5. Yleisarvio:** Artikkeli vaikuttaa uskottavalta lyhyeltä uutissähkeeltä, mutta sitä ei voida vahvistaa annetuista lähteistä. Luotettavuus jää kohtalaiseksi – taustalähteet eivät tue sitä suoraan."
+    }
+  }
+}
