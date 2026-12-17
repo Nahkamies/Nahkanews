@@ -72,6 +72,10 @@ GOOGLE_CHAT_MODELS = (
 
 GOOGLE_MODEL_IDS = tuple(model.id for model in GOOGLE_CHAT_MODELS)
 GOOGLE_GROUP_ALIASES = {"gemini", "google"}
+# Stay below the published per-minute limits so clock skew or a slightly
+# different provider-side window cannot push us into a 429. Daily counters
+# still use the full published RPD values.
+GOOGLE_RATE_LIMIT_FACTOR = 0.8
 
 # Google first, then OpenRouter, then the other providers and only then the
 # paid DeepSeek account. Cloudflare and Groq are skipped automatically when
@@ -160,8 +164,12 @@ def provider_specs_from_env(env: Mapping[str, str] | None = None) -> list[Provid
                 base_url=gemini_base,
                 model=model.id,
                 api_key=gemini_key,
-                requests_per_minute=model.requests_per_minute,
-                tokens_per_minute=model.tokens_per_minute,
+                requests_per_minute=max(
+                    1, int(model.requests_per_minute * GOOGLE_RATE_LIMIT_FACTOR)
+                ),
+                tokens_per_minute=max(
+                    1, int(model.tokens_per_minute * GOOGLE_RATE_LIMIT_FACTOR)
+                ),
                 requests_per_day=model.requests_per_day,
                 request_timeout=180.0,
                 # Gemma 4's minimal thinking level turns thinking off; for the

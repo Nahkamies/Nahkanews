@@ -61,13 +61,18 @@ class ProviderDiscoveryTests(unittest.TestCase):
             provider.id: provider
             for provider in provider_specs_from_env({"GEMINI_API_KEY": "test"})
         }
-        self.assertEqual(providers["gemma-4-31b-it"].requests_per_minute, 30)
-        self.assertEqual(providers["gemma-4-31b-it"].tokens_per_minute, 16_000)
+        self.assertEqual(providers["gemma-4-31b-it"].requests_per_minute, 24)
+        self.assertEqual(providers["gemma-4-31b-it"].tokens_per_minute, 12_800)
+        self.assertEqual(providers["gemma-4-26b-a4b-it"].requests_per_minute, 24)
         self.assertEqual(providers["gemma-4-31b-it"].requests_per_day, 14_400)
         self.assertEqual(providers["gemma-4-26b-a4b-it"].requests_per_day, 14_400)
         self.assertEqual(providers["gemini-3.6-flash"].requests_per_day, 20)
+        self.assertEqual(providers["gemini-3.6-flash"].requests_per_minute, 4)
+        self.assertEqual(providers["gemini-3.6-flash"].tokens_per_minute, 200_000)
         self.assertEqual(providers["gemini-3-flash-preview"].requests_per_day, 20)
         self.assertEqual(providers["gemini-3.5-flash-lite"].requests_per_day, 500)
+        self.assertEqual(providers["gemini-3.5-flash-lite"].requests_per_minute, 12)
+        self.assertEqual(providers["gemini-3.5-flash-lite"].tokens_per_minute, 200_000)
         self.assertEqual(providers["gemini-3.1-flash-lite"].requests_per_day, 500)
         for provider in providers.values():
             self.assertEqual(provider.request_options, {"reasoning_effort": "minimal"})

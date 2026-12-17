@@ -124,7 +124,7 @@ The default OpenRouter model is the fast NVIDIA Nemotron 3.5 Super VL chat model
 
 When a daily quota is exhausted, the model is skipped for the rest of the day and the next slot is tried. Temporary errors are retried up to four times on the same slot with increasing delays (honouring a provider-supplied Retry-After or Google's RetryInfo delay when available); if they still fail, the group stays pending for a later run without advancing the queue. Z.AI requests also disable thinking explicitly.
 
-Each configured model keeps its own request-rate limiter inside the summariser. When a model fails or its quota is exhausted, the log shows a line beginning `LLM-pooli:` and names the model without printing any key. API keys are passed only to the summarisation step, never to the fetch step or the browser.
+Each configured model keeps its own request-rate limiter inside the summariser. Google's per-minute limits are used with an 80 % safety margin (for example Gemma 24 RPM / 12,800 TPM instead of 30 RPM / 16,000 TPM) so the sliding window does not land exactly on the free-tier ceiling. Daily request quotas are kept at their published values. When a model fails or its quota is exhausted, the log shows a line beginning `LLM-pooli:` and names the model without printing any key. API keys are passed only to the summarisation step, never to the fetch step or the browser.
 
 Use separate providers rather than several keys for the same account or project: provider limits are normally per account/project, so extra keys do not add quota. This is normal failover between services, not a way around their terms.
 
