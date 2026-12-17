@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-jouluiset-kylamarkkinat-tayttivat-kaarmelahden-koulun",
+  "title": "Jouluiset kylämarkkinat täyttivät Käärmelahden koulun",
+  "summary": "Käärmelahden koululla järjestettiin keskiviikkoiltana jouluiset kylämarkkinat, jotka keräsivät koulun liikuntasalin täyteen väkeä. Vanhempainyhdistyksen, koulun ja yhden kyläaktiivin yhteisvoimin järjestetty tapahtuma on muodostunut perinteeksi, ja paikalla oli 17 myyjää – enempää saliin tuskin olisi mahtunutkaan.",
+  "created_at": "2026-12-17T14:38:40Z",
+  "date": "2026-12-17",
+  "time": "14:00",
+  "published_at": "2026-12-17T14:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-17_5025ecc7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-17",
+      "time": "14:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3287705235&src=rss",
+      "text": "Jouluiset kylämarkkinat sai Käärmelahden koulun pullistelemaan väkeä\nVanhempainyhdistyksen, koulun ja yhden kyläaktiivin yhteisvoimin järjestämästä tapahtumasta on muodostunut jo perinne.\nKäärmelahden koululla kävi keskiviikkoiltana kova kuhina, kun jouluiset kylämarkkinat kokosi koulun täyteen väkeä. Myyjiä oli paikalla 17, enempää koulun liikuntasaliin tuskin olisi mahtunutkaan.\nVain tilaajille",
+      "original_title": "Jouluiset kylämarkkinat sai Käärmelahden koulun pullistelemaan väkeä (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-17_5025ecc7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi neutraalisti ja faktapohjaisesti kylämarkkinatapahtumasta ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi neutraalisti ja faktapohjaisesti kylämarkkinatapahtumasta ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Jouluiset kylämarkkinat järjestettiin Käärmelahden koululla keskiviikkoiltana.",
+        "Tapahtuma kokosi koulun täyteen väkeä.",
+        "Myyjiä oli paikalla 17.",
+        "Tapahtuman järjestivät vanhempainyhdistys, koulu ja yksi kyläaktiivi yhteisvoimin.",
+        "Tapahtumasta on muodostunut perinne."
+      ],
+      "queries": [
+        "Käärmelahden koulu jouluiset kylämarkkinat",
+        "Käärmelahden koulu joulumarkkinat väkimäärä",
+        "Käärmelahti kylämarkkinat myyjät 17",
+        "Käärmelahden koulu vanhempainyhdistys kyläaktiivi markkinat",
+        "Käärmelahden koulu joulumarkkinat perinne"
+      ],
+      "results": [
+        {
+          "title": "Käärmelahden Kylämarkkinat - Facebook",
+          "url": "https://www.facebook.com/100068946550110/?locale=fi_FI",
+          "snippet": "Käärmelahden Kylämarkkinat. 297 seuraajaa · 86 puhuu tästä. Käärmelahden jouluiset kylämarkkinat. Lisätietoja 040-7157188."
+        },
+        {
+          "title": "Koulun tapahtumat - Peda.net",
+          "url": "https://peda.net/id/019b1f50e32",
+          "snippet": "Käärmelahden koulu Väänälänrannantie 1332 71720 Käärmelahti. Peda.net ... Markkinat järjestetään to 1.12. klo 17.30-19.30, johon kutsutaan opilaiden ..."
+        },
+        {
+          "title": "Käärmelahden Jouluiset kylämarkkinat in Maaninka, Finland on 5 ...",
+          "url": "https://www.facebook.com/events/käärmelahden-koulu-sali-väänälänrannantie-1322-käärmelahti/käärmelahden-jouluiset-kylämarkkinat/1564596673686223/?locale=nn_NO",
+          "snippet": "Offentleg · Hosted by Käärmelahden Kyläyhdistys and Kuopion kansalaisopisto · Käärmelahden koulu, sali, Väänälänrannantie 1322, Käärmelahti."
+        },
+        {
+          "title": "Vekkupuu on Instagram: \"Huomenna ollaan mukana Käärmelahden ...",
+          "url": "https://www.instagram.com/p/Dg-pO7HDccs/",
+          "snippet": "2 days ago ... Huomenna ollaan mukana Käärmelahden kylämarkkinoilla! Mukaan ... Tunnelma ja ilmapiiri on jouluinen, jouluisia tuoksuja, jouluista ..."
+        },
+        {
+          "title": "Käärmelahden koulu - Peda.net",
+          "url": "https://peda.net/id/7fb2b2927",
+          "snippet": "Käärmelahden koulu toimii alakouluna idyllisen kylämaiseman äärellä vilja- ja perunapeltojen keskellä. Koulun yhteydessä toimi päiväkoti, esikoulu ja ..."
+        }
+      ],
+      "comparison": "**1. Tukea saavat väittämät:** Tapahtuma on olemassa ja toistuva (L1, L3, L4). Paikka on Käärmelahden koulu (L2, L3). Jouluinen luonne vahvistuu (L1, L4). Järjestäjinä kylätoimijoita (L3: kyläyhdistys, kansalaisopisto).\n\n**2. Ristiriidat:** Artikkeli sanoo tapahtuman olleen keskiviikkoiltana; L2 kertoo markkinoiden olevan torstaina 1.12. klo 17.30–19.30. Myös järjestäjätaho eroaa: artikkeli mainitsee vanhempainyhdistyksen, koulun ja kyläaktiivin, L3 kyläyhdistyksen ja kansalaisopiston. Osoitteissa pieni ero (1322 vs. 1332).\n\n**3. Puuttuvaa:** Tarkka ajankohta ja kellonajat (L2), järjestäjätahot (L3), yhteystiedot (L1), osallistujamyyjä Vekkupuu (L4).\n\n**4. Lähteet keskenään:** Pääosin yhteneviä tapahtuman, paikan ja jouluisuuden osalta, mutta ajankohta (keskiviikko vs. torstai) ja järjestäjät vaihtelevat – mahdollisesti eri vuosien tapahtumia.\n\n**5. Yleisarvio:** Artikkelin ydinväitteet (tapahtuma, paikka, perinne, jouluisuus) saavat tukea. Yksityiskohdat – viikonpäivä ja järjestäjät – ovat ristiriidassa tai epätäydellisiä lähteisiin nähden. Luotettavuus kohtalainen; tarkistaisin ajankohdan ja järjestäjätiedot."
+    }
+  }
+}
