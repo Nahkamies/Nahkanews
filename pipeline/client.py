@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import time
 from collections import deque
 from dataclasses import dataclass
@@ -23,6 +24,7 @@ class FailureInfo:
     kind: str
     status: int | None = None
     detail: str = ""
+    retry_after: float | None = None
 
 
 @dataclass(frozen=True)
@@ -186,30 +188,25 @@ class NvidiaNIM:
                     raise ValueError("Tyhjä vastaus LLM:ltä")
                 return content.strip()
             except HTTPError as exc:
+                detail = _http_error_detail(exc)
                 retry_after = _retry_after_seconds(exc)
-                if exc.code == 429 and attempt < self.settings.max_retries:
+                if retry_after is None:
+                    retry_after = _retry_delay_seconds(detail)
+                kind = _classify_http_error(exc.code, detail)
+                if kind == "rate_limit" and attempt < self.settings.max_retries:
                     wait = retry_after if retry_after is not None else 30
                     LOG.warning("LLM API -kiintiö täynnä, odotetaan %s s.", wait)
                     self.sleep(wait)
                     continue
-                detail = _http_error_detail(exc)
                 LOG.error(
                     "LLM API -virhe (HTTP %s): %s%s",
                     exc.code,
                     exc.reason,
                     f" – {detail}" if detail else "",
                 )
-                if exc.code in (401, 403):
-                    kind = "auth"
-                elif exc.code == 402:
-                    kind = "quota"
-                elif exc.code == 429:
-                    kind = "rate_limit"
-                elif 500 <= exc.code < 600:
-                    kind = "server"
-                else:
-                    kind = "http"
-                self.last_failure = FailureInfo(kind, exc.code, detail)
+                self.last_failure = FailureInfo(
+                    kind, exc.code, detail, retry_after
+                )
                 return None
             except (URLError, TimeoutError, OSError) as exc:
                 if attempt < self.settings.max_retries:
@@ -232,15 +229,59 @@ def _retry_after_seconds(exc: HTTPError) -> float | None:
         value = exc.headers.get("Retry-After") if exc.headers else None
         if value is None:
             return None
-        return max(0.0, min(float(value), 120.0))
+        return max(0.0, min(float(value), 300.0))
     except (TypeError, ValueError):
         return None
 
 
+def _retry_delay_seconds(detail: str) -> float | None:
+    """Read Google's RetryInfo delay from an error body, when present."""
+    for pattern in (
+        r'"retryDelay"\s*:\s*"([0-9]+(?:\.[0-9]+)?)s"',
+        r"retry in\s+([0-9]+(?:\.[0-9]+)?)s",
+    ):
+        match = re.search(pattern, detail, re.IGNORECASE)
+        if match:
+            try:
+                return max(0.0, min(float(match.group(1)), 300.0))
+            except ValueError:
+                pass
+    return None
+
+
+def _classify_http_error(status: int, detail: str) -> str:
+    """Classify an HTTP failure without confusing minute and daily limits."""
+    if status in (401, 403):
+        return "auth"
+    if status == 402:
+        return "quota"
+    if status == 429:
+        lowered = detail.lower()
+        if any(
+            marker in lowered
+            for marker in (
+                "perday",
+                "per day",
+                "per-day",
+                "per_day",
+                "free-models-per-day",
+                "daily quota",
+                "requests per day",
+                "tokens per day",
+                "requests-per-day",
+            )
+        ):
+            return "daily_quota"
+        return "rate_limit"
+    if 500 <= status < 600:
+        return "server"
+    return "http"
+
+
 def _http_error_detail(exc: HTTPError) -> str:
-    """Extract a short, non-secret error message from an NIM error response."""
+    """Extract a short, non-secret error message from an API error response."""
     try:
-        raw = exc.read(2048)
+        raw = exc.read(16_384)
     except Exception:
         return ""
     if not raw:
@@ -250,15 +291,34 @@ def _http_error_detail(exc: HTTPError) -> str:
         payload = json.loads(text)
     except ValueError:
         payload = None
+    if isinstance(payload, list) and payload:
+        # Google's OpenAI-compatible endpoint wraps its error in a JSON array.
+        payload = payload[0]
     if isinstance(payload, dict):
-        value = (
-            payload.get("detail")
-            or payload.get("message")
-            or payload.get("title")
-            or payload.get("error")
-            or text
-        )
-        if isinstance(value, (dict, list)):
-            value = json.dumps(value, ensure_ascii=False)
-        text = str(value)
-    return " ".join(text.split())[:300]
+        error = payload.get("error")
+        if isinstance(error, dict):
+            value = (
+                error.get("message")
+                or error.get("detail")
+                or error.get("title")
+                or error
+            )
+            details = error.get("details")
+            if isinstance(value, (dict, list)):
+                value = json.dumps(value, ensure_ascii=False)
+            text = str(value)
+            if details:
+                text += " | " + json.dumps(details, ensure_ascii=False)
+        elif isinstance(error, str):
+            text = error
+        else:
+            value = (
+                payload.get("detail")
+                or payload.get("message")
+                or payload.get("title")
+                or payload
+            )
+            if isinstance(value, (dict, list)):
+                value = json.dumps(value, ensure_ascii=False)
+            text = str(value)
+    return " ".join(text.split())[:1_200]

@@ -94,7 +94,6 @@ jobs:
           NAHKANEWS_PROVIDER_ORDER: ${{ vars.NAHKANEWS_PROVIDER_ORDER }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL }}
           CLOUDFLARE_MODEL: ${{ vars.CLOUDFLARE_MODEL }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
           ZAI_MODEL: ${{ vars.ZAI_MODEL }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}

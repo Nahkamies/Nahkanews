@@ -197,6 +197,47 @@ class NvidiaClientTests(unittest.TestCase):
         self.assertEqual(client.last_failure.kind, "quota")
         self.assertEqual(client.last_failure.status, 402)
 
+    def test_google_daily_quota_error_is_not_retried_as_a_minute_limit(self) -> None:
+        _NimHandler.responses = [
+            (
+                429,
+                {},
+                [
+                    {
+                        "error": {
+                            "code": 429,
+                            "message": "Quota exceeded for metric: generate_content_free_tier_requests",
+                            "status": "RESOURCE_EXHAUSTED",
+                            "details": [
+                                {
+                                    "violations": [
+                                        {
+                                            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+                                        }
+                                    ]
+                                },
+                                {"retryDelay": "42s"},
+                            ],
+                        }
+                    }
+                ],
+            )
+        ]
+        client = NvidiaNIM(self.settings(max_retries=3))
+        self.assertIsNone(client.complete("S", "U"))
+        self.assertEqual(len(_NimHandler.requests), 1)
+        self.assertIsNotNone(client.last_failure)
+        self.assertEqual(client.last_failure.kind, "daily_quota")
+        self.assertEqual(client.last_failure.retry_after, 42.0)
+
+    def test_minute_429_is_classified_as_rate_limit(self) -> None:
+        _NimHandler.responses = [
+            (429, {}, {"error": {"message": "Too many requests per minute"}}),
+        ]
+        client = NvidiaNIM(self.settings(max_retries=1))
+        self.assertIsNone(client.complete("S", "U"))
+        self.assertEqual(client.last_failure.kind, "rate_limit")
+
     def test_deepseek_requests_disable_thinking_mode(self) -> None:
         captured: dict = {}
 

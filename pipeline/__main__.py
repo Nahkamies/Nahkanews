@@ -8,7 +8,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from .llm_pool import ProviderPool, provider_specs_from_env
+from .llm_pool import DailyQuotaStore, ProviderPool, provider_specs_from_env
 from .processor import ConfigurationError, NewsProcessor, normalize_date
 from .research import DuckDuckGoSearch, WikipediaLookup
 from .settings import Settings
@@ -93,7 +93,14 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     providers = provider_specs_from_env()
-    llm = ProviderPool(settings, providers) if providers else None
+    quota_store = DailyQuotaStore(
+        settings.state_path.parent / "llm_daily_quota.json"
+    )
+    llm = (
+        ProviderPool(settings, providers, quota_store=quota_store)
+        if providers
+        else None
+    )
     if llm is not None:
         log.info("LLM-pooli: %s", llm.describe())
     search = DuckDuckGoSearch() if settings.search_enabled else None

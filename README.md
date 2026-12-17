@@ -74,9 +74,8 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NAHKANEWS_PROVIDER_ORDER` | `openrouter,gemini,zai,cloudflare,groq,deepseek` | Priority order for the LLM provider pool; all configured providers are still included |
+| `NAHKANEWS_PROVIDER_ORDER` | `gemma-4-31b-it,gemma-4-26b-a4b-it,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.5-flash-lite,gemini-3.1-flash-lite,openrouter,zai,cloudflare,groq,deepseek` | Priority order for the LLM queue; all configured models/providers are still included |
 | `DEEPSEEK_MODEL` | `deepseek-flash` | DeepSeek model override (`deepseek-v4-pro` is the stronger alternative) |
-| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Gemini model override |
 | `CLOUDFLARE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` | Workers AI model override |
 | `ZAI_MODEL` | `glm-4.7-flash` | Z.AI model override |
 | `GROQ_MODEL` | `openai/gpt-oss-120b` | Groq model override |
@@ -96,9 +95,17 @@ The original script used a similarity threshold of `0.35`. The default here is `
 
 ## Using several LLM providers
 
-The summariser can use several API keys from different providers in one run. `pipeline/llm_pool.py` tries them in priority order and keeps using the first provider that answers. If it runs out of credit or fails (for example HTTP 402, 401/403, 429, a server or network error, or an unexpected response), the same call is retried on the next configured provider and that provider is used for the remaining groups. Groups that were already published are kept. If every provider fails, remaining groups stay pending and are retried on the next run.
+The summariser can use several API keys from different providers in one run. `pipeline/llm_pool.py` works through this queue:
 
-The pool remembers nothing between workflow runs. The next run starts with the highest-priority provider again, so a topped-up balance or a reset quota starts working without manual state cleanup. If the provider is still empty it fails once and the pool moves on.
+**Gemma 4 31B IT → Gemma 4 26B A4B IT → Gemini 3.6 Flash → Gemini 3 Flash Preview → Gemini 3.5 Flash Lite → Gemini 3.1 Flash Lite → OpenRouter → Z.AI → Cloudflare Workers AI → Groq → DeepSeek**
+
+The Google slots all use the same `GEMINI_API_KEY` but have their own request and token limits. Only text chat models suitable for the summariser are loaded; image, TTS, live, transcribe, embedding and rerank models are deliberately left out. The order can be changed with `NAHKANEWS_PROVIDER_ORDER`; the old alias `gemini` (or `google`) expands to the six Google chat models.
+
+The queue only advances when it knows a daily quota is exhausted. Per-minute or token limits, server errors, timeouts and malformed/empty responses are retried on the same model after waiting. HTTP 429 responses are split into per-minute limits (wait and retry) and daily-quota failures (advance to the next model). A wrong API key or another non-quota failure leaves the group pending rather than silently spending credit on the next provider. This avoids falling through to the paid DeepSeek key because of a momentary 503 or RPM limit.
+
+Gemma requests use `reasoning_effort: "minimal"`, which turns Gemma 4 thinking off; for the Gemini 3 models it is the lowest thinking setting. Without that, a short `max_tokens` budget can be consumed by hidden reasoning and return an empty content field. All Google requests use a 180-second timeout.
+
+Google daily request quotas are tracked in `state/llm_daily_quota.json` (committed back by the workflow). They reset at midnight Pacific time. This keeps later hourly runs from retrying a model whose quota was already used earlier that day. The default daily request limits are: Gemma models 14,400 each, Gemini 3.6 Flash and 3 Flash Preview 20 each, and Gemini 3.5 / 3.1 Flash Lite 500 each. A daily-quota response from the API also marks that model exhausted immediately.
 
 Supported provider secrets and variables:
 
@@ -106,18 +113,18 @@ Supported provider secrets and variables:
 | --- | --- | --- | --- |
 | OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODEL` | `nvidia/nemotron-3.5-super-vl:free` |
 | Cloudflare Workers AI | `CLOUDFLARE_API_TOKEN` + variable `CLOUDFLARE_ACCOUNT_ID` | `CLOUDFLARE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` |
-| Google Gemini | `GEMINI_API_KEY` | `GEMINI_MODEL` | `gemini-3.5-flash-lite` |
+| Google Gemini | `GEMINI_API_KEY` | — (six-model queue, see above) | Gemma 4 31B IT first |
 | Z.AI | `ZAI_API_KEY` | `ZAI_MODEL` | `glm-4.7-flash` |
 | Groq | `GROQ_API_KEY` | `GROQ_MODEL` | `openai/gpt-oss-120b` |
 | DeepSeek | `DEEPSEEK_API_KEY` | `DEEPSEEK_MODEL` | `deepseek-flash` |
 
-Only providers whose credentials are present are loaded. Add the secret under **Settings → Secrets and variables → Actions → Secrets**; add variable overrides such as `CLOUDFLARE_ACCOUNT_ID` and `NAHKANEWS_PROVIDER_ORDER` under **Variables**. The default priority is `openrouter,gemini,zai,cloudflare,groq,deepseek`, so the paid DeepSeek key is only used when the free providers above it fail. Every configured provider is still used in that order.
+Only models/providers whose credentials are present are loaded. Add the secret under **Settings → Secrets and variables → Actions → Secrets**; add variable overrides such as `CLOUDFLARE_ACCOUNT_ID` and `NAHKANEWS_PROVIDER_ORDER` under **Variables**. Every configured model/provider is used in that order. The paid DeepSeek key is last.
 
 The default OpenRouter model is the fast NVIDIA Nemotron 3.5 Super VL chat model from its free-models collection; it returned a correct Finnish title and summary from a 4,000-character test prompt in about 1.5 seconds. The top-ranked, much larger Nemotron 3 Ultra free variant was also tested and took over three minutes without an answer, so it is not the default. The OpenRouter request explicitly disables reasoning; otherwise a short 200–600-token answer budget can be spent entirely on hidden reasoning and return no summary text. Set `OPENROUTER_MODEL` to another `:free` model if desired, but verify that the replacement works with reasoning disabled.
 
-Quota/auth errors, rate limits and missing keys disable a provider for the rest of the current run. Temporary failures (server errors, timeouts, malformed or empty responses) put that provider on a one-to-five-minute cooldown instead, so another provider handles the current call and the failed one is retried later in the same run if it recovers. Z.AI requests also disable thinking explicitly.
+When a daily quota is exhausted, the model is skipped for the rest of the day and the next slot is tried. Temporary errors are retried up to four times on the same slot with increasing delays (honouring a provider-supplied Retry-After or Google's RetryInfo delay when available); if they still fail, the group stays pending for a later run without advancing the queue. Z.AI requests also disable thinking explicitly.
 
-Each configured provider keeps its own request-rate limiter inside the summariser. The default per-run limits are deliberately below the published free-tier limits. When a provider fails, the log shows a line beginning `LLM-pooli:` and names the provider without printing any key. API keys are passed only to the summarisation step, never to the fetch step or the browser.
+Each configured model keeps its own request-rate limiter inside the summariser. When a model fails or its quota is exhausted, the log shows a line beginning `LLM-pooli:` and names the model without printing any key. API keys are passed only to the summarisation step, never to the fetch step or the browser.
 
 Use separate providers rather than several keys for the same account or project: provider limits are normally per account/project, so extra keys do not add quota. This is normal failover between services, not a way around their terms.
 
