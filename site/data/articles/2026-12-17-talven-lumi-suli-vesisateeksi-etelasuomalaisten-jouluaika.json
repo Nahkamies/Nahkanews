@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-talven-lumi-suli-vesisateeksi-etelasuomalaisten-jouluaika",
+  "title": "Talven lumi suli vesisateeksi – eteläsuomalaisten jouluaika masentaa",
+  "summary": "Etelä-Suomessa lumipeite on sulanut vesisateeksi, mikä masentaa ihmisiä jouluaikaan mennessä. Helsingin keskustassa haastatellut Espoolainen Marikki Perhiö, Iiris Horn, Janne Koskinen ja Riikka Loikkanen kuvailivat säästä yhtenäisesti masentavaksi ja synkkäksi. Koskinen ja Loikkanen pakenivat vesisateesta Espanjaan ja Lappiin toivoen valkeampaa joulua, mutta sääennusteet eivät lupa valkeaa joulua ainakaan aivan eteläisimmällä rannikolla.",
+  "created_at": "2026-12-17T14:56:18Z",
+  "date": "2026-12-17",
+  "time": "16:45",
+  "published_at": "2026-12-17T16:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-17_4b38147a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-17",
+      "time": "16:45",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3287717985&src=rss",
+      "text": "Vesisade piiskaa Helsingin katuja. Ihmiset kiiruhtavat – kuka minnekin. Vielä muutama päivä sitten oli toisin. Maa oli valkea. Nietokset toivat edes vähän valoa.\nSääennusteissa ei ole juuri näkynyt toivoa siitä, että Etelä-Suomessa joulu olisi valkea. Lumiraja ei saavuttane ainakaan aivan eteläisintä rannikkoa.\nEspoolainen Marikki Perhiö kuvailee torstaiaamuna tuntemuksiaan ”sään mukaisiksi”.\n– Aika masentavaahan tämä on.\nHän harmittelee, että vielä muutama päivä sitten aivan etelässäkin olosuhteet olivat postikorttimaiset – siis lumisen talviset.\n– Nyt ne ovat poissa.\n– Mieluummin ulkoilisin koirien kanssa lumisateessa kuin tässä, hän sanoo ja viittaa vesisateeseen.\nMyöskään helsinkiläinen Iiris Horn ei ole tyytyväinen joulun säähän.\n– Varmaan aika ankea joulu on tulossa sään mukaan.\nSään paranemiseen jouluksi hän ei usko.\nJuuri Kotkasta Helsinkiin saapunut Janne Koskinen on onnekas, sillä hän on lähdössä muutamaksi päiväksi vesisateita pakoon.\n– Lähdemme lauantaina neljäksi päiväksi Espanjaan, niin pääsee pikkasen aurinkoon ja pois tästä vesisateesta.\nJouluksi hänkin palaa Suomeen. Myös hän kaipaa valkeampaa joulua kuin etelään on nyt ennusteiden mukaan tulossa.\n– Kukapa ei [kaipaisi]. Kyllähän tämä masentavaa on.\nMyös helsinkiläinen Riikka Loikkanen on lähdössä jouluksi vesisateita pakoon. Hän tosin suuntaa Lappiin.\n– Onhan tämä vähän masentavaa, mutta olen onnellisessa asemassa, että me lähdemme pohjoiseen jouluksi. Siellä toivottavasti lunta riittää vähän enemmän.\nHänellekään vallitsevat sääolosuhteet eivät ole mieleen.\n– Kyllä tämä aika synkkää on ollut.",
+      "original_title": "Talven ihmemaa suli sohjoksi – yksi sana toistui, kun ihmisiltä kysyttiin joulun säästä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-17_4b38147a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi ilmiötä (talven lumettomuus) ja siihen liittyvien ihmisten reaktioita neutraaleilla, faktapohjaisilla haastatteluilla ilman toimittajan omaa arviointia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi ilmiötä (talven lumettomuus) ja siihen liittyvien ihmisten reaktioita neutraaleilla, faktapohjaisilla haastatteluilla ilman toimittajan omaa arviointia."
+    },
+    "wikipedia": [
+      {
+        "title": "SOS1",
+        "url": "https://en.wikipedia.org/wiki/SOS1"
+      },
+      {
+        "title": "SC Kuopio Futis-98",
+        "url": "https://en.wikipedia.org/wiki/SC_Kuopio_Futis-98"
+      },
+      {
+        "title": "Minna Meriluoto",
+        "url": "https://en.wikipedia.org/wiki/Minna_Meriluoto"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Espoo",
+        "url": "https://en.wikipedia.org/wiki/Espoo"
+      },
+      {
+        "title": "Kotka",
+        "url": "https://en.wikipedia.org/wiki/Kotka"
+      },
+      {
+        "title": "Esapekka Lappi",
+        "url": "https://en.wikipedia.org/wiki/Esapekka_Lappi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingissä ja Etelä-Suomessa sää on muuttunut lumisesta vesisateiseksi ja kelirikkoon muutamassa päivässä",
+        "Sääennusteissa ei näy toivoa valkeasta joulusta ainakaan aivan eteläisimmällä rannikolla",
+        "Kysytyistä ihmisistä usea (Marikki Perhiö, Iiris Horn, Janne Koskinen, Riikka Loikkanen) kuvailee säää sanoilla \"masentava\", \"synkkä\" tai \"ankea",
+        "Jouluksi Suomeen palaavat matkustajat (Janne Koskinen, Riikka Loikkanen) kaipaa valkeampaa joulua kuin etelässä on ennustettu",
+        "Riikka Loikkanen matkustaa jouluksi Lappiin toivoden, että siellä lunta riittää enemmän kuin etelässä"
+      ],
+      "queries": [
+        "Helsinki Etelä-Suomi sääluminen vesisade kelirikko",
+        "valkoinen joulu ennuste eteläinen rannikko 2024",
+        "Marikki Perhiö Iiris Horn Janne Koskinen Riikka Loikkanen sää masentava",
+        "Janne Koskinen Riikka Loikkanen matkustajat valkoinen joulu Lappi",
+        "Riikka Loikkanen matkustaa Lappiin jouluksi lunta etsimässä"
+      ],
+      "results": [
+        {
+          "title": "Uusin ennuste – tällainen on joulun ja vuodenvaihteen sää",
+          "url": "https://www.is.fi/kotimaa/art-2000010898814.html",
+          "snippet": "Dec 12, 2024 · Joulun sää on epävarma, mutta Rinteen mukaan valkoinen joulu on todennäköinen suuressa osassa maata. – Etelä- ja länsirannikolla joulun väri on epävarmin. 23. päivä alkavalla viikolla maan eteläpuoliskolla sää on vähän tavanomaista kylmempi ja maan pohjoispuoliskolla tavanomainen."
+        },
+        {
+          "title": "Uusin kuukausiennuste: Näille alueille on ennustettu ...",
+          "url": "https://www.foreca.fi/meteorologilta/lnomw0rs",
+          "snippet": "Dec 15, 2025 · Uusin kuukausiennuste: Näille alueille on ennustettu valkoinen joulu Joulun alla 2024 suuressa osassa maata oli lunta, mutta paikoin lounaassa sekä etelä- ja länsirannikolla oli lumetonta."
+        },
+        {
+          "title": "Uusi ennuste: Tältä näyttää jouluviikko",
+          "url": "https://www.is.fi/kotimaa/art-2000012479171.html",
+          "snippet": "2 days ago · Forecan meteorologi Anna Latvala kertoo, että etelässä valkean joulun kohtalo voi ratketa vasta jouluaattona. Jouluviikko on ennusteen mukaan 1–3 astetta tavanomaista lauhempi, ja lauha sää voi jatkua tammikuulle. Jouluviikolla on syytä varautua paikoin loskaan, vesisateisiin ja liukkaisiin teihin."
+        },
+        {
+          "title": "Joulun sääennuste, tuleeko lunta? | MTV UutisetValkoinen joulu myös Etelä-Suomen hiihtokeskuksissa - Ski.fiRaskasta Joulua 2024 - Valkea joulu - YouTubeTalven pitkä ennuste julki: Tältä näyttää joulu–helmikuun ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/tuleeko-valkoinen-joulu-nain-vastaa-meteorologi/9071888",
+          "snippet": "Dec 22, 2024 · MTV Uutisten meteorologi Markus Mäntykannas kertoo, että suuressa osassa maata joulu on valkoinen. Ainoastaan lounais-etelä-rannikolla näyttää siltä, että joulu olisi musta tai ennemmin vihreä. Dec 22, 2025 · Valkoinen joulu on mahdollinen myös Etelä-Suomen hiihtokeskuksissa 2025. Lumetus ja pakkasjaksot takaavat laskettelukelit joulun aikaan. Aug 22, 2026 · Raskasta Joulua 2024 - Valkea joulu Solistit: Marko Hietala, Antti Railio, JP Leppäluoto, Tony Kakko, Laura Ruusumaa, Petra "
+        },
+        {
+          "title": "Valkoinen joulu myös Etelä-Suomen hiihtokeskuksissa - Ski.fi",
+          "url": "https://ski.fi/keskusuutiset/valkoinen-joulu-myos-etela-suomen-hiihtokeskuksissa/",
+          "snippet": "Dec 22, 2025 · Valkoinen joulu on mahdollinen myös Etelä-Suomen hiihtokeskuksissa 2025. Lumetus ja pakkasjaksot takaavat laskettelukelit joulun aikaan."
+        }
+      ],
+      "comparison": "**1. Tuettuja väittämät:** Artikkelin keskeinen havainto – etelärannikolla on vesisadetta ja lunta ei ole – on yhteneväinen Lähteiden 3 ja 4 kanssa (Foreca/MTV: lounais-etelärannikolla musta/vihreä joulu, loska/vesisade). Haastateltavien \"masentunut\" mielipide on subjektiivinen, mutta sääolosuhteiden kuvaus on faktuaalisesti oikein.\n\n**2. Ristiriitoja:** Artikkeli esittää tilanteen ratkaistuksi (\"lumiraja ei saavuta etelärannikkoa\"), kun Lähteet 1, 3 ja 4 kertovat ennusteen edelleen **epävarmaksi** etelässä (ratkeaa vasta jouluaattona). Lähde 1 viittaa jopa kylmemmään säähän eteläpuoliskolla, mikä ristiriidassa on \"ei toivoa\" -vireeseen.\n\n**3. Puuttuvia tietoja:** Artikkeli puuttuu tärkeä nuance: etelärannikon joulun väri on **avoimenna** (Lähteet 1, 3, 4), ei ratkaistuksi mustaksi. Myös Lappiin matkustaminen (Loikkanen) on looginen, sillä Lähteet 1, 4 ja 5 vahvistavat pohjoisen valkoisen joulun.\n\n**4. Lähteiden yhtenäisyys:** Lähteet 1, 3, 4 ja 5 ovat yhteneviä: valkoinen joulu laajalti, epävarma/vihreä ainoastaan lounais-etelärannikolla. Lähde 2 (2025/2024 -data) on osittain ajankohtaisuudeltaan epäselvä.\n\n**5. Yleisarvio:** Artikkeli on **osittain luotettava** nykysäätilanteen kuvauksessa, mutta **harhaanjohtava ennusteessa**. Se luo väärennetyn varmuuden mustasta joulusta etelässä, vaikka meteorologit puhuvat edelleen epävarmuudesta ja mahdollisuudesta lumelle. Luotettavuus: 6/10."
+    }
+  }
+}

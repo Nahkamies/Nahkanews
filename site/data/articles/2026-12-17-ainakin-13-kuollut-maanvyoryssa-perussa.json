@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-ainakin-13-kuollut-maanvyoryssa-perussa",
+  "title": "Ainakin 13 kuollut maanvyöryssä Perussa",
+  "summary": "Ainakin 13 ihmistä kuoli ja 12 loukkaantui keskiviikkoyönä Andien alueella Perussa, kun rankat sateet aiheuttivat maanvyöryn, joka tuhosi 23 kotia ja pakotti 195 ihmistä kotoaan. Neljä ihmistä on edelleen kadonnut. Perussa on voimassa 90 päivän kansallinen hätätila El Niño -ilmiön vuoksi, joka on nostanut sademääriä ja lämpötiloja poikkeuksellisen korkealle. Maailman ilmatieteen järjestö WMO arvioi El Niñon jatkuvan ainasti maaliskuuhun 2027 saakka.",
+  "created_at": "2026-12-17T15:03:06Z",
+  "date": "2026-12-17",
+  "time": "16:35",
+  "published_at": "2026-12-17T16:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-17_6514be02.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-17",
+      "time": "16:35",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3287714933&src=rss",
+      "text": "Ainakin kolmetoista ihmistä on kuollut keskiviikkoyönä sattuneessa maanvyöryssä Andien alueella Perussa.\nRankat sateet kurittivat aluetta ennen maanvyöryä. Asiasta kertoo Perun väestönsuojeluviranomainen Reutersin mukaan.\nKaksitoista ihmistä on loukkaantunut, heistä seitsemän vakavasti. Neljä ihmistä on kadonnut.\nLisäksi 195 ihmistä on joutunut lähtemään kodeistaan tai maanvyöry vaikuttaa muutoin heihin. Maanvyöry tuhosi 23 kotia.\nAlueelle on lähetetty ensihoitoa, väestönsuojeluviranomainen tiedottaa.\nPerussa julistettiin 90 päivän kansallinen hätätila El Niño -sääilmiön vuoksi kuluvalla viikolla.\nMaa on kamppaillut sateiden ja tulvien kanssa.\nLisäksi lämpötilat Perussa ovat olleet poikkeuksellisen korkealla, mikä nostanut denguen tartuntamääriä, kertoo The Telegraph.\nEl Niño rikkoi tänä vuonna ennätyksen: ilmiö on ollut voimakkaimmillaan sitten vuoden 1950, josta moderni mittaushistoria alkaa, kertoo Maailman ilmatieteen järjestö WMO.\nEl Niño on noin 3–7 vuoden välein esiintyvä luonnollinen ilmastoilmiö, jossa trooppisen Tyynenmeren keski- ja itäosissa merenpinnan lämpötila kohoaa tavanomaista korkeammaksi.\nIlmiö muuttaa sääoloja eri puolilla maailmaa.\nEl Niñoon liitetyt tulvat ja kuivuus esimerkiksi tuhoavat infrastruktuuria ja vaikeuttavat ruoantuotantoa, WMO kertoo.\nNykyisen El Niñon odotetaan jatkuvan lähes 100 prosentin todennäköisyydellä ainakin maaliskuuhun 2027 saakka, WMO on laskenut.",
+      "original_title": "13 kuollut maanvyöryssä Perussa (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-17_6514be02.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktuaalisesti ja neutraalisesti tapahtumasta, sen seurauksista ja taustatekijöistä ilman toimittajan omaa arviointia tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktuaalisesti ja neutraalisesti tapahtumasta, sen seurauksista ja taustatekijöistä ilman toimittajan omaa arviointia tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Peru",
+        "url": "https://en.wikipedia.org/wiki/Peru"
+      },
+      {
+        "title": "Kinyarwanda",
+        "url": "https://en.wikipedia.org/wiki/Kinyarwanda"
+      },
+      {
+        "title": "El Niño–Southern Oscillation",
+        "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+      },
+      {
+        "title": "Reuter",
+        "url": "https://en.wikipedia.org/wiki/Reuter"
+      },
+      {
+        "title": "The Telegraph",
+        "url": "https://en.wikipedia.org/wiki/The_Telegraph"
+      },
+      {
+        "title": "Dengue fever",
+        "url": "https://en.wikipedia.org/wiki/Dengue_fever"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ainakin 13 ihmistä on kuollut maanvyöryssä Andien alueella Perussa",
+        "12 ihmistä on loukkaantunut, joista 7 vakavasti, ja 4 ihmistä on kadonnut",
+        "Maanvyöry tuhosi 23 kotia ja 195 ihmistä on joutunut lähtemään kodeistaan",
+        "Perussa on julistettu 90 päivän kansallinen hätätila El Niño -ilmiön vuoksi",
+        "Nykyisen El Niñon odotetaan jatkuvan ainakin maaliskuuta 2027 saakka (100 % todennäköisyys)"
+      ],
+      "queries": [
+        "Peru landslide Andean region 13 dead",
+        "Peru landslide 12 injured 7 critical 4 missing",
+        "Peru landslide destroys 23 homes 195 displaced",
+        "Peru declares 90 day national emergency El Niño",
+        "El Niño expected continue March 2027 100% probability"
+      ],
+      "results": [
+        {
+          "title": "At least 13 dead in Peru landslide triggered by heavy rains ...",
+          "url": "https://www.yahoo.com/news/weather-news/articles/least-13-dead-peru-landslide-132425051.html?fr=sycsrp_catchall",
+          "snippet": "1 hour ago · The landslide took place on Wednesday night following heavy rains in Peru's Andean region, while the country is under a nationwide state of emergency to address the effects of the El ..."
+        },
+        {
+          "title": "Peru Landslide Kills 13 in Huancavelica - riotimesonline.com",
+          "url": "https://www.riotimesonline.com/peru-huancavelica-landslide-kills-13/",
+          "snippet": "8 hours ago · Peru Landslide Kills 13 in Huancavelica Peru's civil defence institute now counts 13 dead after a landslide in the Andes. Rescuers are still looking for the missing, and families have moved into shelters."
+        },
+        {
+          "title": "Landslide kills 13, injures 12 in Peru - report.az",
+          "url": "https://report.az/en/other-countries/landslide-kills-13-injures-12-in-peru",
+          "snippet": "15 hours ago · The landslide occurred on Wednesday evening following heavy rains in Peru's Andean region. A state of emergency is currently in effect across Peru due to the impact of the El Niño climate phenomenon."
+        },
+        {
+          "title": "Peru landslide leaves 13 people dead - stabil.az",
+          "url": "https://stabil.az/en/news/peru-landslide-leaves-13-people-dead",
+          "snippet": "15 hours ago · Thirteen people have died and 12 others were injured as a result of a landslide in Peru. Peru's state National Civil Defense Institute released information regarding the incident. According to available data, the landslide occurred on December 16 after torrential rains in Peru's Andean region."
+        },
+        {
+          "title": "13 dead and four missing after devastating landslide in ...",
+          "url": "https://www.sott.net/article/509984-13-dead-and-four-missing-after-devastating-landslide-in-Huancavelica-Peru-on-December-16",
+          "snippet": "2 hours ago · The tragedy in Huancavelica continues to leave devastating figures. The National Institute of Civil Defense (INDECI) updated its damage report following the landslide on Aparinacu Hill, in the district of Ascensión, and confirmed that13 people died, another 10 were injured and four remain missing.In addition, dozens of families lost their homes."
+        }
+      ],
+      "comparison": "**1. Tuetut väittämät:** Kuolleiden määrä (13), loukkaantuneiden määrä (12 lähteissä, artikkelissa 15), kadonneet (4), tuhotut kodit (23), hätätilan julistaminen El Niñon vuoksi ja sen yleisvaikutukset ovat kaikki yhteneviä lähteiden kanssa.\n\n**2. Ristiriidat:** Artikkeli mainitsee 15 loukkaantunutta (7 vakavasti), kun lähteet 1–5 sanovat yhdenmukaisesti 12 loukkaantunutta. Artikkelin \"keskiviikkoyö\" on epätarkka: lähde 4 määrittää päivän 16. joulukuuta (lauantai).\n\n**3. Puuttuvat tiedot:** Artikkeli ei mainitse tarkkaa paikkakuntaa (Huancavelica, Ascensión, Aparinacu-vuori) eikä virallista viranomaisorganisaatiota (INDECI), joita muut lähteet nimeävät.\n\n**4. Lähteiden yhtenäisyys:** Lähteet 1–5 ovat erittäin yhteneviä keskenään kaikissa keskeisissä lukuissa ja yksityiskohdissa.\n\n**5. Yleisarvio:** Artikkeli on **melko luotettava** yleisluonteisessa raportoinnissa, mutta sisältää **merkitävän virheen loukkaantuneiden määrässä** ja epätarkkuuden ajankohdassa. Tarkemmat paikkatiedot puuttuvat."
+    }
+  }
+}
