@@ -73,6 +73,7 @@ jobs:
                   ],
                   "max_tokens": 60,
                   "temperature": 0.2,
+                  "reasoning_effort": "minimal",
                   "stream": False,
               }
               request = Request(
