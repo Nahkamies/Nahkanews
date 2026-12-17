@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-yhdysvaltojen-kauppaministeri-howard-lutnick-kiisti",
+  "title": "Yhdysvaltojen kauppaministeri Howard Lutnick kiisti senaatissa huolimattomuuden kansalliseen turvallisuuteen liittyen",
+  "summary": "Yhdysvaltojen kauppaministeri Howard Lutnick on senaatin kuulemisessa torjunut väitteet siitä, että hän olisi suhtautunut lepsusti kansalliseen turvallisuuteen. Kritiikki liittyy siihen, että Kiina on päässyt käyttämään vientirajoitusten alaisia puolijohteita, ja Lutnickia on arvosteltu liian hitaasta reagoinnista singaporelaisen Megaspeed-yhtiön lisäämisessä vientikielilistalle. Tapaus on noussut esiin myös Nvidian toimitusjohtajan yhteyksien vuoksi Megaspeedin entiseen johtajaan, jota epäillään vakoilusta Kiinan hyväksi.",
+  "created_at": "2026-12-17T18:44:32Z",
+  "date": "2026-12-17",
+  "time": "17:59",
+  "published_at": "2026-12-17T17:59:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-17_9d8389e9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-17",
+      "time": "17:59",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3287748964&src=rss",
+      "text": "Yhdysvaltojen kauppaministeri Lutnick kielsi suhtautuneensa lepsusti kansalliseen turvallisuuteen\n\t\t\t\t\t\t\t\t\tYhdysvallat\n\t\t\t\t\t\nYhdysvaltain kauppaministeri Howard Lutnick kielsi tänään senaatin kuulemistilaisuudessa suhtautuneensa lepsusti kansalliseen turvallisuuteen. Kritiikkiä on kirvoittanut se, että Kiina on saanut käyttöönsä vientirajoitusten alaisia puolijohteita.\nLutnickia arvostellaan siitä, että hän odotti liian pitkään ennen kuin lisäsi singaporelaisyhtiö Megaspeedin luetteloon yrityksistä, joille vienti on kiellettyä ilman erillistä lupaa. \nMegaspeed on noussut otsikoihin, kun siruyhtiö Nvidian toimitusjohtaja jäi kiinni suhteestaan Megaspeedin entiseen johtajaan, jota epäillään vakoilusta Kiinan hyväksi.",
+      "original_title": "Yhdysvaltojen kauppaministeri Lutnick kielsi suhtautuneensa lepsusti kansalliseen turvallisuuteen (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-17_9d8389e9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti senaatin kuulemistilaisuuden tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti senaatin kuulemistilaisuuden tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Howard Lutnick",
+        "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Megaspeed",
+        "url": "https://en.wikipedia.org/wiki/Megaspeed"
+      },
+      {
+        "title": "Nvidia",
+        "url": "https://en.wikipedia.org/wiki/Nvidia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Howard Lutnick kielsi senaatin kuulemistilaisuudessa suhtautuneensa lepsusti kansalliseen turvallisuuteen.",
+        "Kiina on saanut käyttöönsä vientirajoitusten alaisia puolijohteita.",
+        "Howard Lutnickia on kritisoitu siitä, että hän odotti liian pitkään ennen singaporelaisyhtiö Megaspeedin lisäämistä vientikiellon luetteloon.",
+        "Nvidian toimitusjohtaja on ollut yhteydessä Megaspeedin entiseen johtajaan.",
+        "Megaspeedin entistä johtajaa epäillään vakoilusta Kiinan hyväksi."
+      ],
+      "queries": [
+        "Howard Lutnick senate hearing national security",
+        "China restricted semiconductors access",
+        "Howard Lutnick Megaspeed export ban delay",
+        "Nvidia CEO Megaspeed former executive contact",
+        "Megaspeed former executive China espionage allegations"
+      ],
+      "results": [
+        {
+          "title": "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire ...",
+          "url": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/",
+          "snippet": "4 hours ago · U.S. Secretary of Commerce Howard Lutnick testifies during a Senate Banking Committee hearing in Washington, D.C., on Dec. 17, 2026."
+        },
+        {
+          "title": "Watch Live: Commerce Secretary Howard Lutnick Senate ...",
+          "url": "https://www.realclearpolitics.com/congress/video/watch-live-commerce-secretary-howard-lutnick-senate-testimony-on-nvidia-2026-12-17",
+          "snippet": "18 hours ago · Commerce Secretary Howard Lutnick testified Thursday before the Senate Banking Committee about how Nvidia’s high-powered AI chips made their way to China around U.S. export controls."
+        },
+        {
+          "title": "Howard Lutnick to testify at Senate hearing on Nvidia chip ...",
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+          "snippet": "14 minutes ago · What to know about Howard Lutnick's testimony: Commerce Secretary Howard Lutnick mounted a defiant defense of his handling of export controls on powerful Nvidia chips during a Senate hearing on ..."
+        },
+        {
+          "title": "Howard Lutnick defends chip export controls before Senate Banking",
+          "url": "https://thehill.com/policy/technology/6287267-lutnick-chip-export-controls-senate-banking/",
+          "snippet": "3 hours ago · Lutnick is facing the panel to answer for his department’s handling of chip export controls amid the national security scandal engulfing Nvidia and its CEO Jensen Huang."
+        },
+        {
+          "title": "Howard Lutnick Is Testifying To A Hostile Senate Seeking ...",
+          "url": "https://www.huffpost.com/entry/lutnick-senate-hearing-nvidia_n_6b239ee2e4b0be1abaf11438",
+          "snippet": "10 hours ago · WASHINGTON (AP) — Commerce Secretary Howard Lutnick is set to testify Thursday before the Senate Banking Committee as senators dig into how Nvidia’s high-powered artificial intelligence chips made their way to China, in a widening national security probe touching President Donald Trump’s administration."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että kauppaministeri Howard Lutnick on todistanut senaatin kuulemisessa, puolustanut toimiaan vientirajoitusten suhteen ja että kyse on kansallisesta turvallisuudesta sekä Nvidian sirujen päätymisestä Kiinaan.\n2. **Ristiriidat:** Lähteissä ei mainita singaporelaista Megaspeed-yhtiötä eikä vakoiluepäilyjä. Alkuperäinen artikkeli väittää Nvidian toimitusjohtajan \"jääneen kiinni\" suhteestaan Megaspeedin johtajaan, mitä lähteet eivät vahvista (Lähde 4 mainitsee vain \"skandaalin\", joka ympäröi toimitusjohtajaa).\n3. **Puuttuvat tiedot:** Lähteet mainitsevat kuulemisen tapahtuneen senaatin pankkilautakunnassa (Senate Banking Committee) ja viittaavat Donald Trumpin hallintoon.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään hyvin yhteneviä; ne kaikki käsittelevät Lutnickin senaatin kuulemista Nvidian sirujen vientikontrollista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain epäluotettava**. Vaikka pääuutinen (kuuleminen ja puolustautuminen) pitää paikkansa, artikkeli tuo mukaan hyvin spesifejä yksityiskohtia (Megaspeed, vakoiluepäilyt), joita ei löydy muista lähteistä. Nämä väitteet vaikuttavat joko perusteettomilta tai vääristelyltä."
+    }
+  }
+}

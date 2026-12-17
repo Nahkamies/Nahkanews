@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-kolmen-auton-ketjukolari-jyvaskylan-rantavaylalla",
+  "title": "Kolmen auton ketjukolari Jyväskylän Rantaväylällä",
+  "summary": "Jyväskylässä tapahtui torstai-iltana noin kello 19.30 kolmen auton ketjukolari Nelostiehen kuuluvalla Rantaväylällä, Tourulan rampin kohdalla etelään menevillä kaistoilla. Keski-Suomen pelastuslaitos on suorittanut onnettomuuspaikalla pelastustöitä, ja vilkasliikenteisellä tiellä on raportoitu liikennehäiriöitä.",
+  "created_at": "2026-12-17T18:34:15Z",
+  "date": "2026-12-17",
+  "time": "20:00",
+  "published_at": "2026-12-17T20:00:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-17_dfe06709.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3287776759&src=rss",
+      "text": "Jyväskylässä tapahtui torstai-iltana kolmen auton ketjukolari Nelostiehen kuuluvalla Rantaväylällä.\nKeski-Suomen pelastuslaitos sai hälytyksen onnettomuudesta noin puoli kahdeksan aikaan illalla.\nOnnettomuus tapahtui Tourulan rampin kohdalla etelään menevillä kaistoilla. Onnettomuuspaikalla on pelastustyöt käynnissä.\nTie on vilkasliikenteinen. Onnettomuudesta aiheutuu haittaa liikenteelle.\nUutinen päivittyy.",
+      "original_title": "Jyväskylässä Nelostiellä kolmen auton ketjulokari – pelastustyöt käynnissä Rantaväylällä (Yle)",
+      "file": "highfikeskisuomi_2026-12-17_dfe06709.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tampere Tunnel",
+        "url": "https://en.wikipedia.org/wiki/Tampere_Tunnel"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jyväskylässä tapahtui torstai-iltana kolmen auton ketjukolari Nelostiehen kuuluvalla Rantaväylällä.",
+        "Keski-Suomen pelastuslaitos sai hälytyksen onnettomuudesta noin kello 19.30.",
+        "Onnettomuus tapahtui Tourulan rampin kohdalla etelään menevillä kaistoilla.",
+        "Onnettomuuspaikalla on käynnissä pelastustyöt.",
+        "Onnettomuus aiheuttaa haittaa liikenteelle."
+      ],
+      "queries": [
+        "kolmen auton ketjukolari Jyväskylä Rantaväylä",
+        "Keski-Suomen pelastuslaitos Rantaväylä onnettomuus",
+        "liikennehäiriö Jyväskylä Rantaväylä Tourulan ramppi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-yhdysvaltain-edustajainhuone-hyvaksyi-kiinalaisautojen",
+  "title": "Yhdysvaltain edustajainhuone hyväksyi kiinalaisautojen kiellon vähintään vuoteen 2042 asti",
+  "summary": "Yhdysvaltain edustajainhuone hyväksyi torstaina äänin 405–7 lain, joka kieltää kiinalaisautojen tuonnin vähintään vuoteen 2042 asti. Senaatti oli hyväksynyt lain yksimielisesti keskiviikkona, ja asia on nyt presidentti Donald Trumpin pöydällä allekirjoitusta varten. Kielto ulotettaisiin vuoteen 2032 mennessä koskemaan myös raskaita kuorma- ja linja-autoja, ja kauppaministeriöllä olisi valta jatkaa kieltoa toistaiseksi. Päätöksen taustalla ovat huolet kansallisesta turvallisuudesta, kuten kuljettajien tietojen keräämisestä, sekä halu suojella kotimaisia työpaikkoja kiinalaisilta valmistajilta. Kriitikot taas pelkäävät, että laki estää halpojen ja laadukkaiden sähköautojen pääsyn markkinoille.",
+  "created_at": "2026-12-17T18:34:56Z",
+  "date": "2026-12-17",
+  "time": "19:55",
+  "published_at": "2026-12-17T19:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-17_a831c2c4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-17",
+      "time": "19:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3287775151&src=rss",
+      "text": "Yhdysvaltain edustajainhuone hyväksyi torstaina selvällä enemmistöllä lain, joka kieltäisi kiinalaisautot vähintään vuoteen 2042 asti kansallisen turvallisuuden ja työpaikkojen vuoksi.\nVuosikymmeniin merkittävin Yhdysvaltain autoalaa koskeva lainsäädäntö etenee nyt presidentti Donald Trumpin pöydälle.\nEdustajainhuone hyväksyi lain äänin 405–7. Senaatti oli hyväksynyt sen yksimielisesti keskiviikkona.\nLaki antaisi kauppaministeriölle mahdollisuuden jatkaa kieltoa toistaiseksi kansallisen turvallisuuden perusteella. Se voisi käytännössä pitää kiinalaiset ajoneuvot poissa Yhdysvaltain markkinoilta vähintään sukupolven ajan.\nYhdysvallat on maailman kannattavin automyyntimarkkina. Kielto ulotettaisiin vuoteen 2032 mennessä koskemaan myös kiinalaisia raskaita kuorma-autoja ja linja-autoja.\nTaustalla huoli työpaikoista\nLainsäätäjien mukaan kiinalaiset autonvalmistajat voisivat saada merkittävän osuuden Yhdysvaltain automarkkinoista. Se pakottaisi sulkemaan kotimaisia tehtaita ja vaarantaisi kansallisen turvallisuuden, koska autot keräävät tietoa amerikkalaiskuljettajista.\nKriitikoiden mukaan laki sulkee markkinat halpojen ja laadukkaiden sähköautojen ulkopuolelle.\nTrump sanoi syyskuussa, ettei vastustaisi kiinalaisten autojen rakentamista Yhdysvalloissa, vaikka lainsäätäjät ja autoyhtiöt vastustavat sitä laajasti. Valkoinen talo ei heti kertonut, allekirjoittaako hän lain.\nLainsäätäjät viittasivat Euroopassa tapahtuneisiin massiivisiin työpaikkamenetyksiin. Euroopassa kiinalaiset autonvalmistajat ovat saaneet merkittävän markkinaosuuden.\nLähde: Reuters",
+      "original_title": "Yhdysvaltain edustajainhuone hyväksyi kiinalaisautojen kiellon ja lähetti sen Trumpille (Yle)",
+      "file": "highfiulkomaat_2026-12-17_a831c2c4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti edustajainhuoneen päätöksestä sekä lain sisällöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti edustajainhuoneen päätöksestä sekä lain sisällöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Senate Properties",
+        "url": "https://en.wikipedia.org/wiki/Senate_Properties"
+      },
+      {
+        "title": "Embassy of Finland, Moscow",
+        "url": "https://en.wikipedia.org/wiki/Embassy_of_Finland,_Moscow"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Elcat Electric Vehicles",
+        "url": "https://en.wikipedia.org/wiki/Elcat_Electric_Vehicles"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain edustajainhuone hyväksyi lain, joka kieltäisi kiinalaisautot vähintään vuoteen 2042 asti.",
+        "Edustajainhuone hyväksyi lain äänin 405–7.",
+        "Yhdysvaltain senaatti hyväksyi lain yksimielisesti keskiviikkona.",
+        "Laki ulottaisi kiellon vuoteen 2032 mennessä koskemaan myös kiinalaisia raskaita kuorma-autoja ja linja-autoja.",
+        "Laki antaa kauppaministeriölle mahdollisuuden jatkaa kieltoa toistaiseksi kansallisen turvallisuuden perusteella."
+      ],
+      "queries": [
+        "US House ban Chinese cars 2042",
+        "US House vote Chinese car ban 405-7",
+        "US Senate vote Chinese car ban",
+        "US ban Chinese heavy trucks buses 2032",
+        "US Commerce Department Chinese car ban national security"
+      ],
+      "results": [
+        {
+          "title": "Protecting America from Chinese Cars Act - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Protecting_America_from_Chinese_Cars_Act",
+          "snippet": "China is a major exporter of automobiles, including electric vehicles (EVs). [4][5] On April 29, 2026, Senators Bernie Moreno and Elissa Slotkin introduced the Connected Vehicle Security Act that were used to ban Chinese-made vehicles, parts, and software."
+        },
+        {
+          "title": "Senate passes bill banning Chinese automakers in U.S.",
+          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+          "snippet": "18 hours ago · The Senate approved a bill Wednesday night banning Chinese vehicles from being imported into, sold in or manufactured in the U.S. until at least 2042. The bipartisan bill, known as the Connected ..."
+        },
+        {
+          "title": "Senate passes Chinese car ban, sends to House - POLITICO",
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/senate-chinese-car-ban-01217124",
+          "snippet": "18 hours ago · The Senate passed a bill to ban Chinese-connected vehicles by a voice vote Wednesday night, adjusting the legislation to win over a lone holdout."
+        },
+        {
+          "title": "House, Senate pass 15-year Chinese car ban. Trump gets final say",
+          "url": "https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/",
+          "snippet": "1 hour ago · The U.S. House and Senate passed a bill to ban the sale of Chinese cars and connected vehicle technologies until 2042. Supporters of the ban cite national security risks and the protection of ..."
+        },
+        {
+          "title": "Senate Passes Chinese Car Ban, Setting Up Final Vote in House",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house",
+          "snippet": "1 day ago · Congress passed legislation to ban Chinese cars from the US market, a historic move intended to address national security and economic risks posed by the growing might of China’s automotive ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2, 4 ja 5 tukevat väitteitä siitä, että sekä senaatti että edustajainhuone ovat hyväksyneet kiinalaisautojen kiellon vuoteen 2042 asti kansallisen turvallisuuden ja talouden perustein.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää senaatin hyväksyneen lain \"yksimielisesti\", kun taas Lähde 3 mainitsee säädöksen muuttamisen yhden vastustajan voittamiseksi. Muut yksityiskohdat (kuten äänimäärät 405–7) eivät käy ilmi annetuista katkelmista, mutta eivät ole suorassa ristiriidassa.\n3. **Puutteet:** Lähteet 1, 2 ja 3 mainitsevat lain nimen tai yhteyden \"Connected Vehicle Security Act\" -säädökseen, mitä alkuperäinen artikkeli ei tee.\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä: senaatti ja edustajainhuone ovat hyväksyneet kiellon, joka etenee presidentille. Lähde 1 on hieman hämmentävä päivämäärän (2026) suhteen, mutta muut lähteet vahvistavat tapahtuman olevan ajankohtainen.\n5. **Yleisarvio:** Artikkeli on **erittäin luotettava**. Sen keskeiset väitteet lainsäädännön etenemisestä, aikajänteestä (2042) ja perusteista täsmäävät useisiin riippumattomiin lähteisiin."
+    }
+  }
+}

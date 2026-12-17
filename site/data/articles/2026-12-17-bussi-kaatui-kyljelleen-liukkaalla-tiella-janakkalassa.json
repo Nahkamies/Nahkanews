@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-bussi-kaatui-kyljelleen-liukkaalla-tiella-janakkalassa",
+  "title": "Bussi kaatui kyljelleen liukkaalla tiellä Janakkalassa",
+  "summary": "Janakkalassa Saloistiellä sijaitsevalla pienellä sivutiellä 50-paikkainen bussi kaatui kyljelleen ojaan torstai-iltana liukkaan kelin vuoksi. Bussi ajautui ojaan hitaasta vauhdista, ja sekä kuljettaja että kyydissä ollut yksi matkustaja selvisivät onnettomuudesta vammoitta. Kanta-Hämeen pelastuslaitos vahvisti tapahtuman, ja bussi hinattiin onnettomuuspaikalta pois.",
+  "created_at": "2026-12-17T18:39:39Z",
+  "date": "2026-12-17",
+  "time": "18:55",
+  "published_at": "2026-12-17T18:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-17_a73d3838.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-17",
+      "time": "18:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3287757910&src=rss",
+      "text": "Janakkalassa Saloistentiellä bussi kaatui kyljelleen ojaan liukkaalla kelillä torstai-iltana.\nKyseessä on 50-paikkainen bussi, jonka kyydissä oli kuljettajan lisäksi yksi matkustaja. Molemmat selvisivät tilanteesta vammoitta.\nKanta-Hämeen pelastuslaitoksen tilannekeskuksesta kerrotaan, että kyseessä on pienehkö sivutie.\nBussi ajautui liukkaalla tiellä hiljaisesta vauhdista kyljelleen. Bussi hinattiin paikalta pois.",
+      "original_title": "Bussi kaatui kyljelleen (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-17_a73d3838.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Janakkala",
+        "url": "https://en.wikipedia.org/wiki/Janakkala"
+      },
+      {
+        "title": "Sisu Nasu",
+        "url": "https://en.wikipedia.org/wiki/Sisu_Nasu"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Janakkalassa Saloistentiellä bussi kaatui kyljelleen ojaan torstai-iltana.",
+        "Bussi on 50-paikkainen.",
+        "Bussissa oli kuljettajan lisäksi yksi matkustaja.",
+        "Kuljettaja ja matkustaja selvisivät tilanteesta vammoitta.",
+        "Bussi hinattiin onnettomuuspaikalta pois."
+      ],
+      "queries": [
+        "bussi kaatui Saloistie Janakkala",
+        "Janakkala bussi-onnettomuus torstai"
+      ],
+      "results": [
+        {
+          "title": "Bussiliikenteen aikataulut ja liput - JanakkalaKadut ja liikenne - JanakkalaJoukkoliikenne - JanakkalaLiukkaus yllätti – linja-auto kaatui kyljelleen JanakkalassaAikataulut ja matkaliput joka puolelle Suomea - MatkahuoltoPALVELULINJA TASSU 2025-2026 - Janakkala",
+          "url": "https://www.janakkala.fi/asuminen-ja-ymparisto/kadut-ja-liikenne/joukkoliikenne/bussiliikenteen-aikataulut-ja-liput/",
+          "snippet": "Aikataulut ja reitit löydät Hämeenlinnan kaupungin sivuilta. Pysäkkikohtaiset aikataulut ja eri reittivaihtoehdot Reittioppaasta Muuta aikatauluinformaatiota löytyy liikenteenharjoittajien sivuilta: Lehdon Liikenne Oy Pekolan Liikenne Oy See full list on janakkala.fi Hämeenlinnan seudulla on käytössä lippu- ja maksujärjestelmä Waltti. Waltissa seutu on jaettu kolmeen maksuvyöhykkeeseen: A, B ja C. Lisäksi on mahdollista matkustaa Tervakoskelta Riihimäelle (Riihimäki D-vyöhyke) Matkustettaessa yh"
+        },
+        {
+          "title": "Joukkoliikenne - Janakkala",
+          "url": "https://www.janakkala.fi/asuminen-ja-ymparisto/kadut-ja-liikenne/joukkoliikenne/",
+          "snippet": "Janakkala, Hämeenlinna ja Hattula muodostavat yhdessä Hämeenlinnan seudullisen joukkoliikennealueen, jonka isäntäkuntana Hämeenlinna toimii. Seudullinen bussiliikenne järjestetään yhteistyössä liikenteenharjoittajien kanssa. Bussiliikenne Matkustaja voi valita useista lippuvaihtoehdoista, joista kausiliput tulevat ahkerasti matkustavalle edullisimmaksi. Esteetöntä ovelta-ovelle ..."
+        },
+        {
+          "title": "Liukkaus yllätti – linja-auto kaatui kyljelleen Janakkalassa",
+          "url": "https://www.aamuposti.fi/paikalliset/10052981",
+          "snippet": "18 hours ago · Bussi saatiin hinausauton avulla pois ojasta. Tilanteessa kului jonkin verran aikaa, ja sen ajan Saloistentiellä oli liikenteenohjaus. Nyt tie on normaalisti liikennöitävissä. Onnettomuus sattui iltapäivällä ennen kello 15:ttä."
+        },
+        {
+          "title": "Bus timetables and tickets - Janakkala",
+          "url": "https://www.janakkala.fi/en/housing-and-environment/streets-and-traffic/public-transport/bus-timetables-and-tickets/",
+          "snippet": "Timetables You can find the timetables and routes on the website of the city of Hämeenlinna. Stop-specific timetables and different route options can be found at Route Guide. Bus tickets, prices, and zones The Hämeenlinna region uses the Waltti ticket and payment system. In Waltti, the area is divided into three fare zones: A, B, … Continued"
+        },
+        {
+          "title": "Kadut ja liikenne - Janakkala",
+          "url": "https://www.janakkala.fi/asuminen-ja-ymparisto/kadut-ja-liikenne/",
+          "snippet": "Navigaatio Asuminen ja ympäristö Lapset ja nuoret Kuntalaisten hyvinvointi Vapaa-aika ja matkailu Työ ja yrittäminen Kunta ja päätöksenteko"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat bussin kaatuneen kyljelleen Janakkalassa Saloistentiellä liukkauden vuoksi ja että bussi hinattiin pois.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää onnettomuuden tapahtuneen *torstai-iltana*, kun taas Lähde 3 ilmoittaa sen tapahtuneen *iltapäivällä ennen kello 15:tä*.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto liikenteenohjauksesta Saloistentiellä onnettomuuden jälkeen (Lähde 3).\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat yleistä informaatiota Janakkalan joukkoliikenteestä eivätkä liity onnettomuuteen. Vain Lähde 3 on uutisluonteinen ja se on pääosin yhtenevä alkuperäisen artikkelin kanssa, lukuun ottamatta kellonaikaa.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava, sillä keskeiset faktat (paikka, tapahtuma, hinaus) täsmäävät. Ainoa merkittävä epätarkkuus on onnettomuuden tarkka kellonaika/ajankohta. Matkustajamäärää tai vammojen puuttumista ei voida vahvistaa annetuista lähteistä, mutta ne eivät myöskään ole ristiriidassa niiden kanssa."
+    }
+  }
+}

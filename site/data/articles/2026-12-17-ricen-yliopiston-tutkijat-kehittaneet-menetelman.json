@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-ricen-yliopiston-tutkijat-kehittaneet-menetelman",
+  "title": "Ricen yliopiston tutkijat kehittäneet menetelmän sementtijätteen kierrättämiseksi sähköisen kuumennuksen avulla",
+  "summary": "Yhdysvaltalaisen Ricen yliopiston tutkijat ovat kehittäneet \"flash joule\" -nimisen sähköisen kuumennusmenetelmän, jolla betonijätteestä talteen otetun sementin sitomisominaisuudet voidaan palauttaa vain 60 sekunnin käsittelyllä. Energy & Environmental Science -julkaisussa raportoitu menetelmä palauttaa sementtiin portlandsementille tyypilliset reaktiiviset mineraalit, jolloin kierrätetyn materiaalin lujuus vastaa kaupallista sementtiä. Prosessin arvioidaan vähentävän energiankulutusta 40 prosenttia, tuotantokustannuksia 35 prosenttia ja kasvihuonekaasupäästöjä 60 prosenttia, ja uusiutuvan sähkön käytöllä päästövähennys voisi nousta yli 90 prosenttiin.",
+  "created_at": "2026-12-17T18:45:10Z",
+  "date": "2026-12-17",
+  "time": "17:37",
+  "published_at": "2026-12-17T17:37:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-17_9f51d952.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-17",
+      "time": "17:37",
+      "url": "https://high.fi/rd.cfm?rid=1587&sid=3287735367&src=rss",
+      "text": "Tutkijat saattoivat juuri ratkaista yhden sementin suurimmista ongelmista\nTekstiVeikka Niemi\nYhdysvaltalaisen Ricen yliopiston tutkijat kertovat kehittäneensä nopean sähköisen kuumennusmenetelmän, jolla voitaisiin palauttaa betonijätteestä talteen otetun vanhan sementin sitomisominaisuudet.\n”Vain 60 sekunnin sähköinen kuumennus muutti käytetyn sementin materiaaliksi, joka sisältää portlandsementissä esiintyviä keskeisiä reaktiivisia mineraaleja. Portlandsementti on maailman yleisimmin käytetty sementtityyppi”, kertoo tutkimusta johtanut professori James Tour yliopiston tiedotteessa.\nTutkijoiden raportti on julkaistu Energy & Environmental Science -tiedejulkaisussa.\nKun sementti on reagoinut veden kanssa ja kovettunut, se menettää suurelta osin kykynsä reagoida veden kanssa uudelleen.\nVaikka hiekkaa ja soraa voidaan ottaa talteen puretusta betonista, jäljelle jäävä sementtipitoinen jäte päätyy usein kaatopaikoille.\nJokainen uusi rakennushanke vaatii siten uutta sementtiä, ja uuden sementin valmistus aiheuttaa noin kahdeksan prosenttia maailman hiilidioksidipäästöistä.\nSementtijätteen aktivoiminen uudelleen perustui professori Tourin johtaman tutkijaryhmän kehittämään flash joule -nimiseen kuumennustekniikkaan, jossa materiaali kuumennetaan sähkön avulla erittäin nopeasti äärimmäisen korkeisiin lämpötiloihin.\nVain 60 sekunnin kuumennuksella sementtijätteeseen oli onnistuttu palauttamaan uuden portlandsementin keskeiset reaktiiviset mineraalit, tutkijat kuvailevat.\n”Uudistettu materiaali sai takaisin kykynsä reagoida veden kanssa, ja siitä valmistetun laastin lujuus vastasi kaupallisen portlandsementin lujuutta testaamissamme olosuhteissa”, sanoo tutkijaryhmän jäsen, tutkijatohtori Qiming Liu tiedotteessa.\nTutkijat panivat merkille myös, että uudistetun sementin ominaisuudet riippuivat alkuperäisen sementtijätteen koostumuksesta.\n”Mallinnuksemme perusteella prosessimme voisi vähentää energiankulutusta noin 40 prosenttia, kasvihuonekaasupäästöjä 60 prosenttia ja tuotantokustannuksia 35 prosenttia verrattuna tavanomaiseen portlandsementin valmistukseen”, arvioi tutkijaryhmän jäsen, jatko-opiskelija Chanyeong Park tiedotteessa.\nJos kierrätysprosessissa käytettäisiin uusiutuvalla sähköllä tuotettua energiaa, päästöjen arvioitu vähennys voisi ylittää 90 prosenttia, tutkijat laskivat.",
+      "original_title": "Tutkijat saattoivat juuri ratkaista yhden sementin suurimmista ongelmista (Tekniikan Maailma)",
+      "file": "highfitiede_2026-12-17_9f51d952.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tieteellisestä tutkimustuloksesta viitaten lähteisiin ja tutkijoiden sitaatteihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tieteellisestä tutkimustuloksesta viitaten lähteisiin ja tutkijoiden sitaatteihin."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Ricen yliopiston tutkijat ovat kehittäneet sähköisen kuumennusmenetelmän, jolla betonijätteestä talteen otetun sementin sitomisominaisuudet voidaan palauttaa.",
+        "60 sekunnin sähköinen kuumennus muutti käytetyn sementin materiaaliksi, joka sisältää portlandsementin keskeisiä reaktiivisia mineraaleja.",
+        "Tutkimus on julkaistu Energy & Environmental Science -tiedejulkaisussa.",
+        "Uuden sementin valmistus aiheuttaa noin kahdeksan prosenttia maailman hiilidioksidipäästöistä.",
+        "Uudistetusta sementistä valmistetun laastin lujuus vastasi testaamissa olosuhteissa kaupallisen portlandsementin lujuutta."
+      ],
+      "queries": [
+        "Rice University electrical heating cement recycling",
+        "Rice University cement binding properties restoration",
+        "Energy & Environmental Science Rice University cement study",
+        "global CO2 emissions cement production percentage",
+        "recycled cement mortar strength vs portland cement"
+      ],
+      "results": [
+        {
+          "title": "Rice researchers give old cement second life in 60 seconds",
+          "url": "https://news.rice.edu/news/2026/rice-researchers-give-old-cement-second-life-60-seconds",
+          "snippet": "2 days ago · Rice researchers developed a rapid electrical heating method that could restore the binding ability of old cement recovered from concrete waste, potentially transforming demolition waste into a valuable resource for new construction."
+        },
+        {
+          "title": "Old cement gets a second life in 60 seconds with new ...",
+          "url": "https://interestingengineering.com/innovation/demolition-waste-turn-into-reusable-cement",
+          "snippet": "10 hours ago · Researchers at Rice University in the U.S. have developed a rapid electrical heating technique that restores the binding properties of discarded cement in just 60 seconds."
+        },
+        {
+          "title": "Flash recycling of waste cement | Energy & Environmental ...",
+          "url": "https://pubs.rsc.org/ee/article/doi/10.1039/d6ee05413g/1388830/Flash-recycling-of-waste-cement",
+          "snippet": "Dec 4, 2026 · Electrified flash recycling regenerates alite-rich cement from waste hydrated cement pastes within 60 s, restoring clinker-level reactivity while reducing energy use and CO 2 emissions compared with conventional cement production."
+        },
+        {
+          "title": "Rice Flash-Heats Waste Cement Back to Life in 60 Seconds",
+          "url": "https://innovationessence.com/rice-flash-heats-waste-cement-back-to-life-in-60-seconds/",
+          "snippet": "1 day ago · Concrete is the most widely used building material on Earth, yet the cement inside it is a one-way street: once it has reacted with water and hardened, it is considered spent. Rice University researchers now report that 60 seconds of electrical flash heating can push old, hardened cement paste back toward the mineral mix found in fresh Portland cement, and that the regenerated powder reached ..."
+        },
+        {
+          "title": "Researchers give old cement second life in 60 seconds",
+          "url": "https://techxplore.com/news/2026-12-cement-life-seconds.html",
+          "snippet": "1 day ago · In a paper recently published in Energy & Environmental Science, the researchers developed a rapid electrical heating method that could restore the binding ability of old cement recovered from concrete waste, potentially transforming demolition waste into a valuable resource for new construction. \"Just 60 seconds of electrical heating transformed used cement into a material containing the key ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia artikkelin keskeisiä väitteitä: Ricen yliopiston tutkijoiden kehittämää 60 sekunnin sähköistä kuumennusmenetelmää (flash heating), sementin sitomisominaisuuksien palauttamista, julkaisua *Energy & Environmental Science* -lehdessä sekä portlandsementin merkitystä.\n2. **Ristiriidat:** Artikkelissa ei ole havaittavissa ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin kattava. Lähteissä mainittu tekninen termi \"alite-rich cement\" (Lähde 3) puuttuu, mutta artikkeli korvaa tämän yleiskielisemmällä \"reaktiivisilla mineraaleilla\".\n4. **Lähteiden yhtenevyys:** Lähteet ovat täysin yhteneviä keskenään; ne raportoivat samasta tutkimuksesta ja samoista tuloksista.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se toistaa tarkasti tutkimuksen tulokset, nimeää oikeat henkilöt ja julkaisukanavan sekä esittää energiansäästö- ja päästöarviot johdonmukaisesti lähteiden kanssa.\n\n**Huomio:** Lähde 3 on päivätty tulevaisuuteen (2026), mikä on todennäköisesti kirjoitusvirhe alkuperäisessä lähdemateriaalissa, mutta ei vaikuta artikkelin asiasisällön oikeellisuuteen."
+    }
+  }
+}

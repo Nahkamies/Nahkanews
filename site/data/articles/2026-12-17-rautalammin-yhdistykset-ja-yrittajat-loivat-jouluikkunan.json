@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-rautalammin-yhdistykset-ja-yrittajat-loivat-jouluikkunan",
+  "title": "Rautalammin yhdistykset ja yrittäjät loivat jouluikkunan Tuutin talon näyteikkunoihin",
+  "summary": "Rautalammin raitin varrella sijaitseviin Tuutin talon näyteikkunoihin on pystytetty jouluikkuna, jonka ovat toteuttaneet yhteistyössä Taitava Kerkonkoski ry, Ämsee Raatalampi ry sekä Rautalammin yrittäjät ry. Paikallisten yhdistysten rakentama kokonaisuus tuo joulun tunnelmaa kylän keskustaan.",
+  "created_at": "2026-12-17T18:46:22Z",
+  "date": "2026-12-17",
+  "time": "17:00",
+  "published_at": "2026-12-17T17:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-17_a3e0d963.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3287761191&src=rss",
+      "text": "Matkan varrelta | Tunnelmapaloja yhdistysten jouluikkunasta Rautalammilta Taitava Kerkonkoski ry, Ämsee Raatalampi ry ja Rautalammin yrittäjät ry. Päivi Taskinen-Kekki Toimitus Tänään 19:00 Paikallisten yhdistysten rakentaman jouluikkunan tunnelmapaloja Rautalammin raitin varresta Tuutin talon näyteikkunoista. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Matkan varrelta | Tunnelmapaloja yhdistysten jouluikkunasta Rautalammilta (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-17_a3e0d963.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, kuvaileva paikallisuutinen, joka raportoi faktapohjaisesti jouluikkunan toteutuksesta ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, kuvaileva paikallisuutinen, joka raportoi faktapohjaisesti jouluikkunan toteutuksesta ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "List of Finnish MPs",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_MPs"
+      },
+      {
+        "title": "Eliel Jonathan Warén",
+        "url": "https://en.wikipedia.org/wiki/Eliel_Jonathan_War%C3%A9n"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Taitava Kerkonkoski ry, Ämsee Raatalampi ry ja Rautalammin yrittäjät ry ovat rakentaneet jouluikkunan.",
+        "Jouluikkuna sijaitsee Tuutin talon näyteikkunoissa Rautalammin raitin varrella."
+      ],
+      "queries": [
+        "Taitava Kerkonkoski ry Ämsee Raatalampi ry Rautalammin yrittäjät ry jouluikkuna",
+        "Tuutin talo Rautalammi jouluikkuna"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
