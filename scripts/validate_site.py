@@ -21,8 +21,11 @@ SITE = ROOT / "site"
 DATA = SITE / "data"
 ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]{0,120}$")
 SECRET_PATTERNS = [
-    re.compile(r"nvapi-[A-Za-z0-9_-]{16,}"),
-    re.compile(r"sk-[A-Za-z0-9_-]{24,}"),
+    # A real key starts at a token boundary. Without the lookbehind, ordinary
+    # URL slugs such as ".../an-impossible-task-and-their-reactions-say-it-all"
+    # are mistaken for a DeepSeek key because they contain "sk-and-...".
+    re.compile(r"(?<![A-Za-z0-9])nvapi-[A-Za-z0-9_-]{16,}"),
+    re.compile(r"(?<![A-Za-z0-9])sk-[A-Za-z0-9_-]{24,}"),
 ]
 
 
