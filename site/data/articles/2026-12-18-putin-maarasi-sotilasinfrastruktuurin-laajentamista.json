@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-putin-maarasi-sotilasinfrastruktuurin-laajentamista",
+  "title": "Putin määräsi sotilasinfrastruktuurin laajentamista Suomen rajan läheisyyteen",
+  "summary": "Venäjän presidentti Vladimir Putin on ohjeistanut puolustusministeriötä laajentamaan sotilasinfrastruktuuria Suomen rajan lähellä vastauksena Suomen ja Ruotsin Nato-jäsenyydelle. Moscow Timesin mukaan käsky on muodollisuus, sillä Venäjä on jo vuodesta 2025 lähtien laajentanut sotilastukikohtiaan itäisten Nato-maiden läheisyydessä, minkä ovat vahvistaneet avoimien lähteiden tietoja analysoivat tahot.",
+  "created_at": "2026-12-17T22:55:56Z",
+  "date": "2026-12-18",
+  "time": "00:05",
+  "published_at": "2026-12-18T00:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-18_5ffdda2d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-18",
+      "time": "00:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3287845712&src=rss",
+      "text": "Venäjän presidentti Vladimir Putin on antanut käskyn sotilasinfrastruktuurin laajentamisesta Suomen rajan lähellä, kertoo Moscow Times.\nPutin antoi ohjeistuksensa puolustusministeriölle tilaisuudessa, josta kertoi Venäjän presidentinkanslia. Putinin mukaan päätös on vastaus Suomen ja Ruotsin Nato-jäsenyydelle.\nKäsky on muodollisuus, sillä tosiasiassa Venäjä on laajentanut itäisten Nato-maiden lähellä olevaa sotilasinfrastruktuuriaan jo vuodesta 2025 lähtien, Moscow Times huomauttaa. Asian ovat todenneet useat avointen lähteiden tietoa Venäjän sotilastukikohdista analysoivat tahot.",
+      "original_title": "Putin antoi käskyn sotilasinfrastruktuurin laajentamisesta Suomen lähellä (Yle)",
+      "file": "highfiulkomaat_2026-12-18_5ffdda2d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta käskystä ja viittaa ulkopuolisiin lähteisiin ilman kirjoittajan omaa mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta käskystä ja viittaa ulkopuolisiin lähteisiin ilman kirjoittajan omaa mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Sweden",
+        "url": "https://en.wikipedia.org/wiki/Sweden"
+      },
+      {
+        "title": "NATO",
+        "url": "https://en.wikipedia.org/wiki/NATO"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vladimir Putin on antanut käskyn laajentaa sotilasinfrastruktuuria Suomen rajan lähellä.",
+        "Putin antoi ohjeistuksensa puolustusministeriölle.",
+        "Venäjän presidentinkanslia on kertonut tilaisuudesta, jossa ohjeistus annettiin.",
+        "Putin perustelee päätöstä Suomen ja Ruotsin Nato-jäsenyydellä.",
+        "Venäjä on laajentanut itäisten Nato-maiden lähellä olevaa sotilasinfrastruktuuriaan vuodesta 2025 lähtien."
+      ],
+      "queries": [
+        "Putin military infrastructure expansion Finland border",
+        "Putin instructions Russian Ministry of Defense infrastructure",
+        "Russian Presidential Administration Putin military orders",
+        "Putin military expansion Finland Sweden NATO membership",
+        "Russia military infrastructure expansion NATO countries 2025"
+      ],
+      "results": [
+        {
+          "title": "Putin Orders Military Infrastructure Expansion Near NATO ...",
+          "url": "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558",
+          "snippet": "22 hours ago · Russia is also expanding at least eight military bases and garrisons near the Finnish border as part of the Leningrad Military District, which was reestablished in 2024."
+        },
+        {
+          "title": "Russia Expands Military Infrastructure Near Finland and NATO ...",
+          "url": "https://thedefensewatch.com/global-news/russia-expands-military-bases-near-finland/",
+          "snippet": "Dec 5, 2026 · Russia’s infrastructure expansion does not establish an imminent military threat to Finnish territory. Nevertheless, it provides evidence that Moscow is investing in the facilities needed to support a more substantial military presence along the border over time."
+        },
+        {
+          "title": "Russia Massively Expands Northwestern Military Infrastructure ...",
+          "url": "https://militarywatchmagazine.com/article/russia-expands-military-infrastructure-border",
+          "snippet": "Jun 18, 2026 · The Russian Armed Forces have significant expanded their infrastructure along the border with Finland, as part of a broader effort to reinforce the country’s northwestern flank following Finland’s ac…"
+        },
+        {
+          "title": "Russia rapidly expanding military facilities near Finnish ...",
+          "url": "https://www.yahoo.com/news/world/articles/russia-rapidly-expanding-military-facilities-093500511.html?fr=sycsrp_catchall",
+          "snippet": "Dec 4, 2026 · Satellite imagery shows Russia rapidly expanding military facilities, housing and training grounds across five sites near the Finnish border."
+        },
+        {
+          "title": "Satellite images show Russian military infrastructure build ...",
+          "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+          "snippet": "Dec 8, 2026 · New satellite images show that Russia is expanding military sites along NATO's northeastern flank. Reuters published the findings with construction at five locations, from the Leningrad region to ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä Putinin käskystä laajentaa sotilasinfrastruktuuria Suomen lähellä vastauksena Nato-jäsenyyksille sekä sitä, että laajentaminen on jo käynnissä.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa väitetään laajentamisen alkaneen \"vuodesta 2025 lähtien\". Tämä on looginen ristiriita, sillä artikkeli on kirjoitettu menneessä aikamuodossa, mutta vuosiluku on tulevaisuudessa (tai lähteiden päivämäärät 2026 viittaavat siihen, että artikkeli on kirjoitettu myöhemmin, mutta vuosiluku 2025 on silti epätarkka viite alkupisteeseen).\n3. **Puutteet:** Alkuperäisestä puuttuvat yksityiskohdat satelliittikuvista, tarkka määrä laajennettuja kohteita (5–8) sekä maininta Leningradin sotilaspiirin perustamisesta uudelleen vuonna 2024.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki vahvistavat infrastruktuurin kasvun satelliittikuvien ja analyysien perusteella.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja vastaa lähteiden ydinsanomaa. Suurin heikkous on epämääräinen tai virheellinen aikamääre (\"vuodesta 2025 lähtien\"), mikä viittaa huolimattomuuteen päivämäärien käsittelyssä."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-forecan-ennuste-joulun-ja-vuoden-vaihteen-saa-suomessa",
+  "title": "Forecan ennuste: Joulun ja vuoden vaihteen sää Suomessa tavanomaista lauhempaa",
+  "summary": "Forecan ja ECMWF:n ennusteiden mukaan loppuvuosi on Suomessa selvästi tavanomaista lauhempaa, ja lämpötilat ovat paikoin 3–6 astetta normia korkeammalla. Sää on erityisesti maan etelä- ja keskiosissa sateisempaa, ja lumirajan ennustetaan jouluaattona kulkevan Porin ja Lappeenrannan kohdalla. Lauha sää jatkuu joulupyhien ja uuden vuoden yli aina vuoden 2027 ensimmäisille viikoille saakka, vaikka Foreca muistuttaakin, että pitkän aikavälin ennusteet voivat vielä muuttua.",
+  "created_at": "2026-12-17T23:02:08Z",
+  "date": "2026-12-17",
+  "time": "22:50",
+  "published_at": "2026-12-17T22:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-17_c120d2d2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-17",
+      "time": "22:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3287825065&src=rss",
+      "text": "Joulun säästä on näillä näkymin tulossa lauha, kertoo Foreca kuukausiennusteessaan.\nSää on ensi viikolla koko Suomessa selvästi tavanomaista lauhempaa.\nLämpötilat ovat 3–6 astetta tavanomaista korkeammalla, käy ilmi tuoreesta Euroopan keskipitkien sääennusteiden keskuksen ECMWF:n tiedoista.\nSää on paikoin myös sateisempaa niin, että sateet painottuvat maan etelä- ja keskiosaan.\nLumiraja olisi jouluaattona Porin ja Lappeenrannan kohdilla viimeisempien ennusteiden mukaan.\nJoulunpyhien säästä ei kuitenkaan voi vielä tehdä lopullisia johtopäätöksiä, sillä ennusteet voivat yhä muuttua, Foreca muistuttaa.\nMyös uusi vuosi vaihtunee lauhassa säässä.\nJoulun jälkeisellä viikolla lämpötilat ovat suurimmassa osassa maata 3–6 astetta tavallista korkeammalla. Sää voi olla myös tavanomaista sateisempaa.\nSamankaltainen sää jatkuu vielä vuoden 2027 ensimmäisinä viikkoina.",
+      "original_title": "Lohduton ennuste säähän – tältä näyttää loppuvuosi (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-17_c120d2d2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti välittää neutraalisti Forecan ja ECMWF:n sääennusteita ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti välittää neutraalisti Forecan ja ECMWF:n sääennusteita ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Foreca",
+        "url": "https://en.wikipedia.org/wiki/Foreca"
+      },
+      {
+        "title": "European Centre for Medium-Range Weather Forecasts",
+        "url": "https://en.wikipedia.org/wiki/European_Centre_for_Medium-Range_Weather_Forecasts"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulun sää on Forecan kuukausiennusteen mukaan tulossa lauha.",
+        "Lämpötilat ovat ensi viikolla koko Suomessa 3–6 astetta tavanomaista korkeammalla ECMWF:n tietojen mukaan.",
+        "Sateet painottuvat ensi viikolla maan etelä- ja keskiosaan.",
+        "Lumiraja olisi jouluaattona Porin ja Lappeenrannan kohdilla viimeisimpien ennusteiden mukaan.",
+        "Joulun jälkeisellä viikolla lämpötilat ovat suurimmassa osassa maata 3–6 astetta tavallista korkeammalla."
+      ],
+      "queries": [
+        "Foreca joulun sääennuste",
+        "ECMWF Suomen lämpötilat ensi viikko",
+        "Suomen sateet etelä ja keskiosa ensi viikko",
+        "lumiraja jouluaatona Pori Lappeenranta",
+        "Suomen lämpötilat joulun jälkeinen viikko"
+      ],
+      "results": [
+        {
+          "title": "Viikko alkaa sateisessa säässä – osassa maata sateet tulevat ...",
+          "url": "https://www.maaseuduntulevaisuus.fi/uutiset/11978a21-b528-455d-a21a-f1f2ff865493",
+          "snippet": "Nov 16, 2026 · Viikko alkaa sateisessa säässä matalapaineen saapuessa Suomen ylle. Etelä- ja keskiosissa maata sateiden olomuoto vaihtelee veden ja rännän välillä, pohjoisessa olomuoto on lunta."
+        },
+        {
+          "title": "Viikko jatkuu sateisena, luvassa lunta ja vettä | Uutisia ...",
+          "url": "https://yle.fi/a/74-20257344",
+          "snippet": "Nov 17, 2026 · Viikko jatkuu sateisena ja lauhana. Tiistaiaamupäivän aikana sateet liikkuvat vähitellen kohti pohjoista ja muuttuvat lumisempaan suuntaan, ja sitä myöten ajokeli muuttuu huonoksi Keski-Suomessa. Etelätuulien myötä sää lauhtuu, ja viikonloppuna sataneet lumet sulavat alkuviikon aikana Etelä- ja Keski-Suomesta."
+        },
+        {
+          "title": "Jopa 20 astetta lähipäivinä, mutta romahdus vaanii ensi ...",
+          "url": "https://www.foreca.fi/meteorologilta/a8q9y0k7",
+          "snippet": "May 16, 2025 · Viikonloppuna ja alkuviikolla osassa maata on edessä keväistä tai paikoin jopa lähes kesäistä lämpöä, mutta ensi viikolle ennusteissa näkyy raju pudotus lämpötiloissa. Viilenemisen lisäksi ensi viikko tuo Suomeen paikoin runsaita sateita ja tuulisia päiviä. Osa sateista on näillä ..."
+        },
+        {
+          "title": "Viikko alkaa lämpimän keväisenä, sateet palaavat ...",
+          "url": "https://www.maaseuduntulevaisuus.fi/uutiset/671d1588-1b15-4083-aa04-4d4eeb7f8366",
+          "snippet": "Mar 22, 2026 · Viikonloppuna lämpötila on noussut laajalti maan etelä- ja keskiosassa sekä paikoin pohjoisessakin kymmenen asteen tuntumaan ja lukuisilla asemilla myös sen yli. Lauantain tapaan sunnuntai-iltapäivänäkin lämpötila nousi maan eteläosassa yli 12 asteen, tällä kertaa seitsemällä havaintoasemalla."
+        },
+        {
+          "title": "Tilastot - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/tilastot",
+          "snippet": "Ilmatieteen laitos kokoaa ja tallentaa Suomen säähavainnot. Sivuilla ilmasto-, sää- ja meritilastoja sekä viralliset sääennätykset."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitettä ensi viikon sateisesta ja lauhaasta säästä sekä sateiden painottumisesta maan etelä- ja keskiosiin.\n2. **Ristiriidat:** Mitään lähteitä ei löydy, jotka vahvistaisivat väitteet joulun säästä, ECMWF:n tarkasta lämpötilaennusteesta (+3–6 astetta), lumirajasta tai vuoden 2027 säästä.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin yksityiskohtainen ennusteista, kun taas lähteet 1 ja 2 ovat lyhyitä lyhyen aikavälin sääuutisia. Lähteet eivät mainitse Foreca-ennustetta tai joulun sääkuvauksia.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat yhteneviä (marraskuun 2026 sää). Lähteet 3 ja 4 käsittelevät eri vuodenaikoja (toukokuu 2025 ja maaliskuu 2026), eivätkä ne liity aiheeseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se sisältää tarkkoja ennusteita pitkälle tulevaisuuteen (vuoteen 2027 asti), joita annetut lähteet eivät tue. Artikkeli vaikuttaa joko kuvitteelliselta tai perustuvan tietoihin, joita ei ole toimitetuissa lähteissä. Lisäksi aikajänne (vuosi 2027) on epärealistinen sääennusteelle."
+    }
+  }
+}

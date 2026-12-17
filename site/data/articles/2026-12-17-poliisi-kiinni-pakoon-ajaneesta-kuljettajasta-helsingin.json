@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-poliisi-kiinni-pakoon-ajaneesta-kuljettajasta-helsingin",
+  "title": "Poliisi kiinni pakoon ajaneesta kuljettajasta Helsingin Mannerheimintiellä",
+  "summary": "Helsingin poliisi pysäytti torstai-iltana noin kello 20.30 Mannerheimintiellä kuljettajan, joka oli ajanut punaisia liikennevaloja päin ja kieltäytynyt pysähtymästä. Lyhyen takaa-ajon jälkeen kuljettaja saatiin kiinni Töölön kisahallin kohdalla, ja silminnäkijöiden mukaan poliisi riuhtoi hänet ulos autosta. Autossa oli kuljettajan lisäksi ainakin yksi matkustaja, ja kuljettajaa epäillään nyt törkeästä liikenneturvallisuuden vaarantamisesta.",
+  "created_at": "2026-12-17T23:03:13Z",
+  "date": "2026-12-17",
+  "time": "22:20",
+  "published_at": "2026-12-17T22:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-17_70df973a.txt",
+    "highfikotimaa_2026-12-17_af172a7e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-17",
+      "time": "22:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3287816518&src=rss",
+      "text": "Poliisilla oli torstai-iltana takaa-ajotilanne Helsingin Mannerheimintiellä.\nHelsingin poliisin johtokeskuksesta kerrotaan, että poliisi havaitsi puoli yhdeksän aikaan ajoneuvon ajavan punaisia liikennevaloja päin.\nPoliisi yritti pysäyttää auton kuljettajan, mutta tämä lähti ajamaan pakoon.\nKuljettaja saatiin kiinni Töölön kisahallin kohdalla. Poliisin mukaan häntä epäillään törkeästä liikenneturvallisuuden vaarantamisesta.\nIltalehden mukaan poliisi riuhtoi kuljettajan ulos autosta. Lehden haastatteleman silminnäkijän mukaan pakoon ajaneen auton kyydissä oli kuljettajan lisäksi ainakin yksi matkustaja.",
+      "original_title": "Takaa-ajo Helsingin ytimessä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-17_70df973a.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-17",
+      "time": "21:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3287803222&src=rss",
+      "text": "Video: Hurja tilanne keskellä Mannerheimintietä\nPoliisilla oli huomiota herättävä takaa-ajotilanne Helsingin Mannerheimintiellä torstai-iltana.\nPoliisin johtokeskuksesta vahvistetaan tilanne Iltalehdelle. Poliisi havaitsi puoli yhdeksän aikaan illalla Mannerheimintiellä kuskin, joka ajoi punaisia päin. Kuljettaja ei pysähtynyt poliisin pysäytysvaloista huolimatta.\nTilannetta seurasi poliisin mukaan lyhyt takaa-ajotilanne. Kuski saatiin pysäytettyä Töölön kisahallin kohdille Mannerheimintiellä.\nIltalehden lukija oli matkalla Töölön suunnasta kohti Helsingin keskustaa raitiovaunussa. Hän huomasi ja ihmetteli edessä siintäviä vilkkuvia valoja. Pian hän näki useamman poliisipartion tiellä ja huomasi, miten poliisit juoksivat kohti kisahallin kupeeseen pysäytettyä autoa.\nVideolla näkyy, kuinka poliisi riuhtoo kuljettajan ulos autosta. Lukija kertoo, että havaitsi ainakin yhden matkustajan auton etupenkillä kuljettajan lisäksi.\nPoliisin johtokeskuksesta kerrottiin Iltalehdelle yhdeksän aikaan illalla, että tilanne oli vielä kesken.",
+      "original_title": "Video: Hurja tilanne keskellä Mannerheimin­tietä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-17_af172a7e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat tapahtuneesta takaa-ajosta neutraalisti ja faktapohjaisesti tukeutuen poliisin tiedotteisiin ja silminnäkijöihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat tapahtuneesta takaa-ajosta neutraalisti ja faktapohjaisesti tukeutuen poliisin tiedotteisiin ja silminnäkijöihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Mannerheimintie",
+        "url": "https://en.wikipedia.org/wiki/Mannerheimintie"
+      },
+      {
+        "title": "Töölö Sports Hall",
+        "url": "https://en.wikipedia.org/wiki/T%C3%B6%C3%B6l%C3%B6_Sports_Hall"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisilla oli torstai-iltana noin kello 20.30 takaa-ajotilanne Helsingin Mannerheimintiellä.",
+        "Takaa-ajo alkoi, kun poliisi havaitsi ajoneuvon ajavan punaisia liikennevaloja päin.",
+        "Kuljettaja saatiin kiinni Töölön kisahallin kohdalla.",
+        "Kuljettajaa epäillään törkeästä liikenneturvallisuuden vaarantamisesta.",
+        "Videomateriaalin ja silminnäkijän mukaan autossa oli kuljettajan lisäksi ainakin yksi matkustaja."
+      ],
+      "queries": [
+        "poliisi takaa-ajo Mannerheimintie torstai",
+        "poliisi takaa-ajo Töölön kisahalli",
+        "törkeä liikenneturvallisuuden vaarantaminen Helsinki Mannerheimintie"
+      ],
+      "results": [
+        {
+          "title": "Takaa-ajotehtävä Helsingin kantakaupungissa - Poliisi",
+          "url": "https://poliisi.fi/-/takaa-ajotehtava-helsingin-kantakaupungissa",
+          "snippet": "Mar 23, 2025 · Takaa-ajotehtävä Helsingin kantakaupungissa Henkilöauton kuljettaja lähti poliisia karkuun Helsingin Etu-Töölössä sunnuntaina noin kello 12.30. Auto ajoi poliisia pakoon noin 10 minuutin matkan Töölön alueella. Auton nopeudet vaihtelivat noin 50km–100km/h välillä. Auto pysähtyi lopulta Nervanderinkadun päähän Kampissa. Fyysisiltä vahingoilta vältyttiin, mutta kaahaaminen ..."
+        },
+        {
+          "title": "Takaa-ajo Mannerheimintiellä: Autoilija ajoi päin punaisia ...",
+          "url": "https://www.hs.fi/helsinki/art-2000012487667.html",
+          "snippet": "23 hours ago · Helsingin Mannerheimintiellä oli torstai-iltana takaa-ajotilanne. Poliisi havaitsi Mannerheimintiellä autoilijan, joka ajoi päin punaisia liikennevaloja. Komisario Janne Veirto Helsingin poliisin tilannekeskuksesta kertoo, että kuljettaja ei heti noudattanut polisiin pysähtymiskäskyä, vaan pakeni jonkin matkaa."
+        },
+        {
+          "title": "Takaa-ajo Helsingin ytimessä - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012487688.html",
+          "snippet": "23 hours ago · Poliisilla oli torstai-iltana takaa-ajotilanne Helsingin Mannerheimintiellä. Helsingin poliisin johtokeskuksesta kerrotaan, että poliisi havaitsi puoli yhdeksän aikaan ajoneuvon ajavan punaisia liikennevaloja päin. Poliisi yritti pysäyttää auton kuljettajan, mutta tämä lähti ajamaan pakoon ..."
+        },
+        {
+          "title": "Huumemotoristi poliisia pakoon Treella 2016 - YouTubeTakaa-ajo Vantaalla - PoliisiTakaa ajo Poliisi - YouTube",
+          "url": "https://www.youtube.com/watch?v=O40YEmvjHe4",
+          "snippet": "Aug 12, 2017 · Poikkeuksellisen vaarallinen takaa-ajo Tampereella - tältä näyttää, kun motoristi pakenee huumepäissään poliisia 249 km/h.Takaa-ajo sisälsi lukuisia erittäin... Aug 30, 2025 · Vantaan Tikkurilassa käynnistyi perjantain ja lauantain välisenä yönä takka-ajo, kun henkilöauton kuljettaja ei noudattanut poliisin antamaa pysähtymismerkkiä. Feb 21, 2017 · Huumekuski pakeni moottoripyörällä poliiseja Keski-uudellamaalla.16.7.2016. Vaarallinen takaa-ajo tallentui poliisiauton videokameraan"
+        },
+        {
+          "title": "Takaa-ajo Vantaalla - Poliisi",
+          "url": "https://poliisi.fi/-/takaa-ajo-vantaalla",
+          "snippet": "Aug 30, 2025 · Vantaan Tikkurilassa käynnistyi perjantain ja lauantain välisenä yönä takka-ajo, kun henkilöauton kuljettaja ei noudattanut poliisin antamaa pysähtymismerkkiä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 2, 3 ja Iltalehden artikkeli tukevat väitteitä torstai-iltana Mannerheimintiellä tapahtuneesta takaa-ajosta, punaisia valoja päin ajamisesta, pakenemisesta ja tapahtuma-ajankohdasta (klo 20.30). Iltalehti vahvistaa riuhtomisen ja matkustajan läsnäolon.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja relevanttien lähteiden välillä. Lähde 1 ja 5 koskevat eri tapahtumia (eri päivämäärät ja paikat).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Iltalehden mainitsema yksityiskohta siitä, että tilanne tallentui videolle ja että silminnäkijä oli raitiovaunussa. Lähde 2 nimeää tiedon antajaksi komisario Janne Veirto.\n4. **Lähteiden yhtenevyys:** Relevantit lähteet (Iltalehti, IS, Lähde 2) ovat keskenään yhteneviä. Muut lähteet (1, 4, 5) käsittelevät eri tapauksia eivätkä liity asiaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä muista uutisista ja sen tiedot täsmäävät täysin vahvistettuihin lähteisiin."
+    }
+  }
+}
