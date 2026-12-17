@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-tullin-ja-poliisin-kotietsinnassa-loytyi-itse-tehty",
+  "title": "Tullin ja poliisin kotietsinnässä löytyi itse tehty laboratorio Jyväskylässä",
+  "summary": "Tulli löysi keskiviikkona 16. joulukuuta esitutkinnassaan Jyväskylässä tehdyssä kotietsinnässä itse rakennetun laboratorion, joka liittyy Tullin tutkimaan epäiltyyn salakuljetukseen. Tapauksessa on otettu kiinni yksi henkilö, ja rikosnimikkeet täsmentyvät tutkinnan edetessä. Laboratorion purkaminen vaatii vaarallisten aineiden tilanteisiin erikoiskoulutettua henkilöstöä, ja paikalla on yksiköitä sekä Tullista että Sisä-Suomen poliisista. Tulli ei kerro tutkinnallisista syistä asiasta tässä vaiheessa enempää.",
+  "created_at": "2026-12-17T13:32:51Z",
+  "date": "2026-12-17",
+  "time": "14:20",
+  "published_at": "2026-12-17T14:20:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-17_4c041f6e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-17",
+      "time": "14:20",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3287671704&src=rss",
+      "text": "Tullilla ja Sisä-Suomen poliisilla on Jyväskylässä käynnissä operaatio, joka liittyy laboratorion takavarikoimiseen.\nTulli kertoo tiedotteessaan, että se löysi keskiviikkona 16. joulukuuta esitutkinnassaan itse rakennetun laboratorion.\nJyväskylässä tehty kotietsintä liittyy epäiltyyn salakuljetukseen, jota Tulli tutkii.\nTapauksessa on otettu kiinni yksi henkilö. Rikosnimikkeet täsmentyvät tutkinnan edetessä.\nLöydetyn laboratorion purkaminen vaatii vaarallisten aineiden tilanteisiin erikoiskoulutettua henkilöstöä. Paikalla on yksiköitä sekä Tullista että Sisä-Suomen poliisista.\nTutkinnallisista syistä Tulli ei kerro asiasta tässä vaiheessa enempää.",
+      "original_title": "Tullilla ja poliisilla yhteinen tehtävä Jyväskylässä – kotietsinnässä löytyi itse tehty laboratorio (Yle)",
+      "file": "highfikeskisuomi_2026-12-17_4c041f6e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli välittää viranomaisten tiedotteen faktapohjaisesti ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli välittää viranomaisten tiedotteen faktapohjaisesti ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tulli",
+        "url": "https://en.wikipedia.org/wiki/Tulli"
+      },
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      },
+      {
+        "title": "Jyväskylä",
+        "url": "https://en.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4"
+      },
+      {
+        "title": "Laboratorio Ñ",
+        "url": "https://en.wikipedia.org/wiki/Laboratorio_%C3%91"
+      },
+      {
+        "title": "Paavo Rintala",
+        "url": "https://en.wikipedia.org/wiki/Paavo_Rintala"
+      },
+      {
+        "title": "Yan Petrovsky",
+        "url": "https://en.wikipedia.org/wiki/Yan_Petrovsky"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tulli löysi keskiviikkona 16. joulukuuta esitutkinnassaan itse rakennetun laboratorion.",
+        "Jyväskylässä tehty kotietsintä liittyy epäiltyyn salakuljetukseen, jota Tulli tutkii.",
+        "Tapauksessa on otettu kiinni yksi henkilö.",
+        "Löydetyn laboratorion purkaminen vaatii vaarallisten aineiden tilanteisiin erikoiskoulutettua henkilöstöä.",
+        "Paikalla on yksiköitä sekä Tullista että Sisä-Suomen poliisista."
+      ],
+      "queries": [
+        "Tulli Jyväskylä laboratorio esitutkinta joulukuu",
+        "Jyväskylä kotietsintä salakuljetus Tulli tutkinta",
+        "Jyväskylä salakuljetus kiinniotto Tulli",
+        "vaaralliset aineet laboratorio purkaminen erikoiskoulutettu henkilöstö",
+        "Tulli Sisä-Suomen poliisi Jyväskylä laboratorio"
+      ],
+      "results": [
+        {
+          "title": "Tullilla käynnissä operaatio Jyväskylässä - Tulli",
+          "url": "https://tulli.fi/-/tullilla-kaynnissa-operaatio-jyvaskylassa",
+          "snippet": "13 hours ago · Tulli suoritti esitutkintaan liittyvää etsintöjä Jyväskylässä keskiviikkona 16.12., kun yhdestä kohteesta löydettiin itse rakennettu laboratorio. Laboratorion purkamiseen ja takavarikointiin vaaditaan vaarallisten aineiden tilanteisiin erikoiskoulutettua henkilöstöä Tullista ja poliisista."
+        },
+        {
+          "title": "Tulli suoritti esitutkintaan... - KSML.fi - Keskisuomalainen ...",
+          "url": "https://www.facebook.com/ksmlfi/posts/tulli-suoritti-esitutkintaan-liittyviä-etsintöjä-jyväskylässä-keskiviikkona-16-j/1896322858597767/",
+          "snippet": "1 hour ago · Tulli suoritti esitutkintaan liittyviä etsintöjä Jyväskylässä keskiviikkona 16. joulukuuta, kun yhdestä kohteesta löydettiin itse rakennettu laboratorio."
+        },
+        {
+          "title": "Tullilla ja poliisilla yhteinen tehtävä Jyväskylässä ...",
+          "url": "https://yle.fi/a/74-20262960",
+          "snippet": "13 hours ago · Tullilla ja Sisä-Suomen poliisilla on Jyväskylässä käynnissä operaatio, joka liittyy laboratorion takavarikoimiseen. Tulli kertoo tiedotteessaan, että se löysi keskiviikkona 16. joulukuuta esitutkinnassaan itse rakennetun laboratorion. Jyväskylässä tehty kotietsintä liittyy epäiltyyn salakuljetukseen, jota Tulli tutkii. Tapauksessa on otettu kiinni yksi henkilö. Rikosnimikkeet ..."
+        },
+        {
+          "title": "Tulli ja poliisi löysivät laboratorion asunnosta Jyväskylässä",
+          "url": "https://uutismaa.com/artikkeli/tulli-ja-poliisi-loysivat-laboratorion-asunnosta-jyvaskylassa",
+          "snippet": "13 hours ago · Tulli ja poliisi ovat löytäneet kotitekoisen laboratorion jyväskyläläisestä asunnosta yhteisoperaation yhteydessä. Viranomaiset suorittivat kohteeseen kotietsinnän osana käynnissä olevaa rikostutkintaa."
+        },
+        {
+          "title": "Tulli iski Jyväskylässä: Erikoinen löytö - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/8f6e1223-bfa5-4650-b0aa-c9acc2ab08eb",
+          "snippet": "13 hours ago · Tulli löysi itse rakennetun laboratorion keskiviikkona Jyväskylässä tehdyssä operaatiossa. – Suorittamamme kotietsintä liittyy epäiltyyn salakuljetukseen, joka on Tullissa tutkinnassa."
+        }
+      ],
+      "comparison": "1. **Tukea saavat:** laboratorion löytö 16.12., kotietsintä Jyväskylässä, yhteisoperaatio Tullin ja Sisä-Suomen poliisin kanssa, erikoiskoulutettu henkilöstö purkamiseen, yksi kiinniotettu, epäilty salakuljetus. Kaikki nämä toistuvat lähteissä 1–5.\n\n2. **Ristiriitoja:** ei suoria. Lähde 4 puhuu \"asunnosta\", mikä on tarkennus, ei ristiriita.\n\n3. **Puuttuu:** Lähde 4 mainitsee laboratorion sijainneen asunnossa; alkuperäinen ei tätä kerro. Muuten alkuperäinen kattaa tiedot hyvin.\n\n4. **Lähteet keskenään:** yhteneviä. Kaikki kuvaavat saman tapahtuman samoin yksityiskohdin (päivämäärä, toimijat, laboratorio, salakuljetus).\n\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava ja linjassa muiden lähteiden kanssa. Se vaikuttaa suoralta lainaukselta Tullin tiedotteesta (lähde 3 on käytännössä identtinen). Ainoa puute on asunnon mainitsematta jättäminen, mikä ei ole virhe vaan tiedon puute."
+    }
+  }
+}

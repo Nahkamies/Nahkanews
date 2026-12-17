@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-leppavirran-hiihtoareenan-remontti-lykkaantyy-mahdollisen",
+  "title": "Leppävirran hiihtoareenan remontti lykkääntyy mahdollisen datakeskuksen vuoksi",
+  "summary": "Leppävirran kunta ei etene hiihtoareenan suunnitellussa remontissa, johon se oli varannut noin 600 000 euroa tälle ja ensi vuodelle. Remontissa oli tarkoitus huoltaa muun muassa jäähdytysputkisto ja ilmanvaihto sekä parantaa kylmälaitteiston tekniikkaa ja energiatehokkuutta. Kiinteistöpäällikkö Antti Tuppuran mukaan isoa investointia ei kannata tehdä, jos paikalle tulee toimija, joka ei tarvitse areenaa. Remontti toteutetaan, jos datakeskukseen ei löydy toimijaa lähivuosien aikana. Edellisen kerran areenaa remontoitiin vuonna 2023, jolloin se oli puoli vuotta kokonaan kiinni.",
+  "created_at": "2026-12-17T13:35:14Z",
+  "date": "2026-12-17",
+  "time": "12:35",
+  "published_at": "2026-12-17T12:35:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-17_b59ab87f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-17",
+      "time": "12:35",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3287640805&src=rss",
+      "text": "Leppävirran kunta ei aio edistää hiihtoareenalle suunniteltua remonttia mahdollisen datakeskushankkeen takia. Kunta oli varannut sitä varten rahaa noin 600 000 euroa tälle ja ensi vuodelle.\nTarkoitus oli huoltaa muun muassa hiihtoareenan jäähdytysputkisto ja ilmanvaihto. Tavoitteena oli parantaa kylmälaitteiston tekniikkaa ja energiatehokkuutta.\nKiinteistöpäällikkö Antti Tuppuran mukaan kunnan ei kannata tehdä isoa investointia, jos paikalle tulee toimija, joka ei tarvitse sitä.\nTuppuran mukaan remontti tehdään, jos datakeskukseen ei löydy toimijaa lähivuosien aikana.\nEdellisen kerran hiihtoareenaa remontoitiin vuonna 2023. Tuolloin se oli kokonaan kiinni puolen vuoden huoltotauon ajan.",
+      "original_title": "Leppävirran hiihtoareenaa ei remontoida mahdollisen datakeskuksen takia (Yle)",
+      "file": "highfipohjoissavo_2026-12-17_b59ab87f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli välittää neutraalisti faktapohjaista tietoa kunnan päätöksestä ja viranhaltijan perusteluista ilman toimittajan tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli välittää neutraalisti faktapohjaista tietoa kunnan päätöksestä ja viranhaltijan perusteluista ilman toimittajan tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      },
+      {
+        "title": "Gösta Sundqvist",
+        "url": "https://en.wikipedia.org/wiki/G%C3%B6sta_Sundqvist"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Leppävirran kunta ei aio edistää hiihtoareenalle suunniteltua remonttia mahdollisen datakeskushankkeen takia.",
+        "Kunta oli varannut hiihtoareenan remonttiin rahaa noin 600 000 euroa tälle ja ensi vuodelle.",
+        "Remontin tarkoitus oli huoltaa muun muassa hiihtoareenan jäähdytysputkisto ja ilmanvaihto sekä parantaa kylmälaitteiston tekniikkaa ja energiatehokkuutta.",
+        "Kiinteistöpäällikkö Antti Tuppuran mukaan remontti tehdään, jos datakeskukseen ei löydy toimijaa lähivuosien aikana.",
+        "Hiihtoareenaa remontoitiin edellisen kerran vuonna 2023, jolloin se oli kokonaan kiinni puolen vuoden huoltotauon ajan."
+      ],
+      "queries": [
+        "Leppävirta hiihtoareena remontti datakeskus",
+        "Leppävirta hiihtoareena 600 000 euroa",
+        "hiihtoareena jäähdytysputkisto ilmanvaihto energiatehokkuus remontti",
+        "Antti Tuppura Leppävirta datakeskus hiihtoareena",
+        "Leppävirta hiihtoareena remontti 2023 huoltotauko"
+      ],
+      "results": [
+        {
+          "title": "Leppävirran hiihtoareenaa ei remontoida mahdollisen ...",
+          "url": "https://yle.fi/a/74-20262910",
+          "snippet": "13 hours ago · Leppävirran kunta ei aio edistää hiihtoareenalle suunniteltua remonttia mahdollisen datakeskushankkeen takia. Kunta oli varannut sitä varten rahaa noin 600 000 euroa tälle ja ensi vuodelle. Tarkoitus oli huoltaa muun muassa hiihtoareenan jäähdytysputkisto ja ilmanvaihto. Tavoitteena oli parantaa kylmälaitteiston tekniikkaa ja energiatehokkuutta. Kiinteistöpäällikkö Antti Tuppuran ..."
+        },
+        {
+          "title": "Ilmanvaihtoremontti | Hinta, kustannukset ja kilpailutus",
+          "url": "https://kodinpro.fi/ilmanvaihtoremontti/",
+          "snippet": "Paljonko ilmanvaihtoremontti maksaa? Katso suuntaa-antavat hinnat, mistä kustannukset muodostuvat ja miten kilpailutat tekijät helposti."
+        },
+        {
+          "title": "Jäähdytysputkistot - ROCKWOOL",
+          "url": "https://www.rockwool.com/fi/tuotteet-ja-ratkaisut/tekniset-eristeet/putkieristeet/jaahdytysputkistot/",
+          "snippet": "Löydä tuotteet jäähdytysputkistojen kondenssi- ja energiaeristämiseen."
+        },
+        {
+          "title": "Energiaremontti - energiatehokkuutta ja vähähiilisyyttä ...",
+          "url": "https://www.sitowise.com/fi/suunnittelu-ja-konsultointi/kiinteistot-ja-rakennukset/energia-ja-elinkaarisuunnittelu/energiaremontti",
+          "snippet": "Energiaremontti ja sen huolellinen suunnittelu helpottaa taloyhtiön päätöksentekoa energiaan ja hiilijalanjälkeen liittyvissä kysymyksissä."
+        },
+        {
+          "title": "Jäähdytysputkistot - Balanus Oy",
+          "url": "https://www.balanus.fi/putkistojen-asennus-ja-esivalmistus/jaahdytysputkistot",
+          "snippet": "Energiatehokas ja ympäristöystävällinen ratkaisu teollisuuden tarpeisiin Jäähdytysputkistot ovat olennainen osa moderneja teollisuuden ja kiinteistöjen jäähdytysjärjestelmiä. Niiden tehtävänä on siirtää lämpöä pois prosesseista, koneista tai sisätiloista, ja näin varmistaa laitteiden toiminta, tuotannon laatu ja energiatehokkuus."
+        }
+      ],
+      "comparison": "**1. Tukea saavat väittämät:** Lähde 1 vahvistaa lähes sanatarkasti artikkelin ydinsisällön: kunta ei edistä remonttia datakeskushankkeen takia, 600 000 euron varaus, jäähdytysputkiston ja ilmanvaihdon huolto, energiatehokkuuden parantaminen sekä kiinteistöpäällikkö Antti Tuppura.\n\n**2. Ristiriidat:** Lähteissä ei ole mitään alkuperäisen artikkelin väittämien kanssa ristiriidassa olevaa.\n\n**3. Puuttuva sisältö:** Lähteet 2–5 ovat yleisiä taustasivuja (ilmanvaihtoremontin hinta, jäähdytysputkistojen eristys, energiaremontti), eivät uutislähteitä. Ne eivät tuo uutta tietoa Leppävirran tapauksesta. Artikkelin loppuosan väittämät (remontti tehdään, jos toimijaa ei löydy; edellinen remontti 2023, puolen vuoden tauko) eivät saa tukea mistään lähteestä – Lähde 1 katkeaa kesken.\n\n**4. Lähteet keskenään:** Lähde 1 on yhtenevä alkuperäisen kanssa (sama uutinen). Lähteet 2–5 ovat aiheeltaan vain löyhästi liittyviä eivätkä ole keskenään vertailukelpoisia uutislähteinä.\n\n**5. Yleisarvio:** Artikkeli vaikuttaa luotettavalta – se vastaa Ylen uutista ja Lähde 1 vahvistaa ydinsisällön. Loppuosan yksityiskohdat jäävät kuitenkin vahvistamatta, koska riippumattomia uutislähteitä ei ole."
+    }
+  }
+}

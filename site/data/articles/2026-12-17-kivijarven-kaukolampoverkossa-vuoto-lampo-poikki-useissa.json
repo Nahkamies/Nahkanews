@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-kivijarven-kaukolampoverkossa-vuoto-lampo-poikki-useissa",
+  "title": "Kivijärven kaukolämpöverkossa vuoto – lämpö poikki useissa rakennuksissa",
+  "summary": "Kivijärven keskustan alueella on havaittu vuoto kaukolämpöverkostossa, ja vuotopaikkaa etsitään parhaillaan. Kunnan tekninen johtaja Mika Vesterinen kertoo, että lämpölaitos ajetaan alas vuodon vuoksi. Lämmöntoimitus on tällä hetkellä poikki Kivijärven kunnan ja seurakunnan rakennuksissa sekä muutamissa yksityiskodeissa, minkä seurauksena rakennusten sisälämpötila ja lämmin käyttövesi viilenevät hiljalleen. Uutinen päivittyy tilanteen kehittyessä.",
+  "created_at": "2026-12-17T13:34:09Z",
+  "date": "2026-12-17",
+  "time": "13:55",
+  "published_at": "2026-12-17T13:55:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-17_6f3c9608.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-17",
+      "time": "13:55",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3287664352&src=rss",
+      "text": "Kivijärven keskustan alueella on vuoto kaukolämpöverkostossa. Kunnan tekninen johtaja Mika Vesterinen kertoo asiasta sähköpostilla.\nVuotopaikka ei ole vielä tiedossa ja sitä etsitään. Lämpölaitosta ajetaan alas.\nLämmöntoimitus on tällä hetkellä poikki Kivijärven kunnan ja seurakunnan rakennuksissa sekä muutamissa yksityiskodeissa.\nTilanteen vuoksi rakennusten sisälämpötila ja lämmin käyttövesi viilenevät hiljalleen.\nUutinen päivittyy.",
+      "original_title": "Kivijärvellä on vuoto kaukolämpöverkostossa – osa rakennuksista viilenee (Yle)",
+      "file": "highfikeskisuomi_2026-12-17_6f3c9608.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi neutraalisti ja faktapohjaisesti kaukolämpöverkon vuodosta ja sen vaikutuksista ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi neutraalisti ja faktapohjaisesti kaukolämpöverkon vuodosta ja sen vaikutuksista ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kivijärvi",
+        "url": "https://en.wikipedia.org/wiki/Kivij%C3%A4rvi"
+      },
+      {
+        "title": "Agit-prop (band)",
+        "url": "https://en.wikipedia.org/wiki/Agit-prop_(band)"
+      },
+      {
+        "title": "Uspenski Cathedral",
+        "url": "https://en.wikipedia.org/wiki/Uspenski_Cathedral"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kivijärven keskustan alueella on vuoto kaukolämpöverkostossa.",
+        "Kunnan tekninen johtaja Mika Vesterinen kertoo asiasta sähköpostilla.",
+        "Vuotopaikka ei ole vielä tiedossa ja sitä etsitään.",
+        "Lämpölaitosta ajetaan alas.",
+        "Lämmöntoimitus on tällä hetkellä poikki Kivijärven kunnan ja seurakunnan rakennuksissa sekä muutamissa yksityiskodeissa."
+      ],
+      "queries": [
+        "Kivijärvi kaukolämpöverkko vuoto keskusta",
+        "Mika Vesterinen Kivijärvi tekninen johtaja",
+        "Kivijärvi vuotopaikka kaukolämpö etsintä",
+        "Kivijärvi lämpölaitos alasajo",
+        "Kivijärvi lämmöntoimitus poikki kunnan rakennukset"
+      ],
+      "results": [
+        {
+          "title": "Kaukolämpöverkko – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Kaukolämpöverkko",
+          "snippet": "Kaukolämpöverkko on eristettyjen putkien verkosto, jolla siirretään lämpöä veden tai höyryn [1] mukana lämpölaitokselta tai lämmitysvoimalaitokselta lämmityskohteisiin, tavallisesti erillisiin rakennuksiin taajama -alueilla."
+        },
+        {
+          "title": "Kaukolämpö – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Kaukolämpö",
+          "snippet": "Kaukolämpö on rakennusten lämmitysmuoto, jossa lämpöä toimitetaan kaukolämpöverkossa kiertävän kuuman veden tai kuuman vesihöyryn avulla. Asiakas voi käyttää kaukolämpöä tilojen ja käyttöveden lämmittämiseen sekä muihin lämmitystarpeisiinsa. Kaukolämpö on erityisesti kaupunkien ja taajamien lämmitysmuoto. Kaukolämpö on kehittynyt viimeisten vuosikymmenien aikana ja ..."
+        },
+        {
+          "title": "Kivijärvellä on vuoto kaukolämpöverkostossa – osa ...",
+          "url": "https://yle.fi/a/74-20262958",
+          "snippet": "13 hours ago · Kivijärvellä on vuoto kaukolämpöverkostossa – osa rakennuksista viilenee Teknisen johtajan mukaan vuotopaikka ei ole vielä tiedossa."
+        },
+        {
+          "title": "Kaukolämpö | Kivijärven kunta",
+          "url": "https://www.kivijarvi.fi/asuminen-ja-ymparisto/kaukolampo",
+          "snippet": "Kivijärven kunnalla on rakennettu kaukolämpöverkko välille Yrittäjätie-Tenholantie. Lämpöenergia ostetaan Kivioja Oy:ltä. Lämpöenergian hinta on 98,11 €/Mwh (sis. alv25,5% ). Lämpöenergian hinnan tarkistus suoritetaan kerran vuodessa. Liittymiskustannuksista ja -maksuista saa lisätietoa kunnan teknisestä toimistosta. Vesterinen Mikatekninen johtajaMatkapuhelin: 044 459 ..."
+        },
+        {
+          "title": "Kivijärvellä vakava vika kaukolämpöverkossa – lämpölaitoksen ...",
+          "url": "https://www.viispiikkinen.fi/paikalliset/10051866",
+          "snippet": "13 hours ago · Kivijärvellä havaittiin torstaina puolen päivän jälkeen, että kunnan kaukolämpöverkossa on vuoto hajonneen putken vuoksi. Kivijärvellä ryhdyttiin sen jälkeen paikantamaan vuotokohtaa. Kello 14.15 mennessä vuotokohtaa ei oltu vielä löydetty."
+        }
+      ],
+      "comparison": "1. **Tukea saavat:** Vuoto Kivijärven kaukolämpöverkostossa (L3, L5); vuotopaikka ei vielä tiedossa (L3, L5); tekninen johtaja Vesterinen mainittu (L4 vahvistaa nimen ja tehtävän); lämmöntoimitus poikki ja rakennukset viilenevät (L3, L5).\n\n2. **Ristiriitaa:** Ei suoria ristiriitoja. L5 tarkentaa syyn (hajonnut putki) ja ajankohdan (torstai n. 12), mitä alkuperäisessä ei ole.\n\n3. **Puuttuu:** Hajonnut putki vuodon syynä, havaintoaika torstaina puolen päivän jälkeen, klo 14.15 tilanne (L5). L4 kertoo, että lämpö ostetaan Kivioja Oy:ltä ja verkko kattaa Yrittäjätie–Tenholantie.\n\n4. **Lähteet keskenään:** L3 ja L5 ovat yhteneviä; L1, L2 ja L4 ovat taustatietoa eivätkä ole ristiriidassa.\n\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava ja yhdenmukainen muiden lähteiden kanssa, mutta se on lyhyt ja päivittyvä luonnos, josta puuttuu L5:n tarkentavat yksityiskohdat."
+    }
+  }
+}

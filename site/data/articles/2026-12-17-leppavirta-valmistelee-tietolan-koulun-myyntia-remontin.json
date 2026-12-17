@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-leppavirta-valmistelee-tietolan-koulun-myyntia-remontin",
+  "title": "Leppävirta valmistelee Tietolan koulun myyntiä remontin kallistuttua",
+  "summary": "Leppävirran kunta valmistelee vanhan Tietolan koulurakennuksen myyntiä, sillä remontti olisi maksanut lähes neljä miljoonaa euroa. Rakennukselle selvitettiin uutta käyttöä kuntalaisten yhteisenä monitoimitilana, mutta suunnitelma olisi edellyttänyt mittavaa avustusta ja käyttökulut olisivat silti jääneet kunnan vastuulle. Kiinteistöpäällikkö Antti Tuppuran mukaan myynti-ilmoitusta ei vielä ole netissä, ja myyntiin päästään vasta vuodenvaihteen jälkeen.",
+  "created_at": "2026-12-17T13:35:30Z",
+  "date": "2026-12-17",
+  "time": "12:00",
+  "published_at": "2026-12-17T12:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-17_5585a171.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3287667240&src=rss",
+      "text": "Tietolan remontti olisi maksanut lähes neljä miljoonaa – nyt valmistellaan myyntiä\nVanhalle koulurakennukselle selvitettiin uutta käyttöä kuntalaisten yhteisenä monitoimitilana. Suunnitelman toteutuminen olisi edellyttänyt mittavaa avustusta, mutta käyttökulut olisivat silti jääneet kunnan vastuulle.\nTietolan koulun myynti-ilmoitusta ei vielä netistä löydy. Leppävirran kunnan kiinteistöpäällikön Antti Tuppuran mukaan asiaa valmistellaan, mutta myyntiin päästään vasta vuodenvaihteen jälkeen.\nVain tilaajille",
+      "original_title": "Tietolan remontti olisi maksanut lähes neljä miljoonaa – nyt valmistellaan myyntiä (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-17_5585a171.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi neutraalisti ja faktapohjaisesti Tietolan koulurakennuksen remonttikustannuksista ja myynnin valmistelusta ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi neutraalisti ja faktapohjaisesti Tietolan koulurakennuksen remonttikustannuksista ja myynnin valmistelusta ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Valkeakoski",
+        "url": "https://en.wikipedia.org/wiki/Valkeakoski"
+      },
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tietolan remontti olisi maksanut lähes neljä miljoonaa euroa.",
+        "Vanhalle koulurakennukselle selvitettiin uutta käyttöä kuntalaisten yhteisenä monitoimitilana.",
+        "Suunnitelman toteutuminen olisi edellyttänyt mittavaa avustusta.",
+        "Käyttökulut olisivat jääneet kunnan vastuulle.",
+        "Tietolan koulun myynti-ilmoitusta ei vielä löydy netistä, ja myyntiin päästään kiinteistöpäällikkö Antti Tuppuran mukaan vasta vuodenvaihteen jälkeen."
+      ],
+      "queries": [
+        "Tietolan remontti kustannukset neljä miljoonaa euroa",
+        "Vanha koulurakennus monitoimitila kuntalaisille",
+        "Tietola koulu avustus suunnitelma",
+        "Tietola koulu käyttökulut kunta vastuu",
+        "Tietola koulu myynti-ilmoitus Antti Tuppura"
+      ],
+      "results": [
+        {
+          "title": "Antinkankaan monitoimitalo – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Antinkankaan_monitoimitalo",
+          "snippet": "Antinkankaan monitoimitalo on Raahen Antinkankaalla sijaitseva syksyllä 2018 avattu koulukeskus-monitoimitalo, joka järjestää peruskouluopetusta ja päiväkoti- ja nuorisotoimintaa. [2] Rakennuksessa toimii Antinkankaan koulu. Monitoimitalon paikalla sijaitsi aiemmin Antinkankaan koulun vanha koulurakennus, jonka vanhin osa oli vuodelta 1976. Rakennus poistui käytöstä sisäilmaongelmien ..."
+        },
+        {
+          "title": "Inkeroisten monitoimitalo – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Inkeroisten_monitoimitalo",
+          "snippet": "Inkeroisten monitoimitalo on koulu- ja palvelukeskus Inkeroisissa, Kouvolan Anjalankoskella. Rakennuksessa toimii Inkeroisten yhtenäiskoulu, päiväkoti, kirjasto, nuorisopalveluita ja valmistuskeittiö. Monitoimitalon rakentaminen alkoi vuonna 2022, ja se valmistui elokuussa 2025. Rakennus tuli puretun entisen Inkeroisten yhteiskoulun ja entisen Anjalankosken lukion paikalle. Rakennus on ..."
+        },
+        {
+          "title": "Inkeroisten monitoimitalo, Kouvola - Kuntarahoitus",
+          "url": "https://www.kuntarahoitus.fi/ratkaisupankki/inkeroisten-monitoimitalo-kouvola",
+          "snippet": "Uusi monitoimitalo tarjoaa toimivat tilat peruskoululle, varhaiskasvatukselle ja kaikille kuntalaisille sekä korvaa kolme vanhaa koulua."
+        },
+        {
+          "title": "Inkeroisten monitoimitalo - Kouvolan kaupunkiInkeroisten monitoimitalo – WikipediaKokonaan uusi tulisi halvemmaksi, mutta Lahti päätti toisin ...Tuiran monitoimitalo | Oulun Tilapalvelut | Oulun kaupunkiKunnanjohtajan ajankohtaistiedote: Kittilässä tapahtuu",
+          "url": "https://www.kouvola.fi/kasvu-ja-oppiminen/perusopetus/kouluinvestoinnit/inkeroisten-monitoimitalo/",
+          "snippet": "Marraskuu 2024: Maanrakennustyöt on saatu valmiiksi ja Yhteiskouluntien puoleinen piha asfaltoitua. Myös vesikattourakka on valmistunut ja vesikaton vedenpoistot on asennettu. Kivitaideteos IInxa on viety paikoilleen odottamaan viimeistelyä. Pihatyöt jatkuvat sääolojen puitteissa. Sisätiloissa on käynnissä lattioiden pinnoitus, kirjaston seinien ak... See full list on kouvola.fi Hankkeen kosteudenhallinta onnistuu rakennusteknisten yksityiskohtien ennakoinnilla ja suunnittelulla. Materiaalina li"
+        },
+        {
+          "title": "Kokonaan uusi tulisi halvemmaksi, mutta Lahti päätti toisin ...",
+          "url": "https://yle.fi/a/74-20079670",
+          "snippet": "Mar 18, 2024 · Vanha koulurakennus saa uuden elämän osana uutta monitoimitaloa. Nyt toteutettava vaihtoehto on noin kaksi miljoonaa euroa kalliimpi kuin kokonaan uusi talo."
+        }
+      ],
+      "comparison": "**1. Tuetut väittämät:** Artikkelin ydinväite (Tietolan remontti ~4 M€, myynti valmisteilla, kiinteistöpäällikkö Tuppura) ei saa tukea mistään lähteestä. Lähteet käsittelevät eri hankkeita (Raahe, Kouvola, Lahti, Oulu, Kittilä).\n\n**2. Ristiriidat:** Ei suoria ristiriitoja, koska lähteet eivät käsittele Leppävirtaa/Tietolaa lainkaan. Lähde 5 (Lahti) kertoo päinvastaisesta ratkaisusta (vanha koulu osaksi uutta monitoimitaloa), mutta eri kunnasta.\n\n**3. Puuttuva sisältö:** Lähteet eivät tuo lisätietoa Tietolasta. Sen sijaan ne korostavat, että monitoimitalohankkeissa on tehty erilaisia ratkaisuja (uudisrakennus vs. remontti) ja kustannusvertailuja.\n\n**4. Lähteet keskenään:** Lähteet ovat keskenään yhteneviä sikäli, että ne kuvaavat monitoimitalohankkeita eri puolilla Suomea – mutta niillä ei ole yhteyttä alkuperäiseen artikkeliin.\n\n**5. Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa lähteillä. Se vaikuttaa paikallisuutiselta (Soisalon Seutu), jonka tiedot ovat peräisin suoraan kunnalta. Luotettavuutta ei voi arvioida annettujen lähteiden perusteella; lähteet eivät tue eivätkä kumoa sitä."
+    }
+  }
+}
