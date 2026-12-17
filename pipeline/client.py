@@ -17,6 +17,15 @@ LOG = logging.getLogger(__name__)
 
 
 @dataclass(frozen=True)
+class FailureInfo:
+    """A short, non-secret description of why a model call returned no text."""
+
+    kind: str
+    status: int | None = None
+    detail: str = ""
+
+
+@dataclass(frozen=True)
 class RateLimitDecision:
     allowed: bool
     reason: str = ""
@@ -111,19 +120,23 @@ class NvidiaNIM:
         )
         self.sleep = sleep
         self.opener = opener
+        self.last_failure: FailureInfo | None = None
 
     def complete(
         self, system_prompt: str, user_prompt: str, max_tokens: int = 500
     ) -> str | None:
         """Return the assistant text, or ``None`` after a handled API error."""
+        self.last_failure = None
         if not self.settings.api_key:
             LOG.error("LLM API -avain puuttuu (NAHKANEWS_API_KEY / DEEPSEEK_API_KEY).")
+            self.last_failure = FailureInfo("missing_key")
             return None
 
         for attempt in range(1, self.settings.max_retries + 1):
             decision = self.limiter.wait_for_slot()
             if not decision.allowed:
                 LOG.error("%s Käsittely keskeytetään.", decision.reason)
+                self.last_failure = FailureInfo("budget", detail=decision.reason)
                 return None
 
             payload = {
@@ -182,6 +195,17 @@ class NvidiaNIM:
                     exc.reason,
                     f" – {detail}" if detail else "",
                 )
+                if exc.code in (401, 403):
+                    kind = "auth"
+                elif exc.code == 402:
+                    kind = "quota"
+                elif exc.code == 429:
+                    kind = "rate_limit"
+                elif 500 <= exc.code < 600:
+                    kind = "server"
+                else:
+                    kind = "http"
+                self.last_failure = FailureInfo(kind, exc.code, detail)
                 return None
             except (URLError, TimeoutError, OSError) as exc:
                 if attempt < self.settings.max_retries:
@@ -190,9 +214,11 @@ class NvidiaNIM:
                     self.sleep(wait)
                     continue
                 LOG.error("LLM API -yhteysvirhe: %s", exc)
+                self.last_failure = FailureInfo("network", detail=str(exc))
                 return None
             except (KeyError, IndexError, TypeError, ValueError) as exc:
                 LOG.error("LLM API -vastauksen muoto oli odottamaton: %s", exc)
+                self.last_failure = FailureInfo("bad_response", detail=str(exc))
                 return None
         return None
 

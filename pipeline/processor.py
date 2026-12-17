@@ -54,7 +54,7 @@ class PipelineError(RuntimeError):
 
 
 class ConfigurationError(PipelineError):
-    """Required configuration (usually NAHKANEWS_API_KEY or DEEPSEEK_API_KEY) is missing."""
+    """No LLM API credentials are configured."""
 
 
 @dataclass(frozen=True)
@@ -663,9 +663,10 @@ class NewsProcessor:
             return report
         if self.llm is None:
             raise ConfigurationError(
-                "LLM API -avain puuttuu. Lisää DEEPSEEK_API_KEY tai "
-                "NAHKANEWS_API_KEY ympäristömuuttujaan tai GitHub Actions "
-                "-salaisuuksiin."
+                "Yhtään LLM API -avainta ei ole määritetty. Lisää vähintään "
+                "yksi GitHub Actions -salaisuus: DEEPSEEK_API_KEY, "
+                "GEMINI_API_KEY, CLOUDFLARE_API_TOKEN (+ CLOUDFLARE_ACCOUNT_ID), "
+                "ZAI_API_KEY tai GROQ_API_KEY."
             )
 
         processed = self.load_state()

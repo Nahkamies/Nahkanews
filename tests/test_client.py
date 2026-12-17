@@ -184,6 +184,18 @@ class NvidiaClientTests(unittest.TestCase):
         client = NvidiaNIM(self.settings(api_key=""))
         self.assertIsNone(client.complete("S", "U"))
         self.assertEqual(_NimHandler.requests, [])
+        self.assertIsNotNone(client.last_failure)
+        self.assertEqual(client.last_failure.kind, "missing_key")
+
+    def test_quota_error_is_recorded_for_provider_fallback(self) -> None:
+        _NimHandler.responses = [
+            (402, {}, {"error": {"message": "Insufficient Balance"}}),
+        ]
+        client = NvidiaNIM(self.settings(max_retries=1))
+        self.assertIsNone(client.complete("S", "U"))
+        self.assertIsNotNone(client.last_failure)
+        self.assertEqual(client.last_failure.kind, "quota")
+        self.assertEqual(client.last_failure.status, 402)
 
     def test_deepseek_requests_disable_thinking_mode(self) -> None:
         captured: dict = {}

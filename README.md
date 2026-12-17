@@ -13,7 +13,7 @@ The project is a web version of `koostajatiivistagoogleduck7.py`, rebuilt as a s
 | Fetches `high.fi` RSS feeds and article pages with `feedparser`, `requests` and `trafilatura` | Built-in `pipeline/fetcher.py`, configured by `uutiset/lahteet.json`; runs automatically before summarisation |
 | Reads `uutiset/*.txt` | Reads `uutiset/*.txt` in the repository |
 | Groups similar articles with RapidFuzz `token_sort_ratio` | Same algorithm and greedy grouping, with a configurable threshold (default `0.50`) |
-| Asks an LLM for a headline and summary | Same Finnish prompts, DeepSeek `deepseek-flash` by default (thinking mode disabled) |
+| Asks an LLM for a headline and summary | Same Finnish prompts through a provider pool: DeepSeek `deepseek-flash` by default, then the other configured providers when it runs out |
 | Classifies tone, extracts claims, searches DuckDuckGo and compares sources | Stored as structured analysis and shown as expandable sections on every story |
 | Looks up English Wikipedia keywords | Done through the public MediaWiki API, without a browser package |
 | Respects request/token windows | Same sliding-window rate limits, implemented without extra libraries |
@@ -33,7 +33,7 @@ pipeline/fetcher.py ──► article pages (requests + trafilatura) ──► u
                                                                     │
 manually added uutiset/*.txt ───────────────────────────────────────┤
                                                                     ▼
-GitHub Actions ──► pipeline/processor.py ──► DeepSeek API + DuckDuckGo + Wikipedia
+GitHub Actions ──► pipeline/processor.py ──► LLM provider pool + DuckDuckGo + Wikipedia
      │
      ├──► site/data/articles/<id>.json
      ├──► site/data/index.json
@@ -47,7 +47,7 @@ GitHub Actions ──► pipeline/processor.py ──► DeepSeek API + DuckDuck
                                  └── browser loads index.json, then one story JSON
 ```
 
-The committed website is self-contained. JavaScript never calls an AI API or a news feed from the visitor's browser; the API key exists only as a GitHub Actions secret.
+The committed website is self-contained. JavaScript never calls an AI API or a news feed from the visitor's browser; the API keys exist only as GitHub Actions secrets.
 
 ## Put it online
 
@@ -62,7 +62,7 @@ The committed website is self-contained. JavaScript never calls an AI API or a n
 
 2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The site uses root-relative assets and clean paths, so publish it at a domain root (a custom domain or a `<name>.github.io` user site).
 
-3. In **Settings → Secrets and variables → Actions**, add a repository secret named `DEEPSEEK_API_KEY` with a DeepSeek API key ([platform.deepseek.com](https://platform.deepseek.com/)). The fetch step runs without it; the summariser needs it as soon as there are pending articles. Adding it before the first run is recommended, because the fetch step will normally find new articles immediately.
+3. In **Settings → Secrets and variables → Actions**, add at least one LLM provider secret. `DEEPSEEK_API_KEY` is the simplest start (from [platform.deepseek.com](https://platform.deepseek.com/)); alternatives are listed under [Using several LLM providers](#using-several-llm-providers). The fetch step runs without these credentials; the summariser needs at least one as soon as there are pending articles.
 
 4. Open the **Actions** tab, select **Koosta ja julkaise sivusto** and choose **Run workflow**. The first successful run publishes the site at the URL shown in the deployment job and in **Settings → Pages**. If the first attempt fails before Pages is enabled, enable the Pages source above and re-run the workflow.
 
@@ -74,8 +74,13 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NAHKANEWS_MODEL` | `deepseek-flash` | DeepSeek model ID (`deepseek-v4-pro` is the stronger alternative) |
-| `NAHKANEWS_API_BASE` | `https://api.deepseek.com` | OpenAI-compatible API base URL |
+| `NAHKANEWS_PROVIDER_ORDER` | `deepseek,cloudflare,gemini,zai,groq` | Priority order for the LLM provider pool; all configured providers are still included |
+| `DEEPSEEK_MODEL` | `deepseek-flash` | DeepSeek model override (`deepseek-v4-pro` is the stronger alternative) |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Gemini model override |
+| `CLOUDFLARE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` | Workers AI model override |
+| `ZAI_MODEL` | `glm-4.7-flash` | Z.AI model override |
+| `GROQ_MODEL` | `openai/gpt-oss-120b` | Groq model override |
+| `CLOUDFLARE_ACCOUNT_ID` | — | Required together with `CLOUDFLARE_API_TOKEN` for Workers AI |
 | `NAHKANEWS_FETCH` | `1` | Set to `0` to disable automatic RSS fetching entirely |
 | `NAHKANEWS_FETCH_MAX_NEW` | `30` | Pending-summary budget: new articles are fetched only while fewer than this many `.txt` files await summarisation. Keep it at or below `NAHKANEWS_MAX_ARTICLES`. |
 | `NAHKANEWS_FETCH_MAX_PER_FEED` | `20` | Maximum RSS entries examined per feed and run |
@@ -88,6 +93,28 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 | `NAHKANEWS_WIKIPEDIA` | `1` | Set to `0` to skip Wikipedia lookups |
 
 The original script used a similarity threshold of `0.35`. The default here is `0.50` because `0.35` grouped unrelated Finnish news based on common words alone. Lower it if you want broader groups.
+
+## Using several LLM providers
+
+The summariser can use several API keys from different providers in one run. `pipeline/llm_pool.py` tries them in priority order and keeps using the first provider that answers. If it runs out of credit or fails (for example HTTP 402, 401/403, 429, a server or network error, or an unexpected response), the same call is retried on the next configured provider and that provider is used for the remaining groups. Groups that were already published are kept. If every provider fails, remaining groups stay pending and are retried on the next run.
+
+The pool remembers nothing between workflow runs. The next run starts with the highest-priority provider again, so a topped-up balance or a reset quota starts working without manual state cleanup. If the provider is still empty it fails once and the pool moves on.
+
+Supported provider secrets and variables:
+
+| Provider | GitHub secret(s) | Optional model variable | Default model |
+| --- | --- | --- | --- |
+| DeepSeek | `DEEPSEEK_API_KEY` | `DEEPSEEK_MODEL` | `deepseek-flash` |
+| Cloudflare Workers AI | `CLOUDFLARE_API_TOKEN` + variable `CLOUDFLARE_ACCOUNT_ID` | `CLOUDFLARE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` |
+| Google Gemini | `GEMINI_API_KEY` | `GEMINI_MODEL` | `gemini-3.5-flash-lite` |
+| Z.AI | `ZAI_API_KEY` | `ZAI_MODEL` | `glm-4.7-flash` |
+| Groq | `GROQ_API_KEY` | `GROQ_MODEL` | `openai/gpt-oss-120b` |
+
+Only providers whose credentials are present are loaded. Add the secret under **Settings → Secrets and variables → Actions → Secrets**; add variable overrides such as `CLOUDFLARE_ACCOUNT_ID` and `NAHKANEWS_PROVIDER_ORDER` under **Variables**. The default priority is `deepseek,cloudflare,gemini,zai,groq`; set `NAHKANEWS_PROVIDER_ORDER`, for example `cloudflare,deepseek,gemini`, to put a free provider first. Every configured provider is still used, in that order.
+
+Each configured provider keeps its own request-rate limiter inside the summariser. The default per-run limits are deliberately below the published free-tier limits. When a provider fails, the log shows a line beginning `LLM-pooli:` and names the provider without printing any key. API keys are passed only to the summarisation step, never to the fetch step or the browser.
+
+Use separate providers rather than several keys for the same account or project: provider limits are normally per account/project, so extra keys do not add quota. This is normal failover between services, not a way around their terms.
 
 ## Automatic article fetching
 
@@ -106,7 +133,7 @@ The feed list lives in [uutiset/lahteet.json](uutiset/lahteet.json) and contains
 
 The summariser then runs on the pending `.txt` files as usual. If a feed or page fails, the error is logged and the other feeds continue; an unsuccessful URL is not marked as processed, so it can be retried while it still appears in the feed. Duplicate same-day content from the same source is saved only once. Fetched `.txt` files, the URL memory and the published JSON are all committed back to the repository, so pending articles survive between runs.
 
-The fetch step runs without `DEEPSEEK_API_KEY` in its environment; the secret is only exposed to the later summarisation step. Only `http(s)` feed and article URLs are accepted.
+The fetch step runs without any LLM API credentials in its environment; the provider secrets are only exposed to the later summarisation step. Only `http(s)` feed and article URLs are accepted.
 
 ### Changing the feeds
 
@@ -153,7 +180,7 @@ kappaleita ja rivinvaihtoja.
 5. `python -m pipeline.blog` compiles Markdown blog posts into `site/data/blog.json`.
 6. The workflow validates the site, commits fetched articles and generated data to the same branch, then uploads `site/` to GitHub Pages.
 
-If the summary call fails for a group, that group is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If the whole summary step fails (for example, because the DeepSeek API is down), the workflow still compiles the blog, commits fetched articles and the URL memory, deploys the existing site, and marks the run failed at the end so the problem is visible and the pending articles are kept. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
+If the summary call fails for a group, the provider pool tries the next configured provider. A group that still cannot be summarised is left unprocessed and retried on a later run; successfully published groups are still kept. Search/Wikipedia outages degrade their individual sections gracefully rather than blocking publication. If all providers fail (or the summary step fails for another reason), the workflow still compiles the blog, commits fetched articles and the URL memory, deploys the existing site, and marks the run failed at the end so the problem is visible and the pending articles are kept. If **no** new stories exist, the pipeline only checks/rebuilds the index if needed, so a scheduled run does not create empty commits.
 
 The workflow (fetch + summarise + deploy) starts on:
 
@@ -163,7 +190,7 @@ The workflow (fetch + summarise + deploy) starts on:
 
 Commits made by the workflow's own `github-actions[bot]` identity do not re-trigger it (guarded by the job condition, `[skip ci]` and the path filter).
 
-The scheduled fetch runs hourly at `:17` UTC (for example 07:17 and 08:17 in Finland depending on daylight saving). To change the frequency, edit the `cron` expression in `.github/workflows/pages.yml` (for example `17 */6 * * *` for every six hours). Every run where new articles are found consumes DeepSeek credit; a run with no new articles makes no model calls. Fetched URLs and pending filenames are remembered, so an article is not fetched or summarised twice.
+The scheduled fetch runs hourly at `:17` UTC (for example 07:17 and 08:17 in Finland depending on daylight saving). To change the frequency, edit the `cron` expression in `.github/workflows/pages.yml` (for example `17 */6 * * *` for every six hours). Every run where new articles are found consumes credit or quota from the provider that answers; a run with no new articles makes no model calls. Fetched URLs and pending filenames are remembered, so an article is not fetched or summarised twice.
 
 ### Re-running, editing and removing stories
 
@@ -298,7 +325,8 @@ Useful commands:
 ### Tests
 
 - `tests/test_processor.py` covers input parsing, LLM-response parsing, grouping, deduplication, date filtering, idempotence, failure handling and disabled search.
-- `tests/test_client.py` covers the sliding-window rate limiter, the OpenAI-compatible client against a local mock HTTP server, DeepSeek thinking-mode switching, and Wikipedia filtering without external network access.
+- `tests/test_client.py` covers the sliding-window rate limiter, the OpenAI-compatible client against a local mock HTTP server, DeepSeek thinking-mode switching, failure classification, and Wikipedia filtering without external network access.
+- `tests/test_llm_pool.py` covers provider discovery from secrets, ordering, quota/rate-limit failover, using the next provider for later calls, and exhaustion without retry storms.
 - `tests/test_fetcher.py` covers feed-list validation, round-robin fetching, text-file format, URL memory, duplicate handling, rejection filters, retry behaviour and feed failures using fake HTTP sessions and RSS feeds — no external network.
 - `tests/test_blog.py` covers front-matter parsing, the safe Markdown renderer, draft/future handling, sorting, empty blog data and stable rebuilds.
 - `tools/browser_smoke.mjs` drives headless Chrome over the DevTools protocol. It checks the home feed, search, category filter, sort, load-more, theme persistence, article view, source accordions, fact-check details, local bookmarks, link copying, info/404 routes, mobile layout at 360–390 px, intermediate widths and horizontal overflow. Screenshots are written to the ignored `shots/` folder. Set `CHROME_PATH` if Chrome is not at its default location and `SITE_URL` if the server is not on `http://127.0.0.1:8765/`.
@@ -311,7 +339,8 @@ pipeline/
   __main__.py                 python -m pipeline
   fetcher.py                  RSS fetch, trafilatura extraction, URL memory
   blog.py                     Markdown -> safe HTML -> site/data/blog.json
-  client.py                   OpenAI-compatible DeepSeek client + sliding-window limiter
+  client.py                   OpenAI-compatible HTTP client + sliding-window limiter
+  llm_pool.py                 ordered API-key/provider pool with automatic failover
   processor.py                parsing, grouping, analysis, JSON persistence
   prompts.py                  Finnish/English prompts from the original script
   research.py                 DuckDuckGo wrapper + MediaWiki API lookup
@@ -365,7 +394,7 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 
 - **Rotate the old API key.** The original Python file contains a hard-coded NVIDIA key. It is not included here and must not be committed. Revoke it in your NVIDIA account and create a new key, then store the new one only as a local environment variable if you use that provider.
 - `scripts/validate_site.py` blocks common leaked-key patterns in the repository. `.env` and browser-test output are ignored.
-- The workflow has `contents: write` so it can commit fetched articles, generated JSON and state files, plus Pages permissions. The RSS fetch step runs in its own process and does not receive `DEEPSEEK_API_KEY`; the secret is only exposed to the summarisation step. If `main` is protected, allow GitHub Actions to bypass the rule or adapt the workflow to open a pull request.
+- The workflow has `contents: write` so it can commit fetched articles, generated JSON and state files, plus Pages permissions. The RSS fetch step runs in its own process and receives no LLM provider secrets; they are exposed only to the summarisation step. If `main` is protected, allow GitHub Actions to bypass the rule or adapt the workflow to open a pull request.
 - RSS feeds and fetched pages are external, untrusted content. Only `http(s)` URLs from the configured feed list are requested. Extraction filters reject common paywall/dynamic stubs, but a publisher can still return unexpected or malicious content; nothing from those pages is rendered as HTML by the site.
 - Everything in the article files is untrusted input. Prompts may be affected by prompt injection in article text, so treat generated summaries as leads, not facts. The front end inserts dynamic text with `textContent`, not HTML, and only allows `http(s)` links with `noopener noreferrer`.
 - Blog post HTML is generated at build time by the repository's own Markdown renderer. Text and raw HTML are escaped, links are limited to `http(s)`, and the validator rejects scripts, iframes, event-handler attributes and unsafe blog link URLs before deployment.
@@ -378,9 +407,10 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 | Symptom | Likely fix |
 | --- | --- |
 | Workflow fails with `Get Pages site failed` | Enable **Settings → Pages → Source: GitHub Actions**, then re-run the job |
-| `LLM API -avain puuttuu` | Add the repository secret `DEEPSEEK_API_KEY`, or make sure there really are pending articles |
-| `LLM API -virhe (HTTP 401)` | Check that `DEEPSEEK_API_KEY` contains a complete, current DeepSeek key from platform.deepseek.com without quotes or a `Bearer ` prefix |
-| `LLM API -virhe (HTTP 402)` | The DeepSeek account balance is empty. Top up the account or lower the number of articles processed per run with `NAHKANEWS_MAX_ARTICLES` |
+| `LLM API -avain puuttuu` | Add at least one provider secret from [Using several LLM providers](#using-several-llm-providers), or make sure there really are pending articles |
+| `LLM API -virhe (HTTP 401)` or `(HTTP 403)` | That provider's key is invalid or lacks access. The pool skips it for this run; replace the secret with a current key |
+| `LLM API -virhe (HTTP 402)` | The provider account is out of credit. The pool moves to the next configured provider; top up the account or add another provider secret |
+| `LLM-pooli: kaikki API-avaimet ovat käytössä loppuun` | Every configured provider failed or hit its quota. Check the preceding `LLM-pooli:` lines, add another provider key, or lower `NAHKANEWS_MAX_ARTICLES` / raise the schedule interval |
 | Blogi-step fails with a filename error | Use a lowercase slug such as `2026-12-18-aihe.md`; files starting with `_` are templates and skipped |
 | No new articles were fetched | Check the **Hae uudet artikkelit RSS-lähteistä** step log. A URL is skipped when it is in `state/processed_urls.txt`; feeds may have no new items; `NAHKANEWS_FETCH=0` disables fetching. Remove an URL from the memory file to allow a retry. |
 | Fetch fails with a feed-list error | Check that `uutiset/lahteet.json` is valid JSON with `nimi` and an `http(s)` `rss` for every source |

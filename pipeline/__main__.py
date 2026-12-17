@@ -8,7 +8,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from .client import NvidiaNIM
+from .llm_pool import ProviderPool, provider_specs_from_env
 from .processor import ConfigurationError, NewsProcessor, normalize_date
 from .research import DuckDuckGoSearch, WikipediaLookup
 from .settings import Settings
@@ -92,7 +92,10 @@ def main(argv: list[str] | None = None) -> int:
         print("Indeksi päivitetty." if changed else "Indeksi oli jo ajan tasalla.")
         return 0
 
-    llm = NvidiaNIM(settings) if settings.api_key else None
+    providers = provider_specs_from_env()
+    llm = ProviderPool(settings, providers) if providers else None
+    if llm is not None:
+        log.info("LLM-pooli: %s", llm.describe())
     search = DuckDuckGoSearch() if settings.search_enabled else None
     wikipedia = (
         WikipediaLookup(lang=settings.wikipedia_lang)
