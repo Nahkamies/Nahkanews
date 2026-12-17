@@ -1,0 +1,45 @@
+name: Gemini model list probe
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List models visible to the configured Gemini project
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from urllib.parse import urlencode
+          from urllib.request import Request, urlopen
+
+          key = os.environ.get("GEMINI_API_KEY", "").strip()
+          token = ""
+          models = []
+          while True:
+              query = {"key": key, "pageSize": 1000}
+              if token:
+                  query["pageToken"] = token
+              request = Request(
+                  "https://generativelanguage.googleapis.com/v1beta/models?" + urlencode(query),
+                  headers={"Accept": "application/json"},
+              )
+              with urlopen(request, timeout=60) as response:
+                  body = json.loads(response.read().decode("utf-8"))
+              models.extend(body.get("models", []))
+              token = body.get("nextPageToken", "")
+              if not token:
+                  break
+          print("total models:", len(models), flush=True)
+          for model in models:
+              name = model.get("name", "").removeprefix("models/")
+              display = model.get("displayName", "")
+              methods = ",".join(model.get("supportedGenerationMethods", []))
+              print(f"{name} | {display} | {methods}", flush=True)
+          PY
