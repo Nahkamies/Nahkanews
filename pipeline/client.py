@@ -7,7 +7,7 @@ import logging
 import time
 from collections import deque
 from dataclasses import dataclass
-from typing import Callable
+from typing import Any, Callable, Mapping
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -113,6 +113,7 @@ class NvidiaNIM:
         limiter: RateLimiter | None = None,
         sleep: Callable[[float], None] = time.sleep,
         opener: Callable[..., object] = urlopen,
+        extra_payload: Mapping[str, Any] | None = None,
     ) -> None:
         self.settings = settings
         self.limiter = limiter or RateLimiter(
@@ -120,6 +121,7 @@ class NvidiaNIM:
         )
         self.sleep = sleep
         self.opener = opener
+        self.extra_payload = dict(extra_payload or {})
         self.last_failure: FailureInfo | None = None
 
     def complete(
@@ -154,6 +156,8 @@ class NvidiaNIM:
                 # need short structured answers, so non-thinking is faster,
                 # cheaper and returns the whole budget as ``content``.
                 payload["thinking"] = {"type": "disabled"}
+            if self.extra_payload:
+                payload.update(self.extra_payload)
             request = Request(
                 f"{self.settings.base_url.rstrip('/')}/chat/completions",
                 data=json.dumps(payload).encode("utf-8"),

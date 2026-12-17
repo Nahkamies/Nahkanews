@@ -74,7 +74,7 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NAHKANEWS_PROVIDER_ORDER` | `deepseek,cloudflare,gemini,zai,groq` | Priority order for the LLM provider pool; all configured providers are still included |
+| `NAHKANEWS_PROVIDER_ORDER` | `openrouter,gemini,zai,cloudflare,groq,deepseek` | Priority order for the LLM provider pool; all configured providers are still included |
 | `DEEPSEEK_MODEL` | `deepseek-flash` | DeepSeek model override (`deepseek-v4-pro` is the stronger alternative) |
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Gemini model override |
 | `CLOUDFLARE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` | Workers AI model override |
@@ -104,13 +104,16 @@ Supported provider secrets and variables:
 
 | Provider | GitHub secret(s) | Optional model variable | Default model |
 | --- | --- | --- | --- |
-| DeepSeek | `DEEPSEEK_API_KEY` | `DEEPSEEK_MODEL` | `deepseek-flash` |
+| OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODEL` | `nvidia/nemotron-3-ultra-550b-a55b:free` |
 | Cloudflare Workers AI | `CLOUDFLARE_API_TOKEN` + variable `CLOUDFLARE_ACCOUNT_ID` | `CLOUDFLARE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` |
 | Google Gemini | `GEMINI_API_KEY` | `GEMINI_MODEL` | `gemini-3.5-flash-lite` |
 | Z.AI | `ZAI_API_KEY` | `ZAI_MODEL` | `glm-4.7-flash` |
 | Groq | `GROQ_API_KEY` | `GROQ_MODEL` | `openai/gpt-oss-120b` |
+| DeepSeek | `DEEPSEEK_API_KEY` | `DEEPSEEK_MODEL` | `deepseek-flash` |
 
-Only providers whose credentials are present are loaded. Add the secret under **Settings → Secrets and variables → Actions → Secrets**; add variable overrides such as `CLOUDFLARE_ACCOUNT_ID` and `NAHKANEWS_PROVIDER_ORDER` under **Variables**. The default priority is `deepseek,cloudflare,gemini,zai,groq`; set `NAHKANEWS_PROVIDER_ORDER`, for example `cloudflare,deepseek,gemini`, to put a free provider first. Every configured provider is still used, in that order.
+Only providers whose credentials are present are loaded. Add the secret under **Settings → Secrets and variables → Actions → Secrets**; add variable overrides such as `CLOUDFLARE_ACCOUNT_ID` and `NAHKANEWS_PROVIDER_ORDER` under **Variables**. The default priority is `openrouter,gemini,zai,cloudflare,groq,deepseek`, so the paid DeepSeek key is only used when the free providers above it fail. Every configured provider is still used in that order.
+
+The default OpenRouter model is the top-ranked free chat model from its free-models collection. It supports reasoning, so requests explicitly disable reasoning; otherwise a short 200–600-token answer budget can be spent entirely on hidden reasoning and return no summary text. Set `OPENROUTER_MODEL` to another `:free` model if desired, but verify that the replacement works with reasoning disabled.
 
 Each configured provider keeps its own request-rate limiter inside the summariser. The default per-run limits are deliberately below the published free-tier limits. When a provider fails, the log shows a line beginning `LLM-pooli:` and names the provider without printing any key. API keys are passed only to the summarisation step, never to the fetch step or the browser.
 

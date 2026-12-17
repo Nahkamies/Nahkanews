@@ -16,14 +16,21 @@ from __future__ import annotations
 import logging
 import os
 from dataclasses import dataclass, field, replace
-from typing import Callable, Mapping, Sequence
+from typing import Any, Callable, Mapping, Sequence
 
 from .client import NvidiaNIM
 from .settings import Settings
 
 LOG = logging.getLogger(__name__)
 
-DEFAULT_PROVIDER_ORDER = ("deepseek", "cloudflare", "gemini", "zai", "groq")
+DEFAULT_PROVIDER_ORDER = (
+    "openrouter",
+    "gemini",
+    "zai",
+    "cloudflare",
+    "groq",
+    "deepseek",
+)
 
 
 @dataclass(frozen=True)
@@ -35,6 +42,9 @@ class ProviderSpec:
     api_key: str = field(repr=False)
     requests_per_minute: int = 12
     tokens_per_minute: int = 12_000
+    request_options: Mapping[str, Any] = field(
+        default_factory=dict, repr=False, compare=False
+    )
 
 
 def _env(env: Mapping[str, str], name: str, default: str = "") -> str:
@@ -97,6 +107,22 @@ def provider_specs_from_env(env: Mapping[str, str] | None = None) -> list[Provid
             requests_per_minute=12,
         )
 
+    openrouter_key = _env(source, "OPENROUTER_API_KEY")
+    if openrouter_key:
+        specs["openrouter"] = ProviderSpec(
+            id="openrouter",
+            name="OpenRouter",
+            base_url="https://openrouter.ai/api/v1",
+            model=_env(
+                source,
+                "OPENROUTER_MODEL",
+                "nvidia/nemotron-3-ultra-550b-a55b:free",
+            ),
+            api_key=openrouter_key,
+            requests_per_minute=15,
+            request_options={"reasoning": {"enabled": False}},
+        )
+
     zai_key = _env(source, "ZAI_API_KEY") or _env(source, "Z_AI_API_KEY")
     if zai_key:
         specs["zai"] = ProviderSpec(
@@ -154,14 +180,23 @@ class ProviderPool:
         settings: Settings,
         providers: Sequence[ProviderSpec],
         *,
-        client_factory: Callable[[Settings], object] = NvidiaNIM,
+        client_factory: Callable[[Settings], object] | None = None,
     ) -> None:
         self.settings = settings
         self.providers = tuple(providers)
-        self._clients = [
-            client_factory(_provider_settings(settings, spec))
-            for spec in self.providers
-        ]
+        if client_factory is None:
+            self._clients = [
+                NvidiaNIM(
+                    _provider_settings(settings, spec),
+                    extra_payload=spec.request_options,
+                )
+                for spec in self.providers
+            ]
+        else:
+            self._clients = [
+                client_factory(_provider_settings(settings, spec))
+                for spec in self.providers
+            ]
         self._active = 0
         self._reported_exhausted = False
 

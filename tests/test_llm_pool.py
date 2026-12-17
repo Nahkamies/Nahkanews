@@ -37,27 +37,32 @@ class ProviderDiscoveryTests(unittest.TestCase):
             "CLOUDFLARE_API_TOKEN": "cloudflare-test",
             "CLOUDFLARE_ACCOUNT_ID": "account-test",
             "GEMINI_API_KEY": "gemini-test",
+            "OPENROUTER_API_KEY": "openrouter-test",
             "ZAI_API_KEY": "zai-test",
             "GROQ_API_KEY": "groq-test",
         }
         providers = provider_specs_from_env(env)
         self.assertEqual(
             [provider.id for provider in providers],
-            ["deepseek", "cloudflare", "gemini", "zai", "groq"],
+            ["openrouter", "gemini", "zai", "cloudflare", "groq", "deepseek"],
         )
-        self.assertEqual(providers[0].model, "deepseek-flash")
-        self.assertEqual(providers[1].model, "@cf/google/gemma-4-26b-a4b-it")
-        self.assertIn("/accounts/account-test/ai/v1", providers[1].base_url)
-        self.assertEqual(providers[2].model, "gemini-3.5-flash-lite")
-        self.assertEqual(providers[3].model, "glm-4.7-flash")
+        self.assertEqual(providers[0].id, "openrouter")
+        self.assertEqual(providers[0].model, "nvidia/nemotron-3-ultra-550b-a55b:free")
+        self.assertEqual(providers[0].request_options, {"reasoning": {"enabled": False}})
+        self.assertEqual(providers[1].model, "gemini-3.5-flash-lite")
+        self.assertEqual(providers[2].model, "glm-4.7-flash")
+        self.assertEqual(providers[3].model, "@cf/google/gemma-4-26b-a4b-it")
+        self.assertIn("/accounts/account-test/ai/v1", providers[3].base_url)
         self.assertEqual(providers[4].model, "openai/gpt-oss-120b")
-        self.assertNotIn("deepseek-test", repr(providers[0]))
+        self.assertEqual(providers[5].model, "deepseek-flash")
+        self.assertNotIn("deepseek-test", repr(providers[5]))
+        self.assertNotIn("openrouter-test", repr(providers[0]))
 
     def test_missing_credentials_skip_a_provider(self) -> None:
         providers = provider_specs_from_env(
             {"DEEPSEEK_API_KEY": "test", "GEMINI_API_KEY": "test"}
         )
-        self.assertEqual([provider.id for provider in providers], ["deepseek", "gemini"])
+        self.assertEqual([provider.id for provider in providers], ["gemini", "deepseek"])
         self.assertEqual(
             [provider.id for provider in provider_specs_from_env({"CLOUDFLARE_API_TOKEN": "test"})],
             [],
@@ -80,6 +85,17 @@ class ProviderDiscoveryTests(unittest.TestCase):
             {"GOOGLE_API_KEY": "test", "Z_AI_API_KEY": "test"}
         )
         self.assertEqual([provider.id for provider in providers], ["gemini", "zai"])
+
+    def test_openrouter_can_be_configured_with_a_model_override(self) -> None:
+        providers = provider_specs_from_env(
+            {
+                "OPENROUTER_API_KEY": "test",
+                "OPENROUTER_MODEL": "nvidia/nemotron-3.5-super-vl:free",
+            }
+        )
+        self.assertEqual(providers[0].id, "openrouter")
+        self.assertEqual(providers[0].model, "nvidia/nemotron-3.5-super-vl:free")
+        self.assertEqual(providers[0].request_options, {"reasoning": {"enabled": False}})
 
 
 class ProviderPoolTests(unittest.TestCase):
@@ -155,6 +171,21 @@ class ProviderPoolTests(unittest.TestCase):
             Settings(), self.specs, client_factory=lambda settings: fresh_clients[settings.model]
         )
         self.assertEqual(fresh.complete("S", "U"), "Toipunut")
+
+    def test_default_client_receives_the_request_options(self) -> None:
+        spec = ProviderSpec(
+            "openrouter",
+            "OpenRouter",
+            "https://openrouter.ai/api/v1",
+            "some/free-model",
+            "test-key",
+            request_options={"reasoning": {"enabled": False}},
+        )
+        pool = ProviderPool(Settings(), [spec])
+        self.assertEqual(
+            pool._clients[0].extra_payload,
+            {"reasoning": {"enabled": False}},
+        )
 
 
 if __name__ == "__main__":

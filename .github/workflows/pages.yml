@@ -88,12 +88,14 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NAHKANEWS_PROVIDER_ORDER: ${{ vars.NAHKANEWS_PROVIDER_ORDER }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL }}
           CLOUDFLARE_MODEL: ${{ vars.CLOUDFLARE_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
           ZAI_MODEL: ${{ vars.ZAI_MODEL }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           NAHKANEWS_MAX_ARTICLES: ${{ vars.NAHKANEWS_MAX_ARTICLES }}
