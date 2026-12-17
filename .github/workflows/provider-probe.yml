@@ -68,14 +68,14 @@ jobs:
           results.append(probe(
               "Z.AI", "https://api.z.ai/api/paas/v4/chat/completions",
               os.environ.get("ZAI_API_KEY", "").strip(), "glm-4.7-flash"))
-          for openrouter_model in [
-              "z-ai/glm-5.3:free",
-              "google/gemma-4-26b-a4b-it:free",
-              "nvidia/nemotron-3.5-lightning:free",
-              "openrouter/free",
+          for openrouter_model, extra in [
+              ("nvidia/nemotron-3-ultra-550b-a55b:free", {"reasoning": {"enabled": False}}),
+              ("nvidia/nemotron-3.5-super-vl:free", {"reasoning": {"enabled": False}}),
+              ("google/gemma-4-31b-it:free", None),
+              ("google/gemma-4-26b-a4b-it:free", None),
           ]:
               results.append(probe(
                   "OpenRouter", "https://openrouter.ai/api/v1/chat/completions",
-                  os.environ.get("OPENROUTER_API_KEY", "").strip(), openrouter_model))
+                  os.environ.get("OPENROUTER_API_KEY", "").strip(), openrouter_model, extra))
           print("\nresults:", results)
           PY
