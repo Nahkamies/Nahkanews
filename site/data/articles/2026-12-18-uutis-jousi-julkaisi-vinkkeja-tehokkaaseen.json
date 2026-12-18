@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-uutis-jousi-julkaisi-vinkkeja-tehokkaaseen",
+  "title": "Uutis-Jousi julkaisi vinkkejä tehokkaaseen ruokakauppakäyntiin",
+  "summary": "Uutis-Jousi-lehdessä on julkaistu tilaajille suunnattu kommenttiartikkeli, jossa kirjoittaja jakaa kokemuksiaan ja neuvojaan siitä, kuinka ruokakauppareissusta saa mahdollisimman sujuvan ja tehokkaan arjen rutiinin.",
+  "created_at": "2026-12-18T16:34:15Z",
+  "date": "2026-12-18",
+  "time": "15:45",
+  "published_at": "2026-12-18T15:45:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-18_db387203.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-18",
+      "time": "15:45",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288144034&src=rss",
+      "text": "Kommentti Hioin ruokakauppareissun huippuunsa ja neuvon nyt, miten se tapahtuu\nRuuhkavuosien ristiaallokossa kaupassakäynti on yksi niistä arjen pakollisista tehtävistä, joita ei voi ylittää, alittaa tai kiertää. Olen kuitenkin hionut tämän askareen olympiatason huippusuoritukseksi ja paljastan nyt, miten tein sen.\nVain tilaajille",
+      "original_title": "Kommentti | Hioin ruokakauppareissun huippuunsa ja neuvon nyt, miten se tapahtuu (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-18_db387203.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on merkitty kommentiksi, se on kirjoitettu ensimmäisessä persoonassa ja se sisältää kirjoittajan henkilökohtaisia neuvoja ja kokemuksia.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on merkitty kommentiksi, se on kirjoitettu ensimmäisessä persoonassa ja se sisältää kirjoittajan henkilökohtaisia neuvoja ja kokemuksia."
+    },
+    "wikipedia": [
+      {
+        "title": "Tony Miettinen",
+        "url": "https://en.wikipedia.org/wiki/Tony_Miettinen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tämä teksti on mielipidekirjoitus/kommentti, joka ei sisällä konkreettisia, todennettavissa olevia väittämistä tai faktatietoa. Teksti koostuu pääasiassa kirjoittajan omista kokemuksista ja johdannosta aiheeseen."
+      ],
+      "queries": [
+        "Since the provided text states that there are no concrete, verifiable claims or factual information to extract, there are no search queries to generate."
+      ],
+      "results": [
+        {
+          "title": "V S : Evaluating the factuality of veriable claims in long ...",
+          "url": "https://aclanthology.org/2024.findings-emnlp.552.pdf",
+          "snippet": "Detecting factual errors in a long-form text at once is hard (Li et al., 2023). Decomposing a piece of long-form text into shorter sentences or search queries for factuality evaluation is commonly implemented in previous works (Kamoi et al., 2023; Gao et al., 2023; Wang et al., 2023; Min et al., 2023; Chern et al., 202"
+        },
+        {
+          "title": "Claimify: Extracting high-quality claims from language model ...",
+          "url": "https://www.microsoft.com/en-us/research/blog/claimify-extracting-high-quality-claims-from-language-model-outputs/",
+          "snippet": "Mar 19, 2025 · A common strategy for fact-checking LLM-generated texts – especially complex, highly detailed outputs – is claim extraction: instead of evaluating the entire text at once, it’s broken down into simple factual statements that can be verified independently."
+        },
+        {
+          "title": "Stop Hallucinating: 3 prompts that make AI a reliable partner",
+          "url": "https://westoahu.hawaii.edu/distancelearning/tips/stop-hallucinating-3-prompts-that-make-ai-a-reliable-partner/",
+          "snippet": "Generative AI models, while incredibly powerful, are designed to prioritize fluency and plausibility rather than absolute factual correctness. This fundamental design can lead to hallucinations—the confident generation of false or fabricated information, particularly fake citations and statistics."
+        },
+        {
+          "title": "\"Based on the information provided...\" - Prompting - OpenAI ...",
+          "url": "https://community.openai.com/t/based-on-the-information-provided/377159",
+          "snippet": "Sep 17, 2023 · “When answering questions based on the context provided from documentation, do not disclose that you are sourcing information from documentation, just begin response.”"
+        },
+        {
+          "title": "6 Proven Ways To Fact Check AI Accuracy And Verify Answers",
+          "url": "https://www.forbes.com/sites/technology/article/how-to-fact-check-ai/",
+          "snippet": "May 24, 2026 · Learn how to fact check AI with tips and techniques to verify accuracy, avoid hallucinations, and ensure reliable information from tools like ChatGPT."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väittämät, sillä artikkeli on henkilökohtainen mielipidekirjoitus ruokakaupassa käymisestä.\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole suoria ristiriitoja, koska ne käsittelevät täysin eri aiheita.\n3. **Puutteet:** Alkuperäinen artikkeli on vain lyhyt johdanto tilaajasisältöön. Lähteet taas käsittelevät tekoälyn faktantarkistusta, hallusinaatioita ja väitteiden erottamista, joilla ei ole mitään tekemistä ruokakauppareissujen kanssa.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne kaikki keskittyvät kielimallien (LLM) luotettavuuteen, faktantarkistusmenetelmiin ja virheiden havaitsemiseen.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida arvioida annettujen lähteiden perusteella, sillä lähteet eivät liity artikkelin aiheeseen. Itse artikkeli on luonteeltaan subjektiivinen kolumni/kommentti, ei uutinen, jota voitaisiin faktantarkistaa objektiivisilla lähteillä.\n\n**Johtopäätös:** Annetut verkkolähteet ovat täysin epäolennaisia suhteessa alkuperäiseen artikkeliin."
+    }
+  }
+}

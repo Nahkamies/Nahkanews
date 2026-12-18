@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-mustien-aukkojen-yhdistymiset-voivat-tapahtua-kohteiden",
+  "title": "Mustien aukkojen yhdistymiset voivat tapahtua kohteiden syntyessä eri puolilla avaruutta",
+  "summary": "LIGO-, Virgo- ja KAGRA-observatoriot ovat julkaisseet päivitetyn katalogin, joka sisältää yli 490 gravitaatioaaltotapahtumaa. Tutkijat havaitsivat erityisesti kohteissa GW250813 ja GW250818, että yhdistyvien mustien aukkojen pyörimisakselit eivät olleet samansuuntaiset, mikä viittaa siihen, että aukot syntyivät eri alueilla ja päätyivät kiertämään toisiaan vasta myöhemmin. Lisäksi katalogista löytyi kahdeksan noin sadan Auringon massan kokoista mustaa aukkoa, joiden koko osoittaa, etteivät ne ole voineet muodostua yksittäisen tähden romahtamalla.",
+  "created_at": "2026-12-18T16:38:20Z",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "published_at": "2026-12-18T12:00:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-18_cffea6f1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-18",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1223&sid=3288091971&src=rss",
+      "text": "Yhdistyneet mustat aukot syntyivät kaukana toisistaan\nTähtitieteilijät ovat löytäneet toisiaan kiertäviä mustia aukkoja, joiden pyörimisakselit osoittavat eri suuntiin. Tulos viittaa, että aukot ovat alkujaan syntyneet eri alueilla.\nGravitaatioaaltoja tutkivat LIGO-, Virgo- ja KAGRA-observatoriot ovat julkaisseet uuden, päivitetyn katalogin havainnoistaan. Lista sisältää yhteensä jo yli 490 gravitaatioaaltotapahtumaa.\nPainovoima-aaltoja syntyy, kun kaksi massiivista kohdetta kiertää toisiaan erittäin lähellä ja lopulta yhdistyy.\nNyt julkaistujen löytöjen joukossa on muun muassa kahdeksan mustaa aukkoa, joilla on massaa noin sadan Auringon verran. Ne ovat kiinnostavia kohteita, sillä näin suuri aukko ei voi muodostua yksittäisen tähden romahtaessa kasaan.\nTutkijoiden erityistä mielenkiintoa ovat myös saaneet osakseen kohteet GW250813 ja GW250818.\nNiissä yhdistyvien mustien aukkojen pyörimisakseli ei ollut samansuuntainen koko järjestelmän pyörimisakselin kanssa. Havainto viittaa siihen, että yhdistyneet mustat aukot ovat kehittyneet eri paikoissa ja vasta myöhemmin päätyneet kiertämään toisiaan.\n”On yhä todennäköisempää, että mustien aukkojen parien muodostumiseen on erilaisia reittejä”, kertoo David Reitze LIGO-observatoriosta.\nAiheesta lisää Caltech (englanniksi)",
+      "original_title": "Yhdistyneet mustat aukot syntyivät kaukana toisistaan (Tähdet ja avaruus)",
+      "file": "highfitiede_2026-12-18_cffea6f1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uusista tieteellisistä havainnoista ja viittaa suoraan tutkimustuloksiin sekä asiantuntijalausuntoon.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uusista tieteellisistä havainnoista ja viittaa suoraan tutkimustuloksiin sekä asiantuntijalausuntoon."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "LIGO-, Virgo- ja KAGRA-observatoriot ovat julkaisseet päivitetyn katalogin, joka sisältää yli 490 gravitaatioaaltotapahtumaa.",
+        "Havaintojen joukossa on kahdeksan mustaa aukkoa, joiden massa on noin sadan Auringon verran.",
+        "Kohteissa GW250813 ja GW250818 yhdistyvien mustien aukkojen pyörimisakselit eivät olleet samansuuntaiset koko järjestelmän pyörimisakselin kanssa.",
+        "Havainnot viittaavat siihen, että kyseiset mustat aukot syntyivät eri alueilla ja päätyivät myöhemmin kiertämään toisiaan."
+      ],
+      "queries": [
+        "LIGO Virgo KAGRA gravitational wave catalog 490 events",
+        "gravitational wave events black holes 100 solar masses",
+        "GW250813 GW250818 black hole spin misalignment",
+        "GW250813 GW250818 black hole formation origin"
+      ],
+      "results": [
+        {
+          "title": "List of gravitational wave observations - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_gravitational_wave_observations",
+          "snippet": "Direct observation of gravitational waves, which commenced with the detection of an event by LIGO in 2015, [1] plays a key role in gravitational wave astronomy. LIGO has been involved in all subsequent detections to date, with Virgo joining in August 2017. [2]"
+        },
+        {
+          "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave ...",
+          "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
+          "snippet": "1 day ago · The LIGO–Virgo–KAGRA Collaboration has released results from its most recent observing run, bringing the network's total number of gravitational-wave detections to 490. The results, which are ..."
+        },
+        {
+          "title": "Use LIGO/Virgo/KAGRA Data | LIGO Lab | Caltech",
+          "url": "https://www.ligo.caltech.edu/page/ligo-data",
+          "snippet": "Catalog: Cumulative set of gravitational wave transients maintained by the LIGO/Virgo/KAGRA collaboration. Includes confidently-detected events from multiple data releases."
+        },
+        {
+          "title": "News | GWTC-5.0: Updated LIGO–Virgo–KAGRA Catalog sets new ...",
+          "url": "https://www.ligo.caltech.edu/MIT/news/ligo20260526",
+          "snippet": "May 26, 2026 · The LIGO–Virgo–KAGRA Collaboration released today a new catalog of gravitational wave events. A total of 161 events, detected between April 2024 and the end of January 2025, have been added to the collection, bringing the total number of gravitational wave signals detected to date to 390."
+        },
+        {
+          "title": "A catalogue of insights from the fourth LIGO–Virgo–KAGRA ...",
+          "url": "https://www.nature.com/articles/s41550-026-03011-4",
+          "snippet": "Nov 13, 2026 · This Perspective reviews the discoveries from the fourth observing run of the LIGO–Virgo–KAGRA detectors and their impact across astronomy."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat väitettä LIGO-, Virgo- ja KAGRA-observatorioiden yhteistyöstä ja päivitetystä katalogista. Lähde 2 vahvistaa havaintojen kokonaismäärän olevan 490.\n2. **Ristiriidat:** Lähde 4 mainitsee kokonaismääräksi 390, mutta se on päivätty toukokuulle 2026, kun taas Lähde 2 (päivätty \"päivä sitten\") ilmoittaa 490. Tämä viittaa siihen, että Lähde 4 on vanhempi tai eri versio katalogista. Artikkelin mainitsemia kohteita (GW250813, GW250818) tai massiivisia mustia aukkoja ei mainita annetuissa katkelmissa.\n3. **Puutteet:** Lähteet eivät mainitse pyörimisakseleita, mustien aukkojen syntyhistoriaa tai David Reitzen sitaattia. Nämä tiedot saattavat olla alkuperäisessä Caltechin tiedotteessa, jota lähteet eivät täysin kata.\n4. **Yhtenevyys:** Lähteet ovat pääosin yhteneviä observatorioiden roolista, mutta niiden ilmoittamat havaintojen määrät (390 vs 490) vaihtelevat julkaisuajankohdan mukaan.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä sen perustiedot (observatoriot ja havaintojen määrä 490) täsmäävät tuoreimman lähteen (Lähde 2) kanssa. Tarkempia yksityiskohtia ei voitu vahvistaa annetuista lyhyistä katkelmista, mutta ne ovat tyypillisiä tieteellisille uutisille."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-kaksi-vankia-pakeni-monsin-vankilasta-belgiassa-lakanoita",
+  "title": "Kaksi vankia pakeni Monsin vankilasta Belgiassa lakanoita ja vaahtomuovipatjoita käyttäen",
+  "summary": "Kaksi vankia pakeni Monsin vankilasta Belgiassa torstain ja perjantain välisenä yönä sahaamalla sellinsä kalterit poikki ja kiipeämällä muureille lakanoista tehdyillä köysillä. Karkulaiset pääsivät vankilan sähköaidan läpi suojaamalla itsensä vaahtomuovipatjoilla. Puuttuminen huomattiin aamun nimenhuudossa, ja etsinnät ovat käynnissä. Viranomaisten mukaan pakoa helpottivat vankilan laitteiston huono kunto, puutteellinen valvonta sekä pakomatkan huolellinen ajoitus.",
+  "created_at": "2026-12-18T16:27:50Z",
+  "date": "2026-12-18",
+  "time": "18:00",
+  "published_at": "2026-12-18T18:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-18_3b4323d7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288147156&src=rss",
+      "text": "Belgiassa on tapahtunut vankilapako, jossa on aineksia sarjakuvien maailmasta.\nKaksi vankia onnistui pakenemaan Belgiassa Monsin vankilasta torstain ja perjantain välisenä yönä melko klassisin menetelmin.\nKaksikko oli sahannut kaltereita poikki ja sitonut lakanoita yhteen vankilan muureilla kiipeämistä varten.\nSahattuaan sellinsä kalterit poikki, vangit olivat paenneet vankilan kattojen yli. Vankilan ympärille on asennettu sähköaitaa, mutta karkulaiset suojasivat itseään vaahtomuovipatjoilla välttyäkseen sähköiskuilta.\nVankilan henkilökunta havaitsi kaksikon kadonneen aamun nimenhuudon yhteydessä. Vankien etsintä on parhaillaan käynnissä.\nViranomaisten mukaan vankilan laitteiston heikko kunto estää kattavan valvonnan. Tämän lisäksi kaksikko oli onnistunut ajoittamaan pakomatkansa huolellisesti.",
+      "original_title": "Belgiassa klassinen pako vankilasta: Aivan kuin sarjakuvista (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-18_3b4323d7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta vankilapakoon liittyvistä yksityiskohdista ja viranomaistiedoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta vankilapakoon liittyvistä yksityiskohdista ja viranomaistiedoista."
+    },
+    "wikipedia": [
+      {
+        "title": "NoviCraft",
+        "url": "https://en.wikipedia.org/wiki/NoviCraft"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaksi vankia pakeni Monsin vankilasta Belgiassa torstain ja perjantain välisenä yönä.",
+        "Vangit sahasivat sellinsä kalterit poikki ja käyttivät yhteen sidottuja lakanoita muurien kiipeämiseen.",
+        "Pakenevat vangit kulkivat vankilan kattojen yli.",
+        "Vangit käyttivät vaahtomuovipatjoja suojautuakseen vankilan sähköaidalta.",
+        "Vankilan henkilökunta huomasi vangit kadonneiksi aamun nimenhuudon yhteydessä."
+      ],
+      "queries": [
+        "vankipako Monsin vankila Belgia",
+        "Mons prison escape method bars sheets",
+        "Mons prison escape roof route",
+        "Mons prison escape electric fence foam mattresses",
+        "Mons prison escape discovery roll call"
+      ],
+      "results": [
+        {
+          "title": "Île Monsin — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Île_Monsin",
+          "snippet": "L' île Monsin est une île de la ville belge de Liège, située entre la Meuse et le canal Albert. Cette île plate se situe au nord-est de la ville de Liège à l'intérieur d'un méandre de la Meuse."
+        },
+        {
+          "title": "Monsin - Wikipedia",
+          "url": "https://nl.wikipedia.org/wiki/Monsin",
+          "snippet": "Monsin is een eiland op het grondgebied van de Belgische stad Luik, deelgemeente Wandre. Het gebied op de linkeroever van de Maas ontstond door het graven van het Albertkanaal en het korte verbindingskanaal van Monsin."
+        },
+        {
+          "title": "Mons, Belgium - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mons,_Belgium",
+          "snippet": "Mons (French: [mɔ̃s] ⓘ; German and Dutch: Bergen, Dutch pronunciation: [ˈbɛrɣə (n)] ⓘ; Walloon and Picard: Mont) is a city and municipality of Wallonia, and the capital of the province of Hainaut, Belgium. Mons was made into a fortified city by Count Baldwin IV of Hainaut in the 12th century. The population grew quickly, trade flourished, and several commercial buildings were erected ..."
+        },
+        {
+          "title": "Turun vankila – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Turun_vankila",
+          "snippet": "Uusi vankila edustaa nykyaikaista turvatasoa, ja siellä on noin 255 vankipaikkaa. [17] Vankilaa laajennetaan vuosina 2026–2027, ja vankipaikkojen määrä kasvaa 143:lla."
+        },
+        {
+          "title": "Luettelo Suomen vankiloista – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_vankiloista",
+          "snippet": "Tutkintavankila: Suljettu vankila, jossa on vankeja odottamassa oikeudenkäyntiä. Vankeudella varmistetaan, ettei rikoksesta epäilty vaikeuta asian käsittelyä, pakene tai jatka rikollista toimintaa."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue artikkelin väitteitä vankilapakoon liittyen.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, koska lähteet eivät käsittele tapahtumaa.\n3. **Puutteet:** Artikkelissa ei mainita vankien henkilöllisyyttä tai tarkkaa päivämäärää, mutta lähteet eivät myöskään tarjoa tätä tietoa.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 3 käsittelevät belgialaisia paikkoja (Monsin saari ja Monsin kaupunki), kun taas lähteet 4 ja 5 käsittelevät Suomen vankiloita. Ne ovat keskenään epäolennevia suhteessa uutiseen.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat täysin epäolennevia: ne kertovat maantiedosta ja Suomen vankilajärjestelmästä, eivätkä ne mainitse Belgiassa tapahtunutta vankilapakoa. Artikkeli vaikuttaa uutiselta, mutta tarjotut verkkolähteet eivät toimi sen todisteina."
+    }
+  }
+}
