@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-yhdysvalloissa-kehitetty-alypohjallinen-auttaa-nivelrikon",
+  "title": "Yhdysvalloissa kehitetty älypohjallinen auttaa nivelrikon ehkäisyssä tunnistamalla haitalliset kuormitukset",
+  "summary": "Yhdysvaltalaisen Sandia National Laboratoriesin tutkijat ovat kehittäneet silikonipohjaisen älypohjallisen, joka mahtuu tavalliseen kenkään ja voi ennaltaehkäistä nivelrikkoa. Pohjallisen 16 anturia mittaavat jalanpohjaan kohdistuvaa painetta ja sivuttaisvoimia, ja koneoppimismalli arvioi näiden perusteella niveliin kohdistuvaa kuormitusta. Laite on suunnattu alun perin Yhdysvaltain energiaministeriön fyysisessä työssä oleville työntekijöille, jotta he voisivat muuttaa askellustaan tai työtapaansa ennen vaurioiden syntymistä. Tutkijat näkevät teknologialla myös muuta käyttöä, kuten diabetesta sairastavien jalkahaavojen ehkäisyssä.",
+  "created_at": "2026-12-18T09:59:13Z",
+  "date": "2026-12-18",
+  "time": "10:29",
+  "published_at": "2026-12-18T10:29:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-18_42c68faa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-18",
+      "time": "10:29",
+      "url": "https://high.fi/rd.cfm?rid=1587&sid=3288013880&src=rss",
+      "text": "Nivelrikon ehkäisyyn kehitettiin kekseliäs ratkaisu, joka mahtuu tavalliseen kenkään\nTekstiJoonas Gustavsson\nYhdysvaltalaisen Sandia National Laboratoriesin tutkijat ovat kehittäneet älypohjallisen, jolla on potentiaalia ennaltaehkäistä nivelrikon syntyä.\nVielä kehitysvaiheessa olevan älypohjallisen avulla voisi tunnistaa niveliä haitallisesti kuormittavat liikkeet esimerkiksi työpäivän aikana. Pohjallinen mahtuu tavalliseen kenkään, joten kuormitusta voidaan tutkia siellä, missä raskasta työtä tehdään.\nSilikonipohjallisessa on 16 anturia. Kahdeksan niistä mittaa jalanpohjaan kohdistuvaa painetta ja kahdeksan optista anturia jalanpohjan suuntaisia voimia. Näin saadaan tietoa sekä siitä, miten voimakkaasti jalka painuu alustaa vasten, että siitä, millaiset voimat vaikuttavat siihen esimerkiksi jarrutettaessa. Koneoppimismalli arvioi mittausten perusteella niveliin kohdistuvia voimia.\nJos jokin usein toistuva liike kuormittaa esimerkiksi polvea voimakkaasti, työntekijä voisi kokeilla muuttaa askellustaan tai työtapaansa. Uusilla mittauksilla voisi arvioida, vähensikö muutos nivelen kuormitusta. Tavoitteena on löytää keinot puuttua haitalliseen kuormitukseen ennen kuin se aiheuttaa kipua tai vaurioita.\nPohjallista kehitetään Yhdysvaltain energiaministeriön työntekijöille, jotka puhdistavat ydinaseiden kehityksessä ja ydinenergiatutkimuksessa saastuneita alueita. Työ on fyysistä, ja raskaat suojavarusteet lisäävät kuormitusta.\nSandian tutkijat näkevät älypohjallisille laajempaakin käyttöä. Esimerkiksi diabetesta sairastavilla älypohjallinen voisi auttaa ehkäisemään jalkahaavoja. Tällaiset haavat voivat tulehtua ja pahimmillaan johtaa amputaatioon.",
+      "original_title": "Nivelrikon ehkäisyyn kehitettiin kekseliäs ratkaisu, joka mahtuu tavalliseen kenkään (Tekniikan Maailma)",
+      "file": "highfitiede_2026-12-18_42c68faa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti uudesta teknologisesta keksinnöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti uudesta teknologisesta keksinnöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Sandia National Laboratories",
+        "url": "https://en.wikipedia.org/wiki/Sandia_National_Laboratories"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sandia National Laboratoriesin tutkijat ovat kehittäneet älypohjallisen nivelrikon ehkäisyyn.",
+        "Älypohjallinen on silikonipohjainen ja sisältää 16 anturia (8 paineanturia ja 8 optista anturia).",
+        "Pohjallisen keräämää dataa analysoi koneoppimismalli, joka arvioi niveliin kohdistuvia voimia.",
+        "Pohjallista kehitetään Yhdysvaltain energiaministeriön työntekijöille, jotka puhdistavat saastuneita alueita.",
+        "Pohjallinen mahtuu tavalliseen kenkään."
+      ],
+      "queries": [
+        "Sandia National Laboratories smart insole osteoarthritis",
+        "Sandia National Laboratories smart insole sensors",
+        "machine learning model joint force estimation insole",
+        "US Department of Energy contaminated site cleanup insole",
+        "Sandia National Laboratories silicon smart insole"
+      ],
+      "results": [
+        {
+          "title": "Application of Wearable Insole Sensors in In-Place Running ...",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11853649/",
+          "snippet": "Based on this dataset, we developed a machine learning model integrating Temporal Convolutional Network (TCN) and Transformer modules to estimate vertical ground reaction force (vGRF) and tibia bone force (TBF) using insole pressure signals."
+        },
+        {
+          "title": "Real-Time Prediction of Lower Limb Joint Kinematics, Kinetics ...",
+          "url": "https://arxiv.org/pdf/2601.18494",
+          "snippet": "In this paper, Random Forests are used to estimate joint angles from IMU data, and GRF from instrumented insoles, while joint moments are predicted from angles and GRF using deep learning using a model based on the ResNet-16 architecture."
+        },
+        {
+          "title": "VidSole: A Multimodal Dataset for Joint Kinetics ...",
+          "url": "https://arxiv.org/html/2501.17890v1",
+          "snippet": "Jan 28, 2025 · We aim to foster developments in robust, easy-to-use approaches to estimating joint kinetics and kinematics by first designing a comparatively economical, tri-axial instrumented insole that measures the forces and moments across five pressure points on the foot."
+        },
+        {
+          "title": "Improving Biological Joint Moment Estimation During Real ...",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364170/",
+          "snippet": "We trained deep learning models to estimate hip and knee joint moments from kinematic sensors, electromyography (EMG), and simulated pressure insoles from a dataset including 10 cyclic and 18 non-cyclic activities."
+        },
+        {
+          "title": "Neural Network Estimating Knee Joint Force from Insole Data",
+          "url": "https://eureka.patsnap.com/triz-case/neural-network-knee-force-insole",
+          "snippet": "A system and method using instrumented insoles and a trained neural network model to estimate medial joint contact force by processing force plate and motion capture data, allowing for real-time monitoring outside of laboratory settings."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat yleistä väitettä siitä, että älypohjallisia ja koneoppimismalleja (kuten neuroverkkoja) käytetään niveliin kohdistuvien voimien ja kuormituksen arviointiin laboratorion ulkopuolella (Lähde 5).\n2. **Ristiriidat:** Lähteissä ei mainita Sandia National Laboratoriesa, ydinaseiden puhdistustyötä tai nimenomaista 16 anturin (8 paine- ja 8 optista) konfiguraatiota. Lähde 3 mainitsee taloudellisen pohjallisen, jossa on viisi painepistettä.\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy nivelrikon ehkäisyyn ja työturvallisuuteen, kun taas lähteet painottavat teknistä toteutusta, kuten TCN- ja Transformer-moduuleja (Lähde 1) tai IMU-dataa (Lähde 2).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kaikki käsittelevät puettavan teknologian ja tekoälyn käyttöä alaraajojen kinetiikan ja kinematiikan mittaamiseen.\n5. **Yleisarvio:** Artikkelia on vaikea vahvistaa annettujen lähteiden perusteella. Vaikka tekninen periaate (pohjallinen $\\rightarrow$ koneoppiminen $\\rightarrow$ nivelkuormitus) on linjassa tutkimuksen kanssa, artikkelin spesifit yksityiskohdat (Sandia, ydinaseet, anturimäärä) puuttuvat lähteistä kokonaan. Artikkeli saattaa perustua uutistiedotteeseen, jota tieteelliset lähteet eivät suoraan referoi."
+    }
+  }
+}

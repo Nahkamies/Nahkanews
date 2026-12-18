@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-tuusniemen-kunta-vuokraa-terveyskeskuksen-entista",
+  "title": "Tuusniemen kunta vuokraa terveyskeskuksen entistä suljettua vuodeosastoa yrityksille",
+  "summary": "Tuusniemen kunta tarjoaa verkkosivuillaan vuokralle terveyskeskuksen entisen vuodeosaston tiloja, jotka Pohjois-Savon hyvinvointialue sulki syksyllä 2025. Tilojen kuukausivuokseksi on asetettu 9 500 euroa, ja kohteesta etsitään nyt vuokralaista yritysten keskuudesta.",
+  "created_at": "2026-12-18T10:01:53Z",
+  "date": "2026-12-18",
+  "time": "09:26",
+  "published_at": "2026-12-18T09:26:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-18_c9128f26.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-18",
+      "time": "09:26",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3288030779&src=rss",
+      "text": "Tuusniemi tarjoaa suljettua vuodeosastoa yrityksille – Kuukausivuokra olisi runsaat 9 500 euroa\nTuusniemen kunta tarjoaa verkkosivuillaan terveyskeskuksen entisen vuodeosaston tiloja vuokrattaviksi. Pohjois-Savon hyvinvointialue sulki vuodeosaston syksyllä 2025.\nVain tilaajille",
+      "original_title": "Tuusniemi tarjoaa suljettua vuodeosastoa yrityksille – Kuukausivuokra olisi runsaat 9 500 euroa (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-18_c9128f26.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kunnan vuokrattavista tiloista ja niiden hinnasta ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kunnan vuokrattavista tiloista ja niiden hinnasta ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tuusniemi",
+        "url": "https://en.wikipedia.org/wiki/Tuusniemi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tuusniemen kunta tarjoaa terveyskeskuksen entisen vuodeosaston tiloja vuokrattaviksi verkkosivuillaan.",
+        "Tilojen kuukausivuokra on 9 500 euroa.",
+        "Pohjois-Savon hyvinvointialue sulki kyseisen vuodeosaston syksyllä 2025."
+      ],
+      "queries": [
+        "Tuusniemen kunta terveyskeskus vuokrattavat tilat",
+        "Tuusniemi terveyskeskus vuodeosasto vuokra",
+        "Pohjois-Savon hyvinvointialue vuodeosasto sulkeminen 2025"
+      ],
+      "results": [
+        {
+          "title": "Vuokrattavat asunnot - Tuusniemi",
+          "url": "https://www.tuusniemi.fi/vuokrattavat-asunnot",
+          "snippet": "Vuokrattavat asunnot Kiinteistö Oy Tuusniemen Turulalla on vuokrattavia asuntoja rivi- ja kerrostalossa. Toimitusjohtajana toimii Petteri Heikkinen 044 2426 664. Vuokra-asuntohakemus, Kiinteistö Oy Tuusniemen Turula - Kodia, avautuu uuteen ikkunaan Kiinteistö Oy Tuusniemen Turulan vikailmoitukset - Kodia, avautuu uuteen ikkunaan ASUKAS-OPAS"
+        },
+        {
+          "title": "Tuusniemen terveyskeskus - Pshyvinvointialue",
+          "url": "https://pshyvinvointialue.fi/palvelukanava/tuusniemen-terveyskeskus/",
+          "snippet": "Tuusniemen terveyskeskuksessa on perusterveydenhuollon ja sosiaalihuollon palveluja. Avoinna arkisin kello 7–17, muulloin kello 9–16."
+        },
+        {
+          "title": "Tuusniemen Vanhustenkotiyhdistys ry",
+          "url": "https://www.tuusniemenvky.fi/",
+          "snippet": "Pesutuvan ja kuivaushuoneen käyttö sisältyvät vuokraan. Kaikki talomme ovat savuttomia. Tervetuloa nauttimaan turvallisesta ja rauhallisesta asumisesta. Alapuolella olevassa kartassa näkyy Tuusniemen kuntakeskus."
+        },
+        {
+          "title": "Tuusniemen terveyskeskus - Pohjois-Savon hyvinvointialue ...",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/tuusniemen-terveyskeskus-pohjois-savon-hyvinvointialue/883f7033-ff52-4f5c-8914-5f604d56fb9a",
+          "snippet": "Tuusniemen terveyskeskuksessa on perusterveydenhuollon ja sosiaalihuollon palveluja."
+        },
+        {
+          "title": "Vuokrattavana tilaa yrittämiseen tai toimintaan, Keskitie 31 ...",
+          "url": "https://www.tuusniemi.fi/vuokrattavana-tilaa-yrittamiseen-tai-toimintaan-keskitie-31-tuusniemi/",
+          "snippet": "Oct 12, 2026 · Tilaa yrittämiseen tai toimintaan, Keskitie 31, Tuusniemi Tuusniemen entisen terveyskeskuksen vuodeosaston tilat ovat nyt vuokrattavissa ja ne voidaan tarvittaessa jakaa pienempiin kokonaisuuksiin. Tilat soveltuvat monenlaiseen käyttöön"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 5 tukee väitettä siitä, että Tuusniemen entisen terveyskeskuksen vuodeosaston tilat ovat vuokrattavissa yrittämiseen tai toimintaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää vuodeosaston sulkeutuneen syksyllä 2025, mutta Lähde 5 on päivätty lokakuulle 2026, mikä viittaa aikajärjestyksen mahdolliseen epäloogisuuteen tai kirjoitusvirheeseen vuosiluvussa. Vuokrahintaa (9 500 €) ei mainita missään lähteessä.\n3. **Puutteet:** Lähde 5 mainitsee tilojen sijainnin (Keskitie 31) ja mahdollisuuden jakaa tilat pienempiin kokonaisuuksiin, mitä alkuperäinen artikkeli ei kerro.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteensopivia, mutta vain Lähde 5 liittyy suoraan aiheeseen. Muut lähteet käsittelevät yleisesti Tuusniemen palveluita tai asuntoja.\n5. **Yleisarvio:** Alkuperäinen artikkeli on osittain luotettava, sillä tilojen vuokraus on vahvistettu. Kuitenkin tarkka vuokrahinta ja sulkemisajankohta jäävät vahvistamatta annettujen lähteiden perusteella, ja vuosiluvut ovat hämmentäviä. Artikkeli vaikuttaa olevan tiivistelmä, jonka yksityiskohdat vaatisivat lisävarmistusta."
+    }
+  }
+}

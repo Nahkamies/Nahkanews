@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-pohjois-savon-hyvinvointialue-poistaa-lounaan-jalkiruuan",
+  "title": "Pohjois-Savon hyvinvointialue poistaa lounaan jälkiruuan ensi vuoden alusta",
+  "summary": "Pohjois-Savon hyvinvointialueen säästötoimenpiteet johtavat siihen, ettei lounaan yhteydessä tarjota enää jälkiruokaa missään alueen yksikössä vuoden 2025 alusta alkaen. Leikkauksista kärsivät erityisesti asumispalveluiden potilaat ja asiakkaat.",
+  "created_at": "2026-12-18T10:01:27Z",
+  "date": "2026-12-18",
+  "time": "09:30",
+  "published_at": "2026-12-18T09:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-18_59835565.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-18",
+      "time": "09:30",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3288032380&src=rss",
+      "text": "Hyvinvointialue leikkaa lounaan jälkiruuan potilailta\nPohjois-Savon hyvinvointialueella ei enää ensi vuonna tarjota lounasjälkiruokaa. Leikkaus osuu eniten asumispalveluihin.\nHyvinvointialueen säästökuuri iskee nyt myös jälkiruokiin. Ensi vuoden alusta alkaen missään Pohjois-Savon hyvinvointialueen yksikössä ei nimittäin tarjota enää jälkiruokaa lounaan yhteydessä.\nVain tilaajille",
+      "original_title": "Hyvinvointialue leikkaa lounaan jälkiruuan potilailta (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-18_59835565.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä päätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä päätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savon hyvinvointialueella ei tarjota lounasjälkiruokaa ensi vuoden alusta alkaen.",
+        "Jälkiruokien poistaminen koskee kaikkia Pohjois-Savon hyvinvointialueen yksiköitä.",
+        "Leikkaus osuu eniten asumispalveluihin."
+      ],
+      "queries": [
+        "Pohjois-Savon hyvinvointialue lounasjälkiruoka poistuu 2025",
+        "Pohjois-Savon hyvinvointialue jälkiruokaleikkaukset yksiköt",
+        "Pohjois-Savon hyvinvointialue asumispalvelut leikkaukset"
+      ],
+      "results": [
+        {
+          "title": "Rautavaaran asumisyksikkö Lepola - Pohjois-Savon ... - Suomi.fi",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/rautavaaran-asumisyksikko-lepola-pohjois-savon-hyvinvointialue/3dd5b109-3682-4183-81ed-19ec52c94ca6",
+          "snippet": "Kun kotona asuminen ja selviytyminen hankaloituu tai on hetkellisesti haasteellista, tarjoaa hyvinvointialue ikääntyneiden lyhytaikaishoitoa. Ympärivuorokautinen palveluasuminen on tarkoitettu ikäihmisille, jotka tarvitsevat asumisen lisäksi hoitoa ja hoivaa ympärivuorokautisesti."
+        },
+        {
+          "title": "Hyvinvointialue irtisanoo kymmeniä – leikkuri iskee ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/9772724",
+          "snippet": "Sep 7, 2026 · Pohjois-Savon hyvinvointialueen aluehallitus hyväksyi maanantaina yhteistoimintaneuvotteluissa esitetyt henkilöstöleikkaukset. Henkilöstöä vähennetään pysyvästi 212 henkilötyövuoden verran. Leikkauksista 43 toteutetaan irtisanomisina ja loput esimerkiksi eläköitymisten kautta."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialue aikoo vähentää yli 200 ...",
+          "url": "https://yle.fi/a/74-20241676",
+          "snippet": "Aug 27, 2026 · Juttu tiivistettynä Pohjois-Savon hyvinvointialue vähentää 212 henkilötyövuotta. Vähennyksistä 43 henkilötyövuotta toteutuu irtisanomisina. Eniten leikataan ikääntyneiden palveluista. Ympärivuorokautista palveluasumista vähennetään ja kotona asumisen tukea vahvistetaan."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialue suunnittelee ikäihmisten ...",
+          "url": "https://nahka.net/2026-06/pohjoissavo__pohjoissavon_hyvinvointialue_suunnittelee_ikaihmis_2026-06-05",
+          "snippet": "Jun 5, 2026 · Pohjois-Savon hyvinvointialue aikoo lopettaa kolme asumispalveluyksikköä ja ikääntyneiden ryhmäkodit säästösyistä; lakkautettavia yksiköitä ovat Iisalmen Onnimanni, Varkauden Kangaslampi ja Leppävirran Riihikoti, joiden asiakkaat ja henkilökunta siirretään muihin palveluihin."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialue - Pohjois-Savo",
+          "url": "https://pshyvinvointialue.fi/",
+          "snippet": "Voit etsiä palvelupaikkoja eri kunnista hakutoiminnon tai kartan avulla. OmaSavossa voit hoitaa terveys- ja sosiaalipalvelujen asioita silloin, kun sinulle sopii. Voit esimerkiksi keskustella sairaanhoitajan kanssa, varata aikoja ja lähettää viestejä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään löydetyistä lähteistä ei tue väitettä lounaan jälkiruokien leikkaamisesta.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele ruokailua.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse laajempia säästötoimia, joita muut lähteet kuvaavat: henkilöstöleikkauksia (212 henkilötyövuotta), irtisanomisia tai kolmen asumispalveluyksikön lakkauttamista.\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3 ja 4 ovat keskenään yhteneviä ja kuvaavat Pohjois-Savon hyvinvointialueen laajempia rakenteellisia säästötoimia ja henkilöstövähennyksiä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida pitää luotettavana annettujen lähteiden perusteella. Se keskittyy hyvin pieneen yksityiskohtaan (jälkiruoka), kun taas virallisemmat lähteet puhuvat merkittävistä palvelu- ja henkilöstöleikkauksista. On mahdollista, että kyseessä on osa laajempaa säästökuuria, mutta lähteet eivät vahvista tätä nimenomaista väitettä.\n\n**Huomio:** Alkuperäinen artikkeli on lyhyt ja osa siitä on maksumuurin takana, mikä vaikeuttaa kokonaiskuvan saamista, mutta annetut verkkolähteet eivät tarjoa sille faktapohjaa."
+    }
+  }
+}

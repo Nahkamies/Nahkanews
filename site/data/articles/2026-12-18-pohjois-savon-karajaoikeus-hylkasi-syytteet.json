@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-pohjois-savon-karajaoikeus-hylkasi-syytteet",
+  "title": "Pohjois-Savon käräjäoikeus hylkäsi syytteet viisaudenhampaan poiston jälkeisestä kuolemantapauksesta",
+  "summary": "Pohjois-Savon käräjäoikeus on hylännyt kuolemantuottamussyytteet erikoislääkäriä ja hoitajaa vastaan tapauksessa, jossa 75-vuotias mies kuoli operaation jälkeiseen verenvuotoon. Mies oli käynyt viisaudenhampaan poistossa Iisalmessa 1. lokakuuta 2021 ja menehtyi myöhemmin kotonaan Lapinlahdella. Potilas käytti veren hyytymistä estävää lääkitystä, mutta oikeus katsoi, ettei hoitohenkilökunnan toiminta ollut huolimatonta. Tuomio ei ole vielä lainvoimainen.",
+  "created_at": "2026-12-18T09:51:24Z",
+  "date": "2026-12-18",
+  "time": "11:35",
+  "published_at": "2026-12-18T11:35:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-18_a2bb1f14.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-18",
+      "time": "11:35",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3288031856&src=rss",
+      "text": "Pohjois-Savon käräjäoikeus on hylännyt syytteet tapauksessa, jossa iäkäs mies kuoli viisaudenhampaan poistoleikkauksen jälkeen.\nOikeus katsoi, että hampaan poiston tehnyt erikoislääkäri ja potilasta myöhemmin puhelimessa neuvonut hoitaja eivät syyllistyneet kuolemantuottamukseen. Oikeuden mukaan kummankaan toiminta ei ollut huolimatonta.\n75-vuotias eläkeläismies oli ollut viisaudenhampaan poistossa Iisalmessa 1. lokakuuta 2021. Hän kuoli kotonaan Lapinlahdella muutama päivä toimenpiteen jälkeen.\nMies kuoli operaation jälkeiseen verenvuotoon. Potilas käytti veren hyytymistä estävää lääkitystä.\nTuomio ei ole lainvoimainen. Siitä voi valittaa hovioikeuteen.\nUutinen päivittyy.",
+      "original_title": "Mies kuoli viisaudenhampaan poiston jälkeen Pohjois-Savossa – oikeus hylkäsi syytteet (Yle)",
+      "file": "highfipohjoissavo_2026-12-18_a2bb1f14.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti käräjäoikeuden päätöksestä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti käräjäoikeuden päätöksestä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Murder in Finnish law",
+        "url": "https://en.wikipedia.org/wiki/Murder_in_Finnish_law"
+      },
+      {
+        "title": "Suoma af Hällström",
+        "url": "https://en.wikipedia.org/wiki/Suoma_af_H%C3%A4llstr%C3%B6m"
+      },
+      {
+        "title": "Queen of Fucking Everything",
+        "url": "https://en.wikipedia.org/wiki/Queen_of_Fucking_Everything"
+      },
+      {
+        "title": "Hovrätt",
+        "url": "https://en.wikipedia.org/wiki/Hovr%C3%A4tt"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savon käräjäoikeus hylkäsi syytteet kuolemantuottamuksesta tapauksessa, jossa mies kuoli viisaudenhampaan poiston jälkeen.",
+        "75-vuotias mies oli viisaudenhampaan poistossa Iisalmessa 1. lokakuuta 2021.",
+        "Mies kuoli kotonaan Lapinlahdella muutama päivä toimenpiteen jälkeen.",
+        "Kuolinsyyksi todettiin operaation jälkeinen verenvuoto.",
+        "Potilas käytti veren hyytymistä estävää lääkitystä."
+      ],
+      "queries": [
+        "Pohjois-Savon käräjäoikeus kuolemantuottamus viisaudenhampaan poisto",
+        "Iisalmi viisaudenhampaan poisto lokakuu 2021",
+        "Lapinlahti kuolema viisaudenhampaan poiston jälkeen",
+        "viisaudenhampaan poisto kuolema verenvuoto",
+        "veren hyytymistä estävä lääkitys viisaudenhampaan poisto"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

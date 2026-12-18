@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-vakava-tyotapaturma-parolan-kampuksen-rakennustyomaalla",
+  "title": "Vakava työtapaturma Parolan kampuksen rakennustyömaalla vei yhden hengen",
+  "summary": "Hattulan Parolassa sijaitsevalla Parola kampus II:n rakennustyömaalla, jossa rakennetaan yhteiskoulun kakkososaa ja liikuntasalia, tapahtui perjantaina aamuyhdeksältä vakava työtapaturma. Ylen mukaan onnettomuudessa kuoli yksi työntekijä. Tapaturman silminnäkijöinä oli koulun oppilaita ja henkilökuntaa, joille on järjestetty kriisiapua ja tukea. Poliisin yksiköitä on ollut paikan päällä, ja viranomaistiedottamisesta vastaa poliisi.",
+  "created_at": "2026-12-18T09:50:27Z",
+  "date": "2026-12-18",
+  "time": "11:45",
+  "published_at": "2026-12-18T11:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-18_7a85a3cc.txt",
+    "highfikotimaa_2026-12-18_02d4353a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-18",
+      "time": "11:45",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3288035789&src=rss",
+      "text": "Kotimaa\nVakava onnettomuus Parolassa – Silminnäkijöinä koululaisia\nParolan kampus II:n rakennustyömaalla sattui vakava työtapaturma, jonka viranomaistiedotus on siirretty poliisille.\nParolan kampus II:n rakennustyömaalla sattui perjantaina vakava työtapaturma, tiedottaa verkkosivuillaan Hattulan kunta.\nOnnettomuuden silminnäkijöinä oli koulun oppilaita ja henkilökuntaa, jotka ovat saaneet kriisiapua. Kunta kertoo tiedotteessa huolehtivansa kriisiavun ja tarvittavan tuen järjestämisestä.\nTapahtunutta koskevasta viranomaistiedottamisesta vastaa poliisi.\nUutinen päivittyy.",
+      "original_title": "Vakava onnettomuus Parolassa – Silmin­näkijöinä koululaisia (Iltalehti)",
+      "file": "highfikotimaa_2026-12-18_7a85a3cc.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-18",
+      "time": "11:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288032326&src=rss",
+      "text": "Hattulan Parolassa on tapahtunut vakava työtapaturma Parola kampus II:n rakennustyömaalla tänään perjantaina, Hattulan kunta tiedottaa.\nYlen mukaan työtapaturmassa kuoli työntekijä. Yle kertoo, että kyseessä on Parolan yhteiskoulun rakennustyömaa, jossa rakennetaan yhteiskoulun kakkososaa ja liikuntasalia.\nOnnettomuuden silminnäkijöinä on ollut koulun oppilaita ja henkilökuntaa, Hattulan kunta kertoo.\nOppilaat ja henkilökunta ovat saaneet kriisiapua. Hattulan kunta ilmoittaa huolehtivansa kriisiavun ja tarvittavan tuen järjestämisestä.\nKunnan mukaan viranomaistiedottamisesta tapauksessa vastaa poliisi.\nPoliisin tilannekeskuksesta kerrottiin Ylelle, että tapaturma tapahtui aamuyhdeksältä ja poliisin yksiköitä on Parolassa paikan päällä.",
+      "original_title": "Vakava onnettomuus koulun rakennus­työ­maalla Parolassa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-18_02d4353a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti tukeutuen viranomaistiedotteisiin ja muihin uutislähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti tukeutuen viranomaistiedotteisiin ja muihin uutislähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Hattula",
+        "url": "https://en.wikipedia.org/wiki/Hattula"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Parolan kampus II:n rakennustyömaalla tapahtui perjantaina vakava työtapaturma.",
+        "Työtapaturmassa kuoli työntekijä.",
+        "Onnettomuuden silminnäkijöinä oli koulun oppilaita ja henkilökuntaa.",
+        "Oppilaat ja henkilökunta ovat saaneet kriisiapua.",
+        "Tapaturma tapahtui kello 9.00."
+      ],
+      "queries": [
+        "Parolan kampus II työtapaturma",
+        "Parolan kampus II kuolemaan johtanut työtapaturma"
+      ],
+      "results": [
+        {
+          "title": "Parolan Kampus vaihe II työmaatiedote - Hattula.fi",
+          "url": "https://hattula.fi/2026/07/parolan-kampus-vaihe-ii-tyomaatiedote/",
+          "snippet": "Jul 23, 2026 · Parolan Kampus II työmaa etenee ja rungon elementtien asennus alkaa. Tämän johdosta joudumme sulkemaan kulun Merventieltä Myllytielle muutamaksi päiväksi nosturin vuoksi."
+        },
+        {
+          "title": "Kuolemaan johtaneet työpaikkatapaturmat 2025 | Työtapaturmatieto",
+          "url": "https://www.tyotapaturmatieto.fi/julkaisu/tyotapaturmatietopalvelu/3966",
+          "snippet": "Nov 5, 2025 · Alla listattuna Tapaturmavakuutuskeskuksen tietoon tulleet työpaikkakuolemat vuonna 2025. Tapaukset ovat listattuna tietoon tulojärjestyksessä. Listalla voi olla myös muita, kuin työntekijöille ja yrittäjille sattuneita lakisääteisen Työtapaturma- ja ammattitautilain mukaisia vahinkoja."
+        },
+        {
+          "title": "Kuolemaan johtaneet työpaikkatapaturmat 2022 | Työtapaturmatieto",
+          "url": "https://www.tyotapaturmatieto.fi/julkaisu/tyotapaturmatietopalvelu/2884?c=28",
+          "snippet": "Jan 3, 2022 · Alla listattuna Tapaturmavakuutuskeskuksen tietoon tulleet työpaikkakuolemat vuonna 2023. Tapaukset ovat listattuna tietoon tulojärjestyksessä. Listalla voi olla myös muita, kuin työntekijöille ja yrittäjille sattuneita lakisääteisen Työtapaturma- ja ammattitautilain mukaisia vahinkoja."
+        },
+        {
+          "title": "Kuolemaan johtanut työtapaturma Sodankylässä ... - Yle.fi",
+          "url": "https://yle.fi/a/74-20244937",
+          "snippet": "Sep 7, 2026 · Lapin poliisin mukaan Sodankylässä on menehtynyt yksi henkilö työtapaturmassa tänään maanantaina. Poliisi tiedottaa asiasta niukasti, mutta kertoo kuitenkin, että kyseessä on ollut ajoneuvokaluston huoltotehtävissä tapahtunut puristumisonnettomuus. Poliisi jatkaa asian tutkintaa kuolemansyyn selvittämisenä. Lapin poliisi selvittää kuolemansyytä."
+        },
+        {
+          "title": "Kuolemaan johtanut työtapaturma pysäyttää - tyosuojelu.fi",
+          "url": "https://tyosuojelu.fi/-/kuolemaan-johtanut-tyotapaturma-pysayttaa",
+          "snippet": "Sep 22, 2025 · Työsuojelutarkastajan ikävämpiä työtehtäviä on selvittää kuolemaan johtaneen työtapaturman vaiheita ja tilanteita. Se on työsuojelutarkastus siinä missä muukin, mutta lähtökohta tarkastukselle on todella ikävä: ihminen on menettänyt henkensä työpaikalla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Alkuperäinen artikkeli saa tukea toisesta uutislähteestä (Ilta-Sanomat), joka vahvistaa vakavan työtapaturman Parolan kampus II:n työmaalla, koululaisten toimineen silminnäkijöinä sekä kriisiapua tarvittaneen.\n2. **Ristiriidat:** Varsinaisia ristiriitoja ei ole, mutta alkuperäinen artikkeli on suppeampi kuin vertailulähde.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu kriittinen tieto työntekijän kuolemasta, tarkka kellonaika (klo 9.00) sekä tarkempi kuvaus kohteesta (yhteiskoulun kakkososa ja liikuntasali).\n4. **Lähteiden yhtenevyys:** Kaksi uutisartikkelia ovat keskenään yhteneviä, mutta toinen on yksityiskohtaisempi. Muut annetut lähteet (1–5) ovat täysin epäolennaisia: ne käsittelevät joko yleisiä tilastoja, eri paikkakuntaa (Sodankylä) tai ovat päivätty tulevaisuuteen (2026).\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta keskeneräinen (\"Uutinen päivittyy\"). Se on todennäköisesti kirjoitettu heti tapahtuman jälkeen, jolloin kuolemantapaus ei ollut vielä vahvistettu tai julkaistu. Se on kuitenkin puutteellinen verrattuna päivitettyyn tietoon."
+    }
+  }
+}
