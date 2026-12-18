@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-11-kaksi-rekkaa-ajautui-tielta-mikkelin-ristiinassa",
+  "title": "Kaksi rekkaa ajautui tieltä Mikkelin Ristiinassa liukkauden vuoksi",
+  "summary": "Tie 15 sulkeutui Mikkelin Ristiinassa iltapäivällä noin kello 15.20, kun tyhjä tukkirekka ajautui poikittain tielle Kyylahdentien risteyksen lähellä. Samaan aikaan noin kilometrin päässä toinen rekka törmäsi kallioleikkaukseen, ja sen kuljettaja loukkaantui ja kuljetettiin jatkohoitoon. Onnettomuuksien syynä olivat erittäin hankalat keliolot, peilijää ja sakea lumisade. Tie avautui raskaalle liikenteelle kello 17 jälkeen ja kokonaan kaikille kulkijoille kello 18.",
+  "created_at": "2026-12-18T02:41:29Z",
+  "date": "2026-12-11",
+  "time": "16:20",
+  "published_at": "2026-12-11T16:20:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfietelasavo_2026-12-11_4ec2b053.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-11",
+      "time": "16:20",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3285299938&src=rss",
+      "text": "Mikkelin Ristiinassa liikenneonnettomuuden sulkema Kouvolantie on taas avattu liikenteelle. Liukkaalla tiellä sattui iltapäivällä kaksikin rekan ulosajoa.\nEtelä-Savon pelastuslaitoksen päivystävä palomestari Eero Aho kertoo, että tyhjillään ollut tukkirekka alkoi heittelehtiä tiellä 15, ja sen perävaunu ajautui poikittain tielle lähellä Kyylahdentien risteystä. Onnettomuus sattui iltapäivällä noin kello 15.20.\nTie oli tapahtumapaikalla poikki siihen saakka, että rekka siirrettiin paikalta hinausauton avulla.\nKello 17:n jälkeen raskas liikenne päästettiin kulkemaan onnettomuuspaikan ohitse. Tie avautui kokonaan liikenteelle kello 18 aikaan.\nAho kertoo, että ensimmäisen onnettomuuden jälkeen toinen rekka ajautui ulos samalla tiellä noin kilometrin päässä tapahtumapaikasta.\nToinen rekka rekka-auto törmäsi kallioleikkaukseen. Rekan kuljettaja loukkaantui ja hänet on kuljetettu jatkohoitoon.\nPalomestari Ahon mukaan keliolot olivat iltapäivällä erittäin hankalat, sillä tie 15 oli peilijäässä ja lunta satoi sakeasti.",
+      "original_title": "Kaksi rekkaa ajautui tieltä Mikkelin Ristiinassa – onnettomuus sulki tien 15, mutta nyt liikenne taas kulkee (Yle)",
+      "file": "highfietelasavo_2026-12-11_4ec2b053.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja perustuu pelastuslaitoksen antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja perustuu pelastuslaitoksen antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Eero Aho",
+        "url": "https://en.wikipedia.org/wiki/Eero_Aho"
+      },
+      {
+        "title": "Ristiina",
+        "url": "https://en.wikipedia.org/wiki/Ristiina"
+      },
+      {
+        "title": "Uusikylä railway station",
+        "url": "https://en.wikipedia.org/wiki/Uusikyl%C3%A4_railway_station"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tie 15 Mikkelin Ristiinassa sulkeutui liikenneonnettomuuden vuoksi noin kello 15.20.",
+        "Tyhjillään ollut tukkirekka ajautui poikittain tielle 15 lähellä Kyylahdentien risteystä.",
+        "Toinen rekka ajautui ulos ja törmäsi kallioleikkaukseen noin kilometrin päässä ensimmäisestä onnettomuuspaikasta.",
+        "Toisen rekan kuljettaja loukkaantui ja hänet kuljetettiin jatkohoitoon.",
+        "Tie 15 avautui kokonaan liikenteelle kello 18 aikaan."
+      ],
+      "queries": [
+        "Tie 15 Mikkelin Ristiinassa liikenneonnettomuus",
+        "tukkirekka Tie 15 Kyylahdentie onnettomuus",
+        "rekka törmäys kallioleikkaukseen Tie 15 Mikkeli"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-presidenttipari-vastaanottaa-joulutervehdyksia",
+  "title": "Presidenttipari vastaanottaa joulutervehdyksiä Mäntyniemessä",
+  "summary": "Presidentti Alexander Stubb ja puolisonsa Suzanne Innes-Stubb ottavat tänään vastaan perinteisiä joulutervehdyksiä presidentin virka-asunnolla Mäntyniemessä. Vieraiden joukossa ovat muun muassa Metsäylioppilaat, Cantores Minores -kuoro, Suomen luonnonsuojeluliitto sekä Karjalan Liitto. Presidenttipari viettää vuoden joulupyhät Mäntyniemessä.",
+  "created_at": "2026-12-18T02:30:54Z",
+  "date": "2026-12-18",
+  "time": "03:05",
+  "published_at": "2026-12-18T03:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-18_5cf15a70.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-18",
+      "time": "03:05",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3287893991&src=rss",
+      "text": "Presidenttipari vastaanottaa tänään perinteisiä joulutervehdyksiä.\nPresidentti Alexander Stubb ja hänen puolisonsa Suzanne Innes-Stubb vastaanottavat joulutervehdyksiä presidentin virka-asunnolla Mäntyniemessä.\nTervehdyksensä presidenttiparille tuovat muun muassa Metsäylioppilaat, Cantores Minores -kuoro ja Suomen luonnonsuojeluliitto sekä Karjalan Liitto.\nJoulunpyhät presidenttipari viettää tänä vuonna Mäntyniemessä.",
+      "original_title": "Presidenttipari ottaa tänään vastaan joulutervehdyksiä (Yle)",
+      "file": "highfikotimaa_2026-12-18_5cf15a70.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja raportoi vain faktuaalisesti tapahtumasta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja raportoi vain faktuaalisesti tapahtumasta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Suzanne Innes-Stubb",
+        "url": "https://en.wikipedia.org/wiki/Suzanne_Innes-Stubb"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Presidentti Alexander Stubb ja Suzanne Innes-Stubb vastaanottavat joulutervehdyksiä tänään.",
+        "Vastaanotto tapahtuu presidentin virka-asunnolla Mäntyniemessä.",
+        "Tervehdyksiä tuovat muun muassa Metsäylioppilaat, Cantores Minores -kuoro, Suomen luonnonsuojeluliitto ja Karjalan Liitto.",
+        "Presidenttipari viettää tämän vuoden joulunpyhät Mäntyniemessä."
+      ],
+      "queries": [
+        "Alexander Stubb Suzanne Innes-Stubb joulutervehdykset",
+        "presidentin virka-asunto Mäntyniemi joulutervehdykset",
+        "Metsäylioppilaat Cantores Minores Suomen luonnonsuojeluliitto Karjalan Liitto joulutervehdykset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

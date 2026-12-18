@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-jyvaskyla-siirtyy-tonttien-vuokraamista-painottavaan",
+  "title": "Jyväskylä siirtyy tonttien vuokraamista painottavaan käytäntöön vuoden 2027 alussa",
+  "summary": "Jyväskylän kaupunki muuttaa tonttikäytäntöjään ja siirtyy painottamaan tonttien vuokraamista 1.1.2027 alkaen tehtävissä varauksissa ja varausaikojen jatkoissa. Toimintatapaa on jo noudatettu omakotitonteissa 1.2.2025 alkaen, eikä muutos vaikuta jo voimassa oleviin varauksiin. Samalla tontin vuokraaminen mahdollistetaan varausajan päättymistä seuraavan kuukauden ensimmäisestä päivästä alkaen, mutta vuokrasopimus on allekirjoitettava varausaikana.",
+  "created_at": "2026-12-18T02:35:29Z",
+  "date": "2026-12-17",
+  "time": "10:37",
+  "published_at": "2026-12-17T10:37:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-17_4a370b03.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-17",
+      "time": "10:37",
+      "url": "https://high.fi/rd.cfm?rid=1787&sid=3287645975&src=rss",
+      "text": "Toimintatapa perustuu voimassa oleviin maapolitiikan linjauksiin ja sitä on noudatettu omakotitonteissa 1.2.2025 alkaen.\nVoimassa oleviin varauksiin muutoksella ei ole vaikutusta. Muutos tulee voimaan 1.1.2027 alkaen tehtävissä tonttien varauksissa tai varausaikojen jatkoissa.\nSamalla tontin vuokraaminen mahdollistetaan varausajan päättymistä seuraavan kuukauden ensimmäisestä päivästä alkaen. Esimerkiksi 31.1.2027 päättyvässä varauksessa viimeinen mahdollinen vuokrasopimuksen alkamispäivä on jatkossa 1.2.2027. Vuokrasopimus tulee kuitenkin allekirjoittaa varausaikana.\nLisätietoja:\nOmakotitontit: [email protected]\nMuut asuntotontit: [email protected]\nTeollisuus- ja yritystontit: [email protected]",
+      "original_title": "Jyväskylä siirtyy tonttien vuokraamista painottavaan käytäntöön vuoden 2027 alussa (Jyväskylän kaupunki)",
+      "file": "highfikeskisuomi_2026-12-17_4a370b03.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää kaupungin päätöksen ja käytännön aikataulut ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää kaupungin päätöksen ja käytännön aikataulut ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Jyväskylä",
+        "url": "https://en.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jyväskylän kaupunki siirtyy tonttien vuokraamista painottavaan käytäntöön 1.1.2027 alkaen tehtävissä varauksissa tai varausaikojen jatkoissa.",
+        "Uutta toimintatapaa on noudatettu omakotitonteissa 1.2.2025 alkaen.",
+        "Muutoksella ei ole vaikutusta voimassa oleviin varauksiin.",
+        "Tontin vuokraaminen on mahdollista varausajan päättymistä seuraavan kuukauden ensimmäisestä päivästä alkaen.",
+        "Vuokrasopimus on allekirjoitettava varausaikana."
+      ],
+      "queries": [
+        "Jyväskylän kaupunki tonttien vuokraaminen 2027",
+        "Jyväskylä omakotitontit vuokraus 1.2.2025",
+        "Jyväskylän kaupunki tonttivarausten vuokraaminen säännöt"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

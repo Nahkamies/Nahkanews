@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-kuuban-hallinnon-jasenet-pyytaneet-yhdysvalloilta-apua",
+  "title": "Kuuban hallinnon jäsenet pyytäneet Yhdysvalloilta apua maanpakoon ja USA harkitsee sotilasoperaatiota",
+  "summary": "Nimetön yhdysvaltalainen hallintolähde on kertonut AFP:lle, että osa Kuuban kommunistihallinnon jäsenistä on pyytänyt apua maanpakoon lähtemiseksi. Samaan aikaan CNN:n ja Atlantic-lehden mukaan Yhdysvallat laatii suunnitelmia mahdollisesta erikoisjoukkojen sotilasoperaatiosta Kuuban hallinnon syrjäyttämiseksi, ja hyökkäys saattaisi toteutua jo ennen vuoden loppua. New York Times on raportoinut Yhdysvaltojen ehdottaneen maanpakoa Turkkiin muun muassa presidentti Miguel Díaz-Canelille ja Raúl Castrolle. Presidentti Donald Trump on kiistänyt hyökkäyksen olevan välitön, mutta ei sulkenut pois sotatoimien mahdollisuutta.",
+  "created_at": "2026-12-18T02:32:01Z",
+  "date": "2026-12-18",
+  "time": "01:45",
+  "published_at": "2026-12-18T01:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-18_4745a38b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-18",
+      "time": "01:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3287872620&src=rss",
+      "text": "Kuuban kommunistihallinnon jäsenistä osa on pyytänyt Yhdysvalloilta apua maanpakoon lähtemiseksi, sanoo nimetön yhdysvaltalainen hallintolähde uutistoimisto AFP:lle.\nLähde ei tarkentanut, kuinka monesta kuubalaisjohtajasta on kyse tai keitä he ovat.\nNew York Times kertoi viime viikolla, että Kuuban hallinnon vaihtoon pyrkivä Yhdysvallat oli ehdottanut maanpakoa Turkkiin usealle kuubalaisjohtajalle, kuten presidentti Miguel Díaz-Canelille ja entiselle presidentille Raúl Castrolle.\nKolme eri hallintolähdettä ja yksi keskusteluista perillä oleva entinen hallintolähde kertovat yhdysvaltalaiskanava CNN:lle, että Yhdysvaltain hallinto on laatimassa korkean tason suunnitelmia mahdollisesta sotilasoperaatiosta Kuubaa vastaan.\nTavoitteet ja aikataulu epäselviä\nCNN:n tietojen mukaan suunnitellun operaation tavoitteet ja mahdollinen ajankohta ovat edelleen epäselviä. Operaatiossa käytettäisiin tiettävästi erikoisjoukkojen sotilaita.\nYhdysvallat on presidentti Donald Trumpin toisella kaudella ilmoittanut toistuvasti haluavansa syrjäyttää Kuuban kommunistihallinnon.\nViime viikolla Atlantic -lehti raportoi, että sotatoimisuunnitelmat Kuuban johdon vaihtamiseksi odottavat viimeistä hyväksyntäänsä ulkoministeri Marco Rubiolta ja Trumpilta, ja että hyökkäys saattaisi toteutua jo ennen vuoden loppua.\nTrump on vähätellyt viime viikon mediatietoja ja kiistänyt, että hyökkäys olisi näin lähellä, vaikka hän ei sulkenutkaan pois sotatoimien mahdollisuutta.",
+      "original_title": "AFP:n lähde: Kuuban hallinnosta osa pyytänyt apua maanpakoon (Yle)",
+      "file": "highfiulkomaat_2026-12-18_4745a38b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti eri uutistoimistojen (AFP, CNN, NYT) välittämiä tietoja ja lähteiden väitteitä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti eri uutistoimistojen (AFP, CNN, NYT) välittämiä tietoja ja lähteiden väitteitä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Miguel Díaz-Canel",
+        "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+      },
+      {
+        "title": "Raúl Castro",
+        "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Osa Kuuban kommunistihallinnon jäsenistä on pyytänyt Yhdysvalloilta apua maanpakoon.",
+        "Yhdysvallat on ehdottanut maanpakoa Turkkiin usealle kuubalaisjohtajalle, mukaan lukien Miguel Díaz-Canelille ja Raúl Castrolle.",
+        "Yhdysvaltain hallinto laatimassa korkean tason suunnitelmia mahdollisesta sotilasoperaatiosta Kuubaa vastaan, jossa käytettäisiin erikoisjoukkoja.",
+        "Sotatoimisuunnitelmat Kuuban johdon vaihtamiseksi odottavat hyväksyntäänsä Marco Rubiolta ja Donald Trumpilta.",
+        "Donald Trump on ilmoittanut haluavansa syrjäyttää Kuuban kommunistihallinnon."
+      ],
+      "queries": [
+        "Cuban communist officials request asylum USA",
+        "US offer exile Turkey Miguel Díaz-Canel Raúl Castro",
+        "US military operation plans Cuba special forces",
+        "Marco Rubio Donald Trump Cuba regime change plans",
+        "Donald Trump remove Cuban communist government"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

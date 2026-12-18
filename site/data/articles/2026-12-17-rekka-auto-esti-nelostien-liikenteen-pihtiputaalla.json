@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-rekka-auto-esti-nelostien-liikenteen-pihtiputaalla",
+  "title": "Rekka-auto esti Nelostien liikenteen Pihtiputaalla torstain vastaisena yönä",
+  "summary": "Rekka-auto ajautui ojassa Pihtiputaalla Ilosjoentien risteyksessä torstain vastaisena yönä, jolloin sen perävaunu kääntyi poikittain tielle ja esti liikenteen kello 00.19 alkaen. Henkilöautoliikenne ohjattiin kiertotielle, mutta raskas liikenne joutui odottamaan tien avautumista kello 3.45 asti. Onnettomuudessa ei aiheutunut henkilövahinkoja, ja vetoauto vedetään ojasta myöhemmin aamulla. Samana yönä raportoitiin myös kahdesta muusta liukkaudesta johtuneesta ojaanajosta Palokassa ja Konginkankaantiellä, joissa kukaan ei loukkaantunut.",
+  "created_at": "2026-12-18T02:36:16Z",
+  "date": "2026-12-17",
+  "time": "06:55",
+  "published_at": "2026-12-17T06:55:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-17_bcfce81d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-17",
+      "time": "06:55",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3287536246&src=rss",
+      "text": "Nelostien liikenne kulkee Pihtiputaalla jälleen normaalisti, kertoo Keski-Suomen pelastuslaitos.\nRekka-auto ajautui ojaan Nelostiellä Pihtiputaalla Ilosjoentien risteyksessä torstain vastaisena yönä. Fintrafficin tieliikennekeskus lähetti ensimmäisen tiedotteen onnettomuudesta puolen yön jälkeen, kello 00.19.\nPelastuslaitoksen mukaan rekan vetoauto oli ojassa, ja sen perävaunu kääntyi poikittain tielle ja esti liikenteen. Onnettomuudesta ei aiheutunut henkilövahinkoja.\nPelastuslaitos ohjasi henkilöautoliikenteen kiertotielle Ilosjoentien kautta, mutta raskas liikenne joutui odottamaan Nelostien avautumista.\nPerävaunu saatiin pois onnettomuuspaikalta ja Nelostie avautui liikenteelle kello 3.45, kertoo päivystävä palomestari Rudolf Hirvonen Keski-Suomen pelastuslaitokselta.\nRekan vetoauto vedetään Hirvosen mukaan ojasta myöhemmin aamulla.\nYön aikana pelastuslaitoksen tietoon tuli kaksi muutakin ilmeisesti liukkaasta kelistä johtunutta onnettomuutta.\nHirvonen kertoo, että Nelostiellä Palokassa henkilöauto pyörähti ojaan kello 23:n jälkeen ja tuntia myöhemmin henkilöauto ajoi ojaan Konginkankaantiellä. Kukaan ei loukkaantunut.",
+      "original_title": "Nelostien liikenne kulkee jälleen Pihtiputaalla – valtatie oli yöllä poikki yli kolme tuntia (Yle)",
+      "file": "highfikeskisuomi_2026-12-17_bcfce81d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja sen vaikutuksista, perustuen pelastuslaitoksen tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja sen vaikutuksista, perustuen pelastuslaitoksen tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish national road 4",
+        "url": "https://en.wikipedia.org/wiki/Finnish_national_road_4"
+      },
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      },
+      {
+        "title": "List of geodesists",
+        "url": "https://en.wikipedia.org/wiki/List_of_geodesists"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Rekka-auto ajautui ojaan Nelostiellä Pihtiputaalla Ilosjoentien risteyksessä torstain vastaisena yönä.",
+        "Rekan perävaunu esti liikenteen Nelotiellä kello 00.19 ja kello 3.45 välisenä aikana.",
+        "Onnettomuudesta ei aiheutunut henkilövahinkoja.",
+        "Nelotiellä Palokassa henkilöauto ajoi ojaan kello 23 jälkeen.",
+        "Henkilöauto ajoi ojaan Konginkankaantiellä noin kello 00."
+      ],
+      "queries": [
+        "rekka-auto ojaan Nelostie Pihtiputaa Ilosjoentie",
+        "Nelostie liikennekatko Pihtiputaa torstai",
+        "henkilöauto ojaan Nelostie Palokassa",
+        "henkilöauto ojaan Konginkankaantie"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

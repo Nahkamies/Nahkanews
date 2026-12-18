@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-muumiaiheinen-jaaveistosnayttely-avautuu-leppavirralla",
+  "title": "Muumiaiheinen jääveistosnäyttely avautuu Leppävirralla joulupäivänä",
+  "summary": "Leppävirran hiihtoareenalla avataan joulupäivänä perinteinen muumien jäämaailma, joka perustuu tällä kertaa Taikurin hattu -tarinaan. Vuodesta 2018 lähtien vuosittain toteutettavaa näyttelyä rakentavat kansainväliset ammattilaiset ja paikalliset tekijät, kuten Anssi Kuosa.",
+  "created_at": "2026-12-18T02:31:37Z",
+  "date": "2026-12-18",
+  "time": "02:00",
+  "published_at": "2026-12-18T02:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-18_c84653cf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-18",
+      "time": "02:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3287908393&src=rss",
+      "text": "Veistäjät loihtivat muumit esiin Lapin jäästä\nMuumien jäämaailma avautuu Leppävirralla taas joulupäivänä. Tällä kertaa Taikurin hattu -tarinaan perustuvaa näyttelyä rakentavat kansainvälisten ammattilaisten rinnalla myös paikalliset tekijät.\nAnssi Kuosa katselee ympärilleen Leppävirran hiihtoareenalla. Hän on juuri kuullut Leppävirran kunnan suunnitelmista tarjota tilaa datakeskuksen käyttöön. Nyt kyse on kuitenkin jääveistoksista, joita Kuosa on ollut tekemässä Vokkolan kallion uumeniin jo vuosia. Ensimmäinen muumiaiheinen jääveistosnäyttely avattiin tapaninpäivänä 2018, ja siitä pitäen muumeja on veistetty Leppävirralla jäälohkareista joka vuosi.",
+      "original_title": "Veistäjät loihtivat muumit esiin Lapin jäästä (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-18_c84653cf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti Leppävirran jääveistonäyttelystä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti Leppävirran jääveistonäyttelystä."
+    },
+    "wikipedia": [
+      {
+        "title": "Moomins",
+        "url": "https://en.wikipedia.org/wiki/Moomins"
+      },
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      },
+      {
+        "title": "2023 Finnish Cup",
+        "url": "https://en.wikipedia.org/wiki/2023_Finnish_Cup"
+      },
+      {
+        "title": "Finn Family Moomintroll",
+        "url": "https://en.wikipedia.org/wiki/Finn_Family_Moomintroll"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Muumien jäämaailma-näyttely avautuu Leppävirralla joulupäivänä.",
+        "Nykyinen näyttely perustuu Taikurin hattu -tarinaan.",
+        "Näyttelyä rakentavat kansainväliset ammattilaiset ja paikalliset tekijät.",
+        "Leppävirran kunta on suunnitellut tarjota tilaa datakeskuksen käyttöön.",
+        "Ensimmäinen muumiaiheinen jääveistosnäyttely avattiin Leppävirralla tapaninpäivänä 2018."
+      ],
+      "queries": [
+        "Muumien jäämaailma näyttely Leppävirta joulupäivä",
+        "Muumien jäämaailma Taikurin hattu näyttely",
+        "Muumien jäämaailma näyttely rakentajat Leppävirta",
+        "Leppävirran kunta datakeskus tila",
+        "Leppävirta muumiaiheinen jääveistosnäyttely 2018"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

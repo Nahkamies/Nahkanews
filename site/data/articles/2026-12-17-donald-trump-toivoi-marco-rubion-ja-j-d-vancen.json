@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-donald-trump-toivoi-marco-rubion-ja-j-d-vancen",
+  "title": "Donald Trump toivoi Marco Rubion ja J. D. Vancen asettumista ehdolle vuoden 2028 vaaleissa",
+  "summary": "Yhdysvaltain presidentti Donald Trump totesi Miamissa järjestetyssä America Business Forum -tapahtumassa, että ulkoministeri Marco Rubio ja varapresidentti J. D. Vance muodostaisivat vahvan ehdokaskaksikon vuoden 2028 presidentinvaaleissa. Trump ei täsmentänyt, kumpi heistä toimisi presidenttiehdokkaana. Kumpikaan ei ole vielä ilmoittautunut ehdolle, ja republikaanien marraskuun välivaalitappiot ovat herättäneet keskustelua siitä, haluavatko äänestäjät seuraavaksi presidentiksi Trumpin hallintoon tiiviisti sidoksisen henkilön. Trump ei voi perustuslain vuoksi asettua ehdolle kolmannella kertaa.",
+  "created_at": "2026-12-18T02:34:44Z",
+  "date": "2026-12-17",
+  "time": "22:35",
+  "published_at": "2026-12-17T22:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-17_122ccfdd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-17",
+      "time": "22:35",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3287820182&src=rss",
+      "text": "Yhdysvaltain presidentin Donald Trumpin mukaan olisi hienoa, jos ulkoministeri Marco Rubio ja varapresidentti J. D. Vance olisivat yhdessä ehdolla vuoden 2028 presidentinvaaleissa.\nTrump kommentoi asiaa puhelinhaastattelussa America Business Forum -tapahtumassa Miamissa.\n– Olisi hienoa, jos he asettuisivat yhdessä ehdolle. Kuka voisi voittaa sellaisen ehdokaskaksikon, Trump sanoi.\nRepublikaanipresidentti ei kuitenkaan täsmentänyt, kumpaa hän suosisi presidentiksi ja kumpaa vuorostaan varapresidentiksi.\nAiemmin Trump on sanonut olevan liian aikaista kommentoida mahdollista ehdokasasettelua seuraavia presidentinvaaleja ajatellen.\nRubio tai Vance eivät ole ilmoittautuneet presidenttikisaan, joskin molempien nimiä on pidetty esillä eri spekulaatioissa. Molempien on arveltu harkitsevan ehdokkuutta vakavasti. Republikaanien raskas tappio marraskuun kongressin välivaaleissa on kuitenkin aiheuttanut pohdintaa, haluavatko äänestäjät seuraavaksi presidentiksi henkilön, joka on tiiviisti sidoksissa Trumpin hallintoon.\nYhdysvalloissa järjestetään aikataulun mukaiset presidentinvaalit marraskuussa 2028.\nTrump on parhaillaan presidenttinä toista ja viimeistä kauttaan, eikä hän perustuslain mukaan voi asettua enää ehdolle.\nLähteet: Reuters, AFP",
+      "original_title": "Trump: Olisi hienoa, jos Rubio ja Vance asettuisivat ehdolle (Yle)",
+      "file": "highfiulkomaat_2026-12-17_122ccfdd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Donald Trumpin sanomista ja toistaa faktat ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Donald Trumpin sanomista ja toistaa faktat ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Marco Rubio",
+        "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump totesi puhelinhaastattelussa America Business Forum -tapahtumassa Miamissa, että olisi hienoa, jos Marco Rubio ja J. D. Vance asettuisivat yhdessä ehdolle vuoden 2028 presidentinvaaleissa.",
+        "Marco Rubio tai J. D. Vance eivät ole ilmoittautuneet vuoden 2028 presidenttikisaan.",
+        "Yhdysvaltain presidentinvaalit järjestetään marraskuussa 2028.",
+        "Donald Trump on presidenttinä toista ja viimeistä kauttaan.",
+        "Yhdysvaltain perustuslaki estää Donald Trumpia asettumasta uudelleen ehdolle."
+      ],
+      "queries": [
+        "Donald Trump America Business Forum Miami Rubio Vance",
+        "Marco Rubio JD Vance 2028 presidential candidacy",
+        "US presidential election November 2028",
+        "Donald Trump second presidential term limit",
+        "US Constitution presidential term limits Donald Trump"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

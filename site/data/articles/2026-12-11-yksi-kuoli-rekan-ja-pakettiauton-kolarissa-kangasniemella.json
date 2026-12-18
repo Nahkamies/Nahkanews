@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-11-yksi-kuoli-rekan-ja-pakettiauton-kolarissa-kangasniemella",
+  "title": "Yksi kuoli rekan ja pakettiauton kolarissa Kangasniemellä",
+  "summary": "Valtatie 13:lla Kangasniemellä tapahtuneessa liikenneonnettomuudessa 11. joulukuuta kuoli keski-ikäinen pakettiauton kuljettaja ja rekan kuljettaja loukkaantui. Onnettomuus sattui, kun Jyväskylän suuntaan kulkenut pakettiauto ohjautui tuntemattomasta syystä vastaantulijoiden kaistalle ja törmäsi yhdistelmäajoneuvoon. Poliisi tutkii tapausta törkeänä liikenneturvallisuuden vaarantamisena. Tie oli onnettomuushetkellä talvisen kuiva ja lumeton. Onnettomuuspaikalla suoritetut rekan nostotyöt viivästyivät pientareelle valuneen öljyn vuoksi, ja Kangasniemen kunta joutui vaihtamaan alueen maa-ainesta.",
+  "created_at": "2026-12-18T02:42:05Z",
+  "date": "2026-12-11",
+  "time": "11:50",
+  "published_at": "2026-12-11T11:50:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfietelasavo_2026-12-11_2f41bf03.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-11",
+      "time": "11:50",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3285215567&src=rss",
+      "text": "Poliisi tutkii Kangasniemellä sattunutta liikenneonnettomuutta törkeänä liikenneturvallisuuden vaarantamisena.\nJyväskylän suuntaan matkalla ollut pakettiauto ohjautui poliisin mukaan toistaiseksi tuntemattomasta syystä vastaantulijoiden kaistalle ja törmäsi yhdistelmäajoneuvon etuosaan. Pakettiautossa yksin ollut keski-ikäinen kuljettaja kuoli ja rekan kuljettaja loukkaantui.\nOnnettomuus tapahtui yöllä 11. päivä joulukuuta valtatie 13:lla Kangasniemellä. Poliisin mukaan tapahtuma-aikaan tie oli talvisen kuiva ja lumeton.\nTie onnettomuuspaikalla oli kokonaan poikki yöllä.\nVarhain perjantaiaamuna alkanut rekan nostotyö jatkui vielä puolenpäivän jälkeen.\nEtelä-Savon pelastuslaitoksen päivystävä palomestari Eero Aho kertoo pientareelle valuneen öljyn hidastaneen nostotyötä.\n– Kangasniemen kunta on järjestänyt paikalle kuorma-auton ja kaivinkoneen, jotta maa-ainesta vaihdetaan.\nPelastuslaitoksen mukaan öljy ei aiheuta välitöntä vaaraa ympäristölle.\nPoliisi on tehnyt onnettomuuspaikalla teknistä tutkintaa. Poliisi ei tiedota asiasta enempää.\nKorjaus 11.12.2026 13:14\nRekan nostotyö on jatkunut onnettomuuspaikalla varhaisaamusta yli puolenpäivän. Uutisessa luki aiemmin, että nostotöitä olisi tehty aamupäivällä.\nYle noudattaa sisällöissään Journalistin ohjeita ja Ylen eettisiä ohjeita.",
+      "original_title": "Yksi kuoli rekan ja pakettiauton kolarissa Kangasniemellä – poliisi tutkii törkeänä liikenneturvallisuuden vaarantamisena (Yle)",
+      "file": "highfietelasavo_2026-12-11_2f41bf03.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta, joka perustuu poliisin ja pelastuslaitoksen antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta, joka perustuu poliisin ja pelastuslaitoksen antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Eero Aho",
+        "url": "https://en.wikipedia.org/wiki/Eero_Aho"
+      },
+      {
+        "title": "Kangasniemi",
+        "url": "https://en.wikipedia.org/wiki/Kangasniemi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kangasniemellä tapahtui rekan ja pakettiauton välinen liikenneonnettomuus valtatie 13:lla yöllä 11. joulukuuta.",
+        "Pakettiauton keski-ikäinen kuljettaja kuoli ja rekan kuljettaja loukkaantui.",
+        "Poliisi tutkii onnettomuutta törkeänä liikenneturvallisuuden vaarantamisena.",
+        "Pakettiauto ohjautui vastaantulijoiden kaistalle ja törmäsi yhdistelmäajoneuvon etuosaan.",
+        "Tie oli onnettomuushetkellä talvisen kuiva ja lumeton."
+      ],
+      "queries": [
+        "liikenneonnettomuus Kangasniemi valtatie 13 11. joulukuuta",
+        "Kangasniemi rekan ja pakettiauton kolari joulukuu",
+        "poliisi törkeä liikenneturvallisuuden vaarantaminen Kangasniemi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
