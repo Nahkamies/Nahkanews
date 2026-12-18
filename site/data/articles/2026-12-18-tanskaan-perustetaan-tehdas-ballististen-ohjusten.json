@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-tanskaan-perustetaan-tehdas-ballististen-ohjusten",
+  "title": "Tanskaan perustetaan tehdas ballististen ohjusten torjuntaohjusten valmistukseen",
+  "summary": "Tanskaan perustetaan ranskalais-italialaisen MBDA-yhtiön tehdas Aster 30 -ohjusten tuottamiseksi SAMP/T NG -ilmatorjuntajärjestelmiä varten. Järjestelmä on suunniteltu torjumaan ballistisia ja hypersonisia ohjuksia 150 kilometrin säteellä ja 25 kilometrin korkeudessa. Ukraina on sopinut kahdeksan järjestelmän hankinnasta Ranskan ja Italian kanssa, ja Tanska on myös tilannut useita järjestelmiä. Ukrainaan toimitetaan Ground Fire 300 -tutka vielä tämän vuoden aikana ja varsinaiset ohjuspattereit ensi vuonna, jolloin Ukrainasta tulee järjestelmän ensimmäinen tositilanteen käyttäjä. Tehtaan tarkkaa sijaintia tai tuotannon alkamisajankohtaa ei ole vielä ilmoitettu.",
+  "created_at": "2026-12-18T21:30:44Z",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "published_at": "2026-12-18T12:00:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-18_d5c7ce8a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-18",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3288039555&src=rss",
+      "text": "Tanskaan perustetaan tehdas tuottamaan Aster 30 -ohjuksia ranskalais-italialaiselle MBDA-yhtiölle. Yhtiö valmistaa SAMP/T NG -ilmatorjuntajärjestelmiä.\nAsiasta kertoo Tanskan yleisradio DR.\nToistaiseksi ei tiedetä, mille paikkakunnalle tehdas tulee tai milloin se alkaa tuottaa ohjuksia.\nSAMP/T NG -järjestelmän toivotaan tuovan helpotusta Ukrainalle, kun se yrittää torjua Venäjän ballistisia ohjuksia. Ukraina on sopinut Ranskan ja Italian kanssa kaikkiaan kahdeksan SAMP/T NG -järjestelmän hankkimisesta. Myös Tanska on tilannut useita järjestelmiä.\nJärjestelmään liittyvä Ground Fire 300 -tutka on määrä toimittaa Ukrainaan vielä tämän vuoden aikana ja varsinaisten ohjuspattereiden toimitus tapahtuu ensi vuonna, kertoo Militarnyi-lehti.\nUkrainasta tulisi järjestelmän ensimmäinen tositilanteen käyttäjä.\nUkrainalla on jo käytössään SAMP/T -järjestelmän vanhempia versioita, joita käytetään droonien, lentokoneiden ja risteilyohjusten torjumiseen.\nSAMP/T:n NG-versio (New Generation) on suunniteltu nimenomaan ballistisia ja hypersonisia ohjuksia vastaan. Sen ohjukset yltävät 25 kilometrin korkeuteen ja pystyvät toimimaan 150 kilometrin säteellä.",
+      "original_title": "Tanskaan perustetaan tehdas tuottamaan ballististen ohjusten torjuntaohjuksia (Yle)",
+      "file": "highfiukraina_2026-12-18_d5c7ce8a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi uudesta tehtaasta ja ohjusjärjestelmistä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi uudesta tehtaasta ja ohjusjärjestelmistä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Aster (missile family)",
+        "url": "https://en.wikipedia.org/wiki/Aster_(missile_family)"
+      },
+      {
+        "title": "MBDA",
+        "url": "https://en.wikipedia.org/wiki/MBDA"
+      },
+      {
+        "title": "SAMP/T",
+        "url": "https://en.wikipedia.org/wiki/SAMP%2FT"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Taxonomy",
+        "url": "https://en.wikipedia.org/wiki/Taxonomy"
+      },
+      {
+        "title": "Italy",
+        "url": "https://en.wikipedia.org/wiki/Italy"
+      },
+      {
+        "title": "Royal Danish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Royal_Danish_Air_Force"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tanskaan perustetaan Aster 30 -ohjusten tehdas ranskalais-italialaiselle MBDA-yhtiölle.",
+        "Ukraina on sopinut Ranskan ja Italian kanssa kahdeksan SAMP/T NG -järjestelmän hankkimisesta.",
+        "Tanska on tilannut useita SAMP/T NG -järjestelmiä.",
+        "Ground Fire 300 -tutka on määrä toimittaa Ukrainaan vuoden 2024 aikana ja ohjuspattereiden toimitus ensi vuonna.",
+        "SAMP/T NG -järjestelmän ohjukset yltävät 25 kilometrin korkeuteen ja toimivat 150 kilometrin säteellä."
+      ],
+      "queries": [
+        "MBDA Aster 30 factory Denmark",
+        "Ukraine France Italy SAMP/T NG agreement",
+        "Denmark SAMP/T NG order",
+        "Ground Fire 300 radar Ukraine delivery 2024",
+        "SAMP/T NG missile range altitude specifications"
+      ],
+      "results": [
+        {
+          "title": "Denmark plans plant to produce Aster 30 missiles for MBDA",
+          "url": "https://www.today.az/news/regions/271899.html",
+          "snippet": "21 hours ago · Denmark is planning to build a factory for French-Italian defence company MBDA to manufacture Aster 30 missiles used in the next-generation SAMP/T NG air defence system. The location of the facility and the start date of production have not yet been determined. The new systems are designed to counter ballistic and hypersonic missiles."
+        },
+        {
+          "title": "Denmark To Produce Aster 30 Missiles and Purchase Additional ...",
+          "url": "https://militarnyi.com/en/news/denmark-to-produce-aster-30-missiles-and-purchase-additional-sampt-ng-system/",
+          "snippet": "21 hours ago · Denmark and France have agreed to produce Aster 30 anti-aircraft missiles on Danish territory, and the Danish government will additionally purchase a SAMP/T NG anti-aircraft missile system worth approximately €1.07 billion. This was reported by the Danish media outlets DR and TV 2."
+        },
+        {
+          "title": "European missile giant to establish production in Denmark",
+          "url": "https://www.defencenordic.com/article/view/1263032/european_missile_giant_to_establish_production_in_denmark",
+          "snippet": "21 hours ago · MBDA is set to manufacture Aster 30 missiles on Danish soil, while Denmark's largest defence company, Terma, is reportedly in talks over its involvement"
+        },
+        {
+          "title": "ASTER Family - MBDA",
+          "url": "https://www.mbda-systems.com/products/area-protection/aster-family",
+          "snippet": "The ASTER family comprises ASTER 15 for short to medium-range missions, and ASTER 30 and its evolutions including ASTER 30 B1 and ASTER B1NT for short to long-range interception."
+        },
+        {
+          "title": "Denmark chooses European SAMP/T NG to protect its sky | MBDA",
+          "url": "https://www.mbda-systems.com/denmark-chooses-european-sampt-ng-protect-its-sky",
+          "snippet": "Oct 8, 2025 · European cooperation at the heart of MBDA’s DNA The SAMP/T NG system has been developed through a cooperation between Italy and France, and utilizes the ASTER family of missiles (ASTER 30 B1 and ASTER B1NT) that are the cornerstone of Europe’s land and naval based missile defence."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet tukevat väitteitä Aster 30 -tehtaan perustamisesta Tanskaan MBDA:lle, SAMP/T NG -järjestelmän tarkoituksesta (ballistiset ja hypersoniset ohjukset) sekä tiedon puuttumisesta tehtaan sijainnista ja aikataulusta. DR mainitaan lähteenä.\n\n**2. Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät vahvista artikkelin teknisiä yksityiskohtia (korkeus 25 km, säde 150 km) tai Ukrainan hankintamääriä (8 järjestelmää).\n\n**3. Puuttuvat tiedot:** Lähteissä mainitaan Tanskan ostavan järjestelmää noin 1,07 miljardilla eurolla ja tanskalaisen Terma-yhtiön mahdollisesta osallisuudesta. Ukrainaan liittyvät toimitusaikataulut (Ground Fire 300) ja Militarnyi-lehden tiedot puuttuvat verkkolähteistä.\n\n**4. Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä ja vahvistavat Tanskan ja MBDA:n välisen sopimuksen.\n\n**5. Yleisarvio:** Artikkeli on pääpiirteissään luotettava, sillä sen keskeisin uutinen (tehdas Tanskaan) on vahvistettu useista lähteistä. Ukrainaan liittyvät yksityiskohdat on haettu erillisestä lähteestä (Militarnyi), jota ei ollut mukana vertailulähteissä, mutta ne eivät ole ristiriidassa muiden tietojen kanssa."
+    }
+  }
+}

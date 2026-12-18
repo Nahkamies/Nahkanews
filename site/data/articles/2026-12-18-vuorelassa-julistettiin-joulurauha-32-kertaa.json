@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-vuorelassa-julistettiin-joulurauha-32-kertaa",
+  "title": "Vuorelassa julistettiin joulurauha 32. kertaa",
+  "summary": "Vuorelan Simpanrannassa järjestettiin perjantaina perinteinen joulurauhan julistus, jota on vietetty alueella jo 32 kertaa. Tapahtumassa vierailivat myös puolisentoista vuotta sitten Siilinjärvelle muuttaneet Eila ja Toimi Kinnunen, jotka kuuntelivat julistusta ensimmäistä kertaa.",
+  "created_at": "2026-12-18T21:27:03Z",
+  "date": "2026-12-18",
+  "time": "19:59",
+  "published_at": "2026-12-18T19:59:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-18_01041e22.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-18",
+      "time": "19:59",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288219661&src=rss",
+      "text": "Vuorelassa julistettiin joulurauha jo 32. kertaa\nPuolisentoista vuotta sitten siilinjärveläistyneet Eila ja Toimi Kinnunen kävivät perjantaina kuuntelemassa joulurauhan julistusta ensimmäistä kertaa sekä nykyisessä asuinpaikassaan että elämässään Vuorelan Simpanrannassa.\nVain tilaajille",
+      "original_title": "Vuorelassa julistettiin joulurauha jo 32. kertaa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-18_01041e22.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti paikallisesta tapahtumasta ja sen osallistujista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti paikallisesta tapahtumasta ja sen osallistujista."
+    },
+    "wikipedia": [
+      {
+        "title": "Vuorela",
+        "url": "https://en.wikipedia.org/wiki/Vuorela"
+      },
+      {
+        "title": "After the Fall of Man",
+        "url": "https://en.wikipedia.org/wiki/After_the_Fall_of_Man"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vuorelassa julistettiin joulurauha 32. kertaa.",
+        "Eila ja Toimi Kinnunen muuttivat Siilinjärvelle noin puolentoista vuotta sitten.",
+        "Eila ja Toimi Kinnunen olivat paikalla joulurauhan julistuksessa Vuorelan Simpanrannassa perjantaina."
+      ],
+      "queries": [
+        "Vuorela joulurauhan julistus 32. kerta",
+        "Eila ja Toimi Kinnunen Siilinjärvi",
+        "joulurauhan julistus Vuorelan Simpanranta"
+      ],
+      "results": [
+        {
+          "title": "Tmi E Kinnunen Company Profile | SIILINJÄRVI, Pohjois-Savo ...",
+          "url": "https://www.dnb.com/business-directory/company-profiles.tmi_e_kinnunen.67984948da217f9524f831ca6379e491.html",
+          "snippet": "Find company research, competitor information, contact details & financial data for Tmi E Kinnunen of SIILINJÄRVI, Pohjois-Savo. Get the latest business insights from Dun & Bradstreet."
+        },
+        {
+          "title": "KIINTEISTÖYHTYMÄ KINNUNEN EILA JA TAUNO - Dun & Bradstreet",
+          "url": "https://www.dnb.com/business-directory/company-profiles.kiinteistöyhtymä_kinnunen_eila_ja_tauno.c6d146802efce3ee71e86efa92b7db7f.html",
+          "snippet": "Find company research, competitor information, contact details & financial data for KIINTEISTÖYHTYMÄ KINNUNEN EILA JA TAUNO of PUHOS, Pohjois-Karjala. Get the latest business insights from Dun & Bradstreet."
+        },
+        {
+          "title": "Tmi E Kinnunen - Siilinjärvi - Tilitoimisto | Fonecta Caller",
+          "url": "https://www.fonecta.fi/profiili/tmi-e-kinnunen/2837221",
+          "snippet": "Jan 1, 2013 · Tmi E Kinnunen sijaitsee kunnassa Siilinjärvi. Se on perustettu 1.1.2013. Se on yksityinen elinkeinonharjoittaja, jonka toimiala on tilitoimisto. Voit selvittää sen päättäjät, taloustiedot kuten liikevaihdon ja muut yritystiedot Finderissa."
+        },
+        {
+          "title": "Eila Kinnunen, yhteystiedot: puhelinnumero ja osoite ...",
+          "url": "https://www.fonecta.fi/profiili/eila-kinnunen/7e653dedf91b28f1",
+          "snippet": "Eila Kinnunen, Simo yhteystietosivu. Täältä löydät henkilön Eila Kinnunen yhteystiedot, kuten puhelinnumeron ja osoitteen. Kirjaudu sisään ja tarkista tiedot ilmaiseksi."
+        },
+        {
+          "title": "Vuorelassa julistettiin joulurauha jo 32. kertaa",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10057764",
+          "snippet": "21 hours ago · Puolisentoista vuotta sitten siilinjärveläistyneet Eila ja Toimi Kinnunen kävivät perjantaina kuuntelemassa joulurauhan julistusta ensimmäistä kertaa sekä nykyisessä asuinpaikassaan että elämässään Vuorelan Simpanrannassa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 5 on identtinen alkuperäisen artikkelin kanssa, mikä tukee tekstin sisältöä sanasta sanaan. Lähde 1 ja 3 vahvistavat, että Siilinjärvellä toimii E. Kinnunen -niminen yritys, mikä tukee henkilöiden kytköstä kyseiseen kuntaan.\n2. **Ristiriidat:** Lähteiden välillä ei ole suoria ristiriitoja, mutta yritystietolähteet (Lähde 1–4) eivät vahvista Toimi Kinnusen henkilöllisyyttä tai joulurauhan julistusta.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin lyhyt ja katkeaa \"Vain tilaajille\" -kohtaan, joten siitä puuttuu varsinainen uutissisältö joulurauhan julistuksesta. Muut lähteet ovat yritystietoja, eivätkä ne tarjoa lisätietoa itse tapahtumasta.\n4. **Yhtenevyys:** Lähde 5 on täysin yhtenevä alkuperäisen tekstin kanssa. Muut lähteet (1–4) ovat luonteeltaan erilaisia (hakemistopalveluita) eivätkä liity uutistapahtumaan.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta uutislyhenteeltä, sillä se löytyy myös muualta (Lähde 5) ja henkilöiden asuinpaikka on linjassa julkisten yritystietojen kanssa. Itse uutisarvo on kuitenkin paikallinen ja teksti on keskeneräinen."
+    }
+  }
+}

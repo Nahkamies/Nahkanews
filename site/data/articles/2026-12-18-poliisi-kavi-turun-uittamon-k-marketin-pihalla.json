@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-poliisi-kavi-turun-uittamon-k-marketin-pihalla",
+  "title": "Poliisi kävi Turun Uittamon K-marketin pihalla sosiaalisen median huhujen vuoksi",
+  "summary": "Lounais-Suomen poliisi hälytettiin perjantai-iltana 18. joulukuuta Turun Uittamon K-marketin pihalle sosiaalisessa mediassa levinneiden huhujen perusteella. Paikalla käynyt poliisi totesi ilmoituksen perättömäksi, eikä tehtävää löytynyt.",
+  "created_at": "2026-12-18T21:17:43Z",
+  "date": "2026-12-18",
+  "time": "22:40",
+  "published_at": "2026-12-18T22:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-18_0d03d290.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-18",
+      "time": "22:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288229349&src=rss",
+      "text": "Kotimaa\nK-marketin pihalle Turussa hälytettiin poliisi – Tästä oli kyse\nIlmoitus oli perätön.\nPoliisi sai ilmoituksen Turun Uittamon K-marketin pihalle myöhään perjantai-iltana.\nPaikalla ilmeni, että ilmoitus oli perätön, Lounais-Suomen poliisista kerrotaan.\nIlmoitus sai alkunsa sosiaalisessa mediassa levinneistä huhuista.\n– Poliisi kävi paikalla eikä siellä ollut mitään tehtävää. Tyhjänpäiväisiä huhuja on kirjoiteltu, poliisin johtokeskuksesta kerrotaan.\nJuttua päivitetty tuoreilla poliisin tiedoilla 18.12. kello 22.58: Paikan päällä poliisilla ei ollut tehtävää.",
+      "original_title": "K-marketin pihalle Turussa hälytettiin poliisi – Tästä oli kyse (Iltalehti)",
+      "file": "highfikotimaa_2026-12-18_0d03d290.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin toiminnasta ja se perustuu suoraan viranomaislähteeseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin toiminnasta ja se perustuu suoraan viranomaislähteeseen."
+    },
+    "wikipedia": [
+      {
+        "title": "K. R. Market",
+        "url": "https://en.wikipedia.org/wiki/K._R._Market"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Turku",
+        "url": "https://en.wikipedia.org/wiki/Turku"
+      },
+      {
+        "title": "Subdivisions of Turku",
+        "url": "https://en.wikipedia.org/wiki/Subdivisions_of_Turku"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi hälytettiin Turun Uittamon K-marketin pihalle perjantai-iltana.",
+        "Poliisi totesi paikalla, ettei siellä ollut tehtävää ja ilmoitus oli perätön.",
+        "Ilmoitus sai alkunsa sosiaalisessa mediassa levinneistä huhuista."
+      ],
+      "queries": [
+        "poliisi Turun Uittamon K-market perjantai",
+        "Uittamon K-market poliisiperustus huhut"
+      ],
+      "results": [
+        {
+          "title": "K-market paloi Porissa – tämä epäillystä tuhopolttajasta ...",
+          "url": "https://www.is.fi/kotimaa/art-2000011714544.html",
+          "snippet": "Dec 25, 2025 · K-market paloi Porissa – tämä epäillystä tuhopolttajasta tiedetään Tuhopoltosta epäilty mies otettiin kiinni tapahtumapaikalta."
+        },
+        {
+          "title": "K-Market Uittamo | Turku - Facebook",
+          "url": "https://www.facebook.com/KMarketUittamo/",
+          "snippet": "Nov 4, 2026 · K-Market Uittamo, Turku. 1,383 followers · 410 talking about this · 110 were here. Kotoisa ja lämminhenkinen K- market sijaitsee keskellä Uittamon lähiötä, Ratsumiehenkadulla."
+        },
+        {
+          "title": "K‑Market Uittamo, Turku",
+          "url": "https://www.k-ruoka.fi/kauppa/k-market-uittamo",
+          "snippet": "Helpota arkeasi tilaamalla ruokaostokset netistä tai suunnittelemalla ostokset etukäteen. Meiltä saat aina tuoreimmat tuotteet. Nopea toimitus kotiovelle tai nouto kaupasta."
+        },
+        {
+          "title": "Yhteystiedot, K‑Market Uittamo, Turku",
+          "url": "https://www.k-ruoka.fi/kauppa/k-market-uittamo/yhteystiedot",
+          "snippet": "Helpota arkeasi tilaamalla ruokaostokset netistä tai suunnittelemalla ostokset etukäteen. Meiltä saat aina tuoreimmat tuotteet. Nopea toimitus kotiovelle tai nouto kaupasta."
+        },
+        {
+          "title": "Poliisi on ottanut yhden kiinni epäiltynä ruokakaupan ...",
+          "url": "https://yle.fi/a/74-20201449",
+          "snippet": "Dec 25, 2025 · Porissa K-market Koivistonpuistikossa syttyi varhain torstaina tulipalo. Aluksi kaupan kattorakenteet olivat tulessa, minkä jälkeen koko rakennus oli täydessä palossa. Lounais-Suomen poliisi kertoo tiedotteessaan ottaneensa yhden henkilön kiinni kauppaliikkeen tulipaloon liittyen. Miestä epäillään törkeästä tuhotyöstä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 2, 3 ja 4 vahvistavat, että Turun Uittamossa sijaitsee K-market.\n2. **Ristiriidat:** Lähteissä ei ole tietoa Turun Uittamon poliisihälytyksestä, joten väitteitä ei voida vahvistaa tai kumota.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita Porin K-marketin tulipaloa, joka esiintyy lähteissä 1 ja 5. Nämä tapahtumat ovat kuitenkin eri kaupungeissa ja eri tyyppisiä.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 5 ovat yhteneviä ja kertovat Porin tulipalosta. Lähteet 2–4 ovat kaupan markkinointimateriaalia ja vahvistavat vain liikkeen olemassaolon.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella vahvistaa, sillä annetut verkkolähteet eivät käsittele kyseistä poliisihälytystä. Lähteet 1 ja 5 koskevat eri tapausta Porissa. Artikkeli vaikuttaa kuitenkin tyypilliseltä uutislyhyeltä, ja sen tiedot (paikka ja poliisin kommentit) ovat loogisia, vaikka niille ei tässä löytynyt suoraa tukea.\n\n**Tuomio:** Todistusaineisto on riittämätön vahvistamaan artikkelin väitteet, mutta ei myöskään osoittamaan niitä vääriksi."
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-joukkotappelu-helsingin-kalliossa-perjantai-iltana",
+  "title": "Joukkotappelu Helsingin Kalliossa perjantai-iltana",
+  "summary": "Helsingin Kalliossa puhkesi perjantai-iltana kello 18.38 raju joukkotappelu Fleminginkadulla ja Kaarlenkadulla, jossa kymmenkunta nuorta mukiloi toisiaan nyrkein. Poliisi sai ilmoituksen tapahtumista ja saapui nopeasti paikalle, mutta riitapukareita ei enää tavoitettu. Tapauksesta ei ole kirjattu rikosilmoitusta, eikä poliisilla ole asiasta lisätietoja.",
+  "created_at": "2026-12-18T21:23:17Z",
+  "date": "2026-12-18",
+  "time": "21:30",
+  "published_at": "2026-12-18T21:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-18_86104ca1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-18",
+      "time": "21:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288209598&src=rss",
+      "text": "Kotimaa\nHelsingissä puhkesi raju joukkotappelu\nPoliisi ei tavoittanut riitapukareita.\nHelsingin Kalliossa puhkesi perjantai-iltana joukkotappelu.\nIltalehden lukijan kuvaamalla videolla näkee, miten kymmenkunta nuorta mukiloi toisiaan nyrkein Fleminginkadulla.\nHelsingin poliisin johtokeskuksesta kerrotaan, että poliisi sai ilmoituksen tappelusta viereisellä Kaarlenkadulla kello 18.38.\n– Poliisi oli nopeasti paikalla, mutta siitä huolimatta paikalla ei enää ollut ketään, johtokeskuksesta kerrotaan.\nPoliisin mukaan asiasta ei ole kirjattu rikosilmoitusta. Poliisilla ei ole enempää tietoja tapahtuneesta.",
+      "original_title": "Helsingissä puhkesi raju joukkotappelu (Iltalehti)",
+      "file": "highfikotimaa_2026-12-18_86104ca1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu poliisin tiedotteeseen ja silminnäkijän materiaaliin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu poliisin tiedotteeseen ja silminnäkijän materiaaliin."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Kallio",
+        "url": "https://en.wikipedia.org/wiki/Kallio"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "List of school attacks in Finland",
+        "url": "https://en.wikipedia.org/wiki/List_of_school_attacks_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Kalliossa puhkesi perjantai-iltana joukkotappelu.",
+        "Fleminginkadulla kymmenkunta nuorta mukiloi toisiaan nyrkein.",
+        "Helsingin poliisin johtokeskus sai ilmoituksen tappelusta Kaarlenkadulla kello 18.38.",
+        "Poliisi ei tavoittanut tappelun osapuolia paikalla.",
+        "Asiasta ei ole kirjattu rikosilmoitusta."
+      ],
+      "queries": [
+        "joukkotappelu Kallio Fleminginkatu perjantai",
+        "poliisi Kaarlenkatu tappelu 18.38"
+      ],
+      "results": [
+        {
+          "title": "Gastro Cafe Kallio",
+          "url": "https://www.gastrocafe.fi/",
+          "snippet": "Gastro Cafe Kallio / Common Table Oy Fleminginkatu 7 , 00530 HKI Puhelinnumero: +358 50 309 0612 Sähköposti: myynti (ät) commontable.fi"
+        },
+        {
+          "title": "WINO - Viiniä ja ruokaa keskellä Kalliota - Fleminginkatu 11 ...",
+          "url": "https://www.wino.fi/",
+          "snippet": "Fleminginkatu 11, Helsinki ... Wino on ravintola ja viinibaari Karhupuiston kupeessa, keskellä Kalliota. Winossa rento ja konstailematon asenne kulkevat käsi kädessä ainutlaatuisen viinivalikoiman sekä herkullisen bistroruoan kanssa."
+        },
+        {
+          "title": "Ravintolat - Döner HarjuKallio - Green HippoKallio - Green HippoGastro Cafe Kallio - CoffeeguideGASTRO CAFE KALLIO - Updated November 2026 - 11 Photos ... - Yelp",
+          "url": "https://donerharju.fi/ravintolat/",
+          "snippet": "Fleminginkatu 23, 00500 Helsinki 0451805868 / noutotilaukset myös puhelimitse! flemari@donerharju.fi ma-ti 11-21.30 ke-to 11-22.30 pe-la 11-23.30 su 12-21.00 Erityisaukioloajat: 6.1. 12-21 Viimeiset tilaukset keittiöön 30 min ennen sulkemista. See full list on donerharju.fi Kauppakeskus Citycenter, 2 krs. Kaivokatu 8, 00100 Helsinki 0503052559 / noutotilaukset myös puhelimitse! city@donerharju.fi ma-to 11-21 pe-la 11-22 su 12-20 Erityisaukioloajat: 6.1. 12-20 Viimeiset tilaukset keittiöön 30 min"
+        },
+        {
+          "title": "Kallio - Green Hippo",
+          "url": "https://www.greenhippocafe.rocks/en/locations/kallio",
+          "snippet": "Green Hippo Kallio, located at Fleminginkatu 10, brings our fresh, satisfying food to the heart of Kallio in a relaxed and welcoming setting by Fleminginaukio. Our menu focuses on balanced, vibrant dishes that are easy to enjoy and suited for a range of dietary preferences, including vegetarian, vegan, and gluten-free options, making it easy ..."
+        },
+        {
+          "title": "Kallio - Green Hippo",
+          "url": "https://www.greenhippocafe.rocks/locations/kallio",
+          "snippet": "Green Hippo Kallio sijaitsee osoitteessa Fleminginkatu 10, aivan Fleminginaukion laidalla. Tarjoamme raikasta ja täyttävää ruokaa rennossa ja viihtyisässä ympäristössä Kallion sydämessä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue artikkelin väittämät joukkotappelusta, poliisin toiminnasta tai tapahtumapaikasta.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä ne eivät käsittele uutistapahtumaa.\n3. **Puutteet:** Alkuperäinen artikkeli kertoo tappelusta, kun taas lähteet ovat ravintoloiden yhteystietoja ja kuvauksia Fleminginkadulla. Lähteet eivät tarjoa mitään uutiseen liittyvää lisätietoa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki listaavat Fleminginkadulla sijaitsevia yrityksiä.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Lähteet ovat täysin epäolennaisia uutisen sisällön kannalta (ne ovat yrityshakemistoja, eivät uutislähteitä). Tämän perusteella artikkelin luotettavuutta ei voida vahvistaa, vaan se jää täysin tukematta."
+    }
+  }
+}

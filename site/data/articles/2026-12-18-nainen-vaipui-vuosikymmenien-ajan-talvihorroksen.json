@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-nainen-vaipui-vuosikymmenien-ajan-talvihorroksen",
+  "title": "Nainen vaipui vuosikymmenien ajan talvihorroksen kaltaiseen tilaan",
+  "summary": "Amsterdamin yliopistollisen sairaalan tutkijat ovat analysoineet harvinaista tapausta, jossa nainen vaipui aikuisikäisenä yli 30 vuoden ajan talvisin ”talviunimaiseen oireyhtymään”. Horrosjaksojen aikana naisen ruumiinlämpö laski jopa 31 asteeseen ilman elinten vajaatoimintaa, ja hän kuoli lopulta 57-vuotiaana keuhkokuumeeseen. Ruumiinavauksessa havaittiin, että potilaan hypotalamuksessa oli alhainen pitoisuus synaptofysiini-proteiinia, mikä vastaa talvihorrokseen vaipuvien eläinten biologisia merkkejä. Tutkijat selvittävät nyt potilaan perimää löytääkseen keinoja hyödyntää keinotekoista horrostilaa vakavien sairauksien hoidossa.",
+  "created_at": "2026-12-18T21:22:54Z",
+  "date": "2026-12-18",
+  "time": "21:35",
+  "published_at": "2026-12-18T21:35:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-18_f2c011cd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-18",
+      "time": "21:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288211434&src=rss",
+      "text": "Talvella monet eläimet vaipuvat talvihorrokseen. Erään naisen poikkeuksellinen tapaus muistuttaa kuitenkin samaa ilmiötä.\nTalvihorros on sopeutumiskeino, joka auttaa eläimiä selviytymään talven kylmyydestä ja vähentyneestä ravintotarjonnasta. Ihmiset eivät kuitenkaan tunnetusti vaivu talvihorrokseen, yhtä erikoista poikkeusta lukuun ottamatta.\nAmsterdamin yliopistollisen sairaalan apulaisprofessori Chun-Xia Yi kertoo tapauksesta, jossa potilas vaipui aikuisikäisenä yli 30 vuoden ajan talvisin horrostilaan, jota Yi kutsuu ”talviunimaiseksi oireyhtymäksi”. Tapauksesta uutisoi The Guardian.\nNäissä erikoisissa horrosjaksoissa naisen ruumiinlämpö laski toisinaan 31 asteeseen. Tämä johtaisi useimmilla ihmisillä elinten vajaatoimintaan, mutta kyseinen potilas toipui horroksistaan toistuvasti ilman komplikaatioita. Hän kuoli 57-vuotiaana keuhkokuumeeseen.\nRuumiinavaus paljasti potilaan hypotalamuksessa alhaiset pitoisuudet synaptofysiiniksi kutsutusta proteiinista. Samanlaista synaptofysiinin pitoisuuden laskua on havaittu talvihorrokseen vaipuvissa eläimissä.\nTutkijat selvittävät parhaillaan potilaan perimää saadaakseen lisätietoa tapauksesta. Tutkijat toivovat saavansa lisää tietoa muun muassa siitä miten keinotekoista horrostilaa voitaisiin hyödyntää vakavien sairastapauksien hoidossa.",
+      "original_title": "Outo tapaus: Nainen vaipui talvihorroksen kaltaiseen tilaan vuosikymmenien ajan (MTV Uutiset / Hyvinvointi)",
+      "file": "highfilifestyle_2026-12-18_f2c011cd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti lääketieteellisestä tapauksesta viitaten lähteisiin ja tutkimustuloksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti lääketieteellisestä tapauksesta viitaten lähteisiin ja tutkimustuloksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Xia dynasty",
+        "url": "https://en.wikipedia.org/wiki/Xia_dynasty"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Potilas vaipui aikuisikäisenä yli 30 vuoden ajan talvisin horrostilaan.",
+        "Potilaan ruumiinlämpö laski horrosjaksojen aikana toisinaan 31 asteeseen.",
+        "Potilas kuoli 57-vuotiaana keuhkokuumeeseen.",
+        "Ruumiinavaus paljasti potilaan hypotalamuksessa alhaiset pitoisuudet synaptofysiiniproteiinista.",
+        "Amsterdamin yliopistollisen sairaalan apulaisprofessori Chun-Xia Yi on tutkinut tapausta."
+      ],
+      "queries": [
+        "adult hibernation case 30 years",
+        "adult hibernation body temperature 31 degrees",
+        "adult hibernation pneumonia death 57 years",
+        "hypothalamus synaptophysin protein levels hibernation",
+        "Chun-Xia Yi Amsterdam University Medical Center hibernation"
+      ],
+      "results": [
+        {
+          "title": "Woman experienced ‘hibernation-like’ state in winter for more ...",
+          "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+          "snippet": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals"
+        },
+        {
+          "title": "Woman entered hibernation-like state during winter for more ...",
+          "url": "https://www.newscientist.com/article/2599918-woman-entered-hibernation-like-state-during-winter-for-more-than-30-years/",
+          "snippet": "A woman experienced episodes of a “hibernation-like” state – when her body temperature dropped as low as 31°C (88°F) – during the winter for more than three decades."
+        },
+        {
+          "title": "Woman entered hibernation-like state in winter for over 30 years",
+          "url": "https://www.newsnationnow.com/health/woman-hibernation-winter-30-years/",
+          "snippet": "(NewsNation) — Scientists in the Netherlands examined the brain of a woman who entered a hibernation-like state in winter for more than 30 years. Animals hibernate to conserve energy, often entering a state of hibernation during the colder months or periods of food shortages."
+        },
+        {
+          "title": "Woman diagnosed with first case of hibernation syndrome ...",
+          "url": "https://www.thesun.co.uk/health/41080840/woman-hibernates-every-winter/",
+          "snippet": "BAFFLED scientists have told how a woman went into a remarkable “hibernation-like” state every winter for more than 30 years. The unidentified woman, whose ordeal was published in a case ..."
+        },
+        {
+          "title": "Human Hibernation Mystery? Brain Clues Behind a 30-Year ...",
+          "url": "https://nixovandrol.com/article/human-hibernation-mystery-brain-clues-behind-a-30-year-winter-condition",
+          "snippet": "Could humans still carry hidden genetic mechanisms for hibernation? Researchers at Amsterdam UMC and the Netherlands Institute for Neuroscience examined the donated brain of a Dutch woman who entered a hibernation-like state every winter for over 30 years.During winter episodes, her body temperature dropped to roughly 31°C (87.8°F) with slowed movement and reduced responsiveness—yet she ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia artikkelin väittämiä: naisen vaipuminen talvihorroksen kaltaiseen tilaan yli 30 vuoden ajan, ruumiinlämpötilan lasku 31 asteeseen, Amsterdamin yliopistollisen sairaalan (Amsterdam UMC) osallisuus sekä ilmiön vertaaminen eläinten horrokseen.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee yksityiskohtaisesti synaptofysiini-proteiinin ja kuolinsyyn (keuhkokuume), joita ei mainita lyhyissä katkelmissa. Toisaalta lähteet 4 ja 5 korostavat potilaan pysynyttä tuntemattomuutta ja hidastunutta vastekykyä, mitä artikkeli ei erikseen mainitse.\n4. **Yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä; ne raportoivat samasta lääketieteellisestä tapauksesta ja samoista perustiedoista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtaisempi kuin annetut katkelmat ja sen tiedot täsmäävät kansainvälisiin raportteihin. Se on todennäköisesti kooste laajemmasta tutkimusraportista tai The Guardianin artikkelista."
+    }
+  }
+}
