@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-yksi-kuoli-liikenneonnettomuudessa-seinajoella",
+  "title": "Yksi kuoli liikenneonnettomuudessa Seinäjoella Kyrönmaantiellä",
+  "summary": "Seinäjoella Kyrönmaantiellä tapahtuneessa liikenneonnettomuudessa on menehtynyt vuonna 1947 syntynyt kuljettaja. Henkilöauto ajautui ulos suoralta tieltä ja päätyi katolleen ojaan iltapäivällä, jolloin tieolosuhteet olivat normaalia talvikeliksi. Autossa ollut matkustaja on viety sairaalahoitoon, ja Pohjanmaan poliisi selvittää onnettomuuden syytä.",
+  "created_at": "2026-12-19T18:39:25Z",
+  "date": "2026-12-19",
+  "time": "19:50",
+  "published_at": "2026-12-19T19:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_68667189.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "19:50",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3288563888&src=rss",
+      "text": "Yksi henkilö on kuollut liikenneonnettomuudessa Seinäjoella Kyrönmaantiellä, Pohjanmaan poliisilaitos tiedottaa.\nAutossa oli onnettomuushetkellä kaksi henkilöä. Poliisin mukaan vuonna 1947 syntynyt kuljettaja menehtyi välittömästi.\nMatkustaja on viety sairaalahoitoon.\nEtelä-Pohjanmaan pelastuslaitos sai hälytyksen iltapäivällä. Päivystävän palomestarin Maria Antilan mukaan henkilöauto oli ajautunut ulos tieltä ja päätynyt katolleen ojaan.\nAntilan mukaan onnettomuuspaikalla tie on suoraa valtatietä. Tieolosuhteet hän arvioi normaaliksi talvikeliksi.\nPohjanmaan poliisi selvittää onnettomuuden syytä.",
+      "original_title": "Yksi kuoli liikenneonnettomuudessa Seinäjoella (Yle)",
+      "file": "highfikotimaa_2026-12-19_68667189.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja perustuu suoraan viranomaistiedotteisiin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja perustuu suoraan viranomaistiedotteisiin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Movement Now",
+        "url": "https://en.wikipedia.org/wiki/Movement_Now"
+      },
+      {
+        "title": "Seinäjoki",
+        "url": "https://en.wikipedia.org/wiki/Sein%C3%A4joki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liikenneonnettomuudessa Seinäjoella Kyrönmaantiellä kuoli yksi henkilö.",
+        "Autossa oli onnettomuushetkellä kaksi henkilöä.",
+        "Kuljettaja oli syntynyt vuonna 1947 ja menehtyi välittömästi.",
+        "Matkustaja on viety sairaalahoitoon.",
+        "Henkilöauto ajautui ulos suoralta valtatieltä ja päätyi katolleen ojaan."
+      ],
+      "queries": [
+        "liikenneonnettomuus Seinäjoki Kyrönmaantie",
+        "liikenneonnettomuus Seinäjoki kuollut 1947"
+      ],
+      "results": [
+        {
+          "title": "Dödlig trafikolycka på Kyrönmaantie - Polisen",
+          "url": "https://poliisi.fi/sv/-/dodlig-trafikolycka-pa-kyronmaantie",
+          "snippet": "18 hours ago · Dödlig trafikolycka på Kyrönmaantie En person omkom i en trafikolycka i Seinäjoki Strax före kl. 16 fick polisen ett larm om en trafikolycka på Kyrönmaantie i Seinäjoki. En personbil som körde längs Kyrönmaantie svängde plötsligt åt vänster av ännu okänd anledning, körde ner i diket och hamnade till slut på taket. Föraren avled omedelbart och passageraren fördes till ..."
+        },
+        {
+          "title": "Kahden henkilön kuolemaan johtanut liikenneonnettomuus ...",
+          "url": "https://poliisi.fi/-/kahden-henkilon-kuolemaan-johtanut-liikenneonnettomuus-seinajoella",
+          "snippet": "Jul 22, 2023 · Kahden henkilön kuolemaan johtanut liikenneonnettomuus Seinäjoella Suurta tilannenopeutta käyttänyt henkilöauto ajautui ulos tieltä Ruukintiellä. Kaksi henkilöä sai törmäyksessä surmansa. Poliisi sai aikaisin lauantai- aamulla tehtävän Seinäjoen Ruukintielle, jossa henkilöauto oli ajautunut ulos ajoradalta. Seinäjoen keskustan suunnasta tulleen henkilöauton kuljettaja oli ..."
+        },
+        {
+          "title": "Tilannehuone.fi - Seinäjoki: Liikenneonnettomuus, 16.12.2026 ...",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=f07db38ea3d168c4fccb207ee96646d3",
+          "snippet": "3 days ago · Tie 18, Seinäjoki. Ensitiedote liikenneonnettomuudesta. Paikka: SeinäjokiTie 18 välillä Vaasa - Jyväskylä, Seinäjoki.Tarkempi paikka: Välillä Pelmaa ..."
+        },
+        {
+          "title": "Tieliikenneonnettomuus Seinäjoki - paloasema.fi",
+          "url": "https://www.paloasema.fi/seinajoki/tieliikenneonnettomuus",
+          "snippet": "Aug 16, 2026 · Lista pelastustoimen viimeisimmistä tehtävistä nimikkeellä tieliikenneonnettomuus Seinäjoella ja lähialueilla."
+        },
+        {
+          "title": "Yksi kuoli liikenneonnettomuudessa Seinäjoella | Etelä ...",
+          "url": "https://yle.fi/a/74-20263319",
+          "snippet": "18 hours ago · Yksi henkilö on kuollut liikenneonnettomuudessa Seinäjoella Kyrönmaantiellä, Pohjanmaan poliisilaitos tiedottaa. Autossa oli onnettomuushetkellä kaksi henkilöä. Poliisin mukaan vuonna 1947 syntynyt kuljettaja menehtyi välittömästi. Matkustaja on viety sairaalahoitoon. Etelä-Pohjanmaan ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 5 tukevat lähes kaikkia artikkelin väittämistä: onnettomuus tapahtui Seinäjoella Kyrönmaantiellä, yksi henkilö (vuonna 1947 syntynyt kuljettaja) kuoli välittömästi ja matkustaja vietiin sairaalaan.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja tukevien lähteiden (1 ja 5) kanssa. Lähde 2 koskee eri onnettomuutta (Ruukintie, kaksi kuollutta), eikä se ole ristiriidassa vaan eri tapahtuma.\n3. **Puutteet:** Lähde 1 mainitsee tarkemmin, että auto kääntyi äkillisesti vasemmalle ennen ojaan joutumista.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 5 ovat täysin yhteneviä ja kuvaavat samaa tapahtumaa. Lähteet 2, 3 ja 4 viittaavat eri onnettomuuksiin tai yleisiin listoihin eri ajankohtina.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on johdonmukainen viranomaistiedotteiden (Lähde 1) ja muiden uutisraporttien (Lähde 5) kanssa."
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-henkiloauto-ajoi-raitiotiekiskoille-roihupellossa-ja",
+  "title": "Henkilöauto ajoi raitiotiekiskoille Roihupellossa ja aiheutti liikennehäiriöitä pikaratikalle",
+  "summary": "Lauantai-iltana kello 18.40 Roihupellossa tapahtunut onnettomuus, jossa henkilöauto ajoi raitiotiekiskoille, on aiheuttanut merkittäviä muutoksia pikaratikan (linja 15) liikenteeseen. HSL mukaan raitiolinjaa ajetaan kello 22 asti vain Espoon Keilaniemen ja Oulunkylän aseman välillä, eikä liikenne kulje Oulunkylän ja Itäkeskuksen välisellä osuudella. Helsingin poliisilaitos selvittää onnettomuuden syytä sekä sitä, miksi auto ajoi kiskoilla pitkän matkan ja onko tapauksesta syytä tehdä rikosilmoitus.",
+  "created_at": "2026-12-19T18:43:54Z",
+  "date": "2026-12-19",
+  "time": "19:15",
+  "published_at": "2026-12-19T19:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_c3617ee9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "19:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288553740&src=rss",
+      "text": "Pikaratikan (raitiolinja 15) reitti on merkittävästi lyhentynyt lauantai-illan ajan. HSL kertoo, että raitiolinjaa ajetaan vain Espoon Keilaniemen ja Oulunkylän aseman väliseltä matkalta kello 22:een saakka.\nPikaratikka ei tuohon asti liikennöi lainkaan Oulunkylän aseman ja Itäkeskuksen välisellä rataosuudella.\nSyynä on Roihupellossa raitiotiekiskoille ajanut henkilöauto. Henkilöäauto on paikalta otettujen kuvien ja videon perusteella ajanut hyvän matkaa kiskoja pitkin ennen kuin meno on hyytynyt.\n– Poliisi sai ilmoituksen onnettomuudesta kello 18.40. On edelleen selvityksessä, miksi onnettomuus on tapahtunut ja onko tapauksesta syytä kirjata rikosilmoitusta. Poliisiakin kiinnostaa, miksi auto on ajanut kiskoja pitkin niin pitkälle, Helsingin poliisilaitoksen viestinnästä kerrottiin Ilta-Sanomille.",
+      "original_title": "Auto kiskoilla – pikaratikka poikkeus­reitillä pitkään (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-19_c3617ee9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta liikennehäiriöstä ja poliisin tiedoista ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta liikennehäiriöstä ja poliisin tiedoista ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "HSL and HSV",
+        "url": "https://en.wikipedia.org/wiki/HSL_and_HSV"
+      },
+      {
+        "title": "Trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Trams_in_Helsinki"
+      },
+      {
+        "title": "Keilaniemi",
+        "url": "https://en.wikipedia.org/wiki/Keilaniemi"
+      },
+      {
+        "title": "Oulunkylä",
+        "url": "https://en.wikipedia.org/wiki/Oulunkyl%C3%A4"
+      },
+      {
+        "title": "Itäkeskus",
+        "url": "https://en.wikipedia.org/wiki/It%C3%A4keskus"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Raitiolinja 15 liikennöi lauantai-iltana kello 22 asti vain Keilaniemen ja Oulunkylän aseman välillä.",
+        "Pikaratikka ei liikennöi Oulunkylän aseman ja Itäkeskuksen välisellä rataosuudella kello 22 asti.",
+        "Roihupellossa henkilöauto on ajanut raitiotiekiskoille.",
+        "Poliisi sai ilmoituksen onnettomuudesta kello 18.40."
+      ],
+      "queries": [
+        "Raitiolinja 15 liikennehäiriö Keilaniemi Oulunkylä",
+        "Pikaratikka liikennekatko Oulunkylä Itäkeskus",
+        "auto raitiotiekiskoilla Roihupello",
+        "Roihupello raitiotieonnettomuus 18.40"
+      ],
+      "results": [
+        {
+          "title": "Helsinki light rail line 15 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Helsinki_light_rail_line_15",
+          "snippet": "Helsinki light rail line 15 (Finnish: Pikaraitiotie 15, Swedish: Snabbspårväg 15) is a 25-kilometre (16 mi) light rail line connecting Keilaniemi in Espoo and Itäkeskus in Helsinki, Finland."
+        },
+        {
+          "title": "15 Reitti: Aikataulut, pysäkit ja kartat – Keilaniemi (M ...",
+          "url": "https://moovitapp.com/index/fi/julkinen_liikenne-line-15-Helsinki-1084-10222-157896090-1",
+          "snippet": "15-raitiovaunulla (Keilaniemi (M)) on 34 asemaa alkaen pysäkiltä Itäkeskus Ⓜ️🛍️ ja päättyen pysäkille Keilaniemi Ⓜ️. Valitse alta mikä tahansa 15-raitiovaunun asema nähdäksesi reaaliaikaiset aikataulut ja reittikartan."
+        },
+        {
+          "title": "Light rail line 15 between Itäkeskus and Keilaniemi - HSL.fi",
+          "url": "https://www.hsl.fi/en/campaigns/light-rail",
+          "snippet": "Light rail line 15 - more comfortable travel Light rail line 15 running between Itäkeskus and Keilaniemi provides reliable and seamless links to the metro, commuter trains, buses, and Park & Ride facilities. Avoid traffic jams and enjoy completely new travel comfort and high service frequency on the light rail."
+        },
+        {
+          "title": "Meluntorjunta pikaraitiolinjan 15 reitillä - Kaupunkiliikenne Oy",
+          "url": "https://kaupunkiliikenne.fi/kaupunkiraidehankkeet-ja-kunnossapito/muut-hankkeet/meluntorjunta-pikaratikka-15-reitilla/",
+          "snippet": "Kaupunkiliikenne Oy on saamansa palautteen ja tekemiensä mittausten perusteella todennut, että joissakin kohteissa pikaraitiolinjan 15 reitin varrella raitiovaunun tuottama ääni on poikkeuksellisen kova. Koettuun meluongelmaan on tartuttu ja sitä pyritään ratkaisemaan useiden toimenpiteiden kautta, joista yksi on systemaattinen kiskojen rasvauksen tehostaminen ongelmakohdissa sekä ..."
+        },
+        {
+          "title": "15 Reitti: Aikataulut, pysäkit ja kartat – Itäkeskus (M ...",
+          "url": "https://moovitapp.com/index/fi/julkinen_liikenne-line-15-Helsinki-1084-10222-157896090-0",
+          "snippet": "15-raitiovaunulla (Itäkeskus (M)) on 34 asemaa alkaen asemalta Keilaniemi Ⓜ️ ja päättyen asemalle Itäkeskus Ⓜ️🛍️. Valitse alta mikä tahansa 15-raitiovaunun asema nähdäksesi reaaliaikaiset aikataulut ja reittikartan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2, 3 ja 5 tukevat väitettä siitä, että linja 15 kulkee normaalisti Keilaniemen ja Itäkeskuksen välillä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa kyseisestä onnettomuudesta, reittimuutoksista tai poliisin toiminnasta, joten ne eivät vahvista eikä kumoa artikkelin uutisarvoisia väitteitä.\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy ajankohtaiseen häiriötilanteeseen, kun taas lähteet ovat yleiskuvauksia linjasta tai meluntorjunnasta. Lähteistä puuttuu kaikki tieto onnettomuudesta.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä linjan reitin ja päätepysäkkien osalta.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella, sillä lähteet ovat staattisia tietosivuja (Wikipedia, HSL, Kaupunkiliikenne Oy), eivät reaaliaikaisia uutislähteitä. Artikkeli on luonteeltaan uutinen, jota ei voi tarkistaa yleisistä reittikuvauksista. Jos artikkeli on peräisin luotettavasta mediasta (Ilta-Sanomat), se on todennäköisesti oikein, mutta annetut lähteet eivät tarjoa sille faktapohjaa."
+    }
+  }
+}

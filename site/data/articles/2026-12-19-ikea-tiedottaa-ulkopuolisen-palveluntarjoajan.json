@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-ikea-tiedottaa-ulkopuolisen-palveluntarjoajan",
+  "title": "Ikea tiedottaa ulkopuolisen palveluntarjoajan tietoturvaloukkauksesta",
+  "summary": "Ikean tuotearvioita hallinnoivan ulkopuolisen palveluntarjoajan järjestelmistä on päästy käsiksi asiakkaiden henkilötietoihin luvattomasti. Loukkaus koskee asiakkaita, jotka ovat antaneet tuotearvosteluja vuonna 2024 tai sitä aiemmin, ja vuotaneita tietoja ovat olleet nimi tai nimimerkki, sähköpostiosoite sekä tiedot arvostelluista tuotteista. IKEA Suomi kertoo, että tilanne on saatu hallintaan, asiasta on ilmoitettu viranomaisille ja selvitystyöt jatkuvat asiantuntijoiden avustuksella. Asiakkaiden ei tarvitse ryhtyä välittömiin toimenpiteisiin, mutta heitä kehotetaan suhtautumaan varauksella epäilyttäviin sähköpostiviesteihin ja tuntemattomiin linkkeihin.",
+  "created_at": "2026-12-19T18:39:57Z",
+  "date": "2026-12-19",
+  "time": "19:47",
+  "published_at": "2026-12-19T19:47:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-19_b1ddb484.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-19",
+      "time": "19:47",
+      "url": "https://high.fi/rd.cfm?rid=1462&sid=3288563463&src=rss",
+      "text": "Ikea on joutunut tietoturvaloukkauksen kohteeksi.\nIkea tiedottaa asiasta näin:\nHaluamme kertoa hiljattain tapahtuneesta tietoturvaloukkauksesta, joka koskee IKEA-asiakkaiden tuotearvioita ja -arvosteluja hallinnoivaa ulkopuolista palveluntarjoajaa. Palveluntarjoaja on vahvistanut, että sen järjestelmissä oleviin tiettyjen IKEA-asiakkaiden henkilötietoihin on päästy käsiksi luvattomasti ja tietoja on kopioitu. Vaikka tapahtuma koskee rajattua osaa asiakkaistamme, haluamme kertoa siitä avoimesti koko jäsenistöllemme.\nPahoittelemme vilpittömästi huolta, jota tämä tilanne saattaa aiheuttaa. Henkilötietojesi suojaaminen on meille ensiarvoisen tärkeää.\nMitä tapahtui?\nSaimme hiljattain tiedon tietoturvaloukkauksesta, joka koskee käyttämäämme ulkopuolista palveluntarjoajaa. Palveluntarjoaja on vahvistanut, että tietoturvaloukkaus on saatu hallintaan ja tietoturvaa on vahvistettu lisätoimenpiteillä. Tapahtuman selvittäminen jatkuu sisäisten sekä ulkopuolisten kyberturvallisuusasiantuntijoiden avustuksella. \nJos olet antanut arvostelun IKEA-tuotteesta vuonna 2024 tai sitä aiemmin, tietoturvaloukkaus on saattanut koskea henkilötietojasi.\nTämänhetkisten tietojemme mukaan tietoturvaloukkaus on saattanut koskea seuraavia tietoja: \nMitä tietoja asia koskee?\n– Nimi tai nimimerkki, jota käytit tuotearvostelun yhteydessä\n– Sähköpostiosoite\n– Arvostelemaasi IKEA-tuotteeseen liittyvät tiedot\nMitä teemme tilanteen selvittämiseksi?\nTeemme tiivistä yhteistyötä palveluntarjoajan kanssa tietoturvaloukkauksen tarkempien yksityiskohtien selvittämiseksi. Tietoturvaloukkauksesta on ilmoitettu asianomaisille viranomaisille. \nMiten voit suojata tietojasi?\nSinun ei tarvitse ryhtyä välittömiin toimenpiteisiin, mutta voit suojata henkilötietojasi muutamalla yksinkertaisella tavalla: \n– Suhtaudu varauksella odottamattomiin sähköpostiviesteihin, jotka vaikuttavat epäilyttäviltä.\nVältä tuntemattomien linkkien avaamista tai henkilötietojesi jakamista, ellet ole varma, kenen kanssa asioit.\nJos saat odottamattoman viestin, joka koskee ostamasi IKEA-tuotteen tilausta, hyvitystä, takuuta tai toimitusta, älä avaa viestin linkkejä tai liitetiedostoja.\nYstävällisin terveisin,\nIKEA Suomi",
+      "original_title": "Ikea tiedottaa tietoturvaloukkauksesta – annoitko arvostellun tuotteesta? (Hymy)",
+      "file": "highfiviihde_2026-12-19_b1ddb484.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää suoraan yrityksen antaman tiedon tietoturvaloukkauksesta ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää suoraan yrityksen antaman tiedon tietoturvaloukkauksesta ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "IKEA",
+        "url": "https://en.wikipedia.org/wiki/IKEA"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ikea on joutunut tietoturvaloukkauksen kohteeksi.",
+        "Loukkaus koskee Ikean tuotearvioita ja -arvosteluja hallinnoivaa ulkopuolista palveluntarjoajaa.",
+        "Palveluntarjoajan järjestelmissä oleviin tiettyjen asiakkaiden henkilötietoihin on päästy luvattomasti käsiksi ja tietoja on kopioitu.",
+        "Loukkaus on saattanut koskea henkilöitä, jotka ovat antaneet arvostelun IKEA-tuotteesta vuonna 2024 tai sitä aiemmin.",
+        "Loukkauksen kohteena olleet tiedot ovat voineet olla nimi tai nimimerkki, sähköpostiosoite sekä arvosteltu IKEA-tuote."
+      ],
+      "queries": [
+        "Ikea data breach 2024",
+        "Ikea product review service provider security breach",
+        "Ikea customer data leak review platform",
+        "Ikea data breach affected users 2024"
+      ],
+      "results": [
+        {
+          "title": "IKEA Ransomware Attack Cost Fourlis Group Millions in Revenue",
+          "url": "https://dailysecurityreview.com/news/ikea-ransomware-attack-cost-fourlis-group-millions-in-revenue/",
+          "snippet": "1 day ago · Cybersecurity incident disrupted IKEA operations across multiple countries just before Black Friday The IKEA ransomware attack that struck just two days before Black Friday in late 2024 has cost Fourlis Group, the company operating IKEA stores in several European countries, tens of millions of dollars. The attack specifically impacted IKEA assets in Greece, Cyprus, Bulgaria, and Romania. In a ..."
+        },
+        {
+          "title": "IKEA (2024-11-27) - The Cyber Security Incident Database (CSIDB)",
+          "url": "https://www.csidb.net/csidb/incidents/1a4853f6-4f9c-48ee-899a-bef7cc6c72ca/",
+          "snippet": "The attack did not impact suppliers or partners, and no personal data breaches were confirmed. While technical teams collaborated with external specialists to contain the incident following GDPR protocols, physical stores remained operational despite system disruptions during peak Black Friday shopping activity."
+        },
+        {
+          "title": "IKEA faces data leak threat after hackers claim theft of ...",
+          "url": "https://cybernews.com/security/ikea-source-code-data-sale-lapsus/",
+          "snippet": "Jun 2, 2026 · Lapsus$ claims to be selling 180GB of IKEA internal data, including alleged source code repositories that could expose security weaknesses and infrastructure details. IKEA told Cybernews, that they are investigating."
+        },
+        {
+          "title": "Ransomware attack cost IKEA operator in Eastern Europe $23 ...",
+          "url": "https://www.bleepingcomputer.com/news/security/ransomware-attack-cost-ikea-operator-in-eastern-europe-23-million/",
+          "snippet": "Apr 11, 2025 · Fourlis Group, the operator of IKEA stores in Greece, Cyprus, Romania, and Bulgaria, has informed that the ransomware attack it suffered just before Black Friday on November 27, 2024, caused ..."
+        },
+        {
+          "title": "IKEA’s 2024 Cyber Attack: A Wake-Up Call for Retailers on ...",
+          "url": "https://www.linkedin.com/pulse/ikeas-2024-cyber-attack-wake-up-call-retailers-chinmay-kulkarni-5cfnf",
+          "snippet": "May 25, 2025 · Despite the severe impact, IKEA managed to protect sensitive data. No leakage of personal data was reported, which is a positive in an age where data breaches are all too common."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Mikään löydetyistä lähteistä ei tue artikkelin väitettä tuotearvosteluihin liittyvästä tietovuodosta tai IKEA Suomen tiedotteesta.\n2. **Ristiriidat:** Lähteet 2 ja 5 toteavat nimenomaan, ettei henkilötietovuotoja vahvistettu vuoden 2024 kyberhyökkäyksen yhteydessä. Alkuperäinen artikkeli taas väittää tietojen (nimi, sähköposti) kopioituneen.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta laajasta kiristyshaittaohjelmahyökkäyksestä (ransomware), joka iski Fourlis Groupin operoimiin myymälöihin Itä-Euroopassa marraskuussa 2024 (Lähteet 1, 2, 4). Lisäksi Lapsus$-ryhmän väitteet sisäisen datan myymisestä puuttuvat (Lähde 3).\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat yhteneviä: ne kuvaavat marraskuun 2024 operatiivista häiriötä ja kiistävät henkilötietovuodon. Lähde 3 käsittelee eri tapausta (vuosi 2026), jossa väitetään sisäisen datan vuotaneen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se esittää yksityiskohtaisen tiedotteen, jolle ei löydy vahvistusta muista lähteistä, ja sen sisältö on ristiriidassa raporttien kanssa, jotka kieltävät henkilötietovuodon vuoden 2024 hyökkäyksessä."
+    }
+  }
+}

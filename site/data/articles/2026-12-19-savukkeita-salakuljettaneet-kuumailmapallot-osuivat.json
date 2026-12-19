@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-savukkeita-salakuljettaneet-kuumailmapallot-osuivat",
+  "title": "Savukkeita salakuljettaneet kuumailmapallot osuivat Ryanairin koneeseen Liettuassa",
+  "summary": "Liettuan Kaunasin lentokentällä tapahtui lauantaina noin kello 02.00 erikoinen onnettomuus, kun Valko-Venäjältä tulleet kuumailmapallot osuivat pysäköityyn Ryanairin matkustajakoneeseen. Pallojen kuljettamiin laatikoihin oli pakattu 3 000 pakettia salakuljetettuja savukkeita. Turvallisuuspalvelun komentaja Viktoras Grabauskasin mukaan ilmatilassa oli yhteensä kymmenkunta palloa, mikä johti lentokentän tunnin mittaiseen sulkemiseen ja yhden muun koneen laskeutumisen viivästymiseen. Ryanairin koneelle ei tullut vaurioita, ja se lensi aikataulun mukaisesti Malagaan. Vastaavia sääpalloilla tehtyjä salakuljetuksia on havaittu aiemmin myös Vilnan lentokentällä.",
+  "created_at": "2026-12-19T18:36:16Z",
+  "date": "2026-12-19",
+  "time": "20:20",
+  "published_at": "2026-12-19T20:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_7709d0c9.txt",
+    "highfiulkomaat_2026-12-19_9348da26.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "20:20",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3288571594&src=rss",
+      "text": "Liettuassa Kaunasin lentokentällä koettiin lauantaina erikoinen tilanne, kun 3 000:a savukepakkausta salakuljettaneet kuumailmapallot osuivat pysäköityyn Ryanair-yhtiön matkustajakoneeseen.\nKuumailmapallot saapuivat kentälle Valko-Venäjän puolelta. Asiasta kertoo uutistoimisto Reuters.\n– Viranomaisemme näkivät, kun kaksi kuumailmapalloihin ripustettua laatikkoa osuivat pysäköityyn Ryanairin lentokoneeseen, kertoo yleisen turvallisuuspalvelun komentaja Viktoras Grabauskas Liettuan yleisradioyhtiö LRT:lle Reutersin mukaan.\nTapahtuman seurauksena toinen lentokone joutui viivästyttämään laskeutumistaan.\nTörmäys tapahtui kahden aikaan aamuyöllä. Ryanairin lentokone tarkastettiin vaurioiden varalta, ja se pääsi lentämään Malagaan varhain aamulla aikataulun mukaisesti.\nReutersin mukaan Liettuassa havaittiin muitakin kuumailmapalloja samana yönä. Kaunasiin lentäviä lentäjiä varoitettiin siitä, että havainnot saattaisivat sulkea lentokentän.\nVastaavaa on tapahtunut aiemmin Valko-Venäjän rajan läheisellä Vilnan lentokentällä, kertoo Reuters.\nKenttä on suljettu kymmeniä kertoja lokakuun 2025 jälkeen, kun sinne on lentänyt savukkeita salakuljettavia sääpalloja Valko-Venäjän puolelta. Viimeisin tapaus sattui 10. marraskuuta.\nValko-Venäjä on ilmoittanut aiemmin, etteivät maan viranomaiset ole osallisina salakuljetuksissa.",
+      "original_title": "Kuumailmapallot törmäsivät Ryanairin koneeseen lentokentällä (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-19_7709d0c9.txt"
+    },
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "19:15",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288553545&src=rss",
+      "text": "Liettuassa Kaunasin lentokentälle pysäköityyn lentoyhtiö Ryanairin lentokoneeseen osui lauantaina aamuyöllä ilmapalloja, joissa oli salakuljetettua tavaraa.\nIlmapallot olivat peräisin Valko-Venäjältä ja sisälsivät laatikoita, joissa oli 3 000 pakettia salakuljetettuja savukkeita.\nLentokoneelle ei käynyt törmäyksessä kuinkaan, kertoo turvallisuuspalvelun johtaja kenraali Viktoras Grabauskas yleisradioyhtiö LRT:n mukaan.\nGrabauskasin mukaan Liettuan ilmatilassa oli yhteensä kymmenkunta salakuljettajien ilmapalloa, jotka pakottivat sulkemaan lentokentän tunniksi.",
+      "original_title": "Sala­kuljettajien ilmapallot osuivat Ryanairin lentokoneeseen (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-19_9348da26.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta faktapohjaisesti, perustuen uutistoimiston tietoihin ja viranomaisten sitaatteihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta faktapohjaisesti, perustuen uutistoimiston tietoihin ja viranomaisten sitaatteihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ryanair",
+        "url": "https://en.wikipedia.org/wiki/Ryanair"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuumailmapallot, jotka kuljettivat 3 000 savukepakkausta, osuivat pysäköityyn Ryanairin koneeseen Kaunasin lentokentällä Liettuassa lauantaina noin kello 02.00.",
+        "Kuumailmapallot saapuivat lentokentälle Valko-Venäjän puolelta.",
+        "Ryanairin lentokone tarkastettiin vaurioiden varalta ja se lensi aikataulun mukaisesti Malagaan.",
+        "Tapahtuman seurauksena toinen lentokone joutui viivästyttämään laskeutumistaan.",
+        "Valko-Venäjä on ilmoittanut, etteivät maan viranomaiset ole osallisina salakuljetuksissa."
+      ],
+      "queries": [
+        "hot air balloons cigarette smuggling Kaunas airport",
+        "Ryanair plane hit by balloons Kaunas Lithuania",
+        "Belarus hot air balloons Kaunas airport smuggling",
+        "Belarus response cigarette smuggling Kaunas airport"
+      ],
+      "results": [
+        {
+          "title": "Cigarette-smuggling balloons strike parked Ryanair jet at ...",
+          "url": "https://airlive.net/news/2026/12/19/cigarette-smuggling-balloons-strike-parked-ryanair-jet-at-kaunas-airport/",
+          "snippet": "5 hours ago · The incident exposed an awkward gap in the airport’s defences, because Kaunas has equipment to detect drones but not balloons, the Public Security Service said in a separate statement. Smuggling balloons drifting across the border from Belarus have become a recurring headache for Lithuania, repeatedly forcing airspace closures and airport disruption in recent months, but officials said this ..."
+        },
+        {
+          "title": "Smuggler Balloons Hit Ryanair Jet in Kaunas | AeroCorner",
+          "url": "https://aerocorner.com/news/ryanair-kaunas-smuggling-balloons-parked-jet/",
+          "snippet": "18 hours ago · Smuggler balloons carrying about 3,000 packs of Belarusian cigarettes hit a parked Ryanair jet at Kaunas Airport, which has no way to detect balloons."
+        },
+        {
+          "title": "Lithuania airport hit by contraband cigarette balloons | The ...",
+          "url": "https://www.straitstimes.com/world/europe/cigarette-smuggling-balloons-strike-parked-ryanair-jet-in-lithuania",
+          "snippet": "18 hours ago · VILNIUS - Balloons carrying 3,000 packs of contraband cigarettes struck the tail of a parked Ryanair airliner at Lithuania’s Kaunas airport at 2.10am on Dec 19, officials said."
+        },
+        {
+          "title": "A Hot Air Balloon Carrying Contraband Cigarettes Crashed Into ...",
+          "url": "https://charter97.org/en/news/2026/12/19/709478/",
+          "snippet": "18 hours ago · On Saturday evening, a contraband hot air balloon crashed into a parked passenger plane at Kaunas Airport, according to a local publication LRT, citing police department officials. The incident occurred at 2:10 a.m. from Friday to Saturday. After making contact with the plane, the cargo broke loose and fell next to the aircraft. It contained about 3,000 packs of cigarettes. The aircraft ..."
+        },
+        {
+          "title": "Lithuania: Ryanair jet hit by cigarette-smuggling balloon",
+          "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622",
+          "snippet": "Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n**1. Tukea saavat väittämät:**\nLähteet vahvistavat, että Valko-Venäjältä tulleet ilmapallot, jotka kuljettivat noin 3 000 savukepakkausta, osuivat pysäköityyn Ryanairin koneeseen Kaunasin lentokentällä lauantai-aamuyöllä (klo 2.10). Myös Viktoras Grabauskasin ja LRT:n mainitseminen on linjassa lähteiden kanssa.\n\n**2. Ristiriidat:**\nArtikkelissa väitetään, että Vilnan lentokenttä on suljettu kymmeniä kertoja ”lokakuun 2025 jälkeen”. Tämä on selkeä aikavirhe (vuosiluku tulevaisuudessa).\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu tärkeä yksityiskohta: Kaunasin lentokentällä on varusteet dronien havaitsemiseen, mutta ei ilmapalloihin, mikä selittää tapahtuman syyn (Lähde 1 ja 2).\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat pääpiirteissään yhteneviä tapahtumien kulusta, savukkeiden määrästä ja koneen vaurioitumattomuudesta.\n\n**5. Yleisarvio:**\nArtikkeli on pääosin luotettava ja perustuu tosiasioihin, mutta sisältää vakavan kirjoitusvirheen päivämäärässä (2025). Se on kuitenkin hyvä tiivistelmä tapahtumista, vaikka jättää pois teknisen puutteen lentokentän valvonnassa."
+    }
+  }
+}

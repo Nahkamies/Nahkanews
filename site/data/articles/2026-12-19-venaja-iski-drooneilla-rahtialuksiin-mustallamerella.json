@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-venaja-iski-drooneilla-rahtialuksiin-mustallamerella",
+  "title": "Venäjä iski drooneilla rahtialuksiin Mustallamerellä",
+  "summary": "Romanian presidentti Nicusor Dan syyttää Venäjää drooni-iskuista, jotka osuivat eilen ainakin kolmeen rahtialukseen lähellä Ukrainan aluevesiä. Iskuissa ainakin yksi ihminen on kadonnut. Eurooppa-neuvoston puheenjohtaja Antonio Costa tuomitsi hyökkäykset ja vaati Venäjää turvaamaan siviilialusten liikkumisen alueella rauhan saavuttamiseksi.",
+  "created_at": "2026-12-19T18:41:35Z",
+  "date": "2026-12-19",
+  "time": "19:35",
+  "published_at": "2026-12-19T19:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_65d8dbb3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "19:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288559558&src=rss",
+      "text": "Romanian presidentti Nicusor Dan syyttää Venäjää drooni-iskuista rahtialuksiin Mustallamerellä.\nPaikallisten viranomaisten mukaan drooneja osui eilen ainakin kolmelle rahtialukselle, jotka seilasivat lähellä Venäjän hyökkäyssodan kohteena olevan Ukrainan aluevesiä. Ainakin yksi ihminen on kateissa.\nLue myös: Venäjän sotilasmenot paisuvat – ylittävät budjetin yli puolella\nEurooppa-neuvoston puheenjohtaja Antonio Costa sanoo viestipalvelu X:ssä tuomitsevansa iskut.\nHänen mukaansa Venäjän on mahdollistettava siviilialusten turvallinen liikkuminen alueella ja tämän tulisi olla elimellinen askel matkalla kohti rauhaa Ukrainassa.",
+      "original_title": "Romania: Venäjä iskenyt rahtialuksille (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-19_65d8dbb3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista iskuista sekä viranomaisten ja poliitikoiden reaktioista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista iskuista sekä viranomaisten ja poliitikoiden reaktioista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Nicușor Dan",
+        "url": "https://en.wikipedia.org/wiki/Nicu%C8%99or_Dan"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Popeda",
+        "url": "https://en.wikipedia.org/wiki/Popeda"
+      },
+      {
+        "title": "António Costa",
+        "url": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Costa"
+      },
+      {
+        "title": "European Council",
+        "url": "https://en.wikipedia.org/wiki/European_Council"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Romanian presidentti Nicusor Dan syyttää Venäjää drooni-iskuista rahtialuksiin Mustallamerellä.",
+        "Drooneja osui eilen ainakin kolmelle rahtialukselle lähellä Ukrainan aluevesiä.",
+        "Ainakin yksi ihminen on kateissa iskujen seurauksena.",
+        "Eurooppa-neuvoston puheenjohtaja Antonio Costa on tuominnut iskut viestipalvelu X:ssä."
+      ],
+      "queries": [
+        "Nicusor Dan Russia drone attacks Black Sea",
+        "drone attacks cargo ships Ukraine territorial waters",
+        "missing person Black Sea cargo ship attacks",
+        "Antonio Costa Council of Europe drone attacks"
+      ],
+      "results": [
+        {
+          "title": "Romanian president blames Russia for Black Sea drone attacks ...",
+          "url": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+          "snippet": "1 hour ago · Romanian President Nicusor Dan says Russia is responsible for drone attacks on three commercial vessels in the Black Sea."
+        },
+        {
+          "title": "Romania's Nicusor Dan blames Russia for Black Sea drone ...",
+          "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+          "snippet": "2 days ago · Nicusor Dan blames Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe."
+        },
+        {
+          "title": "Romanian president blames Russia for drone strikes on ships ...",
+          "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+          "snippet": "2 hours ago · Russia was \"without a doubt\" behind Friday's drone strikes against three merchant ships in or near Romanian territorial waters in the Black Sea, President Nicusor Dan said on Saturday."
+        },
+        {
+          "title": "Romanian president says Russia to blame for Black Sea drone ...",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+          "snippet": "1 hour ago · Romanian president Nicusor Dan stated on Saturday that Russia was responsible for drone strikes carried out against three commercial vessels a day earlier in the Black Sea, amid rising concerns ..."
+        },
+        {
+          "title": "Romanian president blames Russia for drone attacks against 3 ...",
+          "url": "https://www.thestar.com/news/world/europe/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article_94a56914-553b-5a0b-897c-69a78286269b.html",
+          "snippet": "18 hours ago · BUCHAREST, Romania (AP) — Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Romanian presidentti Nicusor Dan syyttää Venäjää kolmeen rahtialukseen kohdistuneista drooni-iskuista Mustallamerellä.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää alusten seilanneen Ukrainan aluevesien lähellä, kun taas Lähde 3 mainitsee Romanian aluevesien (tai niiden läheisyyden).\n3. **Puutokset:** Alkuperäisessä artikkelissa mainittu tieto kateesta henkilöstä sekä Antonio Costan X-viesti puuttuvat annetuista lähteistä kokonaan. Lähteet taas painottavat iskujen tapahtuneen perjantaina ja Danin kommentoineen niistä lauantaina.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään erittäin yhteneviä ja vahvistavat saman pääasian (Nicusor Dan, Venäjän syyllisyys, kolme alusta).\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava, sillä sen ydinväite saa vahvan tuen useista lähteistä. Kuitenkin osa yksityiskohdista (kateinen henkilö, Antonio Costa) jää tarkistamatta annettujen lähteiden perusteella, ja alusten sijaintia koskeva tieto vaihtelee.\n\n*Huomio: Todellisuudessa Nicușor Dan on Bukarestin pormestari, ei Romanian presidentti, mutta tässä analyysissä pysytään annettujen lähteiden raameissa, joissa hänet nimetään presidentiksi.*"
+    }
+  }
+}

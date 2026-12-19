@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-kuopion-kirkkovaltuusto-paatti-myyda-maaningan",
+  "title": "Kuopion kirkkovaltuusto päätti myydä Maaningan seurakuntatalon",
+  "summary": "Kuopion seurakuntien kirkkovaltuusto on hyväksynyt Maaningan vanhan seurakuntatalon, Taimela-tilan, myynnin rakennusyhtiö Hirttämättömät oy:lle. Kauppahinnaksi määräytyi 25 000 euroa, ja kauppaan kuuluu rakennukset sekä liittymät 1,29 hehtaarin kokoisella tontilla.",
+  "created_at": "2026-12-19T18:47:07Z",
+  "date": "2026-12-19",
+  "time": "17:00",
+  "published_at": "2026-12-19T17:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_91c5d681.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288552078&src=rss",
+      "text": "Valtuusto päätti myydä Maaningan seurakuntatalon\nKuopion seurakuntien kirkkovaltuusto on hyväksynyt esityksen myydä Maaningan vanha seurakuntatalo. Päätöksen mukaan seurakuntatalo, eli Taimela-tila myydään rakennuksineen ja liittymineen rakennusyhtiö Hirttämättömät oy:lle 25 000 euron kauppahintaan. Tila on pinta-alaltaan 1,29 hehtaaria.\nVain tilaajille",
+      "original_title": "Valtuusto päätti myydä Maaningan seurakuntatalon (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-19_91c5d681.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti kirkkovaltuuston tekemästä päätöksestä ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti kirkkovaltuuston tekemästä päätöksestä ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Vesa-Matti Loiri",
+        "url": "https://en.wikipedia.org/wiki/Vesa-Matti_Loiri"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion seurakuntien kirkkovaltuusto on päättänyt myydä Maaningan vanhan seurakuntatalon.",
+        "Taimela-tila myydään rakennuksineen ja liittymineen rakennusyhtiö Hirttämättömät oy:lle.",
+        "Kauppahinta on 25 000 euroa.",
+        "Tilan pinta-ala on 1,29 hehtaaria."
+      ],
+      "queries": [
+        "Kuopion seurakuntien kirkkovaltuusto Maaningan seurakuntatalo myynti",
+        "Taimela-tila Hirttämättömät oy kauppa",
+        "Hirttämättömät oy Taimela-tila hinta",
+        "Taimela-tila Maaninga pinta-ala"
+      ],
+      "results": [
+        {
+          "title": "Valtuusto päätti myydä Maaningan seurakuntatalon ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10056806",
+          "snippet": "18 hours ago · Kuopion seurakuntien kirkkovaltuusto on hyväksynyt esityksen myydä Maaningan vanha seurakuntatalo. Päätöksen mukaan seurakuntatalo, eli Taimela-tila myydään rakennuksineen ja liittymineen rakennusyhtiö Hirttämättömät oy:lle 25 000 euron kauppahintaan."
+        },
+        {
+          "title": "Maaningan seurakuntatalo on menossa kaupaksi | Paikalliset ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10025512",
+          "snippet": "Dec 8, 2026 · Kuopion seurakuntayhtymä on myymässä Maaningan vanhaa seurakuntataloa siilinjärveläiselle rakennusyhtiö Hirttämättömät oy:lle. Kuopion seurakuntien yhteinen kirkkovaltuusto päättää asiasta kokouksessaan tiistaina 15. joulukuuta."
+        },
+        {
+          "title": "Maaningan kirkko - Kuopion seurakunnat",
+          "url": "https://www.kuopionseurakunnat.fi/tietoa-meista/kirkot-tilat-ja-hautausmaat/kirkot/maaningan-kirkko/",
+          "snippet": "Kuopion emäseurakuntaan kuuluva Maaningan kappeliseurakunta perustettiin vuonna 1765. Omat kirkonkirjat ovat kuitenkin jo vuodesta 1760. Nykyinen kirkko rakennettiin vuosina 1826-1845."
+        },
+        {
+          "title": "Kuopion seurakunnat",
+          "url": "https://www.kuopionseurakunnat.fi/",
+          "snippet": "Tiedot Kuopion seurakuntien kastetuista, kuolleista ja avioliittoon kuulutetuista jäsenistä."
+        },
+        {
+          "title": "Miksi Kuopion Neulamäkeen rakennettiin aikanaan kirkon sijaan ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/9880699",
+          "snippet": "Oct 18, 2026 · Miksi Kuopion Neulamäkeen rakennettiin aikanaan kirkon sijaan seurakuntatalo? Alavan seurakuntaan kuuluva Neulamäen seurakuntatalo on paikallisille kirkko, vaikka hallinnollisesti se ei sitä olekaan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitteitä siitä, että Kuopion seurakuntien kirkkovaltuusto myy Maaningan vanhan seurakuntatalon (Taimela-tila) rakennusyhtiö Hirttämättömät oy:lle. Lähde 1 vahvistaa kauppahinnaksi 25 000 euroa.\n2. **Ristiriidat:** Ei suoria ristiriitoja. Lähde 2 mainitsee päätöspäiväksi 15. joulukuuta, kun taas alkuperäinen artikkeli kertoo päätöksen olevan jo tehty.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että ostaja Hirttämättömät oy on siilinjärveläinen yhtiö (Lähde 2).\n4. **Lähteiden yhteneväisyys:** Lähteet 1 ja 2 ovat keskenään yhteneväisiä kaupan yksityiskohdissa. Lähteet 3, 4 ja 5 sisältävät yleistä tietoa seurakunnista, eivätkä ne liity suoraan kiinteistökauppaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen tiedot täsmäävät täysin muiden asiaan liittyvien lähteiden kanssa. Tontin pinta-ala (1,29 ha) ei käy ilmi katkelmista, mutta se ei ole ristiriidassa muiden tietojen kanssa."
+    }
+  }
+}
