@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-usa-n-tiedustelu-syyttaa-venajan-gru-palvelua-serbian",
+  "title": "USA:n tiedustelu syyttää Venäjän GRU-palvelua Serbian tehdasräjähdyksistä",
+  "summary": "Yhdysvaltain tiedustelu arvioi New York Timesin mukaan, että Venäjän sotilastiedustelupalvelu GRU oli vastuussa viime viikonloppuna Serbiassa tapahtuneista tehdasräjähdyksistä, joissa kuoli vähintään 16 ihmistä. Arvio perustuu yhdysvaltalaisiin viranomaisiin sekä liittolaismaan tiedustelutietoihin. Tapaus liittyy tilanteeseen, jossa Serbiassa valmistettuja aseita on kuljetettu välikäsien kautta Ukrainaan, vaikka maa on perinteisesti ollut Venäjä-mielinen.",
+  "created_at": "2026-12-19T20:05:21Z",
+  "date": "2026-12-19",
+  "time": "21:25",
+  "published_at": "2026-12-19T21:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_7da55ece.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "21:25",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288587754&src=rss",
+      "text": "Yhdysvaltain tiedustelu arvioi, että Venäjän sotilastiedustelupalvelu GRU oli vastuussa Serbiassa räjähdetehtaalla viime viikonloppuna tapahtuneista räjähdyksistä, kertoo New York Times.\nRäjähdyksissä kuoli ainakin 16 ihmistä.\nLue myös: The Times: Serbian ammustehtaalla räjähti juuri ennen Ukrainaan kytkeytyvää räjähdetoimitusta\nLehden lähteitä ovat yhdysvaltalaiset viranomaiset sekä tutkinnasta perillä oleva Yhdysvaltain liittolaismaan tiedusteluviranomainen.\nSerbia on perinteisesti ollut Venäjä-mielinen, mutta toisaalta Serbiassa valmistettuja aseita on viety Ukrainaan välikäsien kautta.",
+      "original_title": "USA:n tiedustelun arvio: Venäjän vakoojat Serbian tehdasräjähdysten takana (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-19_7da55ece.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ulkopuolisen lähteen (New York Times) välittämästä tiedusteluarviosta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ulkopuolisen lähteen (New York Times) välittämästä tiedusteluarviosta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "United States",
+        "url": "https://en.wikipedia.org/wiki/United_States"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Gru",
+        "url": "https://en.wikipedia.org/wiki/Gru"
+      },
+      {
+        "title": "Serbia",
+        "url": "https://en.wikipedia.org/wiki/Serbia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain tiedustelu arvioi, että Venäjän sotilastiedustelupalvelu GRU oli vastuussa Serbiassa tapahtuneista tehdasräjähdyksistä.",
+        "Serbiassa tapahtuneissa räjähdyksissä kuoli ainakin 16 ihmistä.",
+        "New York Times on raportoinut asiasta vedoten yhdysvaltalaisiin viranomaisiin ja liittolaismaan tiedusteluviranomaiseen.",
+        "Serbiassa valmistettuja aseita on viety Ukrainaan välikäsien kautta."
+      ],
+      "queries": [
+        "GRU Serbia factory explosions US intelligence",
+        "Serbia factory explosions death toll",
+        "New York Times Serbia explosions US officials",
+        "Serbian weapons exports to Ukraine intermediaries"
+      ],
+      "results": [
+        {
+          "title": "US intelligence believes Russian spies behind massive blasts ...",
+          "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+          "snippet": "20 hours ago · The United States intelligence community believes that the large-scale explosions that ripped through Serbia's Prva Iskra defense plant on Dec. 12 were caused by Russia's military intelligence service (GRU), the New York Times (NYT) reported on Dec. 19, citing sources with knowledge of the investigation. In the early hours of Dec. 12, massive blasts rocked Serbia's Prva Iskra factory, a plant ..."
+        },
+        {
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian ...",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "snippet": "38 minutes ago · Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700."
+        },
+        {
+          "title": "NYT: U.S. Intelligence Has Identified Who Is Behind The ...",
+          "url": "https://charter97.org/en/news/2026/12/19/709540/",
+          "snippet": "20 hours ago · “The U.S. intelligence community has concluded that the Russian military intelligence service, known as the GRU, is responsible for the massive explosions at an explosives factory in Serbia, according to U.S. officials and an allied intelligence representative familiar with the investigation,” the report states."
+        },
+        {
+          "title": "US intelligence suspects Russia behind deadly factory ...",
+          "url": "https://www.ynetnews.com/article/hk4ntsv11xe",
+          "snippet": "20 hours ago · The U.S. intelligence community believes Russia's military intelligence agency, known as the GRU, was behind last weekend's devastating explosion at an explosives factory near the Serbian capital ..."
+        },
+        {
+          "title": "U.S. intelligence blames Russian spies for Serbia factory blasts",
+          "url": "https://qz.com/us-intelligence-russian-military-spies-serbia-factory-blasts-121926",
+          "snippet": "20 hours ago · The U.S. intelligence community has assessed that Russia's military spy service, the G.R.U., was responsible for explosions at the Prva Iskra factory in Serbia, according to The New York Times."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että USA:n tiedustelu arvioi Venäjän GRU:n olevan vastuussa Serbian tehdasräjähdyksistä, ja tieto perustuu New York Timesin raporttiin sekä USA:n ja liittolaismaan viranomaislähteisiin.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää kuolleiden määräksi \"ainakin 16\", kun taas Lähde 2 mainitsee \"ainakin 14\".\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tehtaan nimi (*Prva Iskra*), tarkka päivämäärä (12. joulukuuta) sekä tieto loukkaantuneiden suuresta määrästä (yli 1 700 henkilöä, Lähde 2).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään hyvin yhteneviä pääkohdissa (GRU:n syyllisyys ja NYT:n raportointi). Ainoa pieni ero on kuolleiden määrässä.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja seuraa kansainvälisiä uutisvirtoja. Se on kuitenkin hieman epätarkka kuolonuhrien määrässä ja jättää pois tärkeitä yksityiskohtia, kuten tehtaan nimen ja loukkaantuneiden määrän."
+    }
+  }
+}
