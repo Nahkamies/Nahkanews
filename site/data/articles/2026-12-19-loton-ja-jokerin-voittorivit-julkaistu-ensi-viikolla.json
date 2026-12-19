@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-loton-ja-jokerin-voittorivit-julkaistu-ensi-viikolla",
+  "title": "Loton ja Jokerin voittorivit julkaistu – ensi viikolla jaossa 1,5 miljoonan euron potti",
+  "summary": "Lauantain Loton oikea rivi oli 4, 7, 15, 21, 23, 27 ja 29, lisänumerona 40 ja plusnumerona 2. Täysosumia ei löytynyt, joten ensi viikon potti nousee 1,5 miljoonaan euroon; kaksi 6+1-tulosta toi voittajilleen 60 751 euroa. Lauantai-Jokerin voittorivi oli 4 1 5 8 9 1 1, ja pelissä jaettiin 20 000 ja 40 000 euron voittoja. Milli-pelissä ei tullut täysosumia, ja sen oikea rivi oli 4, 13, 34, 26, 9, 28 sekä lisänumero 40.",
+  "created_at": "2026-12-19T21:06:23Z",
+  "date": "2026-12-19",
+  "time": "22:20",
+  "published_at": "2026-12-19T22:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_77b1cbc1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "22:20",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3288601557&src=rss",
+      "text": "Tässä Loton oikea rivi\nLauantai-illan Loton oikea rivi on 4, 7, 15, 21, 23, 27 ja 29. Lisänumeroksi arvottiin 40 ja plusnumeroksi 2.\nKierroksella ei löytynyt täysosumia, joten ensi viikolla jaossa on 1,5 miljoonan euron potti. Kierroksella löytyi kaksi 6+1-tulosta jotka toivat voittajille 60 751 euron voittopotit.\nLauantai-Jokerin voittorivi on 4 1 5 8 9 1 1. Kierroksella löytyi kolme kappaletta kuusi oikein -tuloksia, ja niistä kaksi tuplattuna. Voittosummat ovat 20 000 euroa ja 40 000 euroa.\nMilli-pelin oikea rivi on 4, 13, 34, 26, 9, 28 ja lisänumero 40. Pelissä ei tullut yhtään täysosumaa.\nViime viikolla Lotossa jaettiin kaikkien aikojen voittopotti. 16,2 miljoonaa euroa osui Kuhmoon pelaajalle, joka ei ollut uskoa tulosta.\nKun viihdyttävä rahapelaaminen muuttuu pakonomaiseksi, kyse on ongelmasta. Peliongelmaan voi hakea apua hyvinvointialueen psykososiaalisista palveluista ja psykiatrian poliklinikalta. Auttavia tahoja on koottu muun muassa tähän artikkeliin.",
+      "original_title": "Tässä Loton oikea rivi (Iltalehti)",
+      "file": "highfikotimaa_2026-12-19_77b1cbc1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää ainoastaan arvontatuloksia ja käytännön tietoa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää ainoastaan arvontatuloksia ja käytännön tietoa."
+    },
+    "wikipedia": [
+      {
+        "title": "Lottery",
+        "url": "https://en.wikipedia.org/wiki/Lottery"
+      },
+      {
+        "title": "Jokerit",
+        "url": "https://en.wikipedia.org/wiki/Jokerit"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Loton oikea rivi oli 4, 7, 15, 21, 23, 27 ja 29, lisänumero 40 ja plusnumero 2.",
+        "Loton kierroksella ei ollut täysosumia, ja kaksi 6+1-tulosta toi voittajille 60 751 euroa.",
+        "Lauantai-Jokerin voittorivi oli 4 1 5 8 9 1 1, ja voittosummat olivat 20 000 ja 40 000 euroa.",
+        "Milli-pelin oikea rivi oli 4, 13, 34, 26, 9, 28 ja lisänumero 40.",
+        "Edellisellä viikolla Lotossa jaettiin 16,2 miljoonan euron voittopotti Kuhmoon pelaajalle."
+      ],
+      "queries": [
+        "Lotto tulokset 4 7 15 21 23 27 29",
+        "Lotto 6+1 voittosumma 60 751 euroa",
+        "Lauantai-Jokeri voittorivi 4 1 5 8 9 1 1",
+        "Milli-peli tulokset 4 13 34 26 9 28",
+        "Lotto 16,2 miljoonaa euroa Kuhmo voittaja"
+      ],
+      "results": [
+        {
+          "title": "Lotto tulokset – viimeisin arvonta ja arkisto | Lotto-tulokset.fi",
+          "url": "https://lotto-tulokset.fi/lotto/",
+          "snippet": "21 hours ago · Lotto-arvonnan numerot, mahdollinen voitonjako ja tulosarkisto. Tarkista arvontapäivä, lähde ja viimeisin onnistunut päivitys."
+        },
+        {
+          "title": "Lottonumerot ja lotto tulokset tänään + historia",
+          "url": "https://lotto-numerot.fi/",
+          "snippet": "Dec 12, 2026 · Lotto-numerot.fi tarjoaa sinulle kaiken tarvittavan yhdestä paikasta: oikeat lottonumerot, tuoreimmat lottotulokset, hyödylliset pelivinkit, todennäköisyydet, tilastot ja inspiroivia tarinoita voittajista."
+        },
+        {
+          "title": "Lauantain Lotto-arvonnassa ei täysosumia – tässä oikea rivi",
+          "url": "https://www.ksml.fi/uutissuomalainen/10058861",
+          "snippet": "21 hours ago · Kuuntelu epäonnistui. Päivitä sivu ja yritä uudelleen. Loton lauantaisessa arvonnassa (kierros 51) ei löytynyt yhtään täysosumaa. Jaossa ollut miljoonan euron pääpotti jäi näin ollen jakamatta. 6+1-tuloksia löytyi kaksi kappaletta. Voittosumma on runsaat 60 000 euroa. Loton oikeaksi ..."
+        },
+        {
+          "title": "Lottonumerot: Oikeat Loton numerot löydät tästä",
+          "url": "http://lottonumerot.org/",
+          "snippet": "Dec 12, 2026 · 3+1 oikein: 508 osumaa, joista voittosumma 1 000 euroa Plus oikein: 57 408 osumaa, joista voittosumma 500 euroa Lottonumerot päivittyvät välittömästi lottoarvonnan jälkeen. Yllä on uusimman arvonnan oikea rivi ja lisänumerot, sekä voitonjako. Onnea kaikille oikeat numerot veikanneille! Tiesitkö tämän Lotosta?"
+        },
+        {
+          "title": "Tulokset: Lotto - Veikkaus",
+          "url": "https://www.veikkaus.fi/fi/tulokset#!/",
+          "snippet": "Viikko 50/2026 (6.12.–12.12.)"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 3 tukee väittämää siitä, ettei täysosumia löytynyt ja että 6+1-tuloksia oli kaksi kappaletta (voittosumma runsaat 60 000 €).\n2. **Ristiriidat:** Lähde 3 mainitsee jaossa olleen miljoonan euron pääpotin, kun taas artikkeli väittää potin olleen 1,5 miljoonaa euroa. Muita numeroita tai summia ei voida vahvistaa, koska lähteiden katkelmat ovat puutteellisia.\n3. **Puutteet:** Lähteet eivät vahvista Jokerin tai Milli-pelin tuloksia eikä mainintaa Kuhmon voittajasta. Lähde 4 mainitsee tarkemmat voittosummat pienemmille osumille (3+1 ja Plus), joita artikkelissa ei ole.\n4. **Yhtenevyys:** Lähteet 1, 2 ja 4 ovat yleisluontoisia portaaleja. Lähde 3 on uutismainen ja on pääosin yhtenevä artikkelin kanssa täysosumien ja 6+1-tulosten osalta.\n5. **Yleisarvio:** Artikkelia voidaan pitää **osittain luotettavana**. Se noudattaa tyypillistä tulosuutisen rakennetta, ja keskeiset tiedot (täysosumien puute) täsmäävät. Kuitenkin potin määrässä on ristiriita, ja suurin osa yksityiskohtaisista numeroista jää lähteiden perusteella vahvistamatta."
+    }
+  }
+}
