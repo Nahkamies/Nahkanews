@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-voimakas-maanjaristys-turkin-itaosassa",
+  "title": "Voimakas maanjäristys Turkin itäosassa",
+  "summary": "Turkin itäosassa on tapahtunut magnitudiltaan 5,5 voimakkuinen maanjäristys kymmenen kilometrin syvyydessä. Euroopan ja Välimeren alueen seismologinen keskus EMSC on vahvistanut tiedon, mutta alueen mahdollisista vaurioista ei ole toistaiseksi raportoitu.",
+  "created_at": "2026-12-19T22:02:13Z",
+  "date": "2026-12-19",
+  "time": "23:50",
+  "published_at": "2026-12-19T23:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_71143236.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "23:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288624213&src=rss",
+      "text": "Turkin itäosassa on tapahtunut voimakas maanjäristys.\nJäristyksen magnitudi oli 5.5, kertoo Euroopan ja Välimeren alueen seismologinen keskus EMSC.\nJäristys tapahtui kymmenen kilometrin syvyydessä.\nToistaiseksi ei ole tietoa, onko järistys aiheuttanut vaurioita alueella.",
+      "original_title": "Armenian alueella voimakas maanjäristys (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-19_71143236.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja perustuu pelkästään faktatietoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja perustuu pelkästään faktatietoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Eetu Turkki",
+        "url": "https://en.wikipedia.org/wiki/Eetu_Turkki"
+      },
+      {
+        "title": "Armenia",
+        "url": "https://en.wikipedia.org/wiki/Armenia"
+      },
+      {
+        "title": "European-Mediterranean Seismological Centre",
+        "url": "https://en.wikipedia.org/wiki/European-Mediterranean_Seismological_Centre"
+      },
+      {
+        "title": "Elias Lönnrot",
+        "url": "https://en.wikipedia.org/wiki/Elias_L%C3%B6nnrot"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Turkin itäosassa on tapahtunut voimakas maanjäristys.",
+        "Järistyksen magnitudi oli 5.5.",
+        "Euroopan ja Välimeren alueen seismologinen keskus EMSC on ilmoittanut järistyksen magnitudin.",
+        "Järistys tapahtui kymmenen kilometrin syvyydessä."
+      ],
+      "queries": [
+        "maanjäristys Itä-Turkki",
+        "Turkey earthquake magnitude 5.5",
+        "EMSC Turkey earthquake report",
+        "Turkey earthquake depth 10 km"
+      ],
+      "results": [
+        {
+          "title": "EMSC - European-Mediterranean Seismological Centre",
+          "url": "https://www.emsc-csem.org/",
+          "snippet": "earthquakes today - recent and latest earthquakes, earthquake map and earthquake information. Earthquake information for europe. EMSC (European Mediterranean Seismological Centre) provides real time earthquake information for seismic events with magnitude larger than 5 in the European Mediterranean area and larger than 7 in the rest of the world."
+        },
+        {
+          "title": "Latest felt earthquakes - EMSC",
+          "url": "https://www.emsc-csem.org/Earthquake_information/felt/",
+          "snippet": "4 minutes ago · earthquakes today - recent and latest earthquakes, earthquake map and earthquake information. Earthquake information for europe. EMSC (European Mediterranean Seismological Centre) provides real time earthquake information for seismic events with magnitude larger than 5 in the European Mediterranean area and larger than 7 in the rest of the world."
+        },
+        {
+          "title": "Earthquake information - emsc.eu",
+          "url": "https://www.emsc.eu/Earthquake_information/earthquake.php?id=1799530",
+          "snippet": "Apr 25, 2025 · Earthquake information= Magnitude: 4.6, Region: WESTERN TURKEY, Date time: 2025-04-25 07:20:03.2 UTC, Location: 39.2669 ; 28.963, Depth: 10 km. earthquakes today - recent and latest earthquakes, earthquake map and earthquake information. Earthquake information for europe. EMSC (European Mediterranean Seismological Centre) provides real time earthquake information for seismic events with ..."
+        },
+        {
+          "title": "M4.7 Earthquake — EASTERN TURKEY — 16 December 2026",
+          "url": "https://globalincidenttracker.com/incident/m4-7-earthquake-eastern-turkey-638053",
+          "snippet": "3 days ago · A magnitude 4.7 earthquake was detected in the EASTERN TURKEY region at a depth of 9.7 km, reported by the European-Mediterranean Seismological Centre."
+        },
+        {
+          "title": "EMSC - European-Mediterranean Seismological Centre",
+          "url": "https://m.emsc-csem.org/Special_reports/",
+          "snippet": "Read summaries about important earthquakes occurred around the world. earthquakes today - recent and latest earthquakes, earthquake map and earthquake information. Earthquake information for europe. EMSC (European Mediterranean Seismological Centre) provides real time earthquake information for seismic events with magnitude larger than 5 in the European Mediterranean area and larger than 7 in ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että EMSC seuraa maanjäristyksiä ja että Turkin alueella tapahtuu järistyksiä.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää magnitudin olleen 5.5. Mikään annetuista lähteistä ei vahvista tätä lukua. Lähde 3 mainitsee magnitudin 4.6 (Länsi-Turkki) ja Lähde 4 magnitudin 4.7 (Itä-Turkki). Myöskään syvyys (10 km) ei täsmää täysin Itä-Turkin järistykseen (9.7 km).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkka päivämäärä ja kellonaika, jotka löytyvät lähteistä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia; ne ovat saman organisaation (EMSC) raportteja eri ajankohdista ja eri puolilta Turkkia.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se antaa väärän magnitudin (5.5), eikä mikään lähde tue tätä nimenomaista tapahtumaa. Artikkeli vaikuttaa joko virheelliseltä tai se viittaa tapahtumaan, jota ei ole annetuissa lähteissä. Lisäksi artikkelin otsikko mainitsee Armenian, mutta teksti Turkin, mikä on epäjohdonmukaista."
+    }
+  }
+}
