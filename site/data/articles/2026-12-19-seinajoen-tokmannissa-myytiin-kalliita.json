@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-seinajoen-tokmannissa-myytiin-kalliita",
+  "title": "Seinäjoen Tokmannissa myytiin kalliita makeisjoulukalentereita poikkeuksellisen halvalla",
+  "summary": "Seinäjoen Päivölän Tokmannissa myytiin alkuviikosta Karkkipussi-makeisjoulukalentereita viidellä eurolla, vaikka tuotteen alkuperäinen hinta oli 47,95 euroa. Noin 90 prosentin alennus herätti huomiota sosiaalisessa mediassa. Myymälän mukaan kyseessä oli myymäläkohtainen tarjous, jolla viimeiset hyllyssä olleet tuotteet haluttiin saada nopeasti kaupaksi. Tuotteet loppuivat myymälästä pian tarjouksen alkamisen jälkeen.",
+  "created_at": "2026-12-19T13:23:22Z",
+  "date": "2026-12-19",
+  "time": "15:15",
+  "published_at": "2026-12-19T15:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_b25cfa6b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "15:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288489004&src=rss",
+      "text": "Ostosrynnäkkö Tokmannissa – Ökyjoulukalenteriin ilmestyi aivan kaistapäinen alennus\nSeinäjoen Päivölän Tokmannissa myytiin alkuviikosta lähes 50 euron arvoista makeisjoulukalenteria viidellä eurolla. Kalenterin hurja alennus on herättänyt ihmetystä sosiaalisessa mediassa.\nTokmannin verkkosivujen mukaan kyseistä Karkkipussi-makeisjoulukalenteria on alun perin myyty 47,95 euron hintaan. Ostaja saattoi siis napata kalenterin mukaansa noin 89,6 prosentin alennuksella eli 42,95 euroa alkuperäistä hintaa halvemmalla.\nKalenteri oli ollut jo aiemmin 50 prosentin alennuksessa, jolloin sen hinta oli pudonnut vajaaseen 24 euroon.\nPäivölän Tokmannilta kerrotaan Iltalehdelle, että kyseessä oli myymäläkohtainen tarjous. Myymälän työntekijän mukaan viimeiset hyllyssä olleet tuotteet oli hinnoiteltu tuntuvasti halvemmalla, jotta ne saataisiin kaupaksi.\n– Sellaisia tarjouksia saattaa silloin tällöin olla, ei siinä mitään sen kummempaa, hän toteaa.\nKalenterit ehtivätkin loppua myymälästä melko pian tarjouksen tultua voimaan.",
+      "original_title": "Ostosrynnäkkö Tokmannissa – Ökyjoulu­kalenteriin ilmestyi aivan kaistapäinen alennus (Iltalehti)",
+      "file": "highfikotimaa_2026-12-19_b25cfa6b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ja sisältää suoran lainauksen asianosaiselta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ja sisältää suoran lainauksen asianosaiselta."
+    },
+    "wikipedia": [
+      {
+        "title": "Tokmanni",
+        "url": "https://en.wikipedia.org/wiki/Tokmanni"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Seinäjoen Päivölän Tokmannissa myytiin makeisjoulukalenteria viidellä eurolla.",
+        "Karkkipussi-makeisjoulukalenterin alkuperäinen hinta Tokmannin verkkosivuilla on ollut 47,95 euroa.",
+        "Tuote oli ollut aiemmin 50 prosentin alennuksessa, jolloin hinta oli alle 24 euroa.",
+        "Päivölän Tokmanni vahvisti Iltalehdelle, että kyseessä oli myymäläkohtainen tarjous.",
+        "Myymälän työntekijän mukaan viimeiset tuotteet hinnoiteltiin halvemmaksi, jotta ne saataisiin kaupaksi."
+      ],
+      "queries": [
+        "Tokmanni Päivölä makeisjoulukalenteri 5 euroa",
+        "Karkkipussi makeisjoulukalenteri Tokmanni hinta",
+        "Tokmanni Päivölä myymäläkohtainen tarjous Iltalehti"
+      ],
+      "results": [
+        {
+          "title": "Suklaajoulukalenterit | tokmanni.fi",
+          "url": "https://www.tokmanni.fi/elintarvikkeet/makeiset-ja-purukumit/joulumakeiset/joulukalenterit",
+          "snippet": "Suklaajoulukalenterit -tuotteet edulliseen hintaan Tokmannin verkkokaupasta. Toimitus 3–6 arkipäivää. Tutustu ja tilaa!"
+        },
+        {
+          "title": "Joulumakeiset | tokmanni.fi",
+          "url": "https://www.tokmanni.fi/elintarvikkeet/makeiset-ja-purukumit/joulumakeiset",
+          "snippet": "Laajassa valikoimassa paljon joulusuklaita, marmeladeja ja lakuja, unohtamatta tietenkään monipuolista joulukalentereiden joukkoa kaikille joulun odottajille! Joulumakeiset -tuotteet edulliseen hintaan Tokmannin verkkokaupasta. Toimitus 3–6 arkipäivää. Tutustu ja tilaa!"
+        },
+        {
+          "title": "Makeiskalenterit | tokmanni.fi",
+          "url": "https://www.tokmanni.fi/elintarvikkeet/makeiset-ja-purukumit/joulumakeiset/joulukalenterit/makeiskalenterit",
+          "snippet": "Makeiskalenterit -tuotteet edulliseen hintaan Tokmannin verkkokaupasta. Toimitus 3–6 arkipäivää. Tutustu ja tilaa!"
+        },
+        {
+          "title": "Joulukalenterit 2026 – Suklaasta kosmetiikkaan | Tokmanni",
+          "url": "https://www.tokmanni.fi/joulu/parhaat-joululahjat/joulukalenterit",
+          "snippet": "Valitse mieluisin kalenteri joulun lähtölaskentaan. Edulliset suklaakalenterit ja kosmetiikkakalenterit Tokmannilta."
+        },
+        {
+          "title": "Makeisjoulukalenteri BonBon 390 g | tokmanni.fi",
+          "url": "https://www.tokmanni.fi/makeisjoulukalenteri-bonbon-390-g-6420224011561",
+          "snippet": "Makeisjoulukalenteri BonBon 390 g edulliseen hintaan Tokmannin verkkokaupasta. Toimitus 3–6 arkipäivää. Tutustu ja tilaa!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat vain sen, että Tokmanni myy makeis- ja suklaajoulukalentereita.\n2. **Ristiriidassa olevat väittämät:** Mitään väittämistä ei voida todeta ristiriidaisiksi, sillä lähteet eivät sisällä hintatietoja tai tietoa Päivölän myymälän kampanjoista.\n3. **Puuttuva tieto:** Lähteistä ei löydy mainintaa Karkkipussi-kalenterista, sen alkuperäisestä hinnasta (47,95 €), 5 euron alennushinnasta tai Iltalehden haastattelusta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne ovat Tokmannin verkkokaupan yleisiä tuotekategorioita ja tuotesivuja.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat geneerisiä markkinointisivuja, kun taas artikkeli käsittelee yksittäistä, paikallista myymälätapahtumaa. Artikkeli viittaa Iltalehteen lähteenään, mutta toimitetut verkkolähteet eivät ole uutisartikkeleita, vaan kaupan omia sivuja. Tämän vuoksi artikkelin luotettavuutta ei voida näillä lähteillä varmistaa, vaikka se ei suoraan ole ristiriidassa niiden kanssa."
+    }
+  }
+}

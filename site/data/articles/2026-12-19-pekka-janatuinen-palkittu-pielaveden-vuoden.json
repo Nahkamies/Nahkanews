@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-pekka-janatuinen-palkittu-pielaveden-vuoden",
+  "title": "Pekka Janatuinen palkittu Pielaveden vuoden kuntatoimijaksi",
+  "summary": "Pekka Janatuinen on saanut Pielaveden vuoden kuntatoimijan palkinnon laajasta ja uutterasta vapaaehtoistyöstään alueella. Janatuinen haluaa jakaa tunnustuksen kaikkien vapaaehtoistyötä tekevien kanssa.",
+  "created_at": "2026-12-19T13:36:10Z",
+  "date": "2026-12-19",
+  "time": "11:00",
+  "published_at": "2026-12-19T11:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_d7328f0c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3288454505&src=rss",
+      "text": "Uutteran talkoomiehen grilli pysyy kuumana\nPielaveden vuoden kuntatoimijan palkinnon saanut Pekka Janatuinen haluaa jakaa huomionosoituksen kaikkien vapaaehtoistyötä tekevien kanssa.\nPikainen vilkaisu Pielavesi-Keiteleen kuva-arkistoon viime vuosilta antaa pienen pintaraapaisun siitä, missä kaikessa toiminnassa Pekka Janatuinen on ollut mukana.\nVain tilaajille",
+      "original_title": "Uutteran talkoomiehen grilli pysyy kuumana (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-19_d7328f0c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali henkilökuvaus, joka raportoi faktapohjaisesti vuoden kuntatoimijan palkinnon saamisesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali henkilökuvaus, joka raportoi faktapohjaisesti vuoden kuntatoimijan palkinnon saamisesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Painflow",
+        "url": "https://en.wikipedia.org/wiki/Painflow"
+      },
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pekka Janatuinen on saanut Pielaveden vuoden kuntatoimijan palkinnon."
+      ],
+      "queries": [
+        "Pekka Janatuinen Pielaveden vuoden kuntatoimija"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

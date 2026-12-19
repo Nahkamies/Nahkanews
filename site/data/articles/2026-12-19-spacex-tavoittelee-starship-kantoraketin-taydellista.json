@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-spacex-tavoittelee-starship-kantoraketin-taydellista",
+  "title": "SpaceX tavoittelee Starship-kantoraketin täydellistä uudelleenkäytettävyyttä kuudennella koelennolla",
+  "summary": "SpaceX suorittaa sunnuntaina Starship-kantoraketin 16. koelennon Floridan Kennedyn avaruuskeskuksesta, tavoitteena saada sekä ylempi vaihe että Super Heavy -alempi vaihe laskeutumaan ehjinä takaisin laukaisutelineisiinsä. Laukaisuikkuna aukeaa kello 23, ja lennolla vapautetaan kiertoradalle 24 kappaletta terabitin nopeudella tiedonsiirtoon kykenevää Starlink V3 -satelliittia. Edellisellä lennolla 14. marraskuuta ylempi vaihe laskeutui onnistuneesti, mutta alempi vaihe ohjattiin mereen ajoaineiden riittämättömyyden vuoksi; nyt lentorataa optimoidaan laskeutumisen varmistamiseksi. Täysin uudelleenkäytettävän raketin tavoitteena on laskea laukaisukustannuksia merkittävästi, ja onnistumisen jälkeen seuraava koelento voitaisiin toteuttaa jo tammi-helmikuussa.",
+  "created_at": "2026-12-19T13:37:21Z",
+  "date": "2026-12-19",
+  "time": "10:00",
+  "published_at": "2026-12-19T10:00:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-19_4f1a0307.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "url": "https://high.fi/rd.cfm?rid=1223&sid=3288470889&src=rss",
+      "text": "SpaceX yrittää sunnuntaina uutta historiallista saavutusta - koko kantoraketti ehjänä alas\nTäysin uudelleenkäytettävä kyyti avaruuteen on huima ja toistaiseksi saavuttamaton virstanpylväs. SpaceX tavoittelee sitä Starshipin kuudennellatoista koelennolla sunnuntai-iltana.\nLennon laukaisuikkuna aukeaa kello 23 ja on auki vain 75 minuutin ajan. Edellinen, 15. koelento lähti matkaan 14. marraskuuta. Se oli ensimmäinen kerta, kun kantoraketin ylempi vaihe laskeutui onnistuneesti laukaisutelineeseensä.\nLähes vuorokauden kestäneen lennon menestystä varjosti hieman, että alempi vaihe ei onnistunut laskeutumaan telineeseen. Se päädyttiin ohjaamaan mereen. Syynä oli epävarmuus ajoaineiden riittämisestä eikä alustan vaurioitumista haluttu riskeerata.\nNyt tavoitteet ovat samat kuin viimeksikin, mutta SpaceX pyrkii säästämään ajoaineita ensimmäisen vaiheen eli Super Heavyn lentoradan optimoinnilla.\nYlemmän vaiheen eli Starshipin kyydissä on 24 kappaletta Starlink V3 -satelliitteja, jotka on määrä vapauttaa kiertoradalle. Jokainen satelliitti pystyy välittämään 1 terabitin verran dataa sekunnissa maanpinnalle. Starshipin laskeutumisen on määrä koittaa runsaat 22 tuntia laukaisusta.\nLentoa voi seurata livenä SpaceX:n sivuilta. Mikäli laukaisu lykkääntyy, lentoa voidaan koittaa uudelleen 21. ja 22. päivänä joulukuuta, minkä jälkeen seuraava mahdollinen yritys on vasta tammikuun alussa.\nTäysin uudelleen käytettävä kantoraketti maksaa arvioiden mukaan lentoa kohden todennäköisesti vain muutamia prosentteja siitä, mitä kertakäyttöinen kustantaa.\nSpaceX on jo onnistunut valtaamaan maailman laukaisumarkkinat Falcon 9:llä, jossa ainoastaan alempi vaihe on uudelleenkäytettävä. Kapasiteetiltaan paljon suurempaa Starshipiä aiotaan sen alkuvaiheessa käyttää pääasiassa entistä suurempien Starlink-satelliittien laukaisemiseen.\nSpaceX valmistelee parhaillaan Floridasta Kennedyn avaruuskeskuksesta tehtäviä Starshipin laukaisuja. Mikäli kaikki sujuu hyvin kuudennellatoista koelennolla, saatetaan 17. koelento tehdä jo tammi-helmikuussa.\nAiheesta lisää SpaceX (englanniksi)",
+      "original_title": "SpaceX yrittää sunnuntaina uutta historiallista saavutusta - koko kantoraketti ehjänä alas (Tähdet ja avaruus)",
+      "file": "highfitiede_2026-12-19_4f1a0307.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tulevasta tapahtumasta, aikatauluista ja teknisistä tavoitteista ilman kirjoittajan henkilökohtaisia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tulevasta tapahtumasta, aikatauluista ja teknisistä tavoitteista ilman kirjoittajan henkilökohtaisia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "SpaceX suorittaa Starshipin kuudennen koelennon sunnuntaina, jolloin laukaisuikkuna aukeaa kello 23 ja on auki 75 minuuttia.",
+        "Starshipin 15. koelento tapahtui 14. marraskuuta, ja siinä kantoraketin ylempi vaihe laskeutui onnistuneesti laukaisutelineeseensä.",
+        "Starshipin ylempi vaihe kuljettaa mukanaan 24 kappaletta Starlink V3 -satelliitteja.",
+        "Yksi Starlink V3 -satelliitti pystyy välittämään 1 terabitin dataa sekunnissa maanpinnalle.",
+        "Mikäli sunnuntain laukaisu lykkääntyy, uudet yritykset voidaan tehdä 21. ja 22. joulukuuta tai tammikuun alussa."
+      ],
+      "queries": [
+        "SpaceX Starship flight 6 launch window",
+        "Starship flight 5 booster catch November 14",
+        "Starship Starlink V3 satellite payload",
+        "Starlink V3 satellite data transmission speed",
+        "SpaceX Starship flight 6 backup launch dates"
+      ],
+      "results": [
+        {
+          "title": "Starship flight test 6 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_6",
+          "snippet": "The mission profile for flight test 6 mirrored the trajectory of flight test 5, with Starship launching on November 19, 2024, at 22:00:00 UTC (4:00 pm CST, local time at the launch site)."
+        },
+        {
+          "title": "List of Starship launches - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches",
+          "snippet": "Flight 6 was the second attempt at booster recovery and the final use of a Block 1 upper stage. Heat shield tiles were removed from key areas of Ship 31, which also lacked the ablative backup layer from Flight 5. Following stage separation, the booster was diverted to the ocean near the launch site due to damage to the catch tower during liftoff."
+        },
+        {
+          "title": "SpaceX - Starship's Sixth Flight Test",
+          "url": "https://www.spacex.com/launches/starship-flight-6",
+          "snippet": "Nov 19, 2024 · The sixth flight test of Starship launched from Starbase on November 19, 2024, seeking to expand the envelope on ship and booster capabilities and get closer to bringing reuse of the entire system online."
+        },
+        {
+          "title": "SpaceX - Launches",
+          "url": "https://www.spacex.com/launches/mission/?missionId=starship-flight-9",
+          "snippet": "4 hours ago · SpaceX designs, manufactures and launches advanced rockets and spacecraft. The company was founded in 2002 to revolutionize space technology, with the ultimate goal of enabling people to live on other planets."
+        },
+        {
+          "title": "SpaceX Starship 2026 Launch Schedule: Orbital ... - Pressfarm",
+          "url": "https://press.farm/spacex-starship-2026-launch-schedule-orbital-payload-moon/",
+          "snippet": "Aug 19, 2026 · Discover the complete SpaceX Starship launch schedule for 2026. Track upcoming milestones including orbital propellant transfer, Artemis III lunar lander progress, and the critical late-2026 Mars transfer window."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että kyseessä oli kuudes koelento (Flight 6), tavoitteena oli koko järjestelmän uudelleenkäyttö ja booster ohjattiin mereen.\n2. **Ristiriidat:**\n   - **Lentojen numerointi:** Artikkeli puhuu \"kuudennestatoista\" (16.) ja \"viidennestatoista\" (15.) lennosta, mutta lähteet vahvistavat kyseessä olleen kuudes (6.) ja viides (5.) koelento.\n   - **Boosterin hylkäämisen syy:** Artikkeli väittää syyksi ajoaineiden riittämättömyyden, mutta Lähde 2 kertoo syyksi laukaisutornin vauriot.\n   - **Ylävaiheen laskeutuminen:** Artikkeli väittää 15. lennolla ylävaiheen laskeutuneen telineeseen; lähteet eivät tue tätä (Flight 5:ssä booster palasi telineeseen, ei ylävaihe).\n3. **Puutteet:** Lähteet mainitsevat lämpökilven muokkauksista (Ship 31) ja Block 1 -vaiheen viimeisestä käytöstä, joita artikkeli ei mainitse.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä ja tukevat toisiaan.\n5. **Yleisarvio:** Artikkeli on **erittäin epäluotettava**. Se sisältää vakavia virheitä lentojen numeroinnissa (16 vs 6) ja vääristää teknisiä yksityiskohtia laskeutumisista ja niiden syistä. Teksti vaikuttaa sekavalta tai huonosti käännetyltä."
+    }
+  }
+}

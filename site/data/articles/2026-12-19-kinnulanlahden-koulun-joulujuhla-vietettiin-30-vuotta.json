@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-kinnulanlahden-koulun-joulujuhla-vietettiin-30-vuotta",
+  "title": "Kinnulanlahden koulun joulujuhla vietettiin 30 vuotta sitten ulkona laavu- ja kotamiljöössä",
+  "summary": "22. joulukuuta 1996 Kinnulanlahden koululla järjestettiin poikkeuksellinen joulujuhla, jonka ohjelmasta valtaosa esitettiin ulkona. Lasten esittämä joulukuvaelma toteutettiin koulun taakse rakennetussa laavu- ja kotimiljöössä, mikä sai paikalla olleilta vanhemmilta kiitosta.",
+  "created_at": "2026-12-19T13:33:47Z",
+  "date": "2026-12-19",
+  "time": "13:10",
+  "published_at": "2026-12-19T13:10:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_8844cc53.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "13:10",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288489251&src=rss",
+      "text": "Kuuntele juttu\nUutis-Jousi 22.12.1996\nKinnulanlahden koululla järjestettiin tavallisuudesta poikkeava joulujuhla – valtaosa ohjelmasta esitettiin ulkona. Tempaus sai kiitosta vanhemmilta, joita oli paikalla sankka joukko. Lasten esittämä joulukuvaelma istui mainiosti koulun taakse rakennettuun laavu- ja kotamiljööseen.",
+      "original_title": "30 vuotta sitten | Kinnulanlahdessa vietettiin joulujuhlaa luonnon helmassa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-19_8844cc53.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti menneestä tapahtumasta ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti menneestä tapahtumasta ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Kinnulanlahden koululla järjestettiin joulujuhla 22.12.1996.",
+        "Valtaosa joulujuhlan ohjelmasta esitettiin ulkona.",
+        "Lapset esittivät joulukuvaelman.",
+        "Esitys sijoittui koulun taakse rakennettuun laavu- ja kotamiljööseen."
+      ],
+      "queries": [
+        "Kinnulanlahden koulu joulujuhla 22.12.1996",
+        "Kinnulanlahden koulu joulukuvaelma 1996",
+        "Kinnulanlahden koulu laavu ja kotamiljöö"
+      ],
+      "results": [
+        {
+          "title": "30 vuotta sitten | Kinnulanlahdessa vietettiin joulujuhlaa ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10051748",
+          "snippet": "13 hours ago · Kinnulanlahden koululla järjestettiin tavallisuudesta poikkeava joulujuhla – valtaosa ohjelmasta esitettiin ulkona. Tempaus sai kiitosta vanhemmilta, joita oli paikalla sankka joukko. Lasten esittämä joulukuvaelma istui mainiosti koulun taakse rakennettuun laavu- ja kotamiljööseen ..."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus:\n\n1. **Tuki:** Kaikki alkuperäisen artikkelin väittämät (ulkoilmajuhla, vanhempien kiitokset, joulukuvaelma laavu- ja kotamiljöössä) saavat täyden tuen lähteestä 1.\n2. **Ristiriidat:** Lähteiden välillä ei ole ristiriitoja.\n3. **Puutteet:** Alkuperäisestä artikkelista ei puutu mitään olennaista, sillä Lähde 1 on sanatarkka kopio alkuperäisestä tekstistä.\n4. **Yhtenevyys:** Lähteet ovat täysin yhteneviä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava suhteessa annettuihin lähteisiin, sillä ne sisältävät identtisen tiedon. Kyseessä on arkistojuttu (vuodelta 1996), joka on julkaistu uudelleen \"30 vuotta sitten\" -teemalla.\n\n**Huomio:** Lähde 1 vaikuttaa olevan vain uudelleenjulkaisu samasta tekstistä, ei riippumaton vahvistus."
+    }
+  }
+}

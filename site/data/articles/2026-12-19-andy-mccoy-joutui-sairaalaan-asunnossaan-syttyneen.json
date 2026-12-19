@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-andy-mccoy-joutui-sairaalaan-asunnossaan-syttyneen",
+  "title": "Andy McCoy joutui sairaalaan asunnossaan syttyneen tulipalon seurauksena",
+  "summary": "Hanoi Rocks -kitaristi Andy McCoyn eli Antti Hulkon Helsingin Vuorimiehenkadulla sijaitsevassa asunnossa syttyi tulipalo torstai-iltana kello 22 jälkeen. Pelastuslaitos, poliisi ja ambulanssi saapuivat paikalle noin kahdeksalla hälytysajoneuvolla. 64-vuotias McCoy joutui sairaalaan mahdollisen häkämyrkytyksen vuoksi, mutta hänen lähipiirinsä vahvisti myöhemmin, ettei hänellä ollut palovammoja tai muita vammoja ja että hän on kunnossa. Poliisi on aloittanut tapahtuneesta palonsyyntutkinnan.",
+  "created_at": "2026-12-19T13:27:45Z",
+  "date": "2026-12-19",
+  "time": "14:20",
+  "published_at": "2026-12-19T14:20:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-19_e77bd8ba.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-19",
+      "time": "14:20",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3288475463&src=rss",
+      "text": "Tulipaloon joutuneen Andy McCoyn eli Antti Hulkon lähipiiristä päivitetään muusikon vointia Ilta-Sanomille.\n– Hän oli sairaalassa mahdollisen häkämyrkytyksen takia. Ei palo- tai muita vammoja. Kaikki ok! Lähipiiristä kerrotaan.\nAndy McCoyn lähipiiristä todettiin jo perjantaina Helsingin Sanomille, että muusikko on kunnossa.\nHanoi Rocks -tähden Helsingin Vuorimiehenkadulla sijaitsevassa asunnossa syttyi torstai-iltana tulipalo.\nSilminnäkijät kertoivat IS:lle, kuinka McCoy oli nähty istumassa rappusilla tulipalon alettua.\n– Hän istui siinä, ja palomies avasi oven, ja sieltä tuli jonkin verran savua.\nPelastuslaitos sai kymmenen jälkeen illalla hälytystehtävän. Silminnäkijät kertoivat jälkikäteen IS:lle, että paikalle saapui pillit vinkuen ambulanssi, poliisi sekä palokunta. Paikalla oli arviolta kahdeksan hälytysajoneuvoa.\nPoliisi on aloittanut tapahtuneesta palonsyyntutkinnan.\n64-vuotias Andy McCoy tunnetaan Hanoi Rocks -yhtyeen kitaristina. Viime vuosina muusikko ei ole juuri ollut julkisuudessa.\nVuonna 2023 bändikollega Michael Monroe puhui hänestä elokuvassaan Michael Monroe -dokumenttielokuva. Dokumentissa McCoy kutsui Monroeta ”broidikseen” eli veljekseen. Kaksikon vuosien riitelyn jälkeen äänessä kaikui sovinnon ääni.\nSamana vuonna McCoy nähtiin mukana Yökylässä Maria Veitola -ohjelmassa.\n– Teen duunia koko ajan, soitan musaa ja maalaan tauluja. En huomaa mitään eroa siihen, kun olin kolmekymppinen. En mitään. Mikään ei ole muuttunut, paitsi ehkä maailma ympärillä, hän kuvaili kuulumisiaan Ilta-Sanomille vuonna 2022.",
+      "original_title": "Andy McCoyn asunnossa paloi – muusikko joutui sairaalaan (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-19_e77bd8ba.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta tulipalosta ja henkilön voinnista ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta tulipalosta ja henkilön voinnista ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Andy McCoy",
+        "url": "https://en.wikipedia.org/wiki/Andy_McCoy"
+      },
+      {
+        "title": "2021–22 UEFA Youth League group stage",
+        "url": "https://en.wikipedia.org/wiki/2021%E2%80%9322_UEFA_Youth_League_group_stage"
+      },
+      {
+        "title": "Hanoi Rocks",
+        "url": "https://en.wikipedia.org/wiki/Hanoi_Rocks"
+      },
+      {
+        "title": "Michael Monroe",
+        "url": "https://en.wikipedia.org/wiki/Michael_Monroe"
+      },
+      {
+        "title": "Maria Veitola",
+        "url": "https://en.wikipedia.org/wiki/Maria_Veitola"
+      },
+      {
+        "title": "Alma (Finnish singer)",
+        "url": "https://en.wikipedia.org/wiki/Alma_(Finnish_singer)"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      },
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Andy McCoyn asunnossa Helsingin Vuorimiehenkadulla syttyi tulipalo torstai-iltana.",
+        "Pelastuslaitos sai hälytystehtävän kello kymmenen jälkeen illalla.",
+        "Andy McCoy joutui sairaalaan mahdollisen häkämyrkytyksen vuoksi.",
+        "Paikalle saapui arviolta kahdeksan hälytysajoneuvoa.",
+        "Poliisi on aloittanut tapahtuneesta palonsyyntutkinnan."
+      ],
+      "queries": [
+        "Andy McCoy tulipalo Vuorimiehenkatu",
+        "Andy McCoy sairaala häkämyrkytys",
+        "Andy McCoy palonsyyntutkinta poliisi"
+      ],
+      "results": [
+        {
+          "title": "Tulipalo Helsingissä – uutta tietoa Andy McCoyn voinnista",
+          "url": "https://www.mtvuutiset.fi/artikkeli/tulipalo-helsingissa-mediat-andy-mccoy-kiidatettiin-sairaalaan/9437102",
+          "snippet": "1 day ago · Andy McCoyn asunnossa syttyi tulipalo. Muusikko Andy McCoyn lähipiiristä kerrotaan Helsingin Sanomille, että McCoy on kunnossa. Helsingin pelastuslaitos tiedotti myöhään torstai-iltana Helsingin Ullanlinnassa syttyneestä tulipalosta. Useat mediat kertovat, että kyseinen asuntopalo on syttynyt McCoyn asunnossa."
+        },
+        {
+          "title": "Andy McCoy pelastettiin viime hetkellä palavasta asunnosta ...",
+          "url": "https://www.uuno.fi/andy-mccoy-pelastettiin-viime-hetkella-palavasta-asunnosta-nojatuolit-tulessa/",
+          "snippet": "1 day ago · Loukkaantunut Andy McCoy kiidätettiin sairaalaan, kun hänen kodissaan syttyi tuhoisa tulipalo Etelä-Helsingissä."
+        },
+        {
+          "title": "Andy McCoyn asunnon tulipalo Helsingissä: Uusimmat tiedot ja ...",
+          "url": "https://www.seiska.fi/kotimaa/hs-uutta-tietoa-andy-mccoyn-voinnista/2356913",
+          "snippet": "1 day ago · Rocktähti Andy McCoyn Helsingin asunnon tulipalo johti sairaalahoitoon. Lue uusimmat tiedot ja poliisin tutkimukset tapahtuneesta."
+        },
+        {
+          "title": "HS: Andy McCoyn voinnista uutta tietoa - Ilta-Sanomat",
+          "url": "https://www.is.fi/viihde/art-2000012490520.html",
+          "snippet": "1 day ago · Andy McCoyn asunnossa syttyi torstaina tulipalo. Tulipaloon joutuneen Andy McCoyn eli Antti Hulkon lähipiiri kommentoi Helsingin Sanomille rokkarin vointia. – Kaikki on hyvin. Hän on kunnossa, kommentoi Andy McCoyn lähipiiriin kuuluva henkilö lyhyesti HS:lle perjantaina. Kommentti on ..."
+        },
+        {
+          "title": "Andy McCoyn asunto syttyi palamaan: ”Hän on kunnossa”",
+          "url": "https://www.hs.fi/popkulttuuri/art-2000012490427.html",
+          "snippet": "1 day ago · Kerrostaloasunnossa Helsingin Vuorimiehenkadulla syttyi torstaina illalla tulipalo. Asunnossa asuu muusikko Andy McCoy. Pelastuslaitos kertoi, että Vuorimiehenkadulla sijaitsevasta asunnosta evakuoitiin mies, jonka ensihoito vei jatkohoitoon. Seiskan tietojen mukaan Andy McCoy talutettiin ambulanssiin. \"Kaikki on hyvin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat tulipalon syttyneen torstai-iltana Andy McCoyn asunnossa Helsingin Vuorimiehenkadulla. Myös tiedot sairaalahoidosta, poliisin tutkinnasta ja lähipiirin vakuutuksesta muusikon voinnista (\"kaikki ok\") löytyvät lähteistä.\n2. **Ristiriidat:** Lähde 2 puhuu \"tuhoisasta\" tulipalosta ja \"viime hetkellä\" pelastamisesta, kun taas alkuperäinen artikkeli ja silminnäkijäkuvaus (istuminen rappusilla) viittaavat rauhallisempaan tilanteeseen. Alkuperäinen artikkeli väittää, ettei vammoja ollut, mutta Lähde 2 mainitsee McCoyn olleen \"loukkaantunut\".\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu maininta siitä, että McCoy talutettiin ambulanssiin (Lähde 5).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtumien kulusta (paikka, aika, henkilö), mutta niiden sävy vaihtelee dramaattisesta (Lähde 2) neutraaliin (Lähde 4).\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava. Se perustuu useisiin medioihin (IS, HS) ja sisältää yksityiskohtia, jotka täsmäävät muihin lähteisiin. Artikkeli on maltillisempi kuin jotkut sensaatiomaisemmat lähteet."
+    }
+  }
+}
