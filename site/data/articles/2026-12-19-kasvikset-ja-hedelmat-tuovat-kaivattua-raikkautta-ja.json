@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-kasvikset-ja-hedelmat-tuovat-kaivattua-raikkautta-ja",
+  "title": "Kasvikset ja hedelmät tuovat kaivattua raikkautta ja väriä joulupöytään",
+  "summary": "Pitäjäläisen artikkeli muistuttaa tuoreiden kasvisten ja hedelmien merkityksestä joulun juhlapöydässä. Vaikka perinteiset juhlaruoat, kuten kinkku ja erilaiset laatikkoruoat, hallitsevat kattausta, terveellisten ja värikkäiden raaka-aineiden syönti jää usein joulun seutuun vähäiseksi. Kirjoittaja kehottaa tuomaan pöytään lisää raikkautta, sillä juurekset esiintyvät usein vain prosessoituna osana rosollia tai laatikoita.",
+  "created_at": "2026-12-19T06:39:42Z",
+  "date": "2026-12-19",
+  "time": "06:20",
+  "published_at": "2026-12-19T06:20:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_6dc8facd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "06:20",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3288378647&src=rss",
+      "text": "Joulupöytään kannattaa kattaa myös väriä ja raikkautta\nKasvisten ja hedelmien syönti voi jäädä joulun seutuun vähäiseksi.\nKohta koittaa se monen odottama H-hetki, kun kutsu käy joulupöytään. Tarjolla on kinkkua, piirakoita, munavoita, maksalaatikkoa, karjalanpaistia ja monenlaisia laatikoita. Vaan hetkinen! Missä ovat kaikki tuoreet kasvikset ja hedelmät? Juureksia pöydästä kyllä löytyy erilaisten laatikoiden ja rosollin muodossa, mutta muuten hedelmien ja kasvisten pirskahteleva väriloisto voi loistaa joulupöydässä poissaolollaan.\nVain tilaajille",
+      "original_title": "Joulupöytään kannattaa kattaa myös väriä ja raikkautta (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-19_6dc8facd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kirjoittajan suositus ja ohjeistus (\"kannattaa kattaa\"), ja se on kirjoitettu henkilökohtaisella, kehottelevalla tyylillä.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kirjoittajan suositus ja ohjeistus (\"kannattaa kattaa\"), ja se on kirjoitettu henkilökohtaisella, kehottelevalla tyylillä."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupöytä",
+        "url": "https://en.wikipedia.org/wiki/Joulup%C3%B6yt%C3%A4"
+      },
+      {
+        "title": "Kaikki hedelmät",
+        "url": "https://en.wikipedia.org/wiki/Kaikki_hedelm%C3%A4t"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kasvisten ja hedelmien syönti voi jäädä joulun seutuun vähäiseksi.",
+        "Joulupöydässä on tyypillisesti tarjolla kinkkua, piirakoita, munavoita, maksalaatikkoa, karjalanpaistia ja erilaisia laatikoita.",
+        "Juureksia on joulupöydässä saatavilla laatikoiden ja rosollin muodossa."
+      ],
+      "queries": [
+        "kasvis- ja hedelmien kulutus jouluna",
+        "tyypilliset suomalaiset jouluruoat",
+        "juurekset joulupöydässä laatikot rosolli"
+      ],
+      "results": [
+        {
+          "title": "Kasvissyöjän joulu - nappaa reseptit alkuruoista jälkiruokiin",
+          "url": "https://www.valio.fi/ruokasesongit/joulu/kasvissyojan-joulu/",
+          "snippet": "Tämän sivun ideat ja reseptit on suunniteltu kasvissyöjille, joiden ruokavalioon kuuluvat maitotuotteet ja kananmuna. Katso myös ideat täysin vegaaniseen joulumenuun sivun lopusta."
+        },
+        {
+          "title": "Kasvisruokia jouluun – ideat kasvissyöjän joulupöytään | K-Ruoka",
+          "url": "https://www.k-ruoka.fi/artikkelit/joulu/kasvissyojan-joulu",
+          "snippet": "Oct 1, 2026 · Poimi ideat kasvissyöjän joulupöytään, löydä omat suosikkisi perinteisistä laatikoista ja uusista kasvisherkuista sekä kokoa menu, joka maistuu koko seurueelle."
+        },
+        {
+          "title": "PARHAAT JOULUN KASVISRUOAT 2026 - Jalotofu",
+          "url": "https://jalotofu.fi/joulun-kasvisruoat/",
+          "snippet": "Nov 12, 2026 · Mitä juhlavaa kasvisruokaa jouluna voisi tarjoilla? Helppoa! Nappaa tästä lista mielestämme parhaat joulun kasvisruoat, joiden reseptit on hiottu herkullisuuden huippuunsa. Kaikkea on: nopeaa ja haastavaa, rentoa tai fiiniä!"
+        },
+        {
+          "title": "Joulun kasvisruoat - Arla",
+          "url": "https://www.arla.fi/reseptit/kaikki-teemat/joulun-kasvisruoat/",
+          "snippet": "Joulun kasvisruoat tuovat vihreyttä joulupöytään. Tutustu herkullisiin resepteihin ja tarjoile jouluna mitä maistuvimmat kasvisruoat!"
+        },
+        {
+          "title": "Vegaaninen joulupöytä ja erityisruokavaliot jouluna",
+          "url": "https://joulunaika.fi/kasvis-ja-erikoisruokavaliot-jouluna/",
+          "snippet": "Dec 9, 2026 · Vegaaninen, gluteeniton tai maidoton joulupöytä onnistuu pienin vaihdoin. Katso taulukosta, mitä jouluruoat sisältävät ja mikä on helpoin korvaaja."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat yleisesti ajatusta kasvisruokien tuomisesta joulupöytään. Erityisesti Lähde 4 mainitsee kasvisruokien tuovan \"vihreyttä\" pöytään, mikä tukee alkuperäisen artikkelin väitettä värien ja raikkauden tärkeydestä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä alkuperäinen artikkeli on luonteeltaan mielipidepohjainen vinkkiteksti, ei faktalistaus.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat konkreettiset reseptit, vegaaniset vaihtoehdot ja erityisruokavaliot (gluteenittomuus, maidottomuus), joita lähes kaikki muut lähteet painottavat.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kaikki keskittyvät tarjoamaan ideoita ja reseptejä kasvis- ja vegaaniseen jouluruokailuun.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava siinä mielessä, että se esittää yleisen ravitsemuksellisen huomion (kasvisten vähäisyys jouluna). Se on kuitenkin hyvin pintapuolinen verrattuna muihin lähteisiin, jotka tarjoavat käytännön ratkaisuja ja reseptejä. Artikkeli toimii enemmänkin johdantona kuin kattavana tietolähteenä."
+    }
+  }
+}

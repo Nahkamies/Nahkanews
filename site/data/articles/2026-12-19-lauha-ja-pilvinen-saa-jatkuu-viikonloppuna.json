@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-lauha-ja-pilvinen-saa-jatkuu-viikonloppuna",
+  "title": "Lauha ja pilvinen sää jatkuu viikonloppuna",
+  "summary": "Lauantaina sää pysyy suurimmassa osassa maata nollan vaiheilla tai lievässä pakkasessa, kun taas etelässä ja lännessä on plusasteita. Iltapäivällä etelärannikolle saapuu vesisateita ja kaakkoistuuli voimistuu, ja iltaa kohden sadealue laajenee Etelä-Suomeen muuttuen lumeksi ja rännäksi. Länsi-Lapissa esiintyy vähäisiä lumisateita ja jäätäviä tihkuja. Lauha sää ja vaihtelevat sateet jatkuvat myös sunnuntaina.",
+  "created_at": "2026-12-19T06:42:17Z",
+  "date": "2026-12-19",
+  "time": "05:50",
+  "published_at": "2026-12-19T05:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_04aed0e8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "05:50",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3288340868&src=rss",
+      "text": "Sää jatkuu lauantaina lauhana ja pilvisenä, kertoo Ylen meteorologi Elias Paakkanen.\n– Lämpötila on suuressa osassa maata nollan vaiheilla tai hieman pakkasella. Etelässä ja lännessä on plusasteita, Paakkanen kertoo.\nIltapäivällä etelärannikolle saapuu etelästä vesisateita. Samalla kaakkoistuuli voimistuu. Iltaa kohti sadealue levittäytyy laajemmin Etelä-Suomeen, ja sade muuttuu lumeksi ja rännäksi.\nRannikolla sataa yhä vettä. Vähäisiä lumisateita ja jäätäviä tihkuja tulee päivän mittaan myös Länsi-Lapissa.\nLauha sää jatkuu myös sunnuntaina, ja sateita tulee vaihtelevissa olomuodoissa.",
+      "original_title": "Lauha ja pilvinen sää jatkuu (Yle)",
+      "file": "highfikotimaa_2026-12-19_04aed0e8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu asiantuntijan antamiin tietoihin ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu asiantuntijan antamiin tietoihin ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "List of Finns",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finns"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lauantaina lämpötila on suuressa osassa maata nollan vaiheilla tai hieman pakkasella.",
+        "Etelä- ja Länsi-Suomessa on lauantaina plusasteita.",
+        "Etelärannikolle saapuu lauantai-iltapäivällä vesisateita ja kaakkoistuuli voimistuu.",
+        "Sadealue levittäytyy iltaa kohti laajemmin Etelä-Suomeen, ja sade muuttuu lumeksi ja rännäksi.",
+        "Länsi-Lapissa tulee päivän mittaan vähäisiä lumisateita ja jäätäviä tihkuja."
+      ],
+      "queries": [
+        "Suomen sääennuste lauantai",
+        "Etelä- ja Länsi-Suomen lämpötila lauantai",
+        "Etelärannikon sateet ja tuuli lauantai",
+        "Etelä-Suomen lumisateet ja rännä läuantai-ilta",
+        "Länsi-Lapin lumisateet ja jäätävä tihku lauantai"
+      ],
+      "results": [
+        {
+          "title": "Suomen lämpötilatilastoja – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomen_lämpötilatilastoja",
+          "snippet": "Oheisiin taulukoihin on koottu Suomen kalenteripäiväkohtaisia lämpötilaennätyksiä. Kunkin kuukauden ensimmäisessä taulukossa on päivän ylin havaittu lämpötila ja toisessa taulukossa päivän alin havaittu lämpötila."
+        },
+        {
+          "title": "Länsi-Suomen lääni – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Länsi-Suomen_lääni",
+          "snippet": "Länsi-Suomen lääni muodostui seitsemästä maakunnasta: Etelä-Pohjanmaa, Keski-Pohjanmaa, Pohjanmaa, Keski-Suomi, Pirkanmaa, Satakunta ja Varsinais-Suomi. Läänien lakkautuksen yhteydessä valtion aluehallintoa Varsinais-Suomen ja Satakunnan alueella siirtyi hoitamaan Lounais-Suomen aluehallintovirasto."
+        },
+        {
+          "title": "Lämpötilaennätyksiä - Ilmatieteen laitosSuomen havainto- ja ennustekartat - Ilmatieteen laitosLänsi-Suomen lääni – WikipediaJärvisää – järvien veden lämpötila, jäätilanne ja sinileväSää Suomeen ja ulkomaille - Foreca.fiHistoriallinen lämpöennätys! - Ilta-Sanomat",
+          "url": "https://www.ilmatieteenlaitos.fi/lampotilaennatyksia",
+          "snippet": "*Oulun lentoasemalta on vuoden 2020 aikana saatu takautuvasti säähavaintoja 2010-luvulta havaintoaseman siirryttyä Finavialta Ilmatieteen laitokselle. Näin ollen Oulussa 14.10.2018 mitattu 21,1 astetta korvaa aikaisemman Kruunupyy Kokkola-Pietarsaaren lentoasemalla samana päivänä mitatun 20,9 astetta. See full list on ilmatieteenlaitos.fi Miten keskilämpötilat lasketaan? Vuorokauden keskilämpötila lasketaan kahdeksan kertaa vuorokaudessa tehdyn havainnon aritmeettisena keskiarvona. Kuukauden kes"
+        },
+        {
+          "title": "Suomen havainto- ja ennustekartat - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/suomen-havainto-ja-ennustekartat",
+          "snippet": "Suomen kartalle päivittyvät tuoreimmat säähavainnot, sääennusteet huomiselle ja ylihuomiselle, ylin lämpötila, alin lämpötila, sademäärä ja lumensyvyyskartta."
+        },
+        {
+          "title": "Järvisää – järvien veden lämpötila, jäätilanne ja sinilevä",
+          "url": "https://jarvisaa.fi/",
+          "snippet": "Järvet jäässä koko maassa – paksuin mitattu jää 28 cm. Suomen järvien veden lämpötila, 10 päivän ennuste, jäätilanne ja sinileväriski järvittäin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin konkreettisia sääennusteita (lämpötilat, sateet tai meteorologi Elias Paakkanen).\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele kyseistä ajankohtaa. Lähde 5 mainitsee järvien olevan jäässä koko maassa, mikä viittaa talviseen sääseen, mutta ei kumoa lyhytaikaista ennustetta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu viittaus tarkkaan päivämäärään, jolloin sääilmiöt tapahtuvat.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne ovat täysin eri aiheista (historialliset tilastot, hallintoalueet, yleiset sääpalvelut ja järvisää).\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Lähteet ovat yleisluontoisia tietosivuja tai tilastoja, kun taas artikkeli on ajankohtainen sääennuste. Artikkeli vaikuttaa muodoltaan normaalilta uutiselta, mutta ilman oikeaa sääennustetta tai päivämäärää sen luotettavuutta ei voida vahvistaa."
+    }
+  }
+}

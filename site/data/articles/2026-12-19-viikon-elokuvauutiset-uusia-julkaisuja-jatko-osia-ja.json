@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-viikon-elokuvauutiset-uusia-julkaisuja-jatko-osia-ja",
+  "title": "Viikon elokuvauutiset: uusia julkaisuja, jatko-osia ja muutoksia suosikkisarjoihin",
+  "summary": "Muropaketin viikkokooste tuo esiin useita viihdealan uutisia, kuten alkuperäisen Star Warsin paluun Suomen teattereihin helmikuussa ja South Parkin nimenmuutoksen sekä sarjan jatkumisen ensi vuonna kymmenellä jaksolla. Muun muassa HBO Maxiin on saapunut viime vuoden palkittu sotasarja, ja Ridley Scott tekee uuden Alien-elokuvan yhdessä Evil Deadin ohjaajan kanssa. Lisäksi uutisissa mainitaan Brad Pittin elokuvan heikko teatterimenestys Suomessa ennen sen Netflix-premiereä, Tom Hanksin uusi sotaelokuva sekä Quentin Tarantinon kritiikki nykyistä Hollywood-näyttelijöitä kohtaan.",
+  "created_at": "2026-12-19T06:31:25Z",
+  "date": "2026-12-19",
+  "time": "08:00",
+  "published_at": "2026-12-19T08:00:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-19_4d11e0fd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-19",
+      "time": "08:00",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3288373366&src=rss",
+      "text": "HBO Maxiin tuli kovan luokan sotasarja, South Park vaihtaa taas nimeä, Quentin Tarantino kaipaa tosimiehiä… – 10 uutista, jotka tältä viikolta pitää lukea Kuva: © Paramount+ / Comedy Central 19.12.2026 08:00 Muropaketin toimitus 1. Suomessa vain reilut 2000 ihmistä kävi katsomassa Brad Pittin uuden elokuvan – Netflixiin se tulee ensi viikolla 2. Tom Hanksin teki jatko-osan ihan turhalle sotaelokuvalle – ensimmäiset kuvat nyt julki 3. Evil Dead -ohjaaja tekee uuden Alien-elokuvan Ridley Scottin kanssa 4. Viime vuoden paras sotasarja tuli vihdoinkin HBO Maxiin 5. Alkuperäinen Star Wars palaa helmikuussa Suomen elokuvateattereihin Tähtien sotana 6. Nyt selvisi, minkä nimen uusi Taru sormusten herrasta -elokuva saa Suomessa 7. Uusin Batman-elokuva tuli Suomeen tällä viikolla, mutta vain harva huomasi asiaa 8. South Park vaihtaa taas nimeään – sarja jatkuu ensi vuonna 10 jaksolla 9. Jim Carreyn kulttikomediasta tehty tv-sarja kuopattiin yhden jakson jälkeen 10. Quentin Tarantinoa harmittaa, kun Hollywoodista ei löydy enää “tosimiehiä” elokuviin Kaikki elokuvauutiset täällä.",
+      "original_title": "HBO Maxiin tuli kovan luokan sotasarja, South Park vaihtaa taas nimeä, Quentin Tarantino kaipaa tosimiehiä… – 10 uutista, jotka tältä viikolta pitää lukea (Muropaketti / Elokuvat)",
+      "file": "highfilifestyle_2026-12-19_4d11e0fd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kuratoitu kooste, jossa käytetään vahvasti arvottavia adjektiiveja (esim. \"kovan luokan\", \"ihan turhalle\") ja toimittajan omia näkemyksiä.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kuratoitu kooste, jossa käytetään vahvasti arvottavia adjektiiveja (esim. \"kovan luokan\", \"ihan turhalle\") ja toimittajan omia näkemyksiä."
+    },
+    "wikipedia": [
+      {
+        "title": "HBO Max",
+        "url": "https://en.wikipedia.org/wiki/HBO_Max"
+      },
+      {
+        "title": "South Park",
+        "url": "https://en.wikipedia.org/wiki/South_Park"
+      },
+      {
+        "title": "Quentin Tarantino",
+        "url": "https://en.wikipedia.org/wiki/Quentin_Tarantino"
+      },
+      {
+        "title": "Brad Pitt",
+        "url": "https://en.wikipedia.org/wiki/Brad_Pitt"
+      },
+      {
+        "title": "Tom Hanks",
+        "url": "https://en.wikipedia.org/wiki/Tom_Hanks"
+      },
+      {
+        "title": "Alien",
+        "url": "https://en.wikipedia.org/wiki/Alien"
+      },
+      {
+        "title": "Star Wars",
+        "url": "https://en.wikipedia.org/wiki/Star_Wars"
+      },
+      {
+        "title": "Hobitit",
+        "url": "https://en.wikipedia.org/wiki/Hobitit"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Brad Pittin uuden elokuvan katsojamäärä Suomessa oli reilut 2000 ihmistä.",
+        "Evil Dead -ohjaaja tekee uuden Alien-elokuvan Ridley Scottin kanssa.",
+        "Alkuperäinen Star Wars palaa helmikuussa Suomen elokuvateattereihin.",
+        "South Park -sarja jatkuu ensi vuonna 10 jaksolla.",
+        "Jim Carreyn kulttikomediasta tehty tv-sarja lopetettiin yhden jakson jälkeen."
+      ],
+      "queries": [
+        "Brad Pitt movie viewership Finland",
+        "Evil Dead director Alien movie Ridley Scott",
+        "Star Wars re-release Finland February",
+        "South Park new season 10 episodes",
+        "Jim Carrey cult comedy TV series cancelled"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

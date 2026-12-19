@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-liikuntahallit-ja-salit-avoinna-jouluna-ulkoilureittien",
+  "title": "Liikuntahallit ja salit avoinna jouluna, ulkoilureittien kunto riippuu säästä",
+  "summary": "Joulun ja vuodenvaihteen aikana liikuntahallit sekä kuntosalit pysyvät avoinna normaalisti, ja jäähallissa järjestetään maksuttomia yleisöluisteluvuoroja. Ulkoilureittien, kuten hiihtolatujen ja luistelukenttien, valmistelut sekä pulkkamäkien kunnostus etenevät kuitenkin vain sään salliessa, sillä lumen määrä on tällä hetkellä riittämätön.",
+  "created_at": "2026-12-19T06:43:10Z",
+  "date": "2026-12-19",
+  "time": "05:25",
+  "published_at": "2026-12-19T05:25:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_3201b200.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "05:25",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3288365431&src=rss",
+      "text": "Kuuntele juttu\nJoulun ja vuodenvaihteen aikana liikuntahallit ja salit ovat avoinna normaalisti.\nTalviliikunnan osalta valmistelut ovat käynnissä, mutta latujen pohjustus ja luistelukenttien jäädytys etenevät vain sään salliessa. Pulkkamäissä lunta ei vielä ole riittävästi, ja paikoin maa sekä kivet näkyvät lumen alta. Kunnostustöitä jatketaan heti, kun sääolosuhteet paranevat.\nJäähallissa järjestetään kaikille avoimia ja maksuttomia yleisöluisteluvuoroja. Vuorot vaihtelevat mailattomien ja mailallisten välillä. Katso ajantasaiset vuorot juhlapyhinä: www.lapinlahdenluistin.fi/jaavuorot",
+      "original_title": "Liikuntahallit avoinna jouluna – talviliikunta säästä riippuvaista (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-19_3201b200.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön tietoa aukioloajoista ja kunnostustöiden tilanteesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön tietoa aukioloajoista ja kunnostustöiden tilanteesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Hämeenlinna Ice Hall",
+        "url": "https://en.wikipedia.org/wiki/H%C3%A4meenlinna_Ice_Hall"
+      },
+      {
+        "title": "Salit",
+        "url": "https://en.wikipedia.org/wiki/Salit"
+      },
+      {
+        "title": "Haukilahti",
+        "url": "https://en.wikipedia.org/wiki/Haukilahti"
+      },
+      {
+        "title": "Ice rink",
+        "url": "https://en.wikipedia.org/wiki/Ice_rink"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liikuntahallit ja salit ovat avoinna normaalisti joulun ja vuodenvaihteen aikana.",
+        "Latujen pohjustus ja luistelukenttien jäädytys etenevät sään salliessa.",
+        "Pulkkamäissä ei ole vielä riittävästi lunta.",
+        "Jäähallissa järjestetään maksuttomia yleisöluisteluvuoroja.",
+        "Ajantasaiset luisteluvuorot ovat saatavilla osoitteessa www.lapinlahdenluistin.fi/jaavuorot."
+      ],
+      "queries": [
+        "Lapinlahti liikuntahallit aukioloajat joulu uusi vuosi",
+        "Lapinlahti hiihtolatujen pohjustus luistelukenttien jäädytys",
+        "Lapinlahti pulkkamäet lumitilanne",
+        "Lapinlahti jäähalli maksuttomat yleisöluisteluvuorot",
+        "lapinlahdenluistin.fi jaavuorot"
+      ],
+      "results": [
+        {
+          "title": "Latujen pohjustus ja luistelukenttien jäädytys alkavat ...",
+          "url": "https://www.laukaa-konnevesi.fi/paikalliset/9982395",
+          "snippet": "Nov 25, 2026 · Latujen pohjustustyöt ovat käynnissä ja ensimmäisten luistelukenttien jäädytys alkoi tiistaina."
+        },
+        {
+          "title": "Latujen pohjustus on jo Pärnävaaralla aloitettu – Latupohjat ...",
+          "url": "https://kotiseutu-uutiset.fi/a/26-11-2021/latujen-pohjustus-on-jo-parnavaaralla-aloitettu-latupohjat-ei-viela-virallisesti-kaytossa",
+          "snippet": "Nov 26, 2021 · Seurannan mukaan Pärnävaaran kolmosen kilpalatu ja valaistu viiden kilometrin latu on pohjustettu eilen torstaina. Luistelukenttien pohjustus ja jäädytys on jo myös hyvässä vauhdissa, kunnasta kerrotaan. Hiihtolatujen pohjustus on aloitettu ensimmäisillä urilla Pärnävaaralla."
+        },
+        {
+          "title": "Latujen ja luistelukenttien kunto säästä kiinni | Yle",
+          "url": "https://yle.fi/a/3-5080142",
+          "snippet": "Mar 22, 2012 · Liikuntasihteeri Ilkka Kotalan mukaan muiden luistelukenttien huolto on lopetettu maaliskuun alussa. Hepolan kenttää pyritään pitämään kunnossa vielä tämän kuun loppuun asti."
+        },
+        {
+          "title": "Latujen pohjustus aloitettu Ranualla - Ranua",
+          "url": "https://ranua.fi/latujen-pohjustus-aloitettu-ranualla/",
+          "snippet": "Nov 19, 2025 · Perinteisen latua ei vielä voida tehdä, koska lunta ei ole tarpeeksi mutta luisteluhiihtoa voi mennä, kun ei ota parhaita suksia vielä käyttöön. Nyt odotetaan lisää lunta, jotta loputkin ladut voidaan pohjustaa ja ladut voidaan ajaa latukoneella. Innokkaimmat ovat jo käyneet avaamassa hiihtokauden."
+        },
+        {
+          "title": "Talviliikuntapaikkoja aletaan avata Rovaniemellä: rinteet ja ...",
+          "url": "https://www.rovaniemi.fi/news/Talviliikuntapaikkoja-aletaan-avata-Rovaniemella-rinteet-ja-ensilumenlatu-auki,-luistelukenttia-jaadytetaan-/ii2vmqij/16dd2bdf-0f50-4830-a793-9d9c2d28b425",
+          "snippet": "Nov 13, 2026 · Ounasvaaran hiihtokeskus avasi ensimmäiset rinteet laskijoille keskiviikkona 11.11. Aukioloajat ja hinnat löytyvät Ounasvaaran hiihtokeskuksen sivuilta. Luistelukenttien jäädytys on aloitettu. Ensimmäiset kentät saadaan näillä näkymin auki ensi viikolla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2, 4 ja 5 tukevat yleisesti väitettä, että latujen pohjustus ja jäädytys ovat säästä riippuvaisia ja etenevät vaiheittain.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, mutta lähteet eivät vahvista artikkelin tietoja liikuntahallien aukioloista tai jäähallin yleisöluisteluvuoroista.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tiettyjä paikkoja (kuten Pärnävaara, Ranua tai Rovaniemi), joita muut lähteet käsittelevät.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteensopivia, mutta ne käsittelevät eri paikkakuntia ja eri vuosia (2012, 2021, 2025, 2026), mikä viittaa siihen, että kyseessä on kokoelma eri aikakausien uutisia.\n5. **Yleisarvio:** Artikkelia on vaikea pitää täysin luotettavana tämän aineiston perusteella. Verkkolähteet ovat pirstaleisia, eri vuosilta ja eri paikkakunnilta, eivätkä ne vahvista artikkelin keskeisimpiä paikallisia tietoja (kuten Lapinlahden luisteluvuoroja). Artikkeli vaikuttaa paikalliselta tiedotteelta, jota yleisluontoiset lähteet eivät pysty validoimaan."
+    }
+  }
+}

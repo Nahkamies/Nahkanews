@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-vatsatauti-sairastutti-lahes-puolet-hammaron-koulun",
+  "title": "Vatsatauti sairastutti lähes puolet Hammarön koulun oppilaista Ruotsissa",
+  "summary": "Värmlannissa sijaitsevan Hammarön koulun lähes 470 oppilaasta 202 jäi perjantaina kotiin vatsataudin vuoksi. Koulu on ottanut yhteyttä Värmlannin läänin tartuntatautientorjuntaan, ja rehtori Camilla Andrén korostaa käsihygienian, siivouksen ja ulkoilun merkitystä taudin leviämisen pysäyttämiseksi. Samanaikaisesti vatsatautien esiintyvyys on ollut korkeaa myös Suomessa, missä rotavirustartunnot ovat kolminkertaistuneet viime vuoteen verrattuna ja norovirus on aiheuttanut sairastumisia muun muassa Onttolan varuskunnassa, Kemijärvellä sekä Arctic Circle -hotellissa.",
+  "created_at": "2026-12-19T06:36:33Z",
+  "date": "2026-12-19",
+  "time": "06:50",
+  "published_at": "2026-12-19T06:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_26dc91fc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "06:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288355015&src=rss",
+      "text": "Ruotsissakin oksennuskaaos\nVatsatauti on saanut koulun polvilleen Värmlannissa Ruotsissa, kertoo Svenska Dagbladet.\nHammarön koulun lähes 470 oppilaasta 202 jäi perjantaina kotiin.\nKoulu on ollut yhteydessä Värmlannin läänin tartuntatautientorjuntaan taudin leviämisen pysäyttämiseksi.\n– Kyse on pääasiassa tiukasta käsihygieniasta, ulkona oleskelusta mahdollisimman paljon, ja siivoamisesta useammin erityisillä puhdistusaineilla, kertoo rehtori Camilla Andrén SVT:lle.\nMahatauti on jyllännyt Suomessakin. Vatsatautia aiheuttavia rotavirustartuntoja on ollut tänä vuonna kolme kertaa enemmän kuin viime vuonna.\nIso joukko varusmiehiä Rajavartiolaitoksen Onttolan varuskunnassa Pohjois-Karjalassa sairastui norovirukseen joulukuussa. Kemijärvellä uutisoitiin aiemmin tällä viikolla voimakasta oksentelua aiheuttaneesta vatsataudista. Raju tauti on vaivannut Arctic Circle -hotellissa Suomulla majoittuneita turisteja.",
+      "original_title": "Ruotsissakin oksennuskaaos (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-19_26dc91fc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta sekä liittää siihen muita vastaavia uutisia ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta sekä liittää siihen muita vastaavia uutisia ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Camilla Sköld Jansson",
+        "url": "https://en.wikipedia.org/wiki/Camilla_Sk%C3%B6ld_Jansson"
+      },
+      {
+        "title": "Svenska Dagbladet",
+        "url": "https://en.wikipedia.org/wiki/Svenska_Dagbladet"
+      },
+      {
+        "title": "SVT",
+        "url": "https://en.wikipedia.org/wiki/SVT"
+      },
+      {
+        "title": "Rotavirus",
+        "url": "https://en.wikipedia.org/wiki/Rotavirus"
+      },
+      {
+        "title": "Norovirus",
+        "url": "https://en.wikipedia.org/wiki/Norovirus"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Arctic Circle",
+        "url": "https://en.wikipedia.org/wiki/Arctic_Circle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Hammarön koulun lähes 470 oppilaasta 202 jäi perjantaina kotiin vatsataudin vuoksi.",
+        "Hammarön koulun rehtori Camilla Andrén on antanut SVT:lle ohjeita taudin leviämisen pysäyttämiseksi.",
+        "Rotavirustartuntoja on ollut Suomessa tänä vuonna kolme kertaa enemmän kuin viime vuonna.",
+        "Rajavartiolaitoksen Onttolan varuskunnassa sairastui joukko varusmiehiä norovirukseen joulukuussa.",
+        "Arctic Circle -hotellissa Suomulla majoittuneita turisteja on vaivannut vatsatauti."
+      ],
+      "queries": [
+        "Hammarön koulu vatsatauti",
+        "Camilla Andrén Hammarön koulu SVT",
+        "rotavirustartunnat Suomi 2024 tilastot",
+        "Onttolan varuskunta norovirus joulukuu",
+        "Arctic Circle hotelli vatsatauti turistit"
+      ],
+      "results": [
+        {
+          "title": "Hammarön – Wikipedia",
+          "url": "https://sv.wikipedia.org/wiki/Hammarön",
+          "snippet": "Hammarön har inga egna skogar att tala om, utan virket flottades på Klarälven från norra Värmland. Uddeholmsbolagets byggde ut anläggningen i flera etapper och Skoghallssågen räknades länge som en av Sveriges största sågar."
+        },
+        {
+          "title": "Infektiot ja lapsen päiväkotiin- ja kouluunmeno - Terveyskirjasto",
+          "url": "https://www.terveyskirjasto.fi/dlk01200",
+          "snippet": "May 27, 2024 · Lapsi voi mennä kouluun tai päiväkotiin, kun oireet ovat selvästi vähentyneet, kuume on poissa ja lapsen yleisvointi on sellainen, että hän jaksaa osallistua opetukseen tai varhaiskasvatukseen. Yleensä tähän menee 3–5 päivää. Virusinfektioissa tartuttavuus vähenee nopeasti oireiden alkamisen jälkeen, vaikka nuha tai yskä jatkuisi pidempään."
+        },
+        {
+          "title": "Hamarin koulu - Porvoo",
+          "url": "https://www.porvoo.fi/kasvatus-ja-opetus/perusopetus/peruskoulut/hamarin-koulu/",
+          "snippet": "Hamarin koulun vanhempainyhdistys on aktiivinen ja sitoutunut yhteisö, joka tukee koulun ja kodin välistä yhteistyötä. Yhdistyksemme tavoitteena on edistää oppilaiden hyvinvointia sekä luoda turvallinen ja kannustava oppimisympäristö kaikille."
+        },
+        {
+          "title": "Vatsatauti ja ripuli - Terveyskirjasto",
+          "url": "https://www.terveyskirjasto.fi/dlk00059",
+          "snippet": "Mar 29, 2025 · Norovirus on Suomessa yleisin suolistoinfektion aiheuttaja. Oireisiin kuuluvat oksennukset, ripuli, vatsakivut ja usein kuume. Norovirustaudin vilkkainta aikaa on tammikuun ja toukokuun välinen aika vuosittain. Jotkin muutkin virukset aiheuttavat vatsatauteja, esimerkiksi rota- ja adenovirukset."
+        },
+        {
+          "title": "Vauvan tai lapsen oksennustauti eli vatsatauti - Mehiläinen",
+          "url": "https://www.mehilainen.fi/lasten-mehilainen/lapsen-oksennustauti-eli-vatsatauti",
+          "snippet": "Jun 4, 2018 · Lapsen oksennustauti on tavallinen ja paranee tavallisesti muutamassa päivässä. Hoida huolehtimalla riittävästä nesteytyksestä ja tarvittaessa käytä kuumelääkettä. Hakeudu lääkäriin, jos oksentelu tai ripulointi on rajua, epäilet kuivumista tai jos lapsen vointi huolestuttaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet 4 ja 5 tukevat yleisellä tasolla tietoa noro- ja rotavirusten aiheuttamista vatsataudeista, niiden oireista (oksennukset) ja yleisyydestä.\n2. **Ristiriidassa olevat väittämät:** Mitään suoria ristiriitoja ei löytynyt, sillä lähteet eivät käsittele artikkelin konkreettisia uutistapahtumia.\n3. **Puuttuvat tiedot:** Lähteet eivät vahvista artikkelin keskeisiä uutisia: Hammarön koulun tilannetta, rehtori Camilla Andrénin kommentteja, Onttolan varuskunnan norovirusepidemiaa tai Arctic Circle -hotellin tapausta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä yleisessä lääketieteellisessä tiedossa, mutta ne ovat täysin eri tyyppisiä (Wikipedia, Terveyskirjasto, Mehiläinen, koulun yhdistys) eivätkä ne toimi uutislähteinä.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet tarjoavat vain yleistä tietoa vatsataudeista tai epäolennaista tietoa (esim. Porvoon Hamarin koulu vs. Ruotsin Hammarön koulu). Artikkelin uutisarvoiset väittämät jäävät täysin todistamatta, sillä varsinaiset uutislähteet (Svenska Dagbladet, SVT) puuttuvat vertailuaineistosta."
+    }
+  }
+}

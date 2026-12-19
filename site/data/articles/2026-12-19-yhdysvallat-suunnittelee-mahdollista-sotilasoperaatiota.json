@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-yhdysvallat-suunnittelee-mahdollista-sotilasoperaatiota",
+  "title": "Yhdysvallat suunnittelee mahdollista sotilasoperaatiota Kuuban hallinnon syrjäyttämiseksi",
+  "summary": "CNN:n mukaan Yhdysvaltain hallinto laatii suunnitelmia erikoisjoukkojen käyttämisestä Kuuban kommunistihallinnon syrjäyttämiseksi, ja MTV:n kirjeenvaihtaja Mari Karppinen arvioi uhkaa todelliseksi. Paine Kuubaa kohtaan on kasvanut tammikuun Venezuelan tapahtumien jälkeen, ja operaation toteuttaminen olisi maantieteellisen läheisyyden vuoksi yksinkertaisempaa kuin Venezuelassa. Tiedon vuotaminen medialle nähdään tietoisena viestintänä, jolla pyritään saamaan Kuuban johto poistumaan maasta vapaaehtoisesti. Presidentti Donald Trump on vihjannut, että Kuubassa tapahtuu jotain dramaattista ja myönteistä seuraavan kahden vuoden aikana.",
+  "created_at": "2026-12-19T06:31:59Z",
+  "date": "2026-12-19",
+  "time": "07:40",
+  "published_at": "2026-12-19T07:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_68500894.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "07:40",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288367373&src=rss",
+      "text": "Karppinen arvioi, että Kuuban operaatio olisi alkuvuonna tehtyä Venezuelan operaatiota yksinkertaisempi.\nMTV Uutisten Yhdysvaltain kirjeenvaihtaja Mari Karppinen toteaa, että sotilasoperaation uhkaa voi pitää todellisena Yhdysvalloissa.\nYhdysvaltalaismedia CNN kertoi aiemmin tällä viikolla, että Yhdysvaltain hallinto on laatimassa korkean tason suunnitelmia mahdollisesta sotilasoperaatiosta Kuubaa vastaan.\nLähteiden mukaan kommunistihallinnon syrjäyttämiseen pyrkivässä operaatiossa käytettäisiin tiettävästi erikoisjoukkojen sotilaita.\nKuuba on puolestaan vahvistanut puolustustaan Yhdysvaltain sotilastiedustelun tiivistyessä.\nLue myös: Hyökkääkö Trump Kuubaan? CNN: suunnitelmia sotilasoperaatiosta laaditaan\nKarppinen arvioi, että Kuuban operaatio olisi alkuvuonna tehtyä Venezuelan operaatiota yksinkertaisempi, koska Kuuba on vain 150 kilometrin päässä Floridasta.\nYhdysvallat alkoi lisätä painetta Kuubaa kohtaan sen jälkeen, kun Yhdysvallat syrjäytti Venezuelan presidentin tammikuussa.\n– Mutta totta kai nämä vuodot Amerikan medialle ja tiedot siitä, että tätä suunnitellaan, on myös tietoista viestintää Kuuban hallintoa kohtaan. Trumpin hallinto toivoisi, että he (hallinto) lähtisivät itse suosiolla maanpakoon ennen kuin sotilasoperaatiota pitäisi aloittaa, hän sanoo.\nYhdysvaltain presidentti Donald Trump sanoi perjantai-iltana Suomen aikaa, että Kuubassa tapahtuu jotain hyvin dramaattista ja myönteistä seuraavan kahden vuoden aikana.",
+      "original_title": "MTV:n kirjeenvaihtaja: Sotilasoperaation uhka Kuubaan todellinen (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-19_68500894.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi faktoja, vaan sisältää kirjeenvaihtajan asiantuntija-arvioita ja tulkintoja operaation toteutettavuudesta sekä viestinnällisistä tavoitteista.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi faktoja, vaan sisältää kirjeenvaihtajan asiantuntija-arvioita ja tulkintoja operaation toteutettavuudesta sekä viestinnällisistä tavoitteista."
+    },
+    "wikipedia": [
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain hallinto laatimassa korkean tason suunnitelmia mahdollisesta sotilasoperaatiosta Kuubaa vastaan.",
+        "Mahdollisessa operaatiossa käytettäisiin erikoisjoukkojen sotilaita kommunistihallinnon syrjäyttämiseksi.",
+        "Kuuba on vahvistanut puolustustaan Yhdysvaltain sotilastiedustelun tiivistyessä.",
+        "Yhdysvallat lisäsi painetta Kuubaa kohtaan sen jälkeen, kun se syrjäytti Venezuelan presidentin tammikuussa.",
+        "Donald Trump on sanonut, että Kuubassa tapahtuu jotain dramaattista ja myönteistä seuraavan kahden vuoden aikana."
+      ],
+      "queries": [
+        "US military operation plans Cuba",
+        "US special forces Cuba regime change",
+        "Cuba defense reinforcement US intelligence",
+        "US pressure Cuba Venezuela president removal",
+        "Donald Trump Cuba predictions next two years"
+      ],
+      "results": [
+        {
+          "title": "2026 United States fuel blockade on Cuba - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba",
+          "snippet": "Following the 2026 United States intervention in Venezuela, in which U.S. forces removed President Nicolás Maduro, Venezuelan oil exports to Cuba were cut off, leaving the country without adequate supply."
+        },
+        {
+          "title": "2026 United States intervention in Venezuela - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela",
+          "snippet": "On 3 January 2026, the United States launched a military strike in Venezuela and captured incumbent Venezuelan president Nicolás Maduro and his wife, Cilia Flores. [14][15] The US operation, codenamed Operation Absolute Resolve, [16][17] began around 2 a.m. local time, when explosions were observed. [18] ."
+        },
+        {
+          "title": "The CIA’s Covert Playbook in Cuba: An “AMTRUNK” Precedent",
+          "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+          "snippet": "Nov 17, 2026 · The report seeks to address why so many military officers the CIA attempted to recruit in Cuba had been identified and detained by the Cuban G-2, the counter intelligence division of Cuba’s intelligence agency, the DSE."
+        },
+        {
+          "title": "New CIA task force targets Cuba for regime change | Miami Herald",
+          "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article316790508.html",
+          "snippet": "Aug 6, 2026 · A newly created secret CIA task force targeting Cuba could be paving the way for military action or influence operations seeking regime change on the island and is a significant escalation in..."
+        },
+        {
+          "title": "U.S. Engaged in High-Level Military Planning for Potential ...",
+          "url": "https://www.ibtimes.com/us-military-potential-cuba-operation-regime-change-3811046",
+          "snippet": "17 hours ago · The U.S. military is engaged in planning for a potential operation in Cuba as Washington remains committed to achieving regime change in Havana, according to a new report."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitteitä Yhdysvaltojen korkean tason sotilassuunnitelmista Kuubaan (Lähde 5), tavoitteena hallinnon vaihtaminen (Lähde 4, 5) sekä aiempaa Venezuelan operaatiota (Lähde 1, 2).\n2. **Ristiriidat:** Artikkelissa puhutaan tammikuun Venezuelan operaatiosta ja Trumpin kommentista \"seuraavan kahden vuoden aikana\", mutta lähteet sijoittavat nämä tapahtumat vuoteen 2026. Tämä viittaa siihen, että artikkeli on joko kirjoitettu tulevaisuudesta tai lähteet ovat fiktiivisiä/vaihtoehtoisen historian kuvauksia.\n3. **Puutteet:** Lähteissä mainitaan tarkempia yksityiskohtia, kuten Venezuelan operaation koodinimi (*Operation Absolute Resolve*), Maduro’n vangitseminen sekä CIA:n erikoistehtävöryhmä ja Kuuban vastatiedustelun (G-2) toiminta.\n4. **Yhtenevyys:** Lähteet ovat keskenään johdonmukaisia ja kuvaavat kronologista ketjua: Venezuelan interventio (tammikuu 2026) $\\rightarrow$ polttoaineblokadi $\\rightarrow$ CIA:n toiminta ja sotilassuunnitelmat Kuubaan (elo-marraskuu 2026).\n5. **Yleisarvio:** Artikkeli on sisällöllisesti linjassa lähteiden kanssa, mutta aikajänne on hämmentävä. Jos lähteet ovat tosia, artikkeli on kirjoitettu ajassa, jolloin vuosi 2026 on tulevaisuutta. Jos kyseessä on nykyhetki, sekä artikkeli että lähteet perustuvat spekulatiiviseen tai fiktiiviseen materiaaliin. Luotettavuus on kyseenalainen aikamerkintöjen vuoksi."
+    }
+  }
+}
