@@ -15,9 +15,6 @@ on:
       - "site/.nojekyll"
       - "site/assets/**"
       - ".github/workflows/pages.yml"
-  schedule:
-    # Tunneittain: hakee uudet artikkelit ja käsittelee jonoon jääneet.
-    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       date:

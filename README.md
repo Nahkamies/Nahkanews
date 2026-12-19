@@ -81,12 +81,12 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 | `GROQ_MODEL` | `openai/gpt-oss-120b` | Groq model override |
 | `CLOUDFLARE_ACCOUNT_ID` | — | Required together with `CLOUDFLARE_API_TOKEN` for Workers AI |
 | `NAHKANEWS_FETCH` | `1` | Set to `0` to disable automatic RSS fetching entirely |
-| `NAHKANEWS_FETCH_MAX_NEW` | `30` | Pending-summary budget: new articles are fetched only while fewer than this many `.txt` files await summarisation. Keep it at or below `NAHKANEWS_MAX_ARTICLES`. |
+| `NAHKANEWS_FETCH_MAX_NEW` | `30` | Pending-summary budget: new articles are fetched only while fewer than this many `.txt` files await summarisation. Keep it at or below `NAHKANEWS_MAX_ARTICLES`. This repository currently uses `60`. |
 | `NAHKANEWS_FETCH_MAX_PER_FEED` | `20` | Maximum RSS entries examined per feed and run |
 | `NAHKANEWS_FETCH_DELAY` | `1.0` | Delay in seconds between article downloads |
 | `NAHKANEWS_FETCH_TIMEOUT` | `15` | HTTP timeout in seconds for each feed or article request |
 | `NAHKANEWS_FEEDS_FILE` | `uutiset/lahteet.json` | Alternative RSS source-list path |
-| `NAHKANEWS_MAX_ARTICLES` | `30` | Maximum pending articles handled in one run (newest first) |
+| `NAHKANEWS_MAX_ARTICLES` | `30` | Maximum pending articles handled in one run (newest first). This repository currently uses `60`. |
 | `NAHKANEWS_SIMILARITY_THRESHOLD` | `0.50` | `token_sort_ratio` cut-off from `0` to `1`; higher means stricter grouping |
 | `NAHKANEWS_SEARCH` | `1` | Set to `0` to skip DuckDuckGo searches and the source comparison |
 | `NAHKANEWS_WIKIPEDIA` | `1` | Set to `0` to skip Wikipedia lookups |
@@ -197,12 +197,12 @@ If the summary call fails for a group, the provider pool tries the next configur
 The workflow (fetch + summarise + deploy) starts on:
 
 - a push to `main` touching `uutiset/`, `blogi/`, the pipeline, tests, the validator, workflow file or front-end source;
-- an hourly schedule at minute 17 of every hour (`17 * * * *`, UTC);
+- an hourly Cloudflare Worker Cron Trigger that calls the GitHub `workflow_dispatch` API (source and setup notes in [`tools/hourly_trigger/`](tools/hourly_trigger/));
 - a manual **Run workflow**.
 
 Commits made by the workflow's own `github-actions[bot]` identity do not re-trigger it (guarded by the job condition, `[skip ci]` and the path filter).
 
-The scheduled fetch runs hourly at `:17` UTC (for example 07:17 and 08:17 in Finland depending on daylight saving). To change the frequency, edit the `cron` expression in `.github/workflows/pages.yml` (for example `17 */6 * * *` for every six hours). Every run where new articles are found consumes credit or quota from the provider that answers; a run with no new articles makes no model calls. Fetched URLs and pending filenames are remembered, so an article is not fetched or summarised twice.
+The hourly trigger is a Cloudflare Worker Cron Trigger (`0 * * * *`, UTC). It is used because GitHub's own `schedule` events proved unreliable: hourly runs were frequently delayed or dropped, leaving gaps of 3–7 hours. The Worker uses Cloudflare's Workers Free plan and stores its GitHub token only as an encrypted Worker secret. Do not add GitHub's `schedule` back alongside it, or an hour can run twice. To change the frequency, edit the cron in `tools/hourly_trigger/wrangler.toml` and redeploy the Worker. Every run where new articles are found consumes credit or quota from the provider that answers; a run with no new articles makes no model calls. Fetched URLs and pending filenames are remembered, so an article is not fetched or summarised twice.
 
 ### Re-running, editing and removing stories
 
@@ -421,19 +421,19 @@ Each `site/data/articles/<id>.json` adds `sources` (original title, URL, date/ti
 | Workflow fails with `Get Pages site failed` | Enable **Settings → Pages → Source: GitHub Actions**, then re-run the job |
 | `LLM API -avain puuttuu` | Add at least one provider secret from [Using several LLM providers](#using-several-llm-providers), or make sure there really are pending articles |
 | `LLM API -virhe (HTTP 401)` or `(HTTP 403)` | That provider's key is invalid or lacks access. The pool skips it for this run; replace the secret with a current key |
-| `LLM API -virhe (HTTP 402)` | The provider account is out of credit. The pool moves to the next configured provider; top up the account or add another provider secret |
+| `LLM API -virhe (HTTP 402)` | The provider account is out of credit. Because this is not a daily-quota signal, the pool does not silently switch providers; top up the account or fix its billing |
 | `LLM-pooli: kaikki API-avaimet ovat käytössä loppuun` | Every configured provider failed or hit its quota. Check the preceding `LLM-pooli:` lines, add another provider key, or lower `NAHKANEWS_MAX_ARTICLES` / raise the schedule interval |
 | Blogi-step fails with a filename error | Use a lowercase slug such as `2026-12-18-aihe.md`; files starting with `_` are templates and skipped |
 | No new articles were fetched | Check the **Hae uudet artikkelit RSS-lähteistä** step log. A URL is skipped when it is in `state/processed_urls.txt`; feeds may have no new items; `NAHKANEWS_FETCH=0` disables fetching. Remove an URL from the memory file to allow a retry. |
 | Fetch fails with a feed-list error | Check that `uutiset/lahteet.json` is valid JSON with `nimi` and an `http(s)` `rss` for every source |
 | Fetched page was rejected | Pages under 250 characters, paywall/dynamic stubs, non-HTML pages and extraction failures are skipped. The URL is not remembered, so it is retried while it remains in the feed. |
 | A new manual file was ignored | It must be a `.txt` directly in `uutiset/` with a non-empty `Otsikko:` header and body; its filename must not already be in `state/processed.json` |
-| No new commit after a scheduled run | That is expected when there are no pending articles or data changes |
+| No new commit after an hourly run | That is expected when there are no pending articles or data changes |
 | `git push` rejected | Branch protection or a concurrent push; allow the Actions bot or pull/rebase manually and re-run |
-| The scheduled workflow stopped | GitHub disables schedules in inactive repositories after about 60 days; re-enable the workflow or use a manual run |
+| Hourly runs stopped | Check the Cloudflare Worker `nahkanews-hourly-trigger` cron trigger and its `GITHUB_TRIGGER_TOKEN` secret; the workflow can always be started manually |
 | Everything grouped into too few stories | Raise `NAHKANEWS_SIMILARITY_THRESHOLD` (for example to `0.60`) |
 | A source link looks long | Fetched articles keep the RSS item's `high.fi` redirect link; the browser follows it to the publisher. Manually added files store their own `Linkki:` value. |
-| The summary queue grows | `NAHKANEWS_FETCH_MAX_NEW` is higher than `NAHKANEWS_MAX_ARTICLES`, or the API is failing. Pending files reserve fetch budget, but a lower summary limit still processes fewer than the budget per run. Keep both at 30 by default and check the summary step log. |
+| The summary queue grows | `NAHKANEWS_FETCH_MAX_NEW` is higher than `NAHKANEWS_MAX_ARTICLES`, or the API is failing. Pending files reserve fetch budget, but a lower summary limit still processes fewer than the budget per run. Keep both at the same value (this repository uses 60) and check the summary step log. |
 
 ## Design notes
 
