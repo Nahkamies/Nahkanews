@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-jyvaskylan-valon-kaupunki-tiedottaa-tapahtuman",
+  "title": "Jyväskylän Valon kaupunki tiedottaa tapahtuman ennätyskävijämääristä ja uusista valaistuskohteista",
+  "summary": "Jyväskylän Valon kaupunki -tiimi kertoi 18. joulukuuta 2026 uutiskirjeessään vuosittaisen valotaidetapahtuman saavuttaneen ennätyskävijämäärän. Tiedotteessa mainittiin myös kaupungin myöntämät kunniakirjat pitkäaikaisille valon tekijöille, uusi Valon kaupunki -lyhytdokumentti sekä uudet pysyvät valaistuskohteet ja joulutorin liittyminen Jouluvalomaahan.",
+  "created_at": "2026-12-19T00:56:03Z",
+  "date": "2026-12-18",
+  "time": "10:59",
+  "published_at": "2026-12-18T10:59:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-18_4e77a89d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-18",
+      "time": "10:59",
+      "url": "https://high.fi/rd.cfm?rid=1787&sid=3288068189&src=rss",
+      "text": "18.12.2026\nValon kaupungin uutisia\nKuva\nValotapahtuman kävijäennätys, kunniakirjat valon tekijöille, lyhytdokumentti, uusia pysyviä valaistuskohteita ja jouluvalomaa. Lue, mitä Jyväskylässä tapahtuu!\nValon kaupunki tiedottaa uutiskirjeessään ajankohtaisista asioista Jyväskylän kaupunkivalaistukseen sekä vuosittaiseen valotaidetapahtumaan liittyen. Joulukuun uutiskirjeen aiheet:\n- Valon kaupunki -tapahtuman ennätyskävijämäärä sekä yleisön suosikkiteokset\n- Jyväskylän kaupungin myöntämät kunniakirjat pitkäaikaisille valon tekijöille\n- Lyhytdokumentti: Esittelyssä Valon kaupunki Jyväskylä\n- Uusia pysyviä valaistuskohteita\n- Jouluvalomaa sai kaverikseen joulutorin\nHyvää joulunaikaa ja uutta vuotta!\nToivottaa Valon kaupunki -tiimi\nKirjoittaja: Janita Tommila",
+      "original_title": "Valon kaupungin uutisia (Jyväskylän kaupunki)",
+      "file": "highfikeskisuomi_2026-12-18_4e77a89d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote ja uutiskirjeen tiivistelmä, joka välittää faktatietoa kaupungin tapahtumista ja ajankohtaisista asioista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote ja uutiskirjeen tiivistelmä, joka välittää faktatietoa kaupungin tapahtumista ja ajankohtaisista asioista."
+    },
+    "wikipedia": [
+      {
+        "title": "I. K. Inha",
+        "url": "https://en.wikipedia.org/wiki/I._K._Inha"
+      },
+      {
+        "title": "Jyväskylä",
+        "url": "https://en.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Valon kaupunki -tapahtumassa saavutettiin ennätyskävijämäärä.",
+        "Jyväskylän kaupunki on myöntänyt kunniakirjoja pitkäaikaisille valon tekijöille.",
+        "Valon kaupunki Jyväskylää esittelevä lyhytdokumentti on julkaistu.",
+        "Kaupunkiin on tullut uusia pysyviä valaistuskohteita.",
+        "Jouluvalomaan on lisätty joulutori."
+      ],
+      "queries": [
+        "Valon kaupunki kävijämäärä ennätys",
+        "Jyväskylän kaupunki Valon kaupunki kunniakirjat",
+        "Valon kaupunki Jyväskylä lyhyt dokumentti",
+        "Jyväskylä uudet pysyvät valaistuskohteet",
+        "Jyväskylä jouluvaloma joulutori"
+      ],
+      "results": [
+        {
+          "title": "Valon kaupungin uutisia | Jyväskylä.fi - Jyväskylän kaupunki",
+          "url": "https://www.jyvaskyla.fi/uutiset/2026-12-18_valon-kaupungin-uutisia",
+          "snippet": "1 day ago · Valotapahtuman kävijäennätys, kunniakirjat valon tekijöille, lyhytdokumentti, uusia pysyviä valaistuskohteita ja jouluvalomaa. Lue, mitä Jyväskylässä tapahtuu! Valon kaupunki tiedottaa uutiskirjeessään ajankohtaisista asioista Jyväskylän kaupunkivalaistukseen sekä vuosittaiseen valotaidetapahtumaan liittyen."
+        },
+        {
+          "title": "Valon kaupungin uutisia | Valon kaupunki",
+          "url": "https://valonkaupunki.jyvaskyla.fi/uutiset/2026-12-18_valon-kaupungin-uutisia",
+          "snippet": "1 day ago · Valotapahtuman kävijäennätys, kunniakirjat valon tekijöille, lyhytdokumentti, uusia pysyviä valaistuskohteita ja jouluvalomaa. Lue, mitä Jyväskylässä tapahtuu! Valon kaupunki tiedottaa uutiskirjeessään ajankohtaisista asioista Jyväskylän kaupunkivalaistukseen sekä vuosittaiseen valotaidetapahtumaan liittyen."
+        },
+        {
+          "title": "Valon kaupunki -tapahtuman valoteokset",
+          "url": "https://valonkaupunki.jyvaskyla.fi/valonkaupunki/tapahtumat/valon-kaupunki-tapahtuma",
+          "snippet": "Kirkkaasta lasista valmistettuna himmeleiden geometrinen muoto taittaa valoa kauniisti. Valon kaupunki -tapahtumassa nähdään lukuisista eri kokoisista lasihimmeleistä muodostuva vapaamuotoinen kokonaisuus, jossa näkyy vanhan kansanperinteen uusi tulkinta."
+        },
+        {
+          "title": "Jyväskylän kaupunki palkitsi Valon kaupungin tekijöitä ...",
+          "url": "https://www.linkedin.com/posts/janrest_jyväskylän-kaupunki-palkitsi-valon-kaupungin-activity-7513251149932572672-Mvsi",
+          "snippet": "Tapahtuman kehityskaaren aikana Valon kaupungista on muodostunut kansallisesti ja kansainvälisesti tunnettu tapahtuma."
+        },
+        {
+          "title": "Jyväskylän kaupunki | Jyväskylä.fi",
+          "url": "https://www.jyvaskyla.fi/",
+          "snippet": "Jyväskylä on elinvoimainen ja lämminhenkinen kaupunki. Me uskomme, että tulevaisuuden menestys rakentuu yhteistyöstä, osaamisesta ja hyvinvoinnista. Täällä inhimillisyys ei ole vain arvo – se on tapa toimia. Jyväskylän kaupungin elinkeinopalvelut ovat yrityksesi tukena jokaisessa vaiheessa – ideasta kasvuun ja kansainvälistymiseen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat lähes sanasta sanaan artikkelin väitteitä kävijäennätyksestä, kunniakirjoista, lyhytdokumentista, uusista valaistuskohteista ja jouluvalomaasta. Lähde 4 tukee mainintaa tekijöiden palkitsemisesta.\n2. **Ristiriidat:** Merkittävin ristiriita on päivämäärä. Alkuperäinen artikkeli on päivätty 18.12.2026, kun taas lähteet 1 ja 2 on julkaistu \"päivä sitten\" (nykyhetkessä). Artikkeli on siis joko päivätty väärin tai se on tulevaisuudesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi kuvaus yksittäisistä valoteoksista (esim. lasihimmeleistä), joita käsitellään lähteessä 3.\n4. **Yhtenevyys:** Lähteet 1 ja 2 ovat identtisiä. Muut lähteet (3, 4 ja 5) täydentävät aihepiiriä, mutta eivät ole ristiriidassa keskenään.\n5. **Yleisarvio:** Artikkeli on sisällöllisesti erittäin luotettava, sillä se toistaa virallisten lähteiden (Jyväskylä.fi) tietoja. Ainoa kriittinen huomio on epälooginen vuosiluku (2026), mikä viittaa kirjoitusvirheeseen."
+    }
+  }
+}
