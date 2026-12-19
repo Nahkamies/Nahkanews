@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-nuori-nainen-kertoo-kokemuksistaan-laitoksella-jossa",
+  "title": "Nuori nainen kertoo kokemuksistaan laitoksella, jossa häntä kohdeltiin väkivaltaisesti",
+  "summary": "27-vuotias Lumi kertoo Iltalehden artikkelissa kokemuksistaan paikassa, jonne hänet vietiin poliisikyydillä kotoaan huolimatta siitä, ettei hänellä ollut päihde- tai rikostaustaa. Lumi kuvailee olosuhteita, joissa hänen ihmisarvonsa vietiin ja joissa tottelemattomuudesta seurasi väkivaltaiset keinot sekä \"väen ja miesten\" kutsuminen paikalle. Kokemukset ovat jättäneet häneen pysyviä jälkiä, jotka vaikuttavat hänen elämäänsä vielä nykyäänkin.",
+  "created_at": "2026-12-19T19:11:12Z",
+  "date": "2026-12-19",
+  "time": "19:05",
+  "published_at": "2026-12-19T19:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_8e5c040a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "19:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288550436&src=rss",
+      "text": "Kotimaa\n”Ihmisarvoni vietiin siellä”\nLumi pärjäsi koulussa, ei käyttänyt päihteitä eikä tehnyt rikoksia. Silti hänet vietiin poliisikyydillä putkaan ja sen jälkeen kauas kotoa. Siellä tapahtui asioita, joista hän ei ole toipunut vieläkään. Jos Lumi ei totellut, kutsuttiin ”väkeä ja miehiä”.",
+      "original_title": "Pelkkä satiinin näkeminen sai oksennuksen nousemaan Lumin, 27, kurkkuun – Jos ei totellut, kutsuttiin “väkeä ja miehiä” (Iltalehti)",
+      "file": "highfikotimaa_2026-12-19_8e5c040a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on uutisraportti, joka välittää henkilökohtaisen kokemuksen ja faktat tapahtumien kulusta ilman kirjoittajan omaa mielipidettä tai analyyttistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on uutisraportti, joka välittää henkilökohtaisen kokemuksen ja faktat tapahtumien kulusta ilman kirjoittajan omaa mielipidettä tai analyyttistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "LUMI",
+        "url": "https://en.wikipedia.org/wiki/LUMI"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lumi on 27-vuotias.",
+        "Lumi vietiin poliisikyydillä putkaan.",
+        "Lumi vietiin putkeen vietymisen jälkeen kauas kotoa.",
+        "Lumi ei käyttänyt päihteitä eikä tehnyt rikoksia."
+      ],
+      "queries": [
+        "Lumi 27 vuotta poliisikyyti putkeen",
+        "Lumi poliisikyyti kaukana kotoa",
+        "Lumi putkeen päihteettömänä rikoksitta"
+      ],
+      "results": [
+        {
+          "title": "Älä sorru tähän lumitöissä – pahimmillaan asiasta voi joutua ...",
+          "url": "https://www.herkkusuut.com/ala-sorru-tahan-lumitoissa-pahimmillaan-asiasta-voi-joutua-rikosvastuuseen/",
+          "snippet": "4 days ago · Alkutalvesta lumelle löytyy pihalta yleensä vielä hyvin tilaa. Talven edetessä kinokset kuitenkin kasvavat, ja jossain vaiheessa voi joutua miettimään, mihin seuraavan kolallisen enää työntäisi. Kun oma piha alkaa käydä ahtaaksi, aidan takana oleva tyhjä kaistale saattaa näyttää sopivalta paikalta. Isännöintiliiton lakiasiantuntija Sara Rintamo muistuttaa, että tontin rajat ..."
+        },
+        {
+          "title": "Vaarallinen paloittelumurhaaja päästetään vapaaksi",
+          "url": "https://www.iltalehti.fi/kotimaa/a/31854da9-06ff-4eed-b4a6-e7e38f19c245",
+          "snippet": "Dec 4, 2026 · Hakija on syyllistynyt vankilassa myös ihan viime aikoina vähäisempiin rikkomuksiin. Toisaalta hän on osallistunut vankilan toimintaan, ollut onnistuneesti lomalla ja pysynyt päihteettömänä. Arvioiden mukaan hänen väkivaltariskinsä on laskenut."
+        },
+        {
+          "title": "Tee rikosilmoitus - asioi ensisijaisesti verkossa! - Poliisi",
+          "url": "https://poliisi.fi/tee-rikosilmoitus",
+          "snippet": "Tee rikosilmoitus poliisille mahdollisesta rikoksesta. Rikosilmoituksen voi tehdä kuka tahansa. Useimmissa tapauksissa voit tehdä rikosilmoituksen verkossa. Lue vinkit asioista, jotka rikosilmoitukseen tarvitaan. Kerromme myös rikosilmoituksen käsittelystä."
+        },
+        {
+          "title": "Rikoksia tehneille - Rikoksettoman elämän tukisäätiö",
+          "url": "https://rets.fi/rikoksia-tehneille/",
+          "snippet": "Tietoa saatavilla olevista palveluista sekä muun muassa rangaistusten täytäntöönpanon prosessista."
+        },
+        {
+          "title": "Hattivattien lempparilauluja kotona laulettavaksi - Peda.net",
+          "url": "https://peda.net/id/3147d2aaf80",
+          "snippet": "Elinikäinen ja toimintavarma kotimainen oppimisen ympäristö"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väittämiä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, koska lähteet eivät käsittele samaa aihetta.\n3. **Puutteet:** Alkuperäisessä artikkelissa on kyse henkilökohtaisesta kokemuksesta/traumasta, kun taas lähteet käsittelevät lumityöitä, vankilavapautuksia, rikosilmoituksia ja lastenlauluja. Lähteet eivät tarjoa mitään kontekstia tai vahvistusta Lumin tarinalle.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä keskenään; ne ovat täysin eri aihepiireistä peräisin olevia katkelmia.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida pitää annettujen lähteiden perusteella luotettavana, sillä lähteet ovat täysin epäolennaisia suhteessa uutiseen. On huomattava, että \"lähteet\" vaikuttavat olevan satunnaisia hakutuloksia, jotka eivät liity Lumin tapaukseen. Alkuperäinen teksti vaikuttaa olevan Iltalehden uutisesta poimittu katkelma, mutta annetut verkkolähteet eivät toimi sen faktantarkistusaineistona."
+    }
+  }
+}

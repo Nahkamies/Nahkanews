@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-bmw-henkiloauto-syttyi-palamaan-helsingin-itavaylalla",
+  "title": "BMW-henkilöauto syttyi palamaan Helsingin Itäväylällä lauantai-iltana",
+  "summary": "BMW-henkilöauto syttyi rajusti palamaan lauantai-iltana Helsingin Itäväylällä Kallvikintien lähellä. Helsingin pelastuslaitos sammutti palon ennen kello 17.00, eikä onnettomuudessa aiheutunut henkilövahinkoja. Tapahtuma aiheutti hetkellisiä liikenteruuhkia. Pelastuslaitoksen vuoromestari Kai Möttösen mukaan syttymissyy on todennäköisesti ajon aikana ilmynyt sähkö- tai moottorivika.",
+  "created_at": "2026-12-19T19:21:27Z",
+  "date": "2026-12-19",
+  "time": "17:20",
+  "published_at": "2026-12-19T17:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_dba62ab2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "17:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288522267&src=rss",
+      "text": "BMW ilmiliekeissä Itäväylällä\nBMW-henkilöauto syttyi palamaan rajusti Helsingissä Itäväylällä.\nOnnettomuus tapahtui lauantai-iltana Kallvikintien lähellä, kertoo vuoromestari Kai Möttönen Helsingin pelastuslaitokselta.\nOnnettomuuspaikan ohi kulkenut Sara kertoo, että palosta hohkava kuumuus tuntui auton sisälle asti.\n– Tuli sellainen polte meidän autoon asti, kun ohitimme sitä, hän kertoo.\n– Hurjalta näytti. Sitä toivoi, ettei vaan ketään olisi kyydissä. Se onneksi rauhoitti omaa mieltä, että siinä oli ovi auki.\nTapaus ei aiheuttanut henkilövahinkoja, Möttönen vahvistaa.\nLiikenne ruuhkautui hetkellisesti. Möttönen kertoi Iltalehdelle hieman ennen viittä, että palo oli saatu sammutettua.\nTarkka syttymissyy ei ole tiedossa, mutta koska ajoneuvo syttyi ajon aikana, syynä on vuoromestarin mukaan todennäköisesti jonkinlainen sähkö- tai moottorivika.",
+      "original_title": "BMW ilmiliekeissä Itäväylällä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-19_dba62ab2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tapahtuneesta onnettomuudesta, joka perustuu viranomaistietoihin ja silminnäkijän havaintoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tapahtuneesta onnettomuudesta, joka perustuu viranomaistietoihin ja silminnäkijän havaintoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "BMW",
+        "url": "https://en.wikipedia.org/wiki/BMW"
+      },
+      {
+        "title": "Itäväylä",
+        "url": "https://en.wikipedia.org/wiki/It%C3%A4v%C3%A4yl%C3%A4"
+      },
+      {
+        "title": "Fireboat",
+        "url": "https://en.wikipedia.org/wiki/Fireboat"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "BMW-henkilöauto syttyi palamaan Helsingissä Itäväylällä Kallvikintien lähellä lauantai-iltana.",
+        "Tapaus ei aiheuttanut henkilövahinkoja.",
+        "Palo saatiin sammutettua ennen kello 17.00.",
+        "Liikenne ruuhkautui onnettomuuden vuoksi hetkellisesti.",
+        "Ajoneuvo syttyi palamaan ajon aikana."
+      ],
+      "queries": [
+        "BMW palo Itäväylä Kallvikintie Helsinki",
+        "BMW auto syttyi palamaan Itäväylä lauantai"
+      ],
+      "results": [
+        {
+          "title": "Contact | BemuFIX - BMW Specialist Workshop Helsinki Konala",
+          "url": "https://www.bemufix.fi/en/contact",
+          "snippet": "BemuFIX contact information. Address: Hankasuontie 7, 00390 Helsinki (Konala). Phone: 050 547 7779. Open Mon-Fri 9-17. Free parking."
+        },
+        {
+          "title": "BMW service in Helsinki, Konala | BemuFIX BMW specialist",
+          "url": "https://www.bemufix.fi/en/bmw-service-helsinki",
+          "snippet": "BMW servicing in Konala, Helsinki, at Hankasuontie 7. Scheduled service, diagnostics and repairs for every BMW model at €89/h. Easy to reach from Ring I."
+        },
+        {
+          "title": "Hedin Automotive BMW Helsinki, Mekaanikonkatu 2, Helsinki ...",
+          "url": "https://www.hedinautomotive.fi/toimipiste/helsinki/hedin-automotive-bmw-helsinki/",
+          "snippet": "Hedin Automotive BMW Helsinki sijaitsee osoitteessa Mekaanikonkatu 2, 00880 Helsinki. Automyyntimme on avoinna ma-pe 09:00-18:00, la 10:00-15:00, su suljettu. Huoltopalvelumme ovat avoinna ma-pe 07:30-17:00, la suljettu, su suljettu"
+        },
+        {
+          "title": "Dramaattinen näky – auto paloi Helsingin ydinkeskustassa",
+          "url": "https://www.is.fi/kotimaa/art-2000011936800.html",
+          "snippet": "Apr 10, 2026 · Keskellä Mannerheimintietä Helsingissä paloi BMW-merkkinen auto. Auto paloi kauppakeskus Forumin nurkalla Mannerheimintien ja Simonkadun risteyksessä. Auto savutti rankasti, ja sen konepellin alta nousi liekkejä. Autosta nouseva savu näkyy pitkälle Helsingin keskustassa. Pelastuslaitoksen mukaan auto oli syttynyt ajon aikana."
+        },
+        {
+          "title": "Helsinki Car Company | BMW Huolto, Ohjelmointi, Tuulilasit",
+          "url": "https://www.helsinkicc.com/",
+          "snippet": "Helsinki Car Company | BMW Huolto | Tarjoamme laajan valikoiman palveluita, mukaan lukien BWM:n laaja huoltoa yli viiden vuoden kokemuksella, tuulilasin vaihtoa, auton ohjelmointia ja renkaiden vaihtoa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähde 4 kertoo BMW-auton palosta, mutta tapahtumapaikka (Mannerheimintie/ydinkeskusta) ja ajankohta (huhtikuu 2026) ovat ristiriidassa alkuperäisen artikkelin Itäväylän ja lauantai-illan kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisessä artikkelissa ei mainita muita lähteissä esiintyviä BMW-huoltoliikkeitä (BemuFIX, Hedin, Helsinki Car Company) tai Mannerheimintien paloa.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä. Lähteet 1, 2, 3 ja 5 ovat yritysten yhteystietoja ja palvelukuvauksia, kun taas lähde 4 on uutinen eri palotapahtumasta.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella vahvistaa luotettavaksi. Annetut verkkolähteet eivät sisällä tietoa Itäväylän palosta, vaan ne koostuvat BMW-huoltoliikkeiden mainoksista ja täysin eri paikassa tapahtuneesta onnettomuudesta. Artikkeli vaikuttaa olevan eri uutinen kuin lähde 4, eikä muista lähteistä löydy mitään vahvistusta sen tapahtumille."
+    }
+  }
+}

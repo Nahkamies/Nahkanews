@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-sanoma-games-julkaisi-tietovisan-suomen-puulajeista",
+  "title": "Sanoma Games julkaisi tietovisan Suomen puulajeista",
+  "summary": "Sanoma Games on julkaissut yläasteen oppikirjan pohjalta laaditun tietovisan, jossa testataan lukijan tuntemusta Suomen puista. Visassa on 12 kysymystä, ja se on julkaistu osana 10kysymysta.fi-palvelua. Julkaisun yhteydessä tehtiin oikaisu, jossa täsmennettiin, että hieskoivu on Suomen yleisin lehtipuu rauduskoivun sijaan.",
+  "created_at": "2026-12-19T19:19:54Z",
+  "date": "2026-12-19",
+  "time": "17:35",
+  "published_at": "2026-12-19T17:35:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-19_4129c8ca.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-19",
+      "time": "17:35",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3288527794&src=rss",
+      "text": "Tässä Sanoma Gamesin visassa aiheena on puut ja kysymykset on laadittu yläasteen kirjan mukaan. Tee visa ja haasta kaverisi mukaan!\nTeitkö jo päivän 10 kysymystä? Visaan pääset täältä: 10kysymysta.fi!\nOikaisu 19.12. klo 21.00: Visassa kerrottiin aluksi virheellisesti, että rauduskoivu olisi Suomen yleisin lehtipuu. Hieskoivu on yleisempi kuin rauduskoivu.",
+      "original_title": "Testaa, miten hyvin tunnet Suomen puut! Jos saat 12 oikein, olet todellinen tietäjä (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-19_4129c8ca.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, neutraali tiedote visan julkaisemisesta ja sisältää faktapohjaisen oikaisun.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, neutraali tiedote visan julkaisemisesta ja sisältää faktapohjaisen oikaisun."
+    },
+    "wikipedia": [
+      {
+        "title": "List of Disney video games",
+        "url": "https://en.wikipedia.org/wiki/List_of_Disney_video_games"
+      },
+      {
+        "title": "List of national trees",
+        "url": "https://en.wikipedia.org/wiki/List_of_national_trees"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sanoma Games on julkaissut puita käsittelevän visan.",
+        "Visan kysymykset on laadittu yläasteen kirjan mukaan.",
+        "Visan kysymyksiä on 10 kappaletta.",
+        "Visa on saatavilla osoitteessa 10kysymysta.fi.",
+        "Hieskoivu on yleisempi kuin rauduskoivu."
+      ],
+      "queries": [
+        "Sanoma Games puuvisa",
+        "Sanoma Games 10kysymysta.fi",
+        "10kysymysta.fi puuvisa yläasteen kirja",
+        "hieskoivu vs rauduskoivu yleisyys"
+      ],
+      "results": [
+        {
+          "title": "Maanantain nopea tietovisa – 10 kysymystä uutisista ja ...",
+          "url": "https://www.is.fi/kotimaa/art-2000011548736.html",
+          "snippet": "Oct 20, 2025 · Ilta-Sanomien 10 kysymystä on nopea visailu, jossa kysymykset liikkuvat päivän uutisista yleistietoon ja mielenkiintoisiin knoppeihin. Otatko visailuhaasteen vastaan? Päivän 10 kysymykseen pääset täältä: 10kysymysta.fi! Kokeile myös Neloset-peliä: Mitkä sanat kuuluvat yhteen? Kokeile päivän Neloset-sanapeliä"
+        },
+        {
+          "title": "Keskiviikon nopea tietovisa – 10 kysymystä uutisista ja ...",
+          "url": "https://www.is.fi/kotimaa/art-2000011057178.html",
+          "snippet": "Mar 12, 2025 · Ilta-Sanomien 10 kysymystä on nopea visailu, jossa kysymykset liikkuvat päivän uutisista yleistietoon ja mielenkiintoisiin knoppeihin. Otatko visailuhaasteen vastaan? Päivän 10 kysymykseen pääset täältä: 10kysymysta.fi!"
+        },
+        {
+          "title": "Miten hyvin osaat englantia? 12 kysymyksen testi erottelee ...",
+          "url": "https://www.is.fi/viihde/art-2000012469111.html",
+          "snippet": "1 day ago · Sanoma Gamesin uudessa kielivisassa pääset tällä kertaa testaamaan, kuinka hyvin tunnet jouluun liittyviä asioita englanniksi. Testaa tietosi ja haasta kaverisi mukaan! Teitkö jo päivän 10 kysymystä? Visaan pääset täältä: 10kysymysta.fi!"
+        },
+        {
+          "title": "Nopea tietovisa – 10 kysymystä uutisista ja yleistiedosta!",
+          "url": "https://www.10kysymysta.fi/",
+          "snippet": "10 kysymystä päivän ajankohtaisista aiheista, joka päivä maanantaista sunnuntaihin."
+        },
+        {
+          "title": "10 Kysymystä - Iltalehti",
+          "url": "https://www.iltalehti.fi/10kysymysta",
+          "snippet": "Jan 11, 2023 · Kaikki uutiset ja artikkelit aiheesta 10 Kysymystä. Iltalehti toimittaa kiinnostavia artikkeleita 24 tuntia vuorokaudessa. Klikkaa ja lue uusimmat jutut!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 vahvistavat, että `10kysymysta.fi` on olemassa oleva visailupalvelu, jota käytetään haastamiseen ja päivittäiseen visailuun. Lähde 3 vahvistaa Sanoma Gamesin roolin visojen tuottajana.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää visassa olevan 12 kysymystä (\"Jos saat 12 oikein\"), mutta palvelun nimi ja lähteet 1, 2, 3 ja 4 viittaavat johdonmukaisesti \"10 kysymykseen\".\n3. **Puutteet:** Alkuperäisessä artikkelissa mainittu puuvisan sisältö (yläasteen kirja) ja oikaisu koivulajien yleisyydestä eivät saa tukea tai vahvistusta muista lähteistä, sillä ne käsittelevät yleisesti visailupalvelua, eivät tiettyä puuvisaa.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä; ne kuvaavat samanlaista päivittäistä visailukonseptia ja ohjaavat samalle sivustolle.\n5. **Yleisarvio:** Artikkeli on todennäköisesti luotettava kuvaus yksittäisestä visasta, mutta siinä on sisäinen ristiriita kysymysten määrän suhteen (12 vs. 10). Koska puuvisan yksityiskohtia ei mainita yleisissä palvelukuvauksissa, niiden totuudenmukaisuutta ei voida näiden lähteiden perusteella varmistaa, mutta ne eivät myöskään ole ristiriidassa yleisen palvelukuvauksen kanssa."
+    }
+  }
+}

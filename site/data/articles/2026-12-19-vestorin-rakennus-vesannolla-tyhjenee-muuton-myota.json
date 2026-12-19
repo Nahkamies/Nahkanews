@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-vestorin-rakennus-vesannolla-tyhjenee-muuton-myota",
+  "title": "Vestorin rakennus Vesannolla tyhjenee muuton myötä",
+  "summary": "Vesannolla sijaitsevassa Vestorissa valmistaudutaan muuttoon, ja rakennuksen tyhjentyminen herättää työntekijöissä haikeutta. Joulukuun maanantaiaamuna työntekijät kokoontuivat viimeisten valmisteluiden merkeissä.",
+  "created_at": "2026-12-19T19:31:02Z",
+  "date": "2026-12-19",
+  "time": "04:05",
+  "published_at": "2026-12-19T04:05:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_6297ef8c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "04:05",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3288347281&src=rss",
+      "text": "Vestorissa Vesannolla valmistaudutaan muuttoon – ison rakennuksen tyhjentyessä ilmassa on haikeutta Maanantaiaamun parlamentti on kokoontunut. Kysyt-täessä käyvätkö he joka maanantaina, kuului vastaus: ”Ei vaan maanantaisin, vaan harva se päivä!”. Hetkeksi saman pöydän ääreen asettautuivat myös Vestorin työntekijät. Anu Hytönen Anu Hytönen Tänään 6:05 Joulukuisena maanantaiaamuna Vestorin ovi käy tiuhaan tahtiin. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Vestorissa Vesannolla valmistaudutaan muuttoon – ison rakennuksen tyhjentyessä ilmassa on haikeutta (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-19_6297ef8c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on paikallinen uutisjuttu, joka raportoi faktapohjaisesti Vestorin muuttovalmisteluista ja tunnelmasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on paikallinen uutisjuttu, joka raportoi faktapohjaisesti Vestorin muuttovalmisteluista ja tunnelmasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Anoplius",
+        "url": "https://en.wikipedia.org/wiki/Anoplius"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vestorissa Vesannolla valmistaudutaan muuttoon.",
+        "Vestorin rakennus on tyhjentymässä."
+      ],
+      "queries": [
+        "Vestorissa Vesannolla muutto",
+        "Vestorin rakennus tyhjennys Vesannolla"
+      ],
+      "results": [
+        {
+          "title": "Muuttofirmat Vesanto 2026 ja hinnat | Muuttokettu",
+          "url": "https://muuttokettu.fi/paikkakunnat/vesanto",
+          "snippet": "Vertaile muuttofirmat Vesannolla (Vesanto) 2026. Katso tuntihinnat, vuokrapakut, muuttolaatikot ja siivouspalvelut."
+        },
+        {
+          "title": "Muuttopalvelu Vesanto - Säästä jopa 50% | Edullinen muuttoUusimmat - Paikallislehti Sisä-SavoMajoitus ja mökkeily - Vesannon kuntaRetkeily - Vesannon kuntaVessan pintaremontti: Näin minivessa uudistui pikkurahalla ...",
+          "url": "https://nettimuutto.fi/muuttopalvelu-vesanto/",
+          "snippet": "Muuttopalvelu Vesanto Muutto Vesannolle, Vesannolta tai Vesannolla Oletko etsimässä muuttopalvelua Vesannolta? Muuttopalvelu Vesanto - Muuta tavarat klikkaamalla. Tarjouspyynnön jättäminen on ilmaista ja riskitöntä, koska se ei sido sinua mihinkään (Keskimääräinen täyttämiseen kuluva aika: alle 2 minuuttia) 2 days ago · Uusimmat Vestorissa Vesannolla valmistaudutaan muuttoon – ison rakennuksen tyhjentyessä ilmassa on haikeutta Tänään 6:05 Tasokas lomanviettopaikka kymmenelle hengelle tilavassa h"
+        },
+        {
+          "title": "Uusimmat - Paikallislehti Sisä-Savo",
+          "url": "https://www.sisa-savolehti.fi/uusimmat/",
+          "snippet": "2 days ago · Uusimmat Vestorissa Vesannolla valmistaudutaan muuttoon – ison rakennuksen tyhjentyessä ilmassa on haikeutta Tänään 6:05"
+        },
+        {
+          "title": "Majoitus ja mökkeily - Vesannon kunta",
+          "url": "https://vesanto.fi/asuminen-ja-ymparisto/asumaan-tai-lomailemaan/majoitus-ja-mokkeily/",
+          "snippet": "Tasokas lomanviettopaikka kymmenelle hengelle tilavassa hirsitalossa Vesannolla Niiniveden rannalla. Piha-alueella ulkogrilli sekä rannassa savusauna, laituri, soutuvene ja vuokrattavissa perämoottori."
+        },
+        {
+          "title": "Retkeily - Vesannon kunta",
+          "url": "https://vesanto.fi/hyvinvointi/liikunta-ja-ulkoilu/retkeily/",
+          "snippet": "Kierroksen varrella on Koivulahden lintutorni. Myös GEOKÄTKÖILY on nostanut Vesannolla päätään. Patoveden kierrosta myötäilevältä traililta löytyy 18 kätköä, ja Sydänmaan traililta 30 lisää. Lue lisää TÄSTÄ. Vesannon kirjastolla on lainattavissa välineitä liikuntaan ja muihin harrasteisiin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet 2 ja 3 vahvistavat artikkelin otsikon ja sen, että Sisä-Savo on julkaissut jutun Vestorin muutosta.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löydy, sillä alkuperäinen teksti on vain lyhyt katkelma maksumuurin takaa.\n3. **Puutteet:** Alkuperäinen artikkeli ei kerro muuton syytä, kohdetta tai aikataulua. Muut lähteet (1, 2, 4, 5) eivät myöskään tarjoa lisätietoa itse Vestorin muutosta, vaan keskittyvät yleisiin muuttopalveluihin, majoitukseen ja retkeilyyn Vesannolla.\n4. **Lähteiden yhteneväisyys:** Lähteet 2 ja 3 ovat yhteneväisiä viitatessaan samaan uutiseen. Lähteet 1, 4 ja 5 ovat täysin eri aihepiireistä (mainospalvelut ja kunnan tiedotus), eivätkä ne liity Vestorin muuttoon.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa olevan aito uutisnosto Sisä-Savosta. Sen luotettavuutta on kuitenkin vaikea arvioida kokonaisvaltaisesti, koska varsinainen sisältö on maksumuurin takana ja tarjolla on vain johdanto. Annetut verkkolähteet eivät tarjoa riittävästi faktatietoa sisällön varmentamiseen, vaan vahvistavat ainoastaan artikkelin olemassaolon."
+    }
+  }
+}

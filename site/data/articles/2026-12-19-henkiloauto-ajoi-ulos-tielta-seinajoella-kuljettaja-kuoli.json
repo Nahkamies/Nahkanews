@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-henkiloauto-ajoi-ulos-tielta-seinajoella-kuljettaja-kuoli",
+  "title": "Henkilöauto ajoi ulos tieltä Seinäjoella – kuljettaja kuoli",
+  "summary": "Lauantaina 19.12. hieman ennen kello 16.00 tapahtuneessa liikenneonnettomuudessa henkilöauto ajoi yllättäen vasemmalle, ajautui ojaan ja päätyi katolleen Seinäjoen Kyrönmaantiellä. Onnettomuudessa vuonna 1947 syntynyt kuljettaja kuoli välittömästi, ja autossa ollut matkustaja toimitettiin sairaalahoitoon. Pelastustoiminta kesti muutaman tunnin, ja poliisi tutkii onnettomuuden syytä.",
+  "created_at": "2026-12-19T19:20:57Z",
+  "date": "2026-12-19",
+  "time": "17:25",
+  "published_at": "2026-12-19T17:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-19_71ce712d.txt",
+    "highfikotimaa_2026-12-19_73b5e56b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "17:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288524190&src=rss",
+      "text": "Yksi ihminen kuoli lauantaina Seinäjoella sattuneessa liikenneonnettomuudessa.\nHenkilöauto ajoi ulos tieltä Kyrönmaantiellä Seinäjoella, tiedotti Etelä-Pohjanmaan pelastuslaitos neljän jälkeen iltapäivällä.\nPoliisi tiedottaa saaneensa tiedon onnettomuudesta hieman ennen klo 16.\nPohjanmaan poliisilaitoksen mukaan onnettomuus tapahtui, kun Kyrönmaantietä pitkin ajanut henkilöauto kääntyi vielä tuntemattomasta syystä yllättäen vasemmalle. Auto ajautui ojaan ja päätyi katolleen.\nVuonna 1947 syntynyt kuljettaja kuoli välittömästi, ja matkustaja toimitettiin hoidettavaksi sairaalaan.\nAutossa oli onnettomuuden sattuessa kaksi henkilöä.\nPoliisi jatkaa onnettomuuden syyn selvittämistä.\nJuttua päivitetty 19.12. klo 19.41: Lisätty poliisin tiedot tapahtuneesta.",
+      "original_title": "Auto ajoi tieltä Seinäjoella – kuljettaja kuoli (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-19_71ce712d.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "16:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288510678&src=rss",
+      "text": "Vakava liikenneonnettomuus Seinäjoella – Kuljettaja kuoli\nYksi ihminen kuoli, kun henkilöauto ajautui ulos tieltä Seinäjoen Kyrönmaantiellä, tiedottaa poliisi.\nOjaan ajautumisen jälkeen ajoneuvo päätyi katolleen. Vuonna 1947 syntynyt kuljettaja kuoli onnettomuudessa välittömästi. Autossa ollut matkustaja on toimitettu sairaalahoitoon. Autossa oli kaksi henkilöä.\nPoliisi sai tiedon onnettomuudesta hieman ennen kello 16 lauantaina, tiedotteessa kerrotaan.\nPäivystävä palomestari Maria Antila kertoi Iltalehdelle puoli kuudelta, että pelastustoiminta on päättynyt ja liikenne palautunut normaaliksi. Tilanne kesti parisen tuntia, Antila kertoi.\nHälytys keskisuuresta liikenneonnettomuudesta tuli iltapäivällä kello 16 maissa. Hälytys tuli kiireellisimmässä tehtäväluokassa A.\nOtsikkoa päivitetty 19.12. kello 16.34: Otsikossa oli julkaisuhetkellä väärä paikkakunta.\nPäivitetty kello 17.43 palomestarin kommenteilla, kello 19.46 tiedolla kuljettajan kuolemasta.",
+      "original_title": "Vakava liikenne­onnettomuus Seinäjoella – Kuljettaja kuoli (Iltalehti)",
+      "file": "highfikotimaa_2026-12-19_73b5e56b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit koostuvat neutraaleista faktatiedoista ja viranomaistiedotteista ilman kirjoittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit koostuvat neutraaleista faktatiedoista ja viranomaistiedotteista ilman kirjoittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Seinäjoki",
+        "url": "https://en.wikipedia.org/wiki/Sein%C3%A4joki"
+      },
+      {
+        "title": "Movement Now",
+        "url": "https://en.wikipedia.org/wiki/Movement_Now"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Seinäjoella Kyrönmaantiellä tapahtui lauantaina liikenneonnettomuus, jossa henkilöauto ajoi ojaan ja päätyi katolleen.",
+        "Onnettomuudessa kuoli välittömästi vuonna 1947 syntynyt kuljettaja.",
+        "Autossa ollut matkustaja toimitettiin sairaalahoitoon.",
+        "Poliisi sai tiedon onnettomuudesta hieman ennen kello 16.",
+        "Autossa oli onnettomuuden sattuessa kaksi henkilöä."
+      ],
+      "queries": [
+        "liikenneonnettomuus Seinäjoki Kyrönmaantie lauantai",
+        "liikenneonnettomuus Seinäjoki kuollut kuljettaja 1947"
+      ],
+      "results": [
+        {
+          "title": "Kuolonkolari Seinäjoella Kyrönmaantiellä - Poliisi",
+          "url": "https://poliisi.fi/-/kuolonkolari-seinajoella-kyronmaantiella",
+          "snippet": "19 hours ago · Kuolonkolari Seinäjoella Kyrönmaantiellä Yksi henkilö sai surmansa liikenneonnettomuudessa Seinäjoella Kyrönmaantiellä. Poliisi sai hieman ennen klo 16 tiedon liikenneonnettomuudesta Seinäjoen Kyrönmaantiellä. Kyrönmaantietä pitkin ajanut henkilöauto oli toistaiseksi tuntemattomasta syystä kääntynyt yllättäen vasemmalle ohjautuen ojaan ja päätyen lopulta katolleen ..."
+        },
+        {
+          "title": "Kahden henkilön kuolemaan johtanut liikenneonnettomuus ...",
+          "url": "https://poliisi.fi/-/kahden-henkilon-kuolemaan-johtanut-liikenneonnettomuus-seinajoella",
+          "snippet": "Jul 22, 2023 · Kahden henkilön kuolemaan johtanut liikenneonnettomuus Seinäjoella Suurta tilannenopeutta käyttänyt henkilöauto ajautui ulos tieltä Ruukintiellä. Kaksi henkilöä sai törmäyksessä surmansa. Poliisi sai aikaisin lauantai- aamulla tehtävän Seinäjoen Ruukintielle, jossa henkilöauto oli ajautunut ulos ajoradalta. Seinäjoen keskustan suunnasta tulleen henkilöauton kuljettaja oli ..."
+        },
+        {
+          "title": "Yksi menehtyi nokkakolarissa Seinäjoella - Ilta-SanomatKuolonkolari Jalasjärvellä myöhään lauantai-illalla | YleTilannehuone.fi - Seinäjoki: Liikenneonnettomuus, 09.12.2026 ...Erikoinen liikenneonnettomuus Seinäjoella - AutotodayTilannehuone.fi - Pääuutiset - Ajantasaiset tiedot ...",
+          "url": "https://www.is.fi/kotimaa/art-2000009838760.html",
+          "snippet": "Sep 7, 2023 · Kuolemaan johtanut liikenneonnettomuus sattui torstaiaamuna Pohjan valtatiellä. Yksi menehtyi nokkakolarissa Seinäjoella Kuolemaan johtanut liikenneonnettomuus sattui torstaiaamuna Pohjan valtatiellä. May 15, 2022 · Matkailuauton ja kuorma-auton välinen liikenneonnettomuus johti yhden henkilön menehtymiseen Kurikan Jalasjärvellä. Onnettomuus tapahtui myöhään lauantai-illalla Seinäjoentiellä noin kolme kilometriä Luopajärveltä Seinäjoen suuntaan. Dec 9, 2026 · Tie 19 välillä Jalasjä"
+        },
+        {
+          "title": "Kuolonkolari Jalasjärvellä myöhään lauantai-illalla | YleTilannehuone.fi - Seinäjoki: Liikenneonnettomuus, 09.12.2026 ...Erikoinen liikenneonnettomuus Seinäjoella - AutotodayTilannehuone.fi - Pääuutiset - Ajantasaiset tiedot ...",
+          "url": "https://yle.fi/a/3-12446548",
+          "snippet": "May 15, 2022 · Matkailuauton ja kuorma-auton välinen liikenneonnettomuus johti yhden henkilön menehtymiseen Kurikan Jalasjärvellä. Onnettomuus tapahtui myöhään lauantai-illalla Seinäjoentiellä noin kolme kilometriä Luopajärveltä Seinäjoen suuntaan. Dec 9, 2026 · Tie 19 välillä Jalasjärvi - Seinäjoki, Seinäjoki. Tarkempi paikka: Välillä Routakallion liittymä - Matalamäen liittymä. Oct 13, 2026 · Poliisin tietojen mukaan pakettiauton kuljettajana oli parrakas mies. Poliisi pyytää pakettiauton kulj"
+        },
+        {
+          "title": "Tilannehuone.fi - Seinäjoki: Liikenneonnettomuus, 09.12.2026 ...",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=d120f0c50083b1dd7bc5a4f5ec977b5a",
+          "snippet": "Dec 9, 2026 · Tie 19 välillä Jalasjärvi - Seinäjoki, Seinäjoki. Tarkempi paikka: Välillä Routakallion liittymä - Matalamäen liittymä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tukea saavat väittämät:** Lähteet (Iltalehti ja Poliisi/Lähde 1) tukevat lähes kaikkia keskeisiä väitteitä: onnettomuus tapahtui Seinäjoella Kyrönmaantiellä lauantaina ennen klo 16, auto ajautui ojaan katolleen, kuljettaja (s. 1947) kuoli välittömästi ja matkustaja toimitettiin sairaalaan.\n2. **Ristiriidat:** Artikkelissa ei ole merkittäviä ristiriitoja tukevien lähteiden kanssa. Muut lähteet (2–5) käsittelevät eri onnettomuuksia eri aikoina ja paikoissa, eivätkä ne liity tähän tapaukseen.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat Iltalehden mainitsemat yksityiskohdat pelastustoiminnan kestosta (parisen tuntia) sekä palomestari Maria Antilan kommentit hälytyksen luokasta (A-luokka).\n4. **Lähteiden yhtenevyys:** Alkuperäinen artikkeli, Iltalehti ja Poliisin tiedote (Lähde 1) ovat keskenään erittäin yhteneviä. Muut lähteet (2–5) ovat epäolennaisia, sillä ne viittaavat eri tapahtumiin.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se noudattaa tarkasti poliisin ja pelastuslaitoksen antamia tietoja, ja sen faktat on vahvistettu useasta riippumattomasta uutis- ja viranomaislähteestä."
+    }
+  }
+}

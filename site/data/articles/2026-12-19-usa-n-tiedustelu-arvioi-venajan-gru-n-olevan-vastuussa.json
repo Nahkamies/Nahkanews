@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-usa-n-tiedustelu-arvioi-venajan-gru-n-olevan-vastuussa",
+  "title": "USA:n tiedustelu arvioi Venäjän GRU:n olevan vastuussa Serbian tehdasräjähdyksistä",
+  "summary": "Yhdysvaltain tiedustelu arvioi New York Timesin mukaan, että Venäjän sotilastiedustelupalvelu GRU oli vastuussa viime viikonloppuna Serbiassa räjähdetehtaalla tapahtuneista räjähdyksistä, joissa kuoli vähintään 16 ihmistä. Arvio perustuu yhdysvaltalaisiin viranomaisiin sekä liittolaismaan tiedustelulähteisiin. Taustalla voi olla se, että Serbiassa valmistettuja aseita on kuljetettu välikäsien kautta Ukrainaan, vaikka maa on perinteisesti ollut Venäjä-mielinen.",
+  "created_at": "2026-12-19T19:07:51Z",
+  "date": "2026-12-19",
+  "time": "20:40",
+  "published_at": "2026-12-19T20:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_a0851142.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "20:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3288576077&src=rss",
+      "text": "Yhdysvaltain tiedustelu arvioi, että Venäjän sotilastiedustelupalvelu GRU oli vastuussa Serbiassa räjähdetehtaalla viime viikonloppuna tapahtuneista räjähdyksistä, kertoo New York Times. Räjähdyksissä kuoli ainakin 16 ihmistä.\nLehden lähteitä ovat yhdysvaltalaiset viranomaiset sekä tutkinnasta perillä oleva Yhdysvaltain liittolaismaan tiedusteluviranomainen.\nSerbia on perinteisesti ollut Venäjä-mielinen, mutta toisaalta Serbiassa valmistettuja aseita on viety Ukrainaan välikäsien kautta.",
+      "original_title": "NYT: Venäjän vakoojat Serbian tehdasräjähdysten taustalla, arvioi USA:n tiedustelu (Yle)",
+      "file": "highfiulkomaat_2026-12-19_a0851142.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ulkopuolisen lähteen (New York Times) välittämästä tiedosta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ulkopuolisen lähteen (New York Times) välittämästä tiedosta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Gru",
+        "url": "https://en.wikipedia.org/wiki/Gru"
+      },
+      {
+        "title": "Serbia",
+        "url": "https://en.wikipedia.org/wiki/Serbia"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "USA:n tiedustelu arvioi, että Venäjän sotilastiedustelupalvelu GRU oli vastuussa Serbian tehdasräjähdyksistä.",
+        "Serbiassa tapahtuneissa tehdasräjähdyksissä kuoli ainakin 16 ihmistä.",
+        "New York Times on raportoinut asiasta viitaten yhdysvaltalaisiin viranomaisiin ja liittolaismaan tiedusteluviranomaiseen.",
+        "Serbiassa valmistettuja aseita on viety Ukrainaan välikäsien kautta."
+      ],
+      "queries": [
+        "GRU Russia Serbia factory explosions",
+        "Serbia factory explosions death toll",
+        "New York Times GRU Serbia explosions",
+        "Serbian weapons exports to Ukraine intermediaries"
+      ],
+      "results": [
+        {
+          "title": "2026 Barič explosions - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Barič_explosions",
+          "snippet": "Dec 12, 2026 · On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. [2] The plant mainly recycled high explosives material removed from old munitions. The explosions destroyed the plant and caused significant damage to nearby residential buildings. 16 people were killed, [3] and 1,772 people were treated for injuries ..."
+        },
+        {
+          "title": "Death toll from Serbia’s explosives factory blasts rises to 16",
+          "url": "https://apnews.com/article/serbia-blast-victims-factory-explosives-death-toll-9aa2cfcf4601081ba53e9f8a0533304c",
+          "snippet": "1 day ago · Serbian authorities say that the death toll from a series of blasts at an explosives factory outside Serbia’s capital Belgrade has risen to 16."
+        },
+        {
+          "title": "At least 14 killed, more than 1,700 injured after huge blasts ...What to know about deadly blasts in Serbia | AP NewsSerbia seeks cause of arms factory explosions as death toll risesDeath toll rises to 13 as Serbia seeks causes of deadly blast ...Serbia explosion: What we know about deadly blast at ",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "snippet": "5 days ago · A series of powerful blasts at an explosives factory in Serbia early Saturday killed at least 14 people and injured more than 1,770, ripping through houses and forcing evacuations. Dec 12, 2026 · 1 of 7 | A major explosion at an explosives factory in Baric, near Serbia’s capital, early Saturday killed several people, injured around 700 and damaged nearby homes, forcing evacuations. Luka Causic, head of the Interior Ministry’s emergency sector, confirmed fatalities, including one fir"
+        },
+        {
+          "title": "What to know about deadly blasts in Serbia | AP News",
+          "url": "https://apnews.com/article/serbia-explosion-baric-what-to-know-ef9bfc916447106c3e0c51f2b53d9759",
+          "snippet": "Dec 12, 2026 · 1 of 7 | A major explosion at an explosives factory in Baric, near Serbia’s capital, early Saturday killed several people, injured around 700 and damaged nearby homes, forcing evacuations. Luka Causic, head of the Interior Ministry’s emergency sector, confirmed fatalities, including one firefighter, but did not disclose the death toll"
+        },
+        {
+          "title": "Serbia seeks cause of arms factory explosions as death toll rises",
+          "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+          "snippet": "6 days ago · Authorities in Serbia are racing to understand what caused a series of deadly explosions at one of the country’s biggest arms factories, as the country’s National Security Council held an ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat räjähdykset Serbian tehdasalueella (Barič) ja kuolleiden määrän (16 henkilöä).\n2. **Ristiriidat:** Mikään annetuista lähteistä ei mainitse New York Timesia, USA:n tiedustelua tai Venäjän GRU:ta syyllisinä. Lähteet kertovat Serbian viranomaisten vielä tutkivan räjähdyksen syytä.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat tiedot loukkaantuneiden suuresta määrästä (yli 1 700 henkilöä), tarkka sijainti (Barič, Belgradin esikaupunki) sekä tieto siitä, että kyseessä oli räjähteiden kierrätyslaitos.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat tapahtumapaikan, ajan (12.12.2026) ja uhrien määrän, vaikka alkupään raportoinnissa kuolleiden määrä vaihteli (13–14), kunnes se vakiintui lukemaan 16.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se esittää vakavia syytöksiä Venäjän vakoojista ja USA:n tiedustelusta ilman tukea muista lähteistä. Artikkeli vaikuttaa joko perusteettomalta spekulaatiolta tai harhaanjohtavalta uutisoinnilta, sillä faktalähteet keskittyvät onnettomuuden seurauksiin ja syiden selvittämiseen."
+    }
+  }
+}

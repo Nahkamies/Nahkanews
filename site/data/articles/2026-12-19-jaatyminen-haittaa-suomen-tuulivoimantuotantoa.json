@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-jaatyminen-haittaa-suomen-tuulivoimantuotantoa",
+  "title": "Jäätyminen haittaa Suomen tuulivoimantuotantoa",
+  "summary": "Jäätyminen on jälleen vaikuttanut Suomen tuulivoimatuotantoon, ja Nordpoolin markkinatiedotteiden mukaan noin 850 megawattia tuulivoimakapasiteettia oli poissa käytöstä lauantai-iltana. Suomen kokonaiskapasiteetti on noin 9 500 MW. Ilmatieteen laitoksen mukaan jäätävä tihku- ja vesisade muodostavat turbiinien siipiin jääkerroksen, mikä heikentää tuotantoa. Samankaltaisia ongelmia esiintyi laajasti myös tämän vuoden alussa poikkeuksellisen pitkän jäätymisjakson aikana.",
+  "created_at": "2026-12-19T19:08:56Z",
+  "date": "2026-12-19",
+  "time": "20:40",
+  "published_at": "2026-12-19T20:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-19_9ef746e4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-19",
+      "time": "20:40",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3288577024&src=rss",
+      "text": "Jäätyminen haittaa Suomen tuulivoimatuotantoa.\nSähköpörssi Nordpoolin markkinatiedotteiden mukaan tuulivoimaa oli lauantai-illalla poissa pelistä noin 850 megawatin verran.\nSuomen yhteenlaskettu tuulivoimakapasiteetti on tuulivoima-alan etujärjestön mukaan noin 9 500 MW.\nTämän vuoden alussa tuulivoimatuotantoa haittasi poikkeuksellisen pitkä jäätymisjakso.\nTuolloin sään lauhtumisen yhteydessä tuuliturbiineihin laajalla alueella Suomessa kertyi lyhyessä ajassa tuotantoa haittaava määrä jäätä.\nIlmatieteen laitos kertoi tuolloin, että tuuliturbiinin siipeen muodostuu jäätä lauhan ilmavirtauksen myötä. Jäätävä tihku- ja vesisade voivat aiheuttaa yläilmoissa olevaan siipeen nopeasti jääkerroksen. Jääkerros taas aiheuttaa ongelmia tuulivoimantuotantoon.",
+      "original_title": "Jäätyminen vaivaa jälleen tuulivoimaloita (Yle)",
+      "file": "highfikotimaa_2026-12-19_9ef746e4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja perustuu faktatietoihin sekä virallisiin lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja perustuu faktatietoihin sekä virallisiin lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Nord Pool",
+        "url": "https://en.wikipedia.org/wiki/Nord_Pool"
+      },
+      {
+        "title": "Wind power in Finland",
+        "url": "https://en.wikipedia.org/wiki/Wind_power_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lauantai-iltana tuulivoimaa oli poissa pelistä noin 850 megawatin verran Nordpoolin markkinatiedotteiden mukaan.",
+        "Suomen yhteenlaskettu tuulivoimakapasiteetti on tuulivoima-alan etujärjestön mukaan noin 9 500 MW.",
+        "Tämän vuoden alussa tuulivoimatuotantoa haittasi poikkeuksellisen pitkä jäätymisjakso.",
+        "Sään lauhtumisen yhteydessä tuuliturbiineihin kertyi laajalla alueella Suomessa tuotantoa haittaava määrä jäätä.",
+        "Ilmatieteen laitoksen mukaan tuuliturbiinin siipeen muodostuu jäätä lauhan ilmavirtauksen, tihku- ja vesisateen myötä."
+      ],
+      "queries": [
+        "Nordpool tuulivoima poissa 850 MW",
+        "Suomen tuulivoimakapasiteetti MW",
+        "Suomen tuulivoimatuotanto jäätymisjakso 2024",
+        "tuuliturbiinien jäätyminen Suomi",
+        "Ilmatieteen laitos tuuliturbiinin siiven jäätyminen"
+      ],
+      "results": [
+        {
+          "title": "Jäätyminen vaivaa jälleen tuulivoimaloita | Uutisia lyhyesti ...",
+          "url": "https://yle.fi/a/74-20263323",
+          "snippet": "19 hours ago · Jäätyminen haittaa Suomen tuulivoimatuotantoa. Sähköpörssi Nordpoolin markkinatiedotteiden mukaan tuulivoimaa oli lauantai-illalla poissa pelistä noin 850 megawatin verran. Suomen yhteenlaskettu tuulivoimakapasiteetti on tuulivoima-alan etujärjestön mukaan noin 9 500 MW. Tämän vuoden alussa tuulivoimatuotantoa haittasi poikkeuksellisen pitkä jäätymisjakso. Tuolloin sään ..."
+        },
+        {
+          "title": "Nord Pool | Day-ahead prices",
+          "url": "https://data.nordpoolgroup.com/",
+          "snippet": "Nord Pool Data Portal provides comprehensive and historical power market data for the Nordics, Baltics, and central Europe."
+        },
+        {
+          "title": "Nord Pool",
+          "url": "https://www.nordpoolgroup.com/",
+          "snippet": "Nord Pool runs the leading power market in Europe, offering day-ahead and intraday markets to our customers. Trade power with us in 16 countries and benefit from related services such as compliance, data and knowledge-sharing."
+        },
+        {
+          "title": "Data Portal - Nord Pool",
+          "url": "https://data.nordpoolgroup.com/power-system/production-forecast",
+          "snippet": "Access production forecast data for power systems in Europe, provided by Nord Pool's Data Portal."
+        },
+        {
+          "title": "Nord Pool - UMM Platform",
+          "url": "https://umm.nordpoolgroup.com/",
+          "snippet": "4 days ago · The Nord Pool UMM platform provides essential market messages and updates for efficient power trading in Europe."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteiden 1 perusteella kaikki artikkelin väittämät (jäätymisen haitta, 850 MW poissaolo, 9 500 MW kapasiteetti ja vuoden alun jäätymisjakso) saavat tukea.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on lähes identtinen Lähteen 1 kanssa. Muut lähteet (2–5) ovat Nord Poolin yleisiä palvelukuvauksia, eivätkä ne sisällä uutisarvoista lisätietoa tästä nimenomaisesta tapauksesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä. Lähde 1 vahvistaa uutisen sisällön, ja lähteet 2–5 vahvistavat Nord Poolin olevan relevantti tiedonlähde sähkömarkkinoiden tiedoille.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava suhteessa annettuihin lähteisiin. Se perustuu Nord Poolin markkinatiedotteisiin ja Ilmatieteen laitoksen selityksiin, ja sen tiedot löytyvät sellaisenaan vertailulähteestä.\n\n**Huomio:** Lähde 1 vaikuttaa olevan sama uutinen eri julkaisualustalla, mikä selittää tekstien identtisyyden."
+    }
+  }
+}

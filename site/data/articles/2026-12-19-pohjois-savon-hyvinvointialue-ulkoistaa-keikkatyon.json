@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-pohjois-savon-hyvinvointialue-ulkoistaa-keikkatyon",
+  "title": "Pohjois-Savon hyvinvointialue ulkoistaa keikkatyön välityksen säästääkseen kaksi miljoonaa euroa",
+  "summary": "Pohjois-Savon hyvinvointialue siirtää hoito- ja hoivahenkilöstönsä keikkatyön välityksen osaomistamalleen Järvi-Suomen Terveys Oy:lle tavoitteenaan kahden miljoonan euron säästöt. Muutos johtaa työntekijöiden ylityö- ja hälytyskorvausten menetykseen, ja työnantajajärjestöt ovat kritisoineet hanketta hoivatyön halpuuttamisena. Tilanteen on raportoitu aiheuttaneen näkyvää stressiä esihenkilöille.",
+  "created_at": "2026-12-19T19:32:06Z",
+  "date": "2026-12-19",
+  "time": "03:00",
+  "published_at": "2026-12-19T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_7d656584.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3288370030&src=rss",
+      "text": "Hyvinvointialue hakee kahden miljoonan säästöjä järjestelemällä vuokratyötään: \"Esihenkilöiden stressi on nähtävissä\"\nTyönantajajärjestöistä todetaan, että muutos on muun muassa hoito- ja hoivatyön halpuuttamista. Hyvinvointialueen työntekijät menettävät ylityö- ja hälytyskorvauksia.\nPohjois-Savon hyvinvointialue ulkoistaa hoito- ja hoivahenkilöstönsä keikkatyön välitystä osaomistamalleen Järvi-Suomen Terveys Oy:lle.\nVain tilaajille",
+      "original_title": "Hyvinvointialue hakee kahden miljoonan säästöjä järjestelemällä vuokratyötään: \"Esihenkilöiden stressi on nähtävissä\" (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-19_7d656584.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti hyvinvointialueen säästötoimenpiteistä sekä eri osapuolten näkemyksistä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti hyvinvointialueen säästötoimenpiteistä sekä eri osapuolten näkemyksistä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savon hyvinvointialue hakee kahden miljoonan euron säästöjä järjestelemällä vuokratyötään.",
+        "Pohjois-Savon hyvinvointialue ulkoistaa hoito- ja hoivahenkilöstönsä keikkatyön välityksen osaomistamalleen Järvi-Suomen Terveys Oy:lle.",
+        "Hyvinvointialueen työntekijät menettävät ylityö- ja hälytyskorvauksia."
+      ],
+      "queries": [
+        "Pohjois-Savon hyvinvointialue vuokratyö säästöt",
+        "Pohjois-Savon hyvinvointialue Järvi-Suomen Terveys Oy ulkoistus",
+        "Pohjois-Savon hyvinvointialue ylityö- ja hälytyskorvaukset muutokset"
+      ],
+      "results": [
+        {
+          "title": "Pohjois-Savon hyvinvointialue - Pohjois-Savo",
+          "url": "https://pshyvinvointialue.fi/",
+          "snippet": "Pohjois-Savon hyvinvointialue vastaa alueen kuntien sosiaali- ja terveystoimen, pelastustoimen ja sairaanhoitopiirin palveluista 1.1.2023 alkaen."
+        },
+        {
+          "title": "Töihin meille - Pohjois-Savo",
+          "url": "https://pshyvinvointialue.fi/toihin-meille",
+          "snippet": "Pohjois-Savon hyvinvointialueen kaikki avoimet työpaikat sekä yhteydenottokanavat löydät kotisivuiltamme \" Avoimet työpaikat \" Pohjois-Savon hyvinvointialue sijaitsee järvien ja puhtaan luonnon ympäröimänä keskellä kauneinta Suomea."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialue vähentää vuokratyökustannuksia ...",
+          "url": "https://yle.fi/a/74-20052631",
+          "snippet": "Sep 29, 2023 · Pohjois-Savon hyvinvointialue pyrkii eroon hoiva- ja hoitohenkilöstön vuokratyövoimasta ja haluaa tilalle omaa kuukausipalkkaista vakituista henkilöstöä. Houkuttimena on palkkaus sekä työsuhteen muu turva."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialue valmistelee palveluverkon ...",
+          "url": "https://yle.fi/a/74-20256740",
+          "snippet": "Nov 13, 2026 · Pohjois-Savon hyvinvointialue valmistautuu jatkamaan palveluverkon keventämistä. Tavoitteena ovat noin 15 miljoonan euron säästöt. Vuoden lopussa käynnistyvässä selvityksessä tarkastellaan kunnissa tarjottavia palveluja."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialueen säästöt - Savon Sanomat",
+          "url": "https://www.savonsanomat.fi/aihe/pohjois-savon-hyvinvointialueen-saastot",
+          "snippet": "Dec 3, 2024 · Pohjois-Savon hyvinvointialueen säästöt – täältä löydät kaikki aiheeseen liittyvät juttumme."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 3 tukee väitettä siitä, että Pohjois-Savon hyvinvointialue pyrkii vähentämään vuokratyövoiman käyttöä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa kahden miljoonan euron säästötavoitteesta nimenomaan vuokratyön osalta (Lähde 4 mainitsee 15 miljoonan säästöt palveluverkon keventämisessä). Myöskään Järvi-Suomen Terveys Oy:lle ulkoistamista, esihenkilöiden stressiä tai työntekijöiden korvausten menetyksiä ei mainita lähteissä.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Lähteessä 3 esitettyä tavoitetta korvata vuokratyöntekijät omalla vakituisella henkilöstöllä houkuttimina palkkauksen ja turvan muodossa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteensopivia; ne käsittelevät hyvinvointialueen yleistä toimintaa, rekrytointia ja laajempia säästötoimia.\n5. **Yleisarvio:** Alkuperäistä artikkelia voidaan pitää tässä kontekstissa **epävarmana**. Vaikka vuokratyön vähentäminen on totta, artikkelin yksityiskohtaiset väitteet (summat, yritysnimi, työntekijöiden asemointi) eivät saa tukea annetuista lähteistä. On kuitenkin huomioitava, että alkuperäinen artikkeli on maksumuurin takana, joten lähteet eivät välttämättä kata kaikkea sen sisältöä."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-pesukarhu-tappoi-nelikuukautisen-tyttovauvan-luvattomassa",
+  "title": "Pesukarhu tappoi nelikuukautisen tyttövauvan luvattomassa päiväkodissa Floridassa",
+  "summary": "Maanantaina Floridassa tapahtuneessa tragediassa lemmikkinä pidetty pesukarhu hyökkäsi nelikuukautisen Adeline-tyttövauvan kimppuun tämän nukkuessa ruokailun jälkeen. Tyttö menehtyi myöhemmin sairaalassa. Tapaus sattui ilman virallista toimilupaa toimineessa päiväkodissa, jossa eläin sai liikkua vapaasti. Viranomaisten mukaan sama pesukarhu oli purrut toista lasta jo marraskuussa, mutta tapausta ei ollut raportoitu. Eläin lopetettiin hyökkäyksen jälkeen, ja päiväkodin kahta pyörittäjää epäillään nyt muun muassa törkeästä taposta ja lapsen heitteillejätöstä.",
+  "created_at": "2026-12-19T19:23:04Z",
+  "date": "2026-12-19",
+  "time": "17:05",
+  "published_at": "2026-12-19T17:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-19_0cae66c2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-19",
+      "time": "17:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288518557&src=rss",
+      "text": "Floridaa on järkyttänyt tapaus, jossa pieni tyttövauva menehtyi päiväkodissa.\nKuolemantapaus sattui maanantaina ilman virallista toimilupaa toimineessa floridalaisessa päiväkodissa, kun neljän kuukauden ikäinen Adeline-tyttövauva joutui pesukarhun raatelemaksi. Tapauksesta uutisoi The Guardian.\nPesukarhu oli hyökännyt tytön kimppuun, kun hän oli ollut nukkumassa ruokailun jälkeen. Tyttö kuoli sairaalassa hyökkäyksen jälkeen.\nAdelinen vanhemmat Sierra ja Zachary Campbell kertovat brittimedialle murtuneensa täysin.\nViranomaisten mukaan pesukarhu oli ostettu lemmikiksi päiväkotiin ja se sai liikkua vapaasti päiväkodin tiloissa. Eläin lopetettiin hyökkäyksen jälkeen.\nPaikallisten viranomaisten mukaan pesukarhu oli jo aiemmin purrut toista lasta marraskuussa. Tapausta ei oltu kuitenkaan raportoitu tuolloin.\nEpävirallisen päiväkodin kahta pyörittänyttä henkilöä epäillään muun muassa törkeästä taposta ja lapsen heitteillejätöstä.",
+      "original_title": "Pesukarhu tappoi tyttövauvan päiväkodissa Floridassa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-19_0cae66c2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Adeline",
+        "url": "https://en.wikipedia.org/wiki/Adeline"
+      },
+      {
+        "title": "Bryce James",
+        "url": "https://en.wikipedia.org/wiki/Bryce_James"
+      },
+      {
+        "title": "Matt Campbell (American football coach)",
+        "url": "https://en.wikipedia.org/wiki/Matt_Campbell_(American_football_coach)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Neljän kuukauden ikäinen Adeline-tyttövauva kuoli sairaalassa pesukarhun hyökkäyksen seurauksena Floridassa.",
+        "Tapaus tapahtui päiväkodissa, jolla ei ollut virallista toimilupaa.",
+        "Pesukarhu oli ostettu lemmikiksi päiväkotiin ja se sai liikkua tiloissa vapaasti.",
+        "Pesukarhu oli purrut toista lasta marraskuussa, mutta tapausta ei ollut raportoitu.",
+        "Päiväkodin kahta pyörittäjää epäillään muun muassa törkeästä taposta ja lapsen heitteillejätöstä."
+      ],
+      "queries": [
+        "Adeline baby raccoon attack Florida",
+        "unlicensed daycare raccoon attack Florida",
+        "Florida daycare raccoon pet incident",
+        "raccoon bite daycare November Florida",
+        "Florida daycare operators manslaughter child abandonment charges"
+      ],
+      "results": [
+        {
+          "title": "Raccoon That Killed Baby at Daycare Had Bitten Another Child ...",
+          "url": "https://people.com/raccoon-killed-baby-daycare-had-bitten-another-child-weeks-earlier-12386162",
+          "snippet": "2 days ago · The raccoon that fatally mauled a 4-month-old baby at an unlicensed daycare in Florida had bitten another child weeks before the fatal incident, according to the local sheriff The baby, Adeline ..."
+        },
+        {
+          "title": "Baby dies after pet raccoon attack at Florida home day care",
+          "url": "https://www.fox10tv.com/2026/12/15/4-month-old-baby-killed-raccoon-attack-day-care/",
+          "snippet": "4 days ago · A 4-month-old girl died after a pet raccoon attack at a Highlands County home day care. Two people face charges, according to the sheriff’s office."
+        },
+        {
+          "title": "Parents of baby killed by raccoon release statement - USA TODAY",
+          "url": "https://www.usatoday.com/story/news/nation/2026/12/18/baby-killed-by-raccoon-parents-release-statement/93292043007/",
+          "snippet": "1 day ago · The parents of an infant who was attacked by a pet raccoon at a home daycare and later died from her injuries are speaking out in a released statement."
+        },
+        {
+          "title": "Florida parents of baby killed by raccoon at unlicensed ...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents",
+          "snippet": "20 hours ago · Parents speak out on the death of their four-month-old daughter Adeline after she was fatally mauled by a raccoon The parents of an infant girl fatally mauled by a raccoon at an unlicensed Florida ..."
+        },
+        {
+          "title": "Pet raccoon that killed baby at FL daycare had bitten a child ...",
+          "url": "https://www.usatoday.com/story/news/nation/2026/12/16/pet-racoon-bit-child-before-at-daycare/93261214007/",
+          "snippet": "2 days ago · A couple who ran a home daycare in Florida has been charged with manslaughter after their pet raccoon killed a 4-month-old infant under their care. According to the Highlands County Sheriff’s ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia väittämät: 4 kk ikäinen Adeline kuoli pesukarhun hyökkäykseen Floridan luvattomassa kotipäiväkodissa. Vanhemmat (Sierra ja Zachary) ovat puhuneet tapauksesta, ja päiväkodin pyörittäjät on syytetty muun muassa tapposta. Myös aiempi purematapaus marraskuussa vahvistetaan.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei löydy. Alkuperäinen artikkeli mainitsee tytön nukkuneen ruokailun jälkeen, mitä muut katkelmat eivät erikseen vahvista tai kiellä.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tarkkaa sijaintia (Highlands County), joka esiintyy useissa lähteissä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneväisiä ja vahvistavat samat keskeiset faktat.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä kansainvälisistä uutisista ja vastaa täysin löydettyjen lähteiden tietoja."
+    }
+  }
+}

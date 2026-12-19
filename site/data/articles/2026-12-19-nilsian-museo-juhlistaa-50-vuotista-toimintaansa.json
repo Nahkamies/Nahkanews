@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-nilsian-museo-juhlistaa-50-vuotista-toimintaansa",
+  "title": "Nilsiän museo juhlistaa 50-vuotista toimintaansa",
+  "summary": "Nilsiän museo täyttää tänä vuonna 50 vuotta. Paikallismuseon toiminta on perustunut pitkälti vapaaehtoistyöhön, talkoisiin ja lahjoituksiin, joiden tavoitteena on ollut säilyttää alueen historiaa tuleville sukupolville.",
+  "created_at": "2026-12-19T19:31:11Z",
+  "date": "2026-12-19",
+  "time": "04:00",
+  "published_at": "2026-12-19T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-19_ea323457.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-19",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3288344472&src=rss",
+      "text": "Nilsiän museo täyttää sekin 50 vuotta\nPaikallismuseon historia perustuu hyvin pitkälti vapaaehtoisten voimin tehtävään työhön.\nPitäjäläisen lisäksi tänä vuonna pyöreitä on täyttänyt myös Nilsiän museo, joka sekin täyttää 50 vuotta. Paikallismuseon historiaa ei ole rakennettu vain vanhoista esineistä ja rakennuksista. Sen historia on myös kertomus talkootunneista, lahjoituksista ja ihmisistä, jotka ovat vuosikymmenten aikana halunneet säilyttää palan paikallista historiaa tuleville sukupolville.\nVain tilaajille",
+      "original_title": "Nilsiän museo täyttää sekin 50 vuotta (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-19_ea323457.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti paikallismuseon vuosipäivästä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti paikallismuseon vuosipäivästä."
+    },
+    "wikipedia": [
+      {
+        "title": "Juutila Foundry",
+        "url": "https://en.wikipedia.org/wiki/Juutila_Foundry"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nilsiän museo täyttää 50 vuotta."
+      ],
+      "queries": [
+        "Nilsiän museo 50 vuotta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
