@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-joulumyyjaiset-palasivat-rautavaaran-kunnantalolle",
+  "title": "Joulumyyjäiset palasivat Rautavaaran kunnantalolle",
+  "summary": "Rautavaaran kunnantalolla järjestettiin pitkästä aikaa joulumyyjäiset, jotka houkuttelivat paikalle runsaasti väkeä. Tapahtuma oli suosittu, mikä näkyi täyttyneenä parkkipaikkana ja vilkkaana tunnelmana, kun kävijät tekivät jouluostoksia ja tutustuivat paikallisiin käsitöihin.",
+  "created_at": "2026-12-20T09:07:57Z",
+  "date": "2026-12-20",
+  "time": "08:00",
+  "published_at": "2026-12-20T08:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_ad8d42ba.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "08:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3288767199&src=rss",
+      "text": "Joulumyyjäiset palasivat Rautavaaran kunnantalolle\nTäysi parkkipaikka ja iloinen kuhina kunnantalolla todistivat, että joulumyyjäisiä oli kaivattu.\nRautavaaran kunnantalolla järjestettiin pitkästä aikaa joulumyyjäiset, jotka houkuttelivat paikalle runsaasti väkeä. Kunnantalon parkkipaikka täyttyi ääriään myöten ja sisätiloissa kävi iloinen kuhina, kun kävijät tekivät jouluostoksia ja ihastelivat käsitöitä.\nVain tilaajille",
+      "original_title": "Joulumyyjäiset palasivat Rautavaaran kunnantalolle (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-20_ad8d42ba.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti paikallisesta tapahtumasta ja sen kulusta ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti paikallisesta tapahtumasta ja sen kulusta ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Rautavaaran kunnantalolla järjestettiin joulumyyjäiset.",
+        "Tapahtumaan osallistui runsaasti väkeä.",
+        "Kunnantalon parkkipaikka täyttyi."
+      ],
+      "queries": [
+        "Rautavaaran kunnantalo joulumyyjäiset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
