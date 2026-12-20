@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-sanoma-games-julkaisi-joululauluihin-keskittyvan",
+  "title": "Sanoma Games julkaisi joululauluihin keskittyvän tietovisan",
+  "summary": "Sanoma Games on julkaissut 10kysymysta.fi-palvelussa visan, jossa testataan lukijoiden tietämystä joululaulujen nimistä. Tehtävänä on täydentää kappaleiden puuttuvat osat, ja palvelu kannustaa käyttäjiä testaamaan osaamistaan sekä haastamaan ystäviään.",
+  "created_at": "2026-12-20T12:08:06Z",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "published_at": "2026-12-20T13:00:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-20_3f9d801a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3288810621&src=rss",
+      "text": "Musiikki Hei tonttu-ukot ____ – Miten joululaulun nimi jatkuu? Testaa tietosi Kuinka monta saat oikein? Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kuva: Colourbox IS-Sanoma Games 13:00 Tässä Sanoma Gamesin visassa kysytään, miten joululaulun nimi jatkuu. Testaa tietosi ja haasta kaverisi mukaan! Teitkö jo päivän 10 kysymystä? Visaan pääset täältä: 10kysymysta.fi! Lue lisää kirjoittajalta IS-Sanoma Games Aiheeseen liittyvää Viel ____ saa nousemaan – Testaa, miten hyvin tunnet isänmaalliset laulut ”No Mervihän on aika paljon ____” – Testaa, miten hyvin tunnet Leevi and the Leavingsin biisit Testaa, kuinka hyvin tunnet suomirockin kappaleet! Vahvalla tietämyksellä napsahtaa täydet 12/12 Seuraa ja lue artikkeliin liittyviä aiheita Testit ja visatJouluMusiikki Jaa Facebook X Sähköposti Kopioi linkki Tallenna",
+      "original_title": "Hei tonttu-ukot ____ – Miten joulu­laulun nimi jatkuu? Testaa tietosi (Ilta-Sanomat / Musiikki)",
+      "file": "highfilifestyle_2026-12-20_3f9d801a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote visan julkaisemisesta, eikä se sisällä mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote visan julkaisemisesta, eikä se sisällä mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "List of Disney video games",
+        "url": "https://en.wikipedia.org/wiki/List_of_Disney_video_games"
+      },
+      {
+        "title": "Leevi and the Leavings",
+        "url": "https://en.wikipedia.org/wiki/Leevi_and_the_Leavings"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sanoma Games on julkaissut visan, jossa kysytään joululaulun nimen jatkoa.",
+        "Visa sisältää 10 kysymystä.",
+        "Visan voi pelata osoitteessa 10kysymysta.fi."
+      ],
+      "queries": [
+        "Sanoma Games joululaulu visa",
+        "10kysymysta.fi Sanoma Games"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

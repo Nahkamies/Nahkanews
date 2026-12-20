@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-loukkaantunut-villisikalauma-liikkuu-satakunnan-alueella",
+  "title": "Loukkaantunut villisikalauma liikkuu Satakunnan alueella ja sudet seuraavat perässä",
+  "summary": "Lounais-Suomen poliisi varoittaa liikenneonnettomuudessa loukkaantuneesta villisikalaumasta, joka on liikkunut Vampulasta Alastaron ja Virttaalan suuntaan, päätyen Oripään ja Yläneen rajoille. Vähintään kuuden yksilön lauma on kulkenut noin 20 kilometrin matkan, ja jälkien perusteella niitä on seurannut useamman suden lauma. Perjantaisessa onnettomuudessa loukkaantui kolme sikaa, mutta tällä hetkellä vain yksi yksilö näyttää vuotavan verta. Poliisi kehottaa alueen asukkaita ja kulkijoita noudattamaan varovaisuutta ja pitämään etäisyyttä eläimiin.",
+  "created_at": "2026-12-20T12:06:18Z",
+  "date": "2026-12-20",
+  "time": "13:25",
+  "published_at": "2026-12-20T13:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_715e650a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "13:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288816713&src=rss",
+      "text": "Loukkaantunut villisikalauma on liikkunut uudelle alueelle, Lounais-Suomen poliisi tiedottaa.\nPoliisi kertoi lauantaina villisioista, jotka olivat Huittisten ja Alastaron rajalla. Poliisi varoitti, että eläimet saattavat olla vaarallisia, sillä laumassa oli yksilöitä, jotka olivat loukkaantuneet edellisenä päivänä liikenneonnettomuudessa.\nMetsästäjät ovat seuranneet villisikoja viikonlopun ajan. Jälkien perusteella vähintään kuuden yksilön lauma on kulkenut pimeän aikana noin 20 kilometrin matkan Vampulasta Alastarolle ja sieltä edelleen Virttaalle.\nTämän hetkisen tiedon mukaan lauma on Oripään ja Yläneen rajoilla.\n– Villisiat olivat martkalla ylittäneet jopa 50 metriä leveän joen, poliisi kertoo tiedotteessa.\nJälkien perusteella luultavasti enää vain yksi villisika vuotaa verta. Metsästäjän mukaan verijälkiä on hyvin maltillisesti. Jäljistä on ollut pääteltävissä myös, että laumaa on seurannut useamman suden lauma.\nPoliisi kehottaa ihmisiä pitämään etäisyyttä villisikoihin ja olemaan varovainen kyseisellä alueella. Eläin voi olla vaarallinen, mutta se saattaa myös lähteä karkuun ihmisen havaitessaan.\nPerjantaisessa liikenneonnettomuudessa loukkaantui ilmoitustietojen mukaan kolme villisikaa. Villisikoihin törmännyt henkilöautoilija ilmoitti tapauksesta itse.",
+      "original_title": "Verta vuotava villi­sika­lauma liikkeellä – sudet kintereillä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-20_715e650a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteesta ja tilanteen kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteesta ja tilanteen kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Wild boar",
+        "url": "https://en.wikipedia.org/wiki/Wild_boar"
+      },
+      {
+        "title": "Susi",
+        "url": "https://en.wikipedia.org/wiki/Susi"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Loukkaantunut villisikalauma on liikkunut Huittisten ja Alastaron rajalla.",
+        "Laumaan kuuluu jälkien perusteella vähintään kuusi yksilöä.",
+        "Lauma on kulkenut noin 20 kilometrin matkan Vampulasta Alastarolle ja sieltä Virttaalle.",
+        "Perjantaisessa liikenneonnettomuudessa loukkaantui kolme villisikaa.",
+        "Jälkien perusteella villisikalaumaa on seurannut useamman suden lauma."
+      ],
+      "queries": [
+        "villisikalauma Huittiset Alastaro",
+        "villisikalauma Vampula Alastaro Virtaala",
+        "villisika liikenneonnettomuus perjantai",
+        "sutenlauma seuraa villisikoja Huittiset Alastaro"
+      ],
+      "results": [
+        {
+          "title": "Huittisten ja Alastaron villisikalauma siirtynyt Oripäähän",
+          "url": "https://poliisi.fi/-/huittisten-ja-alastaron-villisikalauma-siirtynyt-oripaahan",
+          "snippet": "12 hours ago · Huittisten ja Alastaron villisikalauma siirtynyt Oripäähän Lounais-Suomen poliisi tiedotti lauantaina 19.12.2026 villisikalaumasta, jossa mukana oli edellisenä päivänä liikenneonnettomuudessa Huittisissa loukkaantuneita villisikoja. Villisikojen epäiltiin olevan vaarallisia. Suurriistavirka-avun perusteella metsästäjät ovat seuranneet villisikoja lauantaina ja sunnuntaina. Jälkien ..."
+        },
+        {
+          "title": "Verta vuotava villisikalauma liikkeellä – sudet kintereillä",
+          "url": "https://www.is.fi/kotimaa/art-2000012492189.html",
+          "snippet": "12 hours ago · Tämän hetkisen tiedon mukaan Huittisten rajalla eilen oleskellut lauma on nyt Oripään ja Yläneen rajoilla. Loukkaantunut villisikalauma on liikkunut uudelle alueelle, Lounais-Suomen poliisi tiedottaa. Poliisi kertoi lauantaina villisioista, jotka olivat Huittisten ja Alastaron rajalla. Poliisi ..."
+        },
+        {
+          "title": "Monitoimikeskus Virtaala",
+          "url": "https://www.virtaala.fi/",
+          "snippet": "Tervetuloa. Liikuntasali ja kuntosali ovat käytössänne myös suljettuina aikoina. Palvelemme puhelimitse 044 257 1857 ja sähköpostilla virtaala@virtaala.fi sekä tulemme tarvittaessa paikalle. Kulkulätkällä pääset kuntoilemaan ja pelaamaan 24/7!"
+        },
+        {
+          "title": "Villisikalauma Oripään ja Yläneen rajoilla – Poliisi kehottaa ...",
+          "url": "https://www.avl.fi/2026/12/villisikalauma-oripaan-ja-ylaneen-rajoilla-poliisi-kehottaa-pitamaan-etaisyytta/",
+          "snippet": "12 hours ago · Metsästäjän mukaan laumasta enää yksi villisika vuotaa verta ja verijälkiä on hyvin maltillisesti. Jäljistä on ollut pääteltävissä myös, että laumaa on seurannut useamman suden lauma. On mahdollista, että ihmisen havaitessaan villisika menisi karkuun, eikä olisi vaarallinen. Poliisi kehottaa kuitenkin pitämään etäisyyttä villisikoihin ja olemaan varovainen kyseisellä ..."
+        },
+        {
+          "title": "Villisikalauma - YouTube",
+          "url": "https://www.youtube.com/watch?v=fAXkcD5DgMM",
+          "snippet": "Seitsemän eläimen lauma syyskuun yössä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2 ja 4 tukevat lähes kaikkia artikkelin väittämät: poliisin tiedotusta, sijaintia (Huittiset, Alastaro, Oripää, Yläne), liikenneonnettomuutta, sudetta seuraavana ja varoituksia vaarallisuudesta.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole. Lähde 5 mainitsee seitsemän eläimen lauman, kun artikkeli puhuu vähintään kuudesta, mutta nämä eivät sulje toisiaan pois.\n3. **Puutteet:** Lähde 1 mainitsee nimenomaisesti \"Suurriistavirka-avun\", jota alkuperäinen artikkeli ei mainitse.\n4. **Yhtenevyys:** Lähteet 1, 2 ja 4 ovat erittäin yhteneviä ja vaikuttavat perustuvan samaan poliisin tiedotteeseen. Lähde 3 on täysin epäolennainen (monitoimikeskus) ja Lähde 5 on irrallinen YouTube-video.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti muiden uutislähteiden tiedot ja noudattaa poliisin tiedotusta.\n\n**Huomio:** Lähde 1 mainitsee päivämääräksi 19.12.2026, mikä viittaa joko kirjoitusvirheeseen lähteessä tai tulevaisuuteen sijoittuvaan tekstiin, mutta tämä ei vaikuta artikkelin sisällön johdonmukaisuuteen suhteessa muihin lähteisiin."
+    }
+  }
+}
