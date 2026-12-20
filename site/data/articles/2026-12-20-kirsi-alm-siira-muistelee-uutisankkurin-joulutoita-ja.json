@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-kirsi-alm-siira-muistelee-uutisankkurin-joulutoita-ja",
+  "title": "Kirsi Alm-Siira muistelee uutisankkurin joulutöitä ja Saddam Husseinin teloitusta",
+  "summary": "MTV:n uutisankkuri Kirsi Alm-Siira on kertonut Huomenta Suomen Tähtien pakettipaja -sarjassa kokemuksistaan joulunajan uutistyöstä. Alm-Siira kertoo muuttuneensa jouluihmiseksi lastensa myötä, mutta muistelee erityisesti vuoden 2006 joulun aikaa, jolloin Irakin diktaattori Saddam Hussein teloitettiin. Ankkuurin mukaan tapahtuman brutaalius vei joulun taian, vaikka Hussein oli tehnyt pahaa muille ihmisille.",
+  "created_at": "2026-12-20T15:06:04Z",
+  "date": "2026-12-20",
+  "time": "16:05",
+  "published_at": "2026-12-20T16:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-20_b655b4e9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-20",
+      "time": "16:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288857845&src=rss",
+      "text": "Kirsi Alm-Siira on viettänyt monia jouluja uutisia kansalle kertoen.\nHuomenta Suomen joulusarjassa Tähtien pakettipaja julkisuudesta tutut henkilöt pääsevät tekemään hyvää sekä esittelemään paketointitaitonsa.\nMTV:n uutisankkuri Kirsi Alm-Siira kertoi paketointipuuhien lomassa, ettei hän ole aina ollut jouluihmisiä.\n– Ehkä omien ja kavereidenkin lasten myötä jotenkin itsestäkin on vähän tullut (jouluihminen).\nAlm-Siira esimerkiksi myönsi, että tapasi aikanaan antaa lahjat suoraan muovipussista – paketoimattomina. Nykyään hän kuitenkin paketoi joululahjat ja kertoo jopa nauttivansa siitä.\nVarsinkin ennen lapsiensa saamista Alm-Siira vietti monet joulut töissä. Uutisankkurin mielestä jouluisin on monesti ollut mukavaa olla töissä.\n– Joulurauhanjulistus näytetään aina ja käsitellään tavalla tai toisella, mutta sitten se on yleensä sitä, että pääsee kertomaan, että joulu on sujunut rauhallisesti.\nLue myös: Kia Lehmuskoski kertoo, miksi halusi paljastaa raskautensa suorassa TTK-lähetyksessä: \"Kysyin lääkäriltä\"\nJotkut jouluntienoot töissä ovat jääneet erityisellä tavalla mieleen. Alm-Siira muistaa varsinkin parinkymmenen vuoden takaiset tapahtumat, kun Irakin diktaattori Saddam Hussein oli löydetty piilopaikastaan ja hän sai tuomionsa.\n– Muistan, että hänet teloitettiin. Siinä oli ehkä sellainen, sanotaan, että meni kyllä joulun fiilis. Hän oli tietysti tehnyt pahaa muille ihmisille, mutta kaikki se brutaalius oli semmoinen, että meni kyllä joulun taika siinä aika lailla.\nHussein teloitettiin loppuvuodesta 2006.\nVideolla Kirsi Alm-Siira kertoo, miten viettää tänä vuonna joulua ja millaisista lahjoista hän erityisesti pitää.",
+      "original_title": "Yksi joulunajan uutistapahtuma on sementoitunut uutisankkuri Kirsi Alm-Siiran mieleen: \"Se brutaalius\" (MTV Uutiset)",
+      "file": "highfiviihde_2026-12-20_b655b4e9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali raportointi henkilön haastattelusta ja henkilökohtaisista kokemuksista ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali raportointi henkilön haastattelusta ja henkilökohtaisista kokemuksista ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Masked Singer Suomi",
+        "url": "https://en.wikipedia.org/wiki/Masked_Singer_Suomi"
+      },
+      {
+        "title": "Huomenta Suomi",
+        "url": "https://en.wikipedia.org/wiki/Huomenta_Suomi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirsi Alm-Siira on MTV:n uutisankkuri.",
+        "Kirsi Alm-Siira on osallistunut Huomenta Suomen Tähtien pakettipaja -joulusarjaan.",
+        "Kirsi Alm-Siira on viettänyt useita jouluja töissä.",
+        "Saddam Hussein teloitettiin loppuvuodesta 2006.",
+        "Kirsi Alm-Siira muistaa Saddam Husseinin teloituksen joulunajan uutistapahtumana."
+      ],
+      "queries": [
+        "Kirsi Alm-Siira MTV uutisankkuri",
+        "Kirsi Alm-Siira Huomenta Suomen Tähtien pakettipaja",
+        "Saddam Hussein execution date 2006"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

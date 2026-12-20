@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-kaksi-teini-ikaista-poikaa-epaillaan-terrori-iskujen",
+  "title": "Kaksi teini-ikäistä poikaa epäillään terrori-iskujen suunnittelusta Ranskassa",
+  "summary": "Ranskassa 17- ja 18-vuotiaat nuoret ovat tutkintavankeudessa epäiltyinä terrori-iskujen suunnittelusta, joiden kohteena olisi voinut olla Jean-Luc Mélenchonin johtaman Alistumaton Ranska -puolueen päämaja Pariisissa. Epäillyt kiistävät syytteet, ja sisäministeri Laurent Nuñezin mukaan heitä yhdistää väkivaltainen nihilismi, johon kuuluu sosiaaliseen mediaan uppoutuminen ja eristäytyminen.",
+  "created_at": "2026-12-20T15:02:04Z",
+  "date": "2026-12-20",
+  "time": "16:55",
+  "published_at": "2026-12-20T16:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_03285d1e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "16:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3288869763&src=rss",
+      "text": "Ranskassa kahta teini-ikäistä poikaa epäillään terrori-iskujen suunnittelusta.\nYksi mahdollinen kohde olisi ollut radikaalivasemmistolaisen Alistumaton Ranska -puolueen päämaja Pariisissa. Puoluetta johtaa presidenttiehdokas Jean-Luc Mélenchon.\nTutkintavankeudessa olevat 17- ja 18-vuotiaat epäillyt kiistävät syytteet.\nRanskan sisäministeri Laurent Nuñez kertoi France Inter -radiokanavalla, että epäiltyjen motiivit vaikuttivat ristiriitaisilta, mutta heitä yhdisti väkivaltainen nihilismi. Siihen kuuluu eristäytyminen, uppoutuminen sosiaaliseen mediaan ja väkivaltaiset teot.",
+      "original_title": "Ranskassa teinipoikien epäillään suunnitelleen terrori-iskuja (Yle)",
+      "file": "highfiulkomaat_2026-12-20_03285d1e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta pidätyksestä ja viranomaisten tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta pidätyksestä ja viranomaisten tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Jean-Luc Mélenchon",
+        "url": "https://en.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
+      },
+      {
+        "title": "Laurent Nuñez",
+        "url": "https://en.wikipedia.org/wiki/Laurent_Nu%C3%B1ez"
+      },
+      {
+        "title": "France Inter",
+        "url": "https://en.wikipedia.org/wiki/France_Inter"
+      },
+      {
+        "title": "ColdCell",
+        "url": "https://en.wikipedia.org/wiki/ColdCell"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ranskassa kahta teini-ikäistä poikaa epäillään terrori-iskujen suunnittelusta.",
+        "Yksi mahdollinen kohde olisi ollut Alistumaton Ranska -puolueen päämaja Pariisissa.",
+        "Epäillyt ovat 17- ja 18-vuotiaita ja he ovat tutkintavankeudessa.",
+        "Epäillyt kiistävät syytteet.",
+        "Ranskan sisäministeri Laurent Nuñez on kommentoinut epäiltyjen motiiveja France Inter -radiokanavalla."
+      ],
+      "queries": [
+        "France teenagers suspected terror plot",
+        "Alistumaton Ranska party headquarters attack plot",
+        "17 and 18 year old terror suspects France",
+        "Laurent Nuñez France Inter terror plot interview"
+      ],
+      "results": [
+        {
+          "title": "France holds teens on terror charges over suspected plot ...",
+          "url": "https://www.thelocal.fr/20261220/two-teens-probed-in-france-for-alleged-terrorist-plot",
+          "snippet": "15 hours ago · The pair, aged 17 and 18, have been remanded in custody and are being probed over allegedly belonging to a \"criminal terrorist\" group suspected of plotting attacks against several targets."
+        },
+        {
+          "title": "French teenagers arrested over thwarted terror attack on ...",
+          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/",
+          "snippet": "24 minutes ago · PARIS — Two teenagers have been placed in pretrial detention after allegedly plotting an attack on the Paris headquarters of France Unbowed, the movement led by far-left presidential hopeful Jean-Luc Mélenchon."
+        },
+        {
+          "title": "Two teenagers investigated in France over attack preparations",
+          "url": "https://ua.news/en/dovkolo-svitu/u-frantsiyi-dvokh-pidlitkiv-rozsliduiut-u-spravi-pro-pidgotovku-atak-france-24",
+          "snippet": "15 hours ago · Two teenagers aged 17 and 18 are under formal investigation in France over a suspected terrorist plot targeting political figures and media outlets."
+        },
+        {
+          "title": "Paris, France, Dec 20, 2026 (AFP) - Two teens probed in ...",
+          "url": "https://www.nampa.org/text/23095034",
+          "snippet": "15 hours ago · Two teenagers, aged 17 and 18, have been locked up in France and are being probed over allegedly belonging to a criminal terrorist group suspected of plotting attacks against several targets, anti-terrorist prosecutors said on Sunday. The two detained males deny the charges, the French National Anti-Terrorism Prosecutor's Office (PNAT) told AFP. A source close to the case said one potential ..."
+        },
+        {
+          "title": "Two 16-Year-Olds Arrested in Lille for Foiled Terrorist Plot ...",
+          "url": "https://franceinenglish.com/p/two-16-year-olds-arrested-in-lille-for-foiled-terrorist-plot-involving-explosives",
+          "snippet": "Feb 21, 2026 · French authorities arrested two 16-year-old minors in Lille on February 18, 2026, after disrupting a planned terrorist attack. The General Directorate for Internal Security (DGSI) intervened as the teenagers had commenced the manufacture of TATP, a highly unstable explosive favored by jihadist groups. One minor, deeply radicalized and influenced by jihadist propaganda, admitted planning a ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet 1–4 vahvistavat, että Ranskassa on tutkinnassa kaksi teini-ikäistä (17 ja 18 v), jotka epäillään terrori-iskujen suunnittelua. Kohdeena oli Alistumaton Ranska -puolueen päämaja ja Jean-Luc Mélenchon. Epäillyt kiistävät syytteet.\n2. **Ristiriidat:** Ei suoria ristiriitoja lähteiden 1–4 kanssa. Lähde 5 käsittelee eri tapausta (16-vuotiaat, Lille, helmikuu 2026), eikä se liity tähän artikkeliin.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse, että kohteina olisivat voineet olla myös mediatalot ja muut poliittiset henkilöt (Lähde 3).\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä ja kuvaavat samaa tapahtumaa. Lähde 5 on eri tapaus.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti muiden lähteiden tiedot ja sisältää yksityiskohtia (sisäministerin kommentit), jotka täydentävät uutista, vaikka niitä ei ole lyhyissä katkelmissa mainittu.\n\nHuomio: Lähteiden päivämäärät (2026) viittaavat siihen, että kyseessä on joko tulevaisuuteen sijoittuva simulaatio tai virheelliset aikaleimat lähteissä."
+    }
+  }
+}

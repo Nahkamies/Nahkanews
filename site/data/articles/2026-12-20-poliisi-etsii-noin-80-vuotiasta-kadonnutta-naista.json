@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-poliisi-etsii-noin-80-vuotiasta-kadonnutta-naista",
+  "title": "Poliisi etsii noin 80-vuotiasta kadonnutta naista Tuusulan Jokelassa",
+  "summary": "Itä-Uudenmaan poliisilaitos etsii Tuusulan Jokelassa kadonnutta noin 80-vuotiasta naista, joka nähtiin viimeksi kello 12. Naisella on tummat lyhyet hiukset, vaalea pipo ja vaalea toppatakki. Hänen uskotaan liikkuvan jalan tai junalla, ja hän suuntaa usein Jokelan juna-asemalle. Poliisi pyytää kansalaisia ilmoittamaan kaikista havainnoista hätänumeroon 112.",
+  "created_at": "2026-12-20T15:03:06Z",
+  "date": "2026-12-20",
+  "time": "16:50",
+  "published_at": "2026-12-20T16:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-20_2c135df6.txt",
+    "highfikotimaa_2026-12-20_c9dffcfb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "16:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288868441&src=rss",
+      "text": "Kotimaa\nPoliisi etsii kadonnutta naista Tuusulan Jokelassa\nPoliisi pyytää ilmoittamaan kaikista havainnoista hätänumeroon 112.\nPoliisi etsii kadonnutta noin 80-vuotiasta naista Tuusulan Jokelassa.\nNaisella on poliisin mukaan tummat, lyhyet hiukset, vaalea pipo ja vaalea toppatakki. Hänet nähtiin viimeksi kello 12.\nNainen kulkee todennäköisesti kävellen, mutta hän voi liikkua myös junalla. Poliisin mukaan nainen menee usein Jokelan juna-asemalle.\nPoliisi pyytää ilmoittamaan kaikista havainnoista hätänumeroon 112.",
+      "original_title": "Poliisi etsii kadonnutta naista Tuusulan Jokelassa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-20_2c135df6.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "16:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288866568&src=rss",
+      "text": "Itä-Uudenmaan poliisilaitos etsii noin 80-vuotiasta kadonnutta naista Tuusulan Jokelassa.\nNainen on poliisin mukaan nähty viimeksi puolenpäivän aikaan. Hänellä on tummat lyhyet hiukset, vaalea pipo ja vaalea toppatakki.\nNainen liikkuu todennäköisesti jalan tai junalla Jokelan juna-aseman suunnalla, kertoo poliisi.\nPoliisi pyytää ilmoittamaan havainnoista hätänumeroon.",
+      "original_title": "Iäkäs nainen kadonnut Tuusulassa – poliisi pyytää havaintoja (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-20_c9dffcfb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää poliisin antamia havaintoja ja ohjeita ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää poliisin antamia havaintoja ja ohjeita ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Itä-Uudenmaan poliisilaitos etsii noin 80-vuotiasta kadonnutta naista Tuusulan Jokelassa.",
+        "Nainen nähtiin viimeksi kello 12.",
+        "Naisella on tummat lyhyet hiukset, vaalea pipo ja vaalea toppatakki.",
+        "Nainen liikkuu todennäköisesti kävellen tai junalla, ja hän hakeutuu usein Jokelan juna-asemalle.",
+        "Poliisi pyytää ilmoittamaan havainnoista hätänumeroon 112."
+      ],
+      "queries": [
+        "kadonnut nainen Tuusula Jokela",
+        "Itä-Uudenmaan poliisilaitos kadonnut nainen Jokela"
+      ],
+      "results": [
+        {
+          "title": "Iäkäs nainen kadonnut Tuusulassa - poliisi pyytää havaintoja",
+          "url": "https://www.is.fi/kotimaa/art-2000012492410.html",
+          "snippet": "15 hours ago · Nainen on poliisin mukaan nähty viimeksi puolenpäivän aikaan. Hänellä on tummat lyhyet hiukset, vaalea pipo ja vaalea toppatakki. Nainen liikkuu todennäköisesti jalan tai junalla Jokelan juna-aseman suunnalla, kertoo poliisi. Poliisi pyytää ilmoittamaan havainnoista hätänumeroon."
+        },
+        {
+          "title": "Tuusulassa kadonnut 31-vuotias nainen löytynyt | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/oletko-nahnyt-tata-tuusulassa-kadonnutta-31-vuotiasta-naista-poissaolevan-oloinen/9057430",
+          "snippet": "Nov 30, 2024 · Poliisi etsi tänään Tuusulassa kadonnutta 31-vuotiasta naista. Nainen oli kadonnut aamulla kello kuuden aikoihin Tuusulan Hyrylässä. Poliisi kertoi iltayhdeksän jälkeen, että naisen etsinnät saivat onnellisen lopun. Poliisi etsi naista koko päivän useiden partioiden, vapaaehtoisen ..."
+        },
+        {
+          "title": "Tuusulassa kadonnut nainen on löytynyt - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000010062547.html",
+          "snippet": "Dec 16, 2023 · Tuusulassa kadonnut nainen on löytynyt kunnossa, kertoo Itä-Uudenmaan poliisi. Poliisi pyysi perjantain ja lauantain välisenä yönä havaintoja kadonneesta naisesta. Poliisi tiedotti naisen löytymisestä varhain lauantaiaamuna."
+        },
+        {
+          "title": "Tuusulassa kadonnut nainen on löytynyt - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/9e2fbbbc-847d-41bb-81f4-c310085cf613",
+          "snippet": "Nov 30, 2024 · Kotimaa Tuusulassa kadonnut nainen on löytynyt Poliisi etsi naista Tuusulassa aamulla kadonnutta naista. Poliisitarkastaja Tuomo Korhonen kertoo, miksi poliisille vinkkaaminen on kannattavaa. Elle Laitila"
+        },
+        {
+          "title": "Tuusulassa kadonnut nainen on löytynyt | Uusimaa | YleÄiti ilmoitti tyttärensä kadonneeksi – Pian ulkoilijat ...Murhasta epäillyn miehen ja surmatun naisen suhde oli ...",
+          "url": "https://yle.fi/a/74-20065390",
+          "snippet": "Dec 16, 2023 · Tuusulassa perjantain ja lauantain välisenä yönä kadonnut nainen on löytynyt, tiedottaa Itä-Uudenmaan poliisi. 76-vuotias nainen ilmoitettiin kadonneeksi noin puoli kahdelta yöllä. Poliisi pyysi yleisövihjeitä naisen löytämiseksi. Itä-Uudenmaan poliisi tiedotti viestipalvelu X:ssä hieman ennen neljää aamuyöllä, että nainen on löytynyt kunnossa. Dec 7, 2024 · Jo kolme miestä on vangittu epäiltynä Tuusulan murhasta, jonka uhrina kuoli 1980-luvulla syntynyt nainen. Nov 29, 2024 · Mur"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 1 ja toinen vertailuartikkeli tukevat täysin väitteitä noin 80-vuotiaan naisen katoamisesta Jokelassa, tuntomerkkejä (tummat lyhyet hiukset, vaalea pipo ja toppatakki), viimeisintä havaintoaikaa (klo 12/puolenpäivän aikaan) sekä liikkumistapaa (jalan tai junalla).\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löydy Lähdettä 1 verrattuna alkuperäiseen artikkeliin.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, onko nainen jo löytynyt. Muut lähteet (2–5) käsittelevät eri ajankohtina kadonneita naisia, mutta ne osoittavat, että vastaavat etsinnät päättyvät usein löytymiseen.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja toinen vertailuartikkeli ovat täysin yhteneviä. Lähteet 2–5 käsittelevät eri tapauksia (eri ikäiset naiset, eri vuodet/päivämäärät), joten ne eivät ole vertailukelpoisia tämän nimenomaisen tapauksen kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava tiedonvälityksenä poliisin etsintäpyynnöstä, sillä se vastaa täsmälleen Lähdettä 1 ja toista uutisvirtaa. Se on kuitenkin vain katkelma etsintäilmoituksesta, eikä se kerro tapauksen lopputulosta."
+    }
+  }
+}

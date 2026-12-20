@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-republikaanienemmistoinen-kongressi-kumosi-donald-trumpin",
+  "title": "Republikaanienemmistöinen kongressi kumosi Donald Trumpin veton Epstein-asiakirjojen julkistamisesta",
+  "summary": "Yhdysvaltain kongressi on äänestänyt murskaluvuin Donald Trumpin veto-oikeuden kumoamiseksi lakiesityksessä, joka velvoittaa hallinnon julkistamaan lisää Jeffrey Epsteinin seksuaalirikoksiin liittyviä asiakirjoja. Ulkopoliittisen instituutin tutkija Maria Lindén arvioi, että republikaanien vastustus Trumpin pyrkimyksille estää papereiden julkaisu voi olla merkittävä käännekohta, vaikka tilanteen lopullisesta vaikutuksesta ei ole varmuutta.",
+  "created_at": "2026-12-20T15:06:28Z",
+  "date": "2026-12-20",
+  "time": "16:00",
+  "published_at": "2026-12-20T16:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_d71afe35.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288856668&src=rss",
+      "text": "Republikaanien vastustus presidentti Donald Trumpin pyrkimyksissä estää Epstein-papereiden julkaisu saattaa olla lopun alku, sanoo Ulkopoliittisen instituutin tutkija Maria Lindén.\nVarmuutta tästä ei hänen mukaansa kuitenkaan ole.\nTrump käytti tällä viikolla veto-oikeuttaan estääkseen Epstein-asiakirjoja koskevan lakiesityksen voimaantulon. Tämän jälkeen republikaanienemmistöinen kongressi äänesti murskaluvuin Epstein-veton kumoamiseksi.\nLue myös: Trumpin toiminta kummastuttaa: \"Jos ei ole salattavaa, niin miksi salata?\"\nLaki velvoittaa maan hallinnon julkistamaan lisää vuonna 2019 kuolleen seksuaalirikolliseen Jeffrey Epsteiniin liittyviä asiakirjoja.",
+      "original_title": "Luvassa lopun alkua Trumpille? (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-20_d71afe35.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti perustuu asiantuntijan tulkintaan ja arvioon tapahtumien mahdollisista seurauksista, vaikka se nojaakin faktapohjaisiin uutisaiheisiin.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti perustuu asiantuntijan tulkintaan ja arvioon tapahtumien mahdollisista seurauksista, vaikka se nojaakin faktapohjaisiin uutisaiheisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Jeffrey Epstein",
+        "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+      },
+      {
+        "title": "Voting age",
+        "url": "https://en.wikipedia.org/wiki/Voting_age"
+      },
+      {
+        "title": "Finnish Institute of International Affairs",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Institute_of_International_Affairs"
+      },
+      {
+        "title": "I Break Horses",
+        "url": "https://en.wikipedia.org/wiki/I_Break_Horses"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump käytti veto-oikeuttaan estääkseen Epstein-asiakirjoja koskevan lakiesityksen voimaantulon.",
+        "Republikaanienemmistöinen kongressi äänesti Trumpin veton kumoamiseksi.",
+        "Kyseinen laki velvoittaa Yhdysvaltain hallinnon julkistamaan lisää Jeffrey Epsteiniin liittyviä asiakirjoja.",
+        "Jeffrey Epstein kuoli vuonna 2019."
+      ],
+      "queries": [
+        "Donald Trump veto Epstein documents bill",
+        "Congress vote override Trump Epstein veto",
+        "US government Jeffrey Epstein document release law",
+        "Jeffrey Epstein death 2019"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
