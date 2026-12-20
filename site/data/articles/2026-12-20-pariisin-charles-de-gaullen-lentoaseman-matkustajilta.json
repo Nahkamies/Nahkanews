@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-pariisin-charles-de-gaullen-lentoaseman-matkustajilta",
+  "title": "Pariisin Charles de Gaullen lentoaseman matkustajilta peritään uusi maksu huhtikuusta alkaen",
+  "summary": "Pariisin suurimman lentoaseman, Charles de Gaullen, saapuvalta ja lähtevältä matkustajalta veloitetaan huhtikuusta alkaen 1,07 euron suuruinen maksu. Varojen tarkoituksena on rahoittaa maaliskuun lopulla liikenteeseen tulevan nopean CDG Express -junayhteyden lainan takaisinmaksua. Juna kuljettaa matkustajia lentoaseman ja Gare de l'Est -rautatieaseman välillä, ja vaihtomatkustajia maksu ei koske.",
+  "created_at": "2026-12-20T11:04:40Z",
+  "date": "2026-12-20",
+  "time": "12:25",
+  "published_at": "2026-12-20T12:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_55bdd8cf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "12:25",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288801886&src=rss",
+      "text": "Vaihtomatkustajilta maksua ei peritä.\nRanskassa Pariisin suurimman lentoaseman Charles de Gaullen matkustajat pannaan huhtikuusta alkaen maksamaan veroa uuden junayhteyden osittaiseksi rahoittamiseksi.\nJokaiselta saapuvalta ja lähtevältä matkustajalta aletaan veloittaa 1,07 euron suuruista maksua. Vaihtomatkustajilta maksua ei peritä. Kerätty raha käytetään junayhteyttä varten otetun lainan takaisinmaksuun.\nNopea CDG Express -juna kuljettaa matkustajia Pariisin Charles de Gaullen kansainvälisen lentoaseman ja Gare de l'Est -rautatieaseman välillä. Junan on määrä alkaa liikennöidä maaliskuun lopulla.",
+      "original_title": "Pariisilaisen lentoaseman matkustajat pannaan pian verolle – tässä syy (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-20_55bdd8cf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Charles de Gaulle",
+        "url": "https://en.wikipedia.org/wiki/Charles_de_Gaulle"
+      },
+      {
+        "title": "CDG Express",
+        "url": "https://en.wikipedia.org/wiki/CDG_Express"
+      },
+      {
+        "title": "Gare de l'Est",
+        "url": "https://en.wikipedia.org/wiki/Gare_de_l%27Est"
+      },
+      {
+        "title": "Pariisi",
+        "url": "https://en.wikipedia.org/wiki/Pariisi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pariisin Charles de Gaullen lentoaseman matkustajilta peritään huhtikuusta alkaen veroa.",
+        "Veron suuruus on 1,07 euroa jokaiselta saapuvalta ja lähtevältä matkustajalta.",
+        "Vaihtomatkustajilta ei peritä maksua.",
+        "Kerättyä rahaa käytetään uuden junayhteyden varten otetun lainan takaisinmaksuun.",
+        "CDG Express -juna kuljettaa matkustajia Charles de Gaullen lentoaseman ja Gare de l'Est -rautatieaseman välillä ja aloittaa liikennöinnin maaliskuun lopulla."
+      ],
+      "queries": [
+        "Charles de Gaulle airport passenger tax April",
+        "CDG airport passenger tax amount",
+        "CDG airport tax transit passengers",
+        "CDG airport tax loan repayment rail link",
+        "CDG Express train Gare de l'Est launch"
+      ],
+      "results": [
+        {
+          "title": "Paris airport fees 2026 (CDG): charges and payment",
+          "url": "https://passengerfees.com/airports/paris-cdg/",
+          "snippet": "Nov 1, 2026 · Passenger fees at Paris (CDG): Current French passenger taxes and Paris Aéroport charges are included in the ticket."
+        },
+        {
+          "title": "New passenger tax at Charles de Gaulle – this is how much it ...",
+          "url": "https://metromode.se/en/resor/ny-passagerarskatt-pa-charles-de-gaulle-sa-mycket-kostar-den/",
+          "snippet": "11 hours ago · Are you flying to or from Paris next year? From 1 April 2027, everyone travelling via Charles de Gaulle will have to pay a new tax of 1.07 euros – money that will go towards the long-awaited express train that gets you into the city in just 20 minutes! The high-speed train CDG Express will take ..."
+        },
+        {
+          "title": "France airport fees and taxes 2026: what passengers pay",
+          "url": "https://passengerfees.com/countries/france/",
+          "snippet": "Nov 1, 2026 · Passenger charges at Paris (CDG): amounts, who pays, how to pay and the official sources."
+        },
+        {
+          "title": "Airport fees - Paris Aéroport",
+          "url": "https://www.parisaeroport.fr/en/professionals/airlines-services/airport-fees",
+          "snippet": "Consult the 2021 airport charges for Paris-Charles de Gaulle, Paris-Orly and Paris-Le Bourget airports Tariffs and general conditions of sale of airport charges for general aviation aerodromes (Text in french)"
+        },
+        {
+          "title": "Paris Airport Introduces Passenger Tax to Fund High-Speed CDG ...",
+          "url": "https://gulfnews.com/world/europe/paris-airport-imposes-passenger-tax-to-help-pay-for-express-train-1.500790351",
+          "snippet": "11 hours ago · Paris airport introduces a €1.07 passenger tax to fund the CDG Express, a high-speed train connecting Charles de Gaulle Airport to central Paris by 2027."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 5 tukevat väitteitä 1,07 euron maksusta, sen käytöstä CDG Express -junan rahoittamiseen sekä junan nopeasta yhteyteen Pariisin keskustaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee maksun alkavan \"huhtikuusta\" ja junan liikennöinnin \"maaliskuun lopulla\" (ilman vuotta). Lähteet 2 ja 5 tarkentavat, että maksu alkaa vasta **1. huhtikuuta 2027** ja juna valmistuu vuoteen 2027 mennessä.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita tarkkaa vuotta, mikä antaa vaikutelman välittömästä toteutuksesta. Lähteet eivät vahvista väitettä vaihtomatkustajien vapautuksesta.\n4. **Lähteiden yhteneväisyys:** Lähteet 2 ja 5 ovat täysin yhteneväisiä. Lähteet 1, 3 ja 4 käsittelevät yleisiä lentoasemamaksuja tai vanhempia tariffilistoja, eivätkä ne suoraan kommentoi uutta CDG Express -veroa.\n5. **Yleisarvio:** Artikkeli on **osittain harhaanjohtava**. Vaikka summat ja syyt pitävät paikkansa, vuosiluvun puuttuminen saa lukijan uskomaan muutoksen tapahtuvan huhtikuussa 2024 tai 2025, vaikka kyse on vuodesta 2027. Artikkeli on siis puutteellinen ja antaa väärän aikajänteen."
+    }
+  }
+}
