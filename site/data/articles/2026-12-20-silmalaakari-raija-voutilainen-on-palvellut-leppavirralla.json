@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-silmalaakari-raija-voutilainen-on-palvellut-leppavirralla",
+  "title": "Silmälääkäri Raija Voutilainen on palvellut Leppävirralla 40 vuoden ajan",
+  "summary": "Silmälääkäri Raija Voutilainen on pitänyt vastaanottoa Leppävirralla neljän vuosikymmenen ajan. Vaikka silmäsairauksien hoitomenetelmät ovat mullistuneet tämän ajan kuluessa, Voutilainen korostaa, että potilaan kuuntelemisen merkitys on pysynyt työssään muuttumattomana.",
+  "created_at": "2026-12-20T03:02:30Z",
+  "date": "2026-12-20",
+  "time": "02:00",
+  "published_at": "2026-12-20T02:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_f303c0f2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "02:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3288684193&src=rss",
+      "text": "”Olen hyvä jankkaaja” – Silmälääkäri Raija Voutilainen on pitänyt vastaanottoa Leppävirralla 40 vuoden ajan\nNeljässä vuosikymmenessä silmäsairauksien hoito on mullistunut. Raija Voutilaisen työtapa on pysynyt samana.\nSilmälääkäri Raija Voutilainen on pitänyt vastaanottoa Leppävirralla 40 vuotta, mutta yksi asia hänen työssään ei ole muuttunut: potilasta pitää kuunnella.\nVain tilaajille",
+      "original_title": "”Olen hyvä jankkaaja” – Silmälääkäri Raija Voutilainen on pitänyt vastaanottoa Leppävirralla 40 vuoden ajan (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-20_f303c0f2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on henkilökuvaan perustuva uutisartikkeli, joka raportoi faktapohjaisesti silmälääkärin pitkästä urasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on henkilökuvaan perustuva uutisartikkeli, joka raportoi faktapohjaisesti silmälääkärin pitkästä urasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Farmi Suomi 2022",
+        "url": "https://en.wikipedia.org/wiki/Farmi_Suomi_2022"
+      },
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Raija Voutilainen on silmälääkäri.",
+        "Raija Voutilainen on pitänyt vastaanottoa Leppävirralla 40 vuoden ajan."
+      ],
+      "queries": [
+        "Raija Voutilainen silmälääkäri",
+        "Raija Voutilainen Leppävirta silmälääkäri"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
