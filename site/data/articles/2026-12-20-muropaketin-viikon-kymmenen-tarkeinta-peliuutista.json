@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-muropaketin-viikon-kymmenen-tarkeinta-peliuutista",
+  "title": "Muropaketin viikon kymmenen tärkeintä peliuutista",
+  "summary": "Muropaketti on julkaissut 20. joulukuuta 2026 koosteensa viikon kymmenestä keskeisimmästä peliuutisesta. Koosteen aiheina ovat muun muassa suositun selviytymispelin jatko-osa, tekoälyn pakotettu käyttö pelistudiolla sekä Blizzardin tekemä virhemyönnys.",
+  "created_at": "2026-12-20T13:01:47Z",
+  "date": "2026-12-20",
+  "time": "14:21",
+  "published_at": "2026-12-20T14:21:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-20_5833b4a0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-20",
+      "time": "14:21",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3288832115&src=rss",
+      "text": "Suosittu selviytymispeli saa jatkoa, pelistudion väki pakotettiin käyttämään tekoälyä, Blizzard myönsi mokansa… – 10 uutista, jotka tältä viikolta pitää lukea\n        20.12.2026 14:21 \n                Muropaketin toimitus\n            \n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\nKaupalliset yhteistyöt\n    Luitko jo nämä?\n    \n      \n        \n                  \n        \n        \n        \n                  \n        \n        \n        \n                  \n        \n        \n        \n                  \n        \n            \n  \nMuropaketin uusimmat\n \n      \n        Gallup  Oletko puhelinta ostaessasi merkkiuskollinen?\n      \n          \n    \n    \n        \n          - \n            \n            20.12.2026 14:15\n            \n          \n \n      \n        Suprajohtavuuden ennätys kaatui – fyysikoiden suuri unelma lähestyy\n      \n          \n    \n    \n        \n          - \n            \n            20.12.2026 13:17\n            \n          \n \n      \n        Yle Areenaan lisättiin viikolla 51/2026 nämä sarjat ja elokuvat\n      \n          \n    \n    \n        \n          - \n            \n            20.12.2026 12:00",
+      "original_title": "Suosittu selviytymispeli saa jatkoa, pelistudion väki pakotettiin käyttämään tekoälyä, Blizzard myönsi mokansa… – 10 uutista, jotka tältä viikolta pitää lukea (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-20_5833b4a0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on uutiskooste, joka listaa viikon tärkeimmät faktapohjaiset uutisaiheet ilman näkyvää mielipiteellistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on uutiskooste, joka listaa viikon tärkeimmät faktapohjaiset uutisaiheet ilman näkyvää mielipiteellistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Blizzard",
+        "url": "https://en.wikipedia.org/wiki/Blizzard"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suosittu selviytymispeli saa jatko-osan.",
+        "Pelistudion työntekijät on pakotettu käyttämään tekoälyä.",
+        "Blizzard on myöntänyt virheen.",
+        "Suprajohtavuuden ennätys on rikkoutunut.",
+        "Yle Areenaan on lisätty uusia sarjoja ja elokuvia viikolla 51/2026."
+      ],
+      "queries": [
+        "suosittu selviytymispeli jatko-osa",
+        "pelistudio tekoäly pakottaminen työntekijöille",
+        "Blizzard myöntänyt virheen",
+        "suprajohtavuuden ennätys rikkoutunut",
+        "Yle Areena uudet sarjat elokuvat viikko 51 2026"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

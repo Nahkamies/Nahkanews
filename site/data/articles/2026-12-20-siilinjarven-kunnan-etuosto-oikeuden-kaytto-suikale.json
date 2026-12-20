@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-siilinjarven-kunnan-etuosto-oikeuden-kaytto-suikale",
+  "title": "Siilinjärven kunnan etuosto-oikeuden käyttö Suikale-kiinteistön kaupassa on valitettu hallinto-oikeuteen",
+  "summary": "Siilinjärven kunnanhallituksen elokuussa tekemästä päätöksestä käyttää kunnan etuosto-oikeutta heinäkuussa tapahtuneessa Suikale-kiinteistön kaupassa on tehty valitus Itä-Suomen hallinto-oikeudelle.",
+  "created_at": "2026-12-20T13:04:14Z",
+  "date": "2026-12-20",
+  "time": "12:00",
+  "published_at": "2026-12-20T12:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_635f54e9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288826414&src=rss",
+      "text": "Kunnan etuosto-oikeuden käyttö poiki valituksen hallinto-oikeuteen\nSiilinjärven kunnanhallituksen päätöksestä käyttää etuosto-oikeutta on tehty valitus Itä-Suomen hallinto-oikeudelle. Kunnanhallitus teki kokouksessaan viime elokuussa päätöksen käyttää kunnan etuosto-oikeutta heinäkuussa tehdyssä Suikale-kiinteistön kaupassa.\nVain tilaajille",
+      "original_title": "Kunnan etuosto-oikeuden käyttö poiki valituksen hallinto-oikeuteen (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-20_635f54e9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta hallinnollisesta päätöksestä ja siitä seuranneesta valituksesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta hallinnollisesta päätöksestä ja siitä seuranneesta valituksesta."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Siilinjärven kunnanhallituksen päätöksestä käyttää etuosto-oikeutta on tehty valitus Itä-Suomen hallinto-oikeudelle.",
+        "Siilinjärven kunnanhallitus teki elokuussa päätöksen käyttää kunnan etuosto-oikeutta.",
+        "Päätös koski heinäkuussa tehtyä Suikale-kiinteistön kauppaa."
+      ],
+      "queries": [
+        "Siilinjärvi kunnanhallitus etuosto-oikeus valitus Itä-Suomen hallinto-oikeus",
+        "Siilinjärvi kunnanhallitus etuosto-oikeus päätös elokuu",
+        "Suikale-kiinteistö kauppa Siilinjärvi heinäkuu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

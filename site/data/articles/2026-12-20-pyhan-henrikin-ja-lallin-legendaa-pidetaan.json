@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-pyhan-henrikin-ja-lallin-legendaa-pidetaan",
+  "title": "Pyhän Henrikin ja Lallin legendaa pidetään nykytutkimuksessa kirkon propagandana",
+  "summary": "Tunnettu tarina Lallin tekemästä piispa Henrikin murhasta Köyliönjärven jäällä on nykytutkimuksen mukaan perusteeton, eikä kummankaan henkilön olemassaoloa ole pystytty osoittamaan. Kirkkohistorian professorin mukaan kyseessä on turkulaisten virkamiesten kehittämä propaganda, jolla pyrittiin vaikuttamaan Suomen kehitykseen ja yhteiskuntajärjestykseen.",
+  "created_at": "2026-12-20T13:03:18Z",
+  "date": "2026-12-20",
+  "time": "14:05",
+  "published_at": "2026-12-20T14:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_6d409d0c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "14:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288826628&src=rss",
+      "text": "Pyhän Henrikin legenda on tunnetuimpia tarinoita, joita meille on kerrottu Suomen historiasta. Nykytutkimuksen valossa sen faktoissa on merkittäviä puutteita. Nyt asiantuntija selittää, mitä ”superviraston” kehittämällä legendalla oikeasti haluttiin kertoa.\nLalli surmasi piispa Henrikin kirveellä Köyliönjärven jäällä. Näin suomalaisille on opetettu sukupolvesta toiseen.\nNykytutkimus ei kuitenkaan ole kyennyt osoittamaan, että kumpikaan miehistä olisi edes elänyt.\nKirkkohistorian professorin mukaan kyse on propagandasta. Jäljet johtavat pieneen joukkoon miehiä, joilla oli valtava vaikutus siihen, millainen maa Suomesta tuli.",
+      "original_title": "Turkulaisten virkamiesten juoni – keksivät Lallin legendan, joka meni suomalaisille ihan täydestä satoja vuosia (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-20_6d409d0c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei tyydy vain raportoimaan tapahtumaa, vaan se purkaa vakiintunutta historiallista kertomusta asiantuntijan tulkinnan ja taustoittavan näkökulman kautta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei tyydy vain raportoimaan tapahtumaa, vaan se purkaa vakiintunutta historiallista kertomusta asiantuntijan tulkinnan ja taustoittavan näkökulman kautta."
+    },
+    "wikipedia": [
+      {
+        "title": "Henry (bishop of Finland)",
+        "url": "https://en.wikipedia.org/wiki/Henry_(bishop_of_Finland)"
+      },
+      {
+        "title": "Lalli",
+        "url": "https://en.wikipedia.org/wiki/Lalli"
+      },
+      {
+        "title": "Köyliönjärvi",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6yli%C3%B6nj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhän Henrikin legenda on yksi tunnetuimmista Suomen historian tarinoista.",
+        "Perinteisen opetuksen mukaan Lalli surmasi piispa Henrikin kirveellä Köyliönjärven jäällä.",
+        "Nykytutkimus ei ole kyennyt osoittamaan, että Lalli tai piispa Henrik olisivat eläneet.",
+        "Kirkkohistorian professori pitää kyseessä olevan propagandaa.",
+        "Legendan takana on pieni joukko miehiä, joilla oli suuri vaikutus Suomen kehitykseen."
+      ],
+      "queries": [
+        "Pyhän Henrikin legenda Suomen historia",
+        "Lalli piispa Henrik Köyliönjärvi",
+        "piispa Henrik Lalli historiallinen näyttö",
+        "piispa Henrik propaganda kirkkohistoria",
+        "Suomen kristillistämisen vaikuttajat historia"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

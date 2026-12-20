@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-ikean-ja-useiden-suomalaisyritysten-asiakastietoja",
+  "title": "Ikean ja useiden suomalaisyritysten asiakastietoja vuotanut Yotpo-palveluntarjoajan tietomurto",
+  "summary": "Israelilais-amerikkalaisen Yotpo-palveluntarjoajan tietomurto on paljastanut Ikean sekä suomalaisyritysten, kuten Ruohonjuuren, Reiman, Lumenen ja Novitan, asiakastietoja. Vuoto koskee erityisesti asiakkaita, jotka ovat jättäneet tuotearvosteluja tai palautetta, ja vuotaneisiin tietoihin on voinut kuulua nimiä, nimimerkkejä, sähköpostiosoitteita sekä tietoja arvostelluista tuotteista. Ikea varoittaa, että vuotaneita yhteystietoja voidaan hyödyntää uskottavampien huijausviestien lähettämiseen.",
+  "created_at": "2026-12-20T13:02:59Z",
+  "date": "2026-12-20",
+  "time": "14:10",
+  "published_at": "2026-12-20T14:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_238fb261.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "14:10",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3288828386&src=rss",
+      "text": "Ikea varoittaa asiakkaitaan siitä, yrityksen asiakastiedot ovat joutuneet tietovuodon kohteeksi.\nSuomalaislle asiakkaille lähetetyssä sähköpostiviestissä Ikea kertoo, että tietoturvaloukkaus on kohdistunut yhtiön käyttämään ulkopuoliseen palveluntarjoajaan.\nKansainvälisillä sivuillaan Ikea kertoo, että palveluntarjoaja on israelilais-amerikkalainen Yotpo.\nYotpoon kohdistuneesta tietomurrosta kerrottiin alkuviikosta. Yritykset käyttävät Yotpon järjestelmää kanta-asiakasohjelmiin ja tuotearvostelujen keräämiseen.\nMyös Ikean tapauksessa kohteeksi ovat joutuneet asiakkaat, jotka ovat jättäneet arvostelun tai antaneet palautetta.\nIkean mukaan tietoturvaloukkaus on saattanut koskea asiakkaiden nimiä tai nimimerkkejä, sähköpostiosoitteita sekä heidän arvostelemansa tuotteisiin liittyvät tiedot.\nVuotaneita yhteystietoja voidaan käyttää esimerkiksi huijausviesteihin. Niistä saadan uskottavampia, kun niissä on mukana tietoa viestin vastaanottajan tekemästä ostoksesta.\nSuomalaisyrityksistä muun muassa Ruohonjuuri, lastenvaatevalmistaja Reima, kosmetiikkavalmistaja Lumene sekä lankavalmistaja Novita ovat ilmoittaneet asiakkaidensa joutuneen saman tietomurron kohteeksi.",
+      "original_title": "Myös Ikean asiakastietoja vuotanut Yotpo-tietomurrossa (Yle)",
+      "file": "highfikotimaa_2026-12-20_238fb261.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi tietovuodosta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi tietovuodosta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "IKEA",
+        "url": "https://en.wikipedia.org/wiki/IKEA"
+      },
+      {
+        "title": "List of Israeli unicorn startup companies",
+        "url": "https://en.wikipedia.org/wiki/List_of_Israeli_unicorn_startup_companies"
+      },
+      {
+        "title": "Reima Pietilä",
+        "url": "https://en.wikipedia.org/wiki/Reima_Pietil%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ikean asiakastietoja on vuotanut ulkopuolisen palveluntarjoajan tietomurrossa.",
+        "Tietomurron kohteena ollut palveluntarjoaja on israelilais-amerikkalainen Yotpo.",
+        "Vuoto on koskenut asiakkaita, jotka ovat jättäneet tuotearvostelun tai palautetta.",
+        "Vuotaneet tiedot ovat saattaneet sisältää nimiä tai nimimerkkejä, sähköpostiosoitteita sekä tietoja arvostelluista tuotteista.",
+        "Suomalaisyrityksistä Ruohonjuuri, Reima, Lumene ja Novita ovat ilmoittaneet asiakkaidensa joutuneen saman tietomurron kohteeksi."
+      ],
+      "queries": [
+        "IKEA customer data leak Yotpo",
+        "Yotpo data breach Israel USA",
+        "Yotpo data leak product reviews",
+        "Yotpo leaked data types email names",
+        "Ruohonjuuri Reima Lumene Novita Yotpo data breach"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

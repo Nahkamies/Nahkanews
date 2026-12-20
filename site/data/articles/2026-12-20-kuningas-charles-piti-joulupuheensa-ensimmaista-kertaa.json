@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-kuningas-charles-piti-joulupuheensa-ensimmaista-kertaa",
+  "title": "Kuningas Charles piti joulupuheensa ensimmäistä kertaa yksityiskodissaan",
+  "summary": "Kuningas Charles on nauhoittanut vuotuisen joulupuheensa Highgrove Housen yksityiskodissaan, mikä on ensimmäinen kerta, kun puhe on kuvattu kyseisessä paikassa. 25. joulukuuta esitettävä puhe poikkeaa perinteisistä kuvauksista, joita on tehty muun muassa Buckinghamin palatsissa ja Windsorin linnassa. Vuonna 2024 Charles piti puheensa Fitzrovian kappelissa kiittääkseen terveydenhuollon ammattilaisia syöpädiagnoosinsa jälkeen.",
+  "created_at": "2026-12-20T13:03:39Z",
+  "date": "2026-12-20",
+  "time": "14:00",
+  "published_at": "2026-12-20T14:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-20_ff66b07f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288824789&src=rss",
+      "text": "Kuningas Charles teki joulupuheessaan ratkaisun, jota ei ole ennen nähty\nKuningas Charlesin vuotuinen joulupuhe on nauhoitettu. Tällä kertaa Charles piti perinteikkään puheensa yksityiskodissaan Highgrove Housessa. Kyseessä on ensimmäinen kerta, kun Charles pitää puheen yksityiskodissaan.\nKuninkaan viides joulupuhe esitetään joulupäivänä 25. joulukuuta.\nAiemmin Charlesin joulutervehdykset on kuvattu esimerkiksi Windsorin linnassa Pyhän Yrjön kappalissa, Buckinghamin palatsin salissa ja Westminster Abbeyn kirkossa.\nVuonna 2024 Charles piti puheensa Fitzrovian kappelissa, joka on entinen sairaalakappeli. Valinnallaan Charles halusi osoittaa kiitoksensa terveydenhuollon ammattilaisille syöpädiagnoosinsa jälkeen.\nKuningatar Elisabetin joulupuheeseen liittyivät vahvat perinteet. Hän teki lähes kaikki joulutervehdyksensä Buckinghamin palatsissa, Sandringhamin kartanossa tai Windsorin linnassa.\nLähde: Hello!",
+      "original_title": "Kuningas Charles teki joulu­puheessaan ratkaisun, jota ei ole ennen nähty (Iltalehti)",
+      "file": "highfiviihde_2026-12-20_ff66b07f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kuninkaan joulupuheen kuvauspaikan muutoksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kuninkaan joulupuheen kuvauspaikan muutoksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Finlandia (candy)",
+        "url": "https://en.wikipedia.org/wiki/Finlandia_(candy)"
+      },
+      {
+        "title": "Highgrove House",
+        "url": "https://en.wikipedia.org/wiki/Highgrove_House"
+      },
+      {
+        "title": "Westminster Abbey",
+        "url": "https://en.wikipedia.org/wiki/Westminster_Abbey"
+      },
+      {
+        "title": "Market Square, Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Market_Square,_Helsinki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuningas Charles piti joulupuheensa yksityiskodissaan Highgrove Housessa.",
+        "Kyseessä on ensimmäinen kerta, kun Charles on pitänyt joulupuheensa yksityiskodissaan.",
+        "Kuninkaan viides joulupuhe esitetään 25. joulukuuta.",
+        "Vuonna 2024 Charles piti puheensa Fitzrovian kappelissa.",
+        "Kuningatar Elisabet teki joulutervehdyksensä lähes poikkeuksetta Buckinghamin palatsissa, Sandringhamin kartanossa tai Windsorin linnassa."
+      ],
+      "queries": [
+        "King Charles Christmas broadcast Highgrove House",
+        "King Charles first Christmas speech private residence",
+        "King Charles fifth Christmas broadcast date",
+        "King Charles 2024 Christmas speech Fitzrovia Chapel",
+        "Queen Elizabeth Christmas broadcast locations"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
