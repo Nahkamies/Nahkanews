@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-diane-myrsky-tuo-kanariansaarille-vaarallisia-aaltoja-ja",
+  "title": "Diane-myrsky tuo Kanariansaarille vaarallisia aaltoja ja oranssin säävaroituksen",
+  "summary": "Voimakas Diane-myrsky ravistelee Kanariansaaria sunnuntaina ja maanantaina, ja Espanjan ilmatieteen laitos (AEMET) on antanut Lanzaroten ja La Graciosan alueille oranssin varoituksen jopa kuusimetrisistä aalloista. Paikallisviranomaiset kehottavat turisteja ja asukkaita välttämään uimista, kalastusta ja vesiurheilua rannikoilla sekä noudattamaan erityistä varovaisuutta satamamuurien läheisyydessä. Varoituksia on annettu erityisesti Lanzaroten, La Graciosan ja Fuerteventuran rannikoille, ja myös Teneriffan, Gran Canarian sekä La Palman alueilla on varauduttava huononeviin sääolosuhteisiin.",
+  "created_at": "2026-12-20T23:02:29Z",
+  "date": "2026-12-21",
+  "time": "00:00",
+  "published_at": "2026-12-21T00:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_ae21165e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "00:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288977129&src=rss",
+      "text": "Suomalaisten suosikkikohteessa varoitus: Jopa kuusimetrisiä aaltoja\nVoimakas Diane-myrsky ravistelee Kanariansaaria sunnuntaina ja maanantaina, kertoo Kanariansaarilla ilmestyvä Canarian Weekly.\nEspanjan ilmatieteen laitos (AEMET) on antanut alueelle oranssin säävaroituksen jopa kuusimetrisiksi yltyvien aaltojen takia Lanzaroten ja La Graciosan saarilla.\nPaikallisviranomaiset kehottavat turisteja ja paikallisia välttämään uimista, kalastamista ja vesiurheilua rannikkoalueilla, johon Atlantin hurja säätilanne vaikuttaa.\nRannalla ja satamamuurien läheisyydessä on noudatettava erityistä varovaisuutta, sillä voimakkaat aallot voivat pyyhkäistä ihmisen mukaansa hetkessä.\nKanariansaarten hallitus on antanut säävaroituksia ainakin Lanzaroten, La Graciosan, Fuerteventuran rannikkoalueille. Ennakkovaroituksia huononevista sääolosuhteista on annettu muun muassa Teneriffan, Gran Canarian ja La Palman rannikoille.",
+      "original_title": "Suomalaisten suosikki­kohteessa varoitus: Jopa kuusimetrisiä aaltoja (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-21_ae21165e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote säävaroituksista ja viranomaisten ohjeista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote säävaroituksista ja viranomaisten ohjeista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "State Meteorological Agency",
+        "url": "https://en.wikipedia.org/wiki/State_Meteorological_Agency"
+      },
+      {
+        "title": "Lanzarote",
+        "url": "https://en.wikipedia.org/wiki/Lanzarote"
+      },
+      {
+        "title": "La Graciosa (song)",
+        "url": "https://en.wikipedia.org/wiki/La_Graciosa_(song)"
+      },
+      {
+        "title": "Fuerteventura",
+        "url": "https://en.wikipedia.org/wiki/Fuerteventura"
+      },
+      {
+        "title": "Tenerife",
+        "url": "https://en.wikipedia.org/wiki/Tenerife"
+      },
+      {
+        "title": "Gran Canaria",
+        "url": "https://en.wikipedia.org/wiki/Gran_Canaria"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Diane-myrsky ravistelee Kanariansaaria sunnuntaina ja maanantaina.",
+        "Espanjan ilmatieteen laitos (AEMET) on antanut Lanzaroten ja La Graciosan saarille oranssin säävaroituksen jopa kuusimetrisistä aalloista.",
+        "Paikallisviranomaiset kehottavat välttämään uimista, kalastamista ja vesiurheilua rannikkoalueilla.",
+        "Kanariansaariden hallitus on antanut säävaroituksia Lanzaroten, La Graciosan ja Fuerteventuran rannikkoalueille.",
+        "Ennakkovaroituksia sääolosuhteiden huononemisesta on annettu Teneriffan, Gran Canarian ja La Palman rannikoille."
+      ],
+      "queries": [
+        "Storm Diane Canary Islands",
+        "AEMET orange weather warning Lanzarote La Graciosa",
+        "Canary Islands coastal safety warnings swimming fishing",
+        "Canary Islands government weather warnings Fuerteventura",
+        "weather warnings Tenerife Gran Canaria La Palma coasts"
+      ],
+      "results": [
+        {
+          "title": "Orange weather warning issued for six-metre waves in Lanzarote",
+          "url": "https://www.canarianweekly.com/posts/lanzarote-orange-weather-warning-six-metre-waves",
+          "snippet": "23 hours ago · The State Meteorological Agency (AEMET) has upgraded its coastal weather warning for Lanzarote and La Graciosa to orange, with waves expected to reach six metres from this afternoon (Sunday). The worsening conditions are associated with Storm Diane, which is generating a powerful Atlantic swell across the Canary Islands. The orange warning represents a significant escalation from the yellow ..."
+        },
+        {
+          "title": "Today and last days: La Graciosa - State Meteorological ...",
+          "url": "https://www.aemet.es/en/eltiempo/observacion/ultimosdatos?k=coo&l=C839X",
+          "snippet": "5 days ago · On this page, you can view, in both graphical and tabular formats, the hourly observations for the last 24 hours, as well as the extreme and cumulative values from 00:00 on the day in question up to the indicated update time, as recorded by the Aemet network of stations."
+        },
+        {
+          "title": "The Aemet extends the orange heat warning in Lanzarote and La ...",
+          "url": "https://www.lavozdelanzarote.com/en/news/people/the-aemet-extends-the-orange-heat-warning-in-lanzarote-and-graciosa_244554_102.html",
+          "snippet": "Jul 6, 2026 · Now, Aemet has reported that this Wednesday, both islands will also be under this orange warning. Thus, Lanzarote and La Graciosa are this Monday under yellow alert from 11:00 AM to 7:69 PM this same day. Temperatures of up to 34 degrees are expected, especially in the southern inland areas."
+        },
+        {
+          "title": "Alerta por olas de hasta seis metros en Lanzarote, La ...",
+          "url": "https://www.laprovincia.es/canarias/2026/12/19/alerta-olas-seis-metros-lanzarote-137671118.html",
+          "snippet": "1 day ago · El Gobierno autonómico activa también la prealerta por riesgo de inundaciones en todo el Archipiélago, mientras la Aemet mantiene el aviso naranja en Lanzarote"
+        },
+        {
+          "title": "Hoy y últimos días: La Graciosa - Agencia Estatal ... - AEMET",
+          "url": "https://www.aemet.es/es/eltiempo/observacion/ultimosdatos?k=coo&l=C839X",
+          "snippet": "En esta página podrá acceder, en forma gráfica y en tabla, a las observaciones horarias de las últimas 24 horas, así como a los valores extremos y acumulados desde las 00 horas del día hasta la hora de actualización indicada, obtenidos en la red de estaciones de Aemet."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 4 tukevat väitteitä Diane-myrskystä, AEMET:n antamasta oranssista varoituksesta sekä jopa kuusimetrisistä aalloista Lanzaroten ja La Graciosan alueilla.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta lähde 3 käsittelee hellevaroitusta vuodelta 2026, mikä on irrelevantti tässä yhteydessä.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse lähteessä 4 mainittua tulvariskiä (prealerta por riesgo de inundaciones) koko saaristossa.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 4 ovat yhteneviä ja vahvistavat myrskytilanteen. Lähteet 2 ja 5 ovat vain yleisiä sääaseman tietosivuja. Lähde 3 on täysin eri aiheesta ja ajankohdasta.\n5. **Yleisarvio:** Artikkeli on **luotettava**. Sen keskeisimmät tiedot (myrskyn nimi, varoitustaso, aaltojen korkeus ja alueet) täsmäävät ajankohtaisten englanninkielisten ja espanjankielisten lähteiden kanssa.\n\nVaroitukset uimisesta ja satamamuurien välttämisestä ovat tyypillisiä tällaisissa säävaroituksissa, vaikka niitä ei suoraan mainita lyhyissä katkelmissa."
+    }
+  }
+}

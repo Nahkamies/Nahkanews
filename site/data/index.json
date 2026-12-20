@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T22:06:54Z",
-  "count": 812,
+  "generated_at": "2026-12-20T23:02:58Z",
+  "count": 815,
   "articles": [
+    {
+      "id": "2026-12-21-vartija-kuoli-sairaskohtaukseen-ryostoepailyn-jalkeen",
+      "title": "Vartija kuoli sairaskohtaukseen ryöstöepäilyn jälkeen Tampereella",
+      "summary": "Perjantaina 18.12.2026 kello 15.25 Tampereen Rautatienkadun Lidl-myymälässä tapahtui olutryöstö, jonka jälkeen noin 50-vuotias vartija sai 18-vuotiaan epäillyn kiinni. Kiinniottoon liittyen tapahtui fyysistä vastustamista, mutta poliisi ei epäile henkirikosta, vaan vartija menehtyi myöhemmin Tampereen yliopistolliseen sairaalaan sairaskohtauksen vuoksi. Poliisi on ottanut 18-vuotiaan miehen kiinni ja tutkii tapausta ryöstönä sekä tekee vartijan kuolemasta salassa pidettävän kuolemansyyn selvityksen.",
+      "date": "2026-12-21",
+      "time": "00:54",
+      "published_at": "2026-12-21T00:54:00",
+      "created_at": "2026-12-20T23:01:58Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-diane-myrsky-tuo-kanariansaarille-vaarallisia-aaltoja-ja",
+      "title": "Diane-myrsky tuo Kanariansaarille vaarallisia aaltoja ja oranssin säävaroituksen",
+      "summary": "Voimakas Diane-myrsky ravistelee Kanariansaaria sunnuntaina ja maanantaina, ja Espanjan ilmatieteen laitos (AEMET) on antanut Lanzaroten ja La Graciosan alueille oranssin varoituksen jopa kuusimetrisistä aalloista. Paikallisviranomaiset kehottavat turisteja ja asukkaita välttämään uimista, kalastusta ja vesiurheilua rannikoilla sekä noudattamaan erityistä varovaisuutta satamamuurien läheisyydessä. Varoituksia on annettu erityisesti Lanzaroten, La Graciosan ja Fuerteventuran rannikoille, ja myös Teneriffan, Gran Canarian sekä La Palman alueilla on varauduttava huononeviin sääolosuhteisiin.",
+      "date": "2026-12-21",
+      "time": "00:00",
+      "published_at": "2026-12-21T00:00:00",
+      "created_at": "2026-12-20T23:02:29Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-20-spacex-n-starlink-satelliittien-koelento-peruttu",
       "title": "SpaceX:n Starlink-satelliittien koelento peruttu sunnuntaina",
@@ -149,6 +179,21 @@
       "category": "Kotimaa",
       "source_names": [
         "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-20-pohjois-savon-hyvinvointialueen-terveydenhuollon",
+      "title": "Pohjois-Savon hyvinvointialueen terveydenhuollon asiakasmaksujen laskutuksessa viivästyksiä",
+      "summary": "Pohjois-Savon hyvinvointialueen terveydenhuollon asiakasmaksujen laskutus viivästyy loppuvuodesta muutamalla viikolla uuden laskutusjärjestelmän käyttöönoton yhteydessä ilmenneiden virheiden vuoksi. Virheitä korjataan parhaillaan, ja laskut lähetetään heti, kun tietojen oikeellisuus on varmistettu. Viivästys ei edellytä asiakkailta toimenpiteitä tai yhteydenottoa hyvinvointialueeseen, ja laskujen maksuaika pysyy normaalina. Tarvittaessa asiakkaat voivat pyytää maksusuunnitelmaa tai lisäaikaa laskutuksesta vastaavalta Monetralta.",
+      "date": "2026-12-20",
+      "time": "22:00",
+      "published_at": "2026-12-20T22:00:00",
+      "created_at": "2026-12-20T23:02:58Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"

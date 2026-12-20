@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-pohjois-savon-hyvinvointialueen-terveydenhuollon",
+  "title": "Pohjois-Savon hyvinvointialueen terveydenhuollon asiakasmaksujen laskutuksessa viivästyksiä",
+  "summary": "Pohjois-Savon hyvinvointialueen terveydenhuollon asiakasmaksujen laskutus viivästyy loppuvuodesta muutamalla viikolla uuden laskutusjärjestelmän käyttöönoton yhteydessä ilmenneiden virheiden vuoksi. Virheitä korjataan parhaillaan, ja laskut lähetetään heti, kun tietojen oikeellisuus on varmistettu. Viivästys ei edellytä asiakkailta toimenpiteitä tai yhteydenottoa hyvinvointialueeseen, ja laskujen maksuaika pysyy normaalina. Tarvittaessa asiakkaat voivat pyytää maksusuunnitelmaa tai lisäaikaa laskutuksesta vastaavalta Monetralta.",
+  "created_at": "2026-12-20T23:02:58Z",
+  "date": "2026-12-20",
+  "time": "22:00",
+  "published_at": "2026-12-20T22:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_fc45f774.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "22:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3288978763&src=rss",
+      "text": "Kuuntele juttu\nPohjois-Savon hyvinvointialueen terveydenhuollon asiakasmaksujen laskutuksessa on viivästyksiä. Tiedotteen mukaan viivästykset johtuvat uuden laskutusjärjestelmän käyttöönoton yhteydessä ilmenneistä virheistä sekä niiden korjaamiseen liittyvistä toimenpiteistä.\nLaskutusjärjestelmässä havaittuja virheitä korjataan parhaillaan, minkä vuoksi terveydenhuollon asiakasmaksuja koskevia laskuja lähetetään loppuvuoden aikana asiakkaille tavallista myöhemmin.\nViivästyneet laskut lähetetään asiakkaille heti, kun järjestelmävirheet on korjattu ja laskutustietojen oikeellisuus on varmistettu. Laskutus viivästyy tämänhetkisen arvion mukaan joillakin viikoilla.\nLaskutuksen viivästyminen ei edellytä asiakkailta erityisiä toimenpiteitä. Laskun viivästymisen vuoksi ei tarvitse ottaa yhteyttä hyvinvointialueeseen, vaan laskun saapumista voi odottaa rauhassa.\nLaskun maksamiseen on yhtä paljon aikaa kuin tavallisesti. Asiakas voi ennen eräpäivää pyytää Monetran asiakaspalvelusta maksusuunnitelmaa tai lisäaikaa laskun maksamiseen. Monetra vastaa hyvinvointialueen laskutuspalveluista.",
+      "original_title": "Terveydenhuollon asiakasmaksujen laskutuksessa viivettä (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-20_fc45f774.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää tiedon laskutusviivästyksistä ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää tiedon laskutusviivästyksistä ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "MCVE",
+        "url": "https://en.wikipedia.org/wiki/MCVE"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savon hyvinvointialueen terveydenhuollon asiakasmaksujen laskutuksessa on viivästyksiä.",
+        "Viivästykset johtuvat uuden laskutusjärjestelmän käyttöönoton yhteydessä ilmenneistä virheistä ja niiden korjaamisesta.",
+        "Laskut lähetetään loppuvuoden aikana tavallista myöhemmin.",
+        "Laskutus viivästyy tämänhetkisen arvion mukaan joillakin viikoilla.",
+        "Monetra vastaa hyvinvointialueen laskutuspalveluista."
+      ],
+      "queries": [
+        "Pohjois-Savon hyvinvointialue terveydenhuollon laskutus viivästykset",
+        "Pohjois-Savon hyvinvointialue uusi laskutusjärjestelmä virheet",
+        "Monetra Pohjois-Savon hyvinvointialue laskutuspalvelut"
+      ],
+      "results": [
+        {
+          "title": "Laskutus - Pohjois-Savo",
+          "url": "https://pshyvinvointialue.fi/laskutus",
+          "snippet": "Pohjois-Savon hyvinvointialue ottaa vastaan ensisijaisesti vain verkkolaskuja. Verkkolaskuosoitteeksi tarvitaan laskutettavan palvelun verkkolaskuosoite sekä laskujen välittäjätunnus."
+        },
+        {
+          "title": "Laskun maksaminen - Pohjois-Savo",
+          "url": "https://pshyvinvointialue.fi/laskun-maksaminen",
+          "snippet": "Monetra Pohjois-Savo Oy ei näe laskuja etukäteen ennen kuin ne ovat saapuneet asiakkaalle. Jos et ole vielä saanut laskua, odota laskun saapumista ennen kuin pyydät eräpäivän muutosta tai maksusuunnitelmaa."
+        },
+        {
+          "title": "Hyvinvointialue: Terveydenhuollon asiakasmaksujen ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/10057057",
+          "snippet": "2 days ago · Pohjois-Savon hyvinvointialueen terveydenhuollon asiakasmaksujen laskutuksessa on ilmennyt viiveitä. Hyvinvointialueen mukaan viivästykset johtuvat uuden laskutusjärjestelmän käyttöönotossa ilmenneistä virheistä ja niiden korjaamisesta."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialueen laskutuksessa yhä vakavia ...",
+          "url": "https://yle.fi/a/74-20032510",
+          "snippet": "May 19, 2023 · Pohjois-Savon hyvinvointialueen talousjohtaja Kari Janhonen kertoo, että viiveen pituus vaihtelee laskulajeittain. Laskutusviivästyksiä on erityisesti ikääntyneiden ja erityisryhmien palveluissa, jotka määräytyvät usein tulojen perusteella."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialueen asiakaslaskutuksessa ...",
+          "url": "https://yle.fi/a/74-20017914",
+          "snippet": "Feb 14, 2023 · Pohjois-Savon hyvinvointialueen laskut saattavat saapua asiakkaille viiveellä. Syynä on se, että asiakaslaskutuksen yhtenäistäminen on ollut hankalaa. Hyvinvointialueen tiedotteessa kerrotaan, että asiakaslaskutus toimii jo osin normaalisti, mutta mahdollisiin viivästyksiin on yhä syytä varautua."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 3 tukee suoraan väitteitä terveydenhuollon laskutusviivästyksistä ja niiden syynä olevista uuden järjestelmän virheistä.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta Lähde 2 tarkentaa, että maksusuunnitelmaa ei voi pyytää ennen laskun saapumista, kun taas alkuperäinen artikkeli kehottaa ottamaan yhteyttä Monetraan \"ennen eräpäivää\".\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että viiveet koskevat erityisesti tuloperusteisia palveluita (ikääntyneet ja erityisryhmät), kuten Lähde 4 mainitsee. Myös tiedot verkkolaskutuksesta (Lähde 1) puuttuvat.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä. Ne kuvaavat pitkäkestoista ja toistuvaa ongelmaa (päiväykset helmikuu 2023 – nykyhetki), jossa syynä on järjestelmien yhtenäistäminen ja käyttöönottovirheet.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava ja perustuu hyvinvointialueen tiedotteeseen. Se on kuitenkin tiivistetty versio, josta puuttuvat tarkemmat yksityiskohdat viiveiden kohdistumisesta tiettyihin palveluihin."
+    }
+  }
+}
