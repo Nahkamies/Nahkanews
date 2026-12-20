@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-ikaihmiset-visioivat-tulevaisuuden-maaningaa-yleiskaavan",
+  "title": "Ikäihmiset visioivat tulevaisuuden Maaningaa yleiskaavan esittelytilaisuudessa",
+  "summary": "Maaningajärven talolla järjestetyssä Kuopion ja erityisesti Maaningan yleiskaavan esittelytilaisuudessa paikalliset ikäihmiset pääsivät esittämään ideoitaan ja visioitaan alueen tulevaisuudesta. Tilaisuudessa keskusteltiin alueen kehittämisestä, ja osallistujilta ei ollut pulaa ehdotuksista tulevaa suunnittelua varten.",
+  "created_at": "2026-12-20T17:09:38Z",
+  "date": "2026-12-20",
+  "time": "16:00",
+  "published_at": "2026-12-20T16:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_a761c43d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288887488&src=rss",
+      "text": "Sivulauseet Ideoista ei ollut pula, kun ikäihmiset visioivat tulevaisuuden Maaninkaa Hannu Räisänen Tänään 18:00 Piti lähteä seuraamaan Kuopion ja erityisesti Maaningan yleiskaavan esittelyä. Maaninkajärven talolla odotti kuitenkin yllätys. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Sivulauseet | Ideoista ei ollut pula, kun ikäihmiset visioivat tulevaisuuden Maaninkaa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-20_a761c43d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Artikkeli on julkaistu \"Sivulauseet\"-kolumnisarjassa ja se on kirjoitettu henkilökohtaisesta näkökulmasta.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Artikkeli on julkaistu \"Sivulauseet\"-kolumnisarjassa ja se on kirjoitettu henkilökohtaisesta näkökulmasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion ja erityisesti Maaningan yleiskaavan esittely järjestettiin Maaninkajärven talolla."
+      ],
+      "queries": [
+        "Kuopio Maaningan yleiskaava esittely Maaninkajärven talo"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
