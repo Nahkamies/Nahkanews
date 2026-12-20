@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-ken-levine-nakee-tekoalyn-hyodyllisena-tyokaluna",
+  "title": "Ken Levine näkee tekoälyn hyödyllisenä työkaluna pelinkehityksen automatisoinnissa",
+  "summary": "BioShock-pelisarjan luoja ja Ghost Story Gamesin luova johtaja Ken Levine kertoo IGN:n haastattelussa suhtautuvansa generatiiviseen tekoälyyn varauksella, mutta näkevänsä sille käyttökohteita erityisesti toistuvien tehtävien automatisoinnissa. Levine korostaa tekoälyn hyötyä laadunvarmistuksessa (QA), jossa se voi testata pelikenttiä tehokkaasti ja löytää virheitä suurista tietomääristä. Hän kuitenkin painottaa, ettei tekoäly pysty arvioimaan pelin hauskutta tai luovia ratkaisuja, eikä hän halua käyttää sitä tekstien arviointiin. Levine kehittää parhaillaan Judas-peliä, mutta hän ei tarkentanut tekoälyn roolia kyseisessä projektissa.",
+  "created_at": "2026-12-20T10:02:13Z",
+  "date": "2026-12-20",
+  "time": "11:58",
+  "published_at": "2026-12-20T11:58:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-20_d2f24c19.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-20",
+      "time": "11:58",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3288795655&src=rss",
+      "text": "BioShockin luoja Ken Levine näkee tekoälyssä hyötyä pelinkehityksessä\nKen Levine uskoo tekoälylle olevan paikkansa pelikehityksessä.\nAlkuperäisen BioShock-pelisarjan luojana tunnettu Ken Levine suhtautuu generatiiviseen tekoälyyn varauksella, mutta näkee teknologialle myös hyödyllisiä käyttökohteita pelinkehityksessä. Ghost Story Gamesin luova johtaja kertoo IGN:n haastattelussa, ettei tekoäly pysty arvioimaan, onko peli hauska pelata. Sen sijaan se voi auttaa automatisoimaan kehitystyön toistuvia ja aikaa vieviä tehtäviä.\nLevine nostaa esimerkiksi laadunvarmistuksen eli QA-testauksen. Hänen mukaansa tekoäly voi pelata samaa kenttää kymmeniä kertoja tunnissa ja etsiä virheitä myös ilman pelin grafiikan renderöintiä. Tämä voi olla hyödyllistä erityisesti peleissä, joissa on niin paljon erilaisia mahdollisia pelitiloja, ettei ihmistestaajien ole käytännössä mahdollista käydä niitä kaikkia läpi.\nLevine ei kuitenkaan halua käyttää tekoälyä luovien ratkaisujen arvioimiseen. Hän ei kaipaa sen mielipidettä esimerkiksi kirjoittamastaan tekstistä, vaan haluaa teknologian toimivan työkaluna, joka pystyy käsittelemään suuria tietomääriä ja tiivistämään niitä.\nLevine työskentelee parhaillaan Judas-pelin parissa. Levine ei paljastanut haastattelussa, missä määrin tekoälyä käytetään juuri Judasin kehityksessä.",
+      "original_title": "BioShockin luoja Ken Levine näkee tekoälyssä hyötyä pelinkehityksessä (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-20_d2f24c19.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Ken Levinen haastattelussa esittämiä näkemyksiä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Ken Levinen haastattelussa esittämiä näkemyksiä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ken Levine (game developer)",
+        "url": "https://en.wikipedia.org/wiki/Ken_Levine_(game_developer)"
+      },
+      {
+        "title": "BioShock",
+        "url": "https://en.wikipedia.org/wiki/BioShock"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "Ghost Story Games",
+        "url": "https://en.wikipedia.org/wiki/Ghost_Story_Games"
+      },
+      {
+        "title": "IGN",
+        "url": "https://en.wikipedia.org/wiki/IGN"
+      },
+      {
+        "title": "Judas Iscariot",
+        "url": "https://en.wikipedia.org/wiki/Judas_Iscariot"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ken Levine on Ghost Story Gamesin luova johtaja.",
+        "Ken Levine on antanut haastattelun IGN:lle.",
+        "Ken Levine näkee tekoälyn hyödyllisenä pelinkehityksen toistuvien tehtävien, kuten QA-testauksen, automatisoinnissa.",
+        "Ken Levine ei halua käyttää tekoälyä luovien ratkaisujen tai kirjoitetun tekstin arvioimiseen.",
+        "Ken Levine työskentelee parhaillaan Judas-pelin parissa."
+      ],
+      "queries": [
+        "Ken Levine Ghost Story Games creative director",
+        "Ken Levine IGN interview",
+        "Ken Levine AI game development QA automation",
+        "Ken Levine AI creative solutions writing",
+        "Ken Levine Judas game development"
+      ],
+      "results": [
+        {
+          "title": "Ghost Story Games - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghost_Story_Games",
+          "snippet": "Ghost Story Games, LLC is an American video game developer based in Westwood, Massachusetts, and led by Ken Levine. The studio was announced in February 2017 as the continuation of Irrational Games, a studio of Take-Two Interactive that had been closed in 2014."
+        },
+        {
+          "title": "Ken Levine (game developer) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ken_Levine_(game_developer)",
+          "snippet": "Kenneth M. Levine (born September 1, 1966) is an American video game developer. He is the creative director and co-founder of Ghost Story Games (formerly known as Irrational Games). He led the creation of the BioShock series and is also known for his work on System Shock 2. [1][2][3][4]"
+        },
+        {
+          "title": "Ghost Story Games | Studio",
+          "url": "https://www.ghoststorygames.com/studio",
+          "snippet": "NYC-based game developer and lifelong gamer with a degree in game design. Previously worked on mobile games and personal projects focused on telling stories through gameplay."
+        },
+        {
+          "title": "Ghost Story Games - Wikiwand",
+          "url": "https://www.wikiwand.com/en/Ghost_Story_Games",
+          "snippet": "Ghost Story Games, LLC is an American video game developer based in Westwood, Massachusetts, and led by Ken Levine. The studio was announced in February 2017 as the continuation of Irrational Games, a studio of Take-Two Interactive that had been closed in 2014."
+        },
+        {
+          "title": "Ken Levine - IADAS",
+          "url": "https://www.iadas.net/member/ken-levine/",
+          "snippet": "Ken Levine is the co-founder, president and creative director of Ghost Story Games, formerly known as Irrational Games. He led the creation of the multiple game-of-the year award-winning title BioShock - the highest rated first person shooter of all time and was the creative director on BioShock Infinite which has won over 100 awards."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Ken Levine on BioShock-sarjan luoja, Ghost Story Gamesin luova johtaja ja perustaja.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Annetut lähteet (Wikipedia, IADAS) ovat yleisesittelyitä henkilöstä ja studiosta. Ne eivät sisällä tietoa IGN-haastattelusta, tekoälystä tai *Judas*-pelistä, joten artikkelin pääväitteitä ei voida vahvistaa tai kumota näiden lähteiden perusteella.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 2, 4 ja 5 ovat yhteneväisiä. Lähde 3 on epämääräinen ja vaikuttaa kuvailevan yksittäistä henkilöä tai eri toimijaa, sillä se mainitsee NYC-pohjaisuuden, kun muut mainitsevat Massachusettsin.\n5. **Yleisarvio:** Artikkelin taustatiedot (Levinen rooli ja studio) ovat luotettavia. Itse tekoälyä koskevat väittämät perustuvat IGN-haastatteluun, jota ei ollut mukana vertailulähteissä. Jos IGN-haastattelu on olemassa, artikkeli on todennäköisesti luotettava, mutta annettujen lähteiden valossa artikkelin ydinsisältö jää vahvistamatta."
+    }
+  }
+}

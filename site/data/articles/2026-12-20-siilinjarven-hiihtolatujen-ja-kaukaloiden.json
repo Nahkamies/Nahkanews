@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-siilinjarven-hiihtolatujen-ja-kaukaloiden",
+  "title": "Siilinjärven hiihtolatujen ja kaukaloiden kunnostustilanne koheni alkuviikon pakkasten ja lumisateiden myötä",
+  "summary": "Alkuviikon pakkaset ja lumisateet auttoivat merkittävästi Siilinjärven hiihtolatujen, luisteluratojen ja -kaukaloiden kunnostuksessa. Vaikka sään lauhduttua nollan tienoille kunnostustyöt hidastuivat, tilannetta ei arvioida toivottomaksi.",
+  "created_at": "2026-12-20T10:07:59Z",
+  "date": "2026-12-20",
+  "time": "09:10",
+  "published_at": "2026-12-20T09:10:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_5c4c0327.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "09:10",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288784393&src=rss",
+      "text": "Latujen ja kaukaloiden tilanne ei ole toivoton, vaikka sää lauhtui\nAlkuviikon pakkaset ja lumisateet olivat ulkoliikuntapaikkojen kunnostuksessa isona apuna.\nAlkuviikon lumisateet ja pakkaset kohensivat merkittävästi Siilinjärven hiihtolatujen sekä luisteluratojen ja -kaukaloiden kunnostustilannetta. Viikon mittaan hyvin edenneet kunnostustyöt kuitenkin hidastuivat sään lauhduttua nollan tienoille.\nVain tilaajille",
+      "original_title": "Latujen ja kaukaloiden tilanne ei ole toivoton, vaikka sää lauhtui (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-20_5c4c0327.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti paikallisesta sääilmiöstä ja sen vaikutuksesta urheilualueiden kunnostustilanteeseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti paikallisesta sääilmiöstä ja sen vaikutuksesta urheilualueiden kunnostustilanteeseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Alkuviikon pakkaset ja lumisateet auttoivat ulkoliikuntapaikkojen kunnostuksessa.",
+        "Alkuviikon sää kohensi Siilinjärven hiihtolatujen, luisteluratojen ja -kaukaloiden kunnostustilannetta.",
+        "Kunnostustyöt etenivät viikon mittaan hyvin.",
+        "Kunnostustyöt hidastuivat sään lauhtouduttua nollan tienoille."
+      ],
+      "queries": [
+        "Siilinjärvi hiihtolatujen ja luisteluratojen kunnostus",
+        "Siilinjärvi ulkoliikuntapaikkojen kunnostustilanne"
+      ],
+      "results": [
+        {
+          "title": "Fluent Outdoors - Siilinjärvi",
+          "url": "https://siilinjarvi.fluentprogress.fi/outdoors/",
+          "snippet": "Fluent Outdoors Siilinjärvi – ladut, luistelukentät ja uimarannat"
+        },
+        {
+          "title": "Luisteluratojen kunnostus lopetettu | Yle",
+          "url": "https://yle.fi/a/3-5330331",
+          "snippet": "Mar 23, 2011 · Jyväskylän liikuntapalvelujen ylläpitämien luistelukenttien koneellinen kunnossapito on lopetettu. Lämmin kevätsää on huonontanut tekojäiden, ulkokenttien ja Jyväsjärven retikiluisteluradan sekä hiihtolatujen kuntoa niin paljon, ettei niitä kannata enää kunnostaa."
+        },
+        {
+          "title": "Latujen kunnostus päättyy - Siilinjärven kunnan verkkosivut",
+          "url": "https://siilinjarvi.fi/ajankohtaista/latujen-kunnostus-paattyy/",
+          "snippet": "Apr 12, 2024 · Maaliskuulla laskuriin tallentui yli 15 000 hiihtosuoritusta ja huippupäivänä yli 900 hiihtäjää. Kiitos vilkkaasta hiihtokaudesta niin kaikille hiihtäjille kuin myös hyvää huolta laduistamme pitäneille latumiehille."
+        },
+        {
+          "title": "Siilinjärvi - latutilanne ja latukartta - ladulle.fi",
+          "url": "https://ladulle.fi/ladut/siilinjarvi",
+          "snippet": "Siilinjärven latutilanne ja latuinfo Siilinjärven latukartta ja latutilanne Siilinjärven ladut Äänekoski"
+        },
+        {
+          "title": "Latujen ja kaukaloiden tilanne ei ole toivoton, vaikka sää ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10058753",
+          "snippet": "10 hours ago · Alkuviikon lumisateet ja pakkaset kohensivat merkittävästi Siilinjärven hiihtolatujen sekä luisteluratojen ja -kaukaloiden kunnostustilannetta. Viikon mittaan hyvin edenneet kunnostustyöt kuitenkin hidastuivat sään lauhduttua nollan tienoille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähde 5 on lähes sanasta sanaan identtinen alkuperäisen artikkelin kanssa, mikä tukee sen sisältöä ja vahvistaa uutisen olevan tuore (julkaistu 10 tuntia sitten).\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löydy. Lähde 2 koskee Jyväskylää vuodelta 2011, eikä se liity Siilinjärven nykytilanteeseen.\n3. **Puuttuvat tiedot:** Alkuperäisessä artikkelissa ei mainita hiihtosuoritusten määriä tai kauden päättymistä, joista Lähde 3 (Siilinjärven kunta) kertoo huhtikuun 12. päivänä.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 4 ja 5 liittyvät Siilinjärven ulkoilureitteihin, mutta tarjoavat eri tyyppistä tietoa (yleisinfo vs. ajankohtainen uutinen). Lähde 2 on täysin epäolennainen.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta ajankohtaisena uutisena, sillä se saa suoran vahvistuksen Lähde 5:stä. Se on kuitenkin lyhyt ja keskittyy vain tiettyyn viikkoon, kun taas kunnan omat sivut (Lähde 3) antavat laajemman kuvan kauden kokonaisuudesta."
+    }
+  }
+}
