@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-kari-uoti-nousi-kohun-keskioon-makwan-amirkhanin",
+  "title": "Kari Uoti nousi kohun keskiöön Makwan Amirkhanin oikeudenkäynnin yhteydessä",
+  "summary": "Makwan Amirkhania oikeudessa avustava Kari Uoti on nousut julkiseen keskusteluun ja kohun kohteeksi. Iltalehti on haastatellut Uotin lähipiiriä selvittääkseen, millainen persoona hän on kulissien takana, ja artikkelissa käsitellään lähipiirin reaktioita tilanteeseen.",
+  "created_at": "2026-12-20T07:07:29Z",
+  "date": "2026-12-20",
+  "time": "08:05",
+  "published_at": "2026-12-20T08:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_d5ed9454.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "08:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288737676&src=rss",
+      "text": "Kotimaa Kuka on Kari Uoti? Makwan Amirkhania oikeudessa avustava Kari Uoti nousi kohun keskiöön. Soitimme Uotin läheisesti tunteville. He kertovat, millainen persoona Uoti on kulissien takana. Vastauksista paljastui yllättävä reaktio. Topias Setälä Tänään klo 8:01 Lue myös Oululainen äiti tappoi viisi vauvaansa – Asiakirjat paljastivat, mitä hänelle kuuluu nykyään Kotimaa4.12. 16:04 Salon teinimurhaajan nykykuulumiset voivat järkyttää Kotimaa13.11. 17:04 Miten vuosia vanhasta teosta voi saada tuomion? Rikosoikeuden professori vastaa Viihdeuutiset28.10. 16:39 Näin käy, jos murhaaja myöntää tekonsa puolustusasianajaja Kaarle Gummerukselle Kotimaa9.10. 16:04 Lajin sisäpiiri kertoo Makwan Amirkhanista: ”Suoraan sanottuna” Kamppailulajit26.10. 10:17",
+      "original_title": "Kari Uotin ympärillä tapahtuu kummia – Hämmentävä reaktio suoraan lähipiiristä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-20_d5ed9454.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on raportoiva journalistinen juttu, joka perustuu haastatteluihin ja faktojen keräämiseen henkilön taustoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on raportoiva journalistinen juttu, joka perustuu haastatteluihin ja faktojen keräämiseen henkilön taustoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Omaisuudenhoitoyhtiö Arsenal",
+        "url": "https://en.wikipedia.org/wiki/Omaisuudenhoitoyhti%C3%B6_Arsenal"
+      },
+      {
+        "title": "Makwan Amirkhani",
+        "url": "https://en.wikipedia.org/wiki/Makwan_Amirkhani"
+      },
+      {
+        "title": "Satakunta (parliamentary electoral district)",
+        "url": "https://en.wikipedia.org/wiki/Satakunta_(parliamentary_electoral_district)"
+      },
+      {
+        "title": "Martti Pihkala",
+        "url": "https://en.wikipedia.org/wiki/Martti_Pihkala"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kari Uoti avustaa Makwan Amirkhania oikeudessa.",
+        "Kari Uoti on noussut kohun keskiöön."
+      ],
+      "queries": [
+        "Kari Uoti Amirkhan Makwan",
+        "Kari Uoti kohu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
