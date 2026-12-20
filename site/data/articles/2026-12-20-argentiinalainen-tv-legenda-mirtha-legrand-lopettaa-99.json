@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-argentiinalainen-tv-legenda-mirtha-legrand-lopettaa-99",
+  "title": "Argentiinalainen tv-legenda Mirtha Legrand lopettaa 99 vuoden iässä",
+  "summary": "Argentiinalainen elokuva- ja tv-tähti Mirtha Legrand lopettaa yli kahdeksan vuosikymmentä kestäneen uransa. Legrand, joka teki läpimurtonsa 14-vuotiaana vuonna 1941 elokuvassa Los martes, orquídeas, on tullut erityisen tunnetuksi omasta tv-ohjelmastaan, jossa julkisuuden henkilöt ja poliitikot keskustelevat ruokapöydän ääressä. Hänen viimeinen lähetyksensä La noche de Mirtha -ohjelmassa on todennäköisesti maanantaina 21. joulukuuta, kaksi kuukautta ennen hänen 100-vuotispäiväänsä 23. helmikuuta 2027.",
+  "created_at": "2026-12-20T14:04:57Z",
+  "date": "2026-12-20",
+  "time": "15:05",
+  "published_at": "2026-12-20T15:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-20_daecb361.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-20",
+      "time": "15:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288841757&src=rss",
+      "text": "99-vuotias tv-legenda lopettaa uransa – Teki läpimurron 14-vuotiaana\nArgentiinalainen elokuva- ja tv-tähti Mirtha Legrand, 99, aikoo lopettaa uransa. Legrand kertoi päätöksestään kaksi kuukautta ennen 100-vuotispäiväänsä. Hän täyttää 100 vuotta 23. helmikuuta 2027.\nLegrandilla on takanaan yli kahdeksan vuosikymmentä viihdealan palveluksessa.\nHänet nähdään kuitenkin vielä maanantaina 21. joulukuuta La noche de Mirtha -ohjelmassa. Legrand sanoo, että lähetys jää todennäköisesti hänen viimeisekseen.\nLegrand aloitti näyttelijänuransa jo teini-ikäisenä esiintyessään monissa argentiinalaisissa elokuvissa. Hän teki ensimmäisen pääroolinsa ja samalla läpimurtonsa ollessaan vasta 14-vuotias. Elokuva oli Los martes, orquídeas (1941).\nMyöhemmin hänestä tuli tuttu tv-kasvo. Legrand tuli tutuksi etenkin omasta ohjelmastaan, jossa muun muassa poliitikot ja muut julkisuuden henkilöt keskustelivat ruokapöydän ääressä.\nPöytään ovat istuneet presidentit, ministerit ja muut argentiinalaiset johtohahmot. Mukaan on mahtunut räiskyviä mielipiteitä ja keskusteluja.\nLähde: Buenos Aires Times",
+      "original_title": "99-vuotias tv-legenda lopettaa uransa – Teki läpimurron 14-vuotiaana (Iltalehti)",
+      "file": "highfiviihde_2026-12-20_daecb361.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti henkilön uran päättymisestä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti henkilön uran päättymisestä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Mirtha Legrand",
+        "url": "https://en.wikipedia.org/wiki/Mirtha_Legrand"
+      },
+      {
+        "title": "Juana Viale",
+        "url": "https://en.wikipedia.org/wiki/Juana_Viale"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mirtha Legrand aikoo lopettaa uransa.",
+        "Mirtha Legrand täyttää 100 vuotta 23. helmikuuta 2027.",
+        "Legrand esiintyy La noche de Mirtha -ohjelmassa maanantaina 21. joulukuuta.",
+        "Legrand teki läpimurtonsa 14-vuotiaana elokuvassa Los martes, orquídeas (1941).",
+        "Legrand on isännöinyt tv-ohjelmaa, jossa poliitikot ja julkisuuden henkilöt keskustelevat ruokapöydän ääressä."
+      ],
+      "queries": [
+        "Mirtha Legrand retirement",
+        "Mirtha Legrand 100th birthday 2027",
+        "La noche de Mirtha December 21 episode",
+        "Mirtha Legrand Los martes orquídeas 1941",
+        "La noche de Mirtha show format guests"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
