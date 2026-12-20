@@ -106,6 +106,15 @@ jobs:
           fi
           python -m pipeline "${args[@]}"
 
+      - name: Laadi päivän visailu
+        id: quiz
+        # The news site must keep publishing even if the optional quiz fails.
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NAHKANEWS_QUIZ_MODEL: ${{ vars.NAHKANEWS_QUIZ_MODEL }}
+        run: python -m pipeline.quiz
+
       - name: Tarkista sivuston data
         run: python scripts/validate_site.py
 
@@ -136,7 +145,12 @@ jobs:
         uses: actions/deploy-pages@v5
 
       - name: Merkitse tiivistysvaihe epäonnistuneeksi
-        if: ${{ steps.summarize.outcome == 'failure' }}
+        if: ${{ steps.summarize.outcome == 'failure' || steps.quiz.outcome == 'failure' }}
         run: |
-          echo "Tiivistysten luonti epäonnistui. Sivusto ja artikkelijono päivitettiin silti." >&2
+          if [ "${{ steps.summarize.outcome }}" = "failure" ]; then
+            echo "Tiivistysten luonti epäonnistui. Sivusto ja artikkelijono päivitettiin silti." >&2
+          fi
+          if [ "${{ steps.quiz.outcome }}" = "failure" ]; then
+            echo "Päivän visailun luonti epäonnistui. Sivusto ja artikkelijono päivitettiin silti." >&2
+          fi
           exit 1

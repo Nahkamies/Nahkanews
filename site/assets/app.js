@@ -58,6 +58,10 @@ const state = {
   blog: null,
   blogError: null,
   blogPromise: null,
+  quiz: null,
+  quizError: null,
+  quizPromise: null,
+  quizRun: null,
   filters: { query: "", category: "all", sort: "newest", limit: PAGE_SIZE },
   route: null,
   routeVersion: 0,
@@ -1510,6 +1514,322 @@ async function loadBlogPost(slug, version) {
 }
 
 /* --------------------------------------------------------------------------
+   Päivän visailu
+   -------------------------------------------------------------------------- */
+
+const QUIZ_DESCRIPTION =
+  "Testaa, kuinka hyvin tiedät päivän uutiset. Nahkanewsin kymmenen monivalintakysymyksen visailu.";
+
+function normalizedQuiz(payload) {
+  if (!payload || typeof payload !== "object" || !Array.isArray(payload.questions)) return null;
+  if (payload.questions.length === 0) return null;
+  if (typeof payload.intro !== "string" || !payload.intro.trim()) return null;
+  const questions = [];
+  for (const raw of payload.questions) {
+    if (!raw || typeof raw !== "object") return null;
+    if (typeof raw.question !== "string" || !raw.question.trim()) return null;
+    if (typeof raw.article_id !== "string" || !ARTICLE_ID_PATTERN.test(raw.article_id)) return null;
+    if (!Array.isArray(raw.options) || raw.options.length < 2) return null;
+    if (!raw.options.every((option) => typeof option === "string" && option.trim())) return null;
+    if (
+      !Number.isInteger(raw.answer_index) ||
+      raw.answer_index < 0 ||
+      raw.answer_index >= raw.options.length
+    ) {
+      return null;
+    }
+    if (typeof raw.explanation !== "string" || !raw.explanation.trim()) return null;
+    questions.push({
+      article_id: raw.article_id,
+      article_title: typeof raw.article_title === "string" ? raw.article_title : "",
+      category: typeof raw.category === "string" ? raw.category : "",
+      question: raw.question.trim(),
+      options: raw.options.map((option) => option.trim()),
+      answer_index: raw.answer_index,
+      explanation: raw.explanation.trim(),
+    });
+  }
+  return {
+    date: typeof payload.date === "string" ? payload.date : "",
+    intro: payload.intro.trim(),
+    questions,
+  };
+}
+
+async function fetchQuiz() {
+  if (state.quiz) return state.quiz;
+  if (!state.quizPromise) {
+    state.quizPromise = (async () => {
+      const response = await fetch(new URL("data/quiz.json", SITE_BASE), { cache: "no-cache" });
+      if (response.status === 404) return null;
+      if (!response.ok) {
+        throw new Error(`Visailun lataus epäonnistui (HTTP ${response.status}).`);
+      }
+      const payload = await response.json();
+      const quiz = normalizedQuiz(payload);
+      if (!quiz) throw new Error("Visailun muoto oli odottamaton.");
+      return quiz;
+    })();
+  }
+  try {
+    const quiz = await state.quizPromise;
+    state.quiz = quiz;
+    state.quizError = null;
+    return quiz;
+  } catch (error) {
+    state.quizError = error;
+    return undefined;
+  } finally {
+    state.quizPromise = null;
+  }
+}
+
+function showQuizPanel(panelId) {
+  for (const id of ["quiz-loading", "quiz-empty", "quiz-error", "quiz-game", "quiz-result"]) {
+    const node = document.getElementById(id);
+    if (node) node.hidden = id !== panelId;
+  }
+}
+
+function setQuizHeader(quiz) {
+  const title = $("#quiz-title");
+  const intro = $("#quiz-intro");
+  const meta = $("#quiz-meta");
+  if (title) title.textContent = "Testaa päivän uutiset.";
+  if (!quiz) {
+    if (intro) intro.textContent = "";
+    if (meta) meta.textContent = "";
+    return;
+  }
+  if (intro) intro.textContent = quiz.intro;
+  if (meta) {
+    const dateText = formatDate(quiz.date) || quiz.date;
+    meta.textContent = [dateText, `${quiz.questions.length} kysymystä`, "AI:n koostama"].filter(Boolean).join(" · ");
+  }
+}
+
+function resetQuizRun() {
+  if (!state.quiz) return;
+  state.quizRun = {
+    date: state.quiz.date,
+    index: 0,
+    answers: Array(state.quiz.questions.length).fill(null),
+    finished: false,
+  };
+}
+
+function quizResultCount() {
+  if (!state.quiz || !state.quizRun) return 0;
+  return state.quizRun.answers.reduce(
+    (total, answer, index) =>
+      total + (answer === state.quiz.questions[index].answer_index ? 1 : 0),
+    0
+  );
+}
+
+function renderQuizQuestion() {
+  if (!state.quiz || !state.quizRun) return;
+  const quiz = state.quiz;
+  const run = state.quizRun;
+  const question = quiz.questions[run.index];
+  const selected = run.answers[run.index];
+  const answered = selected !== null;
+  const answeredCount = run.answers.filter((answer) => answer !== null).length;
+  showQuizPanel("quiz-game");
+
+  const category = question.category ? ` · ${question.category}` : "";
+  $("#quiz-progress-label").textContent = `Kysymys ${run.index + 1} / ${quiz.questions.length}${category}`;
+  $("#quiz-score-preview").textContent = answeredCount > 0 ? `Oikein: ${quizResultCount()}` : "";
+  const progress = $("#quiz-progress");
+  progress.setAttribute("aria-valuemax", String(quiz.questions.length));
+  progress.setAttribute("aria-valuenow", String(run.index + 1));
+  $("#quiz-progress-fill").style.width = `${((run.index + 1) / quiz.questions.length) * 100}%`;
+  $("#quiz-question").textContent = question.question;
+
+  const optionButtons = question.options.map((option, index) => {
+    const label = el("label", { class: "quiz-option" });
+    const input = el("input", {
+      type: "radio",
+      name: "quiz-option",
+      value: String(index),
+    });
+    input.checked = selected === index;
+    input.disabled = answered;
+    input.required = !answered;
+    label.append(input, el("span", { class: "quiz-option-text", text: option }));
+    if (answered) {
+      let marker = "";
+      if (index === question.answer_index) {
+        label.classList.add("quiz-option--correct");
+        marker = "Oikea vastaus";
+      } else if (index === selected) {
+        label.classList.add("quiz-option--wrong");
+        marker = "Valintasi";
+      }
+      if (marker) label.append(el("span", { class: "quiz-option-marker", text: marker }));
+    }
+    return label;
+  });
+  $("#quiz-options").replaceChildren(...optionButtons);
+
+  const feedback = $("#quiz-feedback");
+  const submit = $("#quiz-submit");
+  const next = $("#quiz-next");
+  if (answered) {
+    const correct = selected === question.answer_index;
+    feedback.hidden = false;
+    feedback.className = `quiz-feedback ${correct ? "quiz-feedback--correct" : "quiz-feedback--wrong"}`;
+    const heading = el("strong", { text: correct ? "Oikein!" : "Väärin." });
+    const text = correct
+      ? question.explanation
+      : `Oikea vastaus: ${question.options[question.answer_index]}. ${question.explanation}`;
+    feedback.replaceChildren(
+      heading,
+      el("p", { text }),
+      el("a", {
+        class: "quiz-feedback-link",
+        href: articleHref(question.article_id),
+        text: `Lue juttu: ${question.article_title || "avaa artikkeli"} →`,
+      })
+    );
+    submit.hidden = true;
+    next.hidden = false;
+    next.textContent = run.index === quiz.questions.length - 1 ? "Näytä tulos" : "Seuraava kysymys";
+  } else {
+    feedback.hidden = true;
+    feedback.replaceChildren();
+    submit.hidden = false;
+    next.hidden = true;
+  }
+}
+
+function submitQuizAnswer() {
+  if (!state.quiz || !state.quizRun) return;
+  const chosen = $("#quiz-options input[name='quiz-option']:checked");
+  if (!chosen) return;
+  state.quizRun.answers[state.quizRun.index] = Number(chosen.value);
+  renderQuizQuestion();
+  const feedback = $("#quiz-feedback");
+  if (feedback) {
+    feedback.tabIndex = -1;
+    feedback.focus({ preventScroll: true });
+  }
+}
+
+function nextQuizQuestion() {
+  if (!state.quiz || !state.quizRun) return;
+  const run = state.quizRun;
+  if (run.index >= state.quiz.questions.length - 1) {
+    run.finished = true;
+    renderQuizResult();
+    return;
+  }
+  run.index += 1;
+  renderQuizQuestion();
+  const question = $("#quiz-question");
+  if (question) {
+    question.scrollIntoView({
+      behavior: prefersReducedMotion() ? "auto" : "smooth",
+      block: "center",
+    });
+    question.focus({ preventScroll: true });
+  }
+}
+
+function renderQuizResult() {
+  if (!state.quiz || !state.quizRun) return;
+  const quiz = state.quiz;
+  const run = state.quizRun;
+  const score = quizResultCount();
+  const total = quiz.questions.length;
+  showQuizPanel("quiz-result");
+  const title =
+    score === total
+      ? "Täydet pisteet!"
+      : score >= Math.ceil(total * 0.7)
+        ? "Vahva suoritus!"
+        : score >= Math.ceil(total * 0.4)
+          ? "Ihan hyvä."
+          : "Uutiset vaativat vielä lukemista.";
+  $("#quiz-result-title").textContent = title;
+  $("#quiz-result-lead").textContent = `Sait ${score} / ${total} oikein. Avaa kysymys alta, niin näet oikean vastauksen ja perustelun.`;
+
+  const review = quiz.questions.map((question, index) => {
+    const answer = run.answers[index];
+    const correct = answer === question.answer_index;
+    const summary = el(
+      "summary",
+      {},
+      el("span", {
+        class: `quiz-review-state ${correct ? "quiz-review-state--correct" : "quiz-review-state--wrong"}`,
+        text: correct ? "Oikein" : "Väärin",
+      }),
+      el("span", { text: question.question })
+    );
+    const body = el(
+      "div",
+      { class: "quiz-review-body" },
+      el("p", {
+        text: `Vastauksesi: ${answer === null ? "–" : question.options[answer]}`,
+      }),
+      el("p", { text: `Oikea vastaus: ${question.options[question.answer_index]}` }),
+      el("p", { text: question.explanation }),
+      el("a", {
+        href: articleHref(question.article_id),
+        text: `Lue juttu: ${question.article_title || "avaa artikkeli"} →`,
+      })
+    );
+    return el("details", { class: "quiz-review-item" }, summary, body);
+  });
+  $("#quiz-review").replaceChildren(...review);
+  const heading = $("#quiz-result-title");
+  if (heading) heading.focus({ preventScroll: true });
+}
+
+function restartQuiz() {
+  if (!state.quiz) return;
+  resetQuizRun();
+  renderQuizQuestion();
+  const question = $("#quiz-question");
+  if (question) {
+    question.focus({ preventScroll: true });
+    question.scrollIntoView({
+      behavior: prefersReducedMotion() ? "auto" : "smooth",
+      block: "center",
+    });
+  }
+}
+
+async function loadQuiz(version) {
+  setMeta("Päivän visailu – Nahkanews", QUIZ_DESCRIPTION);
+  showQuizPanel("quiz-loading");
+  const quiz = state.quiz || (await fetchQuiz());
+  if (version !== state.routeVersion) return;
+  if (quiz === undefined) {
+    setQuizHeader(null);
+    showQuizPanel("quiz-error");
+    setMeta("Visailua ei saatu ladattua – Nahkanews", QUIZ_DESCRIPTION);
+    focusRouteTarget("#quiz-title");
+    return;
+  }
+  if (quiz === null) {
+    setQuizHeader(null);
+    showQuizPanel("quiz-empty");
+    setMeta("Päivän visailu – Nahkanews", QUIZ_DESCRIPTION);
+    focusRouteTarget("#quiz-title");
+    return;
+  }
+  setQuizHeader(quiz);
+  if (!state.quizRun || state.quizRun.date !== quiz.date) resetQuizRun();
+  if (state.quizRun.finished) {
+    renderQuizResult();
+  } else {
+    renderQuizQuestion();
+  }
+  focusRouteTarget("#quiz-title");
+}
+
+/* --------------------------------------------------------------------------
    Routing
    -------------------------------------------------------------------------- */
 
@@ -1541,6 +1861,7 @@ function parseRoute() {
   }
   if (parts[0] === "tallennetut" && parts.length === 1) return { name: "saved" };
   if (parts[0] === "tietoa" && parts.length === 1) return { name: "about" };
+  if (parts[0] === "visailu" && parts.length === 1) return { name: "quiz" };
   return { name: "notfound" };
 }
 
@@ -1651,6 +1972,12 @@ async function route() {
     return;
   }
 
+  if (next.name === "quiz") {
+    scrollInstantly(0);
+    await loadQuiz(version);
+    return;
+  }
+
   if (next.name === "about") {
     setMeta("Miten tämä syntyy – Nahkanews", "Näin Nahkanews kokoaa uutiset, arvioi sävyn ja tarkistaa väitteitä. Kevyt ja rauhallinen uutiskooste.");
     scrollInstantly(0);
@@ -1742,6 +2069,19 @@ function bindStaticEvents() {
     if (state.route?.name !== "article") return;
     state.focusOnRoute = true;
     loadArticle(state.route.id, ++state.routeVersion);
+  });
+  $("#quiz-form")?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    submitQuizAnswer();
+  });
+  $("#quiz-next")?.addEventListener("click", nextQuizQuestion);
+  $("#quiz-restart")?.addEventListener("click", restartQuiz);
+  $("#quiz-retry")?.addEventListener("click", () => {
+    state.quiz = null;
+    state.quizError = null;
+    state.quizPromise = null;
+    state.quizRun = null;
+    route().catch(handleFatal);
   });
   $("#save-article")?.addEventListener("click", () => {
     const id = $("#save-article")?.dataset.bookmark || "";

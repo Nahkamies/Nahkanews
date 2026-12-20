@@ -90,6 +90,7 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 | `NAHKANEWS_SIMILARITY_THRESHOLD` | `0.50` | `token_sort_ratio` cut-off from `0` to `1`; higher means stricter grouping |
 | `NAHKANEWS_SEARCH` | `1` | Set to `0` to skip DuckDuckGo searches and the source comparison |
 | `NAHKANEWS_WIKIPEDIA` | `1` | Set to `0` to skip Wikipedia lookups |
+| `NAHKANEWS_QUIZ_MODEL` | `gemini-3.5-flash-lite` | Optional override for the Google model used by the daily quiz; normally edit `pipeline/quiz_config.json` instead |
 
 The original script used a similarity threshold of `0.35`. The default here is `0.50` because `0.35` grouped unrelated Finnish news based on common words alone. Lower it if you want broader groups.
 
@@ -269,6 +270,36 @@ The compiled format is:
 ```
 
 The blog page fetches `data/blog.json` only when a visitor opens `/blogi` or a post, so the news front page stays light.
+
+## Daily quiz
+
+The page at `/visailu` shows **Päivän visailu**: a short AI-written recap of the day and ten multiple-choice questions, one from each selected article. It is generated after the summaries by `python -m pipeline.quiz` and saved to `site/data/quiz.json`, so the visitor's browser only fetches a static JSON file.
+
+The quiz uses Google's Gemini API through the existing `GEMINI_API_KEY` secret. The default model is `gemini-3.5-flash-lite`; one or two small requests per day are enough. Article selection happens before the request: today's articles are ranked by how many original sources cover them (then by the number of extracted claims) and sampled from a small top pool per category. If today has fewer articles than the quiz needs, the previous day's articles can fill the gap. Every quiz response is checked for ten distinct article IDs, four distinct options and an in-range answer before it can be published. If the quiz step fails, the news site still deploys.
+
+### Tweaking the quiz
+
+All the usual knobs live in [`pipeline/quiz_config.json`](pipeline/quiz_config.json), so no code changes are needed:
+
+| Setting | Default | What it controls |
+| --- | --- | --- |
+| `question_count` | `10` | Number of questions and selected articles |
+| `options_per_question` | `4` | Number of multiple-choice options |
+| `category_quotas` | `kotimaa: 4, ulkomaat: 3, viihde: 2, tiede: 1` | How many questions each topic group gets. The numbers **must sum to `question_count`**. |
+| `category_groups` | Domestic, foreign, entertainment and science groups | Which article categories belong to each topic group |
+| `selection_spread` | `2` | Higher values sample from a wider pool of relevant articles |
+| `fallback_days` | `1` | How many previous days may be used if today's pool is short |
+| `publish_after_hour` | `18` | The quiz is generated on the first hourly run after this hour (Europe/Helsinki) |
+| `timezone` | `Europe/Helsinki` | Timezone used for the daily publication check |
+| `model`, `api_base`, `temperature` | Google Gemini defaults | Model, Google endpoint and question-writing temperature |
+
+The output date and `config_hash` are stored in the quiz JSON. Editing the config therefore makes the next hourly run regenerate that day's quiz; otherwise the generated quiz is reused until the date changes. To regenerate immediately from a checkout with `GEMINI_API_KEY` set (for example locally or in a manual workflow debug run):
+
+```bash
+python -m pipeline.quiz --force
+```
+
+The prompt and validation rules are in [`pipeline/quiz.py`](pipeline/quiz.py). The quiz is deliberately built as data first: the front end at `site/assets/app.js` shows one question at a time, shows feedback and a source link after each answer, and finishes with a 10-question review.
 
 ## Demo content
 

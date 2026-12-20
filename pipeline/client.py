@@ -116,6 +116,7 @@ class NvidiaNIM:
         sleep: Callable[[float], None] = time.sleep,
         opener: Callable[..., object] = urlopen,
         extra_payload: Mapping[str, Any] | None = None,
+        temperature: float = 0.3,
     ) -> None:
         self.settings = settings
         self.limiter = limiter or RateLimiter(
@@ -124,6 +125,7 @@ class NvidiaNIM:
         self.sleep = sleep
         self.opener = opener
         self.extra_payload = dict(extra_payload or {})
+        self.temperature = float(temperature)
         self.last_failure: FailureInfo | None = None
 
     def complete(
@@ -149,7 +151,7 @@ class NvidiaNIM:
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": user_prompt},
                 ],
-                "temperature": 0.3,
+                "temperature": self.temperature,
                 "max_tokens": max_tokens,
                 "stream": False,
             }

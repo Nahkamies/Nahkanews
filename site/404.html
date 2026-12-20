@@ -31,6 +31,7 @@
       </a>
       <nav class="primary-nav" aria-label="Päävalikko">
         <a href="/" data-nav="home">Uutiset</a>
+        <a href="/visailu" data-nav="quiz">Visailu</a>
         <a href="/blogi" data-nav="blog">Blogi</a>
         <a href="/tallennetut" data-nav="saved">Tallennetut <span class="nav-count" data-saved-count hidden>0</span></a>
         <a href="/tietoa" data-nav="about">Miten tämä syntyy</a>
@@ -130,6 +131,67 @@
           <button class="btn btn--outline" id="load-more" type="button" hidden>Näytä lisää juttuja</button>
         </div>
       </section>
+    </section>
+
+    <!-- PÄIVÄN VISAIU -->
+    <section class="view" id="view-quiz" data-view="quiz" hidden>
+      <div class="page-width inner-page quiz-page">
+        <header class="quiz-header">
+          <p class="overline">Päivän visailu</p>
+          <h1 id="quiz-title" tabindex="-1">Testaa päivän uutiset.</h1>
+          <p class="quiz-intro" id="quiz-intro">Ladataan päivän koostetta…</p>
+          <p class="quiz-meta" id="quiz-meta"></p>
+        </header>
+
+        <div class="state-box" id="quiz-loading">
+          <p class="overline">Hetki</p>
+          <h2>Kootaan päivän visailua…</h2>
+          <p>Haemme päivän uutisia ja kysymyksiä.</p>
+        </div>
+
+        <div class="state-box" id="quiz-empty" hidden>
+          <p class="overline">Päivän visailu</p>
+          <h2>Visailua ei ole vielä julkaistu.</h2>
+          <p>Uusi visailu julkaistaan iltapäivisin. Voit lukea sillä välin päivän uutiset.</p>
+          <a class="btn btn--solid" href="/">Palaa etusivulle</a>
+        </div>
+
+        <div class="state-box state-box--error" id="quiz-error" hidden>
+          <p class="overline">Yhteysvirhe</p>
+          <h2>Visailua ei saatu ladattua.</h2>
+          <p>Tarkista verkkoyhteys ja yritä uudelleen. Sivusto tarvitsee vain staattiset tiedostot.</p>
+          <button class="btn btn--solid" id="quiz-retry" type="button">Yritä uudelleen</button>
+        </div>
+
+        <div class="quiz-game" id="quiz-game" hidden>
+          <div class="quiz-progress-row">
+            <span id="quiz-progress-label">Kysymys 1 / 10</span>
+            <span id="quiz-score-preview" aria-live="polite"></span>
+          </div>
+          <div class="quiz-progress" id="quiz-progress" role="progressbar" aria-label="Visailun edistyminen" aria-valuemin="1" aria-valuemax="10" aria-valuenow="1"><span id="quiz-progress-fill"></span></div>
+          <form id="quiz-form">
+            <fieldset class="quiz-card" id="quiz-fieldset">
+              <legend class="quiz-question" id="quiz-question" tabindex="-1"></legend>
+              <div class="quiz-options" id="quiz-options"></div>
+            </fieldset>
+            <div class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite" hidden></div>
+            <div class="quiz-actions">
+              <button class="btn btn--solid" id="quiz-submit" type="submit">Vastaa</button>
+              <button class="btn btn--solid" id="quiz-next" type="button" hidden>Seuraava kysymys</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="quiz-result" id="quiz-result" hidden>
+          <p class="overline">Visailu valmis</p>
+          <h2 id="quiz-result-title"></h2>
+          <p class="quiz-result-lead" id="quiz-result-lead"></p>
+          <div class="quiz-result-actions">
+            <button class="btn btn--solid" id="quiz-restart" type="button">Pelaa uudelleen</button>
+          </div>
+          <div class="quiz-review" id="quiz-review"></div>
+        </div>
+      </div>
     </section>
 
     <!-- JUTTU -->
@@ -495,6 +557,10 @@
     <a href="/" data-nav="home">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h11.5v14H5zM8.5 9.5h4.5M8.5 13h4.5M16.5 9.5h2.5v10H8.5"></path></svg>
       <span>Uutiset</span>
+    </a>
+    <a href="/visailu" data-nav="quiz">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M9.6 9.4a2.5 2.5 0 1 1 4.2 1.8c-.9.7-1.8 1.1-1.8 2.4M12 16.8h.01"></path></svg>
+      <span>Visailu</span>
     </a>
     <a href="/blogi" data-nav="blog">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5h13v13h-13zM8.5 9h7M8.5 12.3h7M8.5 15.6h4.5"></path></svg>

@@ -239,6 +239,70 @@ def validate() -> Problems:
     elif blog is not None:
         problems.add("Blogin juuren pitää olla objekti.")
 
+    # The daily quiz is optional until the first quiz has been generated.
+    quiz_path = DATA / "quiz.json"
+    if quiz_path.exists():
+        try:
+            quiz = json.loads(quiz_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            problems.add(f"data/quiz.json ei ole kelvollista JSONia: {exc}")
+            quiz = None
+        if isinstance(quiz, dict):
+            problems.check(quiz.get("version") == 1, "Visailun version pitää olla 1.")
+            problems.check(
+                isinstance(quiz.get("date"), str) and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", quiz["date"])),
+                "Visailun date puuttuu tai on virheellinen.",
+            )
+            problems.check(is_iso_timestamp(quiz.get("generated_at")), "Visailun generated_at puuttuu tai on virheellinen.")
+            problems.check(
+                isinstance(quiz.get("intro"), str) and bool(quiz["intro"].strip()),
+                "Visailun intro puuttuu tai on tyhjä.",
+            )
+            questions = quiz.get("questions")
+            problems.check(isinstance(questions, list) and len(questions) > 0, "Visailulta puuttuu questions-lista.")
+            if isinstance(questions, list):
+                quiz_ids: set[str] = set()
+                for number, question in enumerate(questions):
+                    prefix = f"Visailu[{number}]"
+                    if not isinstance(question, dict):
+                        problems.add(f"{prefix}: kysymyksen pitää olla objekti.")
+                        continue
+                    article_id = question.get("article_id")
+                    problems.check(article_id in seen_ids, f"{prefix}: artikkelia {article_id!r} ei ole indeksissä.")
+                    problems.check(bool(question.get("id")), f"{prefix}: id puuttuu.")
+                    if question.get("id"):
+                        problems.check(question["id"] not in quiz_ids, f"{prefix}: id esiintyy kahdesti.")
+                        quiz_ids.add(str(question["id"]))
+                    for field in ("question", "article_title", "explanation"):
+                        problems.check(
+                            isinstance(question.get(field), str) and bool(question[field].strip()),
+                            f"{prefix}: {field} puuttuu tai on tyhjä.",
+                        )
+                    options = question.get("options")
+                    problems.check(
+                        isinstance(options, list) and len(options) >= 2,
+                        f"{prefix}: options-lista on virheellinen.",
+                    )
+                    if isinstance(options, list):
+                        problems.check(
+                            all(isinstance(option, str) and option.strip() for option in options),
+                            f"{prefix}: tyhjä vastausvaihtoehto.",
+                        )
+                        problems.check(
+                            len({option.strip().casefold() for option in options if isinstance(option, str)})
+                            == len(options),
+                            f"{prefix}: vastausvaihtoehdot eivät ole erilaisia.",
+                        )
+                        answer_index = question.get("answer_index")
+                        problems.check(
+                            isinstance(answer_index, int)
+                            and not isinstance(answer_index, bool)
+                            and 0 <= answer_index < len(options),
+                            f"{prefix}: answer_index on virheellinen.",
+                        )
+        elif quiz is not None:
+            problems.add("data/quiz.json juuren pitää olla objekti.")
+
     # The static page must stay dependency-free: no remote CSS, fonts or JS.
     html = (SITE / "index.html").read_text(encoding="utf-8")
     for tag in re.findall(r"<(?:script|link|img)\b[^>]*>", html, flags=re.IGNORECASE):
