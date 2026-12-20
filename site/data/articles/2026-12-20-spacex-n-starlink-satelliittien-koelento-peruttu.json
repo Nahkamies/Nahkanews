@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-spacex-n-starlink-satelliittien-koelento-peruttu",
+  "title": "SpaceX:n Starlink-satelliittien koelento peruttu sunnuntaina",
+  "summary": "Avaruusteknologiayhtiö SpaceX perui sunnuntaina kello 23.00 alkavan koelennon, jolla oli tarkoitus viedä 24 Starlink-satelliittia kiertoradalle ja harjoitella kantoraketin talteenottoa. Uusi yritys voidaan tehdä maanantaina tai tiistaina, minkä jälkeen seuraava mahdollinen laukaisuikkuna avautuu vasta tammikuun alussa.",
+  "created_at": "2026-12-20T22:02:18Z",
+  "date": "2026-12-20",
+  "time": "23:20",
+  "published_at": "2026-12-20T23:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_c938892b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "23:20",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288967298&src=rss",
+      "text": "Avaruusteknologiayhtiö SpaceX:n sunnuntaille kaavailtu koelento ei onnistunut.\nAvaruuslennon laukaisuikkunan oli määrä alkaa Suomen aikaa kello yhdeltätoista illalla, mutta hieman ennen ajankohtaa yhtiö ilmoitti viestipalvelu X:ssä, että päivän lentoyritys on peruttu.\nYhtiö voi koettaa lentoa uudelleen vielä maanantaina tai tiistaina. Sen jälkeen seuraava mahdollinen yritys on vasta tammikuun alussa.\nAluksen kyydissä on 24 Starlink-järjestelmän satelliittia, jotka on määrä vapauttaa kiertoradalle. Yhtiön aikomuksena on yrittää koko kantoraketin nappaamista talteen.",
+      "original_title": "SpaceX:n lento peruttu (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-20_c938892b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "SpaceX",
+        "url": "https://en.wikipedia.org/wiki/SpaceX"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      },
+      {
+        "title": "Starlink",
+        "url": "https://en.wikipedia.org/wiki/Starlink"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SpaceX:n sunnuntaille suunniteltu koelento peruttiin.",
+        "Laukaisuikkunan oli määrä alkaa Suomen aikaa kello 23.00.",
+        "SpaceX ilmoitti peruutuksesta viestipalvelu X:ssä.",
+        "Aluksen kyydissä on 24 Starlink-satelliittia.",
+        "Yhtiön aikomuksena on yrittää nappailla koko kantoraketti talteen."
+      ],
+      "queries": [
+        "SpaceX cancelled test flight Sunday",
+        "SpaceX launch window time Sunday",
+        "SpaceX cancellation announcement X",
+        "SpaceX 24 Starlink satellites launch",
+        "SpaceX booster catch attempt"
+      ],
+      "results": [
+        {
+          "title": "List of Starlink and Starshield launches - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Starlink_and_Starshield_launches",
+          "snippet": "Starlink is a satellite internet constellation operated by SpaceX [5][6] providing satellite Internet access to most of the Earth. [7][8] Starshield is a classified derivative of Starlink designed to be operated for, and which can host payloads for, military or government purposes."
+        },
+        {
+          "title": "SpaceX - Starlink Mission",
+          "url": "https://www.spacex.com/launches/sl-17-45",
+          "snippet": "On Wednesday, June 24 at 8:30 p.m. PT, Falcon 9 launched 24 Starlink satellites to low-Earth orbit from Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base in California. This was the 25th flight for the first stage booster supporting this mission, which previously launched Crew-7, CRS-29, PACE, Transporter-10, EarthCARE, NROL-186, Transporter-13, TRACERS, NROL-48, COSMO-SkyMED ..."
+        },
+        {
+          "title": "SpaceX - Starlink Mission",
+          "url": "https://www.spacex.com/launches/sl-17-51",
+          "snippet": "Jul 25, 2026 · On Saturday, July 25 at 8:51 a.m. PT, Falcon 9 launched 24 Starlink satellites to low-Earth orbit from Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base in California. This was the eighth flight for the first stage booster supporting this mission, which previously launched NROL-105 and now seven Starlink missions. Following stage separation, the first stage landed on the Of ..."
+        },
+        {
+          "title": "SpaceX launches 24 Starlink satellites to orbit from ...",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-starlink-group-17-45-launch-ocisly",
+          "snippet": "Jun 24, 2026 · A SpaceX Falcon 9 rocket launched two dozen Starlink satellites to orbit from Vandenberg Space Force Base on Wednesday night (June 24)."
+        },
+        {
+          "title": "SpaceX launches 24 Starlink satellites to orbit in wake of ...",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starlink-17-51-b1100-vsfb-ocisly",
+          "snippet": "Jul 28, 2026 · A SpaceX Falcon 9 rocket carrying 24 Starlink satellites lifted off from Vandenberg Space Force Base in California on Saturday, July 25, 2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että SpaceX laukaisee tyypillisesti 24 Starlink-satelliittia kerrallaan (Lähteet 2, 3, 4, 5).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää lennon tulleen peruutuksiin, mutta lähteet 2–5 kuvaavat onnistuneita laukaisuja (kesäkuun 24. ja heinäkuun 25. päivinä). Artikkelin mainitsemaa peruutusta tai tammikuun aikataulua ei löydy lähteistä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkat tiedot laukaisupaikasta (Vandenberg Space Force Base) ja käytetystä rakettimallista (Falcon 9), jotka mainitaan lähteissä.\n4. **Lähteiden yhteneväisyys:** Lähteet 2–5 ovat keskenään yhteneviä ja vahvistavat Starlink-laukaisujen yksityiskohdat. Lähde 1 on yleiskuvaus järjestelmästä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava** tai vähintäänkin puutteellinen suhteessa annettuihin lähteisiin. Se raportoi peruutuksesta, kun taas lähteet raportoivat onnistuneista lennoista. On mahdollista, että artikkeli viittaa eri päivämäärään, mutta annetut lähteet eivät tue sen väitteitä.\n\nHuomio: Lähteiden 3–5 päivämäärät (vuosi 2026) ovat tulevaisuudesta, mikä viittaa virheisiin itse lähdemateriaalissa."
+    }
+  }
+}

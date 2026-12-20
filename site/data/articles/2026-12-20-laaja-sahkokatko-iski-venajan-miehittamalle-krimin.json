@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-laaja-sahkokatko-iski-venajan-miehittamalle-krimin",
+  "title": "Laaja sähkökatko iski Venäjän miehittämälle Krimin niemimaalle sunnuntaina",
+  "summary": "Venäjän miehittämällä Krimillä koettiin sunnuntaina laaja sähkökatko, joka johti sähkönjakelun rajoittamiseen koko tasavallan alueella. Krimin tasavallan ministerineuvoston puheenjohtaja Juri Gotsanjuk ja paikallinen energiayhtiö kertoivat vian johtuvan kantaverkon kiireellisistä korjaustöistä. Simferopolissa sähköä toimitettiin vain kolmen tunnin jaksoissa, mikä aiheutti muun muassa liikenneruuhkia johdinautojen pysähtyessä. Sevastopolin kuvernööri Mihail Razvozhajev ilmoitti kaupungin saaneen aluksi vain 60 prosenttia tarvitsemastaan sähköstä, mutta tilanteen raportoitiin myöhemmin palautuneen lähes normaaliksi. Samaan aikaan Ukraina ilmoitti iskeneensä Krimin sillalle ja tehneensä sen rautatieosuudesta kuljetuskelvottoman.",
+  "created_at": "2026-12-20T22:03:28Z",
+  "date": "2026-12-20",
+  "time": "23:05",
+  "published_at": "2026-12-20T23:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_0166fbf6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "23:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3288964234&src=rss",
+      "text": "Venäjän miehittämällä Krimin niemimaalla oli sunnuntaina laaja sähkökatko.\nVenäjän asettama Krimin tasavallan ministerineuvoston puheenjohtaja Juri Gotsanjuk kertoi sunnuntaina iltapäivällä Telegramissa, että sähköjärjestelmässä on vika ja sähkönjakelua on siksi rajoitettu tilapäisesti koko tasavallan alueella.\nUkrainan RBK:n ja Ukrainska Pravdan mukaan paikallinen energiayhtiö ilmoitti ottaneensa käyttöön uusia sähkönjakelun rajoituksia niemimaan ulkopuolella sijaitsevan kantaverkon kiireellisten korjaustöiden vuoksi.\nGotsanjuk kertoi iltapäivällä, että korjausryhmät työskentelevät asian parissa ja korjaustöiden valmistumisajankohdasta tiedotetaan myöhemmin.\nKrimin tasavallan pääkaupungin Simferopolin kaupunginhallinnon johtaja Mihail Afanasjev kertoi Telegramissa sunnuntaina aamulla, että sähköä toimitetaan kaupungissa kolme tuntia kerrallaan, minkä jälkeen seuraa kuuden tunnin sähkökatko. Afanasjev on jakanut linkin sivustolle, jolla kaupungin sähkönjakeluaikataulu on julkaistu.\nKrymski Veter -Telegram-kanavan mukaan johdinautot pysähtyivät sunnuntaina kaupungin keskustassa sähkökatkon vuoksi, mikä sai aikaan liikenneruuhkan.\nNiin ikään Krimillä sijaitsevan Sevastopolin kuvernööri Mihail Razvozhajev kertoi sunnuntaina illalla, että työntekijät jatkavat kaupungin sähkönjakelun palauttamista ja vakauttamista.\n– Tällä hetkellä kaupunki saa sähköä noin 60 prosenttia kokonaistarpeestaan, hän kirjoitti Telegramissa.\nMyöhemmin kuvernööri totesi Tassin mukaan, että Sevastopolin sähkönjakelu on saatu lähes kokonaan palautettua.\nAiemmin sunnuntaina Ukraina kertoi iskeneensä Krimin sillalle tehden sen rautatieosuudesta kuljetuskelvottoman.",
+      "original_title": "Krim pimeni (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-20_0166fbf6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti sähkökatkoista, joka perustuu suoraan lähteisiin ja viranomaistietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti sähkökatkoista, joka perustuu suoraan lähteisiin ja viranomaistietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Krim",
+        "url": "https://en.wikipedia.org/wiki/Krim"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Simferopol",
+        "url": "https://en.wikipedia.org/wiki/Simferopol"
+      },
+      {
+        "title": "2012 Latvian Higher League",
+        "url": "https://en.wikipedia.org/wiki/2012_Latvian_Higher_League"
+      },
+      {
+        "title": "Sevastopol",
+        "url": "https://en.wikipedia.org/wiki/Sevastopol"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Krimin niemimaalla oli sunnuntaina laaja sähkökatko.",
+        "Krimin tasavallan ministerineuvoston puheenjohtaja Juri Gotsanjuk ilmoitti sähkönjakelun rajoittamisesta koko tasavallan alueella.",
+        "Simferopolin kaupunginhallinnon johtaja Mihail Afanasjev kertoi sähkön toimitettavan kaupungissa kolmen tunnin jaksoissa kuuden tunnin katkojen välissä.",
+        "Sevastopolin kuvernööri Mihail Razvozhajev ilmoitti kaupungin saaneen aluksi noin 60 prosenttia sähkötarpeestaan.",
+        "Ukraina ilmoitti iskeneensä Krimin sillalle ja tehneensä sen rautatieosuudesta kuljetuskelvottoman."
+      ],
+      "queries": [
+        "Crimea power outage Sunday",
+        "Juri Gotsanjuk Crimea electricity restrictions",
+        "Mihail Afanasjev Simferopol power schedule",
+        "Mihail Razvozhajev Sevastopol electricity supply",
+        "Ukraine attack Crimea Bridge railway section"
+      ],
+      "results": [
+        {
+          "title": "Russian authorities report blackout across occupied Crimea",
+          "url": "https://www.ukrinform.net/rubric-ato/4197238-russian-authorities-report-blackout-across-occupied-crimea.html",
+          "snippet": "22 hours ago · Temporarily occupied Crimea has been hit by a widespread power outage following an emergency in the energy system, according to Russian-installed authorities. — Ukrinform."
+        },
+        {
+          "title": "Large-Scale Power Outage Hits Russian-Occupied Crimea",
+          "url": "https://ukrainetoday.org/large-scale-power-outage-hits-russian-occupied-crimea-disrupts-transport/",
+          "snippet": "Nov 26, 2026 · A large-scale power outage hits Russian-occupied Crimea, leaving Sevastopol without electricity and disrupting public transport amid ongoing shortages."
+        },
+        {
+          "title": "\"Complete power outage\": why Crimea was left without ...",
+          "url": "https://support4partnership.org/en/news/complete-power-outage-why-crimea-was-left-without-electricity-and-what-it-threatens-the-residents-of-crimea",
+          "snippet": "Aug 30, 2026 · A total power outage occurred in Crimea, annexed by the Russian Federation, after a fire at an electrical substation in Taman, Russia, which supplies electricity to the energy bridge to Crimea. Crimea.Realities found out what power is being transmitted by the energy bridge to the Crimean peninsula and what the disruption of this energy facility will lead to. On the night of August 20, the ..."
+        },
+        {
+          "title": "Major Power Outage Hits Crimea After High-Voltage Line Failure",
+          "url": "https://logos-pres.md/en/news/power-was-cut-off-in-crimea/",
+          "snippet": "Jul 6, 2026 · A widespread power outage occurred this morning on the southern coast of Crimea and in Simferopol. The outage was caused by damage to a high-voltage power line. Several cities and towns on the peninsula were left without power."
+        },
+        {
+          "title": "Blackout Hits Nearly All of Crimea, Halts Trams, Heating",
+          "url": "https://www.kyivpost.com/post/91313",
+          "snippet": "Nov 26, 2026 · In Article Audio Player Widespread power cuts hit Russian-occupied Crimea on Thursday, Nov. 26, disrupting public transport and leaving parts of Kerch without heating as energy companies blamed a failure outside the peninsula. Russian-controlled utility Krymenergo said the outage resulted from an accident beyond Crimea, while Sevastopolenergo separately reported that Sevastopol had lost ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1, 2 ja 5 tukevat väittämää laajasta sähkökatkosta miehittämällä Krimillä, sähkönjakelun rajoituksista, julkisen liikenteen (raitiovaunut/johdinautot) häiriöistä sekä syynä olevasta vian aiheuttaneesta kantaverkosta niemimaan ulkopuolella.\n2. **Ristiriidat:** Artikkelissa mainitaan tapahtumien sijoittuvan \"sunnuntaille\", kun taas Lähde 5 sijoittaa tapahtumat torstaille 26. marraskuuta.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse lähteessä 5 mainittua lämmityksen katkeamista Kerchin alueella.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 5 kuvaavat samaa marraskuun tapahtumaa. Lähteet 3 ja 4 viittaavat eri ajankohtina (elokuu ja heinäkuu) tapahtuneisiin erillisiin sähkökatkoihin, mikä osoittaa Krimillä olevan toistuvia energiakriisejä.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja yksityiskohtainen. Se seuraa uskollisesti virallisia Telegram-viestejä ja uutisvirtaa. Ainoa epäselvyys on viikonpäivän ja päivämäärän täsmääminen, mutta tapahtumien kulku ja syyt vastaavat ulkopuolisia lähteitä.\n\n**Luotettavuus: Korkea**, vaikka tarkka päivämäärä kaipaisi varmistusta."
+    }
+  }
+}

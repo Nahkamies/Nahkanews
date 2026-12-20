@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-helsinki-antoi-kirjaston-asiakkaalle-anteeksi-146-60",
+  "title": "Helsinki antoi kirjaston asiakkaalle anteeksi 146,60 euron myöhästymismaksut",
+  "summary": "Helsingin kaupungin kirjastopalvelujen johtaja päätti joulukuussa vapauttaa kirjaston asiakkaan yhteensä 146,60 euron myöhästymismaksuista. Päätös tehtiin asiakkaan tekemän hakemuksen ja toimittamien selvitysten perusteella, vaikka tarkempia syitä vapautukselle ei päätöksessä avattu. Tällä hetkellä myöhästymismaksu on 20 senttiä päivässä kirjaa kohden (enintään 6 euroa per laina), mutta ensi vuoden alussa maksu nousee 30 senttiin päivässä ja enimmäismäärä yhdeksään euroon.",
+  "created_at": "2026-12-20T22:05:48Z",
+  "date": "2026-12-20",
+  "time": "19:50",
+  "published_at": "2026-12-20T19:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-20_c1975760.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-20",
+      "time": "19:50",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3288914197&src=rss",
+      "text": "Kirjaston asiakkaalle oli kertynyt lähes 150 euroa myöhästymismaksuja. Helsinki antoi koko summan anteeksi.\nKuuntele juttu\nKaupunki on tehnyt poikkeuksellisen päätöksen ja antanut kirjaston asiakkaalle anteeksi kaikki, yhteensä 146,60 euron myöhästymismaksut.\nAsiakas oli hakenut vapautusta myöhästymismaksuista ja toimittanut hakemuksensa tueksi selvityksiä.\nMyöhässä palautetusta aineistosta peritään myöhästymismaksua. Maksu kasvaa sitä mukaan, mitä pidempään lainat ovat palauttamatta.\nKyse ei ole ollut yhden eikä kahden kirjan palauttamatta jättämisestä. Maksuja on täytynyt kertyä useammasta lainasta, sillä tänä vuonna myöhästymismaksu on ollut 20 senttiä päivässä kirjaa kohden. Maksua voi kertyy enintään 30 päivältä. Yhdestä kirjasta voi siis koitua enintään kuusi euroa myöhästymismaksua.\nHelsingin Uutiset kertoi, että ensi vuoden alussa maksu nousee 30 senttiin päivässä.\nYhdestä lainasta perittävän maksun enimmäismäärä kasvaa kuudesta eurosta yhdeksään euroon.\nPäätöksen rästimaksujen vapautuksesta teki kaupungin kirjastopalvelujen johtaja joulukuussa.\nAsiakkaan esittämät selvitykset puolsivat maksujen anteeksi antamista, toteaa johtaja kaupungin viranhaltijapäätöksessä.\nPäätöksessä ei perustella syytä, miksi maksut mitätöitiin.",
+      "original_title": "Kirjaston asiakas jätti 150 euron rästit maksamatta – kaupunki antoi anteeksi (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-20_c1975760.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä viranhaltijapäätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä viranhaltijapäätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Helsingin Uutiset",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Uutiset"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsinki antoi kirjaston asiakkaalle anteeksi 146,60 euron myöhästymismaksut.",
+        "Päätöksen maksujen vapautuksesta teki kaupungin kirjastopalvelujen johtaja joulukuussa.",
+        "Kirjaston myöhästymismaksu on tämän vuoden aikana ollut 20 senttiä päivässä kirjaa kohden.",
+        "Yhden lainan myöhästymismaksu on kertynyt enintään 30 päivältä (maksimissaan 6 euroa).",
+        "Myöhästymismaksu nousee ensi vuoden alussa 30 senttiin päivässä, ja yhden lainan enimmäismaksu nousee yhdeksään euroon."
+      ],
+      "queries": [
+        "Helsinki kirjasto myöhästymismaksut anteeksi 146,60 euroa",
+        "Helsingin kaupungin kirjastopalvelujen johtaja päätös maksujen vapautus",
+        "Helsinki kirjasto myöhästymismaksu 20 senttiä päivässä",
+        "Helsinki kirjasto lainan enimmäismaksu 6 euroa",
+        "Helsinki kirjasto myöhästymismaksu korotus 30 senttiä 2025"
+      ],
+      "results": [
+        {
+          "title": "Vapautus kirjastomaksuista – Kirjastopalvelujen johtaja ...",
+          "url": "https://paatokset.hel.fi/fi/asia/hel-2026-015646/58d207ec-8121-ca63-ab7f-a15d5bd00000",
+          "snippet": "Päätös Kirjastopalvelujen johtaja päätti hakemuksen ja esitettyjen selvitysten perusteella myöntää ********** täyden vapautuksen, 49,40 euroa, hakijan kirjastokortille kertyneistä myöhästymismaksuista ja aineiston korvausvelvollisuudesta ja samalla poistaa mainitun saatavan."
+        },
+        {
+          "title": "Vapautus kirjastomaksuista – Kirjastopalvelujen johtaja ...",
+          "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000354/a3b64802-b70a-cdc8-b7b8-a27861e00000",
+          "snippet": "Päätös Kirjastopalvelujen johtaja päätti hakemuksen ja esitettyjen selvitysten perusteella myöntää ********** täyden vapautuksen, 146,60 euroa, hakijan kirjastokortille kertyneistä maksuista ja samalla poistaa mainitun saatavan."
+        },
+        {
+          "title": "Iltapäivätoiminnan maksut - Helsingin kaupunki",
+          "url": "https://www.hel.fi/fi/kasvatus-ja-koulutus/perusopetus/aamu-ja-iltapaivatoiminta-kerhot-ja-harrastukset/iltapaivatoiminta/iltapaivatoiminnan-maksut",
+          "snippet": "2 days ago · Maksut vaativan tuen erityisopetuksen iltapäivätoiminnassa 1.–2.-luokkalaisten iltapäivätoiminta on maksullista myös niille lapsille, joilla on päätös opetuksen järjestämisestä vamman, sairauden tai toimintakyvyn rajoitteen perusteella. Perhe voi hakea maksujen alentamista tai poistamista tulojen perusteella."
+        },
+        {
+          "title": "Helsingin kaupunginkirjasto saa kaksi uutta johtajaa",
+          "url": "https://www.hel.fi/fi/uutiset/helsingin-kaupunginkirjasto-saa-kaksi-uutta-johtajaa",
+          "snippet": "Nov 25, 2025 · Helsingin kaupunginkirjastoon on valittu kaksi uutta johtajaa kirjaston ylimmässä johdossa vapautuviin virkoihin. Aluekirjastopalvelujen johtajaksi on nimitetty Lotta Muurinen ja keskustakirjastopalvelujen johtajaksi Salla Tammi."
+        },
+        {
+          "title": "Kirjaston asiakas jätti 150 euron rästit maksamatta ...",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/10048018",
+          "snippet": "22 hours ago · Helsingin Uutiset kertoi, että ensi vuoden alussa maksu nousee 30 senttiin päivässä. Yhdestä lainasta perittävän maksun enimmäismäärä kasvaa kuudesta eurosta yhdeksään euroon. Päätöksen rästimaksujen vapautuksesta teki kaupungin kirjastopalvelujen johtaja joulukuussa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 5 tukevat väitteitä 146,60 euron vapautuksesta, kirjastopalvelujen johtajan tekemästä päätöksestä joulukuussa sekä tulevasta maksun noususta 30 senttiin (enimmäismaksu 9 €).\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja, mutta Lähde 1 mainitsee eri summan (49,40 €), mikä viittaa siihen, että kyseessä on eri tapaus tai eri päätös.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse, että vapautus saattoi koskea myös aineiston korvausvelvollisuutta (kuten Lähde 1 vihjaa vastaavassa tapauksessa), mutta Lähde 2 puhuu yleisesti \"maksuista\".\n4. **Lähteiden yhtenevyys:** Lähteet 2 ja 5 ovat täysin yhteneviä. Lähde 1 käsittelee eri summaa, ja Lähteet 3 sekä 4 ovat aiheeseen liittymättömiä (iltapäivätoiminta ja henkilöstönimitykset).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin luotettava**. Sen tiedot summaan, päätöksentekijään ja maksujen korotuksiin liittyen täsmäävät tarkasti löydettyjen relevanttien lähteiden (2 ja 5) kanssa."
+    }
+  }
+}

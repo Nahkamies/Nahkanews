@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-hsl-jarjestaa-lisaliikennetta-hietaniemen-hautausmaalle",
+  "title": "HSL järjestää lisäliikennettä Hietaniemen hautausmaalle jouluaattona",
+  "summary": "Helsingin seudun liikenne (HSL) lisää bussivuoroja Hietaniemen hautausmaalle jouluaattona 24. joulukuuta. Linja 24X kulkee noin 15–20 minuutin välein Asema-aukiolta kello 8.40–17.20 ja Hietaniemestä kello 8.55–17.35. Samanaikaisesti linjan 24 kaikki lähdöt ajetaan tunnuksella 24S, jolloin bussi kulkee suoraan Seurasaareen eikä kierrä Hietaniemen kautta; tällöin Väinämöisenkadun, Hietaniemen, Hietakannaksentien ja Sibeliuksenpuiston pysäkit ovat poissa käytöstä.",
+  "created_at": "2026-12-20T22:05:15Z",
+  "date": "2026-12-20",
+  "time": "20:15",
+  "published_at": "2026-12-20T20:15:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-20_66b06e75.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-20",
+      "time": "20:15",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3288920266&src=rss",
+      "text": "Linjan 24 kaikki lähdöt ajetaan jouluaattona tunnuksella 24S ilman Hietaniemen kierrosta.\nKuuntele juttu\nHelsingin seudun liikenne (HSL) järjestää lisäliikennettä Hietaniemen hautausmaalle jouluaattona 24. joulukuuta.\nBussi 24X kulkee noin 15–20 minuutin välein, ja sen lähtöpaikka on Postitalon pysäkki Asema-aukiolla. Asema-aukiolta lähdetään kello 8.40–17.20 ja Hietaniemestä kello 8.55–17.35. Hietaniemessä bussi ajaa yksisuuntaisesti myötäpäivään Hietaniemenkadun, Hiekkarannantien ja Mechelininkadun kautta.\nBussin 24 kaikki jouluaaton lähdöt kulkevat tunnuksella 24S suoraan Mechelininkatua Seurasaareen, eikä bussi kierrä Hietaniemen kautta. Väinämöisenkadun, Hietaniemen, Hietakannaksentien ja Sibeliuksenpuiston pysäkit ovat poissa käytöstä 24. joulukuuta.\nAjantasaiset aikataulut voi tarkistaa Reittioppaasta.",
+      "original_title": "Hietaniemen hautausmaalle lisää bussivuoroja jouluaattona (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-20_66b06e75.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön tietoa bussiliikenteen aikatauluista ja reiteistä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön tietoa bussiliikenteen aikatauluista ja reiteistä."
+    },
+    "wikipedia": [
+      {
+        "title": "HSL and HSV",
+        "url": "https://en.wikipedia.org/wiki/HSL_and_HSV"
+      },
+      {
+        "title": "Hietaniemi Cemetery",
+        "url": "https://en.wikipedia.org/wiki/Hietaniemi_Cemetery"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "HSL järjestää lisäliikennettä Hietaniemen hautausmaalle jouluaattona 24. joulukuuta.",
+        "Bussi 24X kulkee jouluaattona noin 15–20 minuutin välein.",
+        "Bussin 24X lähdöt Asema-aukiolta ovat kello 8.40–17.20 ja Hietaniemestä kello 8.55–17.35.",
+        "Linjan 24 kaikki jouluaaton lähdöt ajetaan tunnuksella 24S ilman Hietaniemen kierrosta.",
+        "Väinämöisenkadun, Hietaniemen, Hietakannaksentien ja Sibeliuksenpuiston pysäkit ovat poissa käytöstä 24. joulukuuta."
+      ],
+      "queries": [
+        "HSL Hietaniemi cemetery extra traffic Christmas Eve",
+        "bus 24X schedule Christmas Eve",
+        "bus 24X departure times Asema-aukio Hietaniemi",
+        "HSL bus 24S Christmas Eve route",
+        "HSL closed bus stops December 24"
+      ],
+      "results": [
+        {
+          "title": "Public transport over Christmas and New Year 2026 | News ...",
+          "url": "https://www.hsl.fi/en/hsl/news/service-updates/2026/11/public-transport-over-christmas-and-new-year-2026",
+          "snippet": "Jan 12, 2026 · Public transport will operate to special timetables over the Christmas and New Year period. Bus, tram and Metro services will operate a reduced timetable due to lower demand, but there will also be additional tram and commuter train services at certain times. On New Year’s Eve, additional night services will operate, and the Metro and commuter trains on the Ring Rail Line will run about two ..."
+        },
+        {
+          "title": "Bank holidays and changes to public transport services - HSL.fi",
+          "url": "https://www.hsl.fi/en/travelling/bank-holidays-and-changes-to-public-transport-services",
+          "snippet": "Jan 5, 2026 · There will be additional services to the Hietaniemi cemetery. Friday 13 November – Saturday 12 December 2026 During the pre-Christmas holiday season, night buses will run with additional services on Fridays and Saturdays, if necessary. In addition, the Metro will run approximately two hours later than usual."
+        },
+        {
+          "title": "Helsinki Christmas parade returns today with extended route ...",
+          "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29519-helsinki-christmas-parade-returns-today-with-extended-route-after-last-year-s-crowd-chaos.html",
+          "snippet": "Nov 21, 2026 · Helsinki will launch its Christmas season today with a parade through the city centre, a new route designed to ease overcrowding and traffic restrictions affecting tram and bus services. The annual event, now in its 78th year, attracts around 50,000 spectators and will follow a 2.8-kilometre route through central Helsinki."
+        },
+        {
+          "title": "Lutheran Church in Helsinki - Hietaniemi cemetery",
+          "url": "https://www.helsinginseurakunnat.fi/en/index/hietaniemenhautausmaa.html.stx",
+          "snippet": "Visiting hours & instructions for arrival Cemetery gates are open daily between 7 a.m. and 10 p.m. throughout the year. It is recommended to come to the cemetery via public transportation. Only service driving is allowed in the cemetery area. During public holidays traffic jams should be expected. Using the cemetery as a passage route for cyclists is prohibited. Map links Map of Hietaniemi ..."
+        },
+        {
+          "title": "Christmas in Finland 2026: What's Open 24 to 26 December",
+          "url": "https://eestimuuseumid.ee/en/christmas-in-finland-2026/",
+          "snippet": "Dec 6, 2026 · Guidebooks skip this because it is a cemetery. Finns visit family graves on Christmas Eve and light a candle, and by 16:00 tens of thousands of candles glow in the snow, or the slush, at Hietaniemi. HSL even runs an extra bus, 24X from Asema-aukio by the station, every 15 minutes on 24 December; trams 1 and 2 also stop there."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 5 tukee väitettä lisäliikenteestä (bussi 24X) Asema-aukiolta Hietaniemen hautausmaalle jouluaattona noin 15 minuutin välein. Lähde 2 vahvistaa yleisesti lisäpalvelut Hietaniemeen.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista yksityiskohtia linjan 24S reitistä, kellonajoista tai poistetuista pysäkeistä.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin yksityiskohtainen. Muut lähteet mainitsevat yleisesti joulun aikataulumuutokset (Lähde 1) ja joulukulkueen (Lähde 3), mutta eivät tarkkoja bussivuoroja.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne täydentävät toisiaan kuvaamalla Helsingin joukkoliikennettä ja joulun perinteitä.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta. Sen tiedot linjasta 24X täsmäävät lähteen 5 kanssa, ja yksityiskohtaisuus on tyypillistä HSL:n tiedotteille. Huomioitavaa on, että verkkilähteiden vuosiluvut (2026) viittaavat tulevaisuuteen tai virheisiin, kun taas artikkeli vaikuttaa ajankohtaiselta tiedotteelta.\n\n**Tuomio:** Luotettava, perustuu todennäköisesti HSL:n viralliseen tiedotteeseen."
+    }
+  }
+}
