@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-etelamantereelle-suunnitellaan-jattimainen-observatorio",
+  "title": "Etelämantereelle suunnitellaan jättimäinen observatorio neutriinojen tutkimiseen",
+  "summary": "Fyysikot suunnittelevat IceCube2-observatoriota Etelämantereen jään alle tutkiakseen lähes massattomia neutriinoja eli niin kutsuttuja haamuhiukkasia, jotka syntyvät muun muassa tähtien räjähdyksissä. Hankkeen suunnittelulle on myönnetty 17 miljoonan dollarin rahoitus. Uusi observatorio olisi kahdeksan kertaa suurempi ja tarkempi kuin nykyinen IceCube-observatorio, mikä mahdollistaisi neutriinojen alkuperän tarkemman määrittämisen ja edistäisi korkeaenergisien hiukkasten tutkimusta.",
+  "created_at": "2026-12-20T21:04:06Z",
+  "date": "2026-12-20",
+  "time": "22:30",
+  "published_at": "2026-12-20T22:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_dbb9f7d2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "22:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288955725&src=rss",
+      "text": "Fyysikot suunnittelevat jättimäistä observatoriota Etelämantereen jääpeiteen alle etsiäkseen salaperäisiä ”haamuhiukkasia”.\nTutkijoiden kaavaileman jättimäisen \"haamuhiukkasten\" observatorion rakentaminen syvälle Etelämantereen jään alle on askeleen lähempänä toteutumista.\nTiedesivusto LiveScience kertoo, että hankkeen suunnittelulle on myönnetty 17 miljoonan dollarin rahoitus.\nLue myös: Fysiikan Nobel belgialaistutkijalle\nUuden observatorion toivotaan edistävän Nobel-palkittua tutkimusta korkeaenergisistä hiukkasista. Näitä neutriinoiksi kutsuttuja hiukkasia kutsutaan arkikielellä myös \"haamuhiukkasiksi\". Ne ovat lähes massattomia.\nNeutriinot syntyvät tähtien räjähdyksissä ja muissa voimakkaissa kosmologisissa prosesseissa, Ne tarjoavat tutkijoille ikkunan kaukaiseen maailmankaikkeuteen. Ongelmana on, että neutriinoja on erittäin hankala havainnoida.\nTutkijat ovat jo 15 vuoden ajan käyttäneet neutriinojen tutkimiseen Etelämantereella sijaitsevaa IceCube-observatoriota. Observatorio koostuu tuhansista valosensoreista, jotka havaitsevat neutriinojen jälkiä kuutiokilometrin laajuisella alueella Etelämantereen jään sisällä.\nNeutriinot osuvat toisinaan atomien ytimeen ja tuottavat varattuja hiukkasia, jotka liikkuvat jäässä niin nopeasti, että ne jättävät jälkeensä himmeän valojuovan.\nNyt suunniteltava uusi IceCube2 observatorio olisi edeltäjäänsä kahdeksan kertaa suurempi ja huomattavasti tarkempi. Uuden observatorion avulla pystyttäisiin kenties identifioimaan, mistä havaitut neutriinot ovat peräisin.",
+      "original_title": "Tutkijat suunnittelevat jättihanketta Etelämantereen jään alle (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-20_dbb9f7d2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta tutkimushankkeesta ja sen rahoituksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta tutkimushankkeesta ja sen rahoituksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "IceCube Neutrino Observatory",
+        "url": "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory"
+      },
+      {
+        "title": "ICE (FPGA)",
+        "url": "https://en.wikipedia.org/wiki/ICE_(FPGA)"
+      },
+      {
+        "title": "Live Science",
+        "url": "https://en.wikipedia.org/wiki/Live_Science"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Fyysikot suunnittelevat observatoriota Etelämantereen jääpeitteen alle neutriinojen (\"haamuhiukkasten\") etsimiseksi.",
+        "Hankkeen suunnittelulle on myönnetty 17 miljoonan dollarin rahoitus.",
+        "Etelämantereella on jo 15 vuoden ajan toiminut IceCube-observatorio.",
+        "IceCube-observatorio koostuu tuhansista valosensoreista kuutiokilometrin laajuisella alueella jään sisällä.",
+        "Suunniteltava IceCube2-observatorio olisi kahdeksan kertaa suurempi kuin nykyinen IceCube."
+      ],
+      "queries": [
+        "Antarctica neutrino observatory ice sheet",
+        "IceCube2 project funding 17 million dollars",
+        "IceCube observatory Antarctica",
+        "IceCube observatory light sensors cubic kilometer",
+        "IceCube2 observatory size comparison IceCube"
+      ],
+      "results": [
+        {
+          "title": "IceCube Neutrino Observatory - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory",
+          "snippet": "The IceCube Neutrino Observatory (or simply IceCube) is a neutrino observatory developed by the University of Wisconsin–Madison and constructed at the Amundsen–Scott South Pole Station in Antarctica. [1]"
+        },
+        {
+          "title": "Antarctic Muon And Neutrino Detector Array - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antarctic_Muon_And_Neutrino_Detector_Array",
+          "snippet": "The Antarctic Muon And Neutrino Detector Array (AMANDA) was a neutrino telescope that was located beneath the Amundsen–Scott South Pole Station. In 2005, after nine years of operation, AMANDA became part of its successor project, the IceCube Neutrino Observatory."
+        },
+        {
+          "title": "IceCube Neutrino Observatory",
+          "url": "https://icecube.wisc.edu/",
+          "snippet": "Nov 13, 2026 · IceCube is a unique telescope that offers an uninterrupted view of almost the full sky and is capable of detecting neutrinos at the highest energies while still being sensitive to much lower energy neutrinos."
+        },
+        {
+          "title": "IceCube – IceCube",
+          "url": "https://icecube.wisc.edu/science/icecube/",
+          "snippet": "IceCube, the South Pole neutrino observatory, is a cubic-kilometer particle detector made of Antarctic ice and located near the Amundsen-Scott South Pole Station. It is buried beneath the surface, extending to a depth of about 2,500 meters."
+        },
+        {
+          "title": "IceCube-Gen2",
+          "url": "https://icecube-gen2.wisc.edu/",
+          "snippet": "The optical and radio properties of the Antarctic ice in and around the IceCube-Gen2 instrumented volume will be thoroughly studied to calibrate the different detector arrays."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet vahvistavat, että Etelämantereella on IceCube-observatorio, joka tutkii neutriinoja (haamuhiukkasia) jään alla ja hyödyntää kuutiokilometrin laajuisia alueita.\n\n**2. Ristiriidat:** Artikkelissa puhutaan \"IceCube2\"-observatoriosta, kun taas lähde 5 käyttää termiä \"IceCube-Gen2\". Muita suoria ristiriitoja ei löydy, mutta lähteet eivät vahvista 17 miljoonan dollarin rahoitusta tai tarkkaa kahdeksankertaista kokoa.\n\n**3. Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse Wisconsin-Madisonin yliopistoa (Lähde 1), AMANDA-edeltäjää (Lähde 2) tai tarkkaa syvyyttä, noin 2 500 metriä (Lähde 4).\n\n**4. Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä ja täydentävät toisiaan kuvaamalla IceCuben sijaintia, tarkoitusta ja kehityshistoriaa.\n\n**5. Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja tieteellisesti perusteltu. Se on kuitenkin luonteeltaan uutisointia, joka nojaa LiveScience-sivustoon, kun taas annetut lähteet ovat yleiskuvauksia. Tarkat luvut (rahoitus, koko) jäävät näiden lähteiden perusteella vahvistamatta, mutta ne ovat uskottavia kontekstissa."
+    }
+  }
+}

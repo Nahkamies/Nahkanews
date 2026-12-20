@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-spacex-yrittaa-historiallista-molempien-rakettiosien",
+  "title": "SpaceX yrittää historiallista molempien rakettiosien kiinniottoa laukaisutornilla",
+  "summary": "SpaceX laukaisee Texasista Starship-avaruusaluksen ja Super Heavy -kantoraketin sunnuntaina kello 23.10 Suomen aikaa. Lennolla tavoitteena on historiallinen temppu, jossa sekä kantoraketti että avaruusalus pyritään ottamaan kiinni laukaisutornilla. Jos yritys onnistuu, kyseessä on ensimmäinen kerta, kun kiertoradalle laukaiseva rakettijärjestelmä saadaan kokonaisuudessaan talteen, mikä edistäisi Elon Muskin johtaman yhtiön tavoitetta luoda täysin uudelleenkäytettävä järjestelmä. Kantoraketin kiinniottoa yritetään noin 6,5 minuuttia laukaisun jälkeen, kun taas Starshipin lennon kesto on noin 22,5 tuntia.",
+  "created_at": "2026-12-20T21:03:08Z",
+  "date": "2026-12-20",
+  "time": "22:40",
+  "published_at": "2026-12-20T22:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_8a5b350d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "22:40",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3288958620&src=rss",
+      "text": "Avaruusyhtiö SpaceX aikoo laukaista Starship-avaruusaluksen Super Heavy -kantoraketilla avaruuteen sunnuntaina Texasista. Kyseessä on Starship-aluksen 16. lento.\nLennon suunniteltu 75 minuutin laukaisuikkuna aukeaa kello 23 Suomen aikaa. SpaceX:n mukaan tarkka suunniteltu laukaisuaika on tällä hetkellä kello 23.10 Suomen aikaa.\nMuun muassa ABC News kertoo, että SpaceX yrittää lennolla historiallista temppua. Sen tarkoituksena on ottaa kiinni sekä raketin ensimmäisen vaihe eli Super Heavy -kantoraketti sekä Starship-avaruusalus laukaisutornilla.\nYhtiö yritti sitä jo marraskuussa, mutta yritys epäonnistui. Tuolloin Starship-alus saatiin kiinni laukaisutornilla, mutta Super Heavy -kantoraketin kohdalla kiinniottoyritys peruttiin.\nJos yritys onnistuu, kyseessä on ensimmäinen kerta, kun kiertoradalle laukaiseva rakettijärjestelmä saadaan kokonaisuudessaan talteen. Se olisi iso onnistuminen liikemies Elon Muskin johtaman SpaceX:n pyrkimyksissä luoda kokonaan uudelleenkäytettävä rakettijärjestelmä.\nKantoraketin kiinniottoa yritetään Space.com-sivuston mukaan noin kuusi ja puoli minuuttia laukaisun jälkeen.\nStarship-avaruusaluksen lennon on määrä kestää noin 22 ja puoli tuntia. Se, onnistuuko historiallinen ”kaksoiskiinniotto”, selviää siis mahdollisesti vasta maanantaina illalla Suomen aikaa.",
+      "original_title": "SpaceX yrittää tehdä pian historiaa (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-20_8a5b350d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tulevasta tapahtumasta, aikatauluista ja aiemmista yrityksistä ilman kirjoittajan henkilökohtaisia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tulevasta tapahtumasta, aikatauluista ja aiemmista yrityksistä ilman kirjoittajan henkilökohtaisia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "SpaceX",
+        "url": "https://en.wikipedia.org/wiki/SpaceX"
+      },
+      {
+        "title": "SpaceX Starship",
+        "url": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+      },
+      {
+        "title": "Super Heavy",
+        "url": "https://en.wikipedia.org/wiki/Super_Heavy"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SpaceX aikoo laukaista Starship-avaruusaluksen ja Super Heavy -kantoraketin Texasista sunnuntaina.",
+        "Kyseessä on Starship-aluksen 16. lento.",
+        "Laukaisun suunniteltu aika on kello 23.10 Suomen aikaa.",
+        "Lennolla pyritään ottamaan kiinni sekä Super Heavy -kantoraketti että Starship-avaruusalus laukaisutornilla.",
+        "Starship-avaruusaluksen lennon on määrä kestää noin 22 ja puoli tuntia."
+      ],
+      "queries": [
+        "SpaceX Starship Super Heavy Texas launch",
+        "Starship flight 16",
+        "Starship Super Heavy launch tower catch",
+        "Starship flight 16 duration"
+      ],
+      "results": [
+        {
+          "title": "SpaceX Starship - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+          "snippet": "As of November 13, 2026, Starship has launched 15 times, with 10 successful flights and 5 failures. The vehicle consists of two stages: the Super Heavy booster and the Starship spacecraft, both powered by Raptor engines burning liquid methane (the main component of natural gas) and liquid oxygen."
+        },
+        {
+          "title": "SpaceX Super Heavy - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/SpaceX_Super_Heavy",
+          "snippet": "Super Heavy is the reusable first stage of the SpaceX Starship super heavy-lift launch vehicle, which it composes in combination with the Starship second stage."
+        },
+        {
+          "title": "SpaceX - Launches",
+          "url": "https://www.spacex.com/launches",
+          "snippet": "17 minutes ago · Texas Starbase, Texas Development, manufacturing, testing, and launch of SpaceX's Starship spacecraft and Super Heavy rocket – collectively referred to as Starship – takes place at Starbase in Texas."
+        },
+        {
+          "title": "SpaceX Starship Super Heavy Project at the Boca Chica Launch ...SpaceX - Starship's Thirteenth Flight TestSpaceX Starship - WikipediaSpaceX ships Super Heavy booster to Florida ahead of 1st ...SpaceX fires Super Heavy ahead of Starship Flight 16 ...SpaceX Super Heavy - Wikipedia",
+          "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship",
+          "snippet": "The Commercial Space Launch Act of 1984, as amended and codified at 51 U.S.C. §§ 50901-50923, authorizes the Secretary of Transportation to oversee, license, and regulate commercial launch and reentry activities, and the operation of launch and reentry sites within the United States or as carried out by U.S. citizens. Section 50905 directs the Secr... See full list on faa.gov Founded in 2002, SpaceX is a commercial space transportation company headquartered in Hawthorne, California. SpaceX desig"
+        },
+        {
+          "title": "SpaceX - Starship's Thirteenth Flight Test",
+          "url": "https://www.spacex.com/launches/starship-flight-13",
+          "snippet": "Jul 24, 2026 · On Friday, July 24, 2026, at 5:51 p.m. CT, Starship lifted off from Starbase, Texas on its thirteenth flight test. This was the second flight of the Starship and Super Heavy V3 vehicles and the first Starship flight to deploy the next generation Starlink V3 satellites."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Starship koostuu Super Heavy -kantoraketista ja Starship-aluksesta (Lähde 1, 2) ja että laukaisut tapahtuvat Texasissa (Lähde 3).\n2. **Ristiriidat:** Artikkeli väittää kyseessä olevan 16. lento. Lähde 1 toteaa marraskuuhun 2026 mennessä lentoja olleen 15, mikä tukee väitettä, mutta Lähde 5 mainitsee heinäkuussa 2026 vasta 13. lennon. Artikkelin väitteet \"kaksoiskiinniotosta\" ja tarkasta aikataulusta eivät saa tukea annetuista katkelmista.\n3. **Puutteet:** Lähteet mainitsevat Raptor-moottorit, nestemetaanin ja hapen käytön sekä Starlink-satelliittien deploymentin (Lähde 1, 5), joita artikkeli ei käsittele.\n4. **Yhtenevyys:** Lähteet ovat keskenään pääpiirteissään yhteneviä teknisistä tiedoista ja sijainnista, mutta niiden aikajanoissa on eroja (Lähde 1 vs. Lähde 5).\n5. **Yleisarvio:** Artikkelia on vaikea pitää täysin luotettavana annettujen lähteiden perusteella, sillä lähteet ovat lyhyitä katkelmia, jotka eivät vahvista artikkelin keskeisimpiä uutisväitteitä (lennon tavoitteet, kellonajat ja aiemmat yritykset). Artikkeli vaikuttaa ajankohtaiselta uutiselta, kun taas lähteet ovat yleistietoa tai vanhempia raportteja."
+    }
+  }
+}
