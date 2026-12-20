@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-poliisi-tutkii-vakivallantekoa-turun-kivikartiontielle",
+  "title": "Poliisi tutkii väkivallantekoa Turun Kivikartiontielle",
+  "summary": "Poliisi tutkii lauantain ja sunnuntain välisenä yönä noin kello 02 tapahtunutta väkivaltarikosta Turun Kivikartiontielle sijaitsevassa yksityisasunnossa. Tapaukseen liittyi useita henkilöitä, ja alustavien tietojen mukaan osapuolet tunsivat toisensa entuudestaan. Poliisi on ottanut asunnosta yhden henkilön kiinni rikoksesta epäiltynä. Esitutkinta on alkuvaiheessa, eikä rikosnimikkeistä voida vielä ottaa kantaa, koska tapahtumien kulku on epäselvä eikä osapuolia ole vielä kuultu.",
+  "created_at": "2026-12-20T08:02:00Z",
+  "date": "2026-12-20",
+  "time": "09:55",
+  "published_at": "2026-12-20T09:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_7008a46f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "09:55",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3288764528&src=rss",
+      "text": "Kotimaa\nVäkivallanteko turkulaisasunnossa – Yksi otettu kiinni\nAlustavien tietojen mukaan osapuolet tunsivat toisensa entuudestaan.\nPoliisi tutkii Turussa lauantain ja sunnuntain välisenä yönä tapahtunutta väkivaltarikosta, tiedottaa poliisi.\nPoliisi sai yöllä noin kello 2 hälytyksen Turun Kivikartiontielle. Siellä sijaitsevassa yksityisasunnossa oli tapahtunut väkivallanteko, jossa oli useita osallisia. Poliisi kertoo, että alustavien tietojen mukaan osapuolet tunsivat toisensa entuudestaan.\nPoliisi on ottanut asunnosta yhden ihmisen kiinni rikoksesta epäiltynä.\nTapahtumien tarkka kulku on poliisille vielä epäselvää, eikä osapuolia ole päästy vielä kuulemaan. Poliisin mukaan tämän vuoksi rikosnimikkeisiin ei voi tässä vaiheessa ottaa tarkemmin kantaa.\nEsitutkinta on vasta alkuvaiheessa.",
+      "original_title": "Väkivallanteko turkulais­asunnossa – Yksi otettu kiinni (Iltalehti)",
+      "file": "highfikotimaa_2026-12-20_7008a46f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja perustuu suoraan poliisin tiedotteeseen ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja perustuu suoraan poliisin tiedotteeseen ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Turku",
+        "url": "https://en.wikipedia.org/wiki/Turku"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Turussa tapahtui väkivaltarikos lauantain ja sunnuntain välisenä yönä.",
+        "Poliisi sai hälytyksen tapahtumasta noin kello 2 Kivikartiontielle.",
+        "Väkivallanteko tapahtui yksityisasunnossa ja siihen osallistui useita henkilöitä.",
+        "Poliisi on ottanut asunnosta yhden henkilön kiinni rikoksesta epäiltynä.",
+        "Alustavien tietojen mukaan osapuolet tunsivat toisensa entuudestaan."
+      ],
+      "queries": [
+        "väkivaltarikos Turku Kivikartiontie",
+        "poliisi kiinniotto Turku Kivikartiontie"
+      ],
+      "results": [
+        {
+          "title": "Väkivaltarikos yksityisasunnossa Turussa - Poliisi",
+          "url": "https://poliisi.fi/-/vakivaltarikos-yksityisasunnossa-turussa",
+          "snippet": "8 hours ago · Väkivaltarikos yksityisasunnossa Turussa Turun Kivikartiontiellä väkivaltarikos viime yönä Poliisi sai hälytyksen Turun Kivikartiontielle viime yönä noin kello 02.00. Yksityisasunnossa oli tapahtunut väkivallanteko, jossa oli useita osallisia. Alustavien tietojen mukaan osapuolet tunsivat toisensa entuudestaan. Poliisi otti asunnosta kiinni yhden henkilön rikoksesta epäiltynä ..."
+        },
+        {
+          "title": "Violence offence in private house in Turku, one person ...",
+          "url": "https://news.tringlobe.com/violence-offence-in-private-house-in-turku-one-person-arrested/",
+          "snippet": "8 hours ago · Police received a 2am call on Kivikartiontie, Turku, and arrested one suspect"
+        },
+        {
+          "title": "Väkivaltarikos Turussa | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/vakava-vakivaltarikos-turussa-silminnakija-miesta-ammuttu-paahan/9327384",
+          "snippet": "Apr 21, 2026 · Vakava väkivaltarikos Turun Lausteella. 0:14 Poliisi vahvistaa vakavan väkivaltarikoksen Turussa – silminnäkijän mukaan miestä on ammuttu useita kertoja."
+        },
+        {
+          "title": "Hälyttävä tilasto Turusta - Ilta-SanomatVäkivaltarikos 2026: tarvitsetko lakimiehen? | Expert Zoom51 m² Kivikartiontie 3 F, 20720 Turku Kerrostalo Kaksio ...51 m² Kivikartiontie 11 C, 20720 Turku Kerrostalo 3h ...",
+          "url": "https://www.is.fi/turun-seutu/art-2000011013992.html",
+          "snippet": "Feb 5, 2025 · Alle 15-vuotiaiden väkivaltarikokset ovat lähes nelinkertaistuneet Lounais-Suomessa kuudessa vuodessa. Vuonna 2024 ilmoitettiin 778 alle 15-vuotiaan tekemää epäiltyä väkivaltarikosta, joista kolmasosa Turussa. Varsinais-Suomessa väkivaltarikokset ovat nousussa mutta Satakunnassa laskussa. Poliisi tehostaa yhteistyötä koulujen kanssa ja nuorten rikosten seurantaa. May 3, 2026 · Vakavat väkivaltarikokset lisääntyvät Suomessa 2026. Asiantuntija selittää milloin rikoksen uhri tai syyte"
+        },
+        {
+          "title": "51 m² Kivikartiontie 3 F, 20720 Turku Kerrostalo Kaksio ...",
+          "url": "https://asunnot.oikotie.fi/myytavat-asunnot/turku/24613098",
+          "snippet": "Perustiedot Sijainti Kivikartiontie 3 F, 20720 Turku Kaupunginosa Luolavuori Kohdenumero 80521236 Kerros 4 / 8"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat lähes kaikkia artikkelin väittämät: tapahtumapaikka (Kivikartiontie, Turku), ajankohta (yöllä kello 02), useat osalliset, osapuolten entuudestaan tuntemus sekä yhden epäillyn kiinniotto.\n2. **Ristiriidat:** Ei suoria ristiriitoja Lähteiden 1 ja 2 kanssa. Lähde 3 mainitsee ampumisen ja Lausteen, mutta se vaikuttaa olevan eri tapaus (päivämäärä 2026).\n3. **Puutteet:** Alkuperäinen artikkeli on kattava suhteessa poliisin tiedotteeseen (Lähde 1). Muut lähteet eivät tuo merkittävää uutta tietoa juuri tästä tapauksesta.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat täysin yhteneviä. Lähde 3 ja 4 käsittelevät eri aiheita (eri rikos tai yleiset tilastot), eivätkä ne liity tähän nimenomaiseen tapaukseen.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se toistaa tarkasti poliisin tiedotteen (Lähde 1) sisältöä ilman omia tulkintoja tai liioittelua."
+    }
+  }
+}

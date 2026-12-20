@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-ikea-tiedotti-tietovuodosta-joka-koskee-tuotearvosteluja",
+  "title": "Ikea tiedotti tietovuodosta, joka koskee tuotearvosteluja jättäneitä asiakkaita",
+  "summary": "Huonekalujätti Ikea on varoittanut asiakkaitaan tietoturvaloukkauksesta, joka johtuu ulkopuolisen arvostelupalveluntarjoajan tietovuodosta. Vuoto koskee rajattua määrää asiakkaita, jotka ovat jättäneet tuotearvosteluja vuonna 2024 tai sitä ennen, ja vaarantuneet tiedot voivat sisältää nimen tai nimimerkin, sähköpostiosoitteen sekä tiedon tilatusta tuotteesta. Tapaus liittyy laajempaan tietomurtoon teknologiayritys Yotpoon, joka on vaikuttanut myös useisiin suomalaisyrityksiin, kuten Lumeneen ja Suomalaiseen Kirjakauppaan. Ikea kehottaa asiakkaitaan varomaan epäilyttäviä sähköpostiviestejä ja välttämään niiden linkkien avaamista.",
+  "created_at": "2026-12-20T08:03:09Z",
+  "date": "2026-12-20",
+  "time": "09:40",
+  "published_at": "2026-12-20T09:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_78717101.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "09:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3288760237&src=rss",
+      "text": "Iso tietovuoto Ikeassa\nHuonekalujätti Ikea on tiedottanut asiakkaitaan tietoturvaloukkauksesta. Asiakkaille lähetetyssä sähköpostissa huonekaluliike kertoo, että asiakkaiden tuotearvosteluja hallinnoiva ulkopuolinen palveluntarjoaja on kertonut tiettyjen henkilötietojen vuotaneen.\nIkean mukaan tietovuoto koskee rajattua määrää asiakkaita.\n– Jos olet antanut arvostelun Ikea-tuotteesta vuonna 2024 tai sitä aiemmin, tietoturvaloukkaus on saattanut koskea henkilötietojasi, yhtiö varoittaa.\nIkean tietojen mukaan vaarantuneet tiedot saattavat koskea arvostelun yhteydessä käytettyä nimeä tai nimimerkkiä, sähköpostia ja tilattua tuotetta.\nIkea selvittää tietoturvaloukkauksen tarkempia yksityiskohtia palvelutarjoajan kanssa.\nPalveluntarjoajan nimeä ei ole kerrottu asiakkaille lähetetyssä viestissä.\nTietovuototsunami\nUseat suomalaisyritykset ovat joutuneet tietoturvaloukkauksen kohteeksi joulukuussa kansainväliseen teknologiayritykseen Yotpoon kohdistuneen tietomurron takia.\nTietomurrosta ovat tiedottaneet ainakin vaateyritykset Reima, Gugguu, Nanso ja Kaiko, sekä Lumene, Suomalainen Kirjakauppa, Ruohonjuuri ja Pentik.\nTuotearvosteluja ja kanta-asiakasohjelmia hallinnoiva Yotpo kertoi tietomurrosta 10. joulukuuta. Yhtiö kertoi saaneensa tietoturvaloukkauksen hallintaan 14. joulukuuta.\nKauppiaasta riippuen vuotaneet tiedot sisältävät asiakkaiden nimiä, sähköposteja ja puhelinnumeroita.\nYritysten mukaan vuotaneiden tietojen joukossa ei ole salasanoja, henkilötunnuksia, osoitteita, maksutietoja tai ostohistoriaa.\nÄlä avaa linkkejä\nIkea kehottaa asiakkaita suhtautumaan varauksella odottamattomiin ja epäilyttäviin sähköpostiviesteihin.\n– Jos saat odottamattoman viestin, joka koskee ostamasi Ikea-tuotteen tilausta, hyvitystä, takuuta tai toimitusta, älä avaa viestin linkkejä tai liitetiedostoja, tietoturvaloukkauksesta kertovassa viestissä neuvotaan.",
+      "original_title": "Iso tietovuoto Ikeassa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-20_78717101.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Ikean ja muiden yritysten tietovuodoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Ikean ja muiden yritysten tietovuodoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "IKEA",
+        "url": "https://en.wikipedia.org/wiki/IKEA"
+      },
+      {
+        "title": "List of Israeli unicorn startup companies",
+        "url": "https://en.wikipedia.org/wiki/List_of_Israeli_unicorn_startup_companies"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ikea on tiedottanut asiakkailleen tietoturvaloukkauksesta, joka johtuu ulkopuolisen palveluntarjoajan tietovuodosta.",
+        "Ikean tietovuoto saattaa koskea asiakkaita, jotka ovat antaneet tuotearvostelun vuonna 2024 tai sitä aiemmin.",
+        "Ikean tietovuodossa vaarantuneet tiedot saattavat sisältää nimen tai nimimerkin, sähköpostiosoitteen ja tilatun tuotteen.",
+        "Teknologiayritys Yotpo kertoi tietomurrosta 10. joulukuuta ja ilmoitti saaneensa sen hallintaan 14. joulukuuta.",
+        "Yotpoon kohdistuneen tietomurron seurauksena tietoturvaloukkauksista ovat tiedottaneet ainakin Reima, Gugguu, Nanso, Kaiko, Lumene, Suomalainen Kirjakauppa, Ruohonjuuri ja Pentik."
+      ],
+      "queries": [
+        "Ikea data breach third party provider",
+        "Ikea product review data leak 2024",
+        "Ikea data breach compromised information",
+        "Yotpo data breach December 2024",
+        "Yotpo data breach affected companies Finland"
+      ],
+      "results": [
+        {
+          "title": "IKEA customer info exposed after data breach at third-party ...",
+          "url": "https://sg.news.yahoo.com/ikea-customer-exposed-data-breach-061400188.html",
+          "snippet": "8 hours ago · Affected customers may include those who have written reviews about IKEA products in 2024 or earlier, the company said, while affected data may include names or nicknames used when submitting a product review, e-mail addresses, and information related to the IKEA product reviewed."
+        },
+        {
+          "title": "IKEA investigates customer data exposure following Yotpo ...",
+          "url": "https://cyberinsider.com/ikea-yotpo-data-breach/",
+          "snippet": "1 day ago · IKEA is investigating a potential customer data exposure following a cyberattack on Yotpo, a third-party provider of product review services."
+        },
+        {
+          "title": "IKEA data breach exposes customer info via Yotpo | The ...",
+          "url": "https://www.straitstimes.com/singapore/ikea-customer-info-exposed-after-data-breach-at-third-party-vendor-yotpo",
+          "snippet": "8 hours ago · IKEA says customer info may have been exposed after a Yotpo data breach affecting product review data in Singapore. Read more at straitstimes.com."
+        },
+        {
+          "title": "IKEA’s 2024 Cyber Attack: A Wake-Up Call for Retailers on ...",
+          "url": "https://www.linkedin.com/pulse/ikeas-2024-cyber-attack-wake-up-call-retailers-chinmay-kulkarni-5cfnf",
+          "snippet": "May 25, 2025 · IKEA’s 2024 Cyber Attack: A $27 Million Lesson for Retailers In the age of digital shopping, Black Friday isn't just about huge sales; it's also a time when cybercriminals are actively targeting ..."
+        },
+        {
+          "title": "IKEA faces data leak threat after hackers claim theft of ...",
+          "url": "https://cybernews.com/security/ikea-source-code-data-sale-lapsus/",
+          "snippet": "Jun 2, 2026 · Lapsus$ claims to be selling 180GB of IKEA internal data, including alleged source code repositories that could expose security weaknesses and infrastructure details. IKEA told Cybernews, that they are investigating."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n**1. Tuetut väittämät:** Lähteet 1 ja 2 tukevat väitteitä ulkopuolisen arvostelupalveluntarjoajan tietomurrosta, vuotaneista tiedoista (nimet/nimimerkit, sähköpostit, tuotetiedot) sekä siitä, että vuoto koskee vuoden 2024 tai sitä aikaisempia arvosteluja.\n\n**2. Ristiriidat:** Artikkelissa väitetään, ettei palveluntarjoajan nimeä ole kerrottu asiakkaille. Lähteet 2 ja 3 kuitenkin nimeävät palveluntarjoajaksi Yotpon.\n\n**3. Puuttuvat tiedot:** Alkuperäisessä artikkelissa ei mainita, että vuoto saattaa liittyä erityisesti Singaporeen (Lähde 3).\n\n**4. Lähteiden yhtenevyys:** Lähteet 1–3 ovat yhteneviä ja käsittelevät samaa Yotpo-tapahtumaa. Lähteet 4 ja 5 vaikuttavat olevan eri tapahtumia (myöhemmät päivämäärät, eri tyyppiset vuodot kuten lähdekoodi), eivätkä ne liity tähän nimenomaiseen arvostelupalvelun vuotoon.\n\n**5. Yleisarvio:** Artikkeli on pääosin luotettava ja vastaa ajankohtaisia raportteja. Se on kuitenkin hieman epätarkka palveluntarjoajan nimeämisessä, sillä muut lähteet yhdistävät tapauksen suoraan Yotpoon, jota artikkeli käsittelee vain yleisempänä \"tsunamina\" muille yrityksille."
+    }
+  }
+}
