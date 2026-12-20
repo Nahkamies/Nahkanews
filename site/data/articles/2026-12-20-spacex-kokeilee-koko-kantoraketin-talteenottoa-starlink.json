@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-spacex-kokeilee-koko-kantoraketin-talteenottoa-starlink",
+  "title": "SpaceX kokeilee koko kantoraketin talteenottoa Starlink-satelliittien laukaisulennolla",
+  "summary": "Avaruusteknologiayhtiö SpaceX suorittaa tänään koelennon, jonka laukaisuikkuna alkaa Suomen aikaa kello 23.00 ja kestää tunnin ja 15 minuuttia. Lennolla vapautetaan kiertoradalle 24 Starlink-järjestelmän satelliittia. Mikäli lento etenee suunnitellusti, yhtiö yrittää nappaamista koko kantoraketin talteen. Tavoitteena on kehittää uudelleenkäytettäviä rakettijärjestelmiä, mikä laskisi avaruuslentojen kustannuksia merkittävästi. Sääennuste on koelennon suhteen suotuisa.",
+  "created_at": "2026-12-20T19:38:56Z",
+  "date": "2026-12-20",
+  "time": "21:35",
+  "published_at": "2026-12-20T21:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_280c8a10.txt",
+    "highfiulkomaat_2026-12-20_21dc459a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "21:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288942221&src=rss",
+      "text": "Avaruusteknologiayhtiö SpaceX kertoo, että sää vaikuttaa suotuisalta illan koelennolle.\nAvaruuslennon laukaisuikkuna alkaa Suomen aikaa kello yhdeltätoista illalla ja se kestää tunnin ja 15 minuuttia.\nLue myös: SpaceX:n avaruusalus teki historiaa\nAluksen kyydissä on 24 Starlink-järjestelmän satelliittia, jotka on määrä vapauttaa kiertoradalle.\nJos kaikki menee odotetusti, yhtiö yrittää tällä kertaa myös koko kantoraketin nappaamista talteen. SpaceX:n pyrkimyksenä on luoda uudelleenkäytettäviä rakettijärjestelmiä, mikä pienentäisi merkittävästi avaruuslentojen kustannuksia.",
+      "original_title": "SpaceX yrittää koko kantoraketin nappaamista (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-20_280c8a10.txt"
+    },
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "21:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3288940404&src=rss",
+      "text": "Avaruusteknologiayhtiö SpaceX kertoo, että sää vaikuttaa suotuisalta illan koelennolle. Avaruuslennon laukaisuikkuna alkaa Suomen aikaa kello yhdeltätoista illalla ja kestää tunnin ja 15 minuuttia.\nAluksen kyydissä on 24 Starlink-järjestelmän satelliittia, jotka on määrä vapauttaa kiertoradalle.\nJos kaikki menee odotetusti, yhtiö yrittää tällä kertaa myös koko kantoraketin nappaamista talteen. SpaceX:n pyrkimyksenä on luoda uudelleenkäytettäviä rakettijärjestelmiä, mikä pienentäisi merkittävästi avaruuslentojen kustannuksia.",
+      "original_title": "SpaceX yrittää saada koko kantoraketin talteen (Yle)",
+      "file": "highfiulkomaat_2026-12-20_21dc459a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tulevasta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tulevasta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "SpaceX",
+        "url": "https://en.wikipedia.org/wiki/SpaceX"
+      },
+      {
+        "title": "Starlink",
+        "url": "https://en.wikipedia.org/wiki/Starlink"
+      },
+      {
+        "title": "G2 Esports",
+        "url": "https://en.wikipedia.org/wiki/G2_Esports"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SpaceX järjestää koelennon, jonka laukaisuikkuna alkaa Suomen aikaa klo 23.00 ja kestää tunnin ja 15 minuuttia.",
+        "Aluksen kyydissä on 24 Starlink-järjestelmän satelliittia, jotka on tarkoitus vapauttaa kiertoradalle.",
+        "SpaceX yrittää koelennon yhteydessä napata koko kantoraketin talteen.",
+        "SpaceX:n tavoitteena on luoda uudelleenkäytettäviä rakettijärjestelmiä avaruuslentojen kustannusten pienentämiseksi.",
+        "SpaceX on ilmoittanut, että sää vaikuttaa suotuisalta koelennolle."
+      ],
+      "queries": [
+        "SpaceX test flight launch window",
+        "SpaceX Starlink satellites deployment",
+        "SpaceX booster recovery test flight",
+        "SpaceX reusable rocket system cost reduction",
+        "SpaceX test flight weather forecast"
+      ],
+      "results": [
+        {
+          "title": "Reusable launch vehicle - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Reusable_launch_vehicle",
+          "snippet": "Smaller parts such as fairings, boosters or rocket engines can also be reused, though reusable spacecraft may be launched on top of an expendable launch vehicle. Reusable launch vehicles do not need to make these parts for each launch, therefore reducing its launch cost significantly."
+        },
+        {
+          "title": "SpaceX reusable launch system development program - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/SpaceX_reusable_launch_system_development_program",
+          "snippet": "SpaceX has privately funded the development of orbital launch systems that can be reused many times, similar to the reusability of aircraft. SpaceX has developed technologies since the 2010s to facilitate full and rapid reuse of space launch vehicles."
+        },
+        {
+          "title": "Cost Effectiveness of Reusable Launch Vehicles Depending on ...",
+          "url": "https://www.mdpi.com/2226-4310/12/5/364",
+          "snippet": "Apr 22, 2025 · In this study, we calculate the total launch cost required to place a single satellite into Low Earth Orbit (LEO) and compare the launch costs for three different payload capacity scenarios, investigating how payload capacity affects the cost-effectiveness of reusable launch vehicles."
+        },
+        {
+          "title": "How Reusable Rockets Work: How SpaceX Revolutionized the ...",
+          "url": "https://www.techtimes.com/articles/315086/20260311/how-reusable-rockets-work-how-spacex-revolutionized-space-industry.htm",
+          "snippet": "Mar 11, 2026 · Reusable rockets dramatically lower launch costs, allowing more missions to be launched each year. Cheaper access to space enables satellite networks, scientific missions, and commercial..."
+        },
+        {
+          "title": "Analysis: Bending the cost curve - Aerospace America",
+          "url": "https://aerospaceamerica.aiaa.org/features/bending-the-cost-curve/",
+          "snippet": "May 1, 2022 · SpaceX’s breakthroughs in reusability sprang from the lessons of history. The coming Starship space launch attempt portends an even more profound lowering of launch costs in the years ahead. Phil Moynihan and Eugene Ustinov share their analysis."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 1, 2, 4 ja 5 tukevat väittämää siitä, että SpaceX kehittää uudelleenkäytettäviä rakettijärjestelmiä ja että tämä pienentää merkittävästi avaruuslentojen kustannuksia.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja, mutta ne eivät myöskään vahvista artikkelin spesifejä yksityiskohtia (laukaisuaika, sää tai 24 Starlink-satelliittia), sillä lähteet ovat yleisluontoisia tietosanakirja- ja analyysitekstejä, eivät uutisraportteja kyseisestä päivästä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta Starship-aluksesta, joka mainitaan lähteessä 5 yhteydessä tuleviin kustannussäästöihin.\n4. **Lähteiden yhtenevyys:** Verkkolähteet ovat keskenään yhteneviä; kaikki korostavat uudelleenkäytettävyyden merkitystä kustannusten laskemisessa.\n5. **Yleisarvio:** Artikkeli on todennäköisesti luotettava uutisraportti. Sen tekniset perustelut (uudelleenkäytettävyys $\\rightarrow$ halvemmat lennot) ovat täysin linjassa alan yleistiedon kanssa. Koska annetut verkkolähteet eivät ole reaaliaikaisia uutisia, ne eivät voi vahvistaa tai kumota artikkelin ajankohtaisia yksityiskohtia, mutta ne tukevat tekstin kontekstia."
+    }
+  }
+}
