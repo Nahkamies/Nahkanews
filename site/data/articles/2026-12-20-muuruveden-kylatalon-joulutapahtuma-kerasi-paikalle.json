@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-muuruveden-kylatalon-joulutapahtuma-kerasi-paikalle",
+  "title": "Muuruveden kylätalon joulutapahtuma keräsi paikalle runsaasti kävijöitä",
+  "summary": "Muuruveden kylätalolla järjestettiin 10. joulukuuta joulutapahtuma, jossa 15 myyjää tarjosi käsitöitä ja joululeivonnaisia. Tapahtuma oli suosittu, ja Pitäjäraadin tarjoamaa puuroa nautittiin yhteensä 246 annosta.",
+  "created_at": "2026-12-20T05:08:24Z",
+  "date": "2026-12-20",
+  "time": "04:00",
+  "published_at": "2026-12-20T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_bcd0dbe8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3288710866&src=rss",
+      "text": "Muuruveden kylätalolta löytyi joulua itselle tai lahjaksi\nMuuruveden kylätalon joulumyyjäiset oli vetonaula. Pitäjäraadin tarjoamaa puuroa nautittiin 246 annosta.\nEi pelkät joulumyyjäiset, vaan Muuruveden kylätalon joulutapahtuma sai porukan liikkeelle 10. joulukuuta. Paikalla oli viisitoista myyjää ja myyntipöydät notkuivat myytävistä joululeivonnaisista ja käsitöistä.\nVain tilaajille",
+      "original_title": "Muuruveden kylätalolta löytyi joulua itselle tai lahjaksi (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-20_bcd0dbe8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta, jossa keskitytään konkreettisiin tietoihin ja lukuihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta, jossa keskitytään konkreettisiin tietoihin ja lukuihin."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Muuruveden kylätalolla järjestettiin joulutapahtuma 10. joulukuuta.",
+        "Pitäjäraadin tarjoamaa puuroa nautittiin 246 annosta.",
+        "Tapahtumassa oli mukana viisitoista myyjää.",
+        "Myyntipöydillä oli myytävänä joululeivonnaisia ja käsitöitä."
+      ],
+      "queries": [
+        "Muuruveden kylätalo joulutapahtuma 10. joulukuuta",
+        "Muuruveden Pitäjäraati puurotarjoilu",
+        "Muuruveden kylätalo joulumyynti myyjät"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

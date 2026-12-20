@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-puoluejohtajien-tulot-asunnot-ja-sijoitukset-julkistettu",
+  "title": "Puoluejohtajien tulot, asunnot ja sijoitukset julkistettu",
+  "summary": "Ilta-Sanomat on julkaissut selvityksen puoluejohtajien taloudellisesta tilanteesta, mukaan lukien heidän tulonsa, asuntonsa, autonsa ja sijoituksensa. Raportin mukaan lähes kaikki johtajat ovat sijoittaneet varojaan muuallekin kuin omaan asuntoonsa, ja yhdellä heistä on omistuksessaan paritalon lisäksi useita sijoitusasuntoja, kesämökki sekä muutaman sadan tuhannen euron arvoinen sijoitussalkku.",
+  "created_at": "2026-12-20T05:06:25Z",
+  "date": "2026-12-20",
+  "time": "06:05",
+  "published_at": "2026-12-20T06:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_6ddd3833.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288711057&src=rss",
+      "text": "Miten puoluejohtajat panivat rahansa poikimaan? Tulot, asunnot, autot ja sijoitukset julki\nPuoluejohtajista yhdellä on paritalonsa lisäksi monta sijoitusasuntoa, kesämökki ja muutaman sadan tonnin sijoitussalkku. Lähes kaikki ovat sijoittaneet rahojaan myös muualle kuin omaan asuntoonsa.",
+      "original_title": "Miten puoluejohtajat panivat rahansa poikimaan? Tulot, asunnot, autot ja sijoitukset julki (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-20_6ddd3833.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti julkistetuista tiedoista ilman näkyvää mielipiteen ilmaisua tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti julkistetuista tiedoista ilman näkyvää mielipiteen ilmaisua tai syvällistä tulkintaa."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Yhdellä puoluejohtajalla on omistuksessaan paritalo, useita sijoitusasuntoja ja kesämökki.",
+        "Yhdellä puoluejohtajalla on muutaman sadan tuhannen euron arvoinen sijoitussalkku.",
+        "Lähes kaikki puoluejohtajat ovat sijoittaneet rahojaan muualle kuin omaan asuntoonsa."
+      ],
+      "queries": [
+        "puoluejohtajat sijoitukset ja omaisuus",
+        "puoluejohtajat sijoitusasunnot ja kiinteistöt",
+        "puoluejohtajat sijoitussalkut arvo"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

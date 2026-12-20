@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-ala-keiteleen-musiikkiopiston-lapsikuoro-visertajat",
+  "title": "Ala-Keiteleen musiikkiopiston lapsikuoro Visertäjät julkaisi Joulujenkka-kappaleen",
+  "summary": "Ala-Keiteleen musiikkiopiston lapsikuoro Visertäjät on julkaissut Joulujenkka-kappaleen osana Joulumantelin 20. luukkua. Äänekosken KaupunkiSanomat ja HighFikeskisuomi esittelevät rytmikkään julkaisun, jonka tarkoituksena on tuoda iloa ja joulumieltä pimeään vuodenaikaan.",
+  "created_at": "2026-12-20T05:07:38Z",
+  "date": "2026-12-20",
+  "time": "06:00",
+  "published_at": "2026-12-20T06:00:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-20_d16f177e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-20",
+      "time": "06:00",
+      "url": "https://high.fi/rd.cfm?rid=1727&sid=3288711356&src=rss",
+      "text": "Jalalla koreasti joulua kohti! \nTänään laitetaan joulukiireet sivuun ja pistetään jalat vipattamaan, kun Ala-Keiteleen musiikkiopiston lapsikuoro Visertäjät pistää pystyyn kunnon Joulujenkan! Luvassa on aitoa laulun riemua, tarttuvaa rytmiä ja juuri sitä mutkatonta joulumieltä, jota pimeän keskelle kaivataan.\nNosta volyymia, ota kaveri kainaloon ja anna Visertäjien temmata mukaan joulun iloisimpaan tahtiin! ✨🎶",
+      "original_title": "Joulumantelin 20. luukku: AKMO:n lapsikuoro Visertäjät – Joulujenkka (Äänekosken KaupunkiSanomat)",
+      "file": "highfikeskisuomi_2026-12-20_d16f177e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on lyhyt, tapahtumasta tiedottava ja kuvaileva uutislyhenne, vaikka kieli onkin markkinoinnillisen innostunutta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on lyhyt, tapahtumasta tiedottava ja kuvaileva uutislyhenne, vaikka kieli onkin markkinoinnillisen innostunutta."
+    },
+    "wikipedia": [
+      {
+        "title": "Astana",
+        "url": "https://en.wikipedia.org/wiki/Astana"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ala-Keiteleen musiikkiopistolla on lapsikuoro nimeltä Visertäjät.",
+        "Lapsikuoro Visertäjät esittää kappaleen Joulujenkka."
+      ],
+      "queries": [
+        "Ala-Keiteleen musiikkiopisto lapsikuoro Visertäjät",
+        "lapsikuoro Visertäjät Joulujenkka"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

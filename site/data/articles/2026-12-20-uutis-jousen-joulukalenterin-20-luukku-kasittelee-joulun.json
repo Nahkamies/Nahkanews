@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-uutis-jousen-joulukalenterin-20-luukku-kasittelee-joulun",
+  "title": "Uutis-Jousen joulukalenterin 20. luukku käsittelee joulun valmisteluja",
+  "summary": "Uutis-Jousen joulukalenterin 20. päivän luukussa Marjatta Korhonen kertoo joulun tuloon valmistautumisesta. Osana kalenteria lehti kysyy ohikulkijoilta jouluaiheisia kysymyksiä.",
+  "created_at": "2026-12-20T05:08:39Z",
+  "date": "2026-12-20",
+  "time": "04:00",
+  "published_at": "2026-12-20T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_864134e1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288710638&src=rss",
+      "text": "Joulukalenteri | Luukku 20 Marjatta Korhonen pitää joulunodotuksessa joulun tuloon valmistautumisesta. Ida Suominen Ida Suominen Tänään 6:00 Uutis-Jousen joulukalenterissa kysytään vastaantulijoilta jouluaiheinen kysymys. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Joulukalenteri | Luukku 20 (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-20_864134e1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, kuvaileva raportti joulukalenterin sisällöstä ja henkilöstä ilman näkyvää mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, kuvaileva raportti joulukalenterin sisällöstä ja henkilöstä ilman näkyvää mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish name",
+        "url": "https://en.wikipedia.org/wiki/Finnish_name"
+      },
+      {
+        "title": "Mister 8",
+        "url": "https://en.wikipedia.org/wiki/Mister_8"
+      },
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Uutis-Jousella on joulukalenteri.",
+        "Uutis-Jousen joulukalenterissa kysytään vastaantulijoilta jouluaiheinen kysymys.",
+        "Marjatta Korhonen valmistautuu joulun tuloon."
+      ],
+      "queries": [
+        "Uutis-Jousi joulukalenteri",
+        "Uutis-Jousi joulukalenteri kysymykset",
+        "Marjatta Korhonen joulu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

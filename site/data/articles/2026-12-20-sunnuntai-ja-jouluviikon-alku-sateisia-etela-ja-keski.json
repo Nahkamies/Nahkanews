@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-sunnuntai-ja-jouluviikon-alku-sateisia-etela-ja-keski",
+  "title": "Sunnuntai ja jouluviikon alku sateisia Etelä- ja Keski-Suomessa",
+  "summary": "Sunnuntaina sää on Etelä-Suomessa plussalla ja sateinen, kun taas maan keskiosassa sataa räntää, lunta ja jäätävää tihkua nollan tuntumassa. Pohjoisessa vallitsee pilvinen poutasää ja heikko pakkanen. Jouluviikko alkaa maanantaina uudella sadealueella, joka tuo vettä, räntää ja lunta maan etelä- ja keskiosiin, kun taas pohjoisessa lämpötila nousee nollan tuntumaan ja paikoin sataa lunta tai tulee jäätävää tihkua.",
+  "created_at": "2026-12-20T05:07:24Z",
+  "date": "2026-12-20",
+  "time": "06:00",
+  "published_at": "2026-12-20T06:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_675c153c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "06:00",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3288710244&src=rss",
+      "text": "Sunnuntaina sää jatkuu lauhana ja monin paikoin sateisena, kertoo Ylen meteorologi Elias Paakkanen.\nHajanaisia sateita tulee maan etelä- ja keskiosassa.\n– Etelässä sade on vettä, maan keskiosassa räntää ja lunta sekä jäätävää tihkua. Monin paikoin esiintyy myös sumua, Paakkanen sanoo.\nLämpötila on maan eteläosassa plussalla ja keskiosassa nollan tuntumassa. Pohjoisessa on heikkoa pakkasta ja pilvistä poutasäätä.\nMyös jouluviikko alkaa sateisissa merkeissä, kun uusi sadealue saapuu lounaasta maan etelä- ja keskiosan ylle maanantaina. Enimmäkseen sade on vettä, mutta maan keskiosassa sataa myös räntää ja lunta.\nPohjoisessa sää lauhtuu lisää ja lämpötila kohoaa nollan tuntumaan. Paikoin tulee vähäisiä lumisateita tai jäätävää tihkua.",
+      "original_title": "Sunnuntaita vietetään sateisessa säässä (Yle)",
+      "file": "highfikotimaa_2026-12-20_675c153c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "List of Finns",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finns"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sunnuntaina on hajanaisia sateita maan etelä- ja keskiosassa.",
+        "Sunnuntaina etelässä sataa vettä, keskiosassa räntää, lunta ja jäätävää tihkua.",
+        "Sunnuntaina lämpötila on etelässä plussalla, keskiosassa nollan tuntumassa ja pohjoisessa heikkoa pakkasta.",
+        "Maanantaina uusi sadealue saapuu lounaasta maan etelä- ja keskiosan ylle.",
+        "Pohjoisessa lämpötila kohoaa maanantaina nollan tuntumaan."
+      ],
+      "queries": [
+        "Suomen sääennuste sunnuntai",
+        "Suomen sääennuste maanantai"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

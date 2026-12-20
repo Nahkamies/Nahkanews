@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-sisa-savon-sanomien-arkistomuistoista-kirkkolanniemen",
+  "title": "Sisä-Savon Sanomien arkistomuistoista: Kirkkolanniemen sukupolvenvaihdos vuonna 2001",
+  "summary": "Sisä-Savon Sanomat julkaisi 20. joulukuuta 2001 artikkelin, jossa kuvailtiin Suonenjoen Kirkkolanniemen alueen käymää sukupolvenvaihdosta ja paikallista elämää. Arkistomuistoissa nostettiin esiin alueen tapahtumia, kuten lasten läsnäoloa, käsityötoimintaa ja perinteistä savutuvassa olemista.",
+  "created_at": "2026-12-20T05:08:09Z",
+  "date": "2026-12-20",
+  "time": "04:00",
+  "published_at": "2026-12-20T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_f29b94dd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3288711203&src=rss",
+      "text": "Arkistojen aarteita | Kirkkolanniemessä oli paljon pieniä ihmisiä, metsämiesten ompeluseura laittoi käsityöt pussiin ja oljet kahisivat savutuvassa\nSisä-Savon Sanomat 25 vuotta sitten.\nKirkkolanniemen alue Suonenjoella oli elänyt sukupolvenvaihdosta, kerrottiin Sisä-Savon Sanomissa 20. joulukuuta vuonna 2001.\nVain tilaajille",
+      "original_title": "Arkistojen aarteita | Kirkkolanniemessä oli paljon pieniä ihmisiä, metsämiesten ompeluseura laittoi käsityöt pussiin ja oljet kahisivat savutuvassa (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-20_f29b94dd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali arkistopoiminta, joka raportoi faktuaalisesti menneisyyden tapahtumista ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali arkistopoiminta, joka raportoi faktuaalisesti menneisyyden tapahtumista ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Suonenjoki",
+        "url": "https://en.wikipedia.org/wiki/Suonenjoki"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirkkolanniemen alue Suonenjoella oli elänyt sukupolvenvaihdosta.",
+        "Sisä-Savon Sanomat kirjoitti aiheesta 20. joulukuuta vuonna 2001."
+      ],
+      "queries": [
+        "Kirkkolanniemi Suonenjoki sukupolvenvaihdos",
+        "Sisä-Savon Sanomat 20. joulukuuta 2001"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

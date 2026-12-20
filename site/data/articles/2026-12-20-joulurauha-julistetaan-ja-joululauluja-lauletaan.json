@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-joulurauha-julistetaan-ja-joululauluja-lauletaan",
+  "title": "Joulurauha julistetaan ja joululauluja lauletaan Kirkkosaaren tapulilla tiistaina",
+  "summary": "Kirkkosaaren tapulilla (Kirkkosaarentie 687) järjestetään tiistaina 22. joulukuuta kello 18.00 tilaisuus, jossa julistetaan joulurauha ja lauletaan Kauneimpia joululauluja.",
+  "created_at": "2026-12-20T05:08:55Z",
+  "date": "2026-12-20",
+  "time": "04:00",
+  "published_at": "2026-12-20T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_147d447c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3288711058&src=rss",
+      "text": "Joulurauhan julistetaan Kirkkosaaren tapulilla tiistaina Kirkkosaaren tapulilla tavataan tiistaina. Tiia Tirkkonen Elisa Nuutinen Tänään 6:00 Vielä ennen joulua lauletaan Kauneimpia joululauluja Kirkkosaaren tapulilla, Kirkkosaarentie 687, tiistaina 22. joulukuuta kello 18. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Joulurauhan julistetaan Kirkkosaaren tapulilla tiistaina (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-20_147d447c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote, joka ilmoittaa faktat tulevasta tapahtumasta (aika, paikka ja sisältö).",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote, joka ilmoittaa faktat tulevasta tapahtumasta (aika, paikka ja sisältö)."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Joulurauha julistetaan Kirkkosaaren tapulilla tiistaina.",
+        "Kauneimpia joululauluja lauletaan Kirkkosaaren tapulilla tiistaina 22. joulukuuta kello 18.",
+        "Kirkkosaaren tapulin osoite on Kirkkosaarentie 687."
+      ],
+      "queries": [
+        "Joulurauha Kirkkosaaren tapuli tiistai",
+        "Kauneimpia joululauluja Kirkkosaaren tapuli 22. joulukuuta",
+        "Kirkkosaarentie 687 osoite"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-siilinjarven-yrittajat-esittavat-parannuksia-kunnan",
+  "title": "Siilinjärven yrittäjät esittävät parannuksia kunnan keskustan kehittämiseksi",
+  "summary": "Siilinjärven yrittäjät ovat arvioineet keskustan tilaa tilanteessa, jossa kunta työstää parhaillaan uutta kehittämissuunnitelmaa. Vaikka lyhyitä matkoja ja liikkeiden monipuolisuutta kehuttiin, yrittäjät nostivat esiin haasteina torin sijainnin, liikkeiden hajanaisuuden sekä keskustan yleisen epäjärjestyksen ja vilinän puutteen.",
+  "created_at": "2026-12-20T05:07:56Z",
+  "date": "2026-12-20",
+  "time": "04:30",
+  "published_at": "2026-12-20T04:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-20_21a41940.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-20",
+      "time": "04:30",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3288717128&src=rss",
+      "text": "Näin yrittäjät parantaisivat Siilinjärven keskustaa\nKehuja saivat lyhyet matkat ja liikkeiden monipuolisuus. Kunta työstää parhaillaan kehittämissuunnitelmaa.\nTorin sijainti on haastava, liikkeet ovat hajallaan, keskusta on sumppu ja kaipaisi lisää vilinää.\nVain tilaajille",
+      "original_title": "Näin yrittäjät parantaisivat Siilinjärven keskustaa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-20_21a41940.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti yrittäjien näkemyksistä ja kunnan suunnitelmista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti yrittäjien näkemyksistä ja kunnan suunnitelmista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Siilinjärven kunta työstää parhaillaan keskustan kehittämissuunnitelmaa.",
+        "Yrittäjät kehuvat Siilinjärven keskustan lyhyitä matkoja ja liikkeiden monipuolisuutta.",
+        "Yrittäjät pitävät torin sijaintia haastavana.",
+        "Yrittäjät kokevat liikkeiden olevan hajallaan ja keskustan kaipavan lisää vilinää."
+      ],
+      "queries": [
+        "Siilinjärven kunta keskustan kehittämissuunnitelma",
+        "Siilinjärven keskustan yrittäjät mielipiteet",
+        "Siilinjärven torin sijainti ja haasteet",
+        "Siilinjärven keskustan vilkkaus ja liikkeiden sijoittelu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
