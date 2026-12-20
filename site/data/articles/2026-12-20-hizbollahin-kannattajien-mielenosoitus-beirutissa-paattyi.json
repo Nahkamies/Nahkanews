@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-hizbollahin-kannattajien-mielenosoitus-beirutissa-paattyi",
+  "title": "Hizbollahin kannattajien mielenosoitus Beirutissa päättyi väkivaltaisuuksiin ja kuolemaan",
+  "summary": "Noin 200 000 Hizbollahin kannattajaa osoitti Beirutissa mieltään Libanonin hallintoa vastaan, ja mielenosoituksesta palaavien kohti ammuttiin, mikä johti ainakin yhden ihmisen kuolemaan. Hallintoa vastaan suunnattu protestiliike on jatkunut jo kolme viikkoa ja ollut ajoittain väkivaltaista. Kiistan taustalla on hallinnon sitoumus riisua Hizbollah aseista, mikä johtuu erityisesti Yhdysvaltojen painostuksesta.",
+  "created_at": "2026-12-20T16:02:56Z",
+  "date": "2026-12-20",
+  "time": "17:55",
+  "published_at": "2026-12-20T17:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_309f4195.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "17:55",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3288885223&src=rss",
+      "text": "Libanonin pääkaupungissa Beirutissa noin 200 000 ääriliike Hizbollahin kannattajaa on osoittanut tänään mieltään hallintoa vastaan.\nMielenosoituksesta palaavia kohti on ammuttu, ja ainakin yksi ihminen on saanut surmansa.\nProtestiliike Libanonin hallintoa vastaan on jatkunut jo kolme viikkoa. Mielenosoitukset ovat ajoittain äityneet väkivaltaisiksi.\nHallinto on sitoutunut riisumaan Hizbollahin aseista. Syynä tähän on varsinkin Yhdysvaltain painostus.",
+      "original_title": "200 000 Hizbollahin kannattajaa osoitti mieltään – sitten alkoi ampuminen (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-20_309f4195.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtumista neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtumista neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Beirut",
+        "url": "https://en.wikipedia.org/wiki/Beirut"
+      },
+      {
+        "title": "Hezbollah",
+        "url": "https://en.wikipedia.org/wiki/Hezbollah"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Beirutissa noin 200 000 Hizbollahin kannattajaa osoitti mieltään hallintoa vastaan.",
+        "Mielenosoituksesta palaavia kohti ammuttiin, ja ainakin yksi ihminen kuoli.",
+        "Protestiliike Libanonin hallintoa vastaan on jatkunut kolme viikkoa.",
+        "Libanonin hallinto on sitoutunut riisumaan Hizbollahin aseista.",
+        "Yhdysvallat on painostanut Libanonin hallintoa riisumaan Hizbollahin."
+      ],
+      "queries": [
+        "Hezbollah protest Beirut 200,000",
+        "Beirut protest shooting death",
+        "Lebanon anti-government protests duration",
+        "Lebanon government Hezbollah disarmament",
+        "US pressure Lebanon Hezbollah disarmament"
+      ],
+      "results": [
+        {
+          "title": "Lebanon: Hezbollah stages anti-government protest in BeirutTop StoriesAt major Beirut rally, Hezbollah chief says protest movement ...Hezbollah supporters stream into Beirut in biggest anti ...Hezbollah stages largest ever anti-government protests as ...Tens of thousands of Hezbollah supporters stag",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112",
+          "snippet": "16 hours ago · The AFP news agency reported that some 200,000 Hezbollah supporters flooded the streets of central Beirut where they waved yellow flags and burned a US flag and trampled on an Israeli one. Show more 2 hours ago · Hezbollah's protest against the Lebanese authorities has \"no limits\", the group's chief warned on Sunday, addressing a crowd of around 200,000 supporters gathered in central Beirut.Hezbollah ... 5 hours ago · BEIRUT (AP) — Thousands of supporters of the Lebanese militant "
+        },
+        {
+          "title": "At major Beirut rally, Hezbollah chief says protest movement ...",
+          "url": "https://www.yahoo.com/news/world/articles/hezbollah-gathers-show-force-major-095739587.html?fr=sycsrp_catchall",
+          "snippet": "2 hours ago · Hezbollah's protest against the Lebanese authorities has \"no limits\", the group's chief warned on Sunday, addressing a crowd of around 200,000 supporters gathered in central Beirut.Hezbollah ..."
+        },
+        {
+          "title": "Hezbollah supporters stream into Beirut in biggest anti ...",
+          "url": "https://www.yahoo.com/news/world/articles/hezbollah-supporters-stream-beirut-biggest-100324756.html?fr=sycsrp_catchall",
+          "snippet": "5 hours ago · BEIRUT (AP) — Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstration in weeks in Beirut as a power struggle between the two ..."
+        },
+        {
+          "title": "Hezbollah stages largest ever anti-government protests as ...Tens of thousands of Hezbollah supporters stage mass protest ...Hezbollah supporters stream into Beirut for anti-government ...Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+          "snippet": "16 hours ago · More than 150,000 Hezbollah supporters have rallied in central Beirut, with many gathered near the Lebanese prime minister's office on Sunday after almost three weeks of protests and roadblocks ... 1 hour ago · Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies. The crowds waved the group's ... 2 hours ago · Thousands of supporters of the Lebanese militant group Hezbolla"
+        },
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest ...",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "snippet": "1 hour ago · Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies. The crowds waved the group's ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä noin 200 000 mielenosoittajasta (Lähteet 1 ja 2), mielenosoitusten kohteena olevasta hallinnosta sekä siitä, että protestit ovat jatkuneet lähes kolme viikkoa (Lähde 4).\n2. **Ristiriidat:** Lähteissä ei mainita ampumista tai kuolemantapausta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut yksityiskohdat, kuten Yhdysvaltojen ja Israelin lippujen polttaminen/polkeminen sekä Hizbollahin johtajan puhe. Myös hallinnon sitoutuminen aseistamiseen ja USA:n painostus puuttuvat lähteistä.\n4. **Yhtenevyys:** Lähteet ovat pääosin yhteneviä, vaikka osallistujamäärät vaihtelevat \"kymmenistä tuhansista\" 200 000:een.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se sisältää vakavia väitteitä väkivallasta ja kuolemista, joita mikään annetuista lähteistä ei vahvista. Lisäksi se esittää poliittisia johtopäätöksiä (aseistaminen ja USA:n painostus), joille ei löydy tukea vertailulähteistä. Artikkeli vaikuttaa yhdistelevän totta ja perusteettomia väitteitä."
+    }
+  }
+}

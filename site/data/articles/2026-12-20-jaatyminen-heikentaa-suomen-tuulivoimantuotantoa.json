@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-jaatyminen-heikentaa-suomen-tuulivoimantuotantoa",
+  "title": "Jäätyminen heikentää Suomen tuulivoimantuotantoa",
+  "summary": "Suomen tuulivoimantuotanto on sakannut lapojen jäätymisen vuoksi, ja Nordpoolin mukaan noin 650 megawattia tehoa on ollut poissa käytöstä sunnuntai-iltana. Erityisesti Niinimäen ja Lestijärven tuulipuistot toimivat vain murto-osalla maksimikapasiteetistaan, sillä sisämaan puistot ovat alttiimpia jäätymiselle ja lapalämmitysten toimivuudessa on ollut haasteita. Tilanteen odotetaan helpottavan maan etelä- ja länsiosissa sään lauhtumisen ja vesisateiden myötä, mutta Pohjanmaalla ja Pohjois-Pohjanmaalla jäätymisongelmat voivat jatkua sään pakastuessa maanantai-iltana.",
+  "created_at": "2026-12-20T16:04:26Z",
+  "date": "2026-12-20",
+  "time": "17:35",
+  "published_at": "2026-12-20T17:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-20_f22d4c47.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-20",
+      "time": "17:35",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3288880754&src=rss",
+      "text": "Suomen tuulivoimatuotanto sakkaa tällä hetkellä jäätymisen vuoksi.\nSähköpörssi Nordpoolin markkinatiedotteiden mukaan tuulivoimaa oli sunnuntai-iltana poissa pelistä noin 650 megawattia.\nEsimerkiksi Niinimäen ja Lestijärven tuulipuistot toimivat nyt vain noin 10–20 prosentin tehoilla maksimikapasiteetistaan.\nSää on lauhtumassa, joten tilanne voi helpottaa pian.\nLavat käyvät korkeuksissa\nLestijärven tuulipuisto Keski-Pohjanmaalla toimii nyt hieman yli neljänneksellä maksimikapasiteetistaan eli noin 100 megawatin teholla. Turbiineja on puistossa 69.\nSisämaassa oleva puisto on rannikkoa alttiimpi jäätymisefektille, sanoo Kymppivoiman toimitusjohtaja Anders Renvall.\nTurbiinien lapoihin kertyy jäätä, joka hidastaa tai pysäyttää tuotannon.\nLapa käy jopa 300 metrin korkeudessa, jossa lämpötila on maan tasoa matalampi.\n– Riittää, että jäätä kertyy lapojen kärkeen, niin teho voi jo laskea paljon, Renvall sanoo.\nJäätä kertyy etenkin, kun ilmassa on tietty määrä kosteutta, lämpötila on alhainen ja tuuli heikko. Kovalla tuulella jäätä ei pääse muodostumaan.\nJäisten olosuhteiden alkaminen on ennustettavissa, mutta kestoa on hankalampi arvioida.\n– En osaa sanoa, kauanko tämä tilanne jatkuu.\nTurbiinien lapalämmitys ei ole laajasti käytössä Lestijärven puistossa. Lämmityksen toimivuuksissa on ollut haasteita, Renvall sanoo.\nOngelma voi jo helpottaa\nNiinimäen tuulipuistossa Pieksämäellä on 22 tuuliturbiinia. Puisto pyörii nyt 15 megawatin teholla. Maksimikapasiteetti olisi 130 megawattia.\nJäätymisen lisäksi tähän vaikuttavat käynnissä olevat turbiinien huoltotyöt, kertoo Helenin tuontanto-omaisuuden johtava päällikkö Petri Polvilampi.\n– Niin sanottu lievä jäätymisennuste on annettu, mutta tämä ei vaikuta laajalta ongelmalta. Meillä on paljon tuulta käytössä.\nHuomenna maan etelä- ja länsiosaan saapuu vesisateita, jotka sään lauhtumisen ohella helpottavat tilannetta, arvioi meteorologi Elias Paakkanen.\nJäätävät sateet voivat myös kerryttää jäätä turbiinien lapoihin. Pohjanmaalla ja Pohjois-Pohjanmaalla sade muuttuu maanantai-iltaa kohti lumisemmaksi ja sää pakastuu.\n– Vaasan pohjoispuolella jäätymisongelma voi vielä jatkua, mutta eteläpuolella helpottaa, jos sitä on edes ollut. Paakkanen sanoo.\nVoimakkaita tuulia ei ole tiedossa. Keskituuli on voimakkaimmillaan kohtalaista tai navakkaa.\nSuomen yhteenlaskettu tuulivoimakapasiteetti on alan etujärjestön mukaan noin 9 500 megawattia.",
+      "original_title": "Suomen tuulivoima takkuaa nyt, kun lavat jäätyvät – kestoa on vaikeaa ennustaa (Yle)",
+      "file": "highfikotimaa_2026-12-20_f22d4c47.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi ajankohtaisesta tapahtumasta neutraalisti ja perustuu faktatietoihin sekä asiantuntijoiden suoriin lainauksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi ajankohtaisesta tapahtumasta neutraalisti ja perustuu faktatietoihin sekä asiantuntijoiden suoriin lainauksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Nord Pool",
+        "url": "https://en.wikipedia.org/wiki/Nord_Pool"
+      },
+      {
+        "title": "Anders Johan Sjögren",
+        "url": "https://en.wikipedia.org/wiki/Anders_Johan_Sj%C3%B6gren"
+      },
+      {
+        "title": "Helen",
+        "url": "https://en.wikipedia.org/wiki/Helen"
+      },
+      {
+        "title": "2022 Finnish Cup",
+        "url": "https://en.wikipedia.org/wiki/2022_Finnish_Cup"
+      },
+      {
+        "title": "Wind power in Finland",
+        "url": "https://en.wikipedia.org/wiki/Wind_power_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nordpoolin markkinatiedotteiden mukaan tuulivoimaa oli sunnuntai-iltana poissa käytöstä noin 650 megawattia.",
+        "Lestijärven tuulipuistossa on 69 turbiinia ja se toimii tällä hetkellä noin 100 megawatin teholla.",
+        "Niinimäen tuulipuistossa on 22 turbiinia, ja sen maksimikapasiteetti on 130 megawattia.",
+        "Niinimäen tuulipuisto pyörii tällä hetkellä 15 megawatin teholla.",
+        "Lestijärven tuulipuistossa lapalämmitys ei ole laajasti käytössä."
+      ],
+      "queries": [
+        "Nordpool wind power outage Sunday 650 MW",
+        "Lestijärvi wind farm capacity and current power",
+        "Niinimäki wind farm maximum capacity turbines",
+        "Niinimäki wind farm current power output",
+        "Lestijärvi wind farm blade heating system"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
