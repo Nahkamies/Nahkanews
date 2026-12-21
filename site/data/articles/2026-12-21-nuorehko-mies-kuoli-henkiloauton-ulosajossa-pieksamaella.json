@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-nuorehko-mies-kuoli-henkiloauton-ulosajossa-pieksamaella",
+  "title": "Nuorehko mies kuoli henkilöauton ulosajossa Pieksämäellä sunnuntai-iltana",
+  "summary": "Nuorehko mieskuoli sunnuntai-iltana ennen kello 19.00 tapahtuneessa liikenneonnettomuudessa Pieksämäen Vehmaskylässä. Henkilöauto suistui kantatie 72:lla Pieksämäen suunnasta tullessaan tieltä ojaan kyljelleen noin kilometrin päässä Virtasalmen risteyksestä. Kuljettaja oli autossa yksin, ja Itä-Suomen poliisilaitos tutkii tapausta liikenneturvallisuuden vaarantamisena.",
+  "created_at": "2026-12-21T00:02:17Z",
+  "date": "2026-12-21",
+  "time": "01:05",
+  "published_at": "2026-12-21T01:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa",
+    "Etelä-Savo"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-21_336fd3cf.txt",
+    "highfietelasavo_2026-12-21_f9676de3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "01:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3288993412&src=rss",
+      "text": "Yksi ihminen kuoli liikenneonnettomuudessa Pieksämäen Vehmaskylässä sunnuntai-iltana, kertoo Itä-Suomen poliisilaitos.\nOnnettomuus tapahtui ennen iltaseitsemää 72-tiellä, kun Pieksämäen suunnalta ajanut henkilöauto suistui tieltä ja ajautui ojaan kyljelleen. Onnettomuus tapahtui noin kilometrin päässä Virtasalmen risteyksestä.\nAutossa ollut nuorehko mieskuljettaja kuoli onnettomuudessa. Tapausta tutkitaan liikenneturvallisuuden vaarantamisena.",
+      "original_title": "Mies kuoli liikenne­onnettomuudessa Pieksämäellä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_336fd3cf.txt"
+    },
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-21",
+      "time": "01:05",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3288993450&src=rss",
+      "text": "Nuorehko mies kuoli henkilöauton ulosajossa Pieksämäen Vehmaskylässä sunnuntai-iltana.\nPoliisin mukaan Pieksämäen suunnasta tullut auto suistui tieltä kantatie 72:lla noin kilometri ennen Virtasalmen risteystä ja päätyi kulkusuunnassaan vasemmalle ojaan kyljelleen. Kuljettaja oli autossa yksin.\nPoliisi sai ilmoituksen onnettomuudesta hieman ennen iltaseitsemää.\nPoliisi tutkii ulosajoa liikenneturvallisuuden vaarantamisena.",
+      "original_title": "Mies kuoli ulosajossa Pieksämäellä (Yle)",
+      "file": "highfietelasavo_2026-12-21_f9676de3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit ovat neutraaleja, lyhyitä ja faktapohjaisia raportteja poliisin antamista tiedoista ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit ovat neutraaleja, lyhyitä ja faktapohjaisia raportteja poliisin antamista tiedoista ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Pieksämäki",
+        "url": "https://en.wikipedia.org/wiki/Pieks%C3%A4m%C3%A4ki"
+      },
+      {
+        "title": "Mikkelin maalaiskunta",
+        "url": "https://en.wikipedia.org/wiki/Mikkelin_maalaiskunta"
+      },
+      {
+        "title": "Virtasalmi",
+        "url": "https://en.wikipedia.org/wiki/Virtasalmi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nuorehko mies kuoli henkilöauton ulosajossa Pieksämäen Vehmaskylässä sunnuntai-iltana.",
+        "Onnettomuus tapahtui kantatiellä 72 noin kilometrin päässä Virtasalmen risteyksestä.",
+        "Auto ajoi Pieksämäen suunnasta ja suistui ojaan kyljelleen.",
+        "Poliisi sai ilmoituksen onnettomuudesta hieman ennen kello 19.00.",
+        "Poliisi tutkii tapausta liikenneturvallisuuden vaarantamisena."
+      ],
+      "queries": [
+        "liikenneonnettomuus Pieksämäki Vehmaskylä sunnuntai",
+        "kantatie 72 Virtasalmen risteys onnettomuus",
+        "poliisi liikenneturvallisuuden vaarantaminen Pieksämäki"
+      ],
+      "results": [
+        {
+          "title": "Tilanne käynnissä Pieksämäellä: Liikenneonnettomuus sulkenut ...",
+          "url": "https://tilannemedia.fi/tilanne-kaynnissa-pieksamaella-liikenneonnettomuus-sulkenut-toisen-ajokaistan-mikkelintiella-tiedotusvastuu-poliisilla/",
+          "snippet": "1 day ago · Pieksämäellä Mikkelintiellä, eli kantatiellä 72 on tapahtunut sunnuntaina 20. joulukuuta illalla liikenneonnettomuus, josta aiheutuu haittaa liikenteelle."
+        },
+        {
+          "title": "Liikenneonnettomuus Tihusniementie, Pieksämäki 29.11.",
+          "url": "https://halytyskartta.fi/tapahtuma/otiedote-4194/liikenneonnettomuus-tihusniementie-pieksamaki-29-11-2026/",
+          "snippet": "Nov 29, 2026 · Liikenneonnettomuus, Tihusniementie, Pieksämäki 29.11.2026 klo 12.53. Pelastuslaitos sai hälytyksen tieliikenneonnettomuus - tehtävälle. Tarkempi paikka: Tihusn"
+        },
+        {
+          "title": "Tilannehuone.fi - Pieksämäki: Liikenneonnettomuus, 07.09.2026 ...",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=961084cd59f4bb20de4b03b861638d6e",
+          "snippet": "Sep 7, 2026 · Tie 9, Suonenjoki, Pieksämäki. Ensitiedote liikenneonnettomuudesta."
+        },
+        {
+          "title": "Tilannehuone.fi - Pieksämäki: Liikenneonnettomuus, 09.09.2026 ...",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=5d16f6b8f076df5ea1cff5661dde3d2c",
+          "snippet": "Sep 9, 2026 · Pieksämäellä Juvantiellä hakeajoneuvoyhdistelmän perävaunu kaatui ojaan. Vetoauto on saatu irrotettua, ja henkilöautoliikenne pääsee onnettomuuspaikan ohi yhtä kaistaa pitkin.Pelastuslaitos ohjaa liikennettä. Liikenne voidaan joutua katkaisemaan kokonaan perävaunun noston ajaksi. Henkilövahinkoja ei"
+        },
+        {
+          "title": "Yksi ihminen kuoli liikenneonnettomuudessa Pieksämäellä",
+          "url": "https://yle.fi/a/74-20259601",
+          "snippet": "Nov 29, 2026 · Etelä-Savossa Pieksämäellä sattui sunnuntaina noin kello 13.00 vakava liikenneonnettomuus. Onnettomuudessa kuoli yksi ihminen. Tihusniementiellä sattuneessa kahden henkilöauton välisessä nokkakolarissa oli osallisena kolme ihmistä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Yle-lähde tukee lähes kaikkia väittämät: kuolemantapaus, paikka (Vehmaskylä, kantatie 72, Virtasalmen risteys), ajankohta (sunnuntai-ilta ennen klo 19), tapahtumakulku (ulosajo ojaan kyljelleen) ja tutkintaperuste (liikenneturvallisuuden vaarantaminen). Myös Lähde 1 vahvistaa onnettomuuden sijainnin ja ajankohdan.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja Yle-lähteen kanssa. Muut lähteet (2–5) käsittelevät eri onnettomuuksia eri päivinä ja paikoissa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Yle-lähteessä mainittu tieto siitä, että kuljettaja oli autossa yksin ja auto päätyi ojaan kulkusuunnassaan vasemmalle.\n4. **Lähteiden yhtenevyys:** Yle-lähde ja Lähde 1 ovat yhteneviä. Lähteet 2–5 kuvaavat täysin eri tapahtumia (eri päivämäärät, kuten vuosi 2026 tai eri tiet), eivätkä ne liity tarkasteltavaan tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä se on lähes sanasta sanaan yhtenevä toisen uutislähteen (Yle) kanssa. Se on tiivistelmä samasta tapahtumasta."
+    }
+  }
+}
