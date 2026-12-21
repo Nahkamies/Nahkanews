@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-17-vuotiasta-epaillaan-tapon-yrityksesta-ja",
+  "title": "17-vuotiasta epäillään tapon yrityksestä ja pahoinpitelystä Turussa",
+  "summary": "Lounais-Suomen poliisi epäilee 17-vuotiasta poikaa tapon yrityksestä ja pahoinpitelystä väkivallanteon seurauksena, joka tapahtui Kivikartiontiellä sijaitsevassa asunnossa lauantain ja sunnuntain vastaisena yönä. Poliisin mukaan epäilty puukotti tai yritti puukottaa asunnossa olleita ihmisiä sekä potki ja löi heitä. Uhrit ja epäilty tunsivat toisensa entuudestaan, ja tutkinnanjohtaja komisario Juhani Malmbergin mukaan asunnossa käytetyt päihteet vaikuttivat oletettavasti tapahtumien kulkuun.",
+  "created_at": "2026-12-21T13:09:17Z",
+  "date": "2026-12-21",
+  "time": "14:30",
+  "published_at": "2026-12-21T14:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_acd89e67.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "14:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289226522&src=rss",
+      "text": "Kotimaa\n17-vuotiasta epäillään tapon yrityksestä Turussa\nPoliisi kertoo lisää sunnuntain vastaisen yön väkivallanteosta Turussa.\nPoliisi epäilee 17-vuotiasta nuorta tapon yrityksestä ja pahoinpitelystä Turussa.\nKivikartiontiellä sijaitsevassa asunnossa tapahtui lauantain ja sunnuntain vastaisena yönä väkivallanteko, josta poliisi tiedotti niukkasanaisesti sunnuntaina. Maanantain tiedotteessaan poliisi kertoo lisää tapahtumista.\nPoliisin käsityksen mukaan 17-vuotias poika puukotti tai yritti puukottaa asunnossa olleita ihmisiä. Lisäksi pojan epäillään potkineen ja lyöneen muita.\nTutkinnanjohtaja, komisario Juhani Malmberg Lounais-Suomen poliisista kertoo, että asunnossa olleet ihmiset tunsivat toisensa entuudestaan.\n– Asunnossa oli käytetty päihteitä, mikä oletettavasti on vaikuttanut tapahtumien kulkuun, Malmberg lisää.",
+      "original_title": "17-vuotiasta epäillään tapon yrityksestä Turussa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-21_acd89e67.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Kotipelto",
+        "url": "https://en.wikipedia.org/wiki/Kotipelto"
+      },
+      {
+        "title": "List of airports by ICAO code: SQ",
+        "url": "https://en.wikipedia.org/wiki/List_of_airports_by_ICAO_code%3A_SQ"
+      },
+      {
+        "title": "Kaisaniemi Park",
+        "url": "https://en.wikipedia.org/wiki/Kaisaniemi_Park"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "17-vuotiasta poikaa epäillään tapon yrityksestä ja pahoinpitelystä Turussa.",
+        "Väkivallanteko tapahtui lauantain ja sunnuntain vastaisena yönä Kivikartiontiellä sijaitsevassa asunnossa.",
+        "Epäilty puukotti tai yritti puukottaa asunnossa olleita ihmisiä sekä potki ja löi muita.",
+        "Asunnossa olleet ihmiset tunsivat toisensa entuudestaan.",
+        "Asunnossa oli käytetty päihteitä."
+      ],
+      "queries": [
+        "tapon yritys pahoinpitely Turku 17-vuotias",
+        "Kivikartiontie Turku väkivaltatapaus",
+        "puukotus Turku Kivikartiontie"
+      ],
+      "results": [
+        {
+          "title": "Turun isku 2017 – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Turun_isku_2017",
+          "snippet": "Turun isku tehtiin 18. elokuuta 2017 Turussa. Se oli ensimmäinen jihadistisessa tarkoituksessa tehty islamistinen terroriteko Suomessa. [4][5][6][7][8] Kahdella keittiöveitsellä tehdyn iskun uhreja oli kymmenen henkilöä, joista kaksi kuoli."
+        },
+        {
+          "title": "Kivikartiontie 3 - Kupittaa, Turku | Oikotie Asunnot",
+          "url": "https://asunnot.oikotie.fi/talo/kivikartiontie-3-turku/176549",
+          "snippet": "Oikotieltä löydät helposti alueesi aktiiviset välittäjät. Voit katsoa tarkempia tietoja välittäjistä ja lähettää useammalle tarjouspyynnön veloituksetta. Tarkista helposti talon Kivikartiontie 3, 20720 hinta-arviot, vapaat asunnot ja perustiedot. Tilaa ilmoitukset uusista kohteista sähköpostiisi."
+        },
+        {
+          "title": "63 m² Kivikartiontie 5 C, 20720 Turku Kerrostalo 3h ...",
+          "url": "https://asunnot.oikotie.fi/vuokra-asunnot/turku/24806630",
+          "snippet": "Perustiedot Sijainti Kivikartiontie 5 C, 20720Turku Kaupunginosa Luolavuori Kohdenumero 10142174 Kerros 3 / 8 Asuinpinta-ala 63 m² Kokonaispinta-ala 63 m² Huoneiston kokoonpano 3h+k+kph+lasitettu p Huoneita 3 Kunto Tyydyttävä Lisätietoa vapautumisesta"
+        },
+        {
+          "title": "Kivikartiontie, Turku - Vuokra Kerrostalo | Qasa",
+          "url": "https://qasa.com/fi/fi/home/1495677",
+          "snippet": "Kerrostalo vuokralle kohteessa Turku - 2 huonetta, 45 m². Vuokraa seuraava kotisi turvallisesti Qasan kautta."
+        },
+        {
+          "title": "Kivikartiontie 3 F - Myydään Kerrostalo - 2 h - Luolavuori ...",
+          "url": "https://www.etuovi.com/kohde/80521236",
+          "snippet": "Nyt myyntiin upeilla materiaaleilla kauttaaltaan remontoitu kulmahuoneisto erinomaiselta sijainnilta aivan keskustan kupeesta. Huoneiston eteisestä avautuu kulku tilavaan makuuhuoneeseen. Makuuhuone tarjoaa runsaasti säilytystilaa suurten kaapistojen ansiosta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue artikkelin väitteitä rikoksesta, epäillystä tai poliisin tiedotteista.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele samaa aihetta.\n3. **Puutteet:** Lähteet eivät tarjoa lisätietoja tapauksesta. Lähde 1 käsittelee vuoden 2017 terrori-iskua, joka on eri tapahtuma. Lähteet 2–5 ovat kiinteistöilmoituksia Kivikartiontien asunnoista.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä; ne koostuvat yhdestä Wikipedia-artikkelista ja neljästä asuntomainoksesta.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat täysin epäolennaisia uutisen sisällön suhteen (asuntomainokset ja vanha terrori-isku), eivätkä ne toimi todisteina artikkelin väitteiden oikeellisuudesta. Artikkeli vaikuttaa uutiselta, mutta sille ei ole tarjottu asianmukaisia vahvistuslähteitä (kuten poliisin tiedotteita tai muita uutismedioita)."
+    }
+  }
+}

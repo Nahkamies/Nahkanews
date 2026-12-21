@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-venaja-kiistaa-yhdysvaltojen-vaitteet-serbian",
+  "title": "Venäjä kiistää Yhdysvaltojen väitteet Serbian räjähdetehtaan iskun takana olleesta GRU:sta",
+  "summary": "Venäjän elinkeinoministeri Maxim Reshetnikov on kutsunut \"informaatiohyökkäykseksi\" The New York Timesin raportoimia Yhdysvaltain tiedustelutietoja, joiden mukaan Venäjän sotilastiedustelu GRU olisi iskun takana. Kyseessä on 12. joulukuuta Belgradin lähellä tapahtunut räjähdys ja tulipalo, joka vaati vähintään 16 kuolonuhria ja noin 1 700–1 800 loukkaantunutta. Tehtaalta oli määrä lähteä 14. joulukuuta 16 tonnin räjähdekuljetus tshekkiläisen STV Groupin kautta, ja Venäjä on väittänyt saaneensa aiemmin vakuutuksen, ettei materiaalia toimiteta Ukrainaan. Serbia on todennut onnettomuuden syyn olevan edelleen epäselvä.",
+  "created_at": "2026-12-21T13:12:42Z",
+  "date": "2026-12-21",
+  "time": "14:15",
+  "published_at": "2026-12-21T14:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_dc11b509.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "14:15",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289221730&src=rss",
+      "text": "Venäjä ei pidä amerikkalaisten väitteistä.\nSerbian suuren räjähdyksen syy on edelleen hämärän peitossa.\nVenäjän elinkeinoministerin Maxim Reshetnikovin mukaan lännessä yritetään tuhota Venäjän ja Serbian välit, kertoo Reuters.\nVenäläisministerin kommentti liittyy The New York Timesin lauantaina kertomaan Yhdysvaltain tiedustelutietoon, jonka mukaan iskun takana on Venäjän sotilastiedusteluosasto GRU.\nReshetnikov ei kiistänyt, muttei vahvistanutkaan yhdysvaltalaislehden tietoja. Reshetnikov kutsui länsimaisen median uutisointia aiheesta \"informaatiohyökkäykseksi\".\nMinisterin mukaan Venäjä sai aiemmin Serbialta vakuutuksen, että tehtaalla valmistettuja ammuksia ja räjähteitä ei toimiteta Ukrainaan.\nLue lisää: USA:n tiedustelun arvio: Venäjän vakoojat Serbian tehdasräjähdysten takana\nTästä on kyse\nSerbiassa lähellä Belgradia sijaitsevassa räjähdetehtaassa tapahtui 12. joulukuuta räjähdys ja siitä seurannut tuhoisa tulipalo.\nOnnettomuudessa kuoli ainakin 16 ihmistä ja eri arvioiden mukaan loukkaantui 1700–1 800 ihmistä.\nTiedossa on, että tehtaalta piti lähteä 14. joulukuuta 16 tonnin räjähdekuljetus.\nLue lisää: NYT: Serbian räjähdetehdas toimitti materiaalia myös Ukrainaan\nTehtaalla syttyi massiivinen tulipalo räjähdyksen jälkeen.\nJulkisessa tiedossa ei ole, mikä kuljetuksen määränpää olisi ollut, mutta kuljetuksesta olisi vastannut tshekkiläinen STV Group. Kyseinen yritys on yksi merkittävimmistä ammusten toimittajista Ukrainaan.\nJulkisuuteen Serbia on todennut, että onnettomuuden syy on edelleen epäselvä. Venäläisdiplomaatit taas ovat kiistäneet Venäjän osallisuuden räjähdykseen täysin.",
+      "original_title": "Näin Venäjä vastaa väitteisiin Serbian räjähdyksestä (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-21_dc11b509.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti eri osapuolten (Venäjä, USA, Serbia) väitteistä ja tapahtumien kulusta ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti eri osapuolten (Venäjä, USA, Serbia) väitteistä ja tapahtumien kulusta ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Serbia",
+        "url": "https://en.wikipedia.org/wiki/Serbia"
+      },
+      {
+        "title": "Maxim Reshetnikov",
+        "url": "https://en.wikipedia.org/wiki/Maxim_Reshetnikov"
+      },
+      {
+        "title": "Gru",
+        "url": "https://en.wikipedia.org/wiki/Gru"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "STV Group",
+        "url": "https://en.wikipedia.org/wiki/STV_Group"
+      },
+      {
+        "title": "Belgrade",
+        "url": "https://en.wikipedia.org/wiki/Belgrade"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Serbiassa sijaitsevassa räjähdetehtaassa tapahtui 12. joulukuuta räjähdys ja tulipalo.",
+        "Onnettomuudessa kuoli vähintään 16 ihmistä ja loukkaantui 1700–1800 ihmistä.",
+        "Tehtaalta oli määrä lähteä 14. joulukuuta 16 tonnin räjähdekuljetus, josta vastasi tšekkiläinen STV Group.",
+        "The New York Times on raportoinut Yhdysvaltain tiedustelutiedon mukaan Venäjän sotilastiedusteluosasto GRU:n olevan iskun takana.",
+        "Venäjän elinkeiniministeri Maxim Reshetnikov on väittänyt Venäjän saaneen Serbialta vakuutuksen, ettei tehtaalla valmistettuja ammuksia ja räjähteitä toimiteta Ukrainaan."
+      ],
+      "queries": [
+        "Serbia explosives factory explosion December 12",
+        "Serbia explosives factory explosion casualties",
+        "STV Group Serbia explosives shipment December 14",
+        "GRU attack Serbia explosives factory New York Times",
+        "Maxim Reshetnikov Serbia Ukraine ammunition assurance"
+      ],
+      "results": [
+        {
+          "title": "2026 Barič explosions - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Barič_explosions",
+          "snippet": "Dec 12, 2026 · On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. [2] The plant mainly recycled high explosive material removed from old munitions."
+        },
+        {
+          "title": "At least 14 killed, more than 1,700 injured after huge blasts ...Serbia factory blast: What we know about the disaster and its ...Hundreds injured and others killed after massive blasts rip ...See the devastating aftermath of blasts at a Serbian defense ...What to know about deadly blasts in Serbia ",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "snippet": "Dec 12, 2026 · A series of powerful blasts at an explosives factory in Serbia early Saturday killed at least 14 people and injured more than 1,770, ripping through houses and forcing evacuations. It was not... Dec 12, 2026 · At least 11 people have been killed and more than 1,700 injured after a series of powerful explosions ripped through a state-owned explosives factory near the Serbian capital, Belgrade,... Dec 12, 2026 · At least 600 people have been injured and others killed after massive b"
+        },
+        {
+          "title": "Serbia factory blast: What we know about the disaster and its ...",
+          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
+          "snippet": "Dec 12, 2026 · At least 11 people have been killed and more than 1,700 injured after a series of powerful explosions ripped through a state-owned explosives factory near the Serbian capital, Belgrade,..."
+        },
+        {
+          "title": "See the devastating aftermath of blasts at a Serbian defense ...",
+          "url": "https://www.usatoday.com/picture-gallery/news/world/2026/12/12/serbia-explosion-emergency-photo/93207884007/",
+          "snippet": "Dec 12, 2026 · Serbia declared three days of mourning on December 12, 2026 after blasts at an explosives factory levelled homes and buildings near Belgrade, killing 11 people and injuring more than 1,700."
+        },
+        {
+          "title": "What to know about deadly blasts in Serbia | AP News",
+          "url": "https://apnews.com/article/serbia-explosion-baric-what-to-know-ef9bfc916447106c3e0c51f2b53d9759",
+          "snippet": "Dec 12, 2026 · A major explosion at an explosives factory in Baric, near Serbia’s capital, early Saturday killed several people, injured around 700 and damaged nearby homes, forcing evacuations."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat räjähdyksen tapahtuneen 12. joulukuuta Belgradin lähellä sijaitsevassa räjähdetehtaassa ja että loukkaantuneiden määrä oli yli 1 700.\n2. **Ristiriidat:** Kuolleiden määrässä on ristiriita: artikkeli väittää vähintään 16 kuollutta, kun taas lähteet mainitsevat luvut 11, 14 tai \"useita\".\n3. **Puutteet:** Lähteet eivät mainitse artikkelissa esiintyviä poliittisia väitteitä (Venäjän ja USA:n väliset syytökset, GRU, Maxim Reshetnikov, STV Group tai Ukrainaan suuntautuvat kuljetukset). Lähteet keskittyvät onnettomuuden välittömiin seurauksiin ja sijaintiin (Barič).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtumasta, mutta niiden antamat uhriluvut vaihtelevat (kuolleet 11–14, loukkaantuneet 700–1 770), mikä on tyypillistä tuoreissa uutisraporteissa.\n5. **Yleisarvio:** Artikkeli on **osittain epäluotettava tai tarkistamaton**. Vaikka perusfaktat räjähdyksestä täsmäävät, lähteet eivät vahvista artikkelin keskeisintä poliittista sisältöä (vakoojasyytökset). Lisäksi artikkelissa mainittu päivämäärä (12. joulukuuta) ja lähteiden vuosiluku (2026) viittaavat siihen, että kyseessä on joko fiktiivinen skenaario tai tulevaisuuteen sijoittuva teksti, sillä vuosi 2026 ei ole vielä koittanut."
+    }
+  }
+}

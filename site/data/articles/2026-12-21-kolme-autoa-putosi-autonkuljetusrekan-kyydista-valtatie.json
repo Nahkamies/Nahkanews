@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kolme-autoa-putosi-autonkuljetusrekan-kyydista-valtatie",
+  "title": "Kolme autoa putosi autonkuljetusrekan kyydistä valtatie 19:llä Seinäjoella",
+  "summary": "Maanantaina kello 14 jälkeen Seinäjoen lentokentän läheisyydessä tapahtui onnettomuus, jossa kolme kuljetuksessa ollutta henkilöautoa putosi autonkuljetuslavetilta ojaan. Lavetti jäi onnettomuuden seurauksena kyljelleen tielle. Etelä-Pohjanmaan pelastuslaitos vahvisti tapahtuneen, ja onnettomuudesta ei aiheutunut henkilövahinkoja.",
+  "created_at": "2026-12-21T13:04:32Z",
+  "date": "2026-12-21",
+  "time": "14:55",
+  "published_at": "2026-12-21T14:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_1d8536c9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "14:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289235787&src=rss",
+      "text": "Yousuf Tareen oli maanantaina päivällä perheensä kanssa matkalla Pietarsaaresta Helsinkiin, kun valtatie 19:llä Seinäjoella näkyi yhtäkkiä paljon pysähtyneitä autoja.\n– On sateista ja aika huono sää, niin oli aluksi vaikea nähdä, mitä on tapahtunut, Tareen kertoo.\nTien sivussa näkyi pysähdyksissä ollut rekka.\n– Huomasin yhtäkkiä, että kolme autoa oli lumessa. Menimme isäni kanssa ulos autosta vähän katsomaan tilannetta.\nPian hän tajusi, että autot olivat pudonneet niitä kuljettaneen rekan kyydistä.\nOnnettomuus tapahtui Seinäjoen lentokentän läheisyydessä.\nEtelä-Pohjanmaan pelastuslaitos vahvistaa tapahtuneen.\nPelastuslaitokselta kerrottiin tapahtumapaikalta, että kolme kuljetuksessa ollutta henkilöautoa on pudonnut autonkuljetuslavetilta ojaan. Lavetti makasi tiellä kyljellään kello 14:n jälkeen.\nOnnettomuudesta ei aiheutunut henkilövahinkoja.",
+      "original_title": "Kolme autoa putosi rekan kyydistä valtatiellä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_1d8536c9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta onnettomuudesta tukeutuen silminnäkijään ja pelastuslaitoksen vahvistukseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta onnettomuudesta tukeutuen silminnäkijään ja pelastuslaitoksen vahvistukseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Tareen",
+        "url": "https://en.wikipedia.org/wiki/Tareen"
+      },
+      {
+        "title": "Seinäjoki",
+        "url": "https://en.wikipedia.org/wiki/Sein%C3%A4joki"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Jakobstad",
+        "url": "https://en.wikipedia.org/wiki/Jakobstad"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kolme henkilöautoa putosi autonkuljetuslavetilta ojaan.",
+        "Onnettomuus tapahtui maanantaina kello 14 jälkeen.",
+        "Tapahtumapaikka oli valtatie 19 Seinäjoen lentokentän läheisyydessä.",
+        "Autonkuljetuslavetti makasi tiellä kyljellään.",
+        "Onnettomuudesta ei aiheutunut henkilövahinkoja."
+      ],
+      "queries": [
+        "auto-onnettomuus valtatie 19 Seinäjoen lentokenttä",
+        "autonkuljetuslavetti kaatuminen valtatie 19 Seinäjoki"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

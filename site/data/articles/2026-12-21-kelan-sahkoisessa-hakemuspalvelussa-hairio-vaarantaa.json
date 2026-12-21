@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kelan-sahkoisessa-hakemuspalvelussa-hairio-vaarantaa",
+  "title": "Kelan sähköisessä hakemuspalvelussa häiriö vaarantaa yleistuen ja asumistuen maksamisen ennen joulua",
+  "summary": "Kelan yleistuen ja yleisen asumistuen sähköisessä hakemuspalvelussa on esiintynyt maanantaista lähtien häiriö, joka on estänyt monia tekemästä hakemusta. Jotta tuet ehtisivät maksettavaksi keskiviikoksi, hakemuksen olisi pitänyt olla perillä maanantaina, mikä on aiheuttanut huolta erityisesti työttömien keskuudessa. Häiriötä ei ollut korjattu vielä maanantai-iltapäivään mennessä, ja osa asiakkaista on joutunut jättämään hakemukset puhelimitse. Toukokuussa voimaan tullut yleistuki yhdistää entisen peruspäivärahan ja työmarkkinatuen, ja uudistuksen arvioidaan koskettavan yli 320 000 ihmistä.",
+  "created_at": "2026-12-21T13:13:15Z",
+  "date": "2026-12-21",
+  "time": "14:15",
+  "published_at": "2026-12-21T14:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_a7914e47.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "14:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289221649&src=rss",
+      "text": "Moni työtön on huolissaan, ehtiikö työttömille maksettava yleistuki tilille ennen joulua. Kela kertoi maanantaina, että kello 00.06 yleistuen ja yleisen asumistuen hakemuksessa havaittiin häiriö, jonka vuoksi hakemus on osittain poissa käytöstä. Häiriötä ei ollut saatu korjattua vielä iltapäivällä kahdelta.\nJotta tuet voisivat ehtiä keskiviikoksi tilille, hakemus pitäisi tehdä maanantaina, Kelan sivuilla kerrotaan.\nIlta-Sanomat on saanut paljon yhteydenottoja ihmisiltä, jotka ovat huolissaan, ehtivätkö he saada tukirahat ennen joulua.\n– Yritin kymmenen minuutin välein katsoa, toimiiko lomake, yksi Ilta-Sanomiin yhteyttä ottanut kertoo.\nHän ei halua esiintyä jutussa nimellään.\nLisäksi hän yritti soittaa kymmeniä kertoja Kelan asiakaspalveluun. Facebookista hän luki vinkin, että jos suomenkieliseen palveluun ei pääse läpi, kannattaa soittaa englanninkieliseen numeroon.\n– Sitä kautta pääsin äsken läpi, hän kertoo.\nPuhelimessa hän jätti hakemuksen virkailijalle. Hänelle ei osattu kertoa, kauanko käsittelyssä kestää. Iltapäivällä hän oli kirjautunut OmaKela-palveluun, jossa hakemus näkyi.\n– Siellä lukee, että käsittely kestää 3–5 päivää.\n– Se on herran hallussa, että ehtiikö joku katsoa sitä.\nRahatilanne ennen joulua on tiukka.\n– Totta kai sitä on laskeskellut niin, että se [yleistuki] ehtisi jouluksi.\nRuokaa hänen kaapeistaan löytyy, mutta vaikutusta tuen puuttumisella olisi jouluun.\n– Emme me nälkään kuole, mutta kyllähän se vaikuttaa tarjottaviin ja loppuhetken lahjoihin, joita olin ajatellut hommata.\nHän kertoo ymmärtäneensä, että osalla hakemus olisi toiminut ainakin jossain vaiheessa yöllä.\n– Itse pystyin klikkaamaan sitä linkkiä, mutta koko sivusto meni jumiin.\nYleistuki tuli voimaan toukokuussa. Tuki yhdistää entisen peruspäivärahan ja työmarkkinatuen. Keväällä arvioitiin, että uudistus koskee yli 320 000:ta ihmistä.",
+      "original_title": "Kelassa häiriö – joulun tuet vaarassa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_a7914e47.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Kelan järjestelmähäiriöstä ja sen vaikutuksista asiakkaisiin perustuen faktatietoihin ja haastatteluihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Kelan järjestelmähäiriöstä ja sen vaikutuksista asiakkaisiin perustuen faktatietoihin ja haastatteluihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelan yleistuen ja yleisen asumistuen hakemuksessa havaittiin maanantaina kello 00.06 häiriö, joka teki hakemuksesta osittain käyttökelvottoman.",
+        "Häiriötä ei ollut korjattu vielä maanantaina kello 14.00 mennessä.",
+        "Kelan sivujen mukaan hakemus on tehtävä maanantaina, jotta tuet ehtisivät tilille keskiviikoksi.",
+        "Yleistuki tuli voimaan toukokuussa ja se yhdistää entisen peruspäivärahan ja työmarkkinatuen.",
+        "Keväällä arvioitiin, että yleistuki-uudistus koskee yli 320 000 henkilöä."
+      ],
+      "queries": [
+        "Kela yleistuki asumistuki hakemus häiriö",
+        "Kela yleistuki voimaantulo toukokuu",
+        "Kela yleistuki peruspäiväraha työmarkkinatuki",
+        "Kela yleistuki uudistus henkilömäärä 320 000"
+      ],
+      "results": [
+        {
+          "title": "Yleistuen ja yleisen asumistuen hakemuksessa on ... - Kela",
+          "url": "https://www.kela.fi/hairiotiedote/yleistuen-ja-yleisen-asumistuen-hakemisessa-on-havaittu-hairio",
+          "snippet": "1 day ago · Yleistuen ja yleisen asumistuen hakemus on osittain poissa käytöstä häiriön vuoksi. Häiriö alkoi 21.12. klo 00:06, ja sen syytä selvitetään parhaillaan. Pahoittelemme häiriöstä aiheutuvaa haittaa. Kelan tekninen tuki tekninentuki@kela.fi"
+        },
+        {
+          "title": "OmaKelassa häiriö – yleistuen ja yleisen asumistuen hakemus ...",
+          "url": "https://arkisuomi.fi/omakela-hairio-yleistuki-yleinen-asumistuki/",
+          "snippet": "13 hours ago · OmaKelan yleistuen ja yleisen asumistuen hakemus toimii vain osittain. Katso, miten voit hakea tukea, jos verkkoasiointi ei onnistu."
+        },
+        {
+          "title": "Yleistuen hakemisessa häiriöitä Kelassa – näin Kela ohjeistaa ...",
+          "url": "https://yle.fi/a/74-20263499",
+          "snippet": "13 hours ago · Yleistuen hakemisessa häiriöitä Kelassa – näin Kela ohjeistaa toimimaan Kelan mukaan tavoite on, että asiakkaat ehtivät tekemään ilmoituksen vielä maanantaina."
+        },
+        {
+          "title": "Hakemus - Yleinen asumistuki - Kela",
+          "url": "https://www.kela.fi/benefit-forms/AT1.pdf",
+          "snippet": "Maksussa olevan asumistuen tartistuksissa vuokrasopimus tarvitaan vain, jos vuokrasopimuksen ehdot muuttuvat eikä Kela saa nietoja vuokranantajalta sähköisesti. Säilytä hakemukseesi liittyvät kuitit tai tositteet, silla voimme tarvittaessa pyytää niitä myöhemin."
+        },
+        {
+          "title": "Kela ei toimi? Tämänhetkiset ongelmat ja katkokset | FI",
+          "url": "https://downdetector.fi/ei-toimi/kela/",
+          "snippet": "Reaaliaikaiset ongelmat ja katkokset palvelussa Kela. Eikö Kela toimi? Täällä näet, mitä on meneillään."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 tukevat väittämää yleistuen ja yleisen asumistuen hakemuksen häiriöstä, sen alkamisajankohdasta (maanantai klo 00.06) sekä siitä, että hakemus on osittain poissa käytöstä. Lähde 3 vahvistaa tavoitteen, että hakemukset tehtäisiin maanantaina.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa, mutta ne eivät vahvista yksityiskohtia, kuten puhelinpalvelun ruuhkia, englanninkielistä numeroa tai yksittäisen henkilön kokemuksia.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Kelan teknisen tuen sähköpostiosoitetta (lähde 1) tai ohjeita siitä, miten tukea voi hakea, jos verkkoasiointi ei onnistu (lähde 2).\n4. **Yhtenevyys:** Lähteet 1, 2 ja 3 ovat keskenään yhteneviä ja vahvistavat saman teknisen häiriön. Lähteet 4 ja 5 ovat yleisluontoisia palvelusivuja, jotka eivät anna spesifiä tietoa tästä häiriöstä.\n5. **Yleisarvio:** Artikkeli on luotettava uutinen. Sen faktapohja (häiriön olemassaolo ja ajoitus) on varmistettu Kelan omista tiedotteista. Artikkeli täydentää virallista tietoa inhimillisillä kokemuksilla ja kontekstilla, joita viralliset lähteet eivät sisällä."
+    }
+  }
+}

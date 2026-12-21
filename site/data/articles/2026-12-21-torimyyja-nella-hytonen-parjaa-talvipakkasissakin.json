@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-torimyyja-nella-hytonen-parjaa-talvipakkasissakin",
+  "title": "Torimyyjä Nella Hytönen pärjää talvipakkasissakin makkaranmyynnillä",
+  "summary": "Torimyyjä Nella Hytönen myy kesäisin vihanneksia ja marjoja sekä talvikaudella makkaraa torilla. Ammattiin kuuluu aikaiset herätykset, pitkät työpäivät ja sääolosuhteiden sietäminen telttakankaan alla, mikä vaatii talvella erityistä varustautumista pakkasista suojautumiseksi.",
+  "created_at": "2026-12-21T13:20:23Z",
+  "date": "2026-12-21",
+  "time": "03:00",
+  "published_at": "2026-12-21T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_da96c550.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3289234261&src=rss",
+      "text": "Mummon villasukat lämmittävät varpaita, grilli ylävartaloa – Nella Hytönen viihtyy torilla talvipakkasillakin\nKesäkaudella Hytönen myy vihanneksia ja marjoja, kylmempänä vuodenaikana makkaraa.\nTorimyyjän ammatti ei ole sieltä kevyimmästä päästä. Herätykset ovat aikaisia ja työpäivät pitkiä, telttakankaan alla seistessään tuntee vuodenajat ja kelit nahoissaan ihan kirjaimellisesti.\nVain tilaajille",
+      "original_title": "Mummon villasukat lämmittävät varpaita, grilli ylävartaloa – Nella Hytönen viihtyy torilla talvipakkasillakin (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-21_da96c550.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on henkilökuvaan perustuva uutisjuttu, joka esittelee torimyyjän arkea neutraalisti ja kuvailevasti.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on henkilökuvaan perustuva uutisjuttu, joka esittelee torimyyjän arkea neutraalisti ja kuvailevasti."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Nella Hytönen toimii torimyyjänä.",
+        "Hytönen myy kesäkaudella vihanneksia ja marjoja.",
+        "Hytönen myy kylmempänä vuodenaikana makkaraa."
+      ],
+      "queries": [
+        "Nella Hytönen torimyyjä",
+        "Nella Hytönen vihannekset ja marjat",
+        "Nella Hytönen makkaranmyynti"
+      ],
+      "results": [
+        {
+          "title": "Luettelo vihanneksista – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Luettelo_vihanneksista",
+          "snippet": "Vihanneksiksi määritellään tässä sellaiset viljellyt ihmisen ravintokasvit, joista korjataan syötäväksi muita osia kuin hedelmiä tai marjoja, esimerkiksi juuria, varsia, lehtiä tai kukintoja."
+        },
+        {
+          "title": "Hyötytarhan perustaminen – vihannekset, marjat ja hedelmäpuut",
+          "url": "https://rodoaed.ee/fi/hyotytarhan-perustaminen/",
+          "snippet": "Hyötytarhan perustaminen alkaa kasvupaikan ja kasvien valinnasta. Mieti, mitä kotona käytetään, mistä saat kasteluveden ja mitkä kasvit tarvitsevat pysyvän kasvupaikan. Pienelläkin pihalla pääsee alkuun yhdellä kasvimaalla ja muutamalla marjataimella."
+        },
+        {
+          "title": "Vihannekset, hedelmät ja marjat - Ruokafakta",
+          "url": "https://projects.luke.fi/ruokafakta/vihannekset-hedelmat-ja-marjat/",
+          "snippet": "Suurin vahvuus ja kilpailuetu ovat tarjolla olevat huippuluokan raaka-aineet, kuten marjat ja sienet. Suomen luomukeruualueen suuruus on omaa luokkaansa maailmassa."
+        },
+        {
+          "title": "Keittiöpuutarhuri : vihannekset, mausteet ja marjat ...",
+          "url": "https://www.finna.fi/Record/vaari.893373",
+          "snippet": "Finna-arvio 2 arviota Keittiöpuutarhuri : vihannekset, mausteet ja marjat Handbok för köksträdgården : odla grönsaker, kryddor och bär DESC SOURCE Kirja, sidottu Israelsson, Lena Israelsson, Lena Hae tekijöistä Hae aiheista Sulje ; Vainio, Hannele"
+        },
+        {
+          "title": "VIRKISTÄVÄT VIHANNEKSET, HERKULLISET HEDELMÄT JA MAISTUVAT MARJAT",
+          "url": "https://www.theseus.fi/bitstream/handle/10024/297652/Virkista?sequence=2",
+          "snippet": "Toteutustapana oli toiminnallinen opinnäytetyö, jonka tuloksena syntyi Virkistävät vihannekset, herkulliset hedelmät ja maistuvat marjat -toimin- tapäivä alakouluikäisille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään artikkelin konkreettinen väite (Nella Hytösen henkilöllisyys, toiminta torilla tai myytävät tuotteet) ei saa tukea lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa.\n3. **Puutteet:** Lähteet eivät käsittele Nella Hytöstä, torimyyntiä tai talvipakkasia, joten ne eivät tarjoa artikkelia täydentävää tietoa aiheesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki käsittelevät vihanneksia ja marjoja yleisellä tasolla (määritelmät, viljely, raaka-aineet), mutta ne eivät liity toisiinsa uutisen kontekstissa.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat yleisiä tietosanakirja- tai opasartikkeleita, kun taas alkuperäinen teksti on paikallinen henkilökuva. Lähteet ovat täysin epäolennaisia uutisen faktantarkistukseen, joten artikkelin luotettavuutta ei voida näiden perusteella arvioida."
+    }
+  }
+}

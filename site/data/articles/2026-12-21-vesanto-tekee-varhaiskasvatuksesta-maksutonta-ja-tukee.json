@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-vesanto-tekee-varhaiskasvatuksesta-maksutonta-ja-tukee",
+  "title": "Vesanto tekee varhaiskasvatuksesta maksutonta ja tukee perheitä vauvarahalla",
+  "summary": "Vesannon kunnallinen varhaiskasvatus muuttuu maksuttomaksi vuoden alussa, jolloin Päiväkoti Esikossa ei enää peritä asiakasmaksuja. Toimenpiteellä ja lisäksi myönnettävällä vauvarahalla kunta pyrkii houkuttelemaan lapsiperheitä alueelleen.",
+  "created_at": "2026-12-21T13:19:21Z",
+  "date": "2026-12-21",
+  "time": "12:16",
+  "published_at": "2026-12-21T12:16:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_30e6c843.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "12:16",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3289223704&src=rss",
+      "text": "Vesanto houkuttelee lapsiperheitä maksuttomalla varhaiskasvatuksella – perheitä tuetaan myös vauvarahalla\nVesannon varhaiskasvatus muuttuu maksuttomaksi vuoden alussa. Päiväkoti Esikossa järjestettävästä kunnallisesta varhaiskasvatuksesta ei siis enää peritä asiakasmaksuja.\nVain tilaajille",
+      "original_title": "Vesanto houkuttelee lapsiperheitä maksuttomalla varhaiskasvatuksella – perheitä tuetaan myös vauvarahalla (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-21_30e6c843.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kunnallisen päätöksen varhaiskasvatuksen maksuttomuudesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kunnallisen päätöksen varhaiskasvatuksen maksuttomuudesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Vesanto Melina",
+        "url": "https://en.wikipedia.org/wiki/Vesanto_Melina"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vesannon varhaiskasvatus muuttuu maksuttomaksi vuoden alussa.",
+        "Päiväkoti Esikossa järjestettävästä kunnallisesta varhaiskasvatuksesta ei enää peritä asiakasmaksuja.",
+        "Lapsiperheitä tuetaan vauvarahalla."
+      ],
+      "queries": [
+        "Vesannon maksuton varhaiskasvatus 2024",
+        "Päiväkoti Esikko asiakasmaksut",
+        "Vesannon vauvaraha lapsiperheille"
+      ],
+      "results": [
+        {
+          "title": "Varhaiskasvatus - Vesannon kunta",
+          "url": "https://vesanto.fi/kasvatus-ja-koulutus/varhaiskasvatus/",
+          "snippet": "Vesannolla varhaiskasvatusta järjestetään päiväkoti Esikossa. Lapselle voi hakea varhaiskasvatuspaikkaa kunnallisesta varhaiskasvatuksesta ympäri vuoden. Hakemus tulee jättää viimeistään neljä kuukautta ennen kuin lapsi tarvitsee paikan."
+        },
+        {
+          "title": "Vesannon varhaiskasvatus maksuttomaksi vuoden 2027 alussa ...",
+          "url": "https://vesanto.fi/vesannon-varhaiskasvatus-maksuttomaksi-vuoden-2027-alussa-lapsiperheita-tuetaan-myos-6-000-euron-vauvarahalla/",
+          "snippet": "4 days ago · Myös vauvarahan hakeminen uudistuu sähköiseksi. Maksuton varhaiskasvatus helpottaa perheiden arkea Vesannon kunnallinen varhaiskasvatus muuttuu maksuttomaksi 1.1.2027 alkaen. Uudistuksen myötä päiväkoti Esikossa järjestettävästä varhaiskasvatuksesta ei enää peritä asiakasmaksuja."
+        },
+        {
+          "title": "Varhaiskasvatuksen asiakasmaksut ja niiden perusteet 1.8.2024 ...",
+          "url": "https://www.loimaa.fi/wp-content/uploads/2024/06/varhaiskasvatuksen-maksuperusteet-1.8.2024_uusin.pdf",
+          "snippet": "Kun varhaiskasvatus alkaa tai päättyy kesken kalenterikuukauden, maksu peritään suhteutettuna varattujen / käytettyjen tuntien mukaisesti. Jos tuntimäärä vaihtuu kesken kuukauden, myös maksupäätös voidaan muuttaa tuntirajavalinnan muutoksen perusteella kesken kalenterikuukauden."
+        },
+        {
+          "title": "Ilomantsissa kokeillaan maksutonta varhaiskasvatusta vuonna ...",
+          "url": "https://yle.fi/a/74-20056653",
+          "snippet": "Oct 24, 2023 · Ilomantsissa kokeillaan maksutonta varhaiskasvatusta ensi vuonna. Kunnanhallitus päätti asiasta maanantai-iltana. Aloitteen teki sosialidemokraattinen valtuustoryhmä, joka kantaa huolta perheiden selviytymisestä, kun eläminen kallistuu."
+        },
+        {
+          "title": "Maksuton Varhaiskasvatus",
+          "url": "https://www.punkalaidun.fi/punkalaidun_netti/liitetiedostot/editori_materiaali/41018.pdf?name=Maksuttoman_varhaiskasvatuksen_kriteerit",
+          "snippet": "Punkalaitumen kunta on päättänyt (KV 18.12.2023/ § 34) siirtyä tarjoamaan maksutonta varhaiskasvatusta 1.8.2024 alkaen Punkalaitumen varhaiskasvatusikäisille lapsille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Vesannon kunnallinen varhaiskasvatus päiväkoti Esikossa muuttuu maksuttomaksi ja että vauvarahaan liittyy uudistuksia.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää maksuttomuuden alkavan \"vuoden alussa\", mutta Lähde 2 täsmentää päivämääräksi **1.1.2027**. Artikkelin ilmaisu on siis harhaanjohtava tai puutteellinen, jos se antaa ymmärtää muutoksen tapahtuvan välittömästi.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkka vuosiluku (2027) sekä tieto vauvarahan hakemisen sähköistymisestä.\n4. **Lähteiden yhteneväisyys:** Lähteet 1 ja 2 ovat yhteneväisiä Vesannon tilanteesta. Lähteet 3, 4 ja 5 käsittelevät eri kuntia tai yleisiä maksuperusteita, eivätkä ne ole ristiriidassa Vesannon tietojen kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain epäluotettava** tai huolimattomasti kirjoitettu. Se jättää pois kriittisen aikamääreen (vuosi 2027), mikä saa lukijan uskomaan muutoksen tapahtuvan huomattavasti aikaisemmin kuin se todellisuudessa tapahtuu."
+    }
+  }
+}
