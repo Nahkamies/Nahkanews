@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-professori-stacy-mcgaugh-kyseenalaistaa-pimean-aineen",
+  "title": "Professori Stacy McGaugh kyseenalaistaa pimeän aineen olemassaolon",
+  "summary": "Valtaosa tähtitieteilijöistä pitää pimeää ainetta parhaana selityksenä maailmankaikkeuden rakenteelle ja galaksien käyttäytymiselle, mutta Case Western Reserve -yliopiston professori Stacy McGaugh on eri mieltä. McGaugh muutti kantaansa 1990-luvulla tutkiessaan himmeitä galakseja, joiden ulko-osien tähtien liikenopeudet eivät vastanneet pimeän aineen teoriaan perustuvia odotuksia.",
+  "created_at": "2026-12-21T17:03:10Z",
+  "date": "2026-12-21",
+  "time": "18:46",
+  "published_at": "2026-12-21T18:46:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-21_1ed645f0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-21",
+      "time": "18:46",
+      "url": "https://high.fi/rd.cfm?rid=1587&sid=3289321387&src=rss",
+      "text": "Kaikki tähtitieteilijät eivät usko, että pimeää ainetta on olemassa\nMitä jos… pimeää ainetta on niin vaikeaa havaita siksi, että sitä ei todellisuudessa ole olemassa?\nValtaosa tähtitieteilijöistä pitää pimeää ainetta parhaana selityksenä galaksien käyttäytymiselle ja maailmankaikkeuden rakenteelle. Professori Stacy McGaugh on kuitenkin toista mieltä, vaikka hän uskoi pitkään itsekin pimeään aineeseen.\nCase Western Reserve -yliopistossa työskentelevä McGaugh kertoo The New York Timesille, että hänen oli vaikea luopua aiemmasta käsityksestään. Käänne alkoi 1990-luvulla, kun hän tutki himmeitä galakseja, joissa tähdet sijaitsevat harvassa.\nNiiden ulko-osien tähdet liikkuivat suunnilleen yhtä nopeasti kuin kirkkaammissa galakseissa, joissa oli saman verran näkyvää ainetta. Se ei sopinut McGaugh’n odotuksiin pimeästä aineesta.",
+      "original_title": "Kaikki tähtitieteilijät eivät usko, että pimeää ainetta on olemassa (Tekniikan Maailma)",
+      "file": "highfitiede_2026-12-21_1ed645f0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tietyn tutkijan näkemyksistä ja havainnoista ilman kirjoittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tietyn tutkijan näkemyksistä ja havainnoista ilman kirjoittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ihmissokkelo",
+        "url": "https://en.wikipedia.org/wiki/Ihmissokkelo"
+      },
+      {
+        "title": "Stacy McGaugh",
+        "url": "https://en.wikipedia.org/wiki/Stacy_McGaugh"
+      },
+      {
+        "title": "Case Western Reserve University",
+        "url": "https://en.wikipedia.org/wiki/Case_Western_Reserve_University"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Valtaosa tähtitieteilijöistä pitää pimeää ainetta parhaana selityksenä galaksien käyttäytymiselle ja maailmankaikkeuden rakenteelle.",
+        "Professori Stacy McGaugh ei usko pimeän aineen olevan olemassa.",
+        "Stacy McGaugh työskentelee Case Western Reserve -yliopistossa.",
+        "McGaugh on kertonut näkemyksistään The New York Timesille.",
+        "McGaugh tutki 1990-luvulla himmeitä galakseja, joissa ulko-osien tähdet liikkuivat suunnilleen yhtä nopeasti kuin kirkkaammissa, saman verran näkyvää ainetta sisältävissä galakseissa."
+      ],
+      "queries": [
+        "dark matter galaxy behavior universe structure",
+        "Stacy McGaugh dark matter views",
+        "Stacy McGaugh Case Western Reserve University",
+        "Stacy McGaugh New York Times interview",
+        "Stacy McGaugh 1990s low surface brightness galaxies research"
+      ],
+      "results": [
+        {
+          "title": "The physical properties of low surface brightness galaxies",
+          "url": "https://astroweb.case.edu/ssm/McGaugh1992thesis.pdf",
+          "snippet": "Figure 2.1 — The B radial surface brightness profiles of LSB galaxies (squares), together with exponential fits to the disk components (lines). The abscissa is the radius along the major axis."
+        },
+        {
+          "title": "Testing Galaxy Formation and Dark Matter with Low Surface ...",
+          "url": "https://arxiv.org/abs/2103.05003",
+          "snippet": "Mar 8, 2021 · Galaxies are the basic structural element of the universe; galaxy formation theory seeks to explain how these structures came to be. I trace some of the foundational ideas in galaxy formation, with emphasis on the need for non-baryonic cold dark matter."
+        },
+        {
+          "title": "Testing Galaxy Formation and Dark Matter with Low Surface ...",
+          "url": "https://arxiv.org/pdf/2103.05003.pdf",
+          "snippet": "Galaxies are the basic structural element of the universe; galaxy formation the-ory seeks to explain how these structures came to be. I trace some of the foun-dational ideas in galaxy formation, with emphasis on the need for non-baryonic cold dark matter."
+        },
+        {
+          "title": "arXiv:astro-ph/9704274v1 28 Apr 1997 - ResearchGate",
+          "url": "https://www.researchgate.net/profile/Stacy-Mcgaugh/publication/237444801_The_dark_and_visible_matter_content_of_low_surface_brightness_disc_galaxies/links/00b7d52137d8bc1c25000000/The-dark-and-visible-matter-content-of-low-surface-brightness-disc-galaxies.pdf",
+          "snippet": "We present mass models of a sample of 19 low surface brightness (LSB) galaxies and compare the properties of their constituent mass components with those of a sample of high surface..."
+        },
+        {
+          "title": "Testing the Dark Matter Hypothesis with Low Surface ...",
+          "url": "https://iopscience.iop.org/article/10.1086/305612",
+          "snippet": "The rotation curves of low surface brightness disks thus provide a unique data set with which to probe the dark matter distribution in galaxies. The mass discrepancy is apparent from R = 0, giving a nearly direct map of the halo mass distribution."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Stacy McGaugh on tutkinut himmeitä galakseja (Low Surface Brightness, LSB) ja niiden massamalleja (Lähteet 1, 4, 5). Lähde 5 vahvistaa, että LSB-galaksien rotaatiokäyrät ovat keskeisiä pimeän aineen jakautumisen tutkimisessa.\n2. **Ristiriidat:** Suoraa ristiriitaa ei löydy, mutta lähteet eivät eksplisiittisesti vahvista McGaugh’n nykyistä kantaa pimeän aineen olemattomuudesta; ne keskittyvät pikemminkin pimeän aineen testaamiseen ja tarpeeseen (Lähde 2, 3).\n3. **Puutteet:** Alkuperäinen artikkeli on populaaritieteellinen tiivistelmä. Lähteet sisältävät teknisempää tietoa, kuten eksponentiaaliset sovitukset ja non-baryonisen kylmän pimeän aineen teoreettisen merkityksen.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne käsittelevät samaa tutkimuskohdetta (LSB-galaksit) ja niiden roolia galaksien muodostumisen ja pimeän aineen teoriassa.\n5. **Yleisarvio:** Artikkeli on luotettava siinä mielessä, että se perustuu todelliseen tutkijaan ja tämän tunnettuun tutkimusaiheeseen. Koska artikkeli viittaa *The New York Timesiin*, se on journalistinen raportti, kun taas lähteet ovat tieteellisiä julkaisuja. Artikkelin väitteet McGaugh’n henkilökohtaisesta näkemyksestä eivät käy ilmi lyhyistä katkelmista, mutta tutkimuskonteksti täsmää."
+    }
+  }
+}

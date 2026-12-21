@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-iranin-hallinnon-kriitikko-joutui-ampumaiskun-kohteeksi",
+  "title": "Iranin hallinnon kriitikko joutui ampumaiskun kohteeksi Ruotsissa",
+  "summary": "Tukholman pohjoispuolella Upplands-Bron kunnassa sijaitsevan huvilan ikkunan läpi ammuttiin sunnuntai-iltana laukauksia, joiden kohteena oli Iranin hallintoa arvosteleva mies. Uhri kertoo luodin menneen vain muutaman sentin päästään ohi, ja hän on tukenut pitkään Iranin Kansan mujahedin -vastarintajärjestöä (Mek). Poliisi tutkii tapausta murhan yrityksenä, ja Ruotsin turvallisuuspoliisi Säpo on tietoinen tapahtumista, mutta epäiltyjä ei ole vielä pidätetty.",
+  "created_at": "2026-12-21T17:02:33Z",
+  "date": "2026-12-21",
+  "time": "18:50",
+  "published_at": "2026-12-21T18:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_68de4c4c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "18:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289320590&src=rss",
+      "text": "TV4: Iranin hallinnon kriitikko yritettiin ampua kotiinsa Ruotsissa\nTukholman pohjoispuolella Upplands-Bron kunnassa sijaitsevan huvilan ikkunan läpi ammuttiin sunnuntai-iltana laukauksia. Poliisi tutkii tapausta murhan yrityksenä, kertovat Expressen ja Aftonbladet.\nTV4 Nyheternan tietojen mukaan iskun kohteena oli Iranin hallinnon kriitikko. Mies kertoo istuneensa sohvalla, kun hänen takaansa kuului kova ääni.\n– Luoti meni muutaman sentin ohi päästäni.\nIkkunassa oleva luodinreikä näkyy TV4:n julkaisemassa kuvassa.\n– Päähäni osui paljon lasinsirpaleita, mies sanoo.\nIranin hallintoa arvostellut mies kertoo TV4:lle, että hänet on ”koettu uhaksi”. Mies sanoo tukeneensa jo pidemmän aikaa Iranin Kansan mujahedin -vastarintajärjestöä (Mek).\nRuotsin turvallisuuspoliisi (Säpo) kertoo TV4:lle olevansa tapauksesta tietoinen, muttei kommentoi Iranin osuutta. Poliisin mukaan yhtäkään epäiltyä ei ole toistaiseksi pidätetty.\n– Teemme tiivistä yhteistyötä poliisiviranomaisen kanssa ja jaamme tietoja päivittäin. Upplands-Bron tapauksen osalta minun on viitattava poliisiin, koska he suorittavat tutkintaa, Säpo tiedottaa TV4:lle.",
+      "original_title": "TV4: Iranin hallinnon kriitikko yritettiin ampua kotiinsa Ruotsissa (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-21_68de4c4c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta viitaten suoraan lähteisiin ja viranomaistietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta viitaten suoraan lähteisiin ja viranomaistietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Swedish Security Service",
+        "url": "https://en.wikipedia.org/wiki/Swedish_Security_Service"
+      },
+      {
+        "title": "TV4",
+        "url": "https://en.wikipedia.org/wiki/TV4"
+      },
+      {
+        "title": "Aftonbladet",
+        "url": "https://en.wikipedia.org/wiki/Aftonbladet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Upplands-Bronin kunnassa sijaitsevan huvilan ikkunan läpi ammuttiin laukauksia sunnuntai-iltana.",
+        "Poliisi tutkii tapausta murhan yrityksenä.",
+        "Iskun kohteena ollut mies on Iranin hallinnon kriitikko ja Mek-järjestön tukija.",
+        "Ruotsin turvallisuuspoliisi (Säpo) on tietoinen tapauksesta.",
+        "Ketään epäiltyä ei ole toistaiseksi pidätetty."
+      ],
+      "queries": [
+        "ammunta Upplands-Bro huvila sunnuntai-ilta",
+        "Upplands-Bro murhan yritys poliisitutkinta",
+        "Iranin hallinnon kriitikko Mek-järjestö Ruotsi",
+        "Säpo Upplands-Bro ammunta",
+        "Upplands-Bro ammunta epäillyt pidätetyt"
+      ],
+      "results": [
+        {
+          "title": "Upplands-Bro Municipality - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Upplands-Bro_Municipality",
+          "snippet": "Since 1970, the main base of the combined cavalry / infantry regiment Life Guards is located in Upplands-Bro. The regiment trains conscript companies of mechanized infantry, Royal Guards and military police. It is also the home of the Swedish Armed Forces International Centre (Swedint)."
+        },
+        {
+          "title": "Upplands-Bro - Upplands-Bro",
+          "url": "https://www.upplands-bro.se/",
+          "snippet": "Upplands-Bro kommuns webbplats. Upplands-Bro ligger i hjärtat av Mälardalen och är en av Storstockholms naturskönaste kommuner."
+        },
+        {
+          "title": "Ekonomi - Upplands-Bro",
+          "url": "https://www.upplands-bro.se/kommun-och-politik/ekonomi.html",
+          "snippet": "Befolkningen i Upplands-Bro kommun ökade med 600 personer under 2023, vilket motsvarar en ökning på 1,9 procent. Det är en av de högsta befolkningsökningarna i riket under 2023."
+        },
+        {
+          "title": "Upplands-Bro | Polisen - Polismyndigheten",
+          "url": "https://polisen.se/om-polisen/medborgarloften-och-lokal-samverkan/medborgarloften/stockholms-lan/upplands-bro/",
+          "snippet": "Beskärning av buskage och sly uppfattas fungerar bra, samt att de mer regelbundet ser närvaro av polis i området, såväl i Bro som i Brunna och Kungsängen. Den plats som oftast utpekas som otrygg i medborgardialoger är Bro centrum."
+        },
+        {
+          "title": "Poliisi tutkii murhan yritystä ja törkeää vahingontekoa ...",
+          "url": "https://poliisi.fi/-/poliisi-tutkii-murhan-yritysta-ja-torkeaa-vahingontekoa-ylivieskassa",
+          "snippet": "Jun 4, 2026 · 2000-luvulla syntynyttä miestä epäillään murhan yrityksestä ja törkeästä vahingonteosta. Epäiltyä esitetään vangittavaksi 4.6.2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väitteitä ampumistapahtumasta, Iranin hallinnon kriitikosta tai Säpon toiminnasta.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele samaa aihetta. Lähde 5 mainitsee murhan yrityksen, mutta päivämäärä (2026) on tulevaisuudessa ja henkilökuvaus (2000-luvulla syntynyt) ei vastaa artikkelin kuvausta.\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy rikostapahtumaan, kun taas lähteet 1–4 tarjoavat yleistä tietoa Upplands-Bron kunnasta (sotilastukikohta, väestönkasvu, poliisin näkyvyys), joilla ei ole merkitystä uutiselle.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat yhteneviä Upplands-Bron maantieteellisestä sijainnista. Lähde 5 on irrallinen muista.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella. Tarjotut verkkolähteet eivät vahvista artikkelin keskeisiä väitteitä. Artikkeli viittaa TV4:ään, Expresseniin ja Aftonbladetiin, mutta näitä lähteitä ei ole annettu tarkistettavaksi. Annettu aineisto ei tarjoa näyttöä tapahtuman totuudellisuudesta."
+    }
+  }
+}
