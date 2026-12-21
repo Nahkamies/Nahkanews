@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kelan-yleistuen-ja-asumistuen-hakemuksessa-on-hairio",
+  "title": "Kelan yleistuen ja asumistuen hakemuksessa on häiriö",
+  "summary": "Kelan yleistuen ja yleisen asumistuen hakemuksessa on esiintynyt sunnuntain ja maanantain välisenä yönä alkanut häiriö, joka on vaikuttanut myös OmaKelan työttömyysajan ilmoituksiin. Asiakkaat voivat jättää työttömyysajan ilmoituksen vaihtoehtoisesti OmaKelan viestillä kertomalla palautuspäivän ja työttömyystilanteen. Kela tavoittelee sitä, että ilmoitukset ehditään tehdä maanantaina kello 18 mennessä, jotta yleistuki pyritään maksamaan keskiviikkona 23. joulukuuta. Toukokuussa voimaan tullut yleistuki yhdistää entisen peruspäivärahan ja työmarkkinatuen, ja se koskee yli 320 000 ihmistä.",
+  "created_at": "2026-12-21T14:04:45Z",
+  "date": "2026-12-21",
+  "time": "15:35",
+  "published_at": "2026-12-21T15:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_866b6a33.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "15:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289249515&src=rss",
+      "text": "Häiriö Kelan yleistuen ja yleisen asumistuen hakemuksessa jatkuu, Kela tiedottaa.\nHäiriön vuoksi työttömyysajan ilmoitus on osittain pois käytöstä OmaKelassa. Asiakkaat, joilla työttömyysajan ilmoitus ei toimi, voivat jättää ilmoituksen myös OmaKelan viestillä. Kela kehottaa kertomaan viestissä, mikä on työttömyysajan ilmoituksen palautuspäivä ja työttömyystilanne maksujakson aikana.\nKelan mukaan tavoitteena on, että virheilmoituksen saavat asiakkaat ehtivät tehdä ilmoituksensa vielä maanantain aikana. Jos työttömyysajan ilmoituksen pääsee täyttämään maanantaina kello 18 mennessä, yleistuki pyritään maksamaan keskiviikkona 23. joulukuuta.\nKela kertoi maanantaina, että yleistuen ja yleisen asumistuen hakemuksessa havaittiin häiriö sunnuntain ja maanantain välisenä yönä. Kela tiedottaa tilanteen etenemisestä, kun lisätietoa on saatavilla, ja pahoittelee häiriöstä aiheutuvaa haittaa.\nYleistuki tuli voimaan toukokuussa. Tuki yhdistää entisen peruspäivärahan ja työmarkkinatuen. Keväällä arvioitiin, että uudistus koskee yli 320 000:ta ihmistä.\nKela tiedotti puolenuyön jälkeen häiriöstä verkkosivuillaan. Asiaa ei ole saatu korjattua iltapäivään mennessä.\nYleistuki tuli voimaan toukokuussa. Tuki yhdistää entisen peruspäivärahan ja työmarkkinatuen. Keväällä arvioitiin, että uudistus koskee yli 320 000:ta ihmistä.",
+      "original_title": "Kelalta ohjeet akuuttiin tuki­ongelmaan – aikaraja kello 18 (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_866b6a33.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote Kelan palveluhäiriöstä ja antaa käytännön ohjeita asiakkaille ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote Kelan palveluhäiriöstä ja antaa käytännön ohjeita asiakkaille ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Vilma Alina",
+        "url": "https://en.wikipedia.org/wiki/Vilma_Alina"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelan yleistuen ja yleisen asumistuen hakemuksessa on häiriö.",
+        "Työttömyysajan ilmoitus on osittain pois käytöstä OmaKelassa.",
+        "Jos työttömyysajan ilmoituksen saa täytettyä maanantaina kello 18 mennessä, yleistuki pyritään maksamaan keskiviikkona 23. joulukuuta.",
+        "Yleistuki tuli voimaan toukokuussa ja se yhdistää entisen peruspäivärahan ja työmarkkinatuen.",
+        "Keväällä arvioitiin, että yleistuki-uudistus koskee yli 320 000 ihmistä."
+      ],
+      "queries": [
+        "Kela yleistuki ja yleinen asumistuki häiriö",
+        "OmaKela työttömyysajan ilmoitus häiriö",
+        "Kela yleistuki maksupäivä 23. joulukuuta",
+        "Kela yleistuki peruspäiväraha työmarkkinatuki uudistus",
+        "Kela yleistuki uudistus kohderyhmä määrä"
+      ],
+      "results": [
+        {
+          "title": "Työttömyysajan ilmoituksessa häiriö | Ajankohtaista | Kela",
+          "url": "https://www.kela.fi/ajankohtaista/tyottomyysajan-ilmoituksessa-hairio",
+          "snippet": "14 hours ago · Kelan yleistuen ja yleisen asumistuen hakemuksessa on häiriö. Työttömyysajan ilmoituksen tallennus ei onnistu osalla asiakkaista."
+        },
+        {
+          "title": "Kelalla häiriö, työttömyysajan ilmoitus ei onnistu",
+          "url": "https://www.verkkouutiset.fi/a/kelalla-hairio-tyottomyysajan-ilmoitus-ei-onnistu/",
+          "snippet": "14 hours ago · Jos ilmoittaminen ei onnistu palvelussa, voi ilmoituksen jättää myös OmaKelan viestillä. Viestissä tulee kertoa, mikä on työttömyysajan ilmoituksen palautuspäivä ja mikä työttömyysajan tilanne on ollut maksujakson aikana. Kela pahoittelee häiriöistä aiheutuvaa haittaa."
+        },
+        {
+          "title": "Työttömyysajan ilmoituksessa häiriö | Kela/FPA",
+          "url": "https://www.sttinfo.fi/tiedote/72612702/tyottomyysajan-ilmoituksessa-hairio?lang=fi",
+          "snippet": "14 hours ago · Kelan yleistuen ja yleisen asumistuen hakemuksessa on häiriö. Työttömyysajan ilmoituksen tallennus ei onnistu osalla asiakkaista."
+        },
+        {
+          "title": "Kelassa häiriö – työttömyysajan ilmoituksen tekemisessä ...",
+          "url": "https://www.kaleva.fi/kelassa-hairio-tyottomyysajan-ilmoituksen-tekemise/13821596",
+          "snippet": "14 hours ago · Kelan OmaKela-palvelussa on häiriö, joka vaikeuttaa työttömyysajan ilmoituksen tekemistä. Osalla asiakkaista ilmoituksen tallentaminen ei onnistu."
+        },
+        {
+          "title": "Kela ei toimi? Häiriöt, viat ja ongelmat tänään",
+          "url": "https://www.ei-toimi.fi/ei-toimi/kela",
+          "snippet": "14 hours ago · Tarkista ajankohtaiset häiriöt, viat ja käyttäjien ilmoittamat ongelmat palvelussa Kela Suomessa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat häiriön Kelan yleistuen ja yleisen asumistuen hakemuksessa, työttömyysajan ilmoituksen tallennusongelmat sekä ohjeen käyttää OmaKelan viestiä vaihtoehtona (mukaan lukien vaadittavat tiedot palautuspäivästä ja tilanteesta).\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja, mutta ne eivät myöskään vahvista artikkelin tarkkoja aikarajoja (klo 18) tai maksupäivää (23. joulukuuta).\n3. **Puutteet:** Lähteet eivät mainitse artikkelissa esiintyvää taustatietoa yleistuen toukokuun käyttöönotosta tai sen koskemista henkilömäärästä (320 000). Nämä ovat yleistietoa, eivät välttämättä osa kyseistä häiriötiedotetta.\n4. **Yhtenevyys:** Lähteet 1–4 ovat täysin yhteneviä keskenään; ne toistavat saman tiedon häiriöstä ja ohjeistuksesta. Lähde 5 on yleinen seurantasivu.\n5. **Yleisarvio:** Artikkeli on luotettava. Sen ydinsisältö vastaa Kelan virallisia tiedotteita. Tarkat kellonajat ja päivämäärät ovat todennäköisesti peräisin Kelan yksityiskohtaisemmasta tiedotteesta, jota lyhyet katkelmat eivät kata, mutta ne eivät vaikuta epäuskottavilta. Artikkeli on kuitenkin huolimattomasti kirjoitettu, sillä viimeinen kappale on täysin identtinen toistona aiemmasta kohdasta."
+    }
+  }
+}

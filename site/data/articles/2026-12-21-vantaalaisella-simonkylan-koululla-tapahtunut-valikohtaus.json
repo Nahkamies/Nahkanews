@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-vantaalaisella-simonkylan-koululla-tapahtunut-valikohtaus",
+  "title": "Vantaalaisella Simonkylän koululla tapahtunut välikohtaus johtoi pahoinpitelyyrityksen rikosilmoitukseen",
+  "summary": "Vantaan Simonkylän koululle saapui maanantai-iltapäivänä henkilö, jolla oli mukanaan pesäpallomailan. Itä-Uudenmaan poliisi teki tapahtuneen seurauksena rikosilmoituksen pahoinpitelyn yrityksestä, vaikka epäilty luopui mailasta ennen tekoa. Tilanne ei aiheuttanut yleistä vaaraa koulun oppilaille, ja poliisi jatkaa asian selvittämistä puhutteluilla.",
+  "created_at": "2026-12-21T14:07:24Z",
+  "date": "2026-12-21",
+  "time": "15:15",
+  "published_at": "2026-12-21T15:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_a221860a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "15:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289242743&src=rss",
+      "text": "Simonkylän koululla Vantaalla sattui maanantai-iltapäivänä välikohtaus, jossa koululle saapui henkilö pesäpallomailan kanssa.\nPaikalla kävi poliisipartio, joka kirjasi tapahtuneen perusteella rikosilmoituksen pahoinpitelyn yrityksestä, kertoo päivystävä tutkinnanjohtaja Anne Tuomisto Itä-Uudenmaan poliisista. Hänen mukaansa teosta epäilty saapui paikalle pesäpallomailan kanssa, mutta luopui mailasta ennen epäiltyä tekoa.\nTilanteessa ei ollut aiheutunut yleistä vaaraa koulun oppilaille. Tapahtuneen selvittäminen jatkuu asianosaisten puhuttamisella.\nLähellä Vantaan Tikkurilaa sijaitsevassa Simonkylän koulussa opiskelee noin 720 oppilasta. Koulu tarjoaa perusopetusta 6.–9.-luokkalaisille.",
+      "original_title": "Vantaalais­koululle ilmestyi joku pesä­pallo­mailan kanssa – poliisi epäilee rikosta (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_a221860a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tulipa suaveolens",
+        "url": "https://en.wikipedia.org/wiki/Tulipa_suaveolens"
+      },
+      {
+        "title": "COVID-19 pandemic in Finland",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Simonkylän koululle Vantaalla saapui maanantai-iltapäivänä henkilö, jolla oli pesäpallomaila.",
+        "Itä-Uudenmaan poliisi on tehnyt rikosilmoituksen pahoinpitelyn yrityksestä.",
+        "Epäilty luopui pesäpallomailasta ennen epäiltyä tekoa.",
+        "Tilanteessa ei aiheutunut yleistä vaaraa koulun oppilaille.",
+        "Simonkylän koulussa opiskelee noin 720 oppilasta 6.–9.-luokkien perusopetuksessa."
+      ],
+      "queries": [
+        "Simonkylän koulu Vantaa pesäpallomaila välikohtaus",
+        "Itä-Uudenmaan poliisi Simonkylän koulu pahoinpitelyyritys",
+        "Simonkylän koulu oppilasmäärä luokat"
+      ],
+      "results": [
+        {
+          "title": "Simonkylän koulu (Vantaa) – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Simonkylän_koulu_(Vantaa)",
+          "snippet": "Simonkylän koulu on Vantaan Simonkylässä toimiva peruskoulun yläluokkien koulu. Koulurakennus valmistui vuonna 1969, jolloin koulu aloitti yksityisenä oppikouluna, joka peruskoulun myötä kunnallistettiin."
+        },
+        {
+          "title": "Simonkylä – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Simonkylä",
+          "snippet": "Vuonna 1953 valmistunut Simonkallion koulu on noin 600 oppilaan alakoulu, jossa on myös musiikkiluokka. Alueen huomattavimpia palveluita ovat Simonkallion alakoulu ja Simonkylän yläkoulu, useat päiväkodit, nuorisotalo ja vanhainkoti Simonkoti."
+        },
+        {
+          "title": "Vantaalaiskoululle ilmestyi joku pesäpallomailan kanssa ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012495003.html",
+          "snippet": "14 hours ago · Simonkylän koululla Vantaalla sattui maanantai-iltapäivänä välikohtaus, jossa koululle saapui henkilö pesäpallomailan kanssa. Paikalla kävi poliisipartio, joka kirjasi tapahtuneen perusteella rikosilmoituksen pahoinpitelyn yrityksestä, kertoo päivystävä tutkinnanjohtaja Anne Tuomisto Itä-Uudenmaan poliisista."
+        },
+        {
+          "title": "Simonkylän koulu | Vantaa - Vantaan kaupunki",
+          "url": "https://www.vantaa.fi/fi/palveluhakemisto/toimipiste/simonkylan-koulu",
+          "snippet": "Koulu ilmoittaa koulumatkalla tietoon tulleesta kiusaamisesta, häirinnästä tai väkivallasta osapuolten koteihin. Koulun ulkopuolisten oleskelu koulun alueella vaatii myös rehtorin luvan."
+        },
+        {
+          "title": "Simonkylän koulu | Vantaa",
+          "url": "https://www.vantaa.fi/en/services/unit/simonkylan-koulu",
+          "snippet": "In Vantaa, the support needed by a student is primarily organized at the student's local school with various flexible arrangements."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteiden 3 perusteella väittämät välikohtauksesta Simonkylän koululla, pesäpallomailasta, poliisin rikosilmoituksesta (pahoinpitelyn yritys) ja tutkinnanjohtaja Anne Tuomiston kommentista ovat oikein. Lähteet 1 ja 2 tukevat sitä, että kyseessä on yläkoulu Vantaalla.\n2. **Ristiriidat:** Ei suoria ristiriitoja. Oppilasmäärästä (720) ei ole vahvistusta muissa lähteissä, mutta Lähde 2 mainitsee alueen *alakoulun* oppilasmääräksi 600, mikä ei kiistat yläkoulun lukua.\n3. **Puutteet:** Alkuperäinen artikkeli on kattava suhteessa lähteisiin. Muut lähteet (1, 2, 4, 5) sisältävät vain yleistä taustatietoa koulusta, jota uutisartikkeli ei tarvitse.\n4. **Yhtenevyys:** Lähteet ovat yhteneviä. Lähde 3 on lähes identtinen uutisen alun kanssa, ja Wikipedia-lähteet vahvistavat koulun sijainnin ja tyypin.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se perustuu poliisin viralliseen tietoon, ja faktat koulun sijainnista ja luonteesta täsmäävät muiden lähteiden kanssa."
+    }
+  }
+}
