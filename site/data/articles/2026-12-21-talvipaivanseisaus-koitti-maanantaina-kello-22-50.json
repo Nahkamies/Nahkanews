@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-talvipaivanseisaus-koitti-maanantaina-kello-22-50",
+  "title": "Talvipäivänseisaus koitti maanantaina kello 22.50",
+  "summary": "Pohjoisella pallonpuoliskolla oli maanantaina vuoden lyhin päivä, ja talvipäivänseisauksen tarkka ajankohta oli kello 22.50, jonka jälkeen päivät alkavat pidentyä. Ilmiö näkyy eri tavoin ympäri Suomea; esimerkiksi Helsingissä päivät ovat pidentyneet jo aiemmin, kun taas pohjoisimmassa Suomessa kaamos jatkuu ja aurinko nousee Utsjoella vasta tammikuussa. Pimeä aika vaikuttaa monien vointiin, ja Terveyskirjaston mukaan jopa kolmannes suomalaisista kärsii lievemmästä kaamosrasituksesta ja noin 1–2 prosenttia vakavammasta kaamosmasennuksesta.",
+  "created_at": "2026-12-21T21:02:16Z",
+  "date": "2026-12-21",
+  "time": "22:55",
+  "published_at": "2026-12-21T22:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_b138542a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "22:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289405249&src=rss",
+      "text": "Suomi käväisi äärimmäisessä pisteessään tänään kello 22.50\nPäivä oli tänään maanantaina lyhimmillään pohjoisella pallonpuoliskolla. Talvipäivänseisauksen myötä vuoden lyhin päivä on nyt takana suuressa osassa Suomea.\nTalvipäivänseisauksen tarkka ajankohta oli kello 22.50. Siitä eteenpäin päivät pitenevät.\nTalvipäivänseisaus ei näy samalla tavalla koko Suomessa. Esimerkiksi Helsingissä päivät ovat alkaneet pidentyä jo muutama päivä sitten.\nPohjoisimmassa Suomessa kaamos jatkuu talvipäivänseisauksen jälkeen, eli Aurinko ei nouse horisontin ylle lainkaan. Utsjoella Aurinko nousee seuraavan kerran vasta tammikuussa.\nTalvipäivänseisauksesta on kerrottu tarkemmin tässä jutussa.\nMoni odottaa päivien pitenemistä, sillä pimeä aika koettelee kaamosoireille alttiita ihmisiä.\nKaamosmasennuksesta eli auringonvalon vähäisyydestä johtuvasta mielialahäiriöstä kärsii Suomessa arviolta yksi tai kaksi ihmistä sadasta.\nLievemmistä oireista eli kaamosrasituksesta kärsii huomattavasti useampi, jopa kolmannes, Terveyskirjastosta selviää.",
+      "original_title": "Suomi käväisi äärimmäisessä pisteessään tänään kello 22.50 (Iltalehti)",
+      "file": "highfikotimaa_2026-12-21_b138542a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote talvipäivänseisauksen ajankohdasta ja siihen liittyvistä ilmiöistä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote talvipäivänseisauksen ajankohdasta ja siihen liittyvistä ilmiöistä."
+    },
+    "wikipedia": [
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      },
+      {
+        "title": "Kaamos",
+        "url": "https://en.wikipedia.org/wiki/Kaamos"
+      },
+      {
+        "title": "Aurinko",
+        "url": "https://en.wikipedia.org/wiki/Aurinko"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Talvipäivänseisauksen tarkka ajankohta oli maanantaina kello 22.50.",
+        "Pohjoisella pallonpuoliskolla päivä oli maanantaina lyhimmillään.",
+        "Utsjoella Aurinko nousee seuraavan kerran vasta tammikuussa.",
+        "Arviolta yksi tai kaksi ihmistä sadasta kärsii Suomessa kaamosmasennuksesta.",
+        "Terveyskirjaston mukaan jopa kolmannes ihmisistä kärsii lievemmistä kaamosrasituksen oireista."
+      ],
+      "queries": [
+        "talvipäivänseisaus ajankohta 2024",
+        "pohjoinen pallonpuolisko lyhin päivä",
+        "Utsjoki auringon nousu tammikuu",
+        "kaamosmasennus esiintyvyys Suomessa",
+        "Terveyskirjasto kaamosrasituksen oireet esiintyvyys"
+      ],
+      "results": [
+        {
+          "title": "Pohjoinen pallonpuolisko – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pohjoinen_pallonpuolisko",
+          "snippet": "Pohjoisella pallonpuoliskolla kesä on kesäkuusta syyskuuhun, toisin kuin eteläisellä pallonpuoliskolla, jossa kesä kestää joulukuusta maaliskuuhun. [2] Pohjoinen pallonpuolisko kattaa suurimman osan maapallon maa-alueista, noin 67–68 prosenttia, [1] ja 88–90 prosenttia väestöstä."
+        },
+        {
+          "title": "Talvipäivänseisaus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Talvipäivänseisaus",
+          "snippet": "21. – 22. kesäkuuta on eteläisen pallonpuoliskon vuoden lyhin päivä, eikä Aurinko nouse lainkaan eteläisen napapiirin eteläpuolella. Aurinko on silloin suoraan Kravun kääntöpiirin yläpuolella."
+        },
+        {
+          "title": "Tänään on pohjoisen pallonpuoliskon lyhin päivä | YleVuoden lyhin päivä on tänään – tässä kauan odotettujen ...Talvipäivänseisaus – WikipediaVuodenajat | tieku.fiPäivän pituus tänään – Helsinki 5 h 49 min | taulukko 2027 ...Suomi keikahtaa tänään kello 22.50 - Iltalehti",
+          "url": "https://yle.fi/a/3-6996856",
+          "snippet": "Dec 21, 2013 · Tänään lauantaina on talvipäivänseisaus eli pohjoisen pallonpuoliskon vuoden lyhin päivä. Talvipäivänseisauksen aikaan Aurinko on lyhyimmän aikaa horisontin yläpuolella maapallon. Talvipäivänseisaus osuu joko joulukuun 21. tai 22. päivään. Kuukauden kuluttua valoa on jo pari tuntia enemmän Vuoden lyhin päivä on koittanut. Tähtitieteellisen yhdistyksen Ursan mukaan talvipäivänseisauksen tarkka hetki on tänään 21.12. kello 22 ... 21. – 22. kesäkuuta on eteläisen pallonpuoliskon vuod"
+        },
+        {
+          "title": "Vuoden lyhin päivä on tänään – tässä kauan odotettujen ...",
+          "url": "https://www.msn.com/fi-fi/uutiset/other/vuoden-lyhin-päivä-on-tänään-tässä-kauan-odotettujen-valoisien-iltojen-aikataulu/ar-AA2k0Za7",
+          "snippet": "Kuukauden kuluttua valoa on jo pari tuntia enemmän Vuoden lyhin päivä on koittanut. Tähtitieteellisen yhdistyksen Ursan mukaan talvipäivänseisauksen tarkka hetki on tänään 21.12. kello 22 ..."
+        },
+        {
+          "title": "Päivän pituus tänään – Helsinki 5 h 49 min | taulukko 2027 ...",
+          "url": "https://aurinkolaskee.com/paivan-pituus/?lat=60.1699&lon=24.9384&date=2026-12-21",
+          "snippet": "21 hours ago · Mikä on vuoden lyhin ja pisin päivä? Lyhin päivä on talvipäivänseisaus 21.12.2026 (Helsingissä 5 h 49 min) ja pisin kesäpäivänseisaus 21.6.2027 (Helsingissä 18 h 56 min). Rovaniemellä aurinko ei kesäpäivänseisauksena laske lainkaan. Mitä eroa on päivän pituudella ja valoisalla ajalla?"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3 ja 4 tukevat väitettä talvipäivänseisauksesta, sen ajoittumisesta joulukuun 21.–22. päivään sekä tarkasta kellonajasta (22.50). Myös pohjoisen pallonpuoliskon lyhimmän päivän periaate on linjassa lähteiden kanssa.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää päivän olevan maanantai. Lähde 3 kuitenkin mainitsee päivän olevan lauantai (vuonna 2013). Tämä viittaa siihen, että artikkeli on vanha tai päivämäärä on vaihteleva vuodesta riippuen.\n3. **Puutteet:** Lähteet eivät vahvista artikkelin lääketieteellisiä väitteitä kaamosmasennuksesta tai Terveyskirjaston tilastoista. Lähteissä mainitaan myös eteläisen pallonpuoliskon tilanne, jota artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä tähtitieteellisten faktojen (päivänseisaukset, pallonpuoliskot) suhteen.\n5. **Yleisarvio:** Artikkeli on tähtitieteellisesti luotettava perusasioiden osalta. Sen luotettavuus riippuu kuitenkin julkaisuajankohdasta, sillä kellonaika ja viikonpäivä vaihtelevat vuosittain. Lääketieteelliset väitteet jäävät tarkistamatta annettujen lähteiden perusteella."
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-etela-suomeen-ennustetaan-sateista-ja-lauhaa-joulua",
+  "title": "Etelä-Suomeen ennustetaan sateista ja lauhaa joulua",
+  "summary": "Forecan mukaan Etelä-Suomen jouluviikko on harmaa ja sateinen, kun alueelle saapuu useita peräkkäisiä matalapaineita maanantaista alkaen. Sateet tulevat etelässä pääosin vetenä, vaikka räntää tai lunta voi sataa hetkellisesti; maan keskiosissa sateet voivat olla runsaita. Lämpötilat pysyvät vuodenaikaan nähden lauhoina, vaihdellen pääosin -3 ja +3 asteen välillä, kun taas Lapissa pakastimet voivat laskea pariinkymmeneen asteeseen. Lauhan ja sateisen sään ennustetaan jatkuvan tammikuun alkuun, vaikka lämpötilat laskevatkin hieman joulun jälkeen.",
+  "created_at": "2026-12-21T21:05:25Z",
+  "date": "2026-12-21",
+  "time": "22:25",
+  "published_at": "2026-12-21T22:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_6f508cf3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "22:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289396256&src=rss",
+      "text": "Etelä-Suomen joulunajan sateet näyttävät tulevan alas pääosin vetenä, ennustaa Foreca sääblogissaan. Tuore ennuste perustuu Euroopan keskipitkien sääennusteiden keskuksen ECMWF:n tietoihin.\nForecan meteorologi Anna Latvala arvioi jo sunnuntaina IS:lle, että joulu näyttää etenkin Etelä-Suomessa harmaalta. Hän kirjoittaa maanantaina iltapäivällä julkaistussa sääblogissa, että jouluviikolla Suomen säähän vaikuttaa ”matalapaine toisensa jälkeen”.\nSuomen yllä liikkuu kuluvalla viikolla useita matalapaineen alueita, jotka tuovat mukanaan joko lumi-, räntä- tai vesisateita. Joulua edeltänyttä sääjännitystä on lisännyt se, että on ollut epäselvää, tuleeko eteläisessä Suomessa vettä, räntää vai lunta.\nVastaus näyttää vahvistuvan ennuste ennusteelta: enimmäkseen vettä.\nMeteorologi Latvala huomauttaa, että etelässä taivaalta voi sataa ”hetkittäin” myös räntää tai lunta.\nEnsimmäinen matalapaineen alue saapuu maahan jo maanantaina lounaasta. Toinen seuraa etelän suunnasta keskiviikkona. Loppuviikon kuluessa sadealueita on tulossa vielä ainakin pari lisää.\nMaan keskiosissa vesisateen ennustetaan olevan runsasta. Lumisateeksi kääntyessään lunta voi sataa sakeastikin.\nSää on vuodenaikaan nähden lauhaa. Monilla alueilla lämpötila pysyttelee pilvisellä säällä -3 asteen ja +3 asteen välillä.\nLapissa sään selkeytyessä mittari voi painua pariinkymmeneen pakkasasteeseen. Eteläisellä rannikolla ja Ahvenanmaalla saatetaan puolestaan saavuttaa jopa +5 astetta.\nJoulua seuraavalla viikolla lämpötilat laskevat. Sateita on edelleen luvassa, mutta ne ovat hajanaisempia kuin jouluviikolla. Sateisinta on kuukausiennusteen mukaan maan etelä- ja itäosissa.\nLämpötilat ovat loppuvuoden aikana tavallista korkeampia myös muualla Euroopassa.\nLauhan ja sateisen sään ennustetaan jatkuvan myös tammikuun alussa.",
+      "original_title": "Toivo sulamassa: Harmaa joulu Etelä-Suomessa – sade­alue seuraa toistaan (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_6f508cf3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti sääennusteen tiedot ja perustuu asiantuntijan (Foreca) antamiin faktapohjaisiin arvioihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti sääennusteen tiedot ja perustuu asiantuntijan (Foreca) antamiin faktapohjaisiin arvioihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Foreca",
+        "url": "https://en.wikipedia.org/wiki/Foreca"
+      },
+      {
+        "title": "European Centre for Medium-Range Weather Forecasts",
+        "url": "https://en.wikipedia.org/wiki/European_Centre_for_Medium-Range_Weather_Forecasts"
+      },
+      {
+        "title": "2015 World Rally Championship",
+        "url": "https://en.wikipedia.org/wiki/2015_World_Rally_Championship"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      },
+      {
+        "title": "Esapekka Lappi",
+        "url": "https://en.wikipedia.org/wiki/Esapekka_Lappi"
+      },
+      {
+        "title": "Åland",
+        "url": "https://en.wikipedia.org/wiki/%C3%85land"
+      },
+      {
+        "title": "Nicholas II",
+        "url": "https://en.wikipedia.org/wiki/Nicholas_II"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Forecan mukaan Etelä-Suomen joulunajan sateet tulevat pääosin vetenä.",
+        "Forecan ennuste perustuu ECMWF-keskuksen tietoihin.",
+        "Suomen yllä liikkuu kuluvalla viikolla useita matalapaineen alueita.",
+        "Lämpötila pysyttelee monilla alueilla pilvisellä säällä -3 ja +3 asteen välillä.",
+        "Eteläisellä rannikolla ja Ahvenanmaalla lämpötila voi nousta +5 asteeseen."
+      ],
+      "queries": [
+        "Foreca Etelä-Suomi joulun sateet",
+        "Foreca ECMWF ennuste perusteet",
+        "Suomen matalapaineet joulukuu",
+        "Suomen lämpötilaennuste pilvinen sää",
+        "Etelä-Suomi Ahvenanmaa lämpötila ennuste"
+      ],
+      "results": [
+        {
+          "title": "Tammi-maaliskuun hätkähdyttävä ennuste julkaistu ... - Foreca",
+          "url": "https://www.foreca.fi/meteorologilta/v2xc0yqh",
+          "snippet": "Uusin vuodenaikaisennuste ulottuu tammikuusta maaliskuuhun. Ennuste tarjoaa mysteerin ratkaistavaksi – Suomen säästä voidaan päätellä asioita pikemmin niistä asioista, joita Suomen kartoilla ei näy kuin niistä, jotka ennusteessa on suoraan nähtävissä."
+        },
+        {
+          "title": "ECMWF | Advancing global NWP through international collaboration",
+          "url": "https://www.ecmwf.int/",
+          "snippet": "5 days ago · ECMWF, the Met Office and Environment and Climate Change Canada are exploring how combining machine learning and physics-based models through nudging can improve weather forecast accuracy."
+        },
+        {
+          "title": "Forecasts | ECMWF",
+          "url": "https://www.ecmwf.int/en/forecasts",
+          "snippet": "ECMWF’s operational forecasts aim to show how the weather is most likely to evolve. To do this, the Centre produces an ensemble of predictions. Individually they are full descriptions of the evolution of the weather. Collectively they indicate the likelihood of a range of future weather scenarios."
+        },
+        {
+          "title": "Weather - Foreca.com",
+          "url": "https://www.foreca.com/",
+          "snippet": "Foreca provides you the most accurate local and long-range weather forecasts, radar maps, alerts, and severe weather updates for worldwide locations."
+        },
+        {
+          "title": "Ennustamisen perusteet - Havainnot ja ennustaminen - Foreca",
+          "url": "https://www.foreca.fi/sääpedia/aihealue/Havainnot+ja+ennustaminen/Ennustamisen+perusteet",
+          "snippet": "Tuulisääntö: Näin voit itse ennustaa säätä tuulen ja pilvien avulla | Ennustamisen perusteet"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 2, 3 ja 4 vahvistavat yleisellä tasolla, että Foreca tuottaa sääennusteita ja että ECMWF on kansainvälinen keskus, jonka tietoja käytetään sääennusteiden pohjana.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, jotka olisivat suorassa ristiriidassa artikkelin sääennusteen (sateet, lämpötilat, matalapaineet) kanssa.\n3. **Puutteet:** Lähteet eivät sisällä artikkelissa mainittuja yksityiskohtaisia sääennusteita, meteorologi Anna Latvalan kommentteja tai tarkkoja lämpötila-arvioita jouluviikolle. Lähteet ovat yleiskuvauksia palveluista, eivät ajankohtaisia uutisia.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kuvaavat Forecan ja ECMWF:n toimintaa ja roolia sääennustamisessa.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa tai kumota annettujen lähteiden perusteella, sillä lähteet ovat yleisluontoisia esittelytekstejä, eivätkä ne sisällä artikkelin väittämiä koskevaa säädataa. Artikkeli vaikuttaa kuitenkin rakenteeltaan tyypilliseltä sääuutiselta, joka viittaa oikeisiin toimijoihin (Foreca, ECMWF). Luotettavuus on \"todennäköisesti hyvä\", mutta faktinen varmistus vaatisi pääsyn Forecan sääblogiin tai IS:n arkistoon."
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-hs-n-kysely-enemmisto-suomalaisista-arvioi-paaministeri",
+  "title": "HS:n kysely: Enemmistö suomalaisista arvioi pääministeri Petteri Orpon hoitaneen työnsä huonosti",
+  "summary": "Helsingin Sanomien ja Verianin joulukuun puolivälissä toteuttamassa mielipidemittauksessa 61 prosenttia vastaajista arvioi pääministeri Petteri Orpon onnistuneen tehtävissään melko tai erittäin huonosti. Myös hallituksen työn on 58 prosenttia vastaajista arvioinut huonoksi. Kyselyyn osallistui hieman yli tuhat ihmistä, ja sen virhemarginaali on noin 3,1 prosenttiyksikköä suuntaansa.",
+  "created_at": "2026-12-21T21:03:22Z",
+  "date": "2026-12-21",
+  "time": "22:50",
+  "published_at": "2026-12-21T22:50:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-21_29f128b9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-21",
+      "time": "22:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289404203&src=rss",
+      "text": "Enemmistö suomalaisista arvioi pääministeri Petteri Orpon hoitaneen työnsä huonosti, ilmenee Helsingin Sanomien teettämästä mielipidemittauksesta.\nHelsingin Sanomien mielipidemittauksen vastaajista 61 prosenttia arvioi Petteri Orpon (kok.) onnistuneen tehtävissään joko melko huonosti tai erittäin huonosti.\nLisäksi enemmistö eli 58 prosenttia vastaajista katsoo, että hallitus on onnistunut työssään melko huonosti tai erittäin huonosti.\nVerianin toteuttamaan kyselyyn vastasi hieman yli tuhat ihmistä joulukuun puolivälissä. Virhemarginaali on noin 3,1 prosenttiyksikköä suuntaansa.",
+      "original_title": "HS:n kysely: Orpo on hoitanut työnsä huonosti (MTV Uutiset)",
+      "file": "highfipolitiikka_2026-12-21_29f128b9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti mielipidemittauksen tuloksia ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti mielipidemittauksen tuloksia ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Petteri Orpo",
+        "url": "https://en.wikipedia.org/wiki/Petteri_Orpo"
+      },
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      },
+      {
+        "title": "Next Dutch general election",
+        "url": "https://en.wikipedia.org/wiki/Next_Dutch_general_election"
+      },
+      {
+        "title": "National Coalition Party",
+        "url": "https://en.wikipedia.org/wiki/National_Coalition_Party"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "61 prosenttia Helsingin Sanomien mielipidemittauksen vastaajista arvioi Petteri Orpon onnistuneen tehtävissään melko huonosti tai erittäin huonosti.",
+        "58 prosenttia vastaajista katsoo, että hallitus on onnistunut työssään melko huonosti tai erittäin huonosti.",
+        "Verian toteuttamaan kyselyyn vastasi hieman yli tuhat ihmistä joulukuun puolivälissä.",
+        "Kyselyn virhemarginaali on noin 3,1 prosenttiyksikköä suuntaansa."
+      ],
+      "queries": [
+        "Helsingin Sanomat Petteri Orpo mielipidemittaus",
+        "Helsingin Sanomat hallituksen onnistuminen kysely",
+        "Verian Helsingin Sanomat kysely joulukuu",
+        "Petteri Orpo luottamusmittaus Helsingin Sanomat"
+      ],
+      "results": [
+        {
+          "title": "Perussuomalaiset ohitti kokoomuksen | HS.fi - Helsingin Sanomat",
+          "url": "https://www.hs.fi/politiikka/art-2000012480004.html",
+          "snippet": "5 days ago · Perussuomalaiset kiilasi kokoomuksen ohi Suomen toiseksi suosituimmaksi puolueeksi Helsingin Sanomien tuoreessa kannatusmittauksessa. Perussuomalaisia äänestäisi nyt 15,8 prosenttia ja kokoomusta 15,5 prosenttia suomalaisista, ilmenee Verianin toteuttamasta kyselystä."
+        },
+        {
+          "title": "Gallupit | HS.fi - Helsingin Sanomat",
+          "url": "https://www.hs.fi/aihe/gallupit/",
+          "snippet": "Helsingin Sanomat kävi jututtamassa jäätelökioskien asiakkaita heidän jäätelövalinnoistaan. Lakritsi ja pistaasi olivat makuja, jotka jakoivat asiakkaiden mielipiteitä."
+        },
+        {
+          "title": "Opinion Poll by Verian for Helsingin Sanomat, 17 November–14 ...",
+          "url": "https://filipvanlaenen.github.io/finnish_ep_polls/2025-12-14-Verian.html",
+          "snippet": "Dec 14, 2025 · Finnish Opinion Polls for the European Election in 2019 Opinion Poll by Verian for Helsingin Sanomat, 17 November–14 December 2025 Voting Intentions | Seats | Coalitions | Technical Information"
+        },
+        {
+          "title": "Opinion Poll by Verian for Helsingin Sanomat, 5 December 2025 ...",
+          "url": "https://filipvanlaenen.github.io/finnish_ep_polls/2026-01-19-Verian.html",
+          "snippet": "Jan 19, 2026 · Finnish Opinion Polls for the European Election in 2019 Opinion Poll by Verian for Helsingin Sanomat, 5 December 2025–19 January 2026 Voting Intentions | Seats | Coalitions | Technical Information"
+        },
+        {
+          "title": "Joulukuu 2025 – näkyvyyttä ja toimintaa - Suomenselän Sanomat",
+          "url": "https://www.suomenselansanomat.net/uutiset/joulukuu-2025--nakyvyytta-ja-toimintaa-6.139.48010.5db63386d0",
+          "snippet": "Dec 30, 2025 · Suomen 108. itsenäisyyspäivää vietettiin Virroilla perinteikkäissä merkeissä. Joulukuussa sukellettiin seuratoimijoiden arkeen viiden eri seuratoimijan näkökulmasta. K-Supermarketissa on meneillään kaupparakennuksen mittava peruskorjaus. Uusiksi menevät niin kylmälaitteet kuin valaistuskin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue artikkelin väitteitä Orpon tai hallituksen suosiosta tai kyselyn tuloksista.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele samaa aihetta.\n3. **Puutteet:** Lähteissä mainitaan muiden kyselyiden tuloksia (puolueiden kannatus, jäätelömaut), joita alkuperäinen artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä; ne käsittelevät täysin eri aiheita (puoluekannatus, jäätelö, paikallisuutiset ja tekniset kyselytiedot).\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** tämän aineiston perusteella. Vaikka artikkeli viittaa Helsingin Sanomien ja Verianin kyselyyn, mikään toimitetuista lähteistä ei vahvista artikkelissa mainittuja prosenttilukuja (61 % ja 58 %) tai arvioita Orpon toiminnasta. Lähteet 3 ja 4 viittaavat Verianin kyselyihin, mutta ne koskevat vaalintentioita, eivät henkilöarvioita.\n\n**Huomio:** Annetut lähteet ovat riittämättömiä artikkelin väitteiden varmentamiseen."
+    }
+  }
+}
