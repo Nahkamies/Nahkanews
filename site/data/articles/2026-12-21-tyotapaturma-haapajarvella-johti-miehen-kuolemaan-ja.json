@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-tyotapaturma-haapajarvella-johti-miehen-kuolemaan-ja",
+  "title": "Työtapaturma Haapajärvellä johti miehen kuolemaan ja toisen loukkaantumiseen",
+  "summary": "Haapajärvellä Kopsankankaalla tapahtui sunnuntaiaamuna kuolemaan johtanut työtapaturma, kun kolme työntekijää valmisteli timanttiporaa kuljetukseen. Laitteen yllättävän toimintahäiriön seurauksena kaksi työntekijää jäi inhimillisen virheen vuoksi puristuksiin, minkä seurauksena 1990-luvun alussa syntynyt mies kuoli ja toinen työntekijä loukkasi kätensä. Poliisi tutkii tapausta työtapaturmana ja kuolemansyyntutkintana, eikä tällä hetkellä epäile ketään rikoksesta. Onnettomuus tapahtui alueella, jossa viritellään kulta- ja kupariesiintymien kaivostoimintaa.",
+  "created_at": "2026-12-21T11:11:55Z",
+  "date": "2026-12-21",
+  "time": "11:11",
+  "published_at": "2026-12-21T11:11:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_ace06976.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "11:11",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289185811&src=rss",
+      "text": "Haapajärvellä kuoli yksi ja loukkaantui toinen työtapaturmassa\nHaapajärvellä Pohjois-Pohjanmaalla tapahtui sunnuntaiaamuna kuolemaan johtanut työtapaturma, kertoi Oulun poliisi maanantaina.\nKopsankankaalla sattuneessa onnettomuudessa kuoli 1990-luvun alussa syntynyt mies.\nKolme työntekijää oli valmistautunut siirtämään maaperätutkimukseen käytettävää timanttiporaa kuljetukseen, kun poraan tuli yllättävä toimintahäiriö. Poliisin alustavan arvion mukaan kaksi työntekijää jäi inhimillisen virheen takia puristuksiin laitteeseen, jota yritettiin tilanteessa korjata. Toinen työntekijä loukkasi kätensä.\nPoliisi ei epäile tällä hetkellä ketään rikoksesta. Se jatkaa asian selvittämistä työtapaturman tutkintana ja kuolemansyyntutkintana.\nKopsan alueella on kulta- ja kupariesiintymä, ja alueella viritellään kaivostoimintaa.",
+      "original_title": "Haapajärvellä kuoli yksi ja loukkaantui toinen työtapaturmassa (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-21_ace06976.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      },
+      {
+        "title": "Ahtium",
+        "url": "https://en.wikipedia.org/wiki/Ahtium"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Haapajärvellä Pohjois-Pohjanmaalla tapahtui sunnuntaiaamuna kuolemaan johtanut työtapaturma.",
+        "Onnettomuudessa kuoli 1990-luvun alussa syntynyt mies.",
+        "Onnettomuudessa yksi työntekijä loukkasi kätensä.",
+        "Tapaturma sattui Kopsankankaalla timanttiporaa siirrettäessä.",
+        "Kopsan alueella on kulta- ja kupariesiintymä."
+      ],
+      "queries": [
+        "työtapaturma Haapajärvi Pohjois-Pohjanmaa sunnuntai",
+        "Kopsankangas työtapaturma timanttipora",
+        "Kopsan kulta- ja kupariesiintymä"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

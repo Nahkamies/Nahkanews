@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-megabonk-pelin-kehittajaksi-paljastui-tunnettu-tubettaja",
+  "title": "Megabonk-pelin kehittäjäksi paljastui tunnettu tubettaja ja indie-kehittäjä Dani",
+  "summary": "Reilun vuoden sitten julkaistu ja suureksi hitiksi noussut Megabonk-peli on tubettaja ja indie-kehittäjä Danin käsialaa. Dani kehitti pelin nimimerkillä Vedinad vastauksena väitteeseen, jonka mukaan hänen pelinsä ovat suosittuja vain hänen oman tunnettuutensa vuoksi. Kehittäjä antoi itselleen vuoden aikaa ja säännön, ettei hän saa käyttää omaa nimeään tai yhteisöään pelin markkinoinnissa. Paljastus vahvistaa aiemmat epäilykset, sillä pelin kehittäjän salanimi oli Danidev-nimen kirjoitettu takaperin.",
+  "created_at": "2026-12-21T11:07:17Z",
+  "date": "2026-12-21",
+  "time": "12:22",
+  "published_at": "2026-12-21T12:22:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-21_25309a33.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-21",
+      "time": "12:22",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289184476&src=rss",
+      "text": "Yllätyshitiksi nousseen Megabonk-pelin tekijä paljastui vihdoinkin\nMegabonkin kehittäjä oli kuin olikin tunnettu tubettaja.\nReilu vuosi sitten julkaistu Megabonk nousi välittömästi massiiviseksi hitiksi, mutta pelin julkaisusta lähtien sen kehittäjä on ollut mysteeri.\nNyt tubettaja ja indie-kehittäjä Dani paljasti olleensa megahitin takana. Muun muassa Muckin ja Crab Gamen takana ollut kehittäjä kertoi erään kommentoijan sanoneen, että tämän pelit ovat suosittuja vain koska hän itse on suosittu ja haastoi tämän tekemään pelin ilman ennalta kokoon kasattua yhteisöä.\nMegabonk käynnistyi tästä ajatuksesta, kun Dani antoi itselleen vuoden aikaa ja säännön, ettei hän saa käyttää Dani-nimeään tai yhteyksiään pelin markkinoinnissa.\nVaikka Megabonkin kehittäjää ei ennen tätä koskaan paljastettu, monet epäilivät pelin olevan nimenomaan Danin kehittämä. Esimerkiksi Megabonkin kehittäjän salanimi oli Vedinad, joka on Danidev kirjoitettuna toisinpäin. ”Vedinad” luopui myös aikanaan Megabonkin saamasta parhaan debyyttipelin ehdokkuudesta toteamalla, ettei kyseessä ollut hänen debyyttipeli.",
+      "original_title": "Yllätyshitiksi nousseen Megabonk-pelin tekijä paljastui vihdoinkin (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-21_25309a33.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti pelikehittäjän henkilöllisyyden paljastumisesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti pelikehittäjän henkilöllisyyden paljastumisesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Megabonk",
+        "url": "https://en.wikipedia.org/wiki/Megabonk"
+      },
+      {
+        "title": "Dani",
+        "url": "https://en.wikipedia.org/wiki/Dani"
+      },
+      {
+        "title": "Muck",
+        "url": "https://en.wikipedia.org/wiki/Muck"
+      },
+      {
+        "title": "Crab Game",
+        "url": "https://en.wikipedia.org/wiki/Crab_Game"
+      },
+      {
+        "title": "Dani (game developer)",
+        "url": "https://en.wikipedia.org/wiki/Dani_(game_developer)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Megabonk-pelin kehittäjä on tubettaja ja indie-kehittäjä Dani.",
+        "Megabonk julkaistiin reilua vuotta sitten.",
+        "Dani on kehittänyt myös pelit nimeltä Muck ja Crab Game.",
+        "Megabonkin kehittäjän salanimi oli Vedinad.",
+        "Vedinad luopui Megabonkin saamasta parhaan debyyttipelin ehdokkuudesta."
+      ],
+      "queries": [
+        "Dani indie developer Megabonk",
+        "Megabonk game release date",
+        "Dani developer Muck Crab Game",
+        "Vedinad Megabonk developer",
+        "Vedinad Megabonk best debut game nomination"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

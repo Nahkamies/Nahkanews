@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-parolan-yhteiskoulun-katolta-pudonnut-tyomies-ei-ollut",
+  "title": "Parolan yhteiskoulun katolta pudonnut työmies ei ollut kytkettynä turvaköyteen",
+  "summary": "Hattulan Parolassa tapahtuneessa kuolemaan johtaneessa työtapaturmassa mies putosi noin kymmenen metrin korkeudelta Parolan yhteiskoulun katolta. Lupa- ja valvontaviraston (LVV) tarkastuksen mukaan katolla oli turvaköysi ja kiinnityspaikka, mutta mies ei ollut kytkenyt köyttä valjaisiinsa. Poliisi tutkii tapausta työtapaturmana, ja LVV valmistelee tarkastuskertomusta kuulemalla työnantajaa. Turmalla oli silminäkijöinä koulun oppilaita ja henkilökuntaa, joille on järjestetty kriisiapua.",
+  "created_at": "2026-12-21T11:11:18Z",
+  "date": "2026-12-21",
+  "time": "11:43",
+  "published_at": "2026-12-21T11:43:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_ea4b72b2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "11:43",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289185810&src=rss",
+      "text": "Parolassa katolta pudonnut työmies ei ollut kytkettynä turvaköyteen\nHattulan kuntakeskuksessa Parolassa katolta pudonnut työmies ei ollut kytkettynä turvaköyteen, kertoo Lupa- ja valvontavirasto (LVV). Viraston tekemän tarkastuksen perusteella katolla oli turvaköysi ja sille valmiina kiinnityspaikka, mutta köysi ei ollut kiinnitettyinä miehen valjaisiin.\nLVV:n työsuojelutarkastaja Mikko Mäkelä kertoo STT:lle, että katolla oli tuolloin myös muita työntekijöitä. Toistaiseksi vasta selvitetään, oliko heillä turvaköydet kiinnitettyinä.\nVirasto teki paikalla tarkastuksen heti perjantaina, kun tuli tieto Parolan yhteiskoulun katolla työskennelleen miehen kuolemasta.\nTarkastuksen tuloksista ei Mäkelän mukaan toistaiseksi voida kertoa tämän tarkemmin. Muun muassa miehen työnantajan kanssa on vasta sovittu kuulemistilaisuuden ajankohta.\nMäkelä arvioi tarkastuskertomuksen valmistuvan tammikuussa\nHämeen poliisi kertoi perjantaina, että mies oli työskentelemässä katolla rakennustyömaan tehtävissä ja hänellä oli ollut yllään turvavaljaat. Hän putosi noin kymmenen metrin korkeudelta.\nPoliisi sanoi tuolloin tutkivansa tapausta työtapaturmana.\nHattulan kunta kertoi verkkosivuillaan, että turmalla oli silminnäkijöinä sekä koulun oppilaita että henkilökuntaa. Heille järjestettiin kriisiapua. Tapahtuneesta tiedotettiin myös oppilaiden huoltajille.\nLVV:n tarkastuksesta uutisoi aiemmin Yle.",
+      "original_title": "Parolassa katolta pudonnut työmies ei ollut kytkettynä turvaköyteen (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-21_ea4b72b2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti viranomaistiedotteista ja poliisin tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti viranomaistiedotteista ja poliisin tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Centre for Economic Development, Transport and the Environment",
+        "url": "https://en.wikipedia.org/wiki/Centre_for_Economic_Development,_Transport_and_the_Environment"
+      },
+      {
+        "title": "Mikko Mäkelä (filmmaker)",
+        "url": "https://en.wikipedia.org/wiki/Mikko_M%C3%A4kel%C3%A4_(filmmaker)"
+      },
+      {
+        "title": "2016 Helsinki Asema-aukio assault",
+        "url": "https://en.wikipedia.org/wiki/2016_Helsinki_Asema-aukio_assault"
+      },
+      {
+        "title": "Hattula",
+        "url": "https://en.wikipedia.org/wiki/Hattula"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Parolassa katolta pudonnut työmies ei ollut kytkettynä turvaköyteen.",
+        "Katolla oli turvaköysi ja kiinnityspaikka, ja miehellä oli yllään turvavaljaat.",
+        "Mies putosi noin kymmenen metrin korkeudelta Parolan yhteiskoulun katolta.",
+        "Hämeen poliisi tutkii tapausta työtapaturmana.",
+        "Turmalla oli silminäkijöinä koulun oppilaita ja henkilökuntaa."
+      ],
+      "queries": [
+        "Parola työtapaturma katolta putoaminen",
+        "Parolan yhteiskoulu putoamisonnettomuus",
+        "Hämeen poliisi Parola työtapaturma tutkinta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
