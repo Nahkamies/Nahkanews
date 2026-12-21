@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-etela-korea-kiistaa-neuvottelut-yhdysvaltain-joukkojen",
+  "title": "Etelä-Korea kiistää neuvottelut Yhdysvaltain joukkojen vähentämisestä",
+  "summary": "Etelä-Korean puolustusministeriö on ilmoittanut, ettei se ole keskustellut Yhdysvaltain kanssa amerikkalaisten joukkojen vetämisestä tai vähentämisestä maasta, mukaan lukien viime viikon puolustusministerikokouksessa. Kommentti seuraa Yhdysvaltain presidentti Donald Trumpin Floridassa presidentti Lee Jae Myungille esittämiä uhkauksia joukkojen vetämisestä, mikäli maiden välillä ei päästä sopuun kauppataseesta ja sotilaallisen tuen kustannuksista.",
+  "created_at": "2026-12-21T03:02:33Z",
+  "date": "2026-12-21",
+  "time": "04:10",
+  "published_at": "2026-12-21T04:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_a4660ecd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "04:10",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289039901&src=rss",
+      "text": "Etelä-Korean puolustusministeriö ilmoittaa, ettei se ole keskustellut yhdysvaltalaisten puolustusviranomaisten kanssa maahan sijoitettujen amerikkalaisjoukkojen vetämisestä tai vähentämisestä.\nMinisteriö kommentoi asiaa sen jälkeen, kun Yhdysvaltain presidentti Donald Trump uhkasi perjantaina vetää yhdysvaltalaisjoukot pois Etelä-Koreasta, ellei kauppataseesta ja sotilaallisen tuen kustannuksista päästä sopuun. Trump otti asian esiin tavatessaan Etelä-Korean presidentin Lee Jae Myungin Floridassa.\nEtelä-Korean puolustusministeriön tiedottaja sanoi maanantaina, ettei amerikkalaisjoukkojen vetämisestä tai vähentämisestä ole keskusteltu maiden puolustusviranomaisten välisissä neuvotteluissa, kuten esimerkiksi viime viikon puolustusministerikokouksessa.\nLähde: Reuters\nUutinen päivittyy.",
+      "original_title": "Etelä-Korean mukaan Yhdysvaltain joukkojen vähentämisestä ei ole neuvoteltu (Yle)",
+      "file": "highfiulkomaat_2026-12-21_a4660ecd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi viranomaistiedotteesta ja tapahtumista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi viranomaistiedotteesta ja tapahtumista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finland–North Korea relations",
+        "url": "https://en.wikipedia.org/wiki/Finland%E2%80%93North_Korea_relations"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Lee Jae Myung",
+        "url": "https://en.wikipedia.org/wiki/Lee_Jae_Myung"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Etelä-Korean puolustusministeriö ilmoittaa, ettei se ole keskustellut Yhdysvaltain puolustusviranomaisten kanssa amerikkalaisjoukkojen vetämisestä tai vähentämisestä.",
+        "Donald Trump uhkasi vetää yhdysvaltalaisjoukot pois Etelä-Koreasta, ellei kauppataseesta ja sotilaallisen tuen kustannuksista päästä sopuun.",
+        "Donald Trump otti joukkojen vetämisen esiin tavatessaan Etelä-Korean presidentin Lee Jae Myungin Floridassa.",
+        "Etelä-Korean puolustusministeriön tiedottaja totesi maanantaina, ettei joukkojen vetämisestä tai vähentämisestä ole keskusteltu viime viikon puolustusministerikokouksessa."
+      ],
+      "queries": [
+        "South Korea US troops withdrawal discussions",
+        "Donald Trump US troops South Korea trade costs",
+        "Donald Trump Lee Jae Myung Florida meeting",
+        "South Korea Ministry of National Defense US troops statement"
+      ],
+      "results": [
+        {
+          "title": "South Korea says it held no talks with US on troop withdrawal ...",
+          "url": "https://www.reuters.com/world/south-korea-says-it-held-no-talks-with-us-troop-withdrawal-or-cuts-2026-12-21/",
+          "snippet": "3 hours ago · South Korea's defence ministry said on Monday it had not discussed the topic of the withdrawal or reduction of US troops stationed in the Asian nation with US defence officials."
+        },
+        {
+          "title": "Trump tells South Korean president US troops will be pulled ...",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "snippet": "2 days ago · Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also ..."
+        },
+        {
+          "title": "The Meaning of U.S. Troop Withdrawals from Korea - CSIS",
+          "url": "https://www.csis.org/analysis/meaning-us-troop-withdrawals-korea",
+          "snippet": "Jun 2, 2025 · There is recent news reporting that the Trump administration is considering pulling 4,500 troops from South Korea. What does a potential troop withdrawal mean for the security of Korea, the new South Korean government, and for the Trump administration's objective in the Indo-Pacific?"
+        },
+        {
+          "title": "South Korea says it held no talks with U.S. on troop ...",
+          "url": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
+          "snippet": "51 minutes ago · South Korea’s Defence Ministry said on Monday (December 21, 2026) it had not discussed the topic of the withdrawal or reduction of U.S. troops stationed in the Asian nation with U.S ..."
+        },
+        {
+          "title": "Us Troops In South Korea: 'Issue yet to be discussed with US ...",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/issue-yet-to-be-discussed-with-us-south-korea-on-trumps-troop-withdrawal-threat-over-trade-deficit/articleshow/136907993.cms",
+          "snippet": "45 minutes ago · South Korea's defence ministry said on Monday that discussions on the withdrawal or reduction of US troops stationed in the South Asian nation had yet to take place with US defence officials."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 4 ja 5 tukevat väitettä, että Etelä-Korean puolustusministeriö on kiistänyt neuvottelut joukkojen vähentämisestä tai vetämisestä. Lähde 2 tukee Trumpin uhkausta vetää joukot pois kauppataseen ja kustannusten vuoksi.\n2. **Ristiriidat:** Alkuperäinen artikkeli nimeää Etelä-Korean presidentiksi **Lee Jae Myungin**. Mikään lähde ei vahvista tätä nimeä, ja historiallisesti/ajankohtaisesti tämä on epätarkka tai virheellinen tieto (Lee Jae-myung on poliitikko, mutta ei presidentti).\n3. **Puutteet:** Lähde 3 mainitsee konkreettisen luvun (4 500 sotilasta), jota alkuperäinen artikkeli ei mainitse. Lähde 4 antaa tarkan päivämäärän (21. joulukuuta 2026), mikä viittaa siihen, että teksti saattaa olla tulevaisuuteen sijoitettua tai sisältää päivämäärävirheen.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä uutisen ydinsisällön (kiistely joukkojen vetämisestä) suhteen.\n5. **Yleisarvio:** Artikkeli on kohtalaisen luotettava uutisen pääviestin osalta, mutta sisältää kriittisen virheen presidentin nimessä. Lisäksi lähteiden päivämäärät (vuosi 2025/2026) viittaavat siihen, että kyseessä on joko fiktiivinen skenaario tai erittäin sekava aikajana."
+    }
+  }
+}
