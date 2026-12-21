@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-pohjois-savon-sahkoverkon-kapasiteettipula-uhkaa",
+  "title": "Pohjois-Savon sähköverkon kapasiteettipula uhkaa suurkuluttajien investointeja",
+  "summary": "Savon Voiman toimitusjohtaja Juha Räsänen varoittaa liityntäkapasiteetin vähenemisestä Pohjois-Savossa, mikä voi estää muun muassa Sorsasalon vetytehtaan toteutumisen. Kapasiteettia kuluttavat erityisesti datakeskukset ja akkuvarastot, ja Räsänen vaatii Fingridiltä investointeja maakunnan sähköverkon vahvistamiseksi.",
+  "created_at": "2026-12-21T04:06:21Z",
+  "date": "2026-12-21",
+  "time": "03:00",
+  "published_at": "2026-12-21T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_a33785e1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3289054341&src=rss",
+      "text": "Pohjois-Savon sähköverkkoa ei riitä kaikille suurkuluttajille\nKapasiteetin lisäämiseksi Savon Voiman toimitusjohtaja Juha Räsänen kaipaa Fingridiltä investointeja maakuntaan.\nLiityntäkapasiteettia katoaa sähköverkosta huolestuttavaa vauhtia Pohjois-Savossa, sanoo Savon Voiman toimitusjohtaja Juha Räsänen. Hänen mukaansa on aivan todellinen uhka, että Sorsasaloon kaavaillulle vetytehtaalle ei riitä kohta sähköverkkoa, kun akkuvarastot ja datakeskukset syövät kapasiteettia kovaa kyytiä.\nVain tilaajille",
+      "original_title": "Pohjois-Savon sähköverkkoa ei riitä kaikille suurkuluttajille (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-21_a33785e1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Savon Voiman toimitusjohtajan esittämästä huolesta ja faktapohjaisesta kapasiteettitilanteesta ilman kirjoittajan omia mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Savon Voiman toimitusjohtajan esittämästä huolesta ja faktapohjaisesta kapasiteettitilanteesta ilman kirjoittajan omia mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "List of solved missing person cases (2000s)",
+        "url": "https://en.wikipedia.org/wiki/List_of_solved_missing_person_cases_(2000s)"
+      },
+      {
+        "title": "Juha-Matti Räsänen",
+        "url": "https://en.wikipedia.org/wiki/Juha-Matti_R%C3%A4s%C3%A4nen"
+      },
+      {
+        "title": "Fingrid",
+        "url": "https://en.wikipedia.org/wiki/Fingrid"
+      },
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      },
+      {
+        "title": "Helen Oy",
+        "url": "https://en.wikipedia.org/wiki/Helen_Oy"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savon sähköverkon liityntäkapasiteetti on vähenemässä.",
+        "Savon Voiman toimitusjohtaja Juha Räsänen vaatii Fingridiltä investointeja maakuntaan kapasiteetin lisäämiseksi.",
+        "Sorsasaloon suunnitellun vetytehtaan sähkönsaanti on uhattuna.",
+        "Akkuvarastot ja datakeskukset kuluttavat sähköverkon kapasiteettia."
+      ],
+      "queries": [
+        "Pohjois-Savo sähköverkon liityntäkapasiteetti",
+        "Juha Räsänen Savon Voima Fingrid investoinnit",
+        "Sorsasalo vetytehdas sähkönsaanti",
+        "akkuvarastot datakeskukset sähköverkon kapasiteetti"
+      ],
+      "results": [
+        {
+          "title": "Sähkökatko Pohjois-Savossa 2026: kartta, verkkoyhtiöt ja ...",
+          "url": "https://selectra.fi/sahkokatko/pohjois-savo",
+          "snippet": "Sähkökatko Pohjois-Savossa? Reaaliaikainen kartta, yleiskatsaus 18 kunnasta ja sähköverkkoyhtiöistä (Kuopion Energia, Savon Voima) suorin vikapuhelinnumeroin."
+        },
+        {
+          "title": "Pohjois-Savon sähköverkkoa ei riitä kaikille suurkuluttajille",
+          "url": "https://www.savonsanomat.fi/paikalliset/10054439",
+          "snippet": "4 hours ago · Liityntäkapasiteettia katoaa sähköverkosta huolestuttavaa vauhtia Pohjois-Savossa, sanoo Savon Voiman toimitusjohtaja Juha Räsänen. Hänen mukaansa on aivan todellinen uhka, että Sorsasaloon kaavaillulle vetytehtaalle ei riitä kohta sähköverkkoa, kun akkuvarastot ja datakeskukset syövät kapasiteettia kovaa kyytiä."
+        },
+        {
+          "title": "Verkonhaltijat kartalla - Energiavirasto",
+          "url": "https://energiavirasto.fi/verkonhaltijat-kartalla",
+          "snippet": "Sähköverkonhaltijoiden vastuualuekartta Alla olevassa kartassa on esitetty jakeluverkonhaltijoiden ja suljetun jakeluverkon haltijoiden maantieteelliset vastuualueet, joihin liittyvät verkonhaltijan oikeudet, velvoitteet ja vastuut. Energiavirasto määrää verkonhaltijalle sähköverkkoluvassa jakeluverkon osalta vastuualueen. Verkonhaltijoiden vastuualueiden tulee yhdessä kattaa koko ..."
+        },
+        {
+          "title": "Kapasiteettikartat - Alva",
+          "url": "https://www.alva.fi/sahkoverkko/sahkoliittymat/kapasiteettikartat/",
+          "snippet": "Jun 22, 2026 · Alvan sähköverkossa ei ole kapasiteettirajoituksia pienjänniteliittymille. Kaikki liittymäkoot ovat saatavilla koko verkkoalueella, joten voit tilata sähköliittymän normaalisti."
+        },
+        {
+          "title": "Sähkökatkokartta",
+          "url": "https://sahkokatkokartta.fi/",
+          "snippet": "Energiateollisuuden Sähkökatkokartta tarjoaa kokonaiskuvan sähköverkkoyhtiöiden katkotilanteesta Suomessa. Kartalta näkyvät niiden verkkoyhtiöiden sähkökatkot, jotka tarjoavat tietoa katkoista karttapalveluna."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 2 tukee artikkelin keskeisiä väitteitä täsmälleen samoilla sanamuodoilla: liityntäkapasiteetin väheneminen Pohjois-Savossa, Juha Räsäsen huoli Sorsasalon vetytehtaan sähkönsaannista sekä akkuvarastojen ja datakeskusten vaikutus.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin väitteiden kanssa. Lähde 4 käsittelee Alvan verkkoa ja pienjänniteliittymiä, mikä ei vaikuta suurkuluttajien kapasiteettikeskusteluun.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee Juha Räsäsen toiveen Fingridin investoinneista, mutta Lähde 2 (joka on muuten identtinen) ei mainitse tätä yksityiskohtaa katkelmassaan. Muut lähteet ovat yleisiä karttapalveluita tai sääntelytietoja, eivätkä ne tuo uutta asiaan liittyvää tietoa.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 3, 4 ja 5 ovat täysin eri aiheisia (katkokartat, vastuualueet, pienjännite), kun taas Lähde 2 on suoraan yhtenevä artikkelin sisällön kanssa.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava suhteessa saatavilla olevaan tietoon, sillä Lähde 2 vahvistaa sen pääväittämät sanasta sanaan. Kyseessä näyttää olevan uutinen, jota on lainattu useammassa paikassa."
+    }
+  }
+}
