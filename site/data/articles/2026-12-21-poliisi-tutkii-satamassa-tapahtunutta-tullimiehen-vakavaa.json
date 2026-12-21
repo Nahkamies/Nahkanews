@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-poliisi-tutkii-satamassa-tapahtunutta-tullimiehen-vakavaa",
+  "title": "Poliisi tutkii satamassa tapahtunutta tullimiehen vakavaa loukkaantumista murhan yrityksenä",
+  "summary": "Ulkomaalainen mies yritti maanantaiaamuna ennen kello kahdeksaa paeta autolla tullitarkastuksesta, jolloin hän osui tullimieheen ja aiheutti tälle vakavia vammoja sekä vaurioita tarkastushalliin. Lounais-Suomen poliisi tutkii tapausta murhan yrityksenä, sillä uhri oli tapahtumahetkellä virkatehtävissä. Tullin henkilöstö sai pakenijan kiinni sataman alueelta pian onnettomuuden jälkeen.",
+  "created_at": "2026-12-21T09:09:41Z",
+  "date": "2026-12-21",
+  "time": "10:05",
+  "published_at": "2026-12-21T10:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_d7b75f61.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "10:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289138417&src=rss",
+      "text": "Kotimaa\nPoliisi: Autoilija yritti murhata tullimiehen satamassa\nTullin ajoneuvotarkastukseen ohjattu mies ei halunnut jäädä paikalle ja pakeni.\nTullimies loukkaantui vakavasti maanantaiaamuna ennen kahdeksaa ajoneuvotarkastuksen yhteydessä, kertoo Lounais-Suomen poliisi.\nUlkomaalaisen miehen ajama auto ohjattiin ajoneuvotarkastukseen. Mies pakeni autolla tarkastushallista ja osui samalla tullimieheen. Poliisi tutkii tapahtumia murhan yrityksenä, koska tullimies oli tapahtumien aikaan virkatehtävissä.\n– Tullimies loukkaantui vakavasti, ja tarkastushalli vaurioitui, kertoo poliisi tiedotteessaan.\nPakenija ei päässyt pitkälle. Tullin henkilöstö otti hänet kiinni sataman alueelta.",
+      "original_title": "Poliisi: Autoilija yritti murhata tullimiehen satamassa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-21_d7b75f61.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi poliisin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi poliisin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Tulli",
+        "url": "https://en.wikipedia.org/wiki/Tulli"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tullimies loukkaantui vakavasti maanantaiaamuna ennen kello kahdeksaa ajoneuvotarkastuksen yhteydessä.",
+        "Ulkomaalaisen miehen ajama auto osui tullimieheen, kun kuljettaja pakeni autolla tarkastushallista.",
+        "Lounais-Suomen poliisi tutkii tapahtumia murhan yrityksenä.",
+        "Tarkastushalli vaurioitui tapahtumien seurauksena.",
+        "Tullin henkilöstö otti pakenijan kiinni sataman alueelta."
+      ],
+      "queries": [
+        "tullimies loukkaantui ajoneuvotarkastuksessa maanantai",
+        "tullimies murhan yritys ajoneuvotarkastushalli",
+        "Lounais-Suomen poliisi murhan yritys tullimies",
+        "tullimies loukkaantui pakeneva auto satama"
+      ],
+      "results": [
+        {
+          "title": "Tullimies loukkaantui Turun satamassa – epäillään murhan ...",
+          "url": "https://nordenbladet.fi/articles/39695-tullimies-loukkaantui-turun-satamassa-epaillaan-murhan-yritysta",
+          "snippet": "9 hours ago · Tullimies loukkaantui vakavasti, ja tarkastushalli vaurioitui.Lounais-Suomen poliisi sekä VARHA:n ensihoito hälytettiin Turun sataman autokentälle maanantaina ennen aamukahdeksaa."
+        },
+        {
+          "title": "Epäily: Tullimies yritettiin murhata! - Alibi",
+          "url": "https://alibi.fi/uutiset/epaily-tullimies-yritettiin-murhata/",
+          "snippet": "9 hours ago · Tullimies loukkaantui vakavasti, ja tarkastushalli vaurioitui. Lounais-Suomen poliisi sekä ensihoito hälytettiin Turun sataman autokentälle maanantaina ennen aamukahdeksaa. Ajoneuvotarkastuksesta paennut ulkomaalaismies otettiin Tullin henkilöstön toimesta kiinni sataman alueelta."
+        },
+        {
+          "title": "Traktorin kuljettaja loukkaantui vakavasti turmassa | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/traktori-ajautui-alas-jyrkalta-kalliolta-kuljettaja-loukkaantui-vakavasti/9395336",
+          "snippet": "Sep 19, 2026 · Traktori ajautui alas jyrkältä kalliolta, kuljettaja loukkaantui vakavasti Pelastuslaitos joutui tukemaan ja purkamaan traktoria, jotta traktorinkuljettaja saatiin siirrettyä ambulanssiin."
+        },
+        {
+          "title": "Sähköpotkulautailija ja pyöräilijä loukkaantuivat onnetto ...",
+          "url": "https://yle.fi/a/74-20250829",
+          "snippet": "Oct 10, 2026 · Kaksi ihmistä loukkaantui perjantaina Oulussa kevyen liikenteen ja henkilöauton välillä sattuneissa onnettomuuksissa. Tapauksissa loukkaantuivat auton töytäisemäksi tulleet polkupyöräilijä sekä sähköpotkulautailija."
+        },
+        {
+          "title": "Tullilaki | 1466/1994 | Lainsäädäntö | Finlex",
+          "url": "https://finlex.fi/fi/lainsaadanto/1994/1466",
+          "snippet": "Tullilaki Ajantasaistettu lainsäädäntö Ajantasaistetut säädöstekstit, joissa säädöksiin tehdyt muutokset sisältyvät säädöstekstiin Sivun alkuun"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Lähteet 1 ja 2 tukevat lähes kaikkia artikkelin väitteitä: tullimiehen vakava loukkaantuminen, tapahtuma-aika (maanantai ennen kahdeksaa), ulkomaalaisen miehen pakeneminen tarkastushallista, hallin vaurioituminen, tullin henkilöstön suorittama kiinniotto sekä poliisin tutkinta murhan yrityksenä.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja tukevien lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tarkka sijainti (Turun sataman autokenttä), joka mainitaan lähteissä 1 ja 2.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat täysin yhteneviä keskenään. Lähteet 3, 4 ja 5 eivät liity aiheeseen (traktori- ja potkulautatursmaat sekä lainsäädäntö).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti poliisin tiedotteiden keskeiset kohdat, jotka vahvistuvat useista uutislähteistä."
+    }
+  }
+}

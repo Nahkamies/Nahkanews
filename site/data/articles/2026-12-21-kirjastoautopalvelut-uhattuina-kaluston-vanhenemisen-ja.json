@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kirjastoautopalvelut-uhattuina-kaluston-vanhenemisen-ja",
+  "title": "Kirjastoautopalvelut uhattuina kaluston vanhenemisen ja resurssipulan vuoksi",
+  "summary": "Lupa- ja valvontaviraston selvityksen mukaan joka seitsemäs kirjastoautopalvelu voi joutua lakkautetuksi seuraavan viiden vuoden aikana. Vuonna 2025 liikenteessä on 114 kirjastoautoa, joista lähes puolet on yli 15 vuotta vanhoja ja monissa kunnissa palvelu on vain yhden kuljettajan varassa. Kirjastotoimen ylitarkastaja Jonna Toukonen korostaa palvelun tärkeyttä erityisesti lapsille, nuorille ja haja-asutusalueiden asukkaille. Virasto suosittelee kunnille yhteistyön lisäämistä ja korvaavien palveluratkaisujen etsimistä.",
+  "created_at": "2026-12-21T09:02:43Z",
+  "date": "2026-12-21",
+  "time": "10:55",
+  "published_at": "2026-12-21T10:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_8bcec94f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "10:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289154632&src=rss",
+      "text": "Kirjastoautopalvelut voivat joutua lakkautetuiksi seuraavan viiden vuoden aikana joka seitsemännessä kunnassa, jossa niitä tarjotaan. Asia selviää Lupa- ja valvontaviraston selvityksestä.\nLähes puolet Suomessa liikenteessä olevista kirjastoautoista on yli 15 vuotta vanhoja. Monessa kunnassa kirjastoauto on yhden kuljettajan varassa.\n– Kirjastoauto on tärkeä etenkin lapsille, nuorille ja haja-asutusalueiden asukkaille. Monessa kunnassa kirjastopalveluja ei olisi esimerkiksi koulujen ja päiväkotien saatavilla ilman kirjastoautoa, muistuttaa kirjastotoimen ylitarkastaja Jonna Toukonen tiedotteessa.\nLVV:n mukaan kirjastoautoja oli vuonna 2025 liikkeellä yhteensä 114.\nVirasto suosittelee, että kunnat selvittävät, voisivatko ne tehdä yhteistyötä ja millä palveluilla kirjastoautot voisi korvata.\nKirjastot ovat kuntien käytetyimpiä julkisia palveluita ja tiloja. Vuonna 2025 kirjastoissa käytiin yli 50,5 miljoonaa kertaa.",
+      "original_title": "Kirjastoautot uhattuina (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_8bcec94f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi viraston selvityksestä, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi viraston selvityksestä, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Sarvenperä",
+        "url": "https://en.wikipedia.org/wiki/Sarvenper%C3%A4"
+      },
+      {
+        "title": "Centre for Economic Development, Transport and the Environment",
+        "url": "https://en.wikipedia.org/wiki/Centre_for_Economic_Development,_Transport_and_the_Environment"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirjastoautopalvelut voivat joutua lakkautetuiksi seuraavan viiden vuoden aikana joka seitsemännessä kunnassa, jossa niitä tarjotaan.",
+        "Lähes puolet Suomessa liikenteessä olevista kirjastoautoista on yli 15 vuotta vanhoja.",
+        "Lupa- ja valvontaviraston mukaan kirjastoautoja oli vuonna 2025 liikkeellä yhteensä 114.",
+        "Vuonna 2025 kirjastoissa käytiin yli 50,5 miljoonaa kertaa."
+      ],
+      "queries": [
+        "kirjastoautopalveluiden lakkauttaminen kunnissa",
+        "Suomen kirjastoautojen ikärakenne",
+        "kirjastoautojen määrä Suomessa 2025",
+        "kirjastojen käyntimäärät Suomi 2025"
+      ],
+      "results": [
+        {
+          "title": "Suomen yleisten kirjastojen tilastot",
+          "url": "https://tilastot.kirjastot.fi/",
+          "snippet": "Tilastojen visualisointi Visualisoinnin avulla voit tutustua kirjastojen avaintunnuslukuhin sekä niiden muutoksiin."
+        },
+        {
+          "title": "Yleisten kirjastojen tilasto-ohjeet 2025",
+          "url": "https://www.kirjastot.fi/sites/default/files/content/Yleisten_kirjastojen_tilasto-ohjeet_2025_0.pdf",
+          "snippet": "Pyrimme tilastoilla kuvaamaan kirjastojen toimintaa ja palveluja kirjastolakiin peilaten, melko yleisellä tasolla. Toisaalta pyrimme pitämään huolen, etteivät tietyt aikasarjat katkea, vaikka laki ja palvelut muuttuvat."
+        },
+        {
+          "title": "Kirjastojen toimintatilastot 2025 on julkaistu | Kirjastot.fi",
+          "url": "https://www.kirjastot.fi/uutiset/uutiset/kirjastojen-toimintatilastot-2025-on-julkaistu",
+          "snippet": "Apr 1, 2026 · Kirjastojen vuoden 2025 toimintatilastot julkaistiin 1.4.2026. Tilastojen mukaan painettujen kirjojen lainaus jatkoi viime vuonna kasvuaan, ja ennätyksiä tehtiin jälleen sekä lasten kirjallisuuden että muunkielisen kirjallisuuden lainauksessa."
+        },
+        {
+          "title": "Kirjastojen lainausmäärät - Taide ja Kulttuuri",
+          "url": "https://www.taidejakulttuuri.fi/statistic/kaynnit-kirjastoissa-ja-lainamaarat/",
+          "snippet": "Dec 5, 2025 · Kirjastot päivittävät itse tilastotietonsa tietokantaan, mutta ennen niiden julkaisemista aluehallintovirastot tarkistavat tietojen oikeellisuuden. Tiedot koskevat kutakin tilastointivuotta 1.1. – 31.12. väliseltä ajalta."
+        },
+        {
+          "title": "Kirjojen lainaamisen suosio jatkaa kasvuaan – kirjastojen ...",
+          "url": "https://www.sttinfo.fi/tiedote/71927557/kirjojen-lainaamisen-suosio-jatkaa-kasvuaan-kirjastojen-toimintatilastot-2025-on-julkaistu?lang=fi",
+          "snippet": "Apr 1, 2026 · Vuonna 2025 suomalaiset lainasivat kirjastoista yhteensä 87,9 miljoonaa lainaa. Valtaosa näistä oli painettuja kirjoja, joiden lainaus kasvoi lähes neljä prosenttia."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, mutta lähteet eivät vahvista artikkelin lukuja (esim. 114 kirjastoautoa tai 50,5 miljoonaa käyntiä).\n3. **Puutteet:** Lähteet keskittyvät lainausmääriin ja tilastointiohjeisiin, kun taas artikkeli käsittelee kirjastoautojen kalustoa ja Lupa- ja valvontaviraston (LVV) selvitystä. Lähteissä ei mainita LVV:tä, Jonna Toukosta tai kirjastoautojen lakkauttamisuhkaa.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne liittyvät kirjastojen yleiseen tilastointiin ja vuoden 2025 lainausmääriin.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** tämän aineiston perusteella. Se sisältää hyvin yksityiskohtaista tietoa (henkilöitä, virastoja ja ennusteita), joille ei löydy vahvistusta lähteistä. Lisäksi artikkelissa viitataan vuoden 2025 käyntimääriin, kun taas lähteet puhuvat lainausmääristä. Artikkeli vaikuttaa olevan joko eri aihepiiristä tai perusteettomasta lähteestä."
+    }
+  }
+}

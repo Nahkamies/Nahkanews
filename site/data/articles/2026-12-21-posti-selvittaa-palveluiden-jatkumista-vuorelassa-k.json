@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-posti-selvittaa-palveluiden-jatkumista-vuorelassa-k",
+  "title": "Posti selvittää palveluiden jatkumista Vuorelassa K-marketin sulkemisen myötä",
+  "summary": "Posti etsii ratkaisua postipalveluiden jatkumiselle Vuorelassa, sillä alueen K-market lopettaa toimintansa tammikuun loppuun mennessä. Myymälän sulkeminen vaikuttaa nykyiseen palvelupisteeseen, ja Posti selvittää parhaillaan, miten palvelut järjestetään jatkossa.",
+  "created_at": "2026-12-21T09:12:53Z",
+  "date": "2026-12-21",
+  "time": "08:30",
+  "published_at": "2026-12-21T08:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_9981e174.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "08:30",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3289147784&src=rss",
+      "text": "Posti selvittää palveluidensa jatkumista Vuorelassa K-market lopettaa toimintansa tammikuun loppuun mennessä. Anniina Väisänen Laura Määttänen Tänään 10:30 Posti selvittää parhaillaan, miten postipalvelut voisivat jatkua Vuorelassa, kun K-market sulkee ovensa. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Posti selvittää palveluidensa jatkumista Vuorelassa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-21_9981e174.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta eli palveluiden jatkumisen selvittämisestä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta eli palveluiden jatkumisen selvittämisestä."
+    },
+    "wikipedia": [
+      {
+        "title": "Posti",
+        "url": "https://en.wikipedia.org/wiki/Posti"
+      },
+      {
+        "title": "Vuorela",
+        "url": "https://en.wikipedia.org/wiki/Vuorela"
+      },
+      {
+        "title": "K. R. Market",
+        "url": "https://en.wikipedia.org/wiki/K._R._Market"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "K-market lopettaa toimintansa Vuorelassa tammikuun loppuun mennessä.",
+        "Posti selvittää palveluidensa jatkumista Vuorelassa."
+      ],
+      "queries": [
+        "K-market Vuorela sulkeminen tammikuu",
+        "Posti palvelut Vuorela jatkuvuus"
+      ],
+      "results": [
+        {
+          "title": "K‑Market VuorelaPia Armisen isä aloitti K-kauppiaana Vuorelassa vuonna 1989 ...Yhteystiedot, K‑Market VuorelaSiilinjärven Vuorelaan uusi K-Supermarket - kesko.fiSanteri Juvonen, 31, pääsee toteuttamaan haaveensa ...K-Market Vuorela - FacebookK-Market Vuorela | Siilinjärvi - Facebook",
+          "url": "https://www.k-ruoka.fi/kauppa/k-market-vuorela",
+          "snippet": "Helpota arkeasi tilaamalla ruokaostokset netistä tai suunnittelemalla ostokset etukäteen. Meiltä saat aina tuoreimmat tuotteet. Nopea toimitus kotiovelle tai nouto kaupasta. Dec 14, 2026 · Vuorelassa toimiva K-market Vuorela lopettaa toimintansa ensi vuoden tammikuun loppuun mennessä. Tarkka sulkemispäivämäärä ei ole vielä tiedossa. Helpota arkeasi tilaamalla ruokaostokset netistä tai suunnittelemalla ostokset etukäteen. Meiltä saat aina tuoreimmat tuotteet. Nopea toimitus kotiovelle tai nouto k"
+        },
+        {
+          "title": "Pia Armisen isä aloitti K-kauppiaana Vuorelassa vuonna 1989 ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10037229",
+          "snippet": "Dec 14, 2026 · Vuorelassa toimiva K-market Vuorela lopettaa toimintansa ensi vuoden tammikuun loppuun mennessä. Tarkka sulkemispäivämäärä ei ole vielä tiedossa."
+        },
+        {
+          "title": "Yhteystiedot, K‑Market VuorelaSiilinjärven Vuorelaan uusi K-Supermarket - kesko.fiSanteri Juvonen, 31, pääsee toteuttamaan haaveensa ...K-Market Vuorela - FacebookK-Market Vuorela | Siilinjärvi - Facebook",
+          "url": "https://www.k-ruoka.fi/kauppa/k-market-vuorela/yhteystiedot",
+          "snippet": "Helpota arkeasi tilaamalla ruokaostokset netistä tai suunnittelemalla ostokset etukäteen. Meiltä saat aina tuoreimmat tuotteet. Nopea toimitus kotiovelle tai nouto kaupasta. Feb 13, 2026 · Tavoitteena on aloittaa rakennustyöt jo tänä keväänä, jolloin kauppa avautuisi alkukesästä 2027. Uusi K-Supermarket sijoittuu osoitteeseen Vänrikintie 2. Kaupparakennuksen koko on 2500 neliötä, josta myyntialaa on reilut 1300 neliötä. Oct 30, 2026 · K-Supermarket Vuorelan kauppiaaksi on valittu Santeri Juvonen"
+        },
+        {
+          "title": "Siilinjärven Vuorelaan uusi K-Supermarket - kesko.fi",
+          "url": "https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/siilinjarven-vuorelaan-uusi-k-supermarket/",
+          "snippet": "Feb 13, 2026 · Tavoitteena on aloittaa rakennustyöt jo tänä keväänä, jolloin kauppa avautuisi alkukesästä 2027. Uusi K-Supermarket sijoittuu osoitteeseen Vänrikintie 2. Kaupparakennuksen koko on 2500 neliötä, josta myyntialaa on reilut 1300 neliötä."
+        },
+        {
+          "title": "K-Market Vuorela - Facebook",
+          "url": "https://www.facebook.com/p/K-Market-Vuorela-100039441222296/",
+          "snippet": "Dec 7, 2026 · Vuorelan keskustasta löydät laajan ja hyvän palvelun omaavan oman kylän kaupan😊 K-Market Vuorela👍."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väittämää, että K-market Vuorela lopettaa toimintansa tammikuun loppuun mennessä.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutokset:** Alkuperäisestä artikkelista puuttuu merkittävä tieto uudesta K-Supermarketista, joka tulee tilalle. Lähteiden 3 ja 4 mukaan Santeri Juvonen on valittu uudeksi kauppiaaksi ja uuden kaupan arvioitu avautumisaika on alkukesä 2027.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat sekä nykyisen kaupan sulkemisen että uuden kaupan rakentamisen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava siinä osin, mitä se kertoo (K-marketin sulkeminen ja Postin palveluiden selvittäminen), mutta se on hyvin suppea. Se keskittyy vain palveluiden katkoon, kun taas muut lähteet tarjoavat kokonaiskuvan tilanteesta ja tulevasta korvauksesta.\n\n*Huomio: Lähteiden päivämäärät (vuosi 2026) vaikuttavat olevan tulevaisuudessa tai virheellisiä, mutta analyysi perustuu annettuihin teksteihin.*"
+    }
+  }
+}

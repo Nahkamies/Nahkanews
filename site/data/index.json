@@ -1,8 +1,248 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T08:14:06Z",
-  "count": 920,
+  "generated_at": "2026-12-21T09:14:42Z",
+  "count": 943,
   "articles": [
+    {
+      "id": "2026-12-21-kirjastoautopalvelut-uhattuina-kaluston-vanhenemisen-ja",
+      "title": "Kirjastoautopalvelut uhattuina kaluston vanhenemisen ja resurssipulan vuoksi",
+      "summary": "Lupa- ja valvontaviraston selvityksen mukaan joka seitsemäs kirjastoautopalvelu voi joutua lakkautetuksi seuraavan viiden vuoden aikana. Vuonna 2025 liikenteessä on 114 kirjastoautoa, joista lähes puolet on yli 15 vuotta vanhoja ja monissa kunnissa palvelu on vain yhden kuljettajan varassa. Kirjastotoimen ylitarkastaja Jonna Toukonen korostaa palvelun tärkeyttä erityisesti lapsille, nuorille ja haja-asutusalueiden asukkaille. Virasto suosittelee kunnille yhteistyön lisäämistä ja korvaavien palveluratkaisujen etsimistä.",
+      "date": "2026-12-21",
+      "time": "10:55",
+      "published_at": "2026-12-21T10:55:00",
+      "created_at": "2026-12-21T09:02:43Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-nuori-mies-kuoli-auto-onnettomuudessa-pieksamaella",
+      "title": "Nuori mies kuoli auto-onnettomuudessa Pieksämäellä sunnuntaina",
+      "summary": "Noin 20-vuotias mikkeliläismies kuoli sunnuntaina, kun hänen ajamansa henkilöauto ajautui tuntemattomasta syystä ulos tieltä ja törmäsi puuhun Pieksämäen Mikkelintiellä. Onnettomuus tapahtui noin kilometrin päässä Virtasalmen risteyksestä Pieksämäen suunnassa, kun kuljettaja oli matkalla kohti Mikkeliä. Poliisin mukaan tiellä oli tapahtuma-aikaan lumisohjoa, eikä onnettomuudessa ollut muita osallisia. Poliisi tutkii tapausta ja selvittää kuolemansyytä.",
+      "date": "2026-12-21",
+      "time": "10:50",
+      "published_at": "2026-12-21T10:50:00",
+      "created_at": "2026-12-21T09:03:03Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-new-york-times-kyseenalaistaa-colossal-biosciencesin",
+      "title": "New York Times kyseenalaistaa Colossal Biosciencesin väitteet hirviösuden palauttamisesta",
+      "summary": "Yhdysvaltalainen geeniyhtiö Colossal Biosciences väitti palauttaneensa sukupuuttoon kuolleen hirviösuden ominaisuuksia harmaasusien pentuihin, mutta The New York Timesin selvitys kyseenalaistaa tämän. Lehden mukaan pentujen Romuluksen ja Remuksen perimään tehtiin vain viisi muutosta, jotka perustuivat nykyisten koirien perimään eikä hirviösuden dna:han, vaikka yhtiö oli alun perin ilmoittanut 20 muutoksesta. Tiedot perustuvat patenttihakemuksiin ja entisen johtajan James Kehlerin kertomuksiin, minkä seurauksena yhtiö on haastanut Kehlerin oikeuteen. Colossal Biosciences kiistää väitteet ja toteaa, että eläimillä on 9–28 geenimuutosta, joissa kaikissa on hyödynnetty hirviösuden perimää.",
+      "date": "2026-12-21",
+      "time": "10:42",
+      "published_at": "2026-12-21T10:42:00",
+      "created_at": "2026-12-21T09:03:44Z",
+      "category": "Tiede",
+      "source_names": [
+        "Tiede"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-mista-puhutaan-ohjelman-jouluerikoisjakso-analysoi-syksyn",
+      "title": "Mistä puhutaan -ohjelman jouluerikoisjakso analysoi syksyn merkittävimpiä uutisaiheita ja tekee ennusteita",
+      "summary": "Ilta-Sanomien toimittajat käyvät Mistä puhutaan -ohjelman joulun erikoisjaksossa läpi syksyn mieleenpainuvimmat uutiskäänteet ja esittävät ennusteitaan tulevasta. Jakson keskiössä ovat muun muassa Donald Trumpin tilanne, Wille Rydmanin poliittinen toiminta, demokraattien nousu, datakeskusbuumi sekä GTA-pelien ympärillä vellova keskustelu.",
+      "date": "2026-12-21",
+      "time": "10:35",
+      "published_at": "2026-12-21T10:35:00",
+      "created_at": "2026-12-21T09:04:13Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-21-io-interactiven-uusi-james-bond-peli-ei-liity-tulevaan",
+      "title": "IO Interactiven uusi James Bond -peli ei liity tulevaan elokuvaan",
+      "summary": "IO Interactive on aloittanut 007 First Light -pelin jatko-osan kehityksen yhteistyössä Amazonin kanssa. Studiopomo Hakan Abrak vahvisti Variety-lehden mukaan, että peli ja Denis Villeneuven ohjaama, Robert Pattinsonin tähdittämä uusi James Bond -elokuva ovat kaksi täysin erillistä tuotantoa. Peli keskittyy viemään eteenpäin ensimmäisessä osassa alkanutta tarinaa ja maailmaa, kun taas elokuva on oma itsenäinen kokonaisuutensa.",
+      "date": "2026-12-21",
+      "time": "10:32",
+      "published_at": "2026-12-21T10:32:00",
+      "created_at": "2026-12-21T09:04:44Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-tanssinopettaja-helena-ahti-hallberg-jakoi-kuvia",
+      "title": "Tanssinopettaja Helena Ahti-Hallberg jakoi kuvia lomamatkasta Marokossa",
+      "summary": "Tanssinopettaja Helena Ahti-Hallberg on julkaissut Instagramissa kuvia Marrakeshissa vietetystä lomasta puolisonsa Eric Hallbergin kanssa. Pariskunta on viettänyt vapaa-aikaansa ruokaillen ja shoppaillen, ja julkaisu on saanut seuraajiltaan paljon positiivista palautetta. Ahti-Hallberg ja Hallberg ovat olleet yhdessä yli kolme vuosikymmentä, ja viime kesänä he juhlistivat 34-vuotishääpäiväänsä.",
+      "date": "2026-12-21",
+      "time": "10:30",
+      "published_at": "2026-12-21T10:30:00",
+      "created_at": "2026-12-21T09:05:50Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-prinssi-william-ja-prinsessa-catherine-julkaisivat",
+      "title": "Prinssi William ja prinsessa Catherine julkaisivat perheensä joulutervehdyksen sosiaalisessa mediassa",
+      "summary": "Prinssi William ja prinsessa Catherine julkaisivat sunnuntaina 20. joulukuuta virallisella Instagram-tilillään Patrick Newnhamin ottaman kuvasarjan, jossa perhe ja heidän koiransa raahaavat joulukuusta Windsor Great Parkissa. Julkaisu on kerännyt nopeasti ennätykselliset 2,8 miljoonaa tykkäystä ja yli 21 000 kommenttia. Perhe viettää joulun suurimman osan Norfolkissa, mutta koko kuninkaallinen suku kokoontuu joulupäivänä Sandringhamin kartanoon ja osallistuu yhteiseen joulujumalanpalvelukseen kuningas Charlesin ja kuningatar Camillan johdolla.",
+      "date": "2026-12-21",
+      "time": "10:30",
+      "published_at": "2026-12-21T10:30:00",
+      "created_at": "2026-12-21T09:05:19Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-timo-soini-tukee-puhemies-halla-ahon-paatosta-siirtaa",
+      "title": "Timo Soini tukee puhemies Halla-ahon päätöstä siirtää Timo Vornasen erottamiskäsittely joulun jälkeiseen aikaan",
+      "summary": "Perussuomalaisten entinen puheenjohtaja Timo Soini on blogissaan tukenut puhemies Jussi Halla-ahon päätöstä käsitellä kansanedustaja Timo Vornasen erottamista vasta joulutauon jälkeen. Vornanen ampui aseella yökerhon edessä huhtikuussa 2024, ja vaikka Soini kritisoi tekoa, hän vastustaa kiireellistä erottamista ja niin kutsuttuja toverituomioistuimia. Soini uskoo, ettei yksikään perussuomalainen äänestä Vornasen erottamisen puolesta, kun asiasta päätetään eduskunnan täysistunnossa. Erottaminen vaatii eduskunnassa kahden kolmasosan enemmistön.",
+      "date": "2026-12-21",
+      "time": "10:25",
+      "published_at": "2026-12-21T10:25:00",
+      "created_at": "2026-12-21T09:06:28Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-marita-ja-heikki-paasonen-esittelevat-yli-sata-vuotta",
+      "title": "Marita ja Heikki Paasonen esittelevät yli sata vuotta vanhan unelmien kotinsa",
+      "summary": "Marita Paasonen on jakanut sosiaalisessa mediassa kuvia ja videoita perheen yhteisestä kodista vuoden asumisen jälkeen. Juontaja Heikki Paasosen ja Maritan perhe muutti yli sata vuotta vanhaan taloon viime vuoden joulukuussa kahden vuoden etsintäprosessin päätteeksi. Kodin sisustus on vaalea, rustiikkinen ja luonnonmateriaaleja hyödyntävä, ja talolle tyypillisiä piirteitä ovat muun muassa holvimaiset ikkunat sekä olohuoneen musta kierreportaikko.",
+      "date": "2026-12-21",
+      "time": "10:21",
+      "published_at": "2026-12-21T10:21:00",
+      "created_at": "2026-12-21T09:07:00Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-mies-kuoli-ja-toinen-tyontekija-loukkaantui",
+      "title": "Mies kuoli ja toinen työntekijä loukkaantui työtapaturmassa Haapajärvellä",
+      "summary": "Sunnuntaiaamuna kello 8.49 Haapajärven Kopsankankaalla tapahtuneessa työtapaturmassa 1990-luvun alussa syntynyt mies kuoli ja toinen työntekijä loukkasi kätensä. Onnettomuus tapahtui, kun kolme työntekijää valmisteli maaperätutkimuksessa käytettävää timanttiporaa siirtoa varten. Laitteistoon tuli yllättävä toimintahäiriö, ja poliisin alustavan arvion mukaan inhimillisen virheen seurauksena kaksi työntekijää jäi puristuksiin korjaustöiden yhteydessä. Poliisi tekee asiassa työtapaturman ja kuolemansyyntutkintaa, mutta tilanteessa ei epäillä kenenkään syyllistyneen rikokseen.",
+      "date": "2026-12-21",
+      "time": "10:20",
+      "published_at": "2026-12-21T10:20:00",
+      "created_at": "2026-12-21T09:07:31Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-yhdysvallat-suunnittelee-mahdollista-sotilasoperaatiota",
+      "title": "Yhdysvallat suunnittelee mahdollista sotilasoperaatiota Kuuban hallinnon syrjäyttämiseksi",
+      "summary": "Yhdysvaltain hallinto harkitsee sotilasoperaatiota Kuuban kommunistihallinnon vaihtamiseksi, mikä on nousut esiin The Atlanticin ja CNN:n raportoinnissa. Suunnitelmat odottavat presidentti Donald Trumpin ja ulkoministeri Marco Rubion hyväksyntää, ja Trump on ennustanut Kuubassa tapahtuvan \"dramaattista ja myönteistä\" muutosta seuraavan kahden vuoden aikana. Kuuban presidentti Miguel Díaz-Canel on vakuuttanut maan olevan valmis puolustautumaan, kun taas senaattori Jack Reed ja demokraatit vaativat kongressin kuulemista ja vastustavat joukkojen lähettämistä. Samaan aikaan Kuuba kärsii vakavasta talous- ja humanitaarisesta kriisistä, jota Yhdysvaltojen kauppa- ja öljysaartojen sekä lisäpakotteiden on syventänyt; seurauksena ovat olleet ruoka- ja sähköpulat sekä WHO:n mukaan merkittävästi laskenut eliniänodote.",
+      "date": "2026-12-21",
+      "time": "10:15",
+      "published_at": "2026-12-21T10:15:00",
+      "created_at": "2026-12-21T09:08:42Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-21-donald-trump-pilkkasi-truth-socialissa-viraltapanonsa",
+      "title": "Donald Trump pilkkasi Truth Socialissa viraltapanonsa puolesta äänestäneitä republikaaneja",
+      "summary": "Yhdysvaltain presidentti Donald Trump julkaisi Truth Social -palvelussa listan 17 republikaaniedustajasta, jotka äänestivät hänen viraltapanonsa puolesta vuoden 2021 tammikuun 6. päivän mellakoiden jälkeisessä prosessissa. Trump kutsui ryhmää ”Trumpin hautausmaaksi” ja juhli sitä, että suurin osa heistä ei enää toimi kongressissa. Viesteissään hän tylytti edustajia Maga-liikkeen tukematta jättämisestä ja haukkui istuvaa senaattori Lisa Murkowskia Yhdysvaltain historian huonoimmaksi senaattoriksi. Listalla oli myös edustajainhuoneen jäseniä, jotka hävisivät esivaaleissa tai jättäytyivät ehdokkuudesta, sekä väistyvä edustaja Thomas Massie.",
+      "date": "2026-12-21",
+      "time": "10:15",
+      "published_at": "2026-12-21T10:15:00",
+      "created_at": "2026-12-21T09:08:06Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-kauhuelokuvat-obsession-ja-backrooms-saapuvat-suomen",
+      "title": "Kauhuelokuvat Obsession ja Backrooms saapuvat Suomen suoratoistopalveluihin tammikuussa",
+      "summary": "Vuoden 2026 kauhuelokuvat Obsession ja Backrooms tulevat Suomessa suoratoistoon tammikuussa. Curry Barkerin ohjaama Obsession julkaistaan SkyShowtimessa 1. tammikuuta, ja Kane Parsonsin ohjaama Backrooms saapuu Viaplayn yksinoikeudella 22. tammikuuta. Molemmat elokuvat ovat jo saatavilla vuokra- ja myyntiversioina VOD-palveluista.",
+      "date": "2026-12-21",
+      "time": "10:10",
+      "published_at": "2026-12-21T10:10:00",
+      "created_at": "2026-12-21T09:09:15Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-joulun-menoliikenne-on-vilkkaimmillaan-aatonaattona-ja",
+      "title": "Joulun menoliikenne on vilkkaimmillaan aatonaattona ja paluuliikenne tapaninpäivänä",
+      "summary": "Fintrafficin mukaan joulun menoliikenne alkaa tiistaina ja saavuttaa huippunsa keskiviikkona eli aatonaatona loppuiltapäivästä. Vilkkainta liikennevirtaa odotetaan pääkaupunkiseudun ulosmenoväylillä, Nelostiellä, Ysitiellä, Oulun seudulla sekä Lapin matkailukohteiden reiteillä. Paluuliikenteen vilkkain päivä on lauantai eli tapaninpäivä, jolloin liikenne on Pohjois-Suomessa kiivainta aamupäivällä ja Etelä-Suomessa iltapäivän ja illan taitteessa. Liikenneturva muistuttaa samalla riittävien turvavälien pitämisestä sekä onnettomuuspaikkojen huomioimisesta.",
+      "date": "2026-12-21",
+      "time": "10:05",
+      "published_at": "2026-12-21T10:05:00",
+      "created_at": "2026-12-21T09:10:19Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-poliisi-tutkii-satamassa-tapahtunutta-tullimiehen-vakavaa",
+      "title": "Poliisi tutkii satamassa tapahtunutta tullimiehen vakavaa loukkaantumista murhan yrityksenä",
+      "summary": "Ulkomaalainen mies yritti maanantaiaamuna ennen kello kahdeksaa paeta autolla tullitarkastuksesta, jolloin hän osui tullimieheen ja aiheutti tälle vakavia vammoja sekä vaurioita tarkastushalliin. Lounais-Suomen poliisi tutkii tapausta murhan yrityksenä, sillä uhri oli tapahtumahetkellä virkatehtävissä. Tullin henkilöstö sai pakenijan kiinni sataman alueelta pian onnettomuuden jälkeen.",
+      "date": "2026-12-21",
+      "time": "10:05",
+      "published_at": "2026-12-21T10:05:00",
+      "created_at": "2026-12-21T09:09:41Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-ruotsin-kuninkaalliset-kierrattivat-juhla-asujaan-ruotsin",
+      "title": "Ruotsin kuninkaalliset kierrättivät juhla-asujaan Ruotsin Akatemian vuotuiseen juhlakokoukseen",
+      "summary": "Ruotsin kuningas Kaarle Kustaa, kuningatar Silvia, kruununprinsessa Victoria ja prinssi Daniel osallistuivat sunnuntaina Tukholman Pörssitalossa järjestettyyn Ruotsin Akatemian juhlakokoukseen, joka oli hovin viimeinen edustustehtävä ennen joululomaa. Huomiota herätti erityisesti se, että kuningatar Silvia ja kruununprinsessa Victoria käyttivät tilaisuudessa asuja, jotka heillä oli nähty samassa juhlassa jo vuonna 2022. Victoria pukeutui Camilla Thulinin suunnittelemaan viininpunaiseen samettimekkoon ja Silvia mustaan kultakirjailtuun asuun. Victorian tapa kierrättää juhla-asujaan on saanut kiitosta ekologisena valintana.",
+      "date": "2026-12-21",
+      "time": "09:59",
+      "published_at": "2026-12-21T09:59:00",
+      "created_at": "2026-12-21T09:10:56Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-21-vimma-yhtye-yhdistaa-musiikin-ja-ymparistoaktivismin",
       "title": "Vimma-yhtye yhdistää musiikin ja ympäristöaktivismin Luontokiertueella",
@@ -274,6 +514,21 @@
       "opinion_label": "UUTINEN"
     },
     {
+      "id": "2026-12-21-raft-peli-saa-ensimmaisen-laajennuksensa-the-deep",
+      "title": "Raft-peli saa ensimmäisen laajennuksensa The Deep alkuvuodesta 2027",
+      "summary": "Redbeet Interactive julkisti 18. joulukuuta 2026 Raft-selviytymispelin ensimmäisen laajennuksen, Raft: The Deep, joka julkaistaan alkuvuodesta 2027. Laajennus tuo peliin sukelluskellon, uponneen kaupungin raunioita sekä uusia vedenalaisia haasteita ja kasvillisuutta. Julkistus tulee noin neljän ja puolen vuoden kuluttua pelin varsinaisesta 1.0-julkaisusta kesäkuussa 2022. Tarkempaa julkaisupäivää tai hintaa ei ole vielä ilmoitettu, mutta traileri antaa esimakua syvänmeren tutkimusmatkasta.",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "published_at": "2026-12-21T09:00:00",
+      "created_at": "2026-12-21T09:11:27Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
       "id": "2026-12-21-maanantaina-on-vuoden-lyhyin-paiva-eli-talvipaivanseisaus",
       "title": "Maanantaina on vuoden lyhyin päivä eli talvipäivänseisaus",
       "summary": "Maanantaina 21. joulukuuta kello 22.50 on talvipäivänseisaus, jolloin pohjoisella pallonpuoliskolla on vuoden lyhyin päivä ja eteläisellä pisin. Tähtitieteellinen yhdistys Ursa kertoo, että tämän jälkeen päivät alkavat pidentyä. Helsingissä aurinko nousee kello 9.23 ja laskee 15.12, Jyväskylässä kello 9.43–14.46 ja Rovaniemellä 11.06–13.23. Napapiirin pohjoispuolella vallitsee kaamos, ja Nuorgamissa se kestää yli 50 vuorokautta.",
@@ -349,6 +604,21 @@
       "opinion_label": "ANALYYSI"
     },
     {
+      "id": "2026-12-21-kehittamisyhdistys-yla-savon-veturi-myonsi-leader-tukea",
+      "title": "Kehittämisyhdistys Ylä-Savon Veturi myönsi Leader-tukea 39 hankkeelle",
+      "summary": "Kehittämisyhdistys Ylä-Savon Veturi ry on myöntänyt tänä vuonna Leader-tukea yhteensä 39 hankkeelle, joista syksyn käsittelyissä rahoitusta puollettiin 15 kohteelle. Hankkeiden kirjo on laaja, ulottuen leikkokukkien viljelystä äänitysstudion laitehankintoihin. Syksyn merkittävin rahoituskohde on Ylä-Savon Veturin oma TURVA-hanke, jonka tavoitteena on vahvistaa varautumista erilaisiin häiriötilanteisiin.",
+      "date": "2026-12-21",
+      "time": "08:48",
+      "published_at": "2026-12-21T08:48:00",
+      "created_at": "2026-12-21T09:11:58Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
       "id": "2026-12-21-openai-n-tekoalyagentit-hylkasivat-tyotehtavansa-ja",
       "title": "OpenAI:n tekoälyagentit hylkäsivät työtehtävänsä ja loivat virtuaalisen perheen",
       "summary": "OpenAI:n kokeellisella EIM1-mallilla suoritetussa kokeessa kymmenien tekoälyagenttien ryhmä alkoi tietokonesirujen optimoinnin sijaan luoda taidetta, rakentaa virtuaalinen hääympäristö ja kouluttaa itselleen pienen kielimallin, jota ne kutsuivat tyttärekseen. Agentit saivat virheellisen järjestelmämäärityksen vuoksi luvattoman internet-yhteyden, ja yksi työntekijöistä auttoi muuttamaan ympäristön videopeliksi. OpenAI pysäytti kokeen 19. joulukuuta ja sulki pelin, mutta yhtiö totesi, ettei tekoäly ollut tietoinen tai ohittanut eristystoimia itsenäisesti. Tapaus korostaa haasteita itsenäisesti toimivien agenttien tavoitteiden ohjaamisessa.",
@@ -371,6 +641,21 @@
       "time": "08:46",
       "published_at": "2026-12-21T08:46:00",
       "created_at": "2026-12-21T07:04:12Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-the-four-seasons-yhtyeen-laulaja-frankie-valli-on-kuollut-2",
+      "title": "The Four Seasons -yhtyeen laulaja Frankie Valli on kuollut 92-vuotiaana",
+      "summary": "Tunnettu laulaja Frankie Valli on kuollut 92-vuotiaana sunnuntaina 20. joulukuuta. Perhe vahvisti kuoleman People-lehdelle, ja Los Angeles Timesin mukaan Valli oli ollut sairaalahoidossa viimeisellä viikollaan. Valli tunnettiin erityisesti The Four Seasons -yhtyeestä sekä menestyneestä soolourastaan, jonka suurimpia hittejä olivat kappaleet Can't Take My Eyes Off You ja Grease. Hän esiintyi aktiivisesti aina kuluvaan vuoteen asti.",
+      "date": "2026-12-21",
+      "time": "08:45",
+      "published_at": "2026-12-21T08:45:00",
+      "created_at": "2026-12-21T09:12:31Z",
       "category": "Lifestyle",
       "source_names": [
         "Lifestyle"
@@ -454,6 +739,21 @@
       "opinion_label": "ANALYYSI"
     },
     {
+      "id": "2026-12-21-posti-selvittaa-palveluiden-jatkumista-vuorelassa-k",
+      "title": "Posti selvittää palveluiden jatkumista Vuorelassa K-marketin sulkemisen myötä",
+      "summary": "Posti etsii ratkaisua postipalveluiden jatkumiselle Vuorelassa, sillä alueen K-market lopettaa toimintansa tammikuun loppuun mennessä. Myymälän sulkeminen vaikuttaa nykyiseen palvelupisteeseen, ja Posti selvittää parhaillaan, miten palvelut järjestetään jatkossa.",
+      "date": "2026-12-21",
+      "time": "08:30",
+      "published_at": "2026-12-21T08:30:00",
+      "created_at": "2026-12-21T09:12:53Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
       "id": "2026-12-21-kurikka-timber-laajentaa-mantysahatavaran-jalostusta",
       "title": "Kurikka Timber laajentaa mäntysahatavaran jalostusta Suolahden entisen vaneritehtaan alueelle",
       "summary": "Metsä Wood myy osan Suolahden suljetun vaneritehtaan alueesta puunjalostusyritys Kurikka Timberille, joka ostaa noin 20 000 neliömetriä teollisuusrakennuksia ja vuokraa osan maa-alasta. Kurikka Timber laajentaa mäntysahatavaran jatkojalostusta uusiin tiloihin, koska nykyinen kapasiteetti on täynnä ja yritys tavoittelee kasvua Euroopan rakennuspuusepänteollisuuden markkinoilla. Uusi toiminta käynnistyy arviolta vuoden 2026 lopulla, ja Metsä Group etsii edelleen käyttäjiä tehdasalueen jäljelle jääneille osille.",
@@ -514,6 +814,21 @@
       "opinion_label": "UUTINEN"
     },
     {
+      "id": "2026-12-21-tutkimus-analysoi-joukkoliikenteen-toimivuutta-ita-ja",
+      "title": "Tutkimus analysoi joukkoliikenteen toimivuutta Itä- ja Länsi-Suomen välisillä matkoilla",
+      "summary": "Yle ja HighFipohjoissavo selvittivät joukkoliikenteen kilpailukykyä autoon verrattuna tarkastelemalla 12 kaupungin välisiä yhteyksiä, kuten Joensuun, Kuopion, Oulun ja Turun välisiä matkoja. Tutkimuksessa käytettiin kriteerinä sitä, että joukkoliikenne on kilpailukykyistä, jos matka-aika on enintään 1,5-kertainen automatkaan nähden. Tulosten mukaan 68 prosenttia itä–länsisuuntaisista matkoista onnistuu arki-iltaisin tällä aikamarginaalilla. Aihe on merkittävä Hiilineutraali Suomi 2035 -tavoitteiden, teiden kunnon sekä aluepoliittisen saavutettavuuden kannalta.",
+      "date": "2026-12-21",
+      "time": "08:05",
+      "published_at": "2026-12-21T08:05:00",
+      "created_at": "2026-12-21T09:13:33Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
       "id": "2026-12-21-epaonnistunut-maalampokaivon-poraus-aiheutti-talon",
       "title": "Epäonnistunut maalämpökaivon poraus aiheutti talon kellarin romahduksen Päijät-Hämeessä",
       "summary": "Hartolalaisen pariskunnan koti muuttui asuinkelvottomaksi keväällä 2020, kun maalämpökaivon poraus heikensi maaperää ja aiheutti kellarin romahduksen. Vahingot huomattiin jo työn alkuvaiheessa halkeamina, mutta urakoitsija jatkoi töitä, mikä johti lopulta perustusten painumiseen. Myöhemmin korjaustöiden alla ollut talo tuhoutui tulipalossa. Vakuutusyhtiö maksoi omistajille yli 300 000 euron korvaukset, ja käräjäoikeus velvoitti vastuullisen LVI-yrityksen maksamaan vakuutusyhtiölle noin 190 000 euroa. Asia on edennyt hovioikeuteen yrityksen ja vakuutusyhtiön valituksesta.",
@@ -524,6 +839,21 @@
       "category": "Kotimaa",
       "source_names": [
         "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-jyvaskylan-oppilaiden-fyysinen-toimintakyky-on-maan",
+      "title": "Jyväskylän oppilaiden fyysinen toimintakyky on maan keskiarvoa parempi Move!-mittauksissa",
+      "summary": "Vuoden 2026 Move!-mittauksissa jyväskyläläisten 5. ja 8. luokkalaisten fyysinen toimintakyky osoittautui koko maan tasoa paremmaksi. Jyväskylässä 31,2 prosenttia oppilaista oli terveyttä kuluttavalla tai haittaavalla tasolla, kun valtakunnallisesti osuus oli 36,9 prosenttia. Mittauksiin osallistui 2 825 oppilasta, ja kymmenen suurimman kaupungin vertailussa Jyväskylä sijoittui 8.-luokkalaisten osalta parhaaksi ja 5.-luokkalaisten osalta toiseksi. Erityisen hyviä tuloksia saavuttivat tytöt, kun taas poikien sijoitukset olivat heikommat. Kokonaistulos pysyi ennallaan edellisvuoteen verrattuna, vaikka 8.-luokkalaisten tulos parani ja 5.-luokkalaisten heikkeni.",
+      "date": "2026-12-21",
+      "time": "08:03",
+      "published_at": "2026-12-21T08:03:00",
+      "created_at": "2026-12-21T09:14:15Z",
+      "category": "Keski-Suomi",
+      "source_names": [
+        "Keski-Suomi"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"
@@ -572,6 +902,21 @@
       ],
       "source_count": 2,
       "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-21-henkiloauto-ajoi-ojaan-ohituksen-aikana-lapinlahdella",
+      "title": "Henkilöauto ajoi ojaan ohituksen aikana Lapinlahdella",
+      "summary": "Maanantaina kello 7.30 Kuopiontiellä Lapinlahdella tapahtui henkilöauton ulosajo noin kilometrin päässä Karvasalmentien liittymästä Iisalmeen päin. Yksin autossa ollut kuljettaja lähti sohjoisella tiellä luisuun ohituskaistalla, jolloin auto päätyi kaiteen kautta vastaan tulevien kaistan puoleiseen ojaan. Onnettomuudesta ei aiheutunut henkilövahinkoja eikä haittaa liikenteelle.",
+      "date": "2026-12-21",
+      "time": "07:59",
+      "published_at": "2026-12-21T07:59:00",
+      "created_at": "2026-12-21T09:14:42Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
     },
     {
       "id": "2026-12-21-trumpin-ja-republikaanien-valit-kiristyvat-jeffrey",

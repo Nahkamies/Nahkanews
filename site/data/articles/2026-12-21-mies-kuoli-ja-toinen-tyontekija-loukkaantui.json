@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-mies-kuoli-ja-toinen-tyontekija-loukkaantui",
+  "title": "Mies kuoli ja toinen työntekijä loukkaantui työtapaturmassa Haapajärvellä",
+  "summary": "Sunnuntaiaamuna kello 8.49 Haapajärven Kopsankankaalla tapahtuneessa työtapaturmassa 1990-luvun alussa syntynyt mies kuoli ja toinen työntekijä loukkasi kätensä. Onnettomuus tapahtui, kun kolme työntekijää valmisteli maaperätutkimuksessa käytettävää timanttiporaa siirtoa varten. Laitteistoon tuli yllättävä toimintahäiriö, ja poliisin alustavan arvion mukaan inhimillisen virheen seurauksena kaksi työntekijää jäi puristuksiin korjaustöiden yhteydessä. Poliisi tekee asiassa työtapaturman ja kuolemansyyntutkintaa, mutta tilanteessa ei epäillä kenenkään syyllistyneen rikokseen.",
+  "created_at": "2026-12-21T09:07:31Z",
+  "date": "2026-12-21",
+  "time": "10:20",
+  "published_at": "2026-12-21T10:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-21_db0eff61.txt",
+    "highfikotimaa_2026-12-21_f182a5e3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "10:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289143088&src=rss",
+      "text": "Kotimaa\nKaksi työntekijää jäi puristuksiin Haapajärvellä – Toinen kuoli\nKuolemaan johtanut onnettomuus tapahtui sunnuntaiaamuna Haapajärvellä Pohjois-Pohjanmaalla.\nKolmekymppinen mies kuoli työtapaturmassa Haapajärvellä sunnuntaiaamuna, kertoo Oulun poliisi.\nTurma tapahtui Kopsankankaalla kello 8.49. Poliisin mukaan kolme työntekijää valmistautui siirtämään maaperätutkimukseen käytettävää timanttiporaa.\n– Laitteiston kuljetuskuntoon laittamisen yhteydessä timanttiporaan tuli yllättävä toimintahäiriö, poliisi kertoo.\nPaikalle olleet työntekijät pyrkivät korjaamaan laitetta. Poliisin alustavan arvion mukaan inhimillisestä virheestä johtuen kaksi työntekijää jäi puristuksiin.\nToinen puristuksiin jääneistä kuoli, toinen loukkasi kätensä.\n– Tällä hetkellä tilanteessa ei epäillä kenenkään syyllistyneen rikokseen.",
+      "original_title": "Kaksi työntekijää jäi puristuksiin Haapajärvellä – Toinen kuoli (Iltalehti)",
+      "file": "highfikotimaa_2026-12-21_db0eff61.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "10:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289142172&src=rss",
+      "text": "1990-luvun alussa syntynyt mies kuoli sunnuntaiaamuna työtapaturmassa Pohjois-Pohjanmaalla Haapajärven Kopsankankaalla.\nOnnettomuus tapahtui noin kello 8.49.\nPoliisi kertoo, että kolme työntekijää oli valmistautunut siirtämään maaperätutkimukseen käytettävää timanttiporaa.\nYllättäen timanttiporaan oli tullut toimintahäiriö, jota työntekijät yrittivät korjata.\nPoliisin alustavan arvion mukaan inhimillisen virheen vuoksi kaksi työntekijää jäi puristuksiin laitteeseen.\nToinen työntekijöistä todettiin myöhemmin kuolleeksi. Toinen loukkasi kätensä.\nPoliisi ei epäile kenenkään syyllistyneen rikokseen.\nPoliisi tekee asiassa työtapaturman ja kuolemansyyntutkintaa.",
+      "original_title": "Mies kuoli työtapa­turmassa Haapa­järvellä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_f182a5e3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit ovat neutraaleja, faktapohjaisia raportteja poliisin tiedotteista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit ovat neutraaleja, faktapohjaisia raportteja poliisin tiedotteista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      },
+      {
+        "title": "Ahtium",
+        "url": "https://en.wikipedia.org/wiki/Ahtium"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kolmekymppinen mies kuoli työtapaturmassa Haapajärven Kopsankankaalla sunnuntaiaamuna kello 8.49.",
+        "Onnettomuus tapahtui timanttiporan kuljetuskuntoon laittamisen ja toimintahäiriön korjaamisen yhteydessä.",
+        "Kaksi työntekijää jäi puristuksiin laitteeseen, joista toinen kuoli ja toinen loukkasi kätensä.",
+        "Poliisin alustavan arvion mukaan puristuksiin jääminen johtui inhimillisestä virheestä.",
+        "Poliisi ei tällä hetkellä epäile kenenkään syyllistyneen rikokseen."
+      ],
+      "queries": [
+        "työtapaturma Haapajärvi Kopsankangas sunnuntai",
+        "timanttipora onnettomuus Haapajärvi",
+        "poliisi työtapaturma Haapajärvi Kopsankangas"
+      ],
+      "results": [
+        {
+          "title": "Yksi kuoli työtapaturmassa Haapajärvellä | Kotimaa | Yle",
+          "url": "https://yle.fi/a/74-20263411",
+          "snippet": "9 hours ago · Työtapaturma sattui Haapajärvellä Kopsankankaalla Haapajärvi sijaitsee Pohjois-Pohjanmaan eteläpuolella. Kuva: Paulus Markkula / Yle, MapCreator, OpenStreetMap."
+        },
+        {
+          "title": "Mies menehtyi työtapaturmassa Haapajärvellä - Kotiseudun Sanomat",
+          "url": "https://kotiseudunsanomat.fi/2026/12/21/mies-menehtyi-tyotapaturmassa-haapajarvella/",
+          "snippet": "9 hours ago · Haapajärven Kopsankankaalla sattui työtapaturma sunnuntaiaamuna."
+        },
+        {
+          "title": "Avoimet työpaikat Haapajärvi, Haapajärvi - Duunitori",
+          "url": "https://duunitori.fi/tyopaikat?haku=haapajärvi&search_also_descr=1&alue=haapajärvi",
+          "snippet": "Katso kaikki avoimet työpaikat haulle Haapajärvi, Haapajärvi. Yli 20 000 työpaikkaa odottaa hakemustasi Duunitorilla. Katso ja hae töitä nyt!"
+        },
+        {
+          "title": "Etusivu | Työtapaturmatieto",
+          "url": "https://www.tyotapaturmatieto.fi/",
+          "snippet": "4 days ago · Asiantuntijoille suunnattu palvelu, joka tarjoaa Tapaturmavakuutuskeskuksen ja muiden toimijoiden tuottamaa työtapaturma- ja ammattitautivakuutukseen liittyvää tietoa."
+        },
+        {
+          "title": "Työtapaturmat - Mehiläinen",
+          "url": "https://www.mehilainen.fi/tyoterveys/tyoterveydessa/tyotapaturmat",
+          "snippet": "Mikäli tarvitset apua hoidon tarpeen arviointiin tai olet epävarma onko kyseessä työtapaturma, voit olla yhteydessä ympäri vuorokauden avoinna olevaan asiakaspalveluumme."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tukea saavat väittämät:** Lähteet 1 ja 2 vahvistavat, että Haapajärven Kopsankankaalla tapahtui sunnuntaiaamuna työtapaturma, jossa yksi henkilö kuoli.\n2. **Ristiriidat:** Lähteiden välillä ei ole suoria ristiriitoja, mutta lähteet 1 ja 2 ovat hyvin lyhyitä katkelmia, jotka eivät kommentoi yksityiskohtia (kuten timanttiporaa tai loukkaantunutta toista työntekijää).\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu maininta siitä, että poliisi tekee asiassa työtapaturman ja kuolemansyyntutkintaa (mainittu vertailulähteessä Ilta-Sanomat).\n4. **Lähteiden yhtenevyys:** Relevantit uutislähteet (Iltalehti, IS, Yle, Kotiseudun Sanomat) ovat keskenään yhteneviä perusfaktojen suhteen. Muut lähteet (Duunitori, Mehiläinen, Työtapaturmatieto) eivät liity tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtainen ja sen tiedot täsmäävät muiden uutislähteiden kanssa. Se perustuu Oulun poliisin antamiin tietoihin, mikä lisää uskottavuutta."
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-nuori-mies-kuoli-auto-onnettomuudessa-pieksamaella",
+  "title": "Nuori mies kuoli auto-onnettomuudessa Pieksämäellä sunnuntaina",
+  "summary": "Noin 20-vuotias mikkeliläismies kuoli sunnuntaina, kun hänen ajamansa henkilöauto ajautui tuntemattomasta syystä ulos tieltä ja törmäsi puuhun Pieksämäen Mikkelintiellä. Onnettomuus tapahtui noin kilometrin päässä Virtasalmen risteyksestä Pieksämäen suunnassa, kun kuljettaja oli matkalla kohti Mikkeliä. Poliisin mukaan tiellä oli tapahtuma-aikaan lumisohjoa, eikä onnettomuudessa ollut muita osallisia. Poliisi tutkii tapausta ja selvittää kuolemansyytä.",
+  "created_at": "2026-12-21T09:03:03Z",
+  "date": "2026-12-21",
+  "time": "10:50",
+  "published_at": "2026-12-21T10:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_006590ce.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "10:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289152925&src=rss",
+      "text": "Noin 20-vuotias mikkeliläismies kuoli sunnuntaina, kun hänen ajamansa henkilöauto ajautui ulos tieltä Pieksämäen Mikkelintiellä, poliisi tiedottaa.\nPoliisin mukaan kuljettaja oli matkalla Pieksämäeltä Mikkelin suuntaan, kun hänen autonsa ajautui tuntemattomasta syystä ulos tieltä ja törmäsi puuhun. Muita osallisia onnettomuudessa ei ollut.\nOnnettomuuspaikka sijaitsee noin kilometrin päässä Virtasalmen risteyksestä Pieksämäen suuntaan. Tapahtuma-aikaan tiellä oli poliisin mukaan lumisohjoa.\nPoliisi jatkaa asian tutkimista muun muassa kuolemansyyn selvittämisenä.",
+      "original_title": "Nuori mies kuoli onnettomuudessa Pieksä­­mäellä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_006590ce.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja perustuu suoraan poliisin tiedotteeseen ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja perustuu suoraan poliisin tiedotteeseen ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Pieksämäki",
+        "url": "https://en.wikipedia.org/wiki/Pieks%C3%A4m%C3%A4ki"
+      },
+      {
+        "title": "Mikkeli",
+        "url": "https://en.wikipedia.org/wiki/Mikkeli"
+      },
+      {
+        "title": "Virtasalmi",
+        "url": "https://en.wikipedia.org/wiki/Virtasalmi"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Noin 20-vuotias mikkeliläismies kuoli sunnuntaina auto-onnettomuudessa Pieksämäen Mikkelintiellä.",
+        "Kuljettaja oli matkalla Pieksämäeltä Mikkelin suuntaan, kun auto ajautui ulos tieltä ja törmäsi puuhun.",
+        "Onnettomuudessa ei ollut muita osallisia.",
+        "Onnettomuuspaikka sijaitsee noin kilometrin päässä Virtasalmen risteyksestä Pieksämäen suuntaan.",
+        "Tiellä oli onnettomuushetkellä lumisohjoa."
+      ],
+      "queries": [
+        "liikenneonnettomuus Pieksämäen Mikkelintie sunnuntai",
+        "20-vuotias mies kuoli auto-onnettomuuteen Pieksämäki",
+        "liikenneonnettomuus Virtasalmen risteyksen lähellä Pieksämäki"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
