@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-tulli-takavarikoi-180-kiloa-kiellettya-sianlihaa-2",
+  "title": "Tulli takavarikoi 180 kiloa kiellettyä sianlihaa Helsingin satamissa",
+  "summary": "Tulli löysi marras–joulukuun tehostetun valvonnan aikana noin 180 kilogrammaa kiellettyjä lihatuotteita Virosta saapuvasta matkustajaliikenteestä Helsingin satamissa. Valvonnalla pyrittiin torjumaan afrikkalaista sikaruttoa, ja takavarikoiduista tuotteista puuttui vaadittavat tunnistusmerkinnät. Etsinnöissä hyödynnettiin ruokakoiria Ainoa ja Noogietä. Tulliylitarkastaja Jasmin Joenperä ja Ruokavirasto muistuttavat tuontirajoitusten olevan voimassa ja suosittelevat, ettei sian- tai villisianlihaa tuoda eväinä tai tuliaisina EU-maista, joissa tautia on todettu.",
+  "created_at": "2026-12-21T08:04:49Z",
+  "date": "2026-12-21",
+  "time": "09:35",
+  "published_at": "2026-12-21T09:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_8ceb586b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "09:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289129445&src=rss",
+      "text": "Tulli löysi tehostetun valvonnan aikana marras–joulukuussa yhteensä noin 180 kilogrammaa lihatuotteita, joiden tuonti Suomeen on kielletty. Valvontaa tehostettiin satamissa afrikkalaisen sikaruton torjumiseksi.\nValvontaa tehtiin Helsingin satamissa ja niissä tarkkailtiin Virosta Suomeen saapuvaa matkustajaliikennettä.\n– Sian- ja villisianlihan tuontirajoitukset ulkomailta ovat edelleen voimassa, vaikka afrikkalaista sikaruttoa onkin tänä vuonna todettu myös kaakkoisessa Suomessa. Matkailijoiden on tärkeää tutustua rajoituksiin ennen matkaa ja noudattaa niitä, muistuttaa tulliylitarkastaja Jasmin Joenperä Tullin tiedotteessa.\nValvonnassa löydettiin sianlihaa, josta puuttui vaadittavat tunnistusmerkinnät. Tullin mukaan tärkeässä roolissa oli kokenut ruokakoira Aino. Lisäksi mukana oli tänä syksynä työnsä aloittanut nuorempi ruokakoirakollega Noogie.\nRuokavirasto suosittelee, että sian- tai villisian lihaa sisältäviä lihatuotteita ei tuoda lainkaan eväinä tai tuliaisina EU-maista, joissa on todettu afrikkalaista sikaruttoa. Ruokavirasto on muistuttanut, että tautitilanne ja rajoitusvyöhykkeet voivat muuttua nopeasti.",
+      "original_title": "Tulli löysi 180 kiloa kiellettyä sianlihaa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_8ceb586b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti Tullin toiminnasta ja se perustuu viranomaistiedotteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti Tullin toiminnasta ja se perustuu viranomaistiedotteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tulli",
+        "url": "https://en.wikipedia.org/wiki/Tulli"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tulli löysi marras–joulukuussa noin 180 kilogrammaa kiellettyjä lihatuotteita.",
+        "Valvontaa tehostettiin Helsingin satamissa Virosta saapuvassa matkustajaliikenteessä.",
+        "Löydetystä sianlihasta puuttui vaadittavat tunnistusmerkinnät.",
+        "Afrikkalaista sikaruttoa on todettu vuonna 2023 kaakkoisessa Suomessa.",
+        "Sian- ja villisianlihan tuontirajoitukset ulkomailta ovat voimassa."
+      ],
+      "queries": [
+        "Tulli kielletyt lihatuotteet marras-joulukuu",
+        "Helsingin satamat Viro matkustajaliikenne valvonta",
+        "sianliha tunnistusmerkinnät tuontivaatimukset",
+        "afrikkalainen sikarutto Kaakkois-Suomi 2023",
+        "sian- ja villisianlihan tuontirajoitukset Suomeen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

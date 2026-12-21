@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-iran-sulkee-valtion-virastot-tiistaiksi-energian",
+  "title": "Iran sulkee valtion virastot tiistaiksi energian säästämiseksi",
+  "summary": "Iran on määrännyt kaikki valtion virastot ja instituutioiden rakennukset suljettaviksi tiistaiksi energian säästämiseksi, mutta osa pankeista pysyy auki. Lisäksi kouluissa ja yliopistoissa siirrytään etäopetukseen maaliskuun loppuun asti. Maassa on krooninen pula lämmityskaasusta ja sähköstä, ja tilannetta ovat entisestään pahentaneet Yhdysvaltain ja Israelin helmikuussa aloittamat sotatoimet.",
+  "created_at": "2026-12-21T08:14:06Z",
+  "date": "2026-12-21",
+  "time": "01:41",
+  "published_at": "2026-12-21T01:41:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_cb7ddf07.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "01:41",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289118717&src=rss",
+      "text": "Iranissa hallinnon sulku energian säästämiseksi\nIran on määrännyt vuorokauden kestävän hallinnon sulun energian säästämiseksi. Asiasta kertoi maan valtiollinen media sunnuntaina.\nValtiollisen median mukaan kaikki valtion virastot sekä valtiollisten instituutioiden rakennukset suljetaan tiistaiksi ja vain jotkin pankit tulevat pysymään auki. Lisäksi kouluissa ja yliopistoissa siirrytään etäopetukseen lukukauden loppuun eli maaliskuuhun asti.\nVastaavat sulut eivät ole Iranissa tavattomia. Lämmitykseen käytettävästä kaasusta on pulaa, vaikka maan maakaasuvarannot ovat maailman suurimpia. Viranomaiset suosittelevat usein maan 85 miljoonalle kansalaiselle lämmityksen lisäämisen sijaan lämpimämpää pukeutumista.\nMyös usein kaasulla tuotetusta sähköstä on ollut Iranissa viime vuosina pulaa. Yhdysvaltain ja Israelin helmikuussa aloittamat sotatoimet ovat entisestään pahentaneet energiapulaa maassa.",
+      "original_title": "Iranissa hallinnon sulku energian säästämiseksi (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-21_cb7ddf07.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iran on määrännyt vuorokauden kestävän hallinnon sulun energian säästämiseksi.",
+        "Kaikki valtion virastot ja valtiollisten instituutioiden rakennukset suljetaan tiistaiksi, mutta osa pankeista pysyy auki.",
+        "Kouluissa ja yliopistoissa siirrytään etäopetukseen maaliskuun loppuun asti.",
+        "Iranissa on pulaa lämmitykseen käytettävästä kaasusta ja sähköstä.",
+        "Yhdysvaltain ja Israelin helmikuussa aloittamat sotatoimet ovat pahentaneet maan energiapulaa."
+      ],
+      "queries": [
+        "Iran government shutdown energy saving",
+        "Iran government offices closed Tuesday banks",
+        "Iran schools universities remote learning March",
+        "Iran gas and electricity shortage",
+        "US Israel military actions Iran energy crisis February"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-loukkaantuneet-villisiat-vaeltavat-etelaan-ja-susilauma",
+  "title": "Loukkaantuneet villisiat vaeltavat etelään ja susilauma seuraa niiden jäljillä Huittisissa",
+  "summary": "Perjantai-iltana Huittisissa tapahtuneessa liikenneonnettomuudessa loukkaantunut vähintään kuuden villisian lauma on vaeltanut etelään päin Vampulan, Alastaron ja Virttaan kautta. Sunnuntaina lauma oli saavuttanut Oripään ja Pöytyään kuuluvan Yläneen kylän rajat. Lounais-Suomen poliisin mukaan useamman suden lauma on seurannut villisikoja niiden jättämien jälkien perusteella. Metsästäjät ovat seuranneet eläimiä suurriistavirka-avun perusteella, ja poliisi on kehottanut alueen asukkaita olemaan varovaisia ja pitämään etäisyyttä villisikoihin.",
+  "created_at": "2026-12-21T08:13:22Z",
+  "date": "2026-12-21",
+  "time": "01:58",
+  "published_at": "2026-12-21T01:58:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_7ab8e312.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "01:58",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289121563&src=rss",
+      "text": "Huittisissa loukkaantuneet villisiat ovat vaeltaneet kohti etelää – jäljillä seurannut joukko susia\nLiikenneonnettomuudessa Huittisissa loukkaantuneiden villisikojen laumaa on jälkien perusteella seurannut useamman suden lauma, kertoi Lounais-Suomen poliisi sunnuntaina.\nVähintään kuuden villisian lauma oli kulkenut etelään päin Vampulan, Alastaron ja Virttaan kautta ja oli sunnuntaina päivällä Oripään kunnan ja Pöytyään kuuluvan Yläneen kylän rajoilla.\nVillisiat ylittivät poliisin mukaan matkalla jopa 50 metriä leveän joen.\nPoliisille ilmoitettiin perjantai-iltana tapahtuneesta liikenneonnettomuudesta, jossa henkilöauto törmäsi villisikoihin. Laumasta enää yksi eläin vuosi verta, ja verijälkiä oli hyvin maltillisesti, poliisi tiedotti sunnuntaina.\nSuurriistavirka-avun perusteella metsästäjät seurasivat villisikoja lauantaina ja sunnuntaina. Vielä lauantaina ainakin kahdesta eläimestä valui verta.\nOn mahdollista, että ihmisen havaitessaan villisika lähtisi karkuun eikä olisi vaarallinen. Poliisi kehotti kuitenkin pitämään etäisyyttä villisikoihin ja olemaan alueella varovainen.",
+      "original_title": "Huittisissa loukkaantuneet villisiat ovat vaeltaneet kohti etelää – jäljillä seurannut joukko susia (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-21_7ab8e312.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ja tapahtumien kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ja tapahtumien kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Wild boar",
+        "url": "https://en.wikipedia.org/wiki/Wild_boar"
+      },
+      {
+        "title": "Susi",
+        "url": "https://en.wikipedia.org/wiki/Susi"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Law enforcement in Finland",
+        "url": "https://en.wikipedia.org/wiki/Law_enforcement_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Huittisissa tapahtui perjantai-iltana liikenneonnettomuus, jossa henkilöauto törmäsi villisikojen laumaan.",
+        "Vähintään kuuden villisian lauma on vaeltanut etelään Vampulan, Alastaron ja Virttaan kautta Oripään ja Yläneen rajoille.",
+        "Useamman suden lauma on seurannut villisikojen jälkiä.",
+        "Villisiat ylittivät matkallaan vähintään 50 metriä leveän joen.",
+        "Metsästäjät seurasivat villisikoja lauantaina ja sunnuntaina suurriistavirka-avun perusteella."
+      ],
+      "queries": [
+        "liikenneonnettomuus villisiat Huittinen",
+        "villisikojen lauma Vampula Alastaro Virtta Oripää Yläne",
+        "susilauma seuraa villisikoja Varsinais-Suomi",
+        "villisikojen liikkuminen joen yli",
+        "suurriistavirka-apu villisikojen seuranta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

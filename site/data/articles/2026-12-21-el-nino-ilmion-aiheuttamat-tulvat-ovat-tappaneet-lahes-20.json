@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-el-nino-ilmion-aiheuttamat-tulvat-ovat-tappaneet-lahes-20",
+  "title": "El Niño -ilmiön aiheuttamat tulvat ovat tappaneet lähes 20 ihmistä Ecuadorissa",
+  "summary": "Ecuadorin viranomaiset ilmoittivat sunnuntaina, että El Niño -sääilmiöön liittyvät tulvat ovat kuollettaneet lähes 20 ihmistä. Erityisesti San Vicenten kaupunki on kärsinyt perjantaina alkaneista tulvista, jotka tuhosivat rakennuksia ja autoja. Mittaushistorian voimakkain El Niño on aiheuttanut maassa yhteensä lähes 90 kuolemaa elokuusta lähtien, minkä seurauksena presidentti Daniel Noboa julisti viikko sitten maahan 90 päivää kestävän hätätilan.",
+  "created_at": "2026-12-21T08:11:06Z",
+  "date": "2026-12-21",
+  "time": "08:58",
+  "published_at": "2026-12-21T08:58:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_184fde97.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "08:58",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289124456&src=rss",
+      "text": "Lähes 20 ihmistä kuollut El Ninoon liitetyissä tulvissa Ecuadorissa\nLähes 20 ihmistä on kuollut El Nino -sääilmiöön liitetyissä tulvissa Ecuadorissa, maan viranomaiset kertoivat sunnuntaina paikallista aikaa.\nEcuadoriin julistettiin elokuussa hälytystila erityisen voimakkaan El Ninon vuoksi. Sen jälkeen maassa on kuollut lähes 90 ihmistä sään ääri-ilmiöiden vuoksi.\nSan Vicenten kaupungissa tulvii jo toistamiseen tässä kuussa. Perjantaina alkaneet tulvat veivät mukanaan taloja, autoja ja jopa ruumiita kaupungin hautausmaalta. Aiemmassa tulvassa kuoli kuusi ihmistä.\nEl Nino nostaa meriveden lämpötilaa Tyynenmeren trooppisella alueella, mikä lisää sään ääri-ilmiöitä, kuten tulvia sekä kuivuutta. Käynnissä oleva El Nino on mittaushistorian voimakkain.\nEcuadorin presidentti Daniel Noboa julisti maahan 90 päivää kestävän hätätilan viikko sitten.",
+      "original_title": "Lähes 20 ihmistä kuollut El Ninoon liitetyissä tulvissa Ecuadorissa (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-21_184fde97.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti viranomaistiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti viranomaistiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "El Niño–Southern Oscillation",
+        "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+      },
+      {
+        "title": "Ecuador",
+        "url": "https://en.wikipedia.org/wiki/Ecuador"
+      },
+      {
+        "title": "San Vicente",
+        "url": "https://en.wikipedia.org/wiki/San_Vicente"
+      },
+      {
+        "title": "Daniel Noboa",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Noboa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lähes 20 ihmistä on kuollut El Ninoon liitetyissä tulvissa Ecuadorissa.",
+        "Ecuadoriin julistettiin elokuussa hälytystila El Ninon vuoksi.",
+        "Sään ääri-ilmiöiden vuoksi Ecuadorissa on kuollut lähes 90 ihmistä elokuun jälkeen.",
+        "San Vicenten kaupungissa on tulvinut kaksi kertaa kuluvan kuun aikana.",
+        "Ecuadorin presidentti Daniel Noboa julisti maahan 90 päivää kestävän hätätilan viikko sitten."
+      ],
+      "queries": [
+        "El Nino floods Ecuador deaths",
+        "Ecuador state of emergency El Nino August",
+        "Ecuador extreme weather deaths after August",
+        "San Vicente Ecuador floods",
+        "Daniel Noboa Ecuador 90 day state of emergency"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-avaruusboltsit-paluu-elokuvan-mainoskampanja-pilkkaa",
+  "title": "Avaruusboltsit: Paluu -elokuvan mainoskampanja pilkkaa Disneyn uutta katselumuotoa",
+  "summary": "23. huhtikuuta ensi-iltansa saava scifi-parodia Avaruusboltsit: Paluu (Spaceballs: The New One) on julkaissut mainoksen, joka ironisoi elokuvateattereiden erikoisformaatteja ja erityisesti Disneyn Infinity Vision -laatusertifikaattia. Josh Greenbaumin ohjaamaan elokuvaan palaavat vuoden 1987 alkuperäistähdet, kuten Rick Moranis ja Mel Brooks, sekä uudet näyttelijät kuten Josh Gad ja Keke Palmer.",
+  "created_at": "2026-12-21T08:04:25Z",
+  "date": "2026-12-21",
+  "time": "09:36",
+  "published_at": "2026-12-21T09:36:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-21_b53c850a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-21",
+      "time": "09:36",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289130868&src=rss",
+      "text": "Spaceballs 2 piruilee Disneylle nyt niin pahasti, että Mikki Hiiri niistää koko nessupaketin\nEnsi keväänä ensi-iltansa saavan Spaceballs 2:n mainoskampanja kiihtyy.\nScifi-elokuville irvailevan Spaceballs 2:n uudessa mainoksessa pyllistellään elokuvateatterien useille erilaisille erikoisformaateille.\nEnnen kaikkea videon voi ottaa piruiluna Disneylle, joka veti täysin hatusta uuden Infinity Vision -laatusertifikaattinsa sen jälkeen, kun Warner Bros. nappasi IMAX-salit Dyyni: Osa kolmelle Avengers: Doomsdayn nenän edestä.\nSpaceballs: The New One tulee Suomen teattereihin nimellä Avaruusboltsit: Paluu.\nJosh Greenbaumin ohjaamassa sekoilussa on mukana vuoden 1987 alkuperäistähtien lisäksi myös tuoreita kasvoja. Keskeisimmät näyttelijät ovat Rick Moranis, Josh Gad, Keke Palmer, Lewis Pullman, Anthony Carrigan, George Wyner, Daphne Zuniga, Bill Pullman ja Mel Brooks.\nAvaruusboltsit: Paluu saa ensi-iltansa 23. huhtikuuta.",
+      "original_title": "Spaceballs 2 piruilee Disneylle nyt niin pahasti, että Mikki Hiiri niistää koko nessupaketin (Muropaketti / Elokuvat)",
+      "file": "highfilifestyle_2026-12-21_b53c850a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti sisältää faktatietoa elokuvasta, mutta käyttää vahvasti tulkitsevaa ja värikästä kieltä analysoidessaan mainoskampanjan suhdetta Disneyn strategioihin.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti sisältää faktatietoa elokuvasta, mutta käyttää vahvasti tulkitsevaa ja värikästä kieltä analysoidessaan mainoskampanjan suhdetta Disneyn strategioihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Spaceballs: The New One",
+        "url": "https://en.wikipedia.org/wiki/Spaceballs%3A_The_New_One"
+      },
+      {
+        "title": "The Walt Disney Company",
+        "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company"
+      },
+      {
+        "title": "Warner Bros.",
+        "url": "https://en.wikipedia.org/wiki/Warner_Bros."
+      },
+      {
+        "title": "IMAX",
+        "url": "https://en.wikipedia.org/wiki/IMAX"
+      },
+      {
+        "title": "Infinity Vision",
+        "url": "https://en.wikipedia.org/wiki/Infinity_Vision"
+      },
+      {
+        "title": "Josh Greenbaum",
+        "url": "https://en.wikipedia.org/wiki/Josh_Greenbaum"
+      },
+      {
+        "title": "Mel Brooks",
+        "url": "https://en.wikipedia.org/wiki/Mel_Brooks"
+      },
+      {
+        "title": "Rick Moranis",
+        "url": "https://en.wikipedia.org/wiki/Rick_Moranis"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Spaceballs 2 -elokuva saa ensi-iltansa 23. huhtikuuta.",
+        "Elokuva tulee Suomen teattereihin nimellä Avaruusboltsit: Paluu.",
+        "Elokuvan ohjaajana toimii Josh Greenbaum.",
+        "Elokuvan näyttelijöihin kuuluvat muun muassa Rick Moranis, Josh Gad, Keke Palmer, Lewis Pullman, Anthony Carrigan, George Wyner, Daphne Zuniga, Bill Pullman ja Mel Brooks.",
+        "Disney on luonut Infinity Vision -laatusertifikaatin."
+      ],
+      "queries": [
+        "Spaceballs 2 release date April 23",
+        "Avaruusboltsit: Paluu movie Finland",
+        "Josh Greenbaum Spaceballs 2 director",
+        "Spaceballs 2 cast Rick Moranis Josh Gad",
+        "Disney Infinity Vision quality certification"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

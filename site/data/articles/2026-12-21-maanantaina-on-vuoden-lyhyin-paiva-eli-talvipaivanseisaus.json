@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-maanantaina-on-vuoden-lyhyin-paiva-eli-talvipaivanseisaus",
+  "title": "Maanantaina on vuoden lyhyin päivä eli talvipäivänseisaus",
+  "summary": "Maanantaina 21. joulukuuta kello 22.50 on talvipäivänseisaus, jolloin pohjoisella pallonpuoliskolla on vuoden lyhyin päivä ja eteläisellä pisin. Tähtitieteellinen yhdistys Ursa kertoo, että tämän jälkeen päivät alkavat pidentyä. Helsingissä aurinko nousee kello 9.23 ja laskee 15.12, Jyväskylässä kello 9.43–14.46 ja Rovaniemellä 11.06–13.23. Napapiirin pohjoispuolella vallitsee kaamos, ja Nuorgamissa se kestää yli 50 vuorokautta.",
+  "created_at": "2026-12-21T08:10:23Z",
+  "date": "2026-12-21",
+  "time": "09:00",
+  "published_at": "2026-12-21T09:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_d353f8b3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289118937&src=rss",
+      "text": "Maanantaina on talvipäivänseisaus. Käytännössä se tarkoittaa, että päivä on pohjoisella pallonpuoliskolla lyhyimmillään ja eteläisellä pallonpuoliskolla pisimmillään.\nTalvipäivänseisauksen täsmällinen aika on 21. joulukuuta kello 22.50, kertoo tähtitieteellinen yhdistys Ursa.\nSen jälkeen päivä alkaa jälleen pidentyä hiljalleen.\nTalvipäivänseisauksena pohjoinen on kääntyneenä pois auringosta.\nAurinko paistaa suoraan Kauriin kääntöpiirille.\nPäivyri.fi-sivuston mukaan Helsingissä aurinko nousee maanantaina kello 9.23 ja laskee kello 15.12. Päivä kestää siis alle kuusi tuntia. Jyväskylässä aurinko nousee kello 9.43 ja laskee kello 14.46.\nRovaniemellä aurinko nousee kello 11.06 ja laskee kello 13.23.\nNapapiirin pohjoispuolella on kaamos, eli aurinko ei nouse ollenkaan taivaanrannan yläpuolelle. Suomen pohjoisimmassa kylässä Nuorgamissa kaamos kestää yli 50 vuorokautta.",
+      "original_title": "Tiedätkö, mitä tänään tapahtuu? (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_d353f8b3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää tähtitieteellistä tietoa ja kellonaikoja ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää tähtitieteellistä tietoa ja kellonaikoja ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      },
+      {
+        "title": "Ursa Major",
+        "url": "https://en.wikipedia.org/wiki/Ursa_Major"
+      },
+      {
+        "title": "Aurinko",
+        "url": "https://en.wikipedia.org/wiki/Aurinko"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Talvipäivänseisaus on 21. joulukuuta kello 22.50.",
+        "Aurinko paistaa talvipäivänseisauksen aikana suoraan Kauriin kääntöpiirille.",
+        "Helsingissä aurinko nousee maanantaina kello 9.23 ja laskee kello 15.12.",
+        "Jyväskylässä aurinko nousee kello 9.43 ja laskee kello 14.46.",
+        "Rovaniemellä aurinko nousee kello 11.06 ja laskee kello 13.23."
+      ],
+      "queries": [
+        "talvipäivänseisaus 21. joulukuuta kellonaika",
+        "aurinko Kauriin kääntöpiiri talvipäivänseisaus",
+        "Helsinki auringonnousu ja -lasku maanantai",
+        "Jyväskylä auringonnousu ja -lasku",
+        "Rovaniemi auringonnousu ja -lasku"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

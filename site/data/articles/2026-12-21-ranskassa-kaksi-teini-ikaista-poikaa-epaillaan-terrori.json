@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-ranskassa-kaksi-teini-ikaista-poikaa-epaillaan-terrori",
+  "title": "Ranskassa kaksi teini-ikäistä poikaa epäillään terrori-iskujen suunnittelusta",
+  "summary": "Ranskassa 17- ja 18-vuotiaat pojat ovat tutkintavankeudessa epäiltyinä terrori-iskujen suunnittelusta, joiden mahdollisena kohteena olisi ollut radikaalivasemmistolaisen Alistumaton Ranska (LFI) -puolueen päämaja Pariisissa. Epäillyt kiistävät syytteet, ja sisäministeri Laurent Nunezin mukaan heitä yhdistää väkivaltainen nihilismi sekä sosiaaliseen mediaan uppoutuminen, vaikka heidän aatteensa ovat ristiriitaisia ja vaihtelevat äärioikeistolaisista Isisin näkemyksiin.",
+  "created_at": "2026-12-21T08:11:48Z",
+  "date": "2026-12-21",
+  "time": "02:11",
+  "published_at": "2026-12-21T02:11:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_1f3be123.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "02:11",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289118706&src=rss",
+      "text": "Ranskassa kahden teinipojan epäillään suunnitelleen terrori-iskuja\nRanskassa kahta teini-ikäistä poikaa epäillään terrori-iskujen suunnittelusta.\nYksi mahdollinen kohde olisi ollut radikaalivasemmistolaisen Alistumaton Ranska (LFI) -puolueen päämaja Pariisissa. Puoluetta johtaa presidenttiehdokas Jean-Luc Melenchon.\nTutkintavankeudessa olevat 17- ja 18-vuotiaat epäillyt kiistävät syytteet.\nRanskan sisäministeri Laurent Nunez kertoi France Inter -radiokanavalla, että epäiltyjen motiivit vaikuttavat ristiriitaisilta, mutta heitä yhdistää väkivaltainen nihilismi.\nSiihen kuuluu eristäytyminen sosiaalisista suhteista, uppoutuminen sosiaaliseen mediaan ja väkivaltaiset teot. Aatteet ja tavoitteet voivat olla hyvin erilaisia.\n– He olivat omaksuneet äärioikeistoa lähellä olevia teorioita, mutta olisivat yhtä hyvin voineet omaksua äärijärjestö Isisin näkemyksiä, Nunez totesi.",
+      "original_title": "Ranskassa kahden teinipojan epäillään suunnitelleen terrori-iskuja (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-21_1f3be123.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta pidätyksestä ja viranomaisten tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta pidätyksestä ja viranomaisten tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Jean-Luc Mélenchon",
+        "url": "https://en.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
+      },
+      {
+        "title": "Laurent Nuñez",
+        "url": "https://en.wikipedia.org/wiki/Laurent_Nu%C3%B1ez"
+      },
+      {
+        "title": "France Inter",
+        "url": "https://en.wikipedia.org/wiki/France_Inter"
+      },
+      {
+        "title": "ColdCell",
+        "url": "https://en.wikipedia.org/wiki/ColdCell"
+      },
+      {
+        "title": "Far-right politics in Finland",
+        "url": "https://en.wikipedia.org/wiki/Far-right_politics_in_Finland"
+      },
+      {
+        "title": "Islamic State",
+        "url": "https://en.wikipedia.org/wiki/Islamic_State"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ranskassa kahta teini-ikäistä poikaa epäillään terrori-iskujen suunnittelusta.",
+        "Yksi mahdollinen kohde olisi ollut Alistumaton Ranska (LFI) -puolueen päämaja Pariisissa.",
+        "Epäillyt ovat 17- ja 18-vuotiaita ja he ovat tutkintavankeudessa.",
+        "Epäillyt kiistävät syytteet.",
+        "Ranskan sisäministeri Laurent Nunez on todennut epäiltyjen motiivien vaikuttavan ristiriitaisilta ja heitä yhdistävän väkivaltaisen nihilismin."
+      ],
+      "queries": [
+        "France teenagers suspected terror plot",
+        "LFI headquarters Paris terror plot",
+        "France 17 18 year old terror suspects",
+        "Laurent Nunez violent nihilism terror suspects"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

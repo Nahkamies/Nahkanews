@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-suomessa-on-talvipaivanseisaus-21-joulukuuta",
+  "title": "Suomessa on talvipäivänseisaus 21. joulukuuta",
+  "summary": "Maanantaina 21.12.2026 on talvipäivänseisaus, jolloin päivä on Suomessa lyhyimmillään ja yö pisimmillään. Tähtitieteellisen yhdistyksen Ursan mukaan aurinko pysyttelee Sodankylän pohjoispuolella horisontin alapuolella, kun taas Etelä-Suomessa pimeyttä on 14 tuntia 18 minuuttia ja Utsjoella 16 tuntia 15 minuuttia. Tämän jälkeen päivät alkavat hitaasti pidentyä kohti maaliskuun kevätpäiväntasausta.",
+  "created_at": "2026-12-21T08:07:31Z",
+  "date": "2026-12-21",
+  "time": "09:06",
+  "published_at": "2026-12-21T09:06:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_1854ac53.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "09:06",
+      "url": "https://high.fi/rd.cfm?rid=1583&sid=3289121924&src=rss",
+      "text": "Kotimaa\n21.12.2026 07:06 ・ Päivitetty: 21.12.2026 07:06\nTänään päivä on Suomessa lyhyimmillään ja yö pisimmillään\nTänään on talvipäivänseisaus. Talvipäivänseisauksena päivä on Suomessa lyhyimmillään ja yö pisimmillään.\nEtelä- ja Keski-Suomessa auringon kaari taivaalla on matalimmillaan. Sodankylän pohjoispuolella aurinko pysyttelee horisontin alapuolella, kertoo Tähtitieteellinen yhdistys Ursa.\nEtelä-Suomessa on pimeää 14 tuntia 18 minuuttia, Oulussa 15 tuntia 5 minuuttia ja Utsjoella 16 tuntia 15 minuuttia. Etelä-Suomessa aurinko on horisontin yläpuolella 5 tuntia 52 minuuttia ja Oulussa 3 tuntia 35 minuuttia.\nTalvipäivänseisauksen jälkeen päivät alkavat jälleen hitaasti pidentyä. Valoisan ajan lisääntyminen nopeutuu, kun edetään kohti maaliskuista kevätpäiväntasausta.\nKommentit\nArtikkeleita voi kommentoida yhden vuorokauden ajan julkaisuhetkestä. Kirjoita asiallisesti ja muita kunnioittaen. Ylläpito pidättää oikeuden poistaa sopimattomat viestit ja estää kirjoittajaa kommentoimasta.",
+      "original_title": "Tänään päivä on Suomessa lyhyimmillään ja yö pisimmillään (Demokraatti.fi)",
+      "file": "highfikotimaa_2026-12-21_1854ac53.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää tiedon talvipäivänseisauksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää tiedon talvipäivänseisauksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Ursa (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Ursa_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "21.12.2026 on talvipäivänseisaus.",
+        "Sodankylän pohjoispuolella aurinko pysyttelee talvipäivänseisauksena horisontin alapuolella.",
+        "Etelä-Suomessa on pimeää 14 tuntia 18 minuuttia ja aurinko on horisontin yläpuolella 5 tuntia 52 minuuttia.",
+        "Oulussa on pimeää 15 tuntia 5 minuuttia ja aurinko on horisontin yläpuolella 3 tuntia 35 minuuttia.",
+        "Utsjoella on pimeää 16 tuntia 15 minuuttia."
+      ],
+      "queries": [
+        "winter solstice 2026 date",
+        "Sodankylä polar night winter solstice",
+        "Southern Finland daylight hours winter solstice",
+        "Oulu daylight hours winter solstice",
+        "Utsjoki darkness duration winter solstice"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

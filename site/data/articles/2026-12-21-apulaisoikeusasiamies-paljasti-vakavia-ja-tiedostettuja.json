@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-apulaisoikeusasiamies-paljasti-vakavia-ja-tiedostettuja",
+  "title": "Apulaisoikeusasiamies paljasti vakavia ja tiedostettuja epäkohtia ikääntyneiden palveluasumisessa",
+  "summary": "Apulaisoikeusasiamiehen 19 hyvinvointialueen ja Helsingin kaupungin kattava tutkinta on paljastanut vakavia ja lainvastaisia käytäntöjä ikääntyneiden ympärivuorokautisessa palveluasumisessa. Erityisen huolestuttavana pidetään sitä, että viranhaltijat ovat tunnistaneet toimintansa lainvastaisuuden, mutta jättäneet epäkohdat korjaamatta hyvinvointialueiden huonon taloustilanteen vuoksi.",
+  "created_at": "2026-12-21T08:05:33Z",
+  "date": "2026-12-21",
+  "time": "09:25",
+  "published_at": "2026-12-21T09:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_a0d78c2a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "09:25",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289130466&src=rss",
+      "text": "Ikääntyneiden palveluasumisessa on yhä vakavia ongelmia – hyvinvointialueilla tiedostetaan lainvastainen toiminta\n\t\t\t\t\t\t\t\t\tHyvinvointialueet\n\t\t\t\t\t\nIkääntyneiden ympärivuorokautisen palveluasumisen järjestämisessä on hyvinvointialueilla edelleen vakavia epäkohtia, katsoo apulaisoikeusasiamies.\nLaajassa tutkinnassa ilmeni lainvastaisia käytäntöjä, joita ei ollut korjattu muun muassa taloudellisten syiden vuoksi.\nErityisen huolestuttavana apulaisoikeusasiamies pitää sitä, että viranhaltijat ovat tunnistaneet toimintansa lainvastaisuuden mutta kokeneet, etteivät voi korjata epäkohtia hyvinvointialueen taloustilanteen vuoksi.\nApulaisoikeusasiamies selvitti 19 hyvinvointialueen ja Helsingin kaupungin menettelyjä.",
+      "original_title": "Ikääntyneiden palveluasumisessa on yhä vakavia ongelmia – hyvinvointialueilla tiedostetaan lainvastainen toiminta (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-21_a0d78c2a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti apulaisoikeusasiamiehen tekemän tutkinnan tuloksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti apulaisoikeusasiamiehen tekemän tutkinnan tuloksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Prime Minister of Finland",
+        "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Finland"
+      },
+      {
+        "title": "Drugwipe test",
+        "url": "https://en.wikipedia.org/wiki/Drugwipe_test"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ikääntyneiden ympärivuorokautisen palveluasumisen järjestämisessä on hyvinvointialueilla vakavia epäkohtia.",
+        "Apulaisoikeusasiamiehen tutkinnassa ilmeni lainvastaisia käytäntöjä, joita ei ole korjattu.",
+        "Osa epäkohtien korjaamatta jättämisestä johtuu taloudellisista syistä.",
+        "Viranhaltijat ovat tunnistaneet toimintansa lainvastaisuuden, mutta kokeneet, etteivät voi korjata sitä hyvinvointialueen taloustilanteen vuoksi.",
+        "Apulaisoikeusasiamies selvitti 19 hyvinvointialueen ja Helsingin kaupungin menettelyjä."
+      ],
+      "queries": [
+        "hyvinvointialueet ikääntyneiden ympärivuorokautinen palveluasuminen epäkohdat",
+        "apulaisoikeusasiamies lainvastaiset käytännöt palveluasuminen",
+        "hyvinvointialueiden taloustilanne palveluasumisen lainvastaisuudet",
+        "apulaisoikeusasiamies 19 hyvinvointialuetta Helsingin kaupunki tutkinta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
