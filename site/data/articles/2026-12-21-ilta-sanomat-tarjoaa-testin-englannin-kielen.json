@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-ilta-sanomat-tarjoaa-testin-englannin-kielen",
+  "title": "Ilta-Sanomat tarjoaa testin englannin kielen kuullunymmärtämisen testaamiseen",
+  "summary": "Ilta-Sanomat on julkaissut kuuden kysymyksen mittaisen testin, jolla lukijat voivat kokeilla englannin kielen kuullunymmärtämistään. Testi koostuu lyhyistä, noin 30–45 sekunnin mittaisista ääninäytteistä, jotka on lukenut äidinkielenään englantia puhuva toimittaja Faye Lawson. Tehtävien vaikeusaste nousee asteittain, ja viimeisessä tehtävässä testataan kykyä ymmärtää Pohjois-Irlannin aksenttia.",
+  "created_at": "2026-12-21T18:04:20Z",
+  "date": "2026-12-21",
+  "time": "19:50",
+  "published_at": "2026-12-21T19:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_8d4c7331.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "19:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289342589&src=rss",
+      "text": "Englannin kielen kuullunymmärtämiskokeesta voi monelle tulla mieleen koulutunnit, jolloin kuunneltiin kuvitteellisia keskusteluita nauhalta ja vastattiin kysymyksiin. Tässä on testi, jossa on jotakin samaa, mutta paljon lyhyemmässä ja hauskemmassa muodossa.\nÄäninäytteet lukee Faye Lawson, joka asui lapsuutensa Pohjois-Irlannissa. Kuva: Antti Hämäläinen\nTässä jutussa on 6 lyhyttä ääniraitaa ja niiden alla yksi kysymys vaihtoehtoineen. Tekstikatkelmat ovat vain noin 30-45 sekunnin mittaisia, joten testin tekemisessä ei mene paljon aikaa.\nÄäninäytteet lukee Ilta-Sanomien toimittaja Faye Lawson, joka puhuu englantia äidinkielenään. Hän muutti 8-vuotiaana Suomeen Pohjois-Irlannista.\n1. tehtävä. Aloitetaan helpolla.\n2. tehtävä. Tämäkin on vielä yksinkertainen juttu.\n3. tehtävä. Saatko selvää tästä?\n4. tehtävä. Nyt tehtävät alkavat vaikeutua.\n5. tehtävä. Tämäkin on keskivaikea.\n6. tehtävä. Nyt on vaikeaa: saatko selvää Pohjois-Irlannin aksentista?",
+      "original_title": "Miten hyvin ymmärrät puhuttua englantia – tee 6 kysymyksen testi (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_8d4c7331.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali, palveluhenkinen sisältö, joka ohjaa lukijan tekemään kielitestin ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali, palveluhenkinen sisältö, joka ohjaa lukijan tekemään kielitestin ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Penobscot Indian Island Reservation",
+        "url": "https://en.wikipedia.org/wiki/Penobscot_Indian_Island_Reservation"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      },
+      {
+        "title": "Finnish language",
+        "url": "https://en.wikipedia.org/wiki/Finnish_language"
+      },
+      {
+        "title": "List of European regions with alternative names",
+        "url": "https://en.wikipedia.org/wiki/List_of_European_regions_with_alternative_names"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Artikkelissa on englannin kielen kuullunymmärtämistesti, joka koostuu kuudesta kysymyksestä.",
+        "Testin ääninäytteet lukee Ilta-Sanomien toimittaja Faye Lawson.",
+        "Faye Lawson puhuu englantia äidinkielenään.",
+        "Faye Lawson asui lapsuutensa Pohjois-Irlannissa ja muutti sieltä Suomeen 8-vuotiaana.",
+        "Testin ääniraitojen pituus on noin 30–45 sekuntia per kappale."
+      ],
+      "queries": [
+        "Ilta-Sanomat englannin kielen kuullunymmärtämistesti",
+        "Faye Lawson Ilta-Sanomat",
+        "Faye Lawson Northern Ireland Finland"
+      ],
+      "results": [
+        {
+          "title": "Englannin kuullunymmärtämistesti – CEFR A1–C2 · JobCannon",
+          "url": "https://jobcannon.io/fi/tests/english-listening-test",
+          "snippet": "Nov 22, 2026 · Ilmainen englannin kuullun ymmärtämisen testi: 11 työelämän äänitettä ja 30 kysymystä, jokainen äänite kuunnellaan enintään kahdesti. Saat CEFR-tasosi A1:stä C2:een. Vain kuullun ymmärtäminen."
+        },
+        {
+          "title": "Testit ja visat - Ilta-Sanomat",
+          "url": "https://www.is.fi/sivu/testit-ja-visat/",
+          "snippet": "Kuinka hyvin osaat englantia? Testaa – 10/10 on hieno tulos Millainen on englannin kielen sanavarastosi? Testaa!"
+        },
+        {
+          "title": "Englannin kielitesti - Helsingin yliopiston Avoin yliopisto",
+          "url": "https://www.avoin.helsinki.fi/oppimateriaalit/englanti/kielitesti.htm",
+          "snippet": "Englannin kielitesti Kielitestin avulla voit testata omaa osaamistasi tekstin ymmärtämisessä sekä sanaston ja rakenteiden hallinnassa. Tulokseksi saat suosituksen siitä, mille kurssille kannattaa osallistua – valmennuskurssille vai varsinaiselle kielikurssille. Testi"
+        },
+        {
+          "title": "Ilmainen englannin kieli-tasotesti: A1-C2 vain 3 minuutissa ...",
+          "url": "https://www.17-minute-languages.com/fi/opi-englantia/kielitesti/",
+          "snippet": "Tee ilmainen englannin kieli-tasotesti ja selvitä A1-C2-tasosi vain 3 minuutissa. Saat tarkan ja nopean tuloksen heti verkossa, päivitetty versio (2026/27)."
+        },
+        {
+          "title": "Testaa englantisi | Englannin tasotesti netissä | EF Suomi",
+          "url": "https://www.ef.fi/test/english/",
+          "snippet": "Tämä lyhyt englannin kielen testi, joka antaa sinulle arvosanan A, B tai C CEFR-asteikolla vastaanottavissa englannin kielen taidoissa (kuuntelu ja lukeminen)."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue suoraan alkuperäisen artikkelin väitteitä Faye Lawsonista, 6 kysymyksen testistä tai Pohjois-Irlannin aksentista.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, mutta lähteet kuvaavat täysin eri testejä (esim. JobCannonin 30 kysymystä tai EF:n CEFR-testi), kun taas alkuperäinen artikkeli kuvaa lyhyttä, viihdyttävää testiä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat muiden lähteiden mainitsemat viralliset tasomittaukset (CEFR A1–C2) ja akateemiset suositukset (Helsingin yliopisto).\n4. **Lähteiden yhtenevyys:** Lähteet 1, 4 ja 5 ovat yhteneviä siinä, että ne tarjoavat standardisoituja tasotestejä. Lähde 2 on yleinen testisivu ja Lähde 3 akateeminen sijoittelutesti.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet käsittelevät eri testejä kuin artikkeli. Artikkeli vaikuttaa olevan kevyt viihdejuttu (Ilta-Sanomat), kun taas lähteet ovat kieli- ja rekrytointipalveluita. Ilman alkuperäisen artikkelin varsinaista äänisisältöä tai IS-arkistoa sen luotettavuutta ei voida todentaa, mutta se ei ole ristiriidassa lähteiden kanssa, koska se kuvaa eri tuotetta."
+    }
+  }
+}

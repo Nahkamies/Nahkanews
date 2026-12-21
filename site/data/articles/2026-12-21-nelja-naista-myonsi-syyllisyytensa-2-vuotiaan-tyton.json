@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-nelja-naista-myonsi-syyllisyytensa-2-vuotiaan-tyton",
+  "title": "Neljä naista myönsi syyllisyytensä 2-vuotiaan tytön tukehtumiseen Englannissa",
+  "summary": "Neljä päiväkodin toiminnasta vastannutta naista on myöntänyt syyllistyneensä terveys- ja turvallisuuslainsäädännön rikkomiseen tapauksessa, jossa 2-vuotias tyttö kuoli tukehtumiseen Radlettin kylässä Englannissa. Tapaus tapahtui 12. marraskuuta 2020, ja tyttö menehtyi sairaalassa kaksi päivää myöhemmin. Tutkinnassa paljastui vakavia puutteita ruoan valmistuksessa: lapsille tarjotut kasvismakkarat oli leikattu vaarallisiksi lieriönmuotoisiksi paloiksi pituussuuntaisten suikaleiden sijaan. Päiväkodin toiminta on lakkautettu, ja syyllisyyden myöntäneet naiset odottavat tuomionlukua toukokuussa 2027.",
+  "created_at": "2026-12-21T18:10:49Z",
+  "date": "2026-12-21",
+  "time": "19:05",
+  "published_at": "2026-12-21T19:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_a0b1f579.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "19:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289326884&src=rss",
+      "text": "Neljä päiväkodin toiminnasta vastannutta naista on myöntänyt syyllistyneensä terveys- ja turvallisuuslainsäädännön rikkomiseen tapauksessa, jossa 2-vuotias tyttö kuoli.\nBBC:n mukaan tytön uskotaan tukehtuneen makkaraan päiväkodissa Radlettin kylässä Englannissa 12. marraskuuta 2020. Tyttö kuoli sairaalassa kaksi päivää myöhemmin.\nPäiväkoti on sittemmin lakkautettu.\nOikeuden mukaan naiset olivat laiminlyöneet lain määräämät velvoitteensa.\nNaiset vapautettiin odottamaan tuomionlukua, joka on toukokuussa 2027.\nTytön vanhemmat kommentoivat BBC:lle tunnustuksia.\n– Siitä on kuusi vuotta, kun ihana tyttäremme ei koskaan tullut päiväkodista kotiin. Suremme edelleen joka päivä.\nKunnan mukaan päiväkotia koskevassa tutkinnassa ilmeni vakavia puutteita päiväkodin turvallisuudessa, BBC kertoo.\nRuoan valmistamisessa ja tarjoilemisessa havaittiin merkittäviä turvallisuusongelmia.\n– Tutkinnassa selvisi, että lapsille tarjotut kasvismakkarat oli leikattu lieriönmuotoisiksi paloiksi, jotka aiheuttivat tukehtumisvaaran.\n– Ohjeistuksen mukaan makkarat pitäisi leikata pituussuunnassa ohuiksi suikaleiksi.",
+      "original_title": "2-vuotias tyttö tukehtui makkaraan ja kuoli – neljä naista myöntänyt syyllisyytensä (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-21_a0b1f579.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti oikeuden päätöksestä ja tapahtumien kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti oikeuden päätöksestä ja tapahtumien kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "Radlett",
+        "url": "https://en.wikipedia.org/wiki/Radlett"
+      },
+      {
+        "title": "Finnish language",
+        "url": "https://en.wikipedia.org/wiki/Finnish_language"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Neljä päiväkodin toiminnasta vastannutta naista on myöntänyt syyllistyneensä terveys- ja turvallisuuslainsäädännön rikkomiseen.",
+        "2-vuotias tyttö kuoli sairaalassa 14. marraskuuta 2020 tukehduttuaan makkaraan päiväkodissa Radlettin kylässä Englannissa.",
+        "Kyseinen päiväkoti on lakkautettu.",
+        "Naiset on vapautettu odottamaan toukokuussa 2027 annettavaa tuomiota.",
+        "Tutkinnassa havaittiin, että lapsille tarjotut kasvismakkarat oli leikattu lieriönmuotoisiksi paloiksi pituussuuntaisten suikaleiden sijaan."
+      ],
+      "queries": [
+        "Radlett daycare health and safety violations",
+        "2 year old girl choked sausage Radlett 2020",
+        "Radlett nursery closure sausage choking incident",
+        "Radlett daycare court case May 2027",
+        "Radlett nursery vegetable sausage cutting investigation"
+      ],
+      "results": [
+        {
+          "title": "Managers at a Radlett nursery plead guilty after choking ...",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xz1ewy9wo",
+          "snippet": "Dec 14, 2026 · Four women who ran a nursery have pleaded guilty to health and safety offences following the death of a two-year-old girl. Sadie Salt is thought to have choked on a sausage while having lunch at ..."
+        },
+        {
+          "title": "Daycare Violations by State: Look Up Any Facility's Record",
+          "url": "https://daycarealert.com/daycare-violations",
+          "snippet": "Daycare inspection violations are public record in all 50 states. State-by-state guides to looking up any facility's history, here or at the state agency."
+        },
+        {
+          "title": "How to Look Up Daycare Violations (2026) - trustedcare.com",
+          "url": "https://trustedcare.com/articles/how-to-look-up-daycare-violations",
+          "snippet": "Jul 20, 2026 · Learn how to look up daycare violations for free using your state's licensing database. Find inspection reports, substantiated complaints, and safety records."
+        },
+        {
+          "title": "Managers of Radlett nursery plead guilty to health and safety ...",
+          "url": "https://www.nurseryworld.co.uk/content/news/managers-of-radlett-nursery-plead-guilty-to-health-and-safety-offences-after-toddler-choking-death",
+          "snippet": "6 days ago · The managers of Mini Learners Nursery in Radlett have pleaded guilty to health and safety offences following the death of two-year-old Sadie Salt, who choked on a piece of sausage given to her by the setting in 2020. On Thursday, 12 November 2020, Sadie was attending the nursery at Watling Street ..."
+        },
+        {
+          "title": "How to Look Up Any Daycare's Violation History",
+          "url": "https://daycarealert.com/guides/how-to-look-up-daycare-violations",
+          "snippet": "Jul 24, 2026 · Look up any daycare's inspection record Free safety ratings and violation histories for 230,000+ licensed facilities, straight from official state records. Search by name, city, or ZIP →"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet 1 ja 4 tukevat väitteitä neljän naisen syyllisyystunnustuksesta, 2-vuotiaan tytön kuolemasta makkaran aiheuttaman tukehtumisen seurauksena, tapahtumapaikasta (Radlett, Englanti) ja päivämäärästä (12.11.2020).\n\n**2. Ristiriidat:** Alkuperäisessä artikkelissa mainitaan tuomionlukun ajankohdaksi toukokuu 2027. Lähde 1 on päivätty joulukuulle 2026, mutta se ei vahvista tarkkaa tuomion lukupäivää. Muita suoria ristiriitoja ei löytynyt.\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tytön nimi (Sadie Salt) ja päiväkodin nimi (Mini Learners Nursery), jotka mainitaan lähteissä 1 ja 4.\n\n**4. Lähteiden yhteneväisyys:** Lähteet 1 ja 4 ovat täysin yhteneviä ja käsittelevät samaa uutista. Lähteet 2, 3 ja 5 ovat yleisiä oppaita päiväkotien valvontatietojen hakemiseen (USA-keskeisiä) eivätkä liity tähän tapaukseen.\n\n**5. Yleisarvio:** Artikkeli on erittäin luotettava. Sen keskeiset faktat täsmäävät uutislähteisiin. Se sisältää yksityiskohtia (kuten vanhempien sitaatit ja makkaroiden leikkaustavan), joita ei ole lyhyissä katkelmissa, mutta jotka ovat tyypillisiä laajemmille BBC-raporteille."
+    }
+  }
+}

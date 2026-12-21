@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kyberhyokkaykset-aiheuttivat-palveluhairioita-puolassa-ja",
+  "title": "Kyberhyökkäykset aiheuttivat palveluhäiriöitä Puolassa ja Espanjassa",
+  "summary": "Puolan sähköverkkoyhtiö PSE joutui sulkemaan verkkosivustonsa maanantaina kyberhyökkäyksen vuoksi, vaikka hyökkäys ei vaikuttanut sähköjärjestelmän ohjaukseen. Puolassa hyökkäys seurasi energiayhtiö PKN Orlenin aiempaa häiriötä. Samanaikaisesti Espanjan liikenneviranomainen DGT ilmoitti hyökkäyksen vaikuttaneen sen palveluihin useiksi päiviksi. Espanjassa kohteina ovat olleet myös muun muassa veroviranomainen, lentoasemaoperaattori Aena, lääkeyhtiö Grifols, elinsiirtojärjestö ONT ja maksupalveluyhtiö Redsys. Euroopassa on viime kuukausina nähty kasvava määrä tekoälyä hyödyntäviä hyökkäyksiä erityisesti energia-, terveys- ja liikennealoilla.",
+  "created_at": "2026-12-21T18:03:51Z",
+  "date": "2026-12-21",
+  "time": "19:50",
+  "published_at": "2026-12-21T19:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_b2cccab2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "19:50",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289342123&src=rss",
+      "text": "Puolan sähköverkkoyhtiö PSE joutui sulkemaan verkkosivustonsa kyberhyökkäyksen vuoksi, yhtiön tiedottaja kertoi maanantaina. Hyökkäys ei vaikuttanut sähköjärjestelmän ohjaukseen eikä yhtiön sisäisiin järjestelmiin.\nPSE:hen kohdistunut hyökkäys seurasi viimeviikkoista laajaa kyberhyökkäystä, joka häiritsi energiayhtiö PKN Orlenin toimintaa.\nEuroopassa on viime kuukausina tehty yrityksiin ja julkisiin palveluihin tekoälyä hyödyntäviä kyberhyökkäyksiä. Ne ovat häirinneet toimintaa ja paljastaneet arkaluonteisia tietoja muun muassa terveydenhuollon, liikenteen ja energia-alan toimijoilta.\nEspanjassa liikenteestä ja liikenneturvallisuudesta vastaava viranomainen DGT kertoi maanantaina, että kyberhyökkäys on vaikuttanut osaan sen palveluista. Viranomaisen X:ssä julkaiseman tiedotteen mukaan häiriöt voivat kestää useita päiviä.\nEspanjassa hyökkäysten kohteina ovat olleet muun muassa veroviranomainen, lentoasemaoperaattori Aena, lääkeyhtiö Grifols, kansallinen elinsiirtojärjestö ONT ja maksupalveluyhtiö Redsys.\nLähde: Reuters",
+      "original_title": "Kyberhyökkäykset aiheuttivat häiriöitä Puolassa ja Espanjassa (Yle)",
+      "file": "highfiulkomaat_2026-12-21_b2cccab2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti ajankohtaisista tapahtumista ja se perustuu suoraan lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti ajankohtaisista tapahtumista ja se perustuu suoraan lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "PSE",
+        "url": "https://en.wikipedia.org/wiki/PSE"
+      },
+      {
+        "title": "Orlen",
+        "url": "https://en.wikipedia.org/wiki/Orlen"
+      },
+      {
+        "title": "DGT",
+        "url": "https://en.wikipedia.org/wiki/DGT"
+      },
+      {
+        "title": "ENAIRE",
+        "url": "https://en.wikipedia.org/wiki/ENAIRE"
+      },
+      {
+        "title": "Grifols",
+        "url": "https://en.wikipedia.org/wiki/Grifols"
+      },
+      {
+        "title": "ONT",
+        "url": "https://en.wikipedia.org/wiki/ONT"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Puolan sähköverkkoyhtiö PSE joutui sulkemaan verkkosivustonsa kyberhyökkäyksen vu vuoksi.",
+        "Energiayhtiö PKN Orlenin toiminta häiriintyi viimeviikkoisen kyberhyökkäyksen seurauksena.",
+        "Espanjan liikenneviranomainen DGT kertoi kyberhyökkäyksen vaikuttaneen osaan sen palveluista.",
+        "Espanjassa kyberhyökkäysten kohteina ovat olleet muun muassa veroviranomainen, Aena, Grifols, ONT ja Redsys.",
+        "Euroopassa on viime kuukausina tehty tekoälyä hyödyntäviä kyberhyökkäyksiä yrityksiin ja julkisiin palveluihin."
+      ],
+      "queries": [
+        "PSE Poland cyberattack website shutdown",
+        "PKN Orlen cyberattack disruption",
+        "DGT Spain cyberattack services",
+        "Spain cyberattacks tax agency Aena Grifols ONT Redsys",
+        "AI powered cyberattacks Europe companies public services"
+      ],
+      "results": [
+        {
+          "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian ...",
+          "url": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/",
+          "snippet": "4 days ago · Polish energy group Orlen was hit by a cyberattack on Thursday that forced its Plock refinery to disconnect from IT systems and disrupted gas trading, a company spokesperson said."
+        },
+        {
+          "title": "Cyberattack on Polish oil giant Orlen disrupts operations in ...",
+          "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+          "snippet": "3 days ago · Polish oil giant Orlen was hit by a major cyberattack on Thursday, disrupting operations in Poland, Lithuania and the Czech Republic and forcing the company to suspend gas trading on the Polish ..."
+        },
+        {
+          "title": "Polish energy giant Orlen halts gas trading after cyberattack",
+          "url": "https://cybernews.com/news/orlen-poland-cyberattack-gas-trading-disruption/",
+          "snippet": "4 days ago · A cyberattack forced Orlen to halt gas trading and disconnect its Plock refinery from IT systems. Some petrol-station card payments were also disrupted."
+        },
+        {
+          "title": "Orlen cyberattack (Dec 2026): refinery cut off, gas halt",
+          "url": "https://www.cyberbreaches.org/en/incidents/orlen-2026-12-17",
+          "snippet": "1 day ago · Poland's state energy group Orlen was hit by a cyberattack that cut its Płock refinery off from IT systems and halted gas trading on the power exchange."
+        },
+        {
+          "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian ...",
+          "url": "https://www.yahoo.com/news/world/articles/polands-orlen-hit-cyberattack-halts-122106606.html?fr=sycsrp_catchall",
+          "snippet": "4 days ago · WARSAW, Dec 17 () - Polish energy group Orlen was hit by a cyberattack on Thursday that forced its Plock refinery to disconnect from IT systems and disrupted gas trading, a company spokesperson ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että energiayhtiö PKN Orlen joutui laajan kyberhyökkäyksen kohteeksi, mikä häiritsi sen toimintaa ja kaasukauppaa.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja, mutta ne eivät myöskään vahvista artikkelin muita väitteitä.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee Puolan sähköverkkoyhtiö PSE:n ja useita espanjalaisia kohteita (DGT, Aena, Grifols jne.), mutta annetut lähteet eivät mainitse näitä lainkaan. Lähteet taas tarkentavat Orlen-hyökkäyksen vaikutuksia: Płockin jalostamon irrottaminen IT-järjestelmistä, häiriöt Liettuassa ja Tšekissä sekä ongelmat huoltoasemien korttimaksuissa.\n4. **Lähteiden yhteneväisyys:** Lähteet 1–5 ovat keskenään erittäin yhteneväisiä ja vahvistavat saman tapahtumaketjun Orleniin liittyen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on osittain luotettava (Orlen-väite), mutta sen suurin osa sisällöstä (PSE ja Espanjan hyökkäykset) jää annetuilla lähteillä vahvistamatta. Artikkeli vaikuttaa koostavan useita eri uutisia, kun taas lähteet keskittyvät vain yhteen niistä. Luotettavuus on tässä kontekstissa keskinkertainen, koska puolet väitteistä on tarkistämättömiä."
+    }
+  }
+}

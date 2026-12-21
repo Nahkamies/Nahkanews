@@ -1,8 +1,293 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T17:13:29Z",
-  "count": 1120,
+  "generated_at": "2026-12-21T18:12:48Z",
+  "count": 1140,
   "articles": [
+    {
+      "id": "2026-12-21-ilta-sanomat-tarjoaa-testin-englannin-kielen",
+      "title": "Ilta-Sanomat tarjoaa testin englannin kielen kuullunymmärtämisen testaamiseen",
+      "summary": "Ilta-Sanomat on julkaissut kuuden kysymyksen mittaisen testin, jolla lukijat voivat kokeilla englannin kielen kuullunymmärtämistään. Testi koostuu lyhyistä, noin 30–45 sekunnin mittaisista ääninäytteistä, jotka on lukenut äidinkielenään englantia puhuva toimittaja Faye Lawson. Tehtävien vaikeusaste nousee asteittain, ja viimeisessä tehtävässä testataan kykyä ymmärtää Pohjois-Irlannin aksenttia.",
+      "date": "2026-12-21",
+      "time": "19:50",
+      "published_at": "2026-12-21T19:50:00",
+      "created_at": "2026-12-21T18:04:20Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-kyberhyokkaykset-aiheuttivat-palveluhairioita-puolassa-ja",
+      "title": "Kyberhyökkäykset aiheuttivat palveluhäiriöitä Puolassa ja Espanjassa",
+      "summary": "Puolan sähköverkkoyhtiö PSE joutui sulkemaan verkkosivustonsa maanantaina kyberhyökkäyksen vuoksi, vaikka hyökkäys ei vaikuttanut sähköjärjestelmän ohjaukseen. Puolassa hyökkäys seurasi energiayhtiö PKN Orlenin aiempaa häiriötä. Samanaikaisesti Espanjan liikenneviranomainen DGT ilmoitti hyökkäyksen vaikuttaneen sen palveluihin useiksi päiviksi. Espanjassa kohteina ovat olleet myös muun muassa veroviranomainen, lentoasemaoperaattori Aena, lääkeyhtiö Grifols, elinsiirtojärjestö ONT ja maksupalveluyhtiö Redsys. Euroopassa on viime kuukausina nähty kasvava määrä tekoälyä hyödyntäviä hyökkäyksiä erityisesti energia-, terveys- ja liikennealoilla.",
+      "date": "2026-12-21",
+      "time": "19:50",
+      "published_at": "2026-12-21T19:50:00",
+      "created_at": "2026-12-21T18:03:51Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-kiina-peruutti-dyyni-elokuvan-naytannot-dalai-laman",
+      "title": "Kiina peruutti Dyyni-elokuvan näytännöt dalai-laman inspiroiman puvustuksen vuoksi",
+      "summary": "Kiina on peruuttanut Dyyni-elokuvan näytäntöjä, koska elokuvan pukusuunnittelija Jacqueline West kertoi Timothée Chalametin esittämän keisari Paul Atreidesin asun saaneen inspiraationsa dalai-laman munkin vaatetuksesta. Kiinan ulkoministeriö on suhtautunut asiaan tiukasti ja kutsunut Tiibetin hengellistä johtajaa poliittiseksi maanpakolaiseksi ja separatistiksi. Tapaus korostaa dalai-laman aseman poliittista arkaluontoisuutta Kiinassa, jossa Tiibetin autonomian tavoittelua ja uskonnonvapauden rajoittamista on kritisoitu laajasti.",
+      "date": "2026-12-21",
+      "time": "19:50",
+      "published_at": "2026-12-21T19:50:00",
+      "created_at": "2026-12-21T18:03:17Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-21-flashdance-tahti-jennifer-beals-kertoo-tanssimisen",
+      "title": "Flashdance-tähti Jennifer Beals kertoo tanssimisen paluusta ja terveellisistä elämäntavoista",
+      "summary": "62-vuotias amerikkalaisnäyttelijä Jennifer Beals on löytänyt rakkautensa tanssimiseen uudelleen yli 60 vuoden iässä, vaikka hän lopetti harrastuksen vuoden 1983 Flashdance-elokuvan jälkeen julkisuuden paineen vuoksi. Beals on kertonut Parade- ja W-lehdille nuorekkuutensa salaisuuksien olevan terveellinen ruokavalio, ravintolisät sekä aamuisin juotu sitruunavesi. Ruokavalion merkitys korostui erityisesti kolmekymppisenä, kun Beals kärsi autoimmuunioireista, jotka vaikuttivat merkittävästi hänen toimintakykyynsä.",
+      "date": "2026-12-21",
+      "time": "19:50",
+      "published_at": "2026-12-21T19:50:00",
+      "created_at": "2026-12-21T18:02:43Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-hairio-kelan-palveluissa-viivastyttaa-yleistuen-ja",
+      "title": "Häiriö Kelan palveluissa viivästyttää yleistuen ja asumistuen hakemista joulun alla",
+      "summary": "Kelan yleistuen ja yleisen asumistuen hakemuksissa on esiintynyt maanantaina häiriöitä, jotka johtuvat joulukuun poikkeavasta maksurytmistä. Häiriön vuoksi osa asiakkaista ei ole voinut tehdä työttömyysajan ilmoitusta OmaKelassa, ja Kela on ohjeistanut heitä toimittamaan tiedot viestillä. Tilanne herättää huolta joulun tukien saamisen ajoituksesta; Kela arvioi, että maanantaina klo 18 mennessä jätetyt ilmoitukset pyritään maksamaan keskiviikkona 23. joulukuuta. Uudistunut yleistuki koskettaa arviolta yli 320 000 ihmistä.",
+      "date": "2026-12-21",
+      "time": "19:40",
+      "published_at": "2026-12-21T19:40:00",
+      "created_at": "2026-12-21T18:04:57Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-kingdom-come-2-n-paasuunnittelija-nakee-gta-6-n-suuren",
+      "title": "Kingdom Come 2:n pääsuunnittelija näkee GTA 6:n suuren budjetin mahdollisuutena pelialalle",
+      "summary": "Kingdom Come: Deliverance 2:n pääsuunnittelija Prokop Jirsa uskoo PCGamesN:n haastattelussa, että Grand Theft Auto 6:n odotettu menestys voi osoittaa sijoittajille suurten budjettien kannattavuuden. Jirsa toteaa AAA-pelien kehityskustannusten nousseen merkittävästi viime vuosikymmeninä, mikä on johtanut studioiden sulkemisiin ja projektien peruuntumisiin. Hän toivoo Rockstar Gamesin jättihankkeen rohkaisevan sijoittajia rahoittamaan suuria tuotantoja, vaikka muistuttaakin, ettei jokaisen pelin tarvitse tavoitella samaa teknistä viimeistelyä tai mittakaavaa menestyäkseen.",
+      "date": "2026-12-21",
+      "time": "19:37",
+      "published_at": "2026-12-21T19:37:00",
+      "created_at": "2026-12-21T18:05:30Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-rankkasateet-ja-lumipyry-aiheuttivat-laajaa",
+      "title": "Rankkasateet ja lumipyry aiheuttivat laajaa liikennehäiriöitä ja sähkökatkoja Seattlessa",
+      "summary": "Sunnuntaina alkanut odotettua voimakkaampi myrsky pysäytti liikenteen Seattlen lentoasemalla, jossa jouduttiin sulkemaan kiitotiet ja perumaan lukuisia lentoja. Alaska Airlinesin matkustajat joutuivat odottamaan koneessa tuntikausia, ja maanteillä oli sulkuja kaatuneiden puiden ja ajautuneiden autojen vuoksi. Varhain maanantaina alueella oli yli 500 000 sähkökatkoa, ja vaikeiden sääolosuhteiden ennustetaan leviävän joulumatkustusviikolla myös Yhdysvaltain Keskilänteen ja itäosiin.",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "published_at": "2026-12-21T19:30:00",
+      "created_at": "2026-12-21T18:06:29Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-katsojat-paattavat-big-brotherin-14-asukkaan",
+      "title": "Katsojat päättävät Big Brotherin 14. asukkaan",
+      "summary": "Big Brother Suomi palaa ruutuihin sunnuntaina, ja taloon muuttaa yhteensä 14 asukasta. Juontaja Niko Saarinen kertoi, että 13 asukasta on jo valittu, mutta viimeisestä paikasta päättävät MTV Katsomo+ -palvelun tilaajat. Kolme ehdokasta esitellään lauantaina klo 15, ja tilaajat voivat äänestää suosikkiaan mobiilisovelluksella sunnuntain suoran lähetyksen loppuun asti.",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "published_at": "2026-12-21T19:30:00",
+      "created_at": "2026-12-21T18:06:00Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-gronlanti-varautui-yhdysvaltojen-mahdolliseen",
+      "title": "Grönlanti varautui Yhdysvaltojen mahdolliseen pääministerin kaappaukseen",
+      "summary": "Grönlannin pääministeri Jens-Frederik Nielsen kertoi maanantaina, että Grönlanti oli tammikuussa valmistautunut tilanteeseen, jossa Yhdysvallat olisi kaapannut maan pääministerin. Pelko heräsi Donald Trumpin toistuvien vaatimusten Grönlannin liittämisestä Yhdysvaltoihin sekä Venezuelan johtajan Nicolas Maduron kaappauksen seurauksena. Tilanne rauhoittui alkusyksystä, kun Tanska, Yhdysvallat ja Grönlanti pääsivät sopimukseen muun muassa yhdysvaltalaisjoukkojen tukikohdista.",
+      "date": "2026-12-21",
+      "time": "19:26",
+      "published_at": "2026-12-21T19:26:00",
+      "created_at": "2026-12-21T18:07:00Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-vallilan-joulutehdas-joulutori-on-kohdannut-kritiikkia",
+      "title": "Vallilan Joulutehdas-joulutori on kohdannut kritiikkiä vaisusta alusta ja puutteellisesta markkinoinnista",
+      "summary": "Helsingin Vallilassa 20. marraskuuta avattu Joulutehdas-joulutori on saanut kritiikkiä vähäisestä kävijämäärästä, puutteellisesta markkinoinnista ja maalaamattomista myyntimökeistä. Järjestäjä Train Factory Oy:n Antti Raunio myöntää valmistelujen alkaneen myöhään lokakuussa, mutta toteaa tilanteen olevan kehitysvaiheessa eikä tapahtuma ole ollut pettymys. Torilla on ollut viikonloppuisin keskimäärin 15 kauppiasta 20 mökistä, ja järjestäjä uskoo torin kehittyvän pikkuhiljaa tulevina vuosina.",
+      "date": "2026-12-21",
+      "time": "19:20",
+      "published_at": "2026-12-21T19:20:00",
+      "created_at": "2026-12-21T18:08:44Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-siilinjarven-valtuusto-lykkaa-kuopion-konservatorion",
+      "title": "Siilinjärven valtuusto lykkää Kuopion konservatorion Harjamäen toimintapisteen rahoitusleikkauksia",
+      "summary": "Siilinjärven valtuusto on päättänyt poistaa taloussuunnitelmasta määräyksen, jonka mukaan kunnan osuutta Kuopion konservatorion rahoituksesta olisi pitänyt vähentää vähintään 15 000 eurolla. Jatkotoimenpiteet on siirretty sivistyslautakunnalle, joka on aiemmin vastustanut tuen leikkaamista. Vaikka kunnan talouden tasapainottamisohjelma näkee rahoituksen pienenemisen vuosina 2028–2029, rehtori Elina Vetoniemi toivoi päätöksen myötä pidempikestoista sopimusta 201 oppilaan toimintapisteen rahoituksesta.",
+      "date": "2026-12-21",
+      "time": "19:20",
+      "published_at": "2026-12-21T19:20:00",
+      "created_at": "2026-12-21T18:08:13Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-britanniassa-mies-tuomittu-elinkautiseen-vaimonsa-2",
+      "title": "Britanniassa mies tuomittu elinkautiseen vaimonsa huumaamisesta ja raiskaajien houkuttelemisesta",
+      "summary": "Philip Young on tuomittu Britanniassa elinkautiseen vankeuteen vaimonsa Joanne Youngin raiskaamisesta ja huumaamisesta muiden miesten raiskattavaksi vuosina 2010–2023. Mies tunnusti noin 50 rikosta, joihin kuului vaimon huumaaminen, sidominen sekä seksuaalisten kuvien ja videoiden jakaminen netissä houkutellakseen tuntemattomia miehiä. Young joutuu istumaan vähintään 24 vuotta ilman mahdollisuutta ennenaikaiseen vapautumiseen. Rikokset paljastuivat vuonna 2023, kun vaimo heräsi kesken raiskauksen, ja poliisi vahvisti asian myöhemmin takavarikoitujen laitteiden perusteella. Viisi muuta miestä on tuomittu tai tunnustanut osallisuutensa Joanne Youngin raiskaamiseen tai seksuaaliseen hyväksikäyttöön.",
+      "date": "2026-12-21",
+      "time": "19:20",
+      "published_at": "2026-12-21T19:20:00",
+      "created_at": "2026-12-21T18:07:36Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-avustajakoira-assistenthund-ry-juhlisti-30-vuotista",
+      "title": "Avustajakoira-Assistenthund ry juhlisti 30-vuotista toimintaansa ja muistutti avustajakoirien merkityksestä",
+      "summary": "Avustajakoira-Assistenthund ry juhlisti hiljattain 30-vuotista taivaltaan pikkujouluissa. Yhdistys kouluttaa fyysisesti toimintarajoitteisten henkilöiden apuvälineiksi yksilöllisesti räätälöityjä avustajakoiria, jotka auttavat käyttäjäänsä päivittäisissä toiminnoissa, kuten ovien avaamisessa ja esineiden nostamisessa. Avustajakoiraksi sopii terve, sosiaalinen ja rauhallinen koira, useimmiten labradorinnoutaja tai paimenkoira. Suomessa tarve avustajakoirille on suuri, ja jonossa on parhaimmillaan yli sata ihmistä, vaikka työtehtävissä on tällä hetkellä vain useita kymmeniä koiria. Yhdistyksen toiminta perustuu kokonaan lahjoitusvaroihin.",
+      "date": "2026-12-21",
+      "time": "19:15",
+      "published_at": "2026-12-21T19:15:00",
+      "created_at": "2026-12-21T18:09:46Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-jenni-poikelus-perustelee-paatostansa-pitaa-lapsensa-isan",
+      "title": "Jenni Poikelus perustelee päätöstänsä pitää lapsensa isän henkilöllisyys salassa",
+      "summary": "Juontaja Jenni Poikelus (38) on Helsingin Sanomien haastattelussa kertonut, miksi hän ei paljasta heinäkuussa syntyneen lapsensa isän nimeä. Poikelus haluaa suojella läheistensä ja omaa yksityisyyttään, eikä koe olevansa velkaa tietoa tuntemattomille ihmisille. Hän on kuitenkin oikaisut sosiaalisessa mediassa väitteitä itsellisyydestään ja vahvistanut, että lapsen isä on hänen kumppaninsa. Poikelus on pitänyt myös lapsensa nimen ja kasvokuvat poissa julkisuudesta.",
+      "date": "2026-12-21",
+      "time": "19:15",
+      "published_at": "2026-12-21T19:15:00",
+      "created_at": "2026-12-21T18:09:04Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-vatsatautiepidemia-sairastutti-noin-sata-ihmista-lapin",
+      "title": "Vatsatautiepidemia sairastutti noin sata ihmistä Lapin Suomutunturilla joulukuussa",
+      "summary": "Arviolta sata ihmistä, pääasiassa lapsia, on sairastunut voimakkaaseen vatsatautiin Lapin Suomutunturilla joulukuussa. Epidemia liittyy Arctic Circle Hotellin asiakkaisiin, ja oireiden perusteella kyseessä on todennäköisesti norovirus, vaikka sitä ei ole vielä vahvistettu. Taudin ei epäillä levinneen ruuan tai hanaveden välityksellä. Sairastumiset ovat johtaneet joidenkin turistien matkojen pidentymiseen ja matkakohteiden muutoksiin, mikä on aiheuttanut tyytymättömyyttä matkanjärjestäjä Canterbury Travelia kohtaan. Hotelli on tehostanut desinfiointia ja toimii tiiviissä yhteistyössä terveystarkastajan kanssa.",
+      "date": "2026-12-21",
+      "time": "19:10",
+      "published_at": "2026-12-21T19:10:00",
+      "created_at": "2026-12-21T18:10:17Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-ukrainalainen-aseyhtio-fire-point-harjoitteli-iskuja",
+      "title": "Ukrainalainen aseyhtiö Fire Point harjoitteli iskuja Krimin siltaan 35 miljoonan euron hankkeessa",
+      "summary": "Ukrainalainen aseyhtiö Fire Point on paljastanut 35 miljoonaa euroa maksaneen projektin, jossa rakennettiin kymmenen luonnollisen kokoisia jäljitelmää Krimin sillan rakenteista aseiden vaikutusten testaamiseksi. Hankkeessa hyödynnettiin venäläisiä suunnitteluasiakirjoja sekä arkkitehtien ja insinöörien osaamista, ja erityisesti FP-1-droonista kehitettiin siltaan iskemistä varten erikoisversio. Ukrainan asevoimat ilmoittivat käyttäneensä FP-1-drooneja ja FP-5 Flamingo -ohjuksia viimeisimmässä iskussa viikonloppuna, jolloin sillan rautatieosuuteen osuttiin yli 20 kertaa. Iskun seurauksena rautatieliikenne keskeytyi hetkellisesti, ja vaikka lähijunaliikenne on käynnistynyt uudelleen, kaukojunat kulkevat edelleen lautoilla ja autoliikenne on pysähtynyt marraskuun iskun jälkeen.",
+      "date": "2026-12-21",
+      "time": "19:05",
+      "published_at": "2026-12-21T19:05:00",
+      "created_at": "2026-12-21T18:11:23Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-nelja-naista-myonsi-syyllisyytensa-2-vuotiaan-tyton",
+      "title": "Neljä naista myönsi syyllisyytensä 2-vuotiaan tytön tukehtumiseen Englannissa",
+      "summary": "Neljä päiväkodin toiminnasta vastannutta naista on myöntänyt syyllistyneensä terveys- ja turvallisuuslainsäädännön rikkomiseen tapauksessa, jossa 2-vuotias tyttö kuoli tukehtumiseen Radlettin kylässä Englannissa. Tapaus tapahtui 12. marraskuuta 2020, ja tyttö menehtyi sairaalassa kaksi päivää myöhemmin. Tutkinnassa paljastui vakavia puutteita ruoan valmistuksessa: lapsille tarjotut kasvismakkarat oli leikattu vaarallisiksi lieriönmuotoisiksi paloiksi pituussuuntaisten suikaleiden sijaan. Päiväkodin toiminta on lakkautettu, ja syyllisyyden myöntäneet naiset odottavat tuomionlukua toukokuussa 2027.",
+      "date": "2026-12-21",
+      "time": "19:05",
+      "published_at": "2026-12-21T19:05:00",
+      "created_at": "2026-12-21T18:10:49Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-bozoma-saint-john-loukkaantui-vakavasti-pudotuttuaan",
+      "title": "Bozoma Saint John loukkaantui vakavasti pudotuttuaan huvilan kolmannesta kerroksesta Antiguaan häämatkalla",
+      "summary": "Beverly Hillsin täydelliset naiset -ohjelmasta tuttu 49-vuotias Bozoma Saint John loukkaantui vakavasti häämatkallaan Antiguaan, kun hän putosi huvilan kolmannesta kerroksesta. Onnettomuus tapahtui ensimmäisenä päivänä, kun lasinen kaide särkyi Johnin nojatessa siihen, ja hän putosi portaikon kuiluun betonilattialle. John sai vakavia vammoja ympäri kehoaan ja hänet jouduttiin lentämään kiireelliseen leikkaukseen, mikä päätti häämatkan ennenaikaisesti. Lääkärit pitävät hänen selviytymistään hengissä ihmeenä.",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "published_at": "2026-12-21T19:00:00",
+      "created_at": "2026-12-21T18:12:24Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-avengers-doomsday-kerasi-suomessa-suuret-katsojaluvut",
+      "title": "Avengers: Doomsday keräsi Suomessa suuret katsojaluvut kriitikoiden kritiikistä huolimatta",
+      "summary": "Anthony ja Joe Russon ohjaama supersankarielokuva Avengers: Doomsday sai ensi-iltansa Suomessa viime viikolla ja keräsi yhteensä yli 105 000 katsojaa, joista 57 000 viime viikonloppuna. Elokuva on saanut kriitikoilta tylyä palautetta ja heikkoja arvosanoja, ja Iltalehden Juho Rissanen vertasi teosta liian täyteen ahmattelevaan jäätelöannokseen. Elokuvan tähdittävät muun muassa Robert Downey Jr. ja Chris Evans. Viikonlopun toiseksi katsotuin elokuva oli Denis Villeneuven ohjaama Dyyni: Osa kolme, jonka näki 34 300 katsojaa ja jossa esiintyy suomalaisnäyttelijä Arman Ansari.",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "published_at": "2026-12-21T19:00:00",
+      "created_at": "2026-12-21T18:11:54Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-21-iranin-hallinnon-kriitikko-joutui-ampumaiskun-kohteeksi",
       "title": "Iranin hallinnon kriitikko joutui ampumaiskun kohteeksi Ruotsissa",
@@ -554,6 +839,21 @@
       "category": "Viihde",
       "source_names": [
         "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-21-siilinjarven-kunta-myonsi-poikkeamisluvan",
+      "title": "Siilinjärven kunta myönsi poikkeamisluvan Risuharjuntielle suunniteltavalle palvelukodille",
+      "summary": "Siilinjärven kunta on myöntänyt poikkeamisluvan Risuharjuntielle rakennettavalle palvelukodille, jonka rakennusoikeus on yhteensä 7 000 kerrosneliömetriä. Luvan myöntämisellä varmistetaan palvelutalolle tarvittava lisätila.",
+      "date": "2026-12-21",
+      "time": "17:00",
+      "published_at": "2026-12-21T17:00:00",
+      "created_at": "2026-12-21T18:12:48Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"

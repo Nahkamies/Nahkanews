@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-rankkasateet-ja-lumipyry-aiheuttivat-laajaa",
+  "title": "Rankkasateet ja lumipyry aiheuttivat laajaa liikennehäiriöitä ja sähkökatkoja Seattlessa",
+  "summary": "Sunnuntaina alkanut odotettua voimakkaampi myrsky pysäytti liikenteen Seattlen lentoasemalla, jossa jouduttiin sulkemaan kiitotiet ja perumaan lukuisia lentoja. Alaska Airlinesin matkustajat joutuivat odottamaan koneessa tuntikausia, ja maanteillä oli sulkuja kaatuneiden puiden ja ajautuneiden autojen vuoksi. Varhain maanantaina alueella oli yli 500 000 sähkökatkoa, ja vaikeiden sääolosuhteiden ennustetaan leviävän joulumatkustusviikolla myös Yhdysvaltain Keskilänteen ja itäosiin.",
+  "created_at": "2026-12-21T18:06:29Z",
+  "date": "2026-12-21",
+  "time": "19:30",
+  "published_at": "2026-12-21T19:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_55bada18.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289334989&src=rss",
+      "text": "Voimakkaat vesi- ja lumisateet pysäyttivät liikennettä Seattlen lentoasemalla Yhdysvaltain luoteisosassa. Yhden lennon matkustajat joutuivat odottamaan lentokoneessa asematasolla tuntikausia. Varhain maanantaina sähkökatkoja oli yli 500 000. Ennusteiden mukaan vaikeat sääolosuhteet ulottuvat vilkkaalla joulumatkustusviikolla myös Keskilänteen ja Yhdysvaltain itäosiin.\nSunnuntaina alkanut myrsky oli Washingtonin osavaltion liikenneviranomaisen mukaan odotettua voimakkaampi ja eteni odotettua nopeammin. Osa teistä oli yhä suljettuina varhain maanantaina, sillä autoja oli ajautunut pois tieltä ja puita oli kaatunut.\nMahdollisista loukkaantumisista tai kuolonuhreista ei ollut tietoa.\nSeattle-Tacoman kansainvälisellä lentoasemalla oli vielä varhain maanantaina paljon matkustajia odottamassa. Lentoasema oli perunut lukuisia lentoja ja sulkenut sunnuntaina joksikin aikaa kaikki kolme kiitotietä lumen ja jään vuoksi.\nAlaska Airlinesin lennon matkustajat joutuivat odottamaan koneessa tuntikausia sunnuntaina. Lentoyhtiö pyysi tapahtunutta anteeksi.\nLähde: AP",
+      "original_title": "Rankkasateet ja lumipyry pysäyttivät liikenteen Seattlessa (Yle)",
+      "file": "highfiulkomaat_2026-12-21_55bada18.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti sääilmiön aiheuttamista seurauksista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti sääilmiön aiheuttamista seurauksista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Seattle",
+        "url": "https://en.wikipedia.org/wiki/Seattle"
+      },
+      {
+        "title": "Alaska Airlines",
+        "url": "https://en.wikipedia.org/wiki/Alaska_Airlines"
+      },
+      {
+        "title": "AP",
+        "url": "https://en.wikipedia.org/wiki/AP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Voimakkaat vesi- ja lumisateet pysäyttivät liikennettä Seattlen lentoasemalla.",
+        "Varhain maanantaina sähkökatkoja oli yli 500 000.",
+        "Seattle-Tacoman kansainvälinen lentoasema perusi lukuisia lentoja ja sulki sunnuntaina hetkeksi kaikki kolme kiitotietään.",
+        "Alaska Airlinesin lennon matkustajat joutuivat odottamaan koneessa tuntikausia sunnuntaina.",
+        "Osa teistä oli varhain maanantaina suljettuina kaatuneiden puiden ja tieltä ajautuneiden autojen vuoksi."
+      ],
+      "queries": [
+        "Seattle airport weather traffic disruptions",
+        "Seattle power outages Monday",
+        "Seattle-Tacoma International Airport runway closures Sunday",
+        "Alaska Airlines flight delays Sunday Seattle",
+        "Seattle road closures fallen trees Monday"
+      ],
+      "results": [
+        {
+          "title": "SEA - Seattle-Tacoma International Airport Current Weather ...",
+          "url": "https://www.flightstats.com/v2/airport-conditions/SEA/",
+          "snippet": "18 hours ago · Current weather and airport delay conditions for (SEA) Seattle-Tacoma International Airport located in Seattle WA, US"
+        },
+        {
+          "title": "Seattle-Tacoma (SEA) Airport disruptions today: strikes ...",
+          "url": "https://airportinfo.live/disruptions/sea/seattle",
+          "snippet": "Current disruptions at Seattle-Tacoma Airport (SEA): strikes, severe weather, closures, cancellation rate and guidance for passengers – updated live."
+        },
+        {
+          "title": "Seattle airport snow disruption: 538 flights canceled | AirHelp",
+          "url": "https://www.airhelp.com/en/flight-disruptions/seattle-tacoma-snow-ice-flight-cancellations-21122026/",
+          "snippet": "18 hours ago · Disruption details Snow and ice forced a ground stop at Seattle-Tacoma International Airport (SEA) on 20 December 2026, with 538 cancellations and 209 delays recorded by late evening. Alaska Airlines was among those affected as winter weather and limited snow-removal capacity restricted operations. Thousands of passengers were left stranded."
+        },
+        {
+          "title": "Airport disruption map | Flightradar24",
+          "url": "https://www.flightradar24.com/data/airport-disruption",
+          "snippet": "United States 1. Seattle Tacoma International Airport (SEA) Flightradar24 disruption index The value between 0 and 5 is a balanced value that includes number of delayed flights, average delay and number of canceled flights. The higher number, the higher number of cancelations and/or delays."
+        },
+        {
+          "title": "Airport Traveler Alerts and Impacts | Port of Seattle",
+          "url": "https://www.portseattle.org/carousel-slides/traveler-updates-and-tips",
+          "snippet": "Save 10% on Your Next Parking Reservation Parking Information and Rates Directions to Parking Garage Airport Traveler Updates Contact SEA Customer Care"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat väitteitä sääolosuhteiden aiheuttamista häiriöistä, lentoperuutuksista, kiitoteiden sulkemisesta (ground stop) sekä Alaska Airlinesin vaikutuksista.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt, mutta lähteet eivät vahvista sähkökatkojen määrää (500 000) tai teiden sulkeutumisia, sillä ne keskittyvät lentoasemaan.\n3. **Puutteet:** Lähde 3 antaa tarkat luvut: 538 peruutusta ja 209 viivästystä. Se mainitsee myös lumenluontikapasiteetin puutteen syynä.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki raportoivat Seattlen lentoaseman merkittävistä sääperusteisista häiriöistä.\n5. **Yleisarvio:** Artikkeli on **luotettava**. Se perustuu AP-uutistoimistoon ja sen keskeiset väitteet lentoaseman tilanteesta ja Alaska Airlinesista vahvistuvat muista lähteistä. Artikkeli on laajempi kuin pelkät lentotiedot, kattaen myös maaliikenteen ja sähkökatkot, joita erikoistuneet lentolähteet eivät välttämättä raportoi.\n\n*Huomio: Lähde 3 mainitsee päivämääräksi 20. joulukuuta 2026, mikä vaikuttaa kirjoitusvirheeltä lähteessä.*"
+    }
+  }
+}

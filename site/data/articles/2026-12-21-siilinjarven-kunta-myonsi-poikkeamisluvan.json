@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-siilinjarven-kunta-myonsi-poikkeamisluvan",
+  "title": "Siilinjärven kunta myönsi poikkeamisluvan Risuharjuntielle suunniteltavalle palvelukodille",
+  "summary": "Siilinjärven kunta on myöntänyt poikkeamisluvan Risuharjuntielle rakennettavalle palvelukodille, jonka rakennusoikeus on yhteensä 7 000 kerrosneliömetriä. Luvan myöntämisellä varmistetaan palvelutalolle tarvittava lisätila.",
+  "created_at": "2026-12-21T18:12:48Z",
+  "date": "2026-12-21",
+  "time": "17:00",
+  "published_at": "2026-12-21T17:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_4da36fb8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "17:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3289326410&src=rss",
+      "text": "Siilinjärvelle tulevalle palvelutalolle myönnettiin lisätilaa\nSiilinjärven kunta on myöntänyt Siilinjärven Risuharjuntielle rakennettavalle palvelukodille poikkeamisluvan. Paikan, johon yksikköä kaavaillaan rakennettavaksi, rakennusoikeus on yhteensä 7 000 kerrosneliömetriä.\nVain tilaajille",
+      "original_title": "Siilinjärvelle tulevalle palvelutalolle myönnettiin lisätilaa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-21_4da36fb8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kunnan tekemästä päätöksestä ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kunnan tekemästä päätöksestä ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Siilinjärven kunta on myöntänyt poikkeamisluvan Risuharjuntielle rakennettavalle palvelukodille.",
+        "Palvelukodin rakennuspaikan rakennusoikeus on yhteensä 7 000 kerrosneliömetriä."
+      ],
+      "queries": [
+        "Siilinjärvi Risuharjuntie palvelukoti poikkeamisluva",
+        "Risuharjuntie palvelukoti rakennusoikeus 7000 neliömetriä"
+      ],
+      "results": [
+        {
+          "title": "Poikkeamisluvat - Siilinjärven kunnan verkkosivut",
+          "url": "https://siilinjarvi.fi/asuminen-ja-ymparisto/kaavoitus/suunnittelutarve-ja-poikkeamisluvat/",
+          "snippet": "Lisäksi alimmaisena on erillinen naapurinkuulemislomake. Ohje poikkeamisluvan hakijalle Sähköisesti täytettävä hakemuslomake (täytettäessä avattava Adobe Acrobat Reader-ohjelmalla) Sähköisesti täytettävä naapurinkuulemislomake Maksut Poikkeaminen asema-tai yleiskaavasta: 350 € Rantapoikkeaminen (AKL 72 §): 520 €"
+        },
+        {
+          "title": "Vanhan Pappilan palvelukoti - pshyvinvointialue.fi",
+          "url": "https://pshyvinvointialue.fi/documents/594193/2407888/Omavalvontasuunnitelma+Vanhan+Pappilan+palvelukoti+ikääntyneiden+asumispalvelut.pdf/20a28084-9d5d-b2a6-6b7b-90313918ebbc?t=1769518798143",
+          "snippet": "Yhteystiedot Risuharjuntie 5, 71800 Siilinjärvi Palveluyksikön valvontalain 10 §:n 4 momentin mukaisen vastuuhenkilön tai palvelualojen vastuuhenkilöiden nimet ja yhteystiedot:"
+        },
+        {
+          "title": "Vanhan Pappilan palvelukoti - yritystiedot | Finder",
+          "url": "https://www.finder.fi/Hoitokodit+ja+palvelutalot/Vanhan+Pappilan+palvelukoti/Siilinjärvi/yhteystiedot/4034767",
+          "snippet": "Katso Finderista yhtiön Vanhan Pappilan palvelukoti yritystiedot, päättäjät ja taloustiedot. Tutki liikevaihtoa."
+        },
+        {
+          "title": "Risuharjuntie | 044 7401641 | Siilinjärvi",
+          "url": "https://www.allbiz.fi/risuharjuntie-044-7401641",
+          "snippet": "Yrityksen kuvaus Voit ottaa yhteyttä yritykseen Risuharjuntie puhelimitse numeroon 044 7401641. Yrityksen Risuharjuntie ensisijainen luokka on Majoitus. Yritys Risuharjuntie sijaitsee osoitteessa Risulantie 5, 71800 Siilinjärvi, Finland."
+        },
+        {
+          "title": "Palveluasunnot - Siilinjärven kunnan verkkosivut",
+          "url": "https://siilinjarvi.fi/asuminen-ja-ymparisto/asumispalvelut/palveluasunnot/",
+          "snippet": "Siilinjärvellä olevat palveluasunnot ovat vuokra-asuntoja, vuokriin voi kysyä asumistukea KELAsta. Palveluasumista Siilinjärvellä tarjoavat: Siilinjärven Kotipolku Oy 044 474 0153 Siilinhelmi 0306 34 4490 Kihmulan palvelukoti 044 389 9642 Hakemuslomakkeita saa palveluntarjoajilta. Lisätietoa palveluasumisesta www.asuminen.fi"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 2 ja 4 vahvistavat, että Siilinjärven Risuharjuntie-osoitteessa toimii/on palvelukoti (Vanha Pappila).\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin lyhyt. Muut lähteet nimeävät yksikön (Vanhan Pappilan palvelukoti) ja antavat tarkemman osoitteen (Risuharjuntie 5), mitä artikkeli ei tee.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Lähde 4 mainitsee osoitteen \"Risulantie 5\", mikä on todennäköisesti kirjoitusvirhe, sillä muut lähteet viittaavat Risuharjuntieen.\n5. **Yleisarvio:** Artikkelia voidaan pitää **mahdollisesti luotettavana**, mutta se on riittämätön itsenäisenä tietolähteenä. Se sisältää hyvin spesifejä tietoja (poikkeamisluvan myöntäminen ja 7 000 kerrosneliömetrin rakennusoikeus), joita ei mainita muissa annetuissa lähteissä. Koska kyseessä on paikallisuutinen ja sijaintitiedot täsmäävät, väitteet ovat uskottavia, mutta niitä ei voida täysin vahvistaa annetuilla katkelmilla."
+    }
+  }
+}

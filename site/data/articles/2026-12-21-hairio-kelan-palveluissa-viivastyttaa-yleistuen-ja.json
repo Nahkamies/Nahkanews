@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-hairio-kelan-palveluissa-viivastyttaa-yleistuen-ja",
+  "title": "Häiriö Kelan palveluissa viivästyttää yleistuen ja asumistuen hakemista joulun alla",
+  "summary": "Kelan yleistuen ja yleisen asumistuen hakemuksissa on esiintynyt maanantaina häiriöitä, jotka johtuvat joulukuun poikkeavasta maksurytmistä. Häiriön vuoksi osa asiakkaista ei ole voinut tehdä työttömyysajan ilmoitusta OmaKelassa, ja Kela on ohjeistanut heitä toimittamaan tiedot viestillä. Tilanne herättää huolta joulun tukien saamisen ajoituksesta; Kela arvioi, että maanantaina klo 18 mennessä jätetyt ilmoitukset pyritään maksamaan keskiviikkona 23. joulukuuta. Uudistunut yleistuki koskettaa arviolta yli 320 000 ihmistä.",
+  "created_at": "2026-12-21T18:04:57Z",
+  "date": "2026-12-21",
+  "time": "19:40",
+  "published_at": "2026-12-21T19:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_c85ba258.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "19:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289339055&src=rss",
+      "text": "Moni työtön on joulun alla huolissaan työttömille maksettavan yleistuen saamisesta tilille.\nKelan yleistuen ja yleisen asumistuen hakemuksessa on maanantaina ollut häiriö, joka jatkuu edelleen maanantai-illasta, vahvistetaan Kelan viestinnästä iltaseitsemältä.\nHäiriön vuoksi työttömyysajan ilmoitus on osalla asiakkaista pois käytöstä OmaKelassa. Kela on kehottanut asiakkaita jättämään ilmoituksen OmaKelan viestillä, jos työttömyysajan ilmoitus ei toimi.\n– Kerro viestissä, mikä on työttömyysajan ilmoituksesi palautuspäivä ja mikä on ollut työttömyystilanteesi maksujakson aikana, ohjeisti Kela iltapäivällä tiedotteessaan.\nKelan toimitusvastaava Markku Laukka ei aiemmin arvioinut Iltalehdelle, kauanko häiriön korjaamisessa kestää. Hän kuvasi lehdelle lähettämässään viestissä, että häiriö johtuu joulukuun poikkeavasta maksurytmistä.\nIlta-Sanomat on saanut runsaasti yhteydenottoja asiasta, sillä joulun tuet voivat olla tilanteen vuoksi uhattuna.\nKela arvioi aiemmin, että jos työttömyysajan ilmoituksen pääsi täyttämään maanantaina kello 18 mennessä, yleistuki pyritään maksamaan keskiviikkona 23. joulukuuta.\nEräs Ilta-Sanomiin yhteyttä ottanut oli aiemmin onnistunut jättämään hakemuksen lopulta puhelimitse, kun lomake ei ollut toiminut. Iltapäivällä hän oli kirjautunut OmaKela-palveluun, jossa hakemus näkyi.\n– Siellä lukee, että käsittely kestää 3–5 päivää, hän kertoi.\n– Se on herran hallussa, että ehtiikö joku katsoa sitä.\nRuokaa hänen kaapeistaan löytyy, mutta vaikutusta tuen puuttumisella olisi jouluun.\n– Emme me nälkään kuole, mutta kyllähän se vaikuttaa tarjottaviin ja loppuhetken lahjoihin, joita olin ajatellut hommata.\nYleistuki on korvannut aiempia työttömyysetuuksia toukokuusta alkaen. Tuki yhdistää entisen peruspäivärahan ja työmarkkinatuen.\nKeväällä arvioitiin, että uudistus koskee yli 320 000:ta ihmistä.",
+      "original_title": "Häiriö Kelan palveluissa jatkuu – joulun tuet vaarassa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_c85ba258.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Kelan palveluhäiriöstä, välittää viranomaisen ohjeita ja kuvaa tilanteen vaikutuksia faktapohjaisesti.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Kelan palveluhäiriöstä, välittää viranomaisen ohjeita ja kuvaa tilanteen vaikutuksia faktapohjaisesti."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Remu Aaltonen",
+        "url": "https://en.wikipedia.org/wiki/Remu_Aaltonen"
+      },
+      {
+        "title": "Vilma Alina",
+        "url": "https://en.wikipedia.org/wiki/Vilma_Alina"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelan yleistuen ja yleisen asumistuen hakemuksessa on ollut maanantaina häiriö.",
+        "Häiriön vuoksi työttömyysajan ilmoitus on osalla asiakkaista pois käytöstä OmaKelassa.",
+        "Kelan toimitusvastaava Markku Laukka totesi häiriön johtuvan joulukuun poikkeavasta maksurytmistä.",
+        "Kela arvioi, että maanantaina klo 18 mennessä jätetyt työttömyysajan ilmoitukset pyritään maksamaan keskiviikkona 23. joulukuuta.",
+        "Yleistuki on korvannut toukokuusta alkaen entisen peruspäivärahan ja työmarkkinatuen."
+      ],
+      "queries": [
+        "Kela yleistuki asumistuki häiriö",
+        "OmaKela työttömyysajan ilmoitus häiriö",
+        "Markku Laukka Kela maksurytmi häiriö",
+        "Kela työttömyysajan ilmoitukset maksuaika joulukuu",
+        "Kela yleistuki peruspäiväraha työmarkkinatuki toukokuu"
+      ],
+      "results": [
+        {
+          "title": "Työmarkkinatuki | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/tyomarkkinatuki",
+          "snippet": "Apr 30, 2026 · Yleistuki on korvannut Kelan työmarkkinatuen ja peruspäivärahan Yleistuki on korvannut Kelan työmarkkinatuen ja peruspäivärahan toukokuussa 2026. Työmarkkinatuki ja peruspäiväraha on lakkautettu. Tämä artikkeli vastaa yleisimpiin kysymyksiin yleistuesta. Lue lisää yleistuesta."
+        },
+        {
+          "title": "Yleistuki korvaa Kelan työttömyystuet toukokuussa 2026",
+          "url": "https://www.kela.fi/ajankohtaista/yleistuki-korvaa-kelan-tyottomyystuet-toukokuussa-2026",
+          "snippet": "Dec 17, 2025 · Eduskunta on hyväksynyt lakiesityksen yleistuesta. Uusi yleistuki otetaan käyttöön 1.5.2026, jolloin se korvaa Kelan nykyiset työttömyystuet eli työmarkkinatuen ja peruspäivärahan."
+        },
+        {
+          "title": "Työmarkkinatuki ja peruspäiväraha 2026–2027 – nyt yleistuki",
+          "url": "https://tukihaku.fi/tuet/tyomarkkinatuki",
+          "snippet": "Yleistuki on 37,21 € päivältä eli noin 800 € kuussa vuosina 2026 ja 2027, saman verran kuin työmarkkinatuki ja peruspäiväraha olivat. Lapsikorotuksia ei enää makseta. Osa-aikatyön palkka sovitellaan tukeen: jokainen palkkaeuro pienentää tukea 50 senttiä. Jos asut vanhempiesi kanssa, heidän tulonsa voivat pienentää tukea."
+        },
+        {
+          "title": "Yleistuki korvaa Kelan työttömyysetuudet toukokuussa",
+          "url": "https://kthliitto.fi/yleistuki-korvaa-kelan-tyottomyysetuudet-toukokuussa/",
+          "snippet": "Apr 29, 2026 · Kela alkaa maksaa yleistukea työttömyyden perusteella 1.5.2026 alkaen. Yleistuki korvaa työmarkkinatuen ja peruspäivärahan. Muutoksella ei ole vaikutusta työttömyyskassojen maksamaan ansiopäivärahaan."
+        },
+        {
+          "title": "Yleistuki korvaa toukokuussa peruspäivärahan ja ...",
+          "url": "https://www.tyj.fi/uutiset/yleistuki-korvaa-toukokuussa-peruspaivarahan-ja-tyomarkkinatuen/",
+          "snippet": "Apr 21, 2026 · Kela alkaa maksaa 1.5.2026 yleistukea työttömyyden perusteella. Yleistuki korvaa peruspäivärahan ja työmarkkinatuen. Yleistukea maksetaan työttömälle työnhakijalle, jolla ei ole oikeutta ansiopäivärahaan. Yleistuki on samansuuruinen, kuin nykyinen peruspäiväraha ja työmarkkinatuki."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tukea saavat väittämät:**\nLähteet vahvistavat, että yleistuki korvaa työmarkkinatuen ja peruspäivärahan.\n\n**2. Ristiriidat:**\nArtikkelissa väitetään yleistuen alkaneen toukokuussa (viitaten nykyhetkeen), mutta kaikki viisi lähdettä ilmoittavat yleistuen alkavan vasta **1.5.2026**. Artikkelin kuvaama tilanne sijoittuu joulukuuhun, mutta lähteiden mukaan kyseinen tuki ei ole vielä käytössä.\n\n**3. Puuttuvat tiedot:**\nLähteissä mainitaan tarkka tuen määrä (37,21 €/pv), lapsikorotusten poistuminen ja palkka-sovitus, joita artikkeli ei käsittele.\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat täysin yhteneviä keskenään: kaikki vahvistavat yleistuen käyttöönoton toukokuussa 2026 ja sen korvaavan peruspäivärahan sekä työmarkkinatuen.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on **erittäin epäluotettava**. Se kuvaa yleistukea ja siihen liittyvää häiriötä nykyhetken tapahtumana, vaikka lähteiden mukaan tuki otetaan käyttöön vasta vuonna 2026. Artikkeli vaikuttaa joko sisältävän vakavia aikavirheitä tai olevan keksittyä sisältöä, joka ei vastaa todellista aikajanaa."
+    }
+  }
+}
