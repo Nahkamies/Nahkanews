@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-joulu-on-yksi-joukkoliikenteen-vilkkaimmista-ajankohdista",
+  "title": "Joulu on yksi joukkoliikenteen vilkkaimmista ajankohdista",
+  "summary": "Joulu on yhdessä syysloman, pääsiäisen ja juhannuksen kanssa joukkoliikenteen kiireisimpiä aikoja, mikä näkyy erityisesti Lapin matkailun kasvuna. VR:n mukaan joulukuussa tehtiin viime vuonna 1,3 miljoonaa junamatkaa, ja myös kaukoliikenteen bussimatkoja tehdään satoja tuhansia. Kysyntä on huipussaan 22.–23. joulukuuta sekä paluuliikenteen aikana 26.–27. joulukuuta, ja suosituimpia reittejä ovat matkat Helsingistä Rovaniemelle ja Ouluun. Matkahuollon matkapalvelujen johtaja Petri Lindqvist toteaa pohjoisessa olevan tyypillistä yhdistää juna- ja linja-automatkoja.",
+  "created_at": "2026-12-21T19:08:10Z",
+  "date": "2026-12-21",
+  "time": "20:05",
+  "published_at": "2026-12-21T20:05:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-21_c4be2b2b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-21",
+      "time": "20:05",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3289347546&src=rss",
+      "text": "Joulu on yksi joukkoliikenteen vilkkaimpia ajankohtia syysloman, pääsiäisen ja juhannuksen ohella.\nVR:n mukaan viime vuonna joulukuussa tehtiin yhteensä 1,3 miljoonaa junamatkaa, joista suurin osa sijoittui joulun tienoille. Myös kaukoliikenteessä bussimatkoja tehdään jouluna satoja tuhansia.\nJoulun suosiota selittää osin Lapin matkailun kasvu, joka näkyy sekä bussi- että junaliikenteessä. Erityisesti yöjunat ovat kysyttyjä joulun ja muun talvikauden aikana.\nErityisen suosittuja ovat junamatkat Helsingistä Rovaniemelle ja Ouluun. Myös bussiliikenteessä näkyy pohjoisen vetovoima.\n– Pohjoisessa on tyypillistä yhdistää juna- ja linja-automatka. Tällä matkaketjulla päästään perille, kertoo matkapalvelujen johtaja Petri Lindqvist Matkahuollosta.\nVilkkaimmillaan lippujen kysyntä on juuri jouluaaton alla 22.–23. joulukuuta ja paluuliikenteen aikana 26.–27. joulukuuta. Bussimatkustajia on paljon myös loppiaisena.\nKokeile Ylen visassa, tunnistatko bussi- tai juna-aseman pelkän yhden kuvan perusteella.",
+      "original_title": "Testaa tietosi asemavisassa: vain todellinen joukkoliikenteen tuntija tietää kaikki 11 keskeistä asemaa (Yle)",
+      "file": "highfikeskisuomi_2026-12-21_c4be2b2b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen kooste joukkoliikenteen sesonkiliikenteestä, joka perustuu tilastoihin ja asiantuntijan sitaattiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen kooste joukkoliikenteen sesonkiliikenteestä, joka perustuu tilastoihin ja asiantuntijan sitaattiin."
+    },
+    "wikipedia": [
+      {
+        "title": "VR",
+        "url": "https://en.wikipedia.org/wiki/VR"
+      },
+      {
+        "title": "Lapland (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Lapland_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "VR:n mukaan viime vuonna joulukuussa tehtiin yhteensä 1,3 miljoonaa junamatkaa.",
+        "Kaukoliikenteessä bussimatkoja tehdään jouluna satoja tuhansia.",
+        "Lippujen kysyntä on vilkkaimmillaan 22.–23. joulukuuta ja 26.–27. joulukuuta.",
+        "Matkahuollon matkapalvelujen johtaja on Petri Lindqvist."
+      ],
+      "queries": [
+        "VR junamatkojen määrä joulukuu",
+        "kaukoliikenteen bussimatkojen määrä joulu",
+        "junalippujen ja bussilippujen kysyntä jouluna",
+        "Petri Lindqvist Matkahuolto"
+      ],
+      "results": [
+        {
+          "title": "Joulu ja vuodenvaihde Fölin liikenteessä 2026-2027 | Föli",
+          "url": "https://www.foli.fi/fi/uutiset/joulu-ja-vuodenvaihde-fölin-liikenteessä-20262027",
+          "snippet": "Dec 1, 2026 · Koulujen päätösviikko Koululaislinjat ajavat poikkeuksellisin aikatauluin koulujen päätösviikolla. Klikkaa tästä tarkistaaksesi koululaislinjojen poikkeukset. Koulujen joululoma 19.12.2026–6.1.2027 Koulujen joululoman aikana ei ajeta koululaislinjoja, Kp-merkittyjä vuoroja, eikä linjoja K4, L1, L2, L3, L4, L5, L6, L7, L12, L13, L14, N4, N5, N8, N9, N10, N12, V1, V2, V3, V4 ja V5 ..."
+        },
+        {
+          "title": "Joukkoliikenteen matkustajamäärät | Traficom",
+          "url": "https://tieto.traficom.fi/fi/tilastot/joukkoliikenteen-matkustajamaarat",
+          "snippet": "Sep 8, 2021 · Joukkoliikenteen matkustajamäärät ovat alkaneet palautua normaalitasolle vuosien 2022, 2023 ja 2024 aikana. Vuoden 2024 matkustajamäärätiedot viittaavat positiiviseen matkustajamääräkehitykseen ja useilla kaupunkiseuduilla matkustajamäärät ylittivät jopa koronapandemiaa edeltävän tason."
+        },
+        {
+          "title": "Kaukoliikenteen bussit Suomessa: Onnibus ja Matkahuolto 2026",
+          "url": "https://laplandtransport.com/fi/buses/",
+          "snippet": "Hankalimmat päivät 2026: vappu (1.5.), juhannusaatto ja -päivä (19.–20.6.), itsenäisyyspäivä (6.12.) ja jouluaatto (24.12.). Tarkista aikataulu juuri sille päivälle ja varaa ajoissa. Suurten kaupunkien ulkopuolella viikonlopun aikataulut harvenevat."
+        },
+        {
+          "title": "Joulun ajan ja vuodenvaihteen joukkoliikenne 2026 | Uutiset ...",
+          "url": "https://www.hsl.fi/hsl/uutiset/liikennetiedote/2026/11/joulun-ajan-ja-vuodenvaihteen-joukkoliikenne-2026",
+          "snippet": "Nov 30, 2026 · Bussit 965 ja 967 kulkevat loma-aikojen aikataulujen mukaan tunnuksilla 965T ja 967K. Näillä busseilla on lähtöaikojen muutoksia: 203, 224, 227 ja 237."
+        },
+        {
+          "title": "Testaa tietosi asemavisassa: vain todellinen joukko ...",
+          "url": "https://yle.fi/a/74-20262260",
+          "snippet": "19 hours ago · Suomessa tehdään joulun aikaan yli miljoona bussi- ja junamatkaa. Testaa, tunnistatko eri kaupunkien asemat kuvien perusteella."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 5 tukee väitettä, että joulun aikaan tehdään yli miljoona bussi- ja junamatkaa, sekä mainintaa Ylen asemavisasta. Lähde 3 tukee sitä, että jouluaatto on kaukoliikenteen hankalimpia (vilkkaimpia) päiviä.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista tarkkoja lukuja (1,3 miljoonaa junamatkaa) tai tiettyjä päivämääriä (22.–27.12.).\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita paikallisliikenteen aikataulumuutoksia tai koululaislinjojen poikkeuksia, joista lähteet 1 ja 4 kertovat.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä, mutta ne käsittelevät eri asioita: osa keskittyy yleisiin matkustajamääriin (Lähde 2, 5), osa kaukoliikenteen ruuhkiin (Lähde 3) ja osa paikallisliikenteen aikatauluihin (Lähde 1, 4).\n5. **Yleisarvio:** Artikkelia voidaan pitää kohtalaisen luotettavana yleisellä tasolla, mutta sen tarkat tilastotiedot ja päivämäärät jäävät lähteiden perusteella vahvistamatta. Artikkeli vaikuttaa olevan markkinointihenkinen johdanto visaan, ei syvällinen tilastokatsaus."
+    }
+  }
+}
