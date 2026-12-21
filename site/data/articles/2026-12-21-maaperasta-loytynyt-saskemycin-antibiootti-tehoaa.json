@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-maaperasta-loytynyt-saskemycin-antibiootti-tehoaa",
+  "title": "Maaperästä löytynyt saskemycin-antibiootti tehoaa poikkeuksellisen voimakkaasti tuberkuloosibakteeriin",
+  "summary": "Kansainvälinen tutkijaryhmä on löytänyt Nature-lehdessä julkaistun tutkimuksen mukaan streptomykeetti-maaperäbakteereista saskemycin-nimisen antibiootin, joka kohdistuu valikoivasti mykobakteereihin, kuten Mycobacterium tuberculosis -bakteeriin. Molekyyli tuhoaa bakteereja estämällä niiden ribosomien eli proteiinitehtaiden toiminnan, mihin nykyiset antibiootit eivät pysty. Tutkijat ovat onnistuneet myös muuntamaan yhdistettä siten, että se voisi tehota myös muihin bakteereihin, mutta lääke on vielä kaukana varsinaisesta kliinisestä käytöstä ja vaatii lisätutkimuksia.",
+  "created_at": "2026-12-21T12:06:42Z",
+  "date": "2026-12-21",
+  "time": "13:29",
+  "published_at": "2026-12-21T13:29:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-21_c5104db1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-21",
+      "time": "13:29",
+      "url": "https://high.fi/rd.cfm?rid=1587&sid=3289206680&src=rss",
+      "text": "Antibiootti vain vilkaisee bakteeria ja se kuolee – tuberkuloosin pahin painajainen löytyi maaperästä\nTekstiVeikka Niemi\nKansainvälinen tutkijaryhmä kertoo löytäneensä uudenlaisen antibiootin, joka pystyy kohdistumaan valikoivasti mykobakteereihin, kuten tuberkuloosibakteeriin.\nSe on tutkijoiden mukaan täysin uudenlainen molekyyli, joka hyökkää bakteereja vastaan tavalla, johon mikään nykyinen antibiootti ei pysty.\n”Sen ei tarvitse kuin katsoa mykobakteeria päin ja mykobakteeri kuolee”, tutkijat kuvailevat löydöstään tiedotteessa.\nNature-tiedelehdessä julkaistut tulokset antavat ymmärtää, että saskemycin-niminen antibiootti tehoaisi poikkeuksellisen voimakkaasti Mycobacterium tuberculosis -tuberkuloosibakteeriin ja siihen läheisesti liittyviin bakteereihin.\nTutkijat löysivät saskemycin-antibiootin streptomykeetti-maaperäbakteerien tuottamien luonnonaineiden joukosta.\nLisäkokeet paljastivat, kuinka valikoivasti saskemycin-antibiootti vaikuttaa bakteereihin.\nAinoa kohde, johon sillä oli minkäänlaista vaikutusta, olivat M. tuberculosis -bakteeri ja muut mykobakteerit.\nKävi ilmi, että saskemycin-antibiootti kykenee hyökkäämään bakteerien sisäisten proteiinitehtaiden eli ribosomien kimppuun ja estämään ribosomien toiminnan.\nAntibiootin sokerit sopivat täydellisesti ribosomissa olevaan pieneen taskuun, josta puuttuu tietty kemiallinen este. Juuri nämä neljä sokeria estävät bakteeria valmistamasta proteiineja ja selviytymästä.\nMykobakteerit ovat ainutlaatuisen herkkiä vastikään löydetylle antibiootille, tutkijat arvioivat.\nTutkijat havaitsivat, että sokerituotantogeenien poistaminen kahden saskemycin-antibiootin sokerin kohdalla mahdollistaa sen, että streptomykeetti-bakteerit pystyvät tuottamaan antibioottiyhdisteestä muunneltua versiota.\nTämä muunneltu versio säilytti voimakkaan antibioottisen tehonsa, mutta pystyi nyt ohittamaan myös muiden kuin mykobakteerien vastustusmekanismit, tutkijat hehkuttavat.\nTutkijat korostavat kuitenkin, että saskemycin-antibiootti on vielä kaukana varsinaisesta lääkekäytöstä ja lisätutkimuksia tarvitaan.",
+      "original_title": "Antibiootti vain vilkaisee bakteeria ja se kuolee – tuberkuloosin pahin painajainen löytyi maaperästä (Tekniikan Maailma)",
+      "file": "highfitiede_2026-12-21_c5104db1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Nature-lehdessä julkaistusta tieteellisestä löydöstä ja perustuu tutkijoiden tiedotteeseen ja tutkimustuloksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Nature-lehdessä julkaistusta tieteellisestä löydöstä ja perustuu tutkijoiden tiedotteeseen ja tutkimustuloksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Saskemycin",
+        "url": "https://en.wikipedia.org/wiki/Saskemycin"
+      },
+      {
+        "title": "Mycobacterium tuberculosis",
+        "url": "https://en.wikipedia.org/wiki/Mycobacterium_tuberculosis"
+      },
+      {
+        "title": "Nature",
+        "url": "https://en.wikipedia.org/wiki/Nature"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kansainvälinen tutkijaryhmä on löytänyt saskemycin-nimisen antibiootin.",
+        "Saskemycin on eristetty streptomykeetti-maaperäbakteerien tuottamien luonnonaineiden joukosta.",
+        "Tulokset on julkaistu Nature-tiedelehdessä.",
+        "Saskemycin tehoaa Mycobacterium tuberculosis -bakteeriin ja muihin mykobakteereihin, mutta ei vaikuta muihin bakteereihin.",
+        "Antibiootti estää mykobakteerien proteiinisynteesin hyökkäämällä niiden ribosomien kimppuun."
+      ],
+      "queries": [
+        "saskemycin antibiotic discovery",
+        "saskemycin streptomyces soil bacteria",
+        "saskemycin Nature journal publication",
+        "saskemycin Mycobacterium tuberculosis efficacy",
+        "saskemycin mechanism protein synthesis ribosomes"
+      ],
+      "results": [
+        {
+          "title": "Saskemycin - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saskemycin",
+          "snippet": "2 days ago · Saskemycin is a potent narrow-spectrum glycolipid antibiotic isolated from the soil bacterium Streptomyces sp. WAC00040 which was found in a soil sample from a farmer’s field north of Regina, Saskatchewan, Canada."
+        },
+        {
+          "title": "Saskemycin, a potent and selective antimycobacterial agent ...",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12637814/",
+          "snippet": "Consequently, there is a growing need for new narrow-spectrum mycobacteria-targeting antibiotics with different mechanisms of action. Here, we report the discovery and characterization of a natural glycolipid antibiotic, saskemycin (SKM), which demonstrates potent and highly selective activity against mycobacteria."
+        },
+        {
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they ...",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+          "snippet": "5 days ago · The discovery of saskemycin was more than a dozen years in the making, dating back to the early 2010s. Wright had been in dialogue with collaborator Deborah Hung, co-director of the Infectious Disease and Microbiome Program at the Broad Institute of MIT and Harvard, about working together on solutions to address drug-resistant tuberculosis."
+        },
+        {
+          "title": "Potent antibiotic that targets tuberculosis-causing bacteria ...",
+          "url": "https://www.nature.com/articles/d41586-026-04104-w",
+          "snippet": "5 days ago · Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria."
+        },
+        {
+          "title": "A lucky soil sample yields a potent new antibiotic against TB",
+          "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+          "snippet": "5 days ago · The antibiotic is called saskemycin in honor of its discovery in dirt scooped from a wheat field near Regina, Saskatchewan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitteitä saskemycin-antibiootin löytämisestä maaperästä (Streptomyces-bakteeri), sen poikkeuksellisesta tehosta ja valikoivuudesta mykobakteereja (kuten tuberkuloosia) kohtaan sekä sen vaikutusmekanismia proteiinitehtaiden eli ribosomien estämiseen.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi tieto löytöpaikasta (viljapelto Reginaan, Saskatchewaniin, Kanadaan) sekä tieto siitä, että tutkimustyö on kestänyt yli kymmenen vuotta (alku 2010-luvun alusta).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat täysin yhteneväisiä keskenään; ne vahvistavat saman löydöksen, nimen ja vaikutusmekanismin.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se välittää tieteelliset tulokset oikein, vaikka käyttääkin otsikossa ja tekstissä hieman populistista kieltä (\"vain vilkaisee\"). Artikkeli on rehellinen myös mainitsemalla, että lääkekäyttö on vielä kaukana."
+    }
+  }
+}
