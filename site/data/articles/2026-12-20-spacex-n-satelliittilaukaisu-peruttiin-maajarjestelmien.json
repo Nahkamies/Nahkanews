@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-spacex-n-satelliittilaukaisu-peruttiin-maajarjestelmien",
+  "title": "SpaceX:n satelliittilaukaisu peruttiin maajärjestelmien häiriön vuoksi",
+  "summary": "Avaruusteknologiayhtiö SpaceX joutui perumaan sunnuntaina suunnitellun koelennon maajärjestelmissä ilmenneen häiriön vuoksi. Laukaisun tarkoituksena oli viedä 24 Starlink-satelliittia kiertoradalle ja kokeilla koko kantoraketin nappaamista talteen kustannusten pienentämiseksi. Uusi yritys voidaan tehdä mahdollisesti maanantaina tai tiistaina, mutta jos se epäonnistuu, seuraava mahdollinen ajankohta on vasta tammikuun alussa.",
+  "created_at": "2026-12-21T07:13:37Z",
+  "date": "2026-12-20",
+  "time": "23:11",
+  "published_at": "2026-12-20T23:11:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-20_480b3ccb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-20",
+      "time": "23:11",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289112740&src=rss",
+      "text": "SpaceX:n koelento ei onnistunut – uusi yritys ehkä vielä ennen joulua\nAvaruusteknologiayhtiö SpaceX:n sunnuntaille kaavailtu koelento ei onnistunut.\nAvaruuslennon laukaisuikkunan oli määrä alkaa Suomen aikaa kello yhdeltätoista illalla, mutta hieman ennen ajankohtaa yhtiö ilmoitti viestipalvelu X:ssä, että päivän lentoyritys on peruttu. Syyksi yhtiö kertoi häiriön maajärjestelmissä.\nLentoa voidaan yrittää uudelleen vielä maanantaina tai tiistaina. Sen jälkeen seuraava mahdollinen yritys on vasta tammikuun alussa.\nAluksen kyydissä on 24 Starlink-järjestelmän satelliittia, jotka on määrä vapauttaa kiertoradalle.\nYhtiö yrittää koelennolla myös koko kantoraketin nappaamista talteen, mikäli kaikki menee odotetusti. SpaceX:n pyrkimyksenä on luoda uudelleenkäytettäviä rakettijärjestelmiä, mikä pienentäisi merkittävästi avaruuslentojen kustannuksia.\nSpaceX:n edellinen koelento lähti matkaan marraskuun puolivälissä. Tuolloin avaruudessa käynyt alus onnistui ensimmäistä kertaa palaamaan takaisin laukaisualustalle. Kantoraketin nappaamista oli tarkoitus kokeilla myös tuolloin, mutta suunnitelma hylättiin pian laukaisun jälkeen teknisen ongelman vuoksi.",
+      "original_title": "SpaceX:n koelento ei onnistunut – uusi yritys ehkä vielä ennen joulua (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-20_480b3ccb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta lentoperuutuksesta ja sen syistä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta lentoperuutuksesta ja sen syistä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "SpaceX",
+        "url": "https://en.wikipedia.org/wiki/SpaceX"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      },
+      {
+        "title": "Starlink",
+        "url": "https://en.wikipedia.org/wiki/Starlink"
+      },
+      {
+        "title": "G2 Esports",
+        "url": "https://en.wikipedia.org/wiki/G2_Esports"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SpaceX:n sunnuntaille suunniteltu koelento peruttiin häiriön maajärjestelmissä.",
+        "Aluksen kyydissä on 24 Starlink-satelliittia.",
+        "Koelennolla pyritään nappaamaan koko kantoraketti talteen.",
+        "SpaceX:n edellinen koelento tapahtui marraskuun puolivälissä.",
+        "Edellisessä lennossa avaruudessa käynyt alus palasi ensimmäistä kertaa takaisin laukaisualustalle."
+      ],
+      "queries": [
+        "SpaceX flight cancellation ground system malfunction",
+        "SpaceX Starlink satellites 24 launch",
+        "SpaceX booster recovery test flight",
+        "SpaceX test flight November 2024",
+        "SpaceX spacecraft return to launch pad"
+      ],
+      "results": [
+        {
+          "title": "Starship flight test 6 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_6",
+          "snippet": "Starship flight test 6 was the sixth flight test of a SpaceX Starship launch vehicle. The prototype vehicles flown were the Ship 31 upper stage and first stage Booster 13. [3] The flight test started on November 19, 2024, at 22:00:00 UTC (4:00 pm CST, local time at the launch site). [1] Although the flight had a similar profile to Flight 5, a suborbital flight to the Indian Ocean, it had ..."
+        },
+        {
+          "title": "List of Starship launches - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches",
+          "snippet": "List of Starship launches SpaceX Starship during Starship flight test 2 As of November 14, 2026, the SpaceX Starship has been launched 15 times, with 10 successes and 5 failures. SpaceX has developed Starship with the intention of lowering launch costs using economies of scale. [1]"
+        },
+        {
+          "title": "Starship's Sixth Flight Test - SpaceX",
+          "url": "https://www.spacex.com/launches/starship-flight-6",
+          "snippet": "Nov 19, 2024 · The sixth flight test of Starship launched from Starbase on November 19, 2024, seeking to expand the envelope on ship and booster capabilities and get closer to bringing reuse of the entire system online."
+        },
+        {
+          "title": "Starship's Sixth Flight Test - SpaceX",
+          "url": "https://www.spacex.com/content/starship-flight-tests/flight-6",
+          "snippet": "Nov 19, 2024 · The sixth flight test of Starship launched from Starbase on November 19, 2024, seeking to expand the envelope on ship and booster capabilities and get closer to bringing reuse of the entire system online. Learn more on the mission page."
+        },
+        {
+          "title": "November 2024 - Spaceflight Now",
+          "url": "https://spaceflightnow.com/2024/11/",
+          "snippet": "SpaceX launches combination of NRO Starshield and Starlink satellites on Falcon 9 flight November 29, 2024 · Will Robinson-Smith The mission from Vandenberg Space Force Base was the seventh ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä uudelleenkäytettävyyden tavoitteesta kustannusten pienentämiseksi sekä marraskuun puolivälissä tapahtunutta aiempaa koetta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää sunnuntain koelennon peruuntuneen maajärjestelmien häiriön vuoksi. Lähteet 1, 3 ja 4 kuitenkin vahvistavat, että Starshipin kuudes koelento **laukaisitiin onnistuneesti 19. marraskuuta 2024**. Artikkeli sekoittaa todennäköisesti eri lentoja tai on perustunut virheelliseen tiedotteeseen.\n3. **Puutteet:** Lähteet täsmentävät, että kyseessä oli Starship-järjestelmän kuudes testi (Flight 6) ja mainitsevat käytetyt prototyypit (Ship 31 ja Booster 13).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat Starshipin lentohistorian ja viimeisimmän koelennon ajankohdan.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Sen pääväite lennon peruuntumisesta on ristiriidassa useiden lähteiden kanssa, jotka vahvistavat lennon toteutuneen. Lisäksi artikkeli ei erottele Starship-koelentoja ja rutiininomaisia Falcon 9 -satelliittilaukaisuja (kuten Lähde 5), mikä viittaa hämmennykseen SpaceX:n eri ohjelmien välillä."
+    }
+  }
+}
