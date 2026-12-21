@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-pielavesilainen-yrittaja-raimo-nuutinen-palkittu",
+  "title": "Pielavesiläinen yrittäjä Raimo Nuutinen palkittu Metsämiesten Säätiön stipendillä",
+  "summary": "Kone- ja maatalousurakointi Raimo Nuutisen yrittäjä Raimo Nuutinen on saanut Metsämiesten Säätiön myöntämän Työyhteisön hyvä tyyppi -stipendin. Stipendillä halutaan nostaa esiin metsäalan arjen työyhteisösankareita, sillä säätiön mukaan osaava ja motivoitunut ihminen on alan keskeisin menestystekijä ja toimintakulttuurin rakentaja.",
+  "created_at": "2026-12-21T05:08:15Z",
+  "date": "2026-12-21",
+  "time": "04:00",
+  "published_at": "2026-12-21T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_5de12207.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3289069814&src=rss",
+      "text": "Raimo Nuutiselle Metsämiesten Säätiön stipendi\nKone- ja maatalousurakointi Raimo Nuutisen pielavetinen yrittäjä Raimo Nuutinen on saanut Metsämiesten Säätiön Työyhteisön hyvä tyyppi -stipendin.\nMetsämiesten Säätiön tiedotteessa todetaan, että Työyhteisön hyvä tyyppi -stipendillä halutaan nostaa esille arjen työyhteisösankareita metsäalalla, sillä osaava ja motivoitunut ihminen on metsäalan keskeisin menestystekijä ja alan toimintakulttuurin rakentaja.\nVain tilaajille",
+      "original_title": "Raimo Nuutiselle Metsämiesten Säätiön stipendi (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-21_5de12207.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote henkilön saamasta stipendistä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote henkilön saamasta stipendistä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finland men's national basketball team",
+        "url": "https://en.wikipedia.org/wiki/Finland_men%27s_national_basketball_team"
+      },
+      {
+        "title": "Työmies (cigarette)",
+        "url": "https://en.wikipedia.org/wiki/Ty%C3%B6mies_(cigarette)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Raimo Nuutinen on Kone- ja maatalousurakointi Raimo Nuutisen yrittäjä Pielavedessä.",
+        "Raimo Nuutinen on saanut Metsämiesten Säätiön Työyhteisön hyvä tyyppi -stipendin.",
+        "Metsämiesten Säätiön Työyhteisön hyvä tyyppi -stipendillä halutaan nostaa esille arjen työyhteisösankareita metsäalalla."
+      ],
+      "queries": [
+        "Kone- ja maatalousurakointi Raimo Nuutinen Pielavesi",
+        "Raimo Nuutinen Metsämiesten Säätiö stipendi",
+        "Metsämiesten Säätiö Työyhteisön hyvä tyyppi stipendi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

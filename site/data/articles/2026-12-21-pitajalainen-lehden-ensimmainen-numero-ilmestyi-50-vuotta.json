@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-pitajalainen-lehden-ensimmainen-numero-ilmestyi-50-vuotta",
+  "title": "Pitäjäläinen-lehden ensimmäinen numero ilmestyi 50 vuotta sitten",
+  "summary": "Nykyisin Pitäjäläisenä tunnettu lehti ilmestyi ensimmäisen kerran 10.12.1977 nimellä Nilsiän-Rautavaaran Pitäjäsanomat. Lehden avausnumerossa tarkasteltiin kuntien elinkeinopolitiikkaa, ja erityisesti Rautavaaran tulevaisuuden näkymiin suhtauduttiin joulukuun kynnyksellä optimistisesti.",
+  "created_at": "2026-12-21T05:07:45Z",
+  "date": "2026-12-21",
+  "time": "04:00",
+  "published_at": "2026-12-21T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_9516452a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3289069926&src=rss",
+      "text": "Pitäjäläinen 50 vuotta sitten | \"Rautavaaran nousu on alkanut\" – optimismia oli ilmassa joulun alla 1976\nNilsiän-Rautavaaran Pitäjäsanomien ensimmäisessä numerossa luotiin katsaus kuntien elinkeinopolitiikkaan.\nEnsimmäinen Pitäjäläinen, tuolloin vielä Nilsiän-Rautavaaran Pitäjäsanomat, ilmestyi 50 vuotta sitten, 10.12.1977. Mitähän tuossa lehdessä mahdettiin uutisoida?\nVain tilaajille",
+      "original_title": "Pitäjäläinen 50 vuotta sitten | \"Rautavaaran nousu on alkanut\" – optimismia oli ilmassa joulun alla 1976 (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-21_9516452a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote tai lyhyt esittelyhistoriallisesta arkistojutusta ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote tai lyhyt esittelyhistoriallisesta arkistojutusta ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      },
+      {
+        "title": "Einojuhani Rautavaara",
+        "url": "https://en.wikipedia.org/wiki/Einojuhani_Rautavaara"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pitäjäläinen-lehden ensimmäinen numero ilmestyi 10.12.1977.",
+        "Lehden nimi oli perustamisvaiheessa Nilsiän-Rautavaaran Pitäjäsanomat.",
+        "Lehden ensimmäisessä numerossa oli katsaus kuntien elinkeinopolitiikkaan."
+      ],
+      "queries": [
+        "Pitäjäläinen lehti ensimmäinen numero 10.12.1977",
+        "Nilsiän-Rautavaaran Pitäjäsanomat perustaminen",
+        "Pitäjäläinen lehti ensimmäinen numero elinkeinopolitiikka"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

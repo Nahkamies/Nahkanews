@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-joulupukki-pohtii-elamanviisauksia-sisa-savon",
+  "title": "Joulupukki pohtii elämänviisauksia Sisä-Savon haastattelussa",
+  "summary": "Sisä-Savo on julkaissut ”Kaksitoista kysymystä” -haastattelun Joulupukille, jossa keskustellaan elämänasenteesta ja motivaatiosta. Joulupukki korostaa unelmien merkitystä tulevaisuuden innostuksen lähteenä sekä nöyryyden, rohkeuden ja avun pyytämisen tärkeyttä elämässä pärjäämisen kannalta.",
+  "created_at": "2026-12-21T05:07:13Z",
+  "date": "2026-12-21",
+  "time": "04:00",
+  "published_at": "2026-12-21T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_e4c179c9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3289070020&src=rss",
+      "text": "Kaksitoista kysymystä | Joulupukki: ”Niin kauan kuin ihmisellä on yksi unelma toteuttamatta, hänellä on myös yksi syy innostua huomisesta” Joulupukki on oppinut vuosien varrella, että elämässä pärjää, jos osaa olla samaan aikaan nöyrä oppimaan, rohkea yrittämään ja tarpeeksi viisas pyytämään apua. Päivi Halonen Päivi Halonen Tänään 6:00 1) Mistä revit huumoria arkeesi? Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Kaksitoista kysymystä | Joulupukki: ”Niin kauan kuin ihmisellä on yksi unelma toteuttamatta, hänellä on myös yksi syy innostua huomisesta” (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-21_e4c179c9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on haastatteluun perustuva juttutyyppi, joka raportoi henkilön vastauksia kysymyksiin ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on haastatteluun perustuva juttutyyppi, joka raportoi henkilön vastauksia kysymyksiin ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "Päivi Virta",
+        "url": "https://en.wikipedia.org/wiki/P%C3%A4ivi_Virta"
+      },
+      {
+        "title": "Paikallislehti Sisä-Savo",
+        "url": "https://en.wikipedia.org/wiki/Paikallislehti_Sis%C3%A4-Savo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulupukki on sanonut, että niin kauan kuin ihmisellä on yksi unelma toteuttamatta, hänellä on syy innostua huomisesta.",
+        "Joulupukki on oppinut, että elämässä pärjää olemalla nöyrä oppimaan, rohkea yrittämään ja viisas pyytämään apua.",
+        "Artikkelin on kirjoittanut Päivi Halonen.",
+        "Artikkeli on julkaistu Sisä-Savo-lehdessä."
+      ],
+      "queries": [
+        "Joulupukki unelma syy innostua huomisesta",
+        "Joulupukki nöyrä oppimaan rohkea yrittämään viisas pyytämään",
+        "Päivi Halonen kirjoittaja",
+        "Sisä-Savo lehti Päivi Halonen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

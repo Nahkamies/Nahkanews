@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-maanantaina-21-joulukuuta-on-talvipaivanseisaus-eli",
+  "title": "Maanantaina 21. joulukuuta on talvipäivänseisaus eli vuoden lyhyin päivä",
+  "summary": "Maanantaina 21. joulukuuta kello 22.50 on talvipäivänseisaus, jolloin pohjoinen pallonpuolisko on kääntyneenä poispäin Auringosta ja Suomessa koetaan vuoden pimein hetki. Valoisaa aikaa on etelässä alle kuusi tuntia: Helsingissä aurinko nousee kello 9.23 ja laskee 15.12, kun taas Rovaniemellä valoa on vain kello 11.06–13.23. Pohjoisimmassa Suomessa vallitsee kaamos, ja esimerkiksi Utsjoella aurinko nousee seuraavan kerran vasta 16. tammikuuta. Talvipäivänseisauksen jälkeen päivät alkavat vähitellen pidentyä ja valon määrä lisääntyä.",
+  "created_at": "2026-12-21T05:03:00Z",
+  "date": "2026-12-21",
+  "time": "06:35",
+  "published_at": "2026-12-21T06:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-21_a2c49729.txt",
+    "highfikotimaa_2026-12-21_43e64d8c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "06:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289077601&src=rss",
+      "text": "Suomi keikahtaa tänään kello 22.50\nTänään maanantaina 21. joulukuuta on talvipäivänseisaus, joka tarkoittaa vuoden lyhyintä päivää pohjoisella pallonpuoliskolla. Suomessa on vuoden pimein hetki.\nTänä vuonna talvipäivänseisauksen täsmällinen aika on noin kello 22.50 maanantai-iltana. Talvipäivänseisauksen jälkeen päivät alkavat vähitellen pidentyä ja valo lisääntyä.\nMaapallon vinon asennon vuoksi pohjoinen pallonpuolisko on kääntyneenä poispäin Auringosta, jolloin se ei näyttäydy napapiirin pohjoispuolella ollenkaan. Sen sijaan eteläisellä napapiirillä eletään yötöntä yötä.\nKäytännössä talvipäivänseisaus ei tapahdu koko Suomessa samaan aikaan. Eteläisessä Suomessa päivät ovat ehtineet pidentyä jo muutaman päivän.\nPäivyrit.fi-sivuston mukaan Helsingissä valoisaa aikaa on maanantaina 5 tuntia ja 49 minuuttia. Aurinko nousee pääkaupungissa kello 9.23 ja laskee kello 15.12.\nTampereella aurinko puolestaan nousee kello 9.42 ja laskee kello 15.03. Rovaniemellä nousu tapahtuu kello 11.06 ja lasku kello 13.23.\nPohjoisimman Suomen kaamoksessa aurinkoa saadaan odottaa vielä pitkään. Päivyrit.fi-sivuston mukaan Utsjoella aurinko ei nouse joulukuussa lainkaan, vaan seuraavan kerran vasta 16. tammikuuta. Tuolloin päivän pituus on 14 minuuttia.",
+      "original_title": "Suomi keikahtaa tänään kello 22.50 (Iltalehti)",
+      "file": "highfikotimaa_2026-12-21_a2c49729.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "06:20",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3289074623&src=rss",
+      "text": "Tänään maanantaina on talvipäivänseisaus.\nPäivä on nyt lyhyimmillään pohjoisella pallonpuoliskolla, joka on suuntautunut auringosta poispäin. Auringonsäteet osuvat kohtisuoraan Kauriin kääntöpiirille eteläisellä pallonpuoliskolla.\nNiinpä Suomessakin on vuoden lyhyin päivä. Helsingissä, Turussa ja Tampereella aurinko nousee horisontin yläpuolelle alle kuudeksi tunniksi, kertoo sivusto Päivyri.fi:\nHelsingissä aurinko nousee kello 9.23 ja laskee 15.12, Turussa tämä tapahtuu kello 9.37–15.20. Tampereella auringonnousu koetaan kello 9.42 ja -lasku 15.03.\nAivan pohjoisimmassa Suomessa on edelleen kaamos. Se on talvipäivänseisauksen aikaan syvimmillään.\nRovaniemellä aurinko sentään nousee aamupäivällä 11.06, mutta laskee jo 13.23.\nTalvipäivänseisauksen jälkeen luvassa on lisääntyvää valoa, sillä päivät alkavat hiljalleen pidentyä koko Suomessa.",
+      "original_title": "Tänään maanantaina on talvipäivänseisaus eli vuoden lyhyin päivä (Yle)",
+      "file": "highfikotimaa_2026-12-21_43e64d8c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit välittävät neutraalisti ja faktapohjaisesti tietoa talvipäivänseisauksesta ja auringon nousu- ja laskuajoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit välittävät neutraalisti ja faktapohjaisesti tietoa talvipäivänseisauksesta ja auringon nousu- ja laskuajoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Aurinko",
+        "url": "https://en.wikipedia.org/wiki/Aurinko"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Maanantaina 21. joulukuuta on talvipäivänseisaus, joka ajoittuu noin kello 22.50.",
+        "Helsingissä valoisaa aikaa on maanantaina 5 tuntia ja 49 minuuttia (aurinko nousee 9.23 ja laskee 15.12).",
+        "Tampereella aurinko nousee kello 9.42 ja laskee kello 15.03.",
+        "Rovaniemellä aurinko nousee kello 11.06 ja laskee kello 13.23.",
+        "Utsjoella aurinko nousee seuraavan kerran 16. tammikuuta, jolloin päivän pituus on 14 minuuttia."
+      ],
+      "queries": [
+        "talvipäivänseisaus 21. joulukuuta kellonaika",
+        "Helsinki päivän pituus 21. joulukuuta",
+        "Tampere auringonnousu ja -lasku 21. joulukuuta",
+        "Rovaniemi auringonnousu ja -lasku 21. joulukuuta",
+        "Utsjoki auringonnousu 16. tammikuuta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-asiantuntija-varoittaa-mahdollisesta-katastrofista-vuonna",
+  "title": "Asiantuntija varoittaa mahdollisesta katastrofista vuonna 2027",
+  "summary": "Iltalehden uutisen mukaan asiantuntijat varoittavat maapallon vastakkaisilla puolilla kehittyvästä skenaariosta, johon länsimaat eivät ole valmistautuneet. Vuoteen 2027 kohdistuva varoitus viittaa mahdolliseen vakavaan kriisiin tai katastrofiin, mutta artikkelissa pohditaan myös, voisiko suurin vaara piillä muualla.",
+  "created_at": "2026-12-21T05:05:39Z",
+  "date": "2026-12-21",
+  "time": "06:05",
+  "published_at": "2026-12-21T06:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_880f878b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289069189&src=rss",
+      "text": "Ulkomaat ”Pahimmillaan katastrofi” Maapallon vastakkaisilla puolilla muhii skenaario, johon länsi ei asiantuntijoiden mukaan ole valmis. Mutta piileekö vuoden 2027 suurin vaara sittenkin aivan muualla? Mikael Shepelenko Tänään klo 6:01 Lue myös Analyysi: Tätä Venäjä oikeasti puuhaa Suomen lähellä – Oleellinen seikka jäänyt huomiotta Ulkomaat17.12. 6:00 ”Suuren vaaran aika” käynnissä – Venäjä-tuntija avaa, miten Vladimir Putin yrittää vedättää Donald Trumpia Politiikka14.12. 10:00 Naton pomo varoitti sodasta – Pienten lasten isä: Tee nämä asiat heti Kotimaa28.11. 10:03 Analyysi: Stubbin Putin-puhelusta uusi tulkinta – Taustalla suurempi Venäjän-uhka Politiikka26.11. 14:02 Venäläiset pakenevat Euroopasta takaisin kotiin – Politkovskaja paljastaa syyn Ulkomaat10.11. 17:00",
+      "original_title": "Vakava varoitus vuoden 2027 uhasta – ”Pahimmillaan aikamoinen katastrofi” (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-21_880f878b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti käyttää tulkinnallista ja dramaattista kieltä (\"muhii skenaario\", \"katastrofi\") ja nojaa asiantuntijoiden arvioihin tulevaisuuden uhkista pelkän faktian raportoinnin sijaan.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti käyttää tulkinnallista ja dramaattista kieltä (\"muhii skenaario\", \"katastrofi\") ja nojaa asiantuntijoiden arvioihin tulevaisuuden uhkista pelkän faktian raportoinnin sijaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vuoden 2027 kohdalla on skenaario, johon länsi ei asiantuntijoiden mukaan ole valmis.",
+        "Vladimir Putin yrittää vaikuttaa Donald Trumpiin.",
+        "Naton pääsihteeri on varoittanut sodasta.",
+        "Venäläiset pakenevat Euroopasta takaisin Venäjälle."
+      ],
+      "queries": [
+        "2027 scenario Western readiness experts",
+        "Vladimir Putin influence Donald Trump",
+        "NATO Secretary General war warning",
+        "Russians fleeing Europe returning to Russia"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

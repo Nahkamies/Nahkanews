@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-viitaniemen-kaiken-kansan-joulujuhla-toi-yhteison-yhteen",
+  "title": "Viitaniemen kaiken kansan joulujuhla toi yhteisön yhteen Valoharjuun",
+  "summary": "Lauantaina 12. joulukuuta Viitaniemen nuorisoseuran talolla Valoharjussa vietettiin perinteinen kaiken kansan joulujuhla. Tilaisuudessa nautittiin lasten esityksistä, jouluherkuista ja yhteislaulusta, ja juhlassa kerättiin Suomen Lähetysseuran kautta kolehtia nuorille.",
+  "created_at": "2026-12-21T05:07:29Z",
+  "date": "2026-12-21",
+  "time": "04:00",
+  "published_at": "2026-12-21T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_9fe48164.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3289069668&src=rss",
+      "text": "Viitaniemen joulujuhlassa oltiin tonttutanssin pyörteissä\nKaiken kansan joulujuhlassa laulettiin joululauluja sekä nautittiin lasten esityksistä ja jouluherkuista.\nViitaniemen nuorisoseuran talolla Valoharjussa virittäydyttiin joulun tunnelmaan lauantaina 12. joulukuuta perinteikkäässä kaiken kansan joulujuhlassa, jossa laulettiin myös Suomen Lähetysseuran Kauneimmat joululaulut vihosta ja kerättiin kolehti Lähetysseuran kautta nuorille.\nVain tilaajille",
+      "original_title": "Viitaniemen joulujuhlassa oltiin tonttutanssin pyörteissä (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-21_9fe48164.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti paikallisesta tapahtumasta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti paikallisesta tapahtumasta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Viitaniemi",
+        "url": "https://en.wikipedia.org/wiki/Viitaniemi"
+      },
+      {
+        "title": "Jooseppi Mustakallio",
+        "url": "https://en.wikipedia.org/wiki/Jooseppi_Mustakallio"
+      },
+      {
+        "title": "Tarja Turunen",
+        "url": "https://en.wikipedia.org/wiki/Tarja_Turunen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Viitaniemen nuorisoseuran talolla Valoharjussa järjestettiin kaiken kansan joulujuhla lauantaina 12. joulukuuta.",
+        "Juhlassa laulettiin Suomen Lähetysseuran Kauneimmat joululaulut -vihosta.",
+        "Juhlassa kerättiin kolehtia nuorille Suomen Lähetysseuran kautta.",
+        "Juhlassa oli lasten esityksiä."
+      ],
+      "queries": [
+        "Viitaniemen nuorisoseura Valoharju joulujuhla 12. joulukuuta",
+        "Suomen Lähetysseura Kauneimmat joululaulut",
+        "Suomen Lähetysseura nuorten kolehti"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

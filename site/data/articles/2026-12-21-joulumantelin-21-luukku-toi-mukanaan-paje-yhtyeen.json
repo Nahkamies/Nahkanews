@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-joulumantelin-21-luukku-toi-mukanaan-paje-yhtyeen",
+  "title": "Joulumantelin 21. luukku toi mukanaan Paje-yhtyeen kappaleen",
+  "summary": "Äänekosken KaupunkiSanomien joulukalenterin 21. luukku esittelee Paje-yhtyeen kappaleen ”Kuka osaa sanoo”. Paje Pasasen sanoittaman ja säveltämän sekä Janne Poikolaisen sovittaman teoksen ohessa julkaistiin surrealistinen tarina ketusta ja jäniksestä, jotka nauttivat joulumakkaraa kaupunkiympäristössä.",
+  "created_at": "2026-12-21T05:06:37Z",
+  "date": "2026-12-21",
+  "time": "06:00",
+  "published_at": "2026-12-21T06:00:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-21_78670e2e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-21",
+      "time": "06:00",
+      "url": "https://high.fi/rd.cfm?rid=1727&sid=3289070148&src=rss",
+      "text": "Jänis ja kettu katselivat hiljaista kaupunkia. ”Onpa outoa”, kettu huokaisi. ”Nykyään joutuu jäniksenkin ostamaan kaupasta ja siinä on ympärillä muovikuoret.”\nJänis katsoi hitaasti ja tuumi: ”Hupsu kettu, mutta parempi olla hiljaa.” Sitten kettu kaivoi turkkinsa seasta pätkän hookoon sinistä ja näytti sitä jänikselle. ”Katso, jänis.”\n”Voi hyvänen aika”, ajatteli jänis ja sanoi: ”Näytäpäs sitä tänne. Minä arvasin, tässä on vinyyli päällä. Tämä on materialistinen jänis.”\nKettu katsoi silmät harittaen jänistä ja sitä toista jänistä.\n”Ojennapa kyntesi”, jänis sanoi. Se viilsi ketun kynnellä materialistisen makkarankuoren pois ja tokaisi: ”Nyt tämän jäniksen voi syödä.”\nHe paistoivat jäniksen (siis hookoon sinisen) jouluvalojen loistaessa. Jäniksen hampaat uppoutuivat pehmeän makkaran kylkeen ja he olivat onnellisia.\nJouluna kaikki on mahdollista. Myös se, että jäniksestä tulee lihansyöjä.\nHyvää joulua kaikille.\ntarina: Paje\nsäv./san. Paje Pasanen\nsov. Paje Pasanen – Janne Poikolainen\nPaje Pasanen: laulu\nJanne Poikolainen: koskettimet",
+      "original_title": "Joulumantelin 21. luukku: Paje – Kuka osaa sanoo (Äänekosken KaupunkiSanomat)",
+      "file": "highfikeskisuomi_2026-12-21_78670e2e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on luonteeltaan fiktiivinen joulutarina ja taiteellinen tuotos, ei faktapohjainen uutisraportointi.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on luonteeltaan fiktiivinen joulutarina ja taiteellinen tuotos, ei faktapohjainen uutisraportointi."
+    },
+    "wikipedia": [
+      {
+        "title": "Paje",
+        "url": "https://en.wikipedia.org/wiki/Paje"
+      },
+      {
+        "title": "Guided by Fire",
+        "url": "https://en.wikipedia.org/wiki/Guided_by_Fire"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tekstin on kirjoittanut Paje.",
+        "Teoksen sävellyksestä ja sanoituksesta vastaa Paje Pasanen.",
+        "Teoksen sovituksesta vastaavat Paje Pasanen ja Janne Poikolainen.",
+        "Paje Pasanen esittää kappaleessa laulua.",
+        "Janne Poikolainen soittaa kappaleessa koskettimia."
+      ],
+      "queries": [
+        "Paje Pasanen",
+        "Paje Pasanen Janne Poikolainen sovitus",
+        "Janne Poikolainen koskettimet"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

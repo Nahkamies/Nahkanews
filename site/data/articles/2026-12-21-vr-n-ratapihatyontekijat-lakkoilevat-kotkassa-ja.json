@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-vr-n-ratapihatyontekijat-lakkoilevat-kotkassa-ja",
+  "title": "VR:n ratapihatyöntekijät lakkoilevat Kotkassa ja Haminassa työvuorosuunnittelun muutosten vuoksi",
+  "summary": "Kotkassa ja Haminassa työskentelevät VR:n ratapihatyöntekijät menivät kymmenien hengen voimin spontaaniin protestilakkoon, joka alkoi aamulla kello 5.00. Lakko jatkuu Haminassa kello 14.15 asti ja Kotkassa kello 20.10 asti. Lakon syynä ovat VR:n muutosneuvottelut ja suunnitelmat muuttaa työvuorosuunnittelua siten, että työvuoroista ilmoitettaisiin jatkossa vain viikkoa etukäteen. Raideammattilaisten osasto Kaakon Satamat JHL ry:n puheenjohtaja Mika Kurttila kritisoi suunnitelmia pöyristyttäviksi. Lakko vaikuttaa tavarajunien siirtoihin ja yhdistelyyn alueilla, joiden kautta kulkee merkittävä osa Suomen vientiteollisuuden kuljetuksista.",
+  "created_at": "2026-12-21T05:03:24Z",
+  "date": "2026-12-21",
+  "time": "06:25",
+  "published_at": "2026-12-21T06:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_7d44b36c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "06:25",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3289075860&src=rss",
+      "text": "VR:n ratapihatyöntekijät Kotkassa ja Haminassa ovat menneet spontaaniin protestilakkoon. Lakko alkoi aamulla viideltä. Sen on ilmoitettu jatkuvan Haminassa kello 14.15 asti ja Kotkassa kello 20.10 asti.\nLakko koskee joitain kymmeniä työntekijöitä. Lakkovaroitus annettiin aamuyöllä.\nLakon taustalla ovat VR:n muutosneuvottelut, joissa ratapihatyöntekijöiden työvuorosuunnittelua ollaan muuttamassa. Raideammattilaisten osasto Kaakon Satamat JHL ry:n puheenjohtaja Mika Kurttilan mukaan työnantajan suunnitelmat ovat ”pöyristyttävät” ja ”käsittämättömät”.\nKurttila kertoo, että työnantajan suunnitelmien mukaan työvuoroista voitaisiin ilmoittaa jatkossa vain viikkoa etukäteen.\nRatapihatyöntekijät vastaavat muun muassa tavarajunien siirtämisistä ratapihoilla sekä junien yhdistelemisestä. Ratapihojen kautta kulkee merkittävä osa Suomen vientiteollisuuden kuljetuksista.",
+      "original_title": "VR:n ratapihatyöntekijät Kotkassa ja Haminassa menivät lakkoon (Yle)",
+      "file": "highfikotimaa_2026-12-21_7d44b36c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta, ja se käyttää lainauksia välittääkseen osapuolten näkemykset.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta, ja se käyttää lainauksia välittääkseen osapuolten näkemykset."
+    },
+    "wikipedia": [
+      {
+        "title": "VR",
+        "url": "https://en.wikipedia.org/wiki/VR"
+      },
+      {
+        "title": "Finlayson (company)",
+        "url": "https://en.wikipedia.org/wiki/Finlayson_(company)"
+      },
+      {
+        "title": "Kotka",
+        "url": "https://en.wikipedia.org/wiki/Kotka"
+      },
+      {
+        "title": "Hamina",
+        "url": "https://en.wikipedia.org/wiki/Hamina"
+      },
+      {
+        "title": "2023–24 Liiga season",
+        "url": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Liiga_season"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "VR:n ratapihatyöntekijät Kotkassa ja Haminassa ovat menneet protestilakkoon.",
+        "Lakko alkoi kello 5.00 ja sen on ilmoitettu jatkuvan Haminassa kello 14.15 asti ja Kotkassa kello 20.10 asti.",
+        "Lakko koskee joitain kymmeniä työntekijöitä.",
+        "Lakon taustalla ovat VR:n muutosneuvottelut, joissa muutetaan ratapihatyöntekijöiden työvuorosuunnittelua.",
+        "Työnantajan suunnitelmien mukaan työvuoroista voitaisiin ilmoittaa jatkossa vain viikkoa etukäteen."
+      ],
+      "queries": [
+        "VR ratapihatyöntekijät protestilakko Kotka Hamina",
+        "VR muutosneuvottelut ratapihatyöntekijät työvuorosuunnittelu",
+        "VR työvuorojen ilmoitusaika muutosneuvottelut"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

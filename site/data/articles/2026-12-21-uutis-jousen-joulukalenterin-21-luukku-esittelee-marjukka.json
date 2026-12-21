@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-uutis-jousen-joulukalenterin-21-luukku-esittelee-marjukka",
+  "title": "Uutis-Jousen joulukalenterin 21. luukku esittelee Marjukka Borgmanin",
+  "summary": "Uutis-Jousen joulukalenterin 21. luukussa esitellään maaninkalainen Marjukka Borgman, jonka kiireet päättyvät joulukirkkoon. Samalla kalenterin puitteissa kysytään vastaantulijoilta jouluaiheinen kysymys.",
+  "created_at": "2026-12-21T05:07:58Z",
+  "date": "2026-12-21",
+  "time": "04:00",
+  "published_at": "2026-12-21T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_6fe81dd2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3289069484&src=rss",
+      "text": "Joulukalenteri | Luukku 21 Maaninkalaisen Marjukka Borgmanin kiire loppuu joulukirkkoon. Anniina Väisänen Anniina Väisänen Tänään 6:00 Uutis-Jousen joulukalenterissa kysytään vastaantulijoilta jouluaiheinen kysymys. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Joulukalenteri | Luukku 21 (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-21_6fe81dd2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, faktapohjainen uutinen paikallisesta joulukalenteritapahtumasta ja henkilöstä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, faktapohjainen uutinen paikallisesta joulukalenteritapahtumasta ja henkilöstä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Marjukka Borgman on kotoisin Maaninkalasta.",
+        "Uutis-Jousella on joulukalenteri.",
+        "Uutis-Jousen joulukalenterissa kysytään vastaantulijoilta jouluaiheinen kysymys."
+      ],
+      "queries": [
+        "Marjukka Borgman Maaninkala",
+        "Uutis-Jousi joulukalenteri",
+        "Uutis-Jousi joulukalenteri kysymykset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
