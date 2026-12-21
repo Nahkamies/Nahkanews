@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kuntalehden-uusi-nakoislehti-on-julkaistu",
+  "title": "Kuntalehden uusi näköislehti on julkaistu",
+  "summary": "Highfikotimaa-sivustolla on julkaistu Kuntalehden uusi näköislehti, joka on luettavissa digitaalisessa muodossa lehden arkiston kautta.",
+  "created_at": "2026-12-21T06:11:23Z",
+  "date": "2026-12-21",
+  "time": "07:05",
+  "published_at": "2026-12-21T07:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_75a3495e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "07:05",
+      "url": "https://high.fi/rd.cfm?rid=1725&sid=3289086071&src=rss",
+      "text": "Siirry pääsisältöön\nEtusivu\nUusimmat\nLuetuimmat\nUutiset\nUutiset\nMielipiteet\nTyöpaikat\nAvoimet työpaikat\nTyöpaikkauutiset\nNimitykset\nIlmoita työpaikasta\nIlmoita valinnasta\nPodcastit\nKirjaudu\nKirjaudu ulos\nMinun sivuni\nHaku\nHaku\nEtusivu\nUusimmat\nLuetuimmat\nUutiset\nUutiset\nMielipiteet\nTyöpaikat\nAvoimet työpaikat\nTyöpaikkauutiset\nNimitykset\nIlmoita työpaikasta\nIlmoita valinnasta\nPodcastit\nEtusivu\nUusimmat\nLuetuimmat\nUutiset\nUutiset\nMielipiteet\nTyöpaikat\nAvoimet työpaikat\nTyöpaikkauutiset\nNimitykset\nIlmoita työpaikasta\nIlmoita valinnasta\nPodcastit\nMediatiedot\nJuttuvinkki\nPalaute\nToimitus\nRekisteriseloste\nYhteystiedot\nTilaa\nLehtiarkisto\nMainos\nLehtiarkisto\nPowered by Labrador CMS",
+      "original_title": "Lue uusi näköislehti (Kuntalehti)",
+      "file": "highfikotimaa_2026-12-21_75a3495e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on lyhyt, neutraali tiedote tai linkki uuden näköislehden julkaisuun ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on lyhyt, neutraali tiedote tai linkki uuden näköislehden julkaisuun ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Keywords Studios",
+        "url": "https://en.wikipedia.org/wiki/Keywords_Studios"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Annettu teksti ei sisällä uutisartikkelia eikä konkreettisia väittämia, vaan se koostuu ainoastaan verkkosivuston valikoista ja navigointilinkeistä."
+      ],
+      "queries": [
+        "No claims were provided in the input text to convert into search queries. Please provide the news article or the list of claims."
+      ],
+      "results": [
+        {
+          "title": "Claimify: Extracting high-quality claims from language model ...",
+          "url": "https://www.microsoft.com/en-us/research/blog/claimify-extracting-high-quality-claims-from-language-model-outputs/",
+          "snippet": "Mar 19, 2025 · Claimify, created by Microsoft Research, is a novel LLM-based claim-extraction method that outperforms prior solutions to produce more accurate, comprehensive, and substantiated claims from LLM outputs. Learn more."
+        },
+        {
+          "title": "Google Fact Check Tools - Google News Initiative",
+          "url": "https://newsinitiative.withgoogle.com/resources/trainings/google-fact-check-tools/",
+          "snippet": "Search and explore global fact checks Millions of new articles are published online every day. Unfortunately, not all of them are factual or true, making it hard for journalists to distinguish fact from fiction. Fact Check tools can help journalists find articles that debunk false or misleading claims. 1. Google Fact Check Explorer 2. Accessing the Fact Check Markup tool 3. Adding ClaimReview ..."
+        },
+        {
+          "title": "Claim Verification in the Age of Large Language Models: A Survey",
+          "url": "https://arxiv.org/html/2408.14317v2",
+          "snippet": "Feb 11, 2025 · Input texts may contain one or more statements, not all of which are claims. Given the input text, a claim detection module is designed to identify all the statements containing a claim. For example, the statement ’I loved the movie Oppenheimer.’ is an opinion, whereas the statement ’The COVID-19 pandemic started in Texas.’ contains a ..."
+        },
+        {
+          "title": "ClaimCheck: Automatic Fact-Checking of Textual Claims using ...",
+          "url": "https://aclanthology.org/2025.knowledgenlp-1.26.pdf",
+          "snippet": "For claims not previously fact-checked, i.e., the given claim is novel, the system decomposes the fact-checking task into targeted subtasks: generating specific questions required to fact-check the claim, retrieving real-time evidence via Web search, processing the evidence to extract answers for each question, and synthesizing these answers to ..."
+        },
+        {
+          "title": "New AI Tool Finds Sources to Combat Unsupported Claims in Writing",
+          "url": "https://www.govtech.com/education/higher-ed/new-ai-tool-finds-sources-to-combat-unsupported-claims-in-writing",
+          "snippet": "Jan 7, 2025 · Software that detects AI use and plagiarism in writing now offers a function to assess the credibility of claims in a body of text, offering Internet sources that either support or contradict the ..."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus analyysini:\n\n1. **Tuki:** Mikään alkuperäisen tekstin väittämistä ei saa tukea lähteistä.\n2. **Ristiriidat:** Tekstissä ei ole varsinaisia väittämiä, jotka olisivat ristiriidassa lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen teksti on pelkkä verkkosivun navigointivalikko ja linkki näköislehteen. Se ei sisällä uutissisältöä, kun taas lähteet käsittelevät tekoälypohjaista faktantarkistusta ja väitteiden tunnistusta.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kaikki keskittyvät teknologisiin menetelmiin (LLM, AI) väitteiden tunnistamiseksi ja todentamiseksi.\n5. **Yleisarvio:** Alkuperäistä \"artikkelia\" ei voida pitää luotettavana uutislähteenä, koska se ei ole artikkeli vaan tekninen kopio sivuston valikkorakenteesta. Siinä ei ole lainkaan informaatiota, jota voisi faktantarkistaa.\n\n**Johtopäätös:** Alkuperäinen teksti ja annetut lähteet eivät liity toisiinsa millään tavalla."
+    }
+  }
+}

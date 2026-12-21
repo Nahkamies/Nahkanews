@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-tekstiiliasiantuntija-suosittelee-rantapyyhkeen-kayttoa",
+  "title": "Tekstiiliasiantuntija suosittelee rantapyyhkeen käyttöä tavallisen kylpypyyhkeen sijaan",
+  "summary": "Tekstiiliasiantuntija Amanda Constantine kehottaa käyttämään rannalla erityisesti rantakäyttöön suunniteltuja pyyhkeitä tavallisten froteepyyhkeiden sijaan. Perinteiset kylpypyyhkeet kuivuvat hitaasti ja niiden lankalenkkeihin tarttuu helposti hiekkaa, jota on vaikea poistaa. Constantine suosittelee erityisesti mikrokuitupyyhkeitä, jotka ovat kevyitä, vievät vähemmän tilaa ja joista hiekka irtoaa helpommin ravistelemalla.",
+  "created_at": "2026-12-21T06:04:28Z",
+  "date": "2026-12-21",
+  "time": "07:46",
+  "published_at": "2026-12-21T07:46:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-21_bed0c0bf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-21",
+      "time": "07:46",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3289098418&src=rss",
+      "text": "Älä enää kuljeta tavallista kylpypyyhettä rannalle – tekstiiliasiantuntija kertoo miksi\nOnko sinullakin tapana napata kylpyhuoneen kaapista tavallinen kylpypyyhe mukaan rannalle?\nÄkkiseltään voisi ajatella, ettei kylpypyyhkeellä ja rantapyyhkeellä ole juurikaan muuta eroa kuin koko ja ulkonäkö. Käytännössä niiden ominaisuuksissa on kuitenkin merkittäviä eroja.\nTekstiiliasiantuntija Amanda Constantine kertoo, miksi rannalle kannattaa pakata nimenomaan rantakäyttöön suunniteltu pyyhe.\nTavallinen kylpypyyhe kuivuu hitaasti\nPehmeän ja paksun kylpypyyhkeen tarkoituksena on imeä mahdollisimman tehokkaasti kosteutta iholta suihkun jälkeen.\nUseimmat kylpypyyhkeet on valmistettu froteekankaasta, jonka pinnassa olevat lankalenkit lisäävät kankaan imukykyä.\nHyvällä imukyvyllä on kuitenkin myös kääntöpuolensa. Mitä enemmän vettä pyyhe sitoo itseensä, sitä kauemmin sen kuivuminen kestää.\nRannalla tulee usein käytyä uimassa useamman kerran päivän aikana, joten nopeasti kuivuva pyyhe on huomattavasti käytännöllisempi vaihtoehto.\nHiekka tarttuu helposti froteepyyhkeeseen\nToinen tavallisen kylpypyyhkeen ongelma rannalla on se, että hiekka kulkeutuu syvälle froteekankaan lankalenkkien väliin.\nVaikka ravistelisit pyyhettä kuinka huolellisesti ennen kotiin lähtemistä, saattaa sen mukana kulkeutua melkoinen määrä hiekkaa autoon tai kotiin.\nConstantine suosittelee hiekkarannalle erityisesti mikrokuidusta valmistettua rantapyyhettä.\nMikrokuitupyyhkeen tasaisempaan pintaan hiekka ei tartu samalla tavalla kuin froteeseen, joten sen saa irrotettua huomattavasti helpommin ravistelemalla tai pyyhkäisemällä.\nMikrokuitupyyhkeet ovat myös yleensä kevyitä ja vievät rantakassissa vähemmän tilaa kuin paksut kylpypyyhkeet.\nLähde: Good Housekeeping",
+      "original_title": "Älä enää kuljeta tavallista kylpypyyhettä rannalle – tekstiiliasiantuntija kertoo miksi (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-21_bed0c0bf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli on neutraali ja faktapohjainen vinkkijuttu, joka välittää asiantuntijan antamia käytännön ohjeita ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli on neutraali ja faktapohjainen vinkkijuttu, joka välittää asiantuntijan antamia käytännön ohjeita ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Constantine (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Constantine_(TV_series)"
+      },
+      {
+        "title": "Good Housekeeping",
+        "url": "https://en.wikipedia.org/wiki/Good_Housekeeping"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kylpypyyhkeet on useimmiten valmistettu froteekankaasta, jonka lankalenkit lisäävät imukykyä.",
+        "Tavallinen kylpypyyhe kuivuu hitaammin, mitä enemmän vettä se sitoo itseensä.",
+        "Hiekka tarttuu froteekankaan lankalenkkien väliin.",
+        "Mikrokuitupyyhkeen tasaisempaan pintaan hiekka ei tartu samalla tavalla kuin froteeseen.",
+        "Mikrokuitupyyhkeet ovat yleensä kevyempiä ja vievät vähemmän tilaa kuin paksut kylpypyyhkeet."
+      ],
+      "queries": [
+        "froteekankaan imukyky ja rakenne",
+        "kylpypyyhkeen kuivumisaika ja veden imukyky",
+        "hiekan tarttuminen froteekankaaseen",
+        "mikrokuitupyyhkeen ja froteen hiekan tarttuvuus",
+        "mikrokuitupyyhkeen paino ja koko vertailu froteeseen"
+      ],
+      "results": [
+        {
+          "title": "Frotee – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Frotee",
+          "snippet": "Frotee oli erityisen suosittua 1970-luvulla, jolloin siitä tehtiin myös vaatteita ja sisustustekstiilejä. Froteekankaassa on kaksi loimijärjestelmää: perusloimi, joka kuteen kanssa muodostaa pohjakankaan sekä paljon pidempi nukkaloimi, josta silmukat muodostetaan."
+        },
+        {
+          "title": "Miten froteekankaan silmukan tiheys ja korkeus vaikuttavat ...",
+          "url": "https://fi.yishuotex.com/news/how-does-the-loop-density-and-height-of-terry-cloth-affect-its-absorbency-and-drying-properties.html",
+          "snippet": "Silmukan tiheys ja korkeus frotee kangas vaikuttaa merkittävästi sen imukykyyn ja kuivausominaisuuksiin seuraavilla tavoilla: Imukyky: Silmukan tiheys: Suurempi silmukkatiheys tarkoittaa yleensä enemmän silmukoita pinta-alayksikköä kohti."
+        },
+        {
+          "title": "Frotee unessa: Mukavuus, Pehmeys, Imukyky",
+          "url": "https://www.unien-tulkinta.fi/frotee/",
+          "snippet": "Frotee unessa on usein symboli mukavuudesta, turvallisuudesta ja arjen perusasioiden kunnossa pitämisestä. Se voi kuitenkin myös edustaa tilannetta, jossa jokin olennainen osa järjestelmääsi – olipa se sitten työelämässä, taloudessa tai ihmissuhteissa – vaatii huomiota ja mahdollisesti korjausta."
+        },
+        {
+          "title": "Terrykankaan ominaisuudet: Täydellinen tekninen opas B2B ...",
+          "url": "https://fi.jinchengroup.com/news/industry-news/what-are-the-characteristics-of-terry-fabric.html",
+          "snippet": "Tutustu froteekankaan oleellisiin ominaisuuksiin, mukaan lukien GSM-painot, nukkakorkeudet, kuitukoostumukset ja imukyky. Täydellinen B2B-ostajaopas korkealaatuisten froteetekstiilien hankintaan."
+        },
+        {
+          "title": "Mitä eroa on puuvillalla ja froteekankaalla? - BERUNWEAR",
+          "url": "https://www.berunwear.com/fi/what-is-the-difference-between-cotton-and-terry-cloth/",
+          "snippet": "Kun valitset puuvillan ja froteen välillä , ota huomioon kunkin kankaan käyttötarkoitus ja ominaisuudet. Terry kangas on tunnettu sen korkea imukyky ja pehmeä rakenne, joten se sopii täydellisesti esimerkiksi pyyhkeille, kylpytakeille ja vauvatarvikkeille. Sen silmukattu kasa muotoilu antaa sen imeä enemmän kuin 20 kertaa sen paino vedessä, ja sen muhkea tuntuma lisää ylellisyyttä ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1, 2, 4 ja 5 tukevat väittämää, että froteekankaassa on silmukoita/lenkkejä ja että se on tunnettu korkeasta imukyvystään.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista väitteitä hiekan tarttumisesta tai mikrokuitupyyhkeiden paremmuudesta rannalla.\n3. **Puutteet:** Lähteet eivät mainitse tekstiiliasiantuntija Amanda Constantinea, mikrokuitukankaita tai rannalle sopivimpia pyyhetyyppejä. Lähteet keskittyvät froteen teknisiin ominaisuuksiin tai symboliikkaan (Lähde 3).\n4. **Yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat yhteneviä froteen rakenteen ja imukyvyn suhteen. Lähde 3 on täysin irrallinen (unien tulkinta).\n5. **Yleisarvio:** Alkuperäinen artikkeli on osittain perusteltu froteen yleisten ominaisuuksien (imukyky, rakenne) kautta, mutta sen keskeisimmät neuvot ja asiantuntijaviittaukset jäävät lähteiden ulkopuolelle. Koska annetut lähteet ovat hyvin yleisiä tai epäolennevia, ne eivät riitä vahvistamaan artikkelin spesifejä väitteitä hiekasta tai mikrokuituun liittyen. Artikkeli vaikuttaa tyypilliseltä kuluttajavinkiltä, mutta sen faktapohja ei tässä vertailussa ole täysin varmistettavissa."
+    }
+  }
+}

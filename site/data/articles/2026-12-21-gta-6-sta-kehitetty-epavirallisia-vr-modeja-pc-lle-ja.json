@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-gta-6-sta-kehitetty-epavirallisia-vr-modeja-pc-lle-ja",
+  "title": "GTA 6:sta kehitetty epävirallisia VR-modeja PC:lle ja PlayStation 5:lle",
+  "summary": "Modiyhteisö on rakentanut GTA 6 -pelistä virtuaalitodellisuudessa toimivia versioita PC:lle ja jailbreakatulle PlayStation 5:lle, vaikka Rockstar Games ei ole julkaissut pelistä virallisia versioita näille alustoille. PC-versio perustuu vuodettuun Xbox-porttaukseen ja Egali technologyn kehittämään modiin, kun taas NER-niminen modaaja on toteuttanut PSVR2-tukea konsoliversioon. Modit mahdollistavat liikeohjauksen ja fyysiset toiminnot, mutta suorituskyky vaihtelee ja animaatioissa esiintyy virheitä. Kehitystyötä on vauhdittanut tekoäly, ja tukea kehitetään parhaillaan myös Meta Quest -laseille.",
+  "created_at": "2026-12-21T06:11:57Z",
+  "date": "2026-12-21",
+  "time": "07:03",
+  "published_at": "2026-12-21T07:03:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-21_2eb6eb7c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-21",
+      "time": "07:03",
+      "url": "https://high.fi/rd.cfm?rid=1156&sid=3289089160&src=rss",
+      "text": "GTA 6:n modiyhteisö on onnistunut rakentamaan pelistä virtuaalitodellisuudessa toimivia versioita sekä PC:lle että jailbreakatulle PlayStation 5:lle. Kehitystyö on edennyt nopeasti, vaikka Rockstar Games ei ole julkaissut pelistä virallista PC- tai VR-versiota.\nPC:llä Egali technology -nimellä tunnettu modaaja on kehittänyt VR-modin epävirallisen, vuodettuun Xbox-versioon perustuvan PC-porttauksen pohjalta. Ensimmäisissä versioissa esiintyi runsaasti kuvan haamuilua ja muita grafiikkavirheitä, mutta tiheät päivitykset ovat korjanneet ongelmia ja tuoneet mukaan liikeohjaimet.\nModi mahdollistaa muun muassa aseiden käsittelyn ja fyysiset liikkeet. Suorituskyky vaihtelee kuitenkin huomattavasti tietokoneen kokoonpanon mukaan. Joillakin järjestelmillä ruudunpäivitys jää vain 10–15 kuvaan sekunnissa. Nvidia DLSS -tekniikalla on tärkeä rooli suorituskyvyn parantamisessa.\nMyös PS5:lle on kehitetty oma VR-modi. NER-nimisen modaajan toteutus toimii jailbreakatulla konsolilla ja tukee PSVR2-laseja. Päivitysten myötä peliin on lisätty liikeohjatut aseet ja virtuaaliset kädet, joilla voi esimerkiksi avata auton takaluukun, lyödä ja jopa kaataa autoja. Kokovartalon liikkeet on toteutettu käänteiskinematiikalla, mutta animaatioissa esiintyy edelleen näyttäviä virheitä.\nYksi modiyhteisön jäsenistä kehittää parhaillaan tukea myös Meta Quest -laseille.\nVideolla esitetään arviona, että Rockstar ei todennäköisesti halua julkaista virallista VR-versiota, ellei pelikokemus täytä korkeita laatuvaatimuksia. Heikko ruudunpäivitys, kuvan keinotekoinen skaalaaminen ja ohjauksen viive voivat aiheuttaa VR-pelaajille pahoinvointia.\nMolemmat modit ovat vielä keskeneräisiä, mutta niiden kehitysvauhti on ollut huomattava – kiitos tekoälyn koodausominaisuuksien.",
+      "original_title": "GTA 6 pyörii jo nyt PC:llä virtuaalitodellisuudessa (Respawn / Pelit)",
+      "file": "highfilifestyle_2026-12-21_2eb6eb7c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti modiyhteisön saavutuksista ja teknisistä toteutuksista ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti modiyhteisön saavutuksista ja teknisistä toteutuksista ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Grand Theft Auto VI",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+      },
+      {
+        "title": "Rockstar Games",
+        "url": "https://en.wikipedia.org/wiki/Rockstar_Games"
+      },
+      {
+        "title": "Deep Learning Super Sampling",
+        "url": "https://en.wikipedia.org/wiki/Deep_Learning_Super_Sampling"
+      },
+      {
+        "title": "PlayStation 5",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_5"
+      },
+      {
+        "title": "NER",
+        "url": "https://en.wikipedia.org/wiki/NER"
+      },
+      {
+        "title": "PlayStation VR2",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_VR2"
+      },
+      {
+        "title": "Meta Quest",
+        "url": "https://en.wikipedia.org/wiki/Meta_Quest"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Modiyhteisö on rakentanut GTA 6:sta VR-versioita PC:lle ja jailbreakatulle PlayStation 5:lle.",
+        "Egali technology -niminen modaaja on kehittänyt PC:lle VR-modin, joka perustuu vuodettuun Xbox-versioon.",
+        "NER-niminen modaaja on kehittänyt PSVR2-laseja tukevan VR-modin jailbreakatulle PS5-konsolille.",
+        "Rockstar Games ei ole julkaissut pelistä virallista PC- tai VR-versiota.",
+        "Eräs modiyhteisön jäsen kehittää tukea Meta Quest -laseille."
+      ],
+      "queries": [
+        "GTA 6 VR mod PC PS5",
+        "Egali technology GTA 6 VR mod",
+        "NER modder GTA 6 PSVR2 PS5 jailbreak",
+        "Rockstar Games GTA 6 PC VR release status",
+        "GTA 6 VR mod Meta Quest support"
+      ],
+      "results": [
+        {
+          "title": "GTA 6 VR: VR Mode, VR Mod and PC Version Status | VR.org",
+          "url": "https://vr.org/gta-6-vr",
+          "snippet": "Nov 20, 2026 · A VR mod needs a version of the game modders can open up, in practice a PC version, and GTA 6 is only on PS5 and Xbox Series X|S with no PC version announced. Any download that promises a GTA 6 VR mod today is not real."
+        },
+        {
+          "title": "GTA 6 in VR? How to Play It on a Quest 3 or PS VR2 Virtual ...",
+          "url": "https://vr.org/articles/gta-6-vr-headset-virtual-screen-quest-ps-vr2-how-to-play-2026",
+          "snippet": "Nov 18, 2026 · Grand Theft Auto VI launches November 19 as a flat game on PS5 and Xbox Series X|S. Step by step: PS VR2 Cinematic Mode, Xbox Remote Play in the Quest Xbox…"
+        },
+        {
+          "title": "VortexPS5 - GitHub",
+          "url": "https://github.com/VortexPS5",
+          "snippet": "VortexPS5 – GTA 6 PS5 Emulator for Windows PC VortexPS5 is a PlayStation 5 emulator for PC that brings the console version of Grand Theft Auto VI to Windows computers. It recreates the PS5 gaming environment, allowing players to experience GTA 6 on their desktop or laptop without owning a physical PlayStation 5 console."
+        },
+        {
+          "title": "GTA 6 in VR on PS5 Pro Actually Works… With One HUGE CatchGTA 6 is Now Playable in VR on PC! + Jailbroken PS5 VR Mod ...GTA 6 DLSS 5 PC Guide: Remote Play and Frame Generation ...How to Play GTA 6 in VR + GTA 5 VR Mod Guide | Pimax",
+          "url": "https://www.youtube.com/watch?v=eiMKueClVw4",
+          "snippet": "Dec 3, 2026 · GTA 6 in VR on PS5 Pro is actually running on PSVR2 thanks to a new jailbroken PS5 Pro homebrew mod—and while the technical breakthrough is impressive, there... Today we take a look at the now released PCVR mod for Grand Theft Auto 6. I'm also going to talk about the news regarding jailbreaking PS5s and what was recently added to the Playstation VR Mod. Nov 21, 2026 · Stream GTA 6 from PS5 to an RTX PC and process it with Veyra. This guide covers the setup, DLSS 5 settings, frame g"
+        },
+        {
+          "title": "GTA 6 is Now Playable in VR on PC! + Jailbroken PS5 VR Mod ...GTA 6 DLSS 5 PC Guide: Remote Play and Frame Generation ...How to Play GTA 6 in VR + GTA 5 VR Mod Guide | Pimax",
+          "url": "https://www.youtube.com/watch?v=cw4I-Vrpvx4",
+          "snippet": "Today we take a look at the now released PCVR mod for Grand Theft Auto 6. I'm also going to talk about the news regarding jailbreaking PS5s and what was recently added to the Playstation VR Mod. Nov 21, 2026 · Stream GTA 6 from PS5 to an RTX PC and process it with Veyra. This guide covers the setup, DLSS 5 settings, frame generation, latency and risks. Nov 27, 2026 · Play GTA 6 on a virtual screen with Dream Air. Explore Remote Play and capture-card setups, then discover GTA 5 VR mod installatio"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat väitteitä PC-VR-modista ja jailbreakatun PS5:n VR-modista. Myös DLSS-tekniikan käyttö suorituskyvyn parantamiseksi mainitaan (Lähde 4 ja 5).\n2. **Ristiriidat:** Lähde 1 väittää suoraan, että GTA 6 VR -modit eivät ole tällä hetkellä mahdollisia, koska PC-versiota ei ole. Tämä on jyrkkä ristiriita alkuperäisen artikkelin ja lähteiden 4–5 kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse \"Veyra\"-ohjelmistoa tai striimausta PS5:ltä PC:lle, joita lähteet 4 ja 5 kuvaavat tapana saada peli VR-ympäristöön.\n4. **Lähteiden yhtenevyys:** Lähteet ovat ristiriitaisia. Lähde 1 kieltää modien olemassaolon, kun taas lähteet 4 ja 5 vahvistavat ne. Lähde 2 keskittyy \"Cinematic Modeen\" ja etäpelaamiseen, mikä on eri asia kuin varsinainen VR-modi.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se perustuu lähteisiin, jotka vaikuttavat epävirallisilta tai harrastajapohjaisilta (kuten GitHub-emulaattorit ja kokeelliset modit). GTA 6:n virallinen status ja modausmahdollisuudet ovat ristiriitaisia, ja artikkeli esittää kokeelliset, mahdollisesti epävakaat ratkaisut tosiasioina."
+    }
+  }
+}
