@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-meteorologi-pekka-pouta-erehtyi-paivamaarassa-mtv-n",
+  "title": "Meteorologi Pekka Pouta erehtyi päivämäärässä MTV:n suorassa lähetyksessä",
+  "summary": "Meteorologi Pekka Pouta sekoili sanoissaan maanantain Huomenta Suomi -ohjelmassa, kun hän puhui jouluaatossa pidettävän sääennusteen yhteydessä vahingossa juhannusaatosta. Pouta korjasi virheen nauraen ja jatkoi ennusteen esittelyä normaalisti. Kokenut meteorologi tunnetaan rennosta tyylistään ja hän on herättänyt huomiota myös kansainvälisessä sosiaalisessa mediassa sääennusteidensa ansiosta.",
+  "created_at": "2026-12-21T16:07:13Z",
+  "date": "2026-12-21",
+  "time": "17:20",
+  "published_at": "2026-12-21T17:20:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-21_77430668.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-21",
+      "time": "17:20",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3289288577&src=rss",
+      "text": "Meteorologi Pekka Pouta sekoili sanoissaan MTV:n Huomenta Suomi -ohjelmassa maanantaina.\nLähetyksessä Pouta kertoili totuttuun tapaan säätä, ja ennusteet ylsivät jo jouluaatolle saakka. Pouta alkoi kuitenkin puhua epähuomiossa aivan toisesta aatosta.\n– Täältä saapuu sadealue etelään ja sen jämät ovat juhannusaattona tässä...\n– Juhannus, siis jouluaattona tässä Suomen päällä, Pouta sanoi nauraen.\nKokeneena konkarina Pouta hoiti mokasta huolimatta loput lähetyksen sääennusteista ongelmitta.\nPoudalle ei ole tavatonta hauskuuttaa katsojia sääennusteidensa aikana. Hän heittää usein leikkisiä kommentteja, ja onpa Poudan nähty repeävän hillittömään nauruunkin kesken lähetysten.\nPouta on herättänyt huomiota kansainväliselläkin tasolla. Esimerkiksi maaliskuussa uutisoitiin, että sääennustevideoita jakavalla kanavalla monet kansainväliset somekäyttäjät ovat kommentoineet Poudan ennustuksia. Monet kommenteista antoivat ymmärtää, että Pouta on lävähtänyt heidän somesyötteeseensä täysin yllättäen.\n– Miksi olen täällä?\n– Pysykää kuivina, suomalaiset ystävät.\n– Ah, kyllä, taas suomalainen sää. Olen scrollaillut liian pitkään.\n– Jälleen kerran törmään upeaan suomalaiseen sääennusteeseen matkoillani Instagramin syövereissä.",
+      "original_title": "Pekka Pouta sekoili sanoissaan MTV:n suorassa lähetyksessä (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-21_77430668.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta eli sääennustajan puhumiskokailusta suorassa lähetyksessä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta eli sääennustajan puhumiskokailusta suorassa lähetyksessä."
+    },
+    "wikipedia": [
+      {
+        "title": "Masked Singer Suomi",
+        "url": "https://en.wikipedia.org/wiki/Masked_Singer_Suomi"
+      },
+      {
+        "title": "MTV",
+        "url": "https://en.wikipedia.org/wiki/MTV"
+      },
+      {
+        "title": "Instagram",
+        "url": "https://en.wikipedia.org/wiki/Instagram"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pekka Pouta sanoi MTV:n Huomenta Suomi -ohjelmassa maanantaina juhannusaatona, vaikka tarkoitti jouluaattona.",
+        "Pekka Pouta esitti sääennusteita MTV:n Huomenta Suomi -ohjelmassa.",
+        "Maaliskuussa uutisoitiin, että kansainväliset somekäyttäjät ovat kommentoineet Poudan sääennustevideoita."
+      ],
+      "queries": [
+        "Pekka Pouta Huomenta Suomi juhannusaatona jouluaattona",
+        "Pekka Pouta MTV Huomenta Suomi sääennusteet",
+        "Pekka Pouta sääennustevideot kansainväliset somekommentit"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

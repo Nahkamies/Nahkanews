@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T19:42:17Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:13:24Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Lontoon pormestari on kehottanut harkitsemaan Marilyn Mansonin konserttivarausta, ja Melania Trump on kiistänyt väitteet yhteyksistään Jeffrey Epsteinin verkostoon. Samaan aikaan Keskusta esittää kulttuurin arvonlisäveron laskemista, ja Israelissa hallitusta vastaan suunnatut mielenosoitukset ovat kärjistyneet väkivallaksi.",
+  "intro": "Tämän päivän uutisissa seurataan joulun vilkasta liikenneaikaa ja valmistaudutaan pyhiin. Ulkomailla huomio kiinnittyy Yhdysvaltojen Kuuba-suunnitelmiin, sabotaasiepäilyihin Puolassa sekä musiikkilegenda Frankie Vallin poismenoon.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-20-lontoon-pormestari-kehottaa-harkitsemaan-marilyn-mansonin",
-      "article_title": "Lontoon pormestari kehottaa harkitsemaan Marilyn Mansonin konserttivarausta syytösten vuoksi",
-      "category": "Lifestyle",
-      "question": "Kuka aloitti vetoomuksen Marilyn Mansonin poistamiseksi Slipknotin konsertin esiintyjälistalta?",
+      "article_id": "2026-12-21-yhdysvallat-suunnittelee-mahdollista-sotilasoperaatiota",
+      "article_title": "Yhdysvallat suunnittelee mahdollista sotilasoperaatiota Kuuban hallinnon syrjäyttämiseksi",
+      "category": "Ulkomaat",
+      "question": "Mikä lehti on raportoinut Yhdysvaltojen suunnittelevan Kuuban johdon vaihtamista?",
       "options": [
-        "Pormestari Sadiq Khan",
-        "Live Nationin edustaja",
-        "Avustaja Ashley Walters",
-        "Paikallispoliitikko Anton Georgiou"
+        "The New York Times",
+        "The Atlantic",
+        "CNN",
+        "The Washington Post"
       ],
-      "answer_index": 3,
-      "explanation": "Vetoomuksen Mansonin poistamiseksi konsertista pani alulle paikallispoliitikko Anton Georgiou."
+      "answer_index": 1,
+      "explanation": "Artikkelin mukaan The Atlantic -lehti on raportoinut Yhdysvaltojen suunnittelevan Kuuban johdon vaihtamista."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-20-melania-trump-kiistaa-vaitteet-yhteyksista-jeffrey",
-      "article_title": "Melania Trump kiistää väitteet yhteyksistä Jeffrey Epsteinin verkostoon",
-      "category": "Viihde",
-      "question": "Kuka esitti podcastissa väitteitä, joiden mukaan Melania Trumpia koskevaa kiusallista tietoa löytyisi Epsteinin asiakirjoista?",
+      "article_id": "2026-12-21-puolassa-pidatetty-nelja-henkiloa-venajan-tilaamista",
+      "article_title": "Puolassa pidätetty neljä henkilöä Venäjän tilaamista sabotaasioperaatioista epäiltynä",
+      "category": "Ulkomaat",
+      "question": "Minkä maan kansalainen toimi välikätenä Venäjän sotilastiedustelupalvelu GRU:n viestinvälityksessä?",
       "options": [
-        "Donald Trump",
-        "Miguel Díaz-Canel",
-        "Theo Von",
-        "Thomas Massie"
+        "Puola",
+        "Venäjä",
+        "Saksa",
+        "Italia"
       ],
       "answer_index": 3,
-      "explanation": "Republikaanijäsen Thomas Massie esitti väitteet Theo Vonin podcastissa ilman todisteita."
+      "explanation": "Uutisen mukaan Italian kansalainen toimi välikätenä Venäjän sotilastiedustelupalvelu GRU:n viestinvälityksessä."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-20-pitajalaisen-ja-koillis-savon-hartauskirjoitukset",
-      "article_title": "Pitäjäläisen ja Koillis-Savon hartauskirjoitukset pohjautuvat profeetta Jesajan tekstiin",
-      "category": "Pohjois-Savo",
-      "question": "Minkä profeetan tekstiin Pitäjäläisen ja Koillis-Savon hartauskirjoitukset pohjautuvat?",
+      "article_id": "2026-12-21-joulun-menoliikenne-on-vilkkaimmillaan-aatonaattona-ja",
+      "article_title": "Joulun menoliikenne on vilkkaimmillaan aatonaattona ja paluuliikenne tapaninpäivänä",
+      "category": "Kotimaa",
+      "question": "Milloin joulun paluuliikenteen odotetaan olevan vilkkaimmillaan?",
       "options": [
-        "Danielin",
-        "Jeremian",
-        "Jesajan",
-        "Eesekielin"
+        "Lauantaina eli tapaninpäivänä",
+        "Perjantaina eli joulupäivänä",
+        "Keskiviikkona eli aatonaattona",
+        "Sunnuntaina heti joulun jälkeen"
       ],
-      "answer_index": 2,
-      "explanation": "Hartauskirjoituksissa pohditaan pimeyden keskellä syttyvää tähteä profeetta Jesajan tekstin pohjalta."
+      "answer_index": 0,
+      "explanation": "Fintrafficin mukaan tapaninpäivä eli lauantai on joulun paluuliikenteen vilkkain päivä."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-20-poliisi-etsii-noin-80-vuotiasta-kadonnutta-naista",
-      "article_title": "Poliisi etsii noin 80-vuotiasta kadonnutta naista Tuusulan Jokelassa",
-      "category": "Kotimaa",
-      "question": "Mihin paikkaan kadonneen noin 80-vuotiaan naisen uskotaan usein suuntaavan?",
+      "article_id": "2026-12-21-the-four-seasons-yhtyeen-laulaja-frankie-valli-on-kuollut",
+      "article_title": "The Four Seasons -yhtyeen laulaja Frankie Valli on kuollut 92-vuotiaana",
+      "category": "Lifestyle",
+      "question": "Minkä ikäisenä laulaja Frankie Valli kuoli?",
       "options": [
-        "Jokelan juna-asemalle",
-        "Lähimpään ruokakauppaan",
-        "Tuusulan kirjastoon",
-        "Helsingin keskustaan"
+        "86-vuotiaana",
+        "95-vuotiaana",
+        "89-vuotiaana",
+        "92-vuotiaana"
       ],
-      "answer_index": 0,
-      "explanation": "Poliisin mukaan nainen liikkuu jalan tai junalla ja hakeutuu usein Jokelan juna-asemalle."
+      "answer_index": 3,
+      "explanation": "Tunnettu laulaja Frankie Valli menehtyi sunnuntaina 20. joulukuuta 92-vuotiaana."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-20-keskusta-esittaa-kulttuurin-arvonlisaveron-laskemista-ja",
-      "article_title": "Keskusta esittää kulttuurin arvonlisäveron laskemista ja kotitalousvähennystä taidepalveluihin",
-      "category": "Politiikka",
-      "question": "Mihin prosenttiin Keskusta esittää pääsylippujen ja kirjojen arvonlisäveron palauttamista?",
+      "article_id": "2026-12-21-toimittaja-henkka-remes-jattaa-ylen-viki-kopi-show-radio",
+      "article_title": "Toimittaja Henkka Remes jättää Ylen Viki & Köpi Show -radio-ohjelman",
+      "category": "Viihde",
+      "question": "Milloin Henkka Remes kertoi saaneensa tiedon lähdöstään radio-ohjelmasta?",
       "options": [
-        "Kymmeneen prosenttiin",
-        "Kahteentoista prosenttiin",
-        "Kahdeksaan prosenttiin",
-        "Neljääntoista prosenttiin"
+        "Joulukuun alussa",
+        "Lokakuun loppupuolella",
+        "Marraskuun alussa",
+        "Aivan joulun alla"
       ],
-      "answer_index": 0,
-      "explanation": "Keskusta esittää kulttuurilinjauksessaan pääsylippujen ja kirjojen arvonlisäveron laskemista takaisin 10 prosenttiin."
+      "answer_index": 1,
+      "explanation": "Remes kertoi saaneensa puhelun ja tiedon lähdöstään ohjelmasta lokakuun loppupuolella."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-20-trump-uhkaa-vetaa-joukkonsa-etela-koreasta-ja-varoittaa",
-      "article_title": "Trump uhkaa vetää joukkonsa Etelä-Koreasta ja varoittaa Kuubaa",
-      "category": "Ulkomaat",
-      "question": "Kuinka paljon Yhdysvalloilla on sotilaita Etelä-Koreassa?",
+      "article_id": "2026-12-21-lapinlahtelaisia-valmistuu-syksylla-2026-yla-savon-ja",
+      "article_title": "Lapinlahtelaisia valmistuu syksyllä 2026 Ylä-Savon ja Savon ammattiopistoista",
+      "category": "Pohjois-Savo",
+      "question": "Mistä oppilaitoksesta valmistuu lapinlahtelaisia syksyllä 2026 kone- ja tuotantotekniikan opintojen lisäksi?",
       "options": [
-        "Noin 35 000 sotilasta",
-        "Noin 28 500 sotilasta",
-        "Noin 22 000 sotilasta",
-        "Noin 15 000 sotilasta"
+        "Savon ammattiopistosta",
+        "Iisalmen ammattikoulusta",
+        "Ylä-Savon ammattiopistosta",
+        "Pohjois-Savon opistosta"
       ],
-      "answer_index": 1,
-      "explanation": "Yhdysvalloilla on Etelä-Koreassa noin 28 500 sotilasta, joiden vetämisellä Donald Trump on uhannut."
+      "answer_index": 2,
+      "explanation": "Ylä-Savon ammattiopistosta valmistuu syksyllä 2026 opiskelijoita muun muassa kone- ja tuotantotekniikan tutkintoihin."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-20-koronarajoitukset-johtivat-yhden-influenssalinjan",
-      "article_title": "Koronarajoitukset johtivat yhden influenssalinjan sukupuuttoon",
+      "article_id": "2026-12-21-teoria-varhaisen-maailmankaikkeuden-valiaikaisista",
+      "article_title": "Teoria varhaisen maailmankaikkeuden väliaikaisista aikakoneista ja kosmisista säikeistä",
       "category": "Tiede",
-      "question": "Mikä kausi-influenssaviruksen linja on hävinnyt luonnosta koronapandemian aikakautena?",
+      "question": "Kenen 1970-luvun ideaan varhaisen maailmankaikkeuden aikakonemalli perustuu?",
       "options": [
-        "Yamagata-linja",
-        "Victoria-linja",
-        "Alpha-linja",
-        "Omicron-linja"
+        "Albert Einsteinin",
+        "Stephen Hawkingin",
+        "Frank Tiplerin",
+        "Jaime Mendoza Hernándezin"
       ],
-      "answer_index": 0,
-      "explanation": "Tutkijoiden mukaan B-tyypin influenssan Yamagata-linja on hävinnyt luonnosta koronarajoitusten vuoksi."
+      "answer_index": 2,
+      "explanation": "Malli perustuu Frank Tiplerin 1970-luvun ideaan nopeasti pyörivästä ja tiheästä sylinteristä."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-20-yhdysvaltain-demokraateilla-mahdollisuus-muuttaa",
-      "article_title": "Yhdysvaltain demokraateilla mahdollisuus muuttaa presidentin valintatapaa kansanvaaliperiaatteelle",
-      "category": "Politiikka",
-      "question": "Mikä on se kriittinen valitsijamiesäänten raja, joka sopimuksen on ylitettävä astuakseen voimaan?",
+      "article_id": "2026-12-21-donald-trump-vihjasi-dramaattisista-muutoksista-kuubassa",
+      "article_title": "Donald Trump vihjasi dramaattisista muutoksista Kuubassa seuraavan kahden vuoden aikana",
+      "category": "Ulkomaat",
+      "question": "Kuka toimi Yhdysvaltojen aiemman Venezuelan täsmäiskun kohteena, johon Kuuba-skenaarioita on verrattu?",
       "options": [
-        "200 ääntä",
-        "270 ääntä",
-        "150 ääntä",
-        "300 ääntä"
+        "Nicolas Maduro",
+        "Raul Castro",
+        "Miguel Diaz-Canel",
+        "Delcy Rodriguez"
       ],
-      "answer_index": 1,
-      "explanation": "Sopimus presidentin valintatavan muuttamisesta kansanvaaliksi astuu voimaan, jos siihen sitoutuneiden osavaltioiden valitsijoiden määrä ylittää 270 rajan."
+      "answer_index": 0,
+      "explanation": "Uutisen taustalla mainitaan Yhdysvaltojen siepanneen Venezuelan presidentti Nicolas Maduron yöllisessä täsmäiskussa."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-20-iran-kieltaa-gta-6-pelin-julkaisun-ja-levityksen",
-      "article_title": "Iran kieltää GTA 6 -pelin julkaisun ja levityksen",
-      "category": "Ulkomaat",
-      "question": "Kuka Iranin kansallisen tietokonepelisäätiön edustaja ilmoitti GTA VI -pelin kiellosta?",
+      "article_id": "2026-12-21-mies-kuoli-ja-toinen-tyontekija-loukkaantui",
+      "article_title": "Mies kuoli ja toinen työntekijä loukkaantui työtapaturmassa Haapajärvellä",
+      "category": "Kotimaa",
+      "question": "Mitä laitteistoa työntekijät olivat valmistelemassa siirtoa varten Haapajärven työtapaturmassa?",
       "options": [
-        "Reza Ahmadi",
-        "Lee Jae Myung",
-        "Gadi Eisenkot",
-        "Miguel Díaz-Canel"
+        "Kaivinkonetta",
+        "Timanttiporaa",
+        "Paalutuskonetta",
+        "Maaperän puristuslaitetta"
       ],
-      "answer_index": 0,
-      "explanation": "Iranin kansallisen tietokonepelisäätiön apulaisjohtaja Reza Ahmadi ilmoitti pelin julkaisun ja levityksen kiellosta."
+      "answer_index": 1,
+      "explanation": "Onnettomuus tapahtui, kun työntekijät valmistelivat maaperätutkimuksessa käytettävää timanttiporaa siirtoa varten."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-20-laajat-mielenosoitukset-paaministeri-gadi-eisenkotin",
-      "article_title": "Laajat mielenosoitukset pääministeri Gadi Eisenkotin hallitusta vastaan kärjistyivät väkivallaksi Israelissa",
-      "category": "Ulkomaat",
-      "question": "Kenen hallitusta vastaan Israelissa puhjenneet laajat mielenosoitukset on suunnattu?",
+      "article_id": "2026-12-21-leppavirtalaisia-valmistui-useisiin-eri-ammatteihin-savon",
+      "article_title": "Leppävirtalaisia valmistui useisiin eri ammatteihin Savon ja Etelä-Savon ammattiopistoista",
+      "category": "Pohjois-Savo",
+      "question": "Mihin ammattiin Roni Juhani Kosunen on valmistunut Savon ammattiopiston Varkauden yksiköstä?",
       "options": [
-        "Matan Kahanan hallitusta",
-        "Yair Golanin hallitusta",
-        "Gadi Eisenkotin hallitusta",
-        "Benjamin Netanjahun hallitusta"
+        "Levyseppähitsaajaksi",
+        "Talonrakentajaksi",
+        "Merkonomiksi",
+        "Koneistajaksi"
       ],
-      "answer_index": 2,
-      "explanation": "Mielenosoitukset on suunnattu pääministeri Gadi Eisenkotin hallitusta vastaan, koska oikeisto-oppositio vastustaa sen tukeutumista arabipuolueisiin."
+      "answer_index": 3,
+      "explanation": "Artikkelin tietojen mukaan Roni Juhani Kosunen on valmistunut koneistajaksi Savon ammattiopiston Varkauden yksiköstä."
     }
   ]
 }

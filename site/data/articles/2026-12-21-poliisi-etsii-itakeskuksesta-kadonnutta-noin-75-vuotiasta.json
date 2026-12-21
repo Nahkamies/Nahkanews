@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-poliisi-etsii-itakeskuksesta-kadonnutta-noin-75-vuotiasta",
+  "title": "Poliisi etsii Itäkeskuksesta kadonnutta noin 75-vuotiasta naista",
+  "summary": "Helsingin poliisilaitos etsii noin 75-vuotiasta naista, joka katosi maanantaina noin kello 12.40 Itäkeskuksesta. Kadonnut on noin 170 senttimetriä pitkä ja hänellä on valkoiset hiukset. Hän on pukeutunut mustiin vaatteisiin ja hänellä saattaa olla mukanaan kirjava sateenvarjo. Poliisin mukaan nainen saattaa liikkua joukkoliikenteellä Itä-Helsingin alueella tai sen ulkopuolella, ja havainnoista pyydetään ilmoittamaan hätäkeskukseen.",
+  "created_at": "2026-12-21T16:03:17Z",
+  "date": "2026-12-21",
+  "time": "17:40",
+  "published_at": "2026-12-21T17:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-21_9e0973cd.txt",
+    "highfikotimaa_2026-12-21_be705d96.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "17:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289295093&src=rss",
+      "text": "Kotimaa\nOletko nähnyt tätä naista Helsingissä? Ilmoita hätäkeskukseen\nNainen nähtiin viimeksi Itäkeskuksessa.\nPoliisi etsii naista, joka katosi Helsingin Itäkeskuksessa maanantaina.\nNoin 75-vuotias nainen on viimeksi nähty noin kello 12.40.\nNainen on noin 170 senttimetriä pitkä, ja hänellä on valkoiset hiukset. Hän on pukeutunut mustiin, mutta mukana saattaa olla kirjava sateenvarjo.\nPoliisin mukaan hän saattaa liikkua joukkoliikenteellä ja kulkea Itä-Helsinkiä laajemmalla alueella.\nHavainnoista pyydetään ilmoittamaan hätäkeskukseen.",
+      "original_title": "Oletko nähnyt tätä naista Helsingissä? Ilmoita hätäkeskukseen (Iltalehti)",
+      "file": "highfikotimaa_2026-12-21_9e0973cd.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "17:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289291978&src=rss",
+      "text": "Helsingissä on kadonnut noin 75-vuotias nainen, joka on nähty viimeksi maanantaina noin kello 12.40.\nNainen on kadonnut Itäkeskuksesta. Kadonnut on noin 170 senttimetriä pitkä. Naisella on valkoiset niskaan saakka ulottuvat hiukset.\nHän on todennäköisesti pukeutunut mustaan takkiin, mustiin housuihin ja mustiin kenkiin. Mukana saattaa olla kirjava sateenvarjo.\nKadonnut saattaa liikkua joukkoliikennevälineillä ja kulkea Itä-Helsingin ulkopuolella.\nHelsingin poliisilaitos pyytää ilmoittamaan havainnoista hätäkeskukseen.",
+      "original_title": "Nainen kadonnut Helsingin Itäkeskuksesta (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_be705d96.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit ovat neutraaleja, faktapohjaisia poliisin tiedotteita, joissa välitetään vain välttämättömät tiedot kadonneesta henkilöstä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit ovat neutraaleja, faktapohjaisia poliisin tiedotteita, joissa välitetään vain välttämättömät tiedot kadonneesta henkilöstä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Noin 75-vuotias nainen on kadonnut Helsingin Itäkeskuksesta maanantaina.",
+        "Nainen on nähty viimeksi noin kello 12.40.",
+        "Kadonnut on noin 170 senttimetriä pitkä ja hänellä on valkoiset hiukset.",
+        "Nainen on pukeutunut mustiin vaatteisiin ja hänellä saattaa olla kirjava sateenvarjo.",
+        "Helsingin poliisilaitos pyytää ilmoittamaan havainnoista hätäkeskukseen."
+      ],
+      "queries": [
+        "kadonnut nainen Itäkeskus Helsinki",
+        "Helsingin poliisilaitos kadonnut nainen Itäkeskus"
+      ],
+      "results": [
+        {
+          "title": "Helsingissä kadonnut noin 75-vuotias nainen - Poliisi",
+          "url": "https://poliisi.fi/-/helsingissa-kadonnut-noin-75-vuotias-nainen",
+          "snippet": "16 hours ago · Klo 17.10: Poliisi etsii Itäkeskuksesta kadonnutta, noin 75-vuotiasta naista. Hän on noin 170cm pitkä ja hänellä on valkoiset, niskaan ulottuvat hiukset. Yllään hänellä on pitkä musta takki, mustat housut sekä mustat kengät. Mukana hänellä saattaa olla kirjava sateenvarjo. Nainen ..."
+        },
+        {
+          "title": "Nainen kadonnut Helsingin Itäkeskuksesta - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012495636.html",
+          "snippet": "16 hours ago · Helsingissä on kadonnut noin 75-vuotias nainen, joka on nähty viimeksi maanantaina noin kello 12.40. Nainen on kadonnut Itäkeskuksesta. Kadonnut on noin 170 senttimetriä pitkä. Naisella on valkoiset niskaan saakka ulottuvat hiukset. Hän on todennäköisesti pukeutunut mustaan takkiin, mustiin ..."
+        },
+        {
+          "title": "Helsingissä kadonnut noin 75-vuotias nainen | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/nainen-kadonnut-helsingissa-havainnot-hatanumeroon/9438216",
+          "snippet": "16 hours ago · Helsingissä kadonnut nainen on noin 170 senttiä pitkä ja hänellä on valkoiset, niskaan ulottuvat hiukset. Yllään naisella on pitkä musta takki, mustat housut sekä mustat kengät. Mukana hänellä saattaa olla kirjava sateenvarjo. Nainen saattaa poliisin mukaan liikkua joukkoliikenteellä ja kulkea Itä-Helsinkiä laajemmallakin alueella."
+        },
+        {
+          "title": "75-vuotias nainen kateissa Helsingissä | Paikalliset ...",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/10063402",
+          "snippet": "16 hours ago · Havainnot pyydetään ilmoittamaan hätäkeskukseen. Helsingissä on kadonnut noin 75-vuotias nainen, tiedottaa Helsingin poliisi. Nainen katosi Itäkeskuksessa maanantaina iltapäivällä. Hänet on nähty viimeksi noin kello 12.40. Kadonnut nainen on noin 170 senttiä pitkä. Hänellä on valkoiset, niskaan asti ulottuvat hiukset. Naisella on yllään pitkä musta takki, mustat housut ja ..."
+        },
+        {
+          "title": "Helsingin Pakilassa kadonnut nainen löytyi - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000011342789.html",
+          "snippet": "Jul 3, 2025 · Helsingin Pakilassa keskiviikkona kadonnut nainen on löytynyt. Nainen löytyi yleisöilmoituksen perusteella. Poliisi kiittää kansalaisia havainnoista. Päivitys 3.7.2025 kello 16.15: Päivitetty artikkelia tiedolla siitä, että nainen on löytynyt."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 1–4 tukevat lähes kaikkia väittämiä: ikää (n. 75 v), pituutta (170 cm), hiusten väriä (valkoiset), katoamispaikkaa (Itäkeskus), kellonaikaa (maanantai 12.40), pukeutumista (mustat vaatteet), mahdollista kirjavaa sateenvarjoa, liikkumistapaa (joukkoliikenne) ja ohjetta ilmoittaa hätäkeskukseen.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole. Alkuperäinen artikkeli on hieman yleisempi pukeutumisen kuvauksessa (\"pukeutunut mustiin\"), kun taas lähteet tarkentavat takin, housujen ja kenkien olevan mustia.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkennus hiusten pituudesta (\"niskaan ulottuvat\"), joka mainitaan kaikissa muissa lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat täysin yhteneviä. Lähde 5 koskee eri tapausta (Pakilassa kadonnut nainen), eikä se liity tähän Itäkeskuksen tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se välittää poliisin tiedot oikein ja on linjassa muiden uutispalveluiden ja viranomaistiedotteen kanssa."
+    }
+  }
+}

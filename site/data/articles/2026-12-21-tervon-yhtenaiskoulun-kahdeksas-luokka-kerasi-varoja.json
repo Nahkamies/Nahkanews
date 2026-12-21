@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-tervon-yhtenaiskoulun-kahdeksas-luokka-kerasi-varoja",
+  "title": "Tervon yhtenäiskoulun kahdeksas luokka keräsi varoja luokkaretkelleen joulumyyjäisillä",
+  "summary": "Tervon yhtenäiskoulun 8-luokka ja Tervon Maa- ja Kotitalousseura järjestivät 28. marraskuuta joulumyyjäiset Nuorisotila Mantussa. Tapahtumassa oli myytävänä kahvion herkkuja, arpoja sekä joulupukin jakamia makeisia, ja myyjäisten tuotot käytetään oppilaiden tulevan luokkaretken rahoittamiseen.",
+  "created_at": "2026-12-21T16:13:24Z",
+  "date": "2026-12-21",
+  "time": "15:20",
+  "published_at": "2026-12-21T15:20:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_03ba4910.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "15:20",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3289290440&src=rss",
+      "text": "Meidän meiningit | Tervon joulumyyjäiset suuri menestys – Koulun kahdeksas luokka kerää matkakassaa\nTervon vuosittaiset joulumyyjäiset järjestivät tänä vuonna Tervon yhtenäiskoulun 8-luokka ja Tervon Maa- ja Kotitalousseura. Nuorisotila Manttu oli auki 28. marraskuuta kello kymmenestä asti, ja suljettiin kello 13. Joulumyyjäisten tuotot menivät 8-luokkalaisten luokkaretkeä varten. Myyjäisissä oli voitokkaita arpoja, kahvion herkkuja ja joulupukin jakamia ilmaisia makeisia.\nVain tilaajille",
+      "original_title": "Meidän meiningit | Tervon joulumyyjäiset suuri menestys – Koulun kahdeksas luokka kerää matkakassaa (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-21_03ba4910.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Tervon joulumyyjäiset järjestivät Tervon yhtenäiskoulun 8-luokka ja Tervon Maa- ja Kotitalousseura.",
+        "Myyjäiset pidettiin nuorisotila Mantussa 28. marraskuuta klo 10.00–13.00.",
+        "Myyjäisten tuotot käytettiin 8-luokkalaisten luokkaretkeen.",
+        "Tapahtumassa oli arvontoja, kahvio ja joulupukki, joka jakoi makeisia."
+      ],
+      "queries": [
+        "Tervon yhtenäiskoulu 8-luokka Tervon Maa- ja Kotitalousseura joulumyyjäiset",
+        "nuorisotila Manttu Tervo tapahtumat 28. marraskuuta",
+        "Tervon yhtenäiskoulu 8-luokan luokkaretki varainkeruu"
+      ],
+      "results": [
+        {
+          "title": "28. marraskuuta – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/28._marraskuuta",
+          "snippet": "1520 – Portugalilainen tutkimusmatkailija Fernão de Magalhães purjehti ensimmäisenä eurooppalaisena Atlantin valtamereltä Tyynelle valtamerelle Etelä-Amerikan eteläkärjessä olevan Magalhãesinsalmen kautta."
+        },
+        {
+          "title": "Nuorisotalo Manttu - Tervo",
+          "url": "https://www.tervo.fi/nuorisotalo-manttu",
+          "snippet": "Tervon nuorisotalo Manttu sijaitsee osoitteessa Mantuntie 6, Tervo. Mantulla järjestetään kunnan oman toiminnan lisäksi mm. järjestöjen ja muiden toimijoiden tapahtumia ynnä muita tilaisuuksia."
+        },
+        {
+          "title": "28.11. Joulumyyjäiset - Tapahtumat - Tervo",
+          "url": "https://www.tervo.fi/-/28-11-joulumyyjaiset",
+          "snippet": "Joulumyyjäiset 28.11.26 klo 10-13 Mantulla. Tervetuloa myyjäisiin tekemään löytöjä. Tapahtumassa arpajaiset ja kahvio joista tuotto menee tervonyhtenaiskoulun 8 luokalle. Joulupukki on myös paikalla. Sisäpöytä 10€/kpl ja ulkopaikka 5€/kpl. Tapahtuman järjestäjä: Tervon yhtenaiskoulun 8 lk. @tervonkirjasto. Tervetuloa myyjäisiin tekemään löytöjä."
+        },
+        {
+          "title": "Nuorisotalo Manttu, Tervo - huts.fi",
+          "url": "https://www.huts.fi/suomi/pohjois-savo/tervo/kokous-ja-tapahtumatilat/nuorisotalo-manttu",
+          "snippet": "Nuorisotalo Manttu on Tervon kunnan nuorisotalo kirkonkylässä osoitteessa Mantuntie 6. Mantussa pidetään kunnan omien tapahtumien ohella yhdistysten ja muiden järjestäjien tilaisuuksia, ja tilan voi varata myös yksityiseen käyttöön."
+        },
+        {
+          "title": "Tapahtumat · la, 28. marraskuuta 2026 — Mitä menoa",
+          "url": "https://mitamenoa.fi/fi/day/2026-11-28/",
+          "snippet": "Nov 28, 2026 · Tapahtumat Suomessa la, 28. marraskuuta 2026 — konsertit, näyttelyt, teatteri, festivaalit ja elokuvat. Päivän koko ohjelma ja liput netistä — mitamenoa.fi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2, 3 ja 4 tukevat väitteitä tapahtumapaikasta (Nuorisotalo Manttu), päivämäärästä (28. marraskuuta), kellonajoista (10–13), järjestäjästä (Tervon yhtenäiskoulun 8. luokka), tuottojen kohteesta (8.-luokkalaiset) sekä ohjelmasta (arpajaiset, kahvio ja joulupukki).\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee Tervon Maa- ja Kotitalousseuran järjestäjänä, mutta Lähde 3 nimeää vain 8. luokan. Lisäksi Lähde 3 viittaa vuoteen 2026, kun taas artikkeli kirjoittaa tapahtumasta menneessä aikamuodossa (\"olivat\", \"suljettiin\"), mikä viittaa jo tapahtuneeseen.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat pöytäpaikkojen hinnat (sisäpöytä 10 €, ulkopaikka 5 €), jotka mainitaan Lähteessä 3.\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3, 4 ja 5 ovat keskenään johdonmukaisia. Lähde 1 on epäolennainen historiallinen tieto.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava perustietojen (aika, paikka, tarkoitus) osalta. Ainoa epäselvyys liittyy vuosilukuun ja mahdolliseen yhteisjärjestäjään, mutta nämä eivät heikennä merkittävästi kokonaiskuvaa."
+    }
+  }
+}

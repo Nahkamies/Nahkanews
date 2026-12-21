@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kelan-yleistuen-ja-asumistuen-hakemuksissa-on-hairio",
+  "title": "Kelan yleistuen ja asumistuen hakemuksissa on häiriö työttömyysajan ilmoitusten tallennuksessa",
+  "summary": "Kelan yleistuen ja yleisen asumistuen hakemuksissa on häiriö, joka estää työttömyysajan ilmoituksen tallentamisen osalta asiakkaista. Häiriö koskee noin 20 000–24 000 henkilöä, joiden ilmoitusjakso päättyy tänään tai huomenna, mukaan lukien sovitellun työttömyysetuuden saajat. Jotta yleistuki voitaisiin maksaa ennen joulua keskiviikkona, ilmoitus on saatava jätettyä tänään kello 18 mennessä. Mikäli lomake ei toimi, Kela ohjeistaa jättämään ilmoituksen Oma Kela -palvelun viestillä kertomalla palautuspäivän ja työttömyystilanteen maksujakson aikana. Häiriön kestosta ei ole annettu arviota.",
+  "created_at": "2026-12-21T16:05:07Z",
+  "date": "2026-12-21",
+  "time": "17:31",
+  "published_at": "2026-12-21T17:31:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_c1415595.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "17:31",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289295211&src=rss",
+      "text": "Kela kertoo häiriöstä – Näin yleistukea kannattaa hakea ennen joulua\nYleistuen ja yleisen asumistuen hakemuksessa on häiriö, kertoo Kela sivuillaan. Työttömyysajan ilmoituksen tallennus ei onnistu osalla asiakkaista.\nKelan viestinnästä kerrotaan STT:lle sähköpostitse, että häiriö koskee vain asiakkaita, joilla työttömyysajan ilmoituksen jakso päättyy tänään tai huomenna.\nTyöttömien lisäksi häiriö koskee henkilöitä, joilla on soviteltu työttömyysetuus maksussa eli he ovat esimerkiksi osa-aikatyössä ja saavat sen lisäksi työttömyysetuutta.\nKelan mukaan työttömyysajan ilmoituksia jätetään päivittäin noin 10 000–12 000 kappaletta. Kelan asiakkaita, joita häiriö koskee, on siis suunnilleen 20 000–24 000.\nJos työttömyysajan ilmoituksen pääsee täyttämään tänään kello 18:aan mennessä, yleistuki pyritään Kelan sivujen mukaan maksamaan keskiviikkona eli ennen joulua.\nJos työttömyysajan ilmoitus ei toimi, asiakkaat voivat Kelan mukaan jättää ilmoituksen myös Oma Kela -palvelun viestillä. Kela neuvoo kertomaan viestissä, mikä on työttömyysajan ilmoituksesi palautuspäivä ja työttömyystilanteesi maksujakson aikana.\nKela ei ole antanut arvioita häiriön kestosta.",
+      "original_title": "Kela kertoo häiriöstä – Näin yleistukea kannattaa hakea ennen joulua (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-21_c1415595.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää Kelan antamaa ajankohtaista tietoa häiriöstä ja ohjeita sen kiertämiseksi.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää Kelan antamaa ajankohtaista tietoa häiriöstä ja ohjeita sen kiertämiseksi."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yleistuen ja yleisen asumistuen hakemuksessa on häiriö, joka estää työttömyysajan ilmoituksen tallentamisen osalla asiakkaista.",
+        "Häiriö koskee asiakkaita, joiden työttömyysajan ilmoituksen jakso päättyy tänään tai huomenna, sekä soviteltua työttömyysetuutta saavia.",
+        "Kelan mukaan työttömyysajan ilmoituksia jätetään päivittäin noin 10 000–12 000 kappaletta.",
+        "Häiriön arvioidaan koskevan suunnilleen 20 000–24 000 Kelan asiakasta.",
+        "Jos työttömyysajan ilmoituksen saa täytettyä tänään kello 18:aan mennessä, yleistuki pyritään maksamaan keskiviikkona."
+      ],
+      "queries": [
+        "Kela yleistuki asumistuki hakemus häiriö",
+        "Kela työttömyysajan ilmoitus tallennusongelma",
+        "Kela työttömyysajan ilmoitusten päivittäinen määrä",
+        "Kela häiriö työttömyysajan ilmoitus asiakasmäärä",
+        "Kela yleistuki maksupäivä työttömyysajan ilmoitus"
+      ],
+      "results": [
+        {
+          "title": "Yleistuen ja yleisen asumistuen hakemuksessa on ... - Kela",
+          "url": "https://www.kela.fi/hairiotiedote/yleistuen-ja-yleisen-asumistuen-hakemisessa-on-havaittu-hairio",
+          "snippet": "1 day ago · Yleistuen ja yleisen asumistuen hakemus on osittain poissa käytöstä häiriön vuoksi. Häiriö alkoi 21.12. klo 00:06, ja sen syytä selvitetään parhaillaan. Pahoittelemme häiriöstä aiheutuvaa haittaa. Kelan tekninen tuki tekninentuki@kela.fi"
+        },
+        {
+          "title": "OmaKelassa häiriö – yleistuen ja yleisen asumistuen hakemus ...",
+          "url": "https://arkisuomi.fi/omakela-hairio-yleistuki-yleinen-asumistuki/",
+          "snippet": "16 hours ago · OmaKelan yleistuen ja yleisen asumistuen hakemus toimii vain osittain. Katso, miten voit hakea tukea, jos verkkoasiointi ei onnistu."
+        },
+        {
+          "title": "Työttömyysajan ilmoituksessa häiriö | Ajankohtaista | Kela",
+          "url": "https://www.kela.fi/ajankohtaista/tyottomyysajan-ilmoituksessa-hairio",
+          "snippet": "16 hours ago · Kelan yleistuen ja yleisen asumistuen hakemuksessa on häiriö. Työttömyysajan ilmoituksen tallennus ei onnistu osalla asiakkaista."
+        },
+        {
+          "title": "Kela myöntää: Joulurahoja saattaa jäädä maksamatta ...",
+          "url": "https://yle.fi/a/74-20263499",
+          "snippet": "16 hours ago · Kela: osa saattaa jäädä ilman rahoja Kelan tiedotteen mukaan tavoitteena on, että virheilmoituksen saavat asiakkaat ehtivät tekemään ilmoituksen vielä tämän päivän aikana. Jos työttömyysajan ilmoituksen pääsee täyttämään maanantaina ennen kello kuutta, yleistuki pyritään maksamaan keskiviikkona."
+        },
+        {
+          "title": "Kela ei toimi? Tämänhetkiset ongelmat ja katkokset | FI",
+          "url": "https://downdetector.fi/ei-toimi/kela/",
+          "snippet": "Reaaliaikaiset ongelmat ja katkokset palvelussa Kela. Eikö Kela toimi? Täällä näet, mitä on meneillään."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 vahvistavat, että yleistuen ja yleisen asumistuen hakemuksessa on häiriö ja työttömyysajan ilmoituksen tallennus ei onnistu osalla asiakkaista. Lähde 4 tukee väitettä, että maanantaina klo 18 mennessä jätetyt ilmoitukset pyritään maksamaan keskiviikkona.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista artikkelin yksityiskohtaisia lukuja (asiakasmääriä 20 000–24 000) tai tarkkaa kohderyhmää (soviteltu etuus). Nämä tiedot on artikkelissa merkitty STT:n sähköpostivastauksiin.\n3. **Puutteet:** Lähde 1 mainitsee häiriön alkamisajankohdan (21.12. klo 00:06) ja teknisen tuen sähköpostiosoitteen, joita alkuperäisessä artikkelissa ei mainita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä ja vahvistavat saman teknisen ongelman.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se perustuu Kelan tiedotteisiin ja STT:n tiedusteluihin, ja sen keskeiset faktat täsmäävät muiden lähteiden kanssa. Yksityiskohtaisemmat tiedot (kuten asiakasmäärät) ovat tyypillisiä uutisartikkeleille, joissa on käytetty suoraa viestintää organisaation kanssa."
+    }
+  }
+}

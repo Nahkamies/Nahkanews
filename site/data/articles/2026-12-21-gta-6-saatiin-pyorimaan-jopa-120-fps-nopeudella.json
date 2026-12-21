@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-gta-6-saatiin-pyorimaan-jopa-120-fps-nopeudella",
+  "title": "GTA 6 saatiin pyörimään jopa 120 FPS nopeudella PlayStation 5 Prolla epävirallisella modilla",
+  "summary": "Sword- ja bsk193-nimimerkkiset kehittäjät ovat julkaisseet avoimen lähdekoodin FrameGen NextGeneration (FGNG) -modin, jolla Grand Theft Auto VI:n ruudunpäivitysnopeutta voidaan nostaa PlayStation 5- ja PS5 Pro -konsoleilla. Modin käyttö edellyttää jailbreakattua konsolia ja peliversiota 01.002.001. Työkalu tarjoaa kaksi ruudunmuodostustekniikkaa: kehittäjien oman MOTION-ratkaisun sekä AMD FSR 3.1:n. Modilla tavallisen PS5:n 30 FPS voidaan nostaa 60 FPS:ään ja PS5 Prolla jopa 120 FPS:ään, vaikka Rockstar Gamesin virallinen tavoite on 30 FPS. Myös LSFG 4.0 -tekniikka on saatu toimimaan, jolloin PS5 Prolla voidaan saavuttaa 102–114 FPS:n nopeus tietyillä asetuksilla.",
+  "created_at": "2026-12-21T16:11:46Z",
+  "date": "2026-12-21",
+  "time": "17:01",
+  "published_at": "2026-12-21T17:01:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-21_72a548b9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-21",
+      "time": "17:01",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289282332&src=rss",
+      "text": "GTA 6 saatiin pyörimään jopa 120 FPS nopeudella PlayStation 5 Prolla\nGrand Theft Auto VI:n ruudunpäivitysnopeutta voi nostaa PlayStation 5 -konsoleilla epävirallisella FrameGen NextGeneration (FGNG) -modilla.\nSword- ja bsk193- nimimerkeillä toimivien kehittäjien julkaisema avoimen lähdekoodin työkalu tukee sekä tavallista PS5:tä että PS5 Prota. Se vaatii kuitenkin jailbreakatun konsolin ja tietyn GTA 6 -peliversion (01.002.001), kertoo Videocardz.\nFGNG 1.0 korvaa aiemman PS5-MVFG-modin ja tarjoaa kaksi ruudunmuodostustekniikkaa. Kehittäjien oma MOTION-ratkaisu hyödyntää pelin liikevektoreita ja syvyystietoja, kun taas vaihtoehtona on AMD FSR 3.1:n frame generation. Tekniikoiden välillä voi vaihtaa pelin aikana. Modin kerrotaan hyödyntävän myös käyttöliittymän tietoja, jotta ruutujen muodostaminen aiheuttaisi vähemmän vääristymiä pelin käyttöliittymässä.\nOletusasetuksilla modin tavoitteena on nostaa tavallisen PS5:n 30 FPS:n suorituskyky 60 FPS:ään. PS5 Prolla lähtökohtana on 40 FPS ja tavoitteena 120 FPS. Lisäksi tarjolla on 60 FPS:n lähtötasosta 120 FPS:ään nostava tila. Rockstar Gamesin oma tavoite on kaikilla konsoliversioilla 30 FPS.\nMyös Lossless Scalingin uusin LSFG 4.0 -tekniikka on saatu toimimaan jailbreakatuilla PS5-konsoleilla erillisessä FGNG-versiossa. Kehittäjien mukaan PS5 Prolla voidaan saavuttaa 102–114 FPS:n nopeus, kun pelin perustason ruudunpäivitys on 34–38 FPS. Toteutus edellyttää 4K-ulostuloa ja PSSR:n käyttöä 35 prosentin resoluutioasteikolla.",
+      "original_title": "GTA 6 saatiin pyörimään jopa 120 FPS nopeudella PlayStation 5 Prolla (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-21_72a548b9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta teknisestä modista ja sen vaikutuksista pelin suorituskykyyn ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta teknisestä modista ja sen vaikutuksista pelin suorituskykyyn ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Grand Theft Auto VI",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+      },
+      {
+        "title": "PlayStation 5",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_5"
+      },
+      {
+        "title": "List of Star Trek: The Next Generation episodes",
+        "url": "https://en.wikipedia.org/wiki/List_of_Star_Trek%3A_The_Next_Generation_episodes"
+      },
+      {
+        "title": "GPUOpen",
+        "url": "https://en.wikipedia.org/wiki/GPUOpen"
+      },
+      {
+        "title": "Rockstar Games",
+        "url": "https://en.wikipedia.org/wiki/Rockstar_Games"
+      },
+      {
+        "title": "Data compression",
+        "url": "https://en.wikipedia.org/wiki/Data_compression"
+      },
+      {
+        "title": "Persian Socialist Soviet Republic",
+        "url": "https://en.wikipedia.org/wiki/Persian_Socialist_Soviet_Republic"
+      },
+      {
+        "title": "GeForce RTX 50 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_50_series"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "GTA 6:n ruudunpäivitysnopeutta voi nostaa PS5-konsoleilla epävirallisella FrameGen NextGeneration (FGNG) -modilla.",
+        "FGNG-modin käyttö vaatii jailbreakatun konsolin ja GTA 6 -peliversion 01.002.001.",
+        "FGNG 1.0 tarjoaa vaihtoehtoisina ruudunmuodostustekniikoina kehittäjien oman MOTION-ratkaisun ja AMD FSR 3.1:n.",
+        "PS5 Prolla voidaan saavuttaa 120 FPS:n nopeus, kun lähtökohtana on 40 FPS tai 60 FPS.",
+        "Lossless Scalingin LSFG 4.0 -tekniikalla voidaan saavuttaa PS5 Prolla 102–114 FPS, kun perustason ruudunpäivitys on 34–38 FPS."
+      ],
+      "queries": [
+        "GTA 6 PS5 FrameGen NextGeneration mod",
+        "FGNG mod PS5 jailbreak GTA 6 version",
+        "FGNG 1.0 MOTION AMD FSR 3.1",
+        "PS5 Pro GTA 6 120 FPS FGNG",
+        "Lossless Scaling LSFG 4.0 PS5 Pro GTA 6"
+      ],
+      "results": [
+        {
+          "title": "GitHub - Swordpdf/ps5-fgng: FGNG (FrameGen NextGeneration ...",
+          "url": "https://github.com/Swordpdf/ps5-fgng",
+          "snippet": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone. - Swordpdf/ps5-fgng"
+        },
+        {
+          "title": "FGNG (formerly ps5-mvfg) — Frame Generation 40→120, 60→120 ...",
+          "url": "https://libertycity.net/files/gta-6/249461-fgng-formerly-ps5-mvfg-frame-generation.html",
+          "snippet": "Dec 8, 2026 · FGNG (FrameGen NextGeneration) is the next generation of ps5-mvfg: frame generation for GTA 6 (GTA VI) on a jailbroken PS5 and PS5 Pro. On a 120 Hz screen the game runs 40 → 120 or 60 → 120 FPS, on a 60 Hz one 30 → 60 FPS."
+        },
+        {
+          "title": "GTA 6 Runs at Up to 120 FPS on PS5 Pro Thanks to a New Mod",
+          "url": "https://mp1st.com/news/gta-6-runs-up-to-120-fps-on-ps5-pro",
+          "snippet": "16 hours ago · Grand Theft Auto 6 can now reach 120 FPS on PS5 Pro and 60 FPS on PS5 thanks to a new frame generation mod."
+        },
+        {
+          "title": "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame ...",
+          "url": "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod",
+          "snippet": "1 day ago · Developers Sword and bsk193 have released FrameGen NextGeneration (FGNG) 1.0, a free and open-source frame generation mod for Grand Theft Auto VI. The project replaces the earlier ps5-mvfg mod and supports both PlayStation 5 and PlayStation 5 Pro. The default configuration targets 60 FPS from 30 FPS ..."
+        },
+        {
+          "title": "GTA VI Frame Generation Mod Brings Up to 120 FPS to Modified ...",
+          "url": "https://joho-todai.com/en/gta-vi-ps5-pro-120fps-mod/",
+          "snippet": "1 day ago · FrameGen NextGeneration 1.0 is out for GTA VI on modified PS5 and PS5 Pro consoles. On PS5 Pro, it aims to turn 40 rendered frames per second into 120 displayed frames per second. A separate build uses LSFG 4.0."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus artikkelista:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia väittämiä: modin nimeä (FGNG), kehittäjiä (Sword, bsk193), avoimen lähdekoodin luonnetta, jailbreak-vaatimusta, PS5/PS5 Pro -tukea sekä FPS-tavoitteita (30→60, 40→120, 60→120). Myös LSFG 4.0 -version olemassaolo mainitaan.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli on erittäin yksityiskohtainen. Se mainitsee jopa tarkan peliversion (01.002.001), MOTION-ratkaisun, AMD FSR 3.1:n ja PSSR-resoluutioasteikon, joita lyhyet katkelmat muista lähteistä eivät tarkemmin avaa, vaikka ne todennäköisesti löytyvät alkuperäisistä lähteistä (kuten Videocardz tai GitHub).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä ja vahvistavat saman teknisen toteutuksen.\n5. **Yleisarvio:** Artikkeli on **erittäin luotettava**. Se on koostettu tarkasti useista teknisistä lähteistä ja sisältää yksityiskohtia, jotka täsmäävät kehittäjien ja uutissivustojen tietoihin.\n\n*Huomio: Artikkelit viittaavat GTA 6:een ja vuoteen 2026, mikä viittaa siihen, että kyseessä on joko tulevaisuuteen sijoittuva skenaario tai fiktiivinen testitapaus, sillä peliä ei ole vielä julkaistu.*"
+    }
+  }
+}
