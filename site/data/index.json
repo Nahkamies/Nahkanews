@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T00:03:18Z",
-  "count": 818,
+  "generated_at": "2026-12-21T01:02:18Z",
+  "count": 820,
   "articles": [
+    {
+      "id": "2026-12-21-sisaltoa-ei-voida-tiivistaa-teknisen-virheen-vuoksi",
+      "title": "Sisältöä ei voida tiivistää teknisen virheen vuoksi",
+      "summary": "Annettu lähdemateriaali sisältää vain korruptoitunutta kuvatiedoston koodia (Exif-dataa), eikä siinä ole luettavaa tekstiä tai uutissisältöä, jonka pohjalta tiivistelmä voitaisiin kirjoittaa.",
+      "date": "2026-12-21",
+      "time": "02:30",
+      "published_at": "2026-12-21T02:30:00",
+      "created_at": "2026-12-21T01:01:42Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "MIELIPIDE"
+    },
+    {
+      "id": "2026-12-21-iran-sulkee-virastot-ja-oppilaitokset-vakavan-kaasupulan",
+      "title": "Iran sulkee virastot ja oppilaitokset vakavan kaasupulan vuoksi",
+      "summary": "Iranin hallitus sulkee tiistaina virastot ja julkiset laitokset, ja opetus siirtyy etämuotoon maanlaajuisen kaasupulan vuoksi. Kyseessä on joulukuun kolmas sulku, joka vaikuttaa laajasti talouteen ja on jättänyt tuhannet tehdastyöläiset työttömyyteen. Energiapulaa ovat pahentaneet talvinen kysynnän kasvu, kansainväliset pakotteet sekä Israelin maaliskuussa tekemä isku South Parsin kaasukentälle, joka aiheutti 11 prosentin vajeen. Yhdysvaltain valtiovarainministeri Scott Bessent syyttää kriisistä Iranin hallinnon korruptiota ja vääriä prioriteetteja, kuten ydinaseohjelmaa ja sijaissotia.",
+      "date": "2026-12-21",
+      "time": "02:15",
+      "published_at": "2026-12-21T02:15:00",
+      "created_at": "2026-12-21T01:02:18Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-21-nuorehko-mies-kuoli-henkiloauton-ulosajossa-pieksamaella",
       "title": "Nuorehko mies kuoli henkilöauton ulosajossa Pieksämäellä sunnuntai-iltana",

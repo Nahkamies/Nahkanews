@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-iran-sulkee-virastot-ja-oppilaitokset-vakavan-kaasupulan",
+  "title": "Iran sulkee virastot ja oppilaitokset vakavan kaasupulan vuoksi",
+  "summary": "Iranin hallitus sulkee tiistaina virastot ja julkiset laitokset, ja opetus siirtyy etämuotoon maanlaajuisen kaasupulan vuoksi. Kyseessä on joulukuun kolmas sulku, joka vaikuttaa laajasti talouteen ja on jättänyt tuhannet tehdastyöläiset työttömyyteen. Energiapulaa ovat pahentaneet talvinen kysynnän kasvu, kansainväliset pakotteet sekä Israelin maaliskuussa tekemä isku South Parsin kaasukentälle, joka aiheutti 11 prosentin vajeen. Yhdysvaltain valtiovarainministeri Scott Bessent syyttää kriisistä Iranin hallinnon korruptiota ja vääriä prioriteetteja, kuten ydinaseohjelmaa ja sijaissotia.",
+  "created_at": "2026-12-21T01:02:18Z",
+  "date": "2026-12-21",
+  "time": "02:15",
+  "published_at": "2026-12-21T02:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_e01db71f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "02:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289010479&src=rss",
+      "text": "Iran paniikissa – Energiapula uhkaa, hallinto kiinni\nIranin hallitus sulkee tiistaina virastot ja julkiset laitokset maata uhkaavan kaasupulan takia, kertoo yhdysvaltalaismedia CBS.\nKoko maan kattava sulku järjestetään jo kolmatta kertaa joulukuun aikana.\nMaanlaajuiset sulkutoimet vaikuttavat opetukseen: koulutunnit ja yliopistoluennot järjestetään tiistaina etänä.\nOsa maan pankeista avaa ovensa sulusta huolimatta. Kaupat saavat olla auki, mutta osa kauppiaista on huomannut aiempien sulkujen hidastaneen kaupankäyntiä.\nSota pahentaa vajetta\nIranilla on maailman toiseksi suurimmat kaasuvarannot, mutta maa on siitä huolimatta toistuvasti kärsinyt energiapulasta viime vuosina. Pula näyttäytyy selkeimmin talvella, kun kysyntä kasvaa. Sääolosuhteiden lisäksi maan tilanteeseen ovat vaikuttaneet tänä vuonna kansainväliset pakotteet.\nIsraelin tekemä isku Iranin South Parsin luonnonkaasukentälle Iranin sodan alkupuolella maaliskuussa on aiheuttanut 11 prosentin kaasuvajeen talveksi, kertoo yhdysvaltalaislehti The Wall Street Journal.\nKaasun puute näkyy kaikkialla\nKaasupula näkyy Iranissa laajasti ja maan talous sakkaa. Sadattuhannet tehdastyöläiset ovat jääneet ilman töitä, kun tehtaita on suljettu sähköpulan takia.\n– Kaikki iranilaiset käyttävät kaasua ruoanlaitossa, lämmityksessä ja jopa suihkussa käymiseen, sanoo Iranin energiavientiyhtiöitä edustavan liiton edustaja Hamid Hosseini WSJ:n haastattelussa.\nIranilaiset kärsivät, paikalliset viranomaiset myöntävät. Iranin parlamentin puhemies Mohammad Ghalibaf kehotti syksyllä maata leikkaamaan energiankulutustaan. Ensimmäinen varapresidentti Mohammad Reza Aref on varoittanut kaasupulasta viitaten sodan aiheuttamiin tuhoihin.\nUSA:n Bessentiltä kova tuomio\nYhdysvaltain valtiovarainministeri Scott Bessent syyttää sulkutoimiin eskaloituneesta energiapulasta Iranin hallitusta.\n– Iran on käyttänyt vuosikymmeniä prioritisoimalla ydinasehaaveensa ja sijaissodat oman kansansa tarpeiden sijaan. Nyt, kun koulut sulkeutuvat ja kodit pimenevät kaasukriisin keskellä, Iranin kansa maksaa hallintonsa korruptiosta, huonosta johtamisesta ja vääristä prioriteeteista, Bessent kirjoitti X-viestialustalla sunnuntaina.",
+      "original_title": "Iran paniikissa – Energiapula uhkaa, hallinto kiinni (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-21_e01db71f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti ajankohtaisesta tapahtumasta ja käyttää lähteinä uutismedioita sekä virallisia henkilöitä ilman kirjoittajan omaa tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti ajankohtaisesta tapahtumasta ja käyttää lähteinä uutismedioita sekä virallisia henkilöitä ilman kirjoittajan omaa tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "CBS",
+        "url": "https://en.wikipedia.org/wiki/CBS"
+      },
+      {
+        "title": "The Wall Street Journal",
+        "url": "https://en.wikipedia.org/wiki/The_Wall_Street_Journal"
+      },
+      {
+        "title": "South Pars/North Dome Gas-Condensate field",
+        "url": "https://en.wikipedia.org/wiki/South_Pars%2FNorth_Dome_Gas-Condensate_field"
+      },
+      {
+        "title": "Female body shape",
+        "url": "https://en.wikipedia.org/wiki/Female_body_shape"
+      },
+      {
+        "title": "Mohammad Bagher Ghalibaf",
+        "url": "https://en.wikipedia.org/wiki/Mohammad_Bagher_Ghalibaf"
+      },
+      {
+        "title": "Mohammad Reza Aref",
+        "url": "https://en.wikipedia.org/wiki/Mohammad_Reza_Aref"
+      },
+      {
+        "title": "Scott Bessent",
+        "url": "https://en.wikipedia.org/wiki/Scott_Bessent"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iranin hallitus sulkee tiistaina virastot ja julkiset laitokset kaasupulan vuoksi.",
+        "Kyseessä on jo kolmas koko maan kattava sulku joulukuun aikana.",
+        "Koulutunnit ja yliopistoluennot järjestetään tiistaina etänä.",
+        "Israelin isku South Parsin kaasukentälle on aiheuttanut 11 prosentin kaasuvajeen talveksi.",
+        "Sadattuhannet tehdastyöläiset on jäänyt ilman töitä tehtaiden sulkeuduttua sähköpulan vuoksi."
+      ],
+      "queries": [
+        "Iran government office closures gas shortage",
+        "Iran nationwide closures December",
+        "Iran schools universities remote learning Tuesday",
+        "Israel strike South Pars gas field shortage",
+        "Sadattuhannet factory closures power shortage"
+      ],
+      "results": [
+        {
+          "title": "Iran Shifts Schools to Remote Learning Until December 21",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/11/3770118/iran-shifts-schools-to-remote-learning-until-december-21",
+          "snippet": "Dec 11, 2026 · TEHRAN (Tasnim) – Schools in several Iranian provinces and all universities in Tehran Province will switch to remote learning through December 21 amid concerns over the spread of influenza and the need to manage energy consumption."
+        },
+        {
+          "title": "Iran extends remote university teaching — CASRAI",
+          "url": "https://casrai.org/news/iran-universities-remote-teaching-energy-closures-december-2026",
+          "snippet": "Dec 12, 2026 · Tehran orders remote university teaching for December 12-21, closes dormitories and directs lecturers needing campus facilities to administrative buildings."
+        },
+        {
+          "title": "Iran shifts schools and universities online, closes ...",
+          "url": "https://www.jfeed.com/latest-news/iran-shifts-schools-and-universities-online-closes-government-offices-to-save-fu-63350",
+          "snippet": "1 day ago · Iran shifts schools and universities online, closes government offices to save fuel Schools and universities across Iran will switch to online classes on Tuesday, December 22. The cabinet is closing all government offices and state-run centres nationwide to conserve fuel, though some banks will stay open. It is the second such shutdown this month."
+        },
+        {
+          "title": "Several Iranian provinces shutter schools and universities to ...",
+          "url": "https://www.timesofisrael.com/several-iranian-provinces-shutter-schools-and-universities-to-save-energy/",
+          "snippet": "Dec 10, 2026 · Several Iranian provinces shutter schools and universities to save energy In-person learning will be suspended for at least 10 days and continue online as a harsh US pressure campaign leaves Iran ..."
+        },
+        {
+          "title": "Iran shifts all schools to remote learning nationwide | Iran ...",
+          "url": "https://www.iranintl.com/en/202604167470",
+          "snippet": "Apr 16, 2026 · Iran will keep schools across the country operating online until further notice, an education ministry spokesperson said on Thursday. All levels and grades would continue with virtual learning, Ali Farhadi said, adding that any decision to resume in-person classes would be announced at least three days in advance to students and parents."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n**1. Tuetut väittämät:**\nLähteet tukevat väitteitä virastojen sulkemisesta, koulujen ja yliopistojen siirtymisestä etäopetukseen sekä siitä, että osa pankeista pysyy auki. Myös energian säästäminen on mainittu syynä.\n\n**2. Ristiriidat:**\n*   **Sulkujen määrä:** Artikkeli väittää sulkujen olevan kolmas joulukuussa, kun taas Lähde 3 puhuu toisesta.\n*   **Syy:** Artikkeli korostaa sotaa ja iskuja kaasukentälle. Lähteet mainitsevat energian säästämisen, USA:n painostuksen (Lähde 4) ja jopa influenssan (Lähde 1).\n\n**3. Puuttuvat tiedot:**\nLähteissä mainitaan influenssa energian säästämisen rinnalla syynä etäopetukseen, mitä alkuperäinen artikkeli ei mainitse.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat pääpiirteissään yhteneviä etäopetuksesta ja säästötavoitteista, mutta ne eroavat syy-seuraussuhteiden painotuksissa (terveys vs. energia).\n\n**5. Yleisarvio:**\nArtikkeli on **epäluotettava**. Se rakentaa dramaattisen narratiivin \"paniikista\" ja sotatuhoista (South Pars -isku), joille ei löydy tukea annetuista lähteistä. Artikkeli vaikuttaa yhdistelevän todellisia hallinnollisia toimia (etäopetus) spekulatiiviseen tai vahvistamattomaan poliittiseen kontekstiin. Lisäksi päivämäärät lähteissä (vuosi 2026) viittaavat joko virheisiin tai fiktiiviseen kontekstiin."
+    }
+  }
+}
