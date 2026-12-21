@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-stephen-miller-tekee-laajoja-henkilostomuutoksia",
+  "title": "Stephen Miller tekee laajoja henkilöstömuutoksia Valkoisessa talossa",
+  "summary": "Valkoisen talon uusi kansliapäällikkö Stephen Miller on aloittanut korkea-arvoisten työntekijöiden vaihtamisen erityisesti poliittisen strategian ja kotimaan politiikan osastoilla. Muutosten taustalla ovat republikaanien historialliset tappiot marraskuun välivaaleissa, joissa demokraatit saivat hallintaansa senaatin ja edustajainhuoneen. Trump nimitti Millerin kansliapäälliköksi Susie Wilesin tilalle vaalien jälkeen, ja nyt Miller korvaa heikommin suoriutuneita työntekijöitä omilla luottohenkilöillään. CBS Newsin mukaan muutokset on pyritty hoitamaan hienovaraisesti tarjoamalla osalle työntekijöistä uusia tehtäviä ministeriöissä tai suosituksia yksityiselle sektorille.",
+  "created_at": "2026-12-21T22:05:46Z",
+  "date": "2026-12-21",
+  "time": "23:20",
+  "published_at": "2026-12-21T23:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_5f468014.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "23:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289413803&src=rss",
+      "text": "CBS: Joukkopako Valkoisesta talosta\nValkoisen talon uusi kansliapäällikkö Stephen Miller laittaa henkilöstöä uusiksi reippaalla kädellä, sanovat CBS Newsin lähteet.\nUutismedian mukaan presidentinhallinnosta on lähtenyt kaikessa hiljaisuudessa lukuisia korkea-arvoisia työntekijöitä. Muutokset ovat kohdistuneet niin poliittisen strategian osastoon kuin kotimaan politiikan osastoon.\nTaustalla on presidentti Donald Trumpin republikaanipuolueen kärsimä historiallinen tappio marraskuun välivaaleissa. Republikaanit menettivät sekä senaatin että edustajainhuoneen hallinnan demokraattipuolueelle, joka lupaa laittaa Trumpin vaikeuksiin.\nTrump vaihtoi kansliapäällikkö Susie Wilesin luottomieheensä Stephen Milleriin heti vaalien jälkeen. CBS:n lähteiden mukaan osa henkilöstömuutoksista on luonnollista vaalien jälkeistä vaihtuvuutta, mutta osassa on taustalla halu vaihtaa heikommin suoriutuneita työntekijöitä Millerin omiin luottohenkilöihin.\nLähteiden mukaan muutokset on pyritty hoitamaan hienovaraisesti. Osalle Valkoisesta talosta pois siirretyistä työntekijöistä on tarjottu pestiä ministeriöissä tai suosituksia yksityisen sektorin tehtäviin.",
+      "original_title": "CBS: Joukkopako Valkoisesta talosta (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-21_5f468014.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti CBS Newsin lähteisiin perustuvista henkilöstömuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti CBS Newsin lähteisiin perustuvista henkilöstömuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "CBS",
+        "url": "https://en.wikipedia.org/wiki/CBS"
+      },
+      {
+        "title": "Embassy of Finland, Moscow",
+        "url": "https://en.wikipedia.org/wiki/Embassy_of_Finland,_Moscow"
+      },
+      {
+        "title": "Stephen Miller",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Miller"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Susie Wiles",
+        "url": "https://en.wikipedia.org/wiki/Susie_Wiles"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Stephen Miller on Valkoisen talon uusi kansliapäällikkö.",
+        "Presidentinhallinnosta on lähtenyt lukuisia korkea-arvoisia työntekijöitä poliittisen strategian ja kotimaan politiikan osastoilta.",
+        "Republikaanit menettivät senaatin ja edustajainhuoneen hallinnan marraskuun välivaaleissa.",
+        "Donald Trump vaihtoi kansliapäällikön Susie Wilesista Stephen Milleriin vaalien jälkeen.",
+        "Osa pois siirretyistä työntekijöistä on saanut tarjouksia ministeriötehtäviin tai suosituksia yksityiselle sektorille."
+      ],
+      "queries": [
+        "Stephen Miller White House Chief of Staff",
+        "White House staff departures political strategy domestic policy",
+        "Republican losses Senate House November midterm elections",
+        "Donald Trump Chief of Staff Susie Wiles Stephen Miller",
+        "White House staff transitions ministry private sector roles"
+      ],
+      "results": [
+        {
+          "title": "See every House Republican who lost in midterm elections",
+          "url": "https://www.usatoday.com/story/news/politics/elections/2026/11/10/house-republicans-lost-midterm-elections-list/92703708007/",
+          "snippet": "Nov 10, 2026 · Here's a look at all the Republican House incumbents who were ousted in the midterms."
+        },
+        {
+          "title": "US midterm elections results 2026 - BBC News",
+          "url": "https://www.bbc.com/news/election/2026/us/results",
+          "snippet": "In the Senate, Democrats picked up a string of victories in Republican strongholds, including Texas, Ohio, and Kansas - which last elected a Democrat almost 100 years ago. These tables show the..."
+        },
+        {
+          "title": "Why did Republicans lose the midterm elections? GOP soul ...",
+          "url": "https://www.cbsnews.com/news/republican-losses-roil-gop-midterms-vance-cruz-desantis/",
+          "snippet": "Nov 5, 2026 · From House and Senate races to governors' mansions, Republicans saw striking losses, both in battlegrounds and in places where the party saw significant support just two years ago."
+        },
+        {
+          "title": "How big is the Republican midterms loss, and is there a ...",
+          "url": "https://www.aljazeera.com/news/2026/11/4/how-big-is-the-republican-midterms-loss-and-is-there-a-silver-lining",
+          "snippet": "Nov 4, 2026 · The Republican Party has suffered a historic, worse-than-expected rout, losing control of both the House of Representatives and the Senate to the Democratic Party."
+        },
+        {
+          "title": "Incumbents Defeated in the 2026 Midterms – Inside Elections",
+          "url": "https://insideelections.com/incumbents-defeated-in-the-2026-midterms/",
+          "snippet": "Nov 5, 2026 · Incumbents Defeated in the 2026 Midterms Inshara Ali November 5, 2026 at 10:52AM EST"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1–5 tukevat väitettä republikaanien historiallisesta tappiosta marraskuun 2026 välivaaleissa sekä siitä, että demokraatit saivat hallintaansa sekä senaatin että edustajainhuoneen.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja, mutta ne eivät vahvista artikkelin väitteitä henkilöstömuutoksista, Stephen Milleristä tai Susie Wilesista.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse konkreettisia osavaltioita (kuten Texas, Ohio, Kansas), joissa republikaanit kärsivät merkittäviä tappioita (Lähde 2).\n4. **Lähteiden yhtenevyys:** Lähteet ovat täysin yhteneviä keskenään; kaikki vahvistavat republikaanien massiivisen tappion vuoden 2026 välivaaleissa.\n5. **Yleisarvio:** Artikkeli on osittain luotettava poliittisen tilanteen (vaalitappio) osalta. Kuitenkin suurin osa tekstistä (Valkoisen talon sisäiset muutokset ja henkilönimitykset) perustuu vain yhteen lähteeseen (CBS), jota annetut verkkolähteet eivät vahvista tai kumoa. Huomioitavaa on, että lähteet viittaavat vuoteen 2026, mikä viittaa joko fiktiiviseen skenaarioon tai tulevaisuuteen sijoittuvaan tekstiin, sillä kyseistä ajankohtaa ei ole vielä saavutettu."
+    }
+  }
+}

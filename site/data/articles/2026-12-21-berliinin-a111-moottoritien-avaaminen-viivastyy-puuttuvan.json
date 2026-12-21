@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-berliinin-a111-moottoritien-avaaminen-viivastyy-puuttuvan",
+  "title": "Berliinin A111-moottoritien avaaminen viivästyy puuttuvan suojakaiteen vuoksi",
+  "summary": "Berliinin luoteisen kehätien ja keskustan välisen A111-moottoritien 23 kilometrin pätkä pysyy suljettuna, vaikka rautatiesillan rakennustyöt valmistuivat 30. huhtikuuta 2025. Syynä on noin metrin mittainen puutos suojakaiteessa, jota ei voida asentaa takaisin nykyisten turvallisuusmääräysten vuoksi. Tämän seurauksena noin sata metriä uutta kaidetta on suunniteltava ja asennettava, ja suunnittelun on määrä valmistua tammikuun puoliväliin 2027 mennessä. Liikenteen odotetaan palaavan aikaisintaan maaliskuun lopussa 2027, mutta talvisää voi aiheuttaa vielä lisäviivästyksiä.",
+  "created_at": "2026-12-21T22:02:58Z",
+  "date": "2026-12-21",
+  "time": "23:55",
+  "published_at": "2026-12-21T23:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-21_6437ac56.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-21",
+      "time": "23:55",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3289423591&src=rss",
+      "text": "Kaaos.\nNäin berliiniläiset kuvailevat moottoritie A111:n remonttia.\nKyseessä on 23 kilometriä pitkä pätkä, joka yhdistää Berliinin luoteisen kehätien kaupungin keskustan kehätiehen.\nPohjois-Berliinissä sijaitseva moottoritien osuus suljettiin maaliskuussa 2023, koska tien yli rakennettiin rautatiesiltaa.\nRakennustyöt valmistuivat 30. huhtikuuta 2025. Rakennustelineet purettiin, mutta liikenne ei edelleenkään kulkenut. Moottoritie pysyi suljettuna, eikä kukaan tiennyt miksi.\nNyt syy sululle paljastui: moottoritieltä puuttuu reilun metrin verran suojakaidetta.\nAsia nousi esiin, kun kristillisdemokraattien (CDU) edustaja Felix Schönebeck ärähti tilanteesta, Bild kertoo.\n– Aluksi kerrottiin, että ainoastaan suojakaiteen asentaminen oli enää tekemättä, Schönebeck sanoo.\nSchönebeck on tuohtunut byrokratian järjettömyydestä.\n– Ihannetilanteessa silta valmistuisi ja suojakaide asennettaisiin takaisin paikalleen. Tiesulkua ei olisi tarvittu, jos asiaa olisi aikanaan ajateltu etukäteen. Sen sijaan nukuttiin.\nRakennustöiden yhteydessä siltapilarin molemmilta puolilta poistettiin noin metrin pätkä suojakaidetta. Koska vanha kaide ei enää täytä nykyisiä turvallisuusmääräyksiä, sitä ei saa asentaa takaisin.\nSen sijaan uutta kaidetta on rakennettava noin sata metriä.\nUuden suojakaiteen suunnittelun on määrä valmistua tammikuun 2027 puoliväliin mennessä.\nSen jälkeen Saksan moottoriteistä vastaava Autobahn GmbH tarvitsee noin kaksi viikkoa suunnitelman hyväksymiseen.\nVarsinaisen asennustyön arvioidaan kestävän kaksi viikkoa.\nBildin mukaan on kuitenkin epävarmaa, pääseekö liikenne kulkemaan jälleen maaliskuun lopussa, sillä liikenneviranomaiset varoittavat talvisään mahdollisesti aiheuttamista viivästyksistä.",
+      "original_title": "Moottoritien valmistuminen viivästyy ainakin pari vuotta metrin mittaisen ongelman takia (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-21_6437ac56.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tietystä tapahtumasta ja viivästyksestä, ja se käyttää lähteinä ulkopuolisia tahoja (Bild, CDU:n edustaja).",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tietystä tapahtumasta ja viivästyksestä, ja se käyttää lähteinä ulkopuolisia tahoja (Bild, CDU:n edustaja)."
+    },
+    "wikipedia": [
+      {
+        "title": "A111",
+        "url": "https://en.wikipedia.org/wiki/A111"
+      },
+      {
+        "title": "Roman Schatz",
+        "url": "https://en.wikipedia.org/wiki/Roman_Schatz"
+      },
+      {
+        "title": "Christian Democratic Union of Germany",
+        "url": "https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany"
+      },
+      {
+        "title": "Felix Schönebeck",
+        "url": "https://en.wikipedia.org/wiki/Felix_Sch%C3%B6nebeck"
+      },
+      {
+        "title": "Bild",
+        "url": "https://en.wikipedia.org/wiki/Bild"
+      },
+      {
+        "title": "Autobahn",
+        "url": "https://en.wikipedia.org/wiki/Autobahn"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Moottoritie A111:n 23 kilometrin pätkä suljettiin maaliskuussa 2023 rautatiesillan rakentamisen vuoksi.",
+        "Rakennustyöt valmistuivat 30. huhtikuuta 2025, mutta tie pysyi suljettuna puuttuvan suojakaiteen vuoksi.",
+        "Vanhaa suojakaidetta ei voida asentaa takaisin nykyisten turvallisuusmääräysten vuoksi, vaan noin sata metriä uutta kaidetta on rakennettava.",
+        "Uuden suojakaiteen suunnittelun on määrä valmistua tammikuun 2027 puoliväliin mennessä.",
+        "Autobahn GmbH tarvitsee suunnitelman hyväksymiseen noin kaksi viikkoa ja varsinaisen asennustyön arvioidaan kestävän kaksi viikkoa."
+      ],
+      "queries": [
+        "Moottoritie A111 sulkeminen maaliskuu 2023 rautatiesilta",
+        "A111 rautatiesillan rakennustyöt huhtikuu 2025",
+        "A111 suojakaide turvallisuusmääräykset asennus",
+        "A111 uuden suojakaiteen suunnittelu tammikuu 2027",
+        "Autobahn GmbH A111 suojakaide hyväksyntä asennus"
+      ],
+      "results": [
+        {
+          "title": "Valtatie 1 – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Valtatie_1",
+          "snippet": "Vuosien 1956 ja 2009 välisenä aikana rakennettiin Helsingin ja Turun välille vaiheittain moottoritie. Sen ensimmäinen osuus Helsingin Munkkiniemestä Espoon Gumböleen valmistui joulukuussa 1962."
+        },
+        {
+          "title": "Suomen moottoritieverkko – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomen_moottoritieverkko",
+          "snippet": "Suunnitelmien muututtua tie on muutettu luokitukseltaan tavalliseksi tieksi ja on nykyiseltä nimeltään Länsi-Päijänteentie, ollen Suomen ainoa lakkautettu moottoritie."
+        },
+        {
+          "title": "Moottoritien valmistuminen viivästyy ainakin pari vuotta ...",
+          "url": "https://www.is.fi/autot/art-2000012493923.html",
+          "snippet": "22 hours ago · Näin berliiniläiset kuvailevat moottoritie A111:n remonttia. Kyseessä on 23 kilometriä pitkä pätkä, joka yhdistää Berliinin luoteisen kehätien kaupungin keskustan kehätiehen. Pohjois-Berliinissä sijaitseva moottoritien osuus suljettiin maaliskuussa 2023, koska tien yli rakennettiin ..."
+        },
+        {
+          "title": "Maaliskuu toi jo 120 km/h -nopeudet – mutta vain muutamille ...",
+          "url": "https://moottori.fi/uutinen/maaliskuu-toi-jo-120-km-h-nopeudet-mutta-vain-muutamille-valeille/",
+          "snippet": "Mar 3, 2025 · Vaikka talvi- ja pimeän ajan nopeusrajoitukset ovat vielä voimassa koko Suomessa, keväiset keliolosuhteet mahdollistavat osalla moottoriteistä siirtymäajan 120 km/h -nopeusrajoitusten käytön maaliskuun alusta. Siirtymäajan nopeusrajoitukset otettiin käyttöön seuraavilla vaihtuvien nopeusrajoitusten tieosuuksilla viime lauantaista 1.3. lähtien:"
+        },
+        {
+          "title": "Tietyillä moottoritieosuuksilla saa jo ajaa 120 km/hValtatie 1 – WikipediaSuomen moottoritieverkko – Wikipedia227 37th St, Des Moines, IA 50312 | Zillow",
+          "url": "https://www.is.fi/autot/art-2000009467058.html",
+          "snippet": "Mar 21, 2023 · Nopeusrajoitusten siirtymäaika otettiin käyttöön tiistaina. Se koskee tällä hetkellä E18-moottoritien vaihtuvien nopeusrajoitusten alueita välillä Turku–Vaalimaa. Nopeusrajoitusten siirtymäajan tieosuudet ovat valtatie 1 välillä Turku–Lohja ja valtatie 7 välillä Kehä III–Vaalimaa. Vuosien 1956 ja 2009 välisenä aikana rakennettiin Helsingin ja Turun välille vaiheittain moottoritie. Sen ensimmäinen osuus Helsingin Munkkiniemestä Espoon Gumböleen valmistui joulukuussa 1962. Suunnitel"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähde 3 tukee artikkelin alkua: kyseessä on Berliinin moottoritie A111, 23 kilometrin pätkä, joka yhdistää luoteisen kehätien keskustan kehätiehen ja suljettiin maaliskuussa 2023 rautatiesillan vuoksi.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin yksityiskohtien (kuten suojakaideongelman tai aikataulujen) kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet eivät mainitse suojakaideongelmaa, CDU:n Felix Schönebeckiä, Autobahn GmbH:ta tai vuoden 2027 aikataulua.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 4 ja 5 käsittelevät Suomen teitä ja nopeusrajoituksia, eivätkä ne liity Berliinin tilanteeseen. Vain Lähde 3 on yhtenevä alkuperäisen artikkelin kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä sen perustiedot täsmäävät Lähteeseen 3. Muut lähteet ovat epärelevantteja (aiheeltaan eri maata koskevia), joten ne eivät voi vahvistaa tai kumota artikkelin yksityiskohtaisempia väitteitä. Artikkeli on todennäköisesti tiivistelmä Bild-lehden uutisesta."
+    }
+  }
+}
