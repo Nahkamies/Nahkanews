@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-paikallisviranomaiset-haastavat-donald-trumpin-oikeuteen",
+  "title": "Paikallisviranomaiset haastavat Donald Trumpin oikeuteen Ontariojärven nimenmuutoksesta",
+  "summary": "Yhdysvaltain presidentti Donald Trump on muuttanut yhdysvaltalaisissa karttasovelluksissa Ontariojärven nimeksi Amerikkajärven, mikä on herättänyt vastustusta Monroen piirikunnassa ja Rochesterin kaupungissa. Paikallisviranomaiset ovat nostaneet kanteen nimenmuutosta vastaan väittäen sitä laittomaksi ja pikkumaiseksi, sillä presidentillä ei ole toimivaltaa muuttaa nimeä kysymättä paikallisväestöltä tai Kanadalta. Kanteessa korostetaan, että Ontario-nimi polveutuu Huron-alkuperäiskansasta ja on kirjallisesti tiedossa vuodesta 1641 lähtien. Valkoinen talo on puolustanut päätöstä todeten presidentin asettavan Amerikan etusijalle. Trump on aiemmin muuttanut vastaavalla tavalla Meksikonlahden nimeksi Amerikanlahden.",
+  "created_at": "2026-12-21T02:01:46Z",
+  "date": "2026-12-21",
+  "time": "03:30",
+  "published_at": "2026-12-21T03:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_3919f399.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "03:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289029653&src=rss",
+      "text": "Vuodelta 1641 periytynyt nimi katosi kartoista yhdessä yössä – Nyt Trumpia vastaan nousi kapina\nKanadan ja Yhdysvaltojen kauppasodan keskellä Yhdysvaltain presidentti Donald Trump teki pöyristyttävän ilmoituksen: maiden rajalla sijaitsevan Ontariojärven nimi muutettaisiin Amerikkajärveksi.\nElokuusta lähtien yhdysvaltalaisissa karttasovelluksissa tästä maailman 13. suurimmasta järvestä on käytetty Trumpin antamaa nimeä. Nyt järven rannalla sijaitsevan Monroen piirikunnan ja Rochesterin kaupungin virkailijat ovat alkaneet vaatia tilanteeseen muutosta lakiteitse, kertoo uutistoimisto AP.\nPaikallisviranomaisten mielestä nimenmuutos on ”pikkumainen ja laiton”.\nNimenmuutosta vastaan nostetun kanteen mukaan Ontariojärven nimi polveutuu Huron-alkuperäiskansan antamaan nimeen. Ensimmäinen Ontariojärvestä säilynyt kirjallinen maininta on vuodelta 1641, eli järven nimi on ainakin yli sata vuotta vanhempi kuin Yhdysvallat.\nMonroen ja Rochesterin paikallishallitukset väittävät, että Trumpin hallinto on rikkonut liittovaltion lakia vaihtaessaan Ontariojärven nimeä kysymättä paikallisväestön ja Kanadan mielipiteitä. Virkailijoiden mukaan Yhdysvaltain presidentillä ei ole toimivaltaa nimenmuutoksen tekemiseen.\n– Presidentti asettaa Amerikan etusijalle kaikilla osa-alueilla, aivan kuten lupasikin, Valkoisen talon tiedottaja Taylor Rogers sanoi kanteesta sunnuntaina.\nViime vuonna Trump muutti Meksikonlahden nimen Amerikanlahdeksi.\nKorjaus klo 3:43: oikea vuosiluku on 1641.",
+      "original_title": "Vuodelta 1641 periytynyt nimi katosi kartoista yhdessä yössä – Nyt Trumpia vastaan nousi kapina (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-21_3919f399.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta nimenmuutoksesta, siihen liittyvästä oikeusjutusta ja osapuolten kannanotoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta nimenmuutoksesta, siihen liittyvästä oikeusjutusta ja osapuolten kannanotoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Rochester",
+        "url": "https://en.wikipedia.org/wiki/Rochester"
+      },
+      {
+        "title": "Embassy of Finland, Moscow",
+        "url": "https://en.wikipedia.org/wiki/Embassy_of_Finland,_Moscow"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump ilmoitti muuttavansa Ontariojärven nimeksi Amerikkajärven.",
+        "Yhdysvaltalaisissa karttasovelluksissa on elokuusta lähtien käytetty nimeä Amerikkajärvi.",
+        "Monroen piirikunnan ja Rochesterin kaupungin virkailijat ovat nostaneet kanteen nimenmuutosta vastaan.",
+        "Ensimmäinen kirjallinen maininta Ontariojärvestä on vuodelta 1641.",
+        "Donald Trump muutti edellisenä vuonna Meksikonlahden nimen Amerikanlahdeksi."
+      ],
+      "queries": [
+        "Donald Trump Lake Ontario Lake America",
+        "US map apps Lake America August",
+        "Monroe County Rochester lawsuit Lake America",
+        "first written mention Lake Ontario 1641",
+        "Donald Trump Gulf of Mexico Gulf of America"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
