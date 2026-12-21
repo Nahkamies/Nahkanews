@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-lapinlahden-aseman-joulutapahtumassa-vietettiin",
+  "title": "Lapinlahden aseman joulutapahtumassa vietettiin joulumyyjäisiä ja jaettiin ajatuksia joulunvietosta",
+  "summary": "Lapinlahden asemalla järjestettiin joulukuun ensimmäisenä viikonloppuna joulumyyjäiset, joissa paikalliset asukkaat ostivat villasukkia ja jouluherkkuja sekä keskustelivat tulevasta joulunvietosta. Tapahtuman aikana korostuivat perinteiset arvot, kuten joulusauna, perheen yhdessäolo ja joululaulut.",
+  "created_at": "2026-12-21T15:16:18Z",
+  "date": "2026-12-21",
+  "time": "14:00",
+  "published_at": "2026-12-21T14:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_9d4efa4a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "14:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3289260911&src=rss",
+      "text": "Joulusauna, perhe ja joululaulut kuuluvat monen lapinlahtelaisen jouluun\nPaikalliset avasivat ajatuksiaan joulusta Lapinlahden aseman joulutapahtumassa.\nMikäpä sopisi paremmin joulukuun ensimmäiseen viikonloppuun kuin pienet joulumyyjäiset villasukkineen ja jouluherkkuineen tuttujen kyläläisten kesken. Ostosten lomassa joulutunnelmaan oli hyvä virittäytyä pohtimalla edessä siintävää joulunaikaa.\nVain tilaajille",
+      "original_title": "Joulusauna, perhe ja joululaulut kuuluvat monen lapinlahtelaisen jouluun (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-21_9d4efa4a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on paikallinen raportti tapahtumasta ja se kuvaa neutraalisti ihmisten kokemuksia ja tunnelmia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on paikallinen raportti tapahtumasta ja se kuvaa neutraalisti ihmisten kokemuksia ja tunnelmia."
+    },
+    "wikipedia": [
+      {
+        "title": "Lapinlahti",
+        "url": "https://en.wikipedia.org/wiki/Lapinlahti"
+      },
+      {
+        "title": "Matti",
+        "url": "https://en.wikipedia.org/wiki/Matti"
+      },
+      {
+        "title": "Liisa",
+        "url": "https://en.wikipedia.org/wiki/Liisa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lapinlahden asemalla järjestettiin joulutapahtuma.",
+        "Tapahtuma järjestettiin joulukuun ensimmäisenä viikonloppuna.",
+        "Tapahtumassa oli joulumyyjäisiä, joilla myytiin muun muassa villasukkia ja jouluherkkuja."
+      ],
+      "queries": [
+        "Lapinlahden asema joulutapahtuma",
+        "Lapinlahden asema joulumyyjäiset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

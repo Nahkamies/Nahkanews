@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kahden-henkiloauton-peraanajo-nelostiella-tikkakosken",
+  "title": "Kahden henkilöauton peräänajo Nelostiellä Tikkakosken varalaskupaikan tuntumassa",
+  "summary": "Maanantaina vähän ennen kello 16 tapahtui kahden henkilöauton välinen peräänajo Nelotiellä Jyväskylän pohjoispuolella, Matinmäen ja Tikkakosken varalaskupaikan välisellä osuudella. Onnettomuudessa oli osallisena neljä ihmistä, mutta kukaan heistä ei loukkaantunut. Toinen autoista vaurioitui niin pahasti, että se vaati hinauksen. Onnettomuus aiheutti haittaa pohjoiseen päin kulkevalle liikenteelle ja sulki toisen ajokaistan, kunnes tilanne oli ohi noin kello 16.50.",
+  "created_at": "2026-12-21T15:12:19Z",
+  "date": "2026-12-21",
+  "time": "16:10",
+  "published_at": "2026-12-21T16:10:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-21_de4a213d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-21",
+      "time": "16:10",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3289262083&src=rss",
+      "text": "Nelostiellä Jyväskylän pohjoispuolella tapahtui maanantaina vähän ennen kello 16 kahden henkilöauton välinen peräänajo.\nFintrafficin tieliikennekeskuksen mukaan onnettomuuspaikka oli Matinmäen ja Tikkakosken varalaskupaikan välillä.\nKeski-Suomen pelastuslaitokselta päivystävä palomestari Tinja Hännikäinen kertoi vähän kello 16 jälkeen, että onnettomuudessa oli osallisena yhteensä neljä ihmistä, mutta he eivät loukkaantuneet onnettomuudessa.\nToinen onnettomuusajoneuvoista säilyi törmäyksessä ajokuntoisena ja toiselle odotettiin onnettomuuspaikalla jonkin aikaa hinausta.\nOnnettomuuden vuoksi toinen ajokaista pohjoiseen päin oli suljettuna liikenteeltä. Onnettomuus haittasi pohjoiseen päin kulkevaa liikennettä. Tieliikennekeskuksen mukaan tilanne oli ohi noin kello 16.50.",
+      "original_title": "Nelostiellä Tikkakosken varalaskupaikan tuntumassa onnettomuus – ajokaista suljettu liikenteeltä (Yle)",
+      "file": "highfikeskisuomi_2026-12-21_de4a213d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta, joka perustuu viranomaistietoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta, joka perustuu viranomaistietoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      },
+      {
+        "title": "Valkeakoski",
+        "url": "https://en.wikipedia.org/wiki/Valkeakoski"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nelostiellä Jyväskylän pohjoispuolella tapahtui maanantaina ennen kello 16 kahden henkilöauton välinen peräänajo.",
+        "Onnettomuuspaikka sijaitsi Matinmäen ja Tikkakosken varalaskupaikan välillä.",
+        "Onnettomuudessa oli osallisena neljä ihmistä, jotka eivät loukkaantuneet.",
+        "Toinen onnettomuusajoneuvoista vaati hinausta onnettomuuspaikalta.",
+        "Pohjoiseen päin kulkeva ajokaista oli suljettuna, ja tilanne oli ohi noin kello 16.50."
+      ],
+      "queries": [
+        "Nelostie Jyväskylä peräänajo maanantai",
+        "liikenneonnettomuus Matinmäki Tikkakoski varalaskupaikka"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

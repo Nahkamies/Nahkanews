@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-suomen-kansalaisuuskoe-ja-oleskelulupamaksujen-hinnat",
+  "title": "Suomen kansalaisuuskoe ja oleskelulupamaksujen hinnat tiedotettu",
+  "summary": "Ensi vuoden alusta Suomen kansalaisuutta hakevien on suoritettava Helsingin yliopiston laatima kansalaisuuskoe, jonka hinnaksi on määrätty 310 euroa ja oikaisuvaatimuksen maksuksi 150 euroa. Sisäministeriö arvioi kokeen tuovan vuonna 2027 noin 1,6 miljoonaa euroa maksutuloja. Samalla Maahanmuuttoviraston useimpia maksuja korotetaan kustannusvastaavuuden saavuttamiseksi: esimerkiksi aikuisen ensimmäinen sähköinen oleskelulupahakemus nousee 1 000 euroon (aiemmin 750 euroa) ja paperinen työntekoa koskeva hakemus 1 300 euroon (aiemmin 950 euroa). Joitakin maksuja, kuten muukalaispassin myöntämistä, lasketaan 35 euroon.",
+  "created_at": "2026-12-21T15:09:21Z",
+  "date": "2026-12-21",
+  "time": "16:20",
+  "published_at": "2026-12-21T16:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-21_56da9a6c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-21",
+      "time": "16:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289266020&src=rss",
+      "text": "Ensi vuoden alusta Suomen kansalaisuutta hakevan ihmisen pitää suorittaa kansalaisuuskoe. Nyt sen hinta on selvillä, tiedottaa sisäministeriö maanantaina.\nKansalaisuuskokeen maksu on 310 euroa. Kokeen oikaisuvaatimuksen maksu on puolestaan 150 euroa.\nKansalaisuuskokeella testataan tietämystä suomalaisesta yhteiskunnasta. Se koostuu monivalintakysymyksistä, joihin on yksi oikea vastaus.\nKokeen laatii Helsingin yliopiston asiantuntijaryhmä.\nSisäministeriön arvion mukaan hakemuksia tulee noin 5 000 kappaletta vuonna 2027, joten maksutuloja kertyy noin 1,6 miljoonaa euroa. Oikaisuvaatimuksia arvioidaan tulevan noin 30 kappaletta, jolloin maksutuloja kertyy noin 4 500 euroa.\nTämän uuden maksun lisäksi joitakin Maahanmuuttoviraston maksuja korotetaan.\n– Oleskelulupahakemusten käsittelymaksuja muutetaan, jotta ne vastaavat paremmin käsittelyn virastolle aiheuttamia kustannuksia. Valtaosaan maksuista tulee korotuksia, kertoo sisäministeriö tiedotteessaan.\nEsimerkiksi aikuisen ensimmäinen sähköinen oleskelulupahakemus maksaa jatkossa 1 000 euroa, kun se aiemmin oli 750 euroa.\nEuromääräisesti suurin korotus tulee paperiseen oleskelulupahakemukseen, joka koskee ensimmäistä oleskelulupaa työntekoa varten. Se maksaa jatkossa 1 300 euroa, kun se aiemmin oli 950 euroa.\nMaksuja paikoin myös lasketaan.\nEsimerkiksi muukalaispassin tai pakolaisen matkustusasiakirjan myöntäminen sekä hylkäävä päätös maksaa 35 euroa vuonna 2027. Tänä vuonna maksu oli 42 euroa.\nLain mukaan julkisoikeudellisista suoritteista perittävien maksujen on lähtökohtaisesti vastattava niistä aiheutuvia kustannuksia. Maksuja on korotettu hallituskauden aikana jo aiemmin kohti täyttä kustannusvastaavuutta, kertoo sisäministeriö.",
+      "original_title": "Näin paljon uusi kansalaisuus­koe maksaa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-21_56da9a6c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi sisäministeriön tiedotteesta, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi sisäministeriön tiedotteesta, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Battle of Rovaniemi",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rovaniemi"
+      },
+      {
+        "title": "Ministry of the Interior (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Ministry_of_the_Interior_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kansalaisuuskokeen maksu on 310 euroa ja oikaisuvaatimuksen maksu 150 euroa.",
+        "Kansalaisuuskokeen laatii Helsingin yliopiston asiantuntijaryhmä.",
+        "Aikuisen ensimmäinen sähköinen oleskelulupahakemus maksaa jatkossa 1 000 euroa (aiemmin 750 euroa).",
+        "Paperinen ensimmäinen työntekoa varten haettava oleskelulupahakemus maksaa jatkossa 1 300 euroa (aiemmin 950 euroa).",
+        "Muukalaispassin tai pakolaisen matkustusasiakirjan myöntämisen tai hylkäämisen maksu on vuonna 2027 35 euroa (tänä vuonna 42 euroa)."
+      ],
+      "queries": [
+        "Kansalaisuuskokeen maksu ja oikaisuvaatimuksen hinta",
+        "Helsingin yliopisto kansalaisuuskokeen laatija",
+        "sähköinen oleskelulupahakemus hinta 1000 euroa",
+        "paperinen työnteko oleskelulupahakemus hinta 1300 euroa",
+        "muukalaispassin ja pakolaisen matkustusasiakirjan maksu 2027"
+      ],
+      "results": [
+        {
+          "title": "Maahanmuuttoviraston maksuihin muutoksia vuonna 2027",
+          "url": "https://valtioneuvosto.fi/-/1410869/maahanmuuttoviraston-maksuihin-muutoksia-vuonna-2027",
+          "snippet": "15 hours ago · Uusina maksuina asetukseen tulevat kansalaisuuskokeen maksu 310 euroa ja kansalaisuuskoetta koskevan oikaisuvaatimuksen maksu 150 euroa. Lain mukaan julkisoikeudellisista suoritteista perittävien maksujen on lähtökohtaisesti vastattava suoritteista aiheutuvia kustannuksia."
+        },
+        {
+          "title": "Kansalaisuuskokeen hinta, maksun palautus ja uusinta",
+          "url": "https://www.citizenship.fi/fi/resources/blog/kansalaisuuskoe-hinta-uusinta",
+          "snippet": "Nov 9, 2026 · Katso, mitä tiedetään kansalaisuuskokeen hinnasta, milloin voit pyytää koemaksun palautusta, mitä uusinnasta tiedetään ja kuinka kauan tulos on voimassa."
+        },
+        {
+          "title": "Käsittelymaksut ja maksaminen - Migri",
+          "url": "https://migri.fi/kasittelymaksut-ja-maksaminen",
+          "snippet": "Oleskelulupa, joka myönnetään ulkomaalaiselle sillä perusteella, että hän on ihmiskaupan uhri ja uusi määräaikainen jatko-oleskelulupa samalla perusteella Hakemuksesta peritään käsittelymaksu. Käsittelymaksu palautetaan, jos oleskelulupa myönnetään ihmiskaupan uhrina."
+        },
+        {
+          "title": "Hinnat ja maksut - Traficom",
+          "url": "https://www.traficom.fi/fi/hinnat-ja-maksut",
+          "snippet": "Viraston liiketaloudellisesti hinnoiteltujen suoritteiden maksut ovat Traficomin hinnastossa. Hinnasto sisältää sekä viestinnän että liikenteen hinnastot."
+        },
+        {
+          "title": "Näin paljon uusi kansalaisuuskoe maksaa - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012495127.html",
+          "snippet": "15 hours ago · Nyt sen hinta on selvillä, tiedottaa sisäministeriö maanantaina. Kansalaisuuskokeen maksu on 310 euroa. Kokeen oikaisuvaatimuksen maksu on puolestaan 150 euroa. Kansalaisuuskokeella testataan tietämystä suomalaisesta yhteiskunnasta. Se koostuu monivalintakysymyksistä, joihin on yksi oikea vastaus."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1 ja 5 tukevat väitteitä kansalaisuuskokeen hinnasta (310 €), oikaisuvaatimuksen hinnasta (150 €), kokeen sisällöstä (yhteiskuntatieto, monivalinta) sekä perusteesta, jonka mukaan maksut vastaavat kustannuksia.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa.\n3. **Puutteet:** Lähteet eivät vahvista artikkelissa mainittuja yksityiskohtia, kuten Helsingin yliopiston asiantuntijaryhmän roolia, tarkkoja hakemusmääräarvioita (5 000 kpl) tai yksittäisiä oleskelulupamaksujen korotuksia/alennuksia (esim. 1 000 € tai 35 €). Nämä tiedot saattavat olla sisäministeriön tiedotteessa, jota lähteet 1 ja 5 vain lyhyesti referoivat.\n4. **Yhtenevyys:** Lähteet 1 ja 5 ovat täysin yhteneviä keskenään. Lähteet 3 ja 4 ovat epärelevantteja (koskevat ihmiskaupan uhreja tai Traficomia).\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Sen keskeisimmät väitteet on vahvistettu useassa lähteessä, ja se on yksityiskohtaisempi versio samasta uutisesta, jota muut lähteet käsittelevät tiivistetysti."
+    }
+  }
+}

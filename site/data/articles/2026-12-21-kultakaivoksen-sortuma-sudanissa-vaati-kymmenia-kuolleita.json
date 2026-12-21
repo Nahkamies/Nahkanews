@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kultakaivoksen-sortuma-sudanissa-vaati-kymmenia-kuolleita",
+  "title": "Kultakaivoksen sortuma Sudanissa vaati kymmeniä kuolleita",
+  "summary": "Itä-Sudanin Kassalan osavaltiossa sijaitsevan Al-Wahshin (Al-Karkara) kultakaivoksen sortumassa kuoli maanantaina vähintään 30–43 ihmistä, ja 47 henkilöä loukkaantui. Onnettomuus johtui kaivoskuilun tikkaiden rikkoutumisesta. Sudanin mineraalivarayhtiö kertoi kaikkien loukkuun jääneiden tulleen pelastetuiksi ja tutkinnan olevan käynnissä. Sudan on yksi Afrikan suurimmista kullantuottajista, mutta louhinta tapahtuu usein vaarallisissa pienkaivoksissa. Kulta on merkittävä rahoituslähde puolisotilaallisille Nopean tuen joukoille (RSF), jotka ovat taistelleet maan armeijaa vastaan vuodesta 2023.",
+  "created_at": "2026-12-21T15:11:59Z",
+  "date": "2026-12-21",
+  "time": "16:10",
+  "published_at": "2026-12-21T16:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-21_d716b6eb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-21",
+      "time": "16:10",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289261861&src=rss",
+      "text": "Kaivoskuilun sortumassa Sudanissa on kuollut kymmeniä ihmisiä. Viranomaislähteet ovat vahvistaneet Reutersille yli 30 ihmisen kuolleen kaivoksen sorruttua.\nSudanin mineraalivarayhtiön mukaan onnettomuus tapahtui Itä-Sudanin Kassalan osavaltiossa, kun kaivoskuilussa olleet tikkaat rikkoutuivat.\nSudan on yksi Afrikan suurimmista kullantuottajista.\nOnnettomuus Al-Wahshin kaivoksessa, jonka toinen virallinen nimi on Al-Karkara, vaati maanantaina 43 ihmisen hengen, kaksi kaivostyöntekijää kertoi puolestaan uutistoimisto AFP:lle. Terveydenhuollossa työskentelevän lähteen mukaan 47 ihmistä loukkaantui.\nKaivosyhtiö kertoi tiedotteessaan, että kaikki kaivokseen loukkuun jääneet työntekijät oli saatu pelastettua. Se on lähettänyt paikalle ryhmän tutkimaan onnettomuuden olosuhteita yhdessä pelastusviranomaisten kanssa. Yhtiö kehotti myös kaivostyöntekijöitä noudattamaan turvallisuusmääräyksiä.\nSyyskuussa ainakin 60 ihmistä kuoli kaivoksen sortumassa Sudanin Länsi-Kordofanin osavaltiossa. Suurin osa maan kullasta louhitaan vaarallisissa pienimuotoisissa kaivoksissa, minkä jälkeen sitä salakuljetetaan ulkomaille.\nKulta on merkittävä rahoituksen lähde puolisotilaallisille Nopean tuen joukoille (RSF), jotka ovat taistelleet Sudanin armeijaa vastaan vuodesta 2023.\nLähde: AFP, Reuters",
+      "original_title": "Sudanissa kultakaivoksen sortumassa kuoli yli 30 ihmistä (Yle)",
+      "file": "highfiulkomaat_2026-12-21_d716b6eb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti onnettomuudesta ja se perustuu suoraan uutistoimistojen lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti onnettomuudesta ja se perustuu suoraan uutistoimistojen lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Sudan",
+        "url": "https://en.wikipedia.org/wiki/Sudan"
+      },
+      {
+        "title": "1952 Egypt Cup final",
+        "url": "https://en.wikipedia.org/wiki/1952_Egypt_Cup_final"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sudanin Kassalan osavaltiossa tapahtuneessa kaivosonnettomuudessa kuoli yli 30 ihmistä.",
+        "Al-Wahshin (tai Al-Karkara) kaivoksen sortumassa kuoli maanantaina 43 ihmistä ja 47 loukkaantui.",
+        "Onnettomuuden syynä oli kaivoskuilun tikkaiden rikkoutuminen.",
+        "Syyskuussa Sudanin Länsi-Kordofanin osavaltiossa tapahtuneessa kaivoksen sortumassa kuoli vähintään 60 ihmistä.",
+        "Kulta on merkittävä rahoituslähde puolisotilaallisille Nopean tuen joukoille (RSF)."
+      ],
+      "queries": [
+        "Sudan Kassala mining accident deaths",
+        "Al-Wahshin Al-Karkara mine collapse casualties",
+        "Al-Wahshin mine collapse cause ladder failure",
+        "Sudan West Kordofan mine collapse September",
+        "RSF gold mining funding Sudan"
+      ],
+      "results": [
+        {
+          "title": "Sudan gold mine collapse kills at least 67 in West Kordofan",
+          "url": "https://sudantribune.com/article/318830",
+          "snippet": "Sep 16, 2026 · At least 67 people were killed after an artisanal gold mine collapsed in Sudan's West Kordofan state, amid warnings over unsafe mining in RSF-controlled territory."
+        },
+        {
+          "title": "Gold Mine Collapse in Sudan Kills at Least 70 - The New York ...",
+          "url": "https://www.nytimes.com/2026/09/16/world/africa/sudan-gold-mine-collapse.html",
+          "snippet": "Sep 16, 2026 · Scores of people died and dozens of others were missing after shafts collapsed at an artisanal gold mine in Sudan, a charity group said on Wednesday."
+        },
+        {
+          "title": "At least 60 killed in gold mine collapse in Sudan's West ...",
+          "url": "https://www.ksl.com/article/51624615/at-least-60-killed-in-gold-mine-collapse-on-sunday-in-sudans-west-kordofan-sources-say",
+          "snippet": "Sept 16 — At least 60 people were killed in a gold mine collapse in Sudan's West Kordofan state on Sunday, three local sources told Reuters, while a local rights group said some miners..."
+        },
+        {
+          "title": "Gold mine collapse kills at least 70 people in Sudan’s West ...",
+          "url": "https://www.aljazeera.com/news/2026/9/16/gold-mine-collapse-kills-at-least-70-people-in-sudans-west-kordofan",
+          "snippet": "Sep 16, 2026 · Dozens of artisanal miners have been killed, and many remain trapped after a series of adjoining mining shafts collapsed. At least 70 people have been killed after a gold mine collapsed in..."
+        },
+        {
+          "title": "Gold mine collapse kills at least 82 people in Sudan | AP News",
+          "url": "https://apnews.com/article/sudan-gold-mine-collapse-6a6f5bc2c2f847c16f8a4f8f422c6a82",
+          "snippet": "Survivors said that the collapse happened at the al-Zara gold mine, in Nuhud, a town in West Kordofan province, which is controlled by the paramilitary Rapid Support Forces, or RSF. The group has been fighting against the Sudanese military for more than three years."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väittämää siitä, että Sudanissa tapahtui syyskuussa kaivoksen sortuma Länsi-Kordofanin osavaltiossa, jossa kuoli vähintään 60 ihmistä. Myös RSF:n yhteys kultaan ja taistelut armeijaa vastaan mainitaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli kertoo uudesta onnettomuudesta Kassalan osavaltiossa (yli 30 kuollutta), kun taas kaikki viisi lähdettä käsittelevät vain syyskuun onnettomuutta Länsi-Kordofanissa. Lähdätilastot syyskuun kuolleista vaihtelevat (60–82), kun artikkeli mainitsee vain \"ainakin 60\".\n3. **Puutteet:** Lähteet tarkentavat syyskuun onnettomuuden sijainniksi Nuhudin kaupungin ja kaivoksen nimeksi al-Zara, mitä artikkeli ei mainitse.\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtumapaikan ja syyn suhteen, mutta kuolonuhrien määrissä on merkittävää vaihtelua (60–82), mikä on tyypillistä kriisialueiden raportoinnille.\n5. **Yleisarvio:** Artikkeli on osittain luotettava taustatietojen osalta, mutta sen pääuutinen (Kassalan onnettomuus) ei saa tukea annetuista lähteistä. On mahdollista, että kyseessä on eri onnettomuus, jota lähteet eivät kata, tai artikkeli yhdistelee eri uutisia hämmentävästi."
+    }
+  }
+}

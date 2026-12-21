@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-steam-mahdollistaa-nyt-offline-tilaan-siirtymisen-myos",
+  "title": "Steam mahdollistaa nyt offline-tilaan siirtymisen myös internetyhteyden katkennutua",
+  "summary": "Valve on päivittänyt Steam-palvelun, jolloin käyttäjät voivat siirtyä offline-tilaan myös silloin, kun verkkoyhteys on jo katkennut. Aiemmin Go Offline -toiminto vaati toimivan yhteyden, mutta nyt rajoitus on poistettu työpöytäsovelluksesta sekä Steam Deckin käyttämästä Big Picture -tilasta. Päivitys tuo mukanaan myös paikallisen tallennuksen profiili- ja saavutuskuvakkeille, parannetut virheilmoitukset sekä nopeamman käyttöliittymän ja Remote Play -yhteydet.",
+  "created_at": "2026-12-21T15:12:52Z",
+  "date": "2026-12-21",
+  "time": "16:06",
+  "published_at": "2026-12-21T16:06:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-21_83a12e54.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-21",
+      "time": "16:06",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289262228&src=rss",
+      "text": "Steam sai vuosia kaivatun ominaisuuden – helpottaa pelaamista erityisesti Steam Deckillä\nSteamissa on nyt helpompaa siirtyä offline-tilaan.\nValve on julkaissut Steamiin päivityksen, joka mahdollistaa offline-tilaan siirtymisen myös silloin, kun internetyhteys on jo katkennut. Aiemmin Go Offline -toiminto edellytti toimivaa verkkoyhteyttä. Nyt rajoitus on poistettu sekä työpöytäsovelluksesta että Big Picture -tilasta, jota käytetään myös Steam Deckillä.\nPäivitys parantaa muitakin offline-tilan ominaisuuksia. Saavutusten kuvakkeet sekä kavereiden, perheenjäsenten ja ryhmien profiilikuvat tallennetaan jatkossa paikallisesti, joten ne näkyvät myös ilman verkkoyhteyttä. Lisäksi pelien kirjastosivujen toimintasyötteestä säilyy aiempaa suurempi osa näkyvissä. Steam näyttää nyt myös selkeämmät virheilmoitukset, jos Store- tai Community-osioita ei saada ladattua.\nValve on samalla nopeuttanut käyttöliittymän käynnistymistä, Remote Play -ominaisuuden yhteyksiä ja parantanut tietoturvaa.",
+      "original_title": "Steam sai vuosia kaivatun ominaisuuden – helpottaa pelaamista erityisesti Steam Deckillä (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-21_83a12e54.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ohjelmistopäivityksen tuomista uusista ominaisuuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ohjelmistopäivityksen tuomista uusista ominaisuuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Steam",
+        "url": "https://en.wikipedia.org/wiki/Steam"
+      },
+      {
+        "title": "Valve",
+        "url": "https://en.wikipedia.org/wiki/Valve"
+      },
+      {
+        "title": "Steam Deck",
+        "url": "https://en.wikipedia.org/wiki/Steam_Deck"
+      },
+      {
+        "title": "The Big Picture",
+        "url": "https://en.wikipedia.org/wiki/The_Big_Picture"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Steamissa voi nyt siirtyä offline-tilaan myös silloin, kun internetyhteys on jo katkennut.",
+        "Offline-tilaan siirtymisen rajoitus on poistettu sekä työpöytäsovelluksesta että Big Picture -tilasta.",
+        "Saavutusten kuvakkeet sekä kavereiden, perheenjäsenten ja ryhmien profiilikuvat tallennetaan paikallisesti.",
+        "Steam näyttää selkeämmät virheilmoitukset, jos Store- tai Community-osioita ei saada ladattua.",
+        "Valve on nopeuttanut käyttöliittymän käynnistymistä ja Remote Play -ominaisuuden yhteyksiä."
+      ],
+      "queries": [
+        "Steam offline mode disconnected internet update",
+        "Steam desktop Big Picture offline mode restriction",
+        "Steam local caching achievement icons profile pictures",
+        "Steam Store Community loading error messages",
+        "Valve Steam UI startup Remote Play speed"
+      ],
+      "results": [
+        {
+          "title": "(SOLVED) Pictures/icons not loading no matter what i do ...",
+          "url": "https://steamcommunity.com/discussions/forum/1/2793871682814863339/",
+          "snippet": "Jul 18, 2020 · (SOLVED) Pictures/icons not loading no matter what i do just yesterday steam was working perfectly fine until i had to restart it, thats when just about every picture stopped loading completely eg. my profile picture, friend's profile pictures, achievement icons and game thumbnails on the store."
+        },
+        {
+          "title": "Where can i find achievement icons :: Help and Tips",
+          "url": "https://steamcommunity.com/discussions/forum/1/4361250551845990782/",
+          "snippet": "May 8, 2024 · Go to the save location on your computer, and you'll find a folder that contains all the images of that page, including the achievements icons. This thread was quite old before the recent post, so we're locking it to prevent confusion."
+        },
+        {
+          "title": "Steam Offline Mode Overhaul Stores Achievement Icons And Game ...",
+          "url": "https://oneangrygamer.net/2026/12/steam-offline-mode-overhaul-stores-achievement-icons-and-game-art-locally/120648/",
+          "snippet": "3 days ago · Valve updates the Steam client offline mode, locally caching achievement icons, friend avatars, and library cover art without requiring an internet connection."
+        },
+        {
+          "title": "Is there anyway I find the achievement images for a game?",
+          "url": "https://www.reddit.com/r/Steam/comments/75ucz0/is_there_anyway_i_find_the_achievement_images_for/",
+          "snippet": "In a desktop browser from a page that lets you see achievements right click on an image and press \"Open image in new tab\" or if you're into HTML/CSS/JS \"Inspect\" to view the page source. That's not what was asked. If you don't know where they are, don't give an incorrect answer."
+        },
+        {
+          "title": "Steam Achievement Icons - Pinterest",
+          "url": "https://www.pinterest.com/ideas/steam-achievement-icons/910832988054/",
+          "snippet": "Discover Pinterest’s best ideas and inspiration for Steam achievement icons. Get inspired and try out new things. 65 people searched this. Last updated 2d. Everdell Wallpaper. Video Game Achievement Ideas. Bioshock Infinite Game Assets. Video Game Achievement Icon. Everdell Board Game Art. Steam Achievement Icons. Dnd Dice Horizontal Sticker."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähde 3 tukee suoraan väitteitä offline-tilan päivityksestä, saavutusten kuvakkeiden, kaverien avatar-kuvien ja kirjaston kansikuvien paikallisesta välimuistista (caching) sekä siitä, ettei internetyhteyttä tarvita näiden näkemiseen.\n2. **Ristiriidassa olevat väittämät:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse artikkelissa mainittua \"Go Offline\" -toiminnon muutosta (siirtyminen offline-tilaan ilman nettiä), käyttöliittymän nopeuttamista, Remote Play -parannuksia tai tietoturvapäivityksiä. Nämä tiedot puuttuvat lähteistä kokonaan.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat epärelevantteja keskustelufoorumien viestejä tai Pinterest-linkkejä, jotka käsittelevät kuvien etsimistä tai teknisiä ongelmia. Vain Lähde 3 on uutismainen ja yhtenevä artikkelin aihepiirin kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä sen keskeisimmät tekniset väitteet saavat vahvistusta Lähde 3:sta. Muut lähteet ovat liian hajanaisia voidakseen kumota artikkelin yksityiskohtaisempia väitteitä. Artikkeli on todennäköisesti kooste Valveen julkaisemista päivitystiedoista."
+    }
+  }
+}

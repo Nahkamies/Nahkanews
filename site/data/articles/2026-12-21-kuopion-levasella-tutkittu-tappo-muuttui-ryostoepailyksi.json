@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-kuopion-levasella-tutkittu-tappo-muuttui-ryostoepailyksi",
+  "title": "Kuopion Leväsellä tutkittu tappo muuttui ryöstöepäilyksi",
+  "summary": "Syyskuussa Kuopion Leväsellä löytyneen vainajan kuolemaa tutkittiin alun perin tappona, mutta rikosnimike on sittemmin muuttunut ryöstöksi. Poliisi otti tapaukseen liittyen kiinni neljä henkilöä, joita epäillään ryöstöstä, ja heidän hallustaan löytyi varastetuksi epäiltyä omaisuutta. Kahdesta epäillystä, 40-vuotiaasta miehestä ja 42-vuotiaasta naisesta, käytettiin alun perin tutkintavankeutta tappoepäilyllä. Rikoskomisario Anu Aro kertoo tutkinnan olevan loppusuoralla ja syytteet on nostettava 19. tammikuuta mennessä.",
+  "created_at": "2026-12-21T15:02:21Z",
+  "date": "2026-12-21",
+  "time": "17:00",
+  "published_at": "2026-12-21T17:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-21_afedd7eb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-21",
+      "time": "17:00",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3289280225&src=rss",
+      "text": "Kuopion Leväseltä syyskuussa löytynyt vainaja ei kuollutkaan henkirikoksen uhrina. Tutkinnan edetessä rikosnimike on muuttunut taposta ryöstöksi.\nPoliisi otti syyskuussa kiinni neljä henkilöä, joita kaikkia epäillään ryöstöstä. Heidän hallustaan löytyi omaisuutta, jota poliisi epäilee varastetuksi.\nEpäillyistä kaksi vangittiin epäiltynä taposta. 42-vuotias nainen vapautettiin syyskuussa, mutta 40-vuotias mies oli tutkintavankeudessa lokakuun loppuun asti epäiltynä taposta.\nTutkinnanjohtajana toimii rikoskomisario Anu Aro, jonka mukaan tutkinta on loppusuoralla.\n– Kaikki kuulustelut on tehty ja tutkinta valmistuu lähiaikoina, Aro sanoo.\nAsiassa on nostettava syytteet 19. tammikuuta mennessä.\nRikosnimikkeen muuttumisesta uutisoi ensimmäisenä Savon Sanomat.",
+      "original_title": "Poliisi lähti tutkimaan tappoa Kuopion Leväsellä, mutta nyt nelikkoa epäilläänkin ryöstöstä (Yle)",
+      "file": "highfipohjoissavo_2026-12-21_afedd7eb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tutkinnan tilanteesta ja se perustuu suoraan lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tutkinnan tilanteesta ja se perustuu suoraan lähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Igbo calendar",
+        "url": "https://en.wikipedia.org/wiki/Igbo_calendar"
+      },
+      {
+        "title": "Savon Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Savon_Sanomat"
+      },
+      {
+        "title": "Leva",
+        "url": "https://en.wikipedia.org/wiki/Leva"
+      },
+      {
+        "title": "Sampo",
+        "url": "https://en.wikipedia.org/wiki/Sampo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion Leväseltä syyskuussa löytynyt vainaja ei kuollut henkirikoksen uhrina.",
+        "Poliisi otti syyskuussa kiinni neljä henkilöä, joita epäillään ryöstöstä.",
+        "Epäiltyjen hallusta löytyi omaisuutta, jota poliisi epäilee varastetuksi.",
+        "Kaksi epäiltyä vangittiin alun perin taposta, joista 42-vuotias nainen vapautettiin syyskuussa ja 40-vuotias mies lokakuun loppuun asti.",
+        "Asiassa on nostettava syytteet 19. tammikuuta mennessä."
+      ],
+      "queries": [
+        "Kuopio Leväselä vainaja syyskuu kuolinsyy",
+        "Kuopio poliisi ryöstöepäily neljä henkilöä syyskuu",
+        "Kuopio tappepäily vangitut nainen mies syyskuu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
