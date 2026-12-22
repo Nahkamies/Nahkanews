@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-pirkanmaan-hyvinvointialue-poistaa-tyontekijoiden",
+  "title": "Pirkanmaan hyvinvointialue poistaa työntekijöiden ilmaiset kahvit, teet, maidot ja lounasedun",
+  "summary": "Pirkanmaan hyvinvointialueen henkilöjaosto on päättänyt poistaa työntekijöiden ilmaiset kahvi-, tee- ja maitotarjoilut sekä lounasedun ensi vuoden alkaen. Päätös ei perustu säästötoimiin, sillä henkilöetuuksien budjetti säilyy ennallaan, vaan se perustuu henkilöstökyselyyn, jossa kyseiset edut arvioitiin vähäisiksi työhyvinvoinnin kannalta ja epätasa-arvoisiksi. Työntekijät kokivat liikunta-, kulttuuri-, työmatka- ja hyvinvointiedut tärkeimmiksi ja yhdenvertaisimmiksi. Vastaava päätös tehtiin jo viime vuonna, mutta aluehallitus peruutti sen tuolloin henkilöstön voimakkaan vastustuksen vuoksi.",
+  "created_at": "2026-12-22T19:06:11Z",
+  "date": "2026-12-22",
+  "time": "20:40",
+  "published_at": "2026-12-22T20:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_fc3ead25.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "20:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289760719&src=rss",
+      "text": "AL: Työnantaja otti työntekijöiltä kahvit, teet ja maidot pois\nPirkanmaan hyvinvointialue poistaa ensi vuonna työntekijöiltään ilmaiset kahvit, teet, maidot sekä lounasedun, uutisoi Aamulehti.\nPirhan henkilöjaosto päätti asiasta viime viikolla. Aamulehden mukaan kyse ei ole kuitenkaan säästöistä, sillä henkilöetuuksien budjetti säilyy ennallaan.\nHyvinvointialue perustelee päätöstä henkilöstölleen tekemällä kyselyllä.\nKyselyssä lounasedun sekä työpaikan kahvi-, tee- ja maitotarjoilujen merkitys työhyvinvoinnille arvioitiin vähäisemmäksi. Lisäksi työntekijät kokivat edut myös epätasa-arvoisimmiksi.\nTärkeimpänä työntekijät pitivät liikunta-, kulttuuri-, työmatka- ja hyvinvointietua, jota pidettiin myös eduista yhdenvertaisimpina.\nHenkilöjaosto päätti myös viime vuonna poistaa ilmaiset kahvit, teet, maidot sekä lounasedun. Tuolloin aluehallitus kuitenkin muutti päätöstä, sillä päätös aiheutti henkilöstössä suuren äläkän.",
+      "original_title": "AL: Työnantaja otti työntekijöiltä kahvit, teet ja maidot pois (Iltalehti)",
+      "file": "highfikotimaa_2026-12-22_fc3ead25.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Pirkanmaan hyvinvointialueen tekemästä päätöksestä ja sen perusteluista ilman kirjoittajan omaa mielipidettä tai tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Pirkanmaan hyvinvointialueen tekemästä päätöksestä ja sen perusteluista ilman kirjoittajan omaa mielipidettä tai tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Aamulehti",
+        "url": "https://en.wikipedia.org/wiki/Aamulehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pirkanmaan hyvinvointialueen henkilöjaosto päätti poistaa työntekijöiltä ilmaiset kahvit, teet, maidot ja lounasedun ensi vuonna.",
+        "Henkilöetuuksien budjetti säilyy päätöksestä huolimatta ennallaan.",
+        "Päätös perustuu työntekijöille tehdyn kyselyn tuloksiin.",
+        "Työntekijät arvioivat kyselyssä liikunta-, kulttuuri-, työmatka- ja hyvinvointiedut tärkeimmiksi ja yhdenvertaisimmiksi eduiksi.",
+        "Pirkanmaan hyvinvointialueen henkilöjaosto oli tehnyt vastaavan päätöksen jo edellisenä vuonna, mutta aluehallitus muutti sen silloin."
+      ],
+      "queries": [
+        "Pirkanmaan hyvinvointialue henkilöjaosto ilmaiset kahvit teet lounasedut",
+        "Pirkanmaan hyvinvointialue henkilöetuuksien budjetti",
+        "Pirkanmaan hyvinvointialue työntekijöiden etuuskysely tulokset",
+        "Pirkanmaan hyvinvointialue henkilöjaosto päätös henkilöedut 2023 2024"
+      ],
+      "results": [
+        {
+          "title": "Pirha poistaa taas henkilöstöltä kahvit – viimeksi nousi iso ...",
+          "url": "https://www.tyrvaansanomat.fi/uutiset/art-2000012496206.html",
+          "snippet": "19 hours ago · Pirha poistaa taas henkilöstöltä kahvit ja nostaa liikuntaetua – viimeksi nousi iso äläkkä Pirkanmaan hyvinvointialue Pirha aikoo poistaa ensi vuonna työntekijöiltä ilmaiset kahvit ja lounasedun sekä lisätä liikuntaetua. Viime vuonna siitä nousi kova äläkkä."
+        },
+        {
+          "title": "AL: Työnantaja otti työntekijöiltä kahvit, teet ja maidot pois",
+          "url": "https://www.iltalehti.fi/kotimaa/a/a48ca407-069e-4885-b1b5-2f28a4c1dcb7",
+          "snippet": "19 hours ago · Pirkanmaan hyvinvointialue poistaa ensi vuonna työntekijöiltään ilmaiset kahvit, teet, maidot sekä lounasedun, uutisoi Aamulehti. Pirhan henkilöjaosto päätti asiasta viime viikolla. Aamulehden mukaan kyse ei ole kuitenkaan säästöistä, sillä henkilöetuuksien budjetti säilyy ennallaan ..."
+        },
+        {
+          "title": "Pirha poistaa taas henkilöstöltä kahvit ja nostaa ...",
+          "url": "https://www.aamulehti.fi/pirkanmaa/art-2000012493245.html",
+          "snippet": "1 day ago · Pirkanmaan hyvinvointialue Pirha aikoo poistaa ensi vuonna työntekijöiltä ilmaiset kahvit ja lounasedun sekä lisätä liikuntaetua. Viime vuonna siitä nousi kova äläkkä."
+        },
+        {
+          "title": "Hyvinvoinnin palveluhaku - Hyvinvointia elintavoilla - pirha.fi",
+          "url": "https://www.pirha.fi/web/hyvinvointiaelintavoilla/hyvinvoinnin-palveluhaku",
+          "snippet": "Haussa näkyvät palvelut ovat hyvinvointialueen, kunnan tai järjestöjen tuottamia, Pirkanmaan alueella tai kansallisesti käytettävissä olevia palveluja. Etsi palveluja lisäämällä hakusanoja, suodattimia tai niiden yhdistelmiä."
+        },
+        {
+          "title": "pirha.fi",
+          "url": "https://asiointi.pirha.fi/",
+          "snippet": "Pirkanmaan hyvinvointialueen asiointipalvelu, jossa voit hoitaa monia asioita digitaalisesti, kuten ajanvaraukset ja lomakkeiden täytöt."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 tukevat väitteitä siitä, että Pirha poistaa ensi vuonna ilmaiset kahvit, teet, maidot ja lounasedun. Myös henkilöjaoston päätös, se ettei kyse ole säästöistä (budjetti säilyy) sekä viime vuoden vastaava yritys ja siihen liittynyt vastustus on vahvistettu.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse, että liikuntaetua aiotaan samalla nostaa/lisätä, mikä mainitaan lähteissä 1 ja 3.\n4. **Yhtenevyys:** Lähteet 1, 2 ja 3 ovat keskenään yhteneviä uutisoinnin osalta. Lähteet 4 ja 5 ovat Pirhan yleisiä palvelusivuja, jotka eivät liity aiheeseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa Aamulehden uutisen tarkasti ja on linjassa muiden uutislähteiden kanssa, vaikka yksi positiivinen yksityiskohta (liikuntaedun nosto) jäikin uupumaan."
+    }
+  }
+}

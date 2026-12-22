@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-georgia-hylkaa-etyjin-puheenjohtajamaasopimuksen-mika-voi",
+  "title": "Georgia hylkää Etyjin puheenjohtajamaasopimuksen, mikä voi johtaa järjestön johtajuuskriisiin",
+  "summary": "Georgia ilmoitti tiistaina hylkäävänsä sopimuksen Etyjin tulevista puheenjohtajamaista, koska se haluaisi itse toimia tehtävässä. Koska kaikkien 57 jäsenmaan on hyväksyttävä puheenjohtajamaat yksimielisesti, järjestö ajautuu todennäköisesti johtajuuskriisiin vuodenvaihteessa. Sopimuksen mukaan seuraavat puheenjohtajamaat olisivat olleet Norja, Azerbaidzhan, Itävalta ja Armenia. Nykyinen puheenjohtajamaa Sveitsi varoittaa, että puheenjohtajan valinnan epäonnistumisella olisi katastrofaaliset seuraukset järjestölle.",
+  "created_at": "2026-12-22T19:15:01Z",
+  "date": "2026-12-22",
+  "time": "18:42",
+  "published_at": "2026-12-22T18:42:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_1f9e078d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "18:42",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289730291&src=rss",
+      "text": "Myös Etyj ajautumassa johtajuuskriisiin\nGeorgia sanoi tiistaina hylkäävänsä Euroopan turvallisuus- ja yhteistyöjärjestön Etyjin tulevista puheenjohtajamaista tehdyn sopimuksen.\nJärjestö ajautuu todennäköisesti vuodenvaihteessa johtajuuskriisiin, sillä kaikkien 57 Etyj-maan on hyväksyttävä johtajamaat yksimielisesti.\nSopimuksen mukaan Etyjin seuraavat puheenjohtajamaat olisivat olleet Norja, Azerbaidzhan, Itävalta ja Armenia. Se ei kelvannut Georgialle, joka olisi halunnut itse puheenjohtajamaaksi.\nVuoden loppuun asti Etyjin puheenjohtajana toimii Sveitsi. Sen mukaan epäonnistumisella tulevan puheenjohtajan valinnassa olisi järjestölle katastrofaalisia seurauksia.\nSamaan tapaan YK:lla on ollut suuria vaikeuksia päästä yksinmielisyyteen uudesta pääsihteeristä.\nTurvallisuusneuvosto valitsi maanantaina maailmanjärjestön väliaikaiseksi puheenjohtajaksi Catherine Pollardin tammi- ja helmikuun ajaksi.",
+      "original_title": "Myös Etyj ajautumassa johtajuuskriisiin (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-22_1f9e078d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Georgia",
+        "url": "https://en.wikipedia.org/wiki/Georgia"
+      },
+      {
+        "title": "Norway",
+        "url": "https://en.wikipedia.org/wiki/Norway"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Georgia hylkää sopimuksen Etyjin tulevista puheenjohtajamaista.",
+        "Sopimuksen mukaan Etyjin seuraavat puheenjohtajamaat olisivat olleet Norja, Azerbaidzhan, Itävalta ja Armenia.",
+        "Kaikkien 57 Etyj-maan on hyväksyttävä johtajamaat yksimielisesti.",
+        "Sveitsi toimii Etyjin puheenjohtajana vuoden loppuun asti.",
+        "YK:n turvallisuusneuvosto valitsi Catherine Pollardin maailmanjärjestön väliaikaiseksi puheenjohtajaksi tammi- ja helmikuun ajaksi."
+      ],
+      "queries": [
+        "Georgia OSCE chairmanship agreement rejection",
+        "OSCE future chair countries Norway Azerbaijan Austria Armenia",
+        "OSCE chairmanship selection unanimity rule",
+        "Switzerland OSCE chairmanship 2024",
+        "Catherine Pollard UN Security Council presidency"
+      ],
+      "results": [
+        {
+          "title": "MC.DOC/1/06 - cdn.osce.org",
+          "url": "https://cdn.osce.org/sites/default/files/f/documents/5/0/22775.pdf",
+          "snippet": "An OSCE-related conference, seminar, workshop or other open meeting which is held by the Chairmanship, the FSC Chairmanship or an executive structure without a specific decision of the participating States shall not be referred to as an OSCE meeting."
+        },
+        {
+          "title": "The OSCE Chairmanship-in- Office’s election procedure",
+          "url": "https://www.shrmonitor.org/assets/uploads/2023/08/The-OSCE-Chairmanship-in-Offices-election-procedure.pdf",
+          "snippet": "Office (cio) was controversial from the very beginning. In 2003 Kazakhstan’s aspiration to chair the OSCE was first expressed.1 Kazakhstan’s bid was both supported2 and objected to.3 The main controversy was over the fact that Kazakhstan was required to prove its suitability to chair the OSCE in contras."
+        },
+        {
+          "title": "MC.DEC/7/24 - cdn.osce.org",
+          "url": "https://cdn.osce.org/sites/default/files/f/documents/b/1/584950.pdf",
+          "snippet": "Permanent Council Decision No. 485 of 28 June 2002 – which stipulates that the OSCE's leadership must act in the public eye exclusively in accordance with approaches agreed upon by consensus – remains a categorical imperative in the work of the Chairmanship-in-Office."
+        },
+        {
+          "title": "The OSCE Chairmanship-in-Office’s election procedure: is ...",
+          "url": "https://www.shrmonitor.org/assets/uploads/2017/09/08-final-Cecile-Vandewoude.pdf",
+          "snippet": "In 2010, Kazakhstan chaired the Organization for Security and Cooperation in Europe (OSCE). Kazakhstan's bid for the Chairmanship-in-Office (CIO) was controversial from the very beginning."
+        },
+        {
+          "title": "OSCE seeks to elect its presidency amid war and mistrust",
+          "url": "https://www.euronews.com/2026/11/30/osce-seeks-to-elect-its-presidency-amid-war-and-mistrust",
+          "snippet": "Nov 30, 2026 · Created during the Cold War as a forum to discuss East-West tensions, the OSCE needs to unanimously elect a new presiding country soon. In a forum where Russia sits alongside Ukraine and its..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n**1. Tukea saavat väittämät:**\nLähteet 3 ja 5 tukevat väitettä siitä, että Etyjin johtajuus vaatii kaikkien jäsenmaiden yksimielisyyden (konsensuksen).\n\n**2. Ristiriidassa olevat väittämät:**\nAnnetut lähteet eivät sisällä tietoa Georgiasta, Norjasta, Azerbaidžanista, Itävaltaan, Armeniaan tai Sveitsiin liittyvistä nykyisistä kiistoista. Ne eivät myöskään vahvista tai kumoa väitteitä Catherine Pollardista tai YK:n tilanteesta.\n\n**3. Puuttuvat tiedot:**\nLähteet 2 ja 4 mainitsevat Kazakstanin kiistanalaisen puheenjohtajuuden vuonna 2010, mitä alkuperäinen artikkeli ei käsittele. Lähde 5 mainitsee Venäjän ja Ukrainan välisen sodan vaikuttavan järjestön tilanteeseen.\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat keskenään yhteneviä; ne käsittelevät Etyjin hallinnollisia sääntöjä, historiallisia valintaprosesseja ja yleistä konsensusvaatimusta.\n\n**5. Yleisarvio:**\nAlkuperäistä artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet vahvistavat vain järjestön toimintaperiaatteen (yksimielisyys), mutta eivät artikkelin konkreettisia väitteitä nykyisestä kriisistä tai tiettyjen maiden rooleista. Artikkeli vaikuttaa uutiselta, kun taas lähteet ovat pääosin sääntötekstejä tai historiallisia katsauksia."
+    }
+  }
+}

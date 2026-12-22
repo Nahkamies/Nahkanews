@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-poliisi-vangitsi-joensuussa-ja-oulussa-sarjavarkauksista",
+  "title": "Poliisi vangitsi Joensuussa ja Oulussa sarjavarkauksista epäillyt miehet",
+  "summary": "Pohjois-Karjalan käräjäoikeus vangitsi tiistaina Joensuussa miehen, jota epäillään yli 60:stä myymälävarkaudesta elo–joulukuun välisenä aikana. Myös Oulussa on vangittu vuonna 1985 syntynyt mies yli 30:stä syksyn aikana tapahtuneesta myymälävarkaudesta. Poliisi tutkii molemmat tapaukset varkauksina näpistysten sijaan tekojen suuren määrän ja tiheyden vuoksi, ja Joensuun tapauksessa vangitsemista pidettiin ainoana keinona katkaista rikoskierre.",
+  "created_at": "2026-12-22T19:06:47Z",
+  "date": "2026-12-22",
+  "time": "20:40",
+  "published_at": "2026-12-22T20:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_0e57b864.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "20:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289760979&src=rss",
+      "text": "Pohjois-Karjalan käräjäoikeus vangitsi tiistaina Joensuussa poliisin vaatimuksesta miehen, jota epäillään yli 60:stä myymälävarkaudesta. Hänen epäillään vieneen kaupoista elintarvikkeita ja alkoholia lukuisia kertoja elo–joulukuun aikana.\nSaaliin arvo on ollut kerrallaan muutamasta eurosta muutamaan kymppiin. Poliisi toteaa tiedotteessaan, että vangitseminen oli ainut keino katkaista rikoskierre.\nMyös Oulussa on vangittu poliisin esityksestä mies, jota epäillään syyllistyneen syksyn aikana yli 30:een myymälävarkauteen eri puolilla kaupunkia. Vuonna 1985 syntynyt mies on poliisille entuudestaan tuttu.\nPoliisi tutkii molempien miesten tekoja näpistysten sijaan varkauksina, koska rikoksia on tapahtunut niin paljon ja niin lyhyessä ajassa.",
+      "original_title": "Rikoskierre oli saatava katki – poliisi teki rajun päätöksen (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_0e57b864.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti käräjäoikeuden päätöksistä ja poliisin tiedotteista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti käräjäoikeuden päätöksistä ja poliisin tiedotteista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Joensuu",
+        "url": "https://en.wikipedia.org/wiki/Joensuu"
+      },
+      {
+        "title": "Oulu",
+        "url": "https://en.wikipedia.org/wiki/Oulu"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Karjalan käräjäoikeus vangitsi tiistaina Joensuussa miehen, jota epäillään yli 60:stä myymälävarkaudesta.",
+        "Joensuussa vangitun miehen epäillään varastaneen elintarvikkeita ja alkoholia elo–joulukuun aikana.",
+        "Oulussa on vangittu poliisin esityksestä mies, jota epäillään yli 30:stä myymälävarkaudesta syksyn aikana.",
+        "Oulussa vangittu mies on syntynyt vuonna 1985.",
+        "Poliisi tutkii molempien tapausten tekoja varkauksina näpistysten sijaan."
+      ],
+      "queries": [
+        "Pohjois-Karjalan käräjäoikeus Joensuu myymälävarkaudet 60",
+        "Joensuu myymälävarkaudet elintarvikkeet alkoholi 2023",
+        "Oulu myymälävarkaudet syksy 30 varkautta",
+        "Oulu vangittu mies 1985 myymälävarkaudet",
+        "poliisi varkaus vs näpistys ero tutkinta"
+      ],
+      "results": [
+        {
+          "title": "Myymälävarkaudet yleistyivät pyrähdysmäisesti Joensuussa",
+          "url": "https://www.karjalainen.fi/paikalliset/9755581",
+          "snippet": "Sep 1, 2026 · Myymälävarkaudet ovat yleistyneet pyrähdysmäisesti Joensuussa. Tilastokeskuksen uusimmasta rikostilastosta paljastuu, että vuoden sisällä Joensuussa kirjattiin 1 630 näpistystä, kun vuotta aiemmin niitä oli 1 130. Aikuiset varastavat ruokaa aiempaa useammin, kertoo poliisi."
+        },
+        {
+          "title": "Alkoholi turg, tarbimine ja kahjud Eestis",
+          "url": "https://www.tai.ee/sites/default/files/2023-11/Alkoholi_aastaraamat_2023.pdf",
+          "snippet": "Samal ajal on suurenenud ka illegaalse alkoholi osatähtsus kogu kange alkoholi tarbimisest ja viimase küsitluse järgi moodustas see alkoholitarbijatel 38%, millega saavutas kõrgeima taseme kogu varasema perioodiga võrreldes."
+        },
+        {
+          "title": "Myymälävarkaudet ovat viime vuosina lisääntyneet ...Alkoholi, kosmetiikka ja elektroniikka kiinnostavat ...Elintarvikeväärennökset ovat laaja ongelma Euroopassa ...Alkoholijuomien myynti päivittäistavarakaupassa 2024 yht. 1 ...Tiesitkö, että myyjän tervehdys ei aina ole pelkkä ...",
+          "url": "https://www.facebook.com/mtvuutiset/videos/-myymälävarkaudet-ovat-viime-vuosina-lisääntyneet-huomattavasti-suomalaiskaupat-/1755919801997197/",
+          "snippet": "May 25, 2025 · 😧 Myymälävarkaudet ovat viime vuosina lisääntyneet huomattavasti. Suomalaiskaupat kertovat nyt, mitkä elintarvikkeet lähtevät näpistelijöiden matkaan... Jan 22, 2024 · Myymälävarkaudet ovat lisääntyneet valtakunnallisesti ainakin kuluneen kolmen vuoden aikana. Jun 11, 2025 · Väärennetyt elintarvikkeet voivat olla jopa vaarallisia, ja niistä on löydetty esimerkiksi metanolia, elohopeaa ja myrkyllisiä torjunta-aineita. EUIPO:n pääjohtaja João Negrão sanoo tiedotteessa väärennettyjen"
+        },
+        {
+          "title": "Alkoholi, kosmetiikka ja elektroniikka kiinnostavat ...",
+          "url": "https://www.karjalainen.fi/paikalliset/7719119",
+          "snippet": "Jan 22, 2024 · Myymälävarkaudet ovat lisääntyneet valtakunnallisesti ainakin kuluneen kolmen vuoden aikana."
+        },
+        {
+          "title": "Alkoholijuomien myynti päivittäistavarakaupassa 2024 yht. 1 ...",
+          "url": "https://www.pty.fi/wp-content/uploads/2025/02/Alkoholijuomien-myynti-2023-ja-2024.pdf",
+          "snippet": "Alkoholijuomien osuus kokonaismymnästä 8,1 %. * Tuoteryhmä sisältää myös siihen kuuluvien juomien tyyppiset alkoholittomat vastineet."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään lähteistä ei tue suoraan artikkelin väitteitä yksittäisistä vangitsemisista Joensuussa tai Oulussa. Lähteet 1, 3 ja 4 tukevat kuitenkin yleisellä tasolla väitettä myymälävarkauksien ja ruoan varastamisen lisääntymisestä.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, sillä lähteet käsittelevät yleisiä tilastoja, kun taas artikkeli raportoi yksittäisistä rikostapauksista.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse laajempia tilastoja (kuten Lähteen 1 mainitsemaa näpistysten määrän kasvua Joensuussa), joita lähteet tarjoavat kontekstiksi.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 3 ja 4 ovat yhteneväisiä myymälävarkauksien yleistymisen suhteen. Lähteet 2 ja 5 käsittelevät alkoholia eri näkökulmista (Viron markkinat ja myyntitilastot) eivätkä liity rikostapauksiin.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella, koska lähteet ovat yleisluontoisia tilastoja tai aiheeseen liittymättömiä, kun taas artikkeli on uutinen yksittäisistä poliisitoimista. Artikkeli vaikuttaa tyypilliseltä uutisraportilta, mutta sen faktat vaatisivat poliisin tiedotteet tai oikeuden päätökset vahvistuksekseen."
+    }
+  }
+}
