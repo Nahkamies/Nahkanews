@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-poliisi-tutkii-suomen-ensimmaista-vakavan-kansainvalisen",
+  "title": "Poliisi tutkii Suomen ensimmäistä vakavan kansainvälisen rikoksen kieltämistä koskevaa tapausta",
+  "summary": "Itä-Suomen poliisi tutkii miestä, joka on julkaissut viestipalvelu X:ssä holokaustia kieltäviä ja juutalaisia halventavia tekstejä. Miestä epäillään kiihottamisesta kansanryhmää vastaan sekä uudesta vakavan kansainvälisen rikoksen kieltämisestä, joka on ollut rangaistava teko vuoden 2024 alusta. Kyseessä on Helsingin Sanomien mukaan Suomen ensimmäinen esitutkinta kyseisestä rikoksesta, josta voi saada sakkoja tai enintään kaksi vuotta vankeutta. Rikoskomisario Jari-Matti Korhonen johtaa tutkintaa, ja poliisi on kirjannut tapauksen jälkeen ainakin yhden muun vastaavan rikosepäilyn.",
+  "created_at": "2026-12-22T17:04:52Z",
+  "date": "2026-12-22",
+  "time": "18:35",
+  "published_at": "2026-12-22T18:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_7656a399.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "18:35",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289726496&src=rss",
+      "text": "Poliisi tutkii holokaustin kieltämiseen liittyvää rikosepäilyä, kertoo HS\nItä-Suomen poliisi tutkii rikosepäilyä, jossa mies julkaisi viestipalvelu X:ssä holokaustia kieltäviä ja juutalaisia halventavia tekstejä. Asiasta kertoi Helsingin Sanomat tiistaina.\nMiehen epäillään syyllistyneen rikokseen julkaisemalla tekstejä, joissa kielletään holokausti.\nKyseessä on HS:n mukaan Suomen ensimmäinen esitutkinta uudesta vakavan kansainvälisen rikoksen kieltämistä koskevasta rikoksesta.\nTämän ohella miestä epäillään kiihottamisesta kansanryhmää vastaan, kertoo tapauksen tutkinnanjohtaja, rikoskomisario Jari-Matti Korhonen HS:lle.\nVakavan kansainvälisen rikoksen kieltäminen on ollut rikos tästä vuodesta alkaen. Siitä voidaan tuomita sakkoja tai enintään kaksi vuotta vankeutta.\nHS:n mukaan Itä-Suomen tapauksen jälkeen poliisi on kirjannut ainakin yhden muun rikosepäilyn samalla nimikkeellä.",
+      "original_title": "Poliisi tutkii holokaustin kieltämiseen liittyvää rikosepäilyä, kertoo HS (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-22_7656a399.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi poliisin tutkinnasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi poliisin tutkinnasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "The Holocaust",
+        "url": "https://en.wikipedia.org/wiki/The_Holocaust"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      },
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      },
+      {
+        "title": "New Valamo",
+        "url": "https://en.wikipedia.org/wiki/New_Valamo"
+      },
+      {
+        "title": "List of Karelians",
+        "url": "https://en.wikipedia.org/wiki/List_of_Karelians"
+      },
+      {
+        "title": "Incitement to ethnic or racial hatred",
+        "url": "https://en.wikipedia.org/wiki/Incitement_to_ethnic_or_racial_hatred"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Itä-Suomen poliisi tutkii rikosepäilyä, jossa mies julkaisi X-palvelussa holokaustia kieltäviä ja juutalaisia halventavia tekstejä.",
+        "Miestä epäillään kiihottamisesta kansanryhmää vastaan.",
+        "Kyseessä on Helsingin Sanomien mukaan Suomen ensimmäinen esitutkinta vakavan kansainvälisen rikoksen kieltämisestä.",
+        "Vakavan kansainvälisen rikoksen kieltäminen on ollut rikos kuluvan vuoden alusta alkaen.",
+        "Poliisi on kirjannut Itä-Suomen tapauksen jälkeen ainakin yhden muun rikosepäilyn samalla nimikkeellä."
+      ],
+      "queries": [
+        "Itä-Suomen poliisi holokaustia kieltävä X-julkaisu",
+        "kiihottaminen kansanryhmää vastaan holokaustin kieltäminen",
+        "Suomen ensimmäinen esitutkinta vakavan kansainvälisen rikoksen kieltämisestä",
+        "vakavan kansainvälisen rikoksen kieltäminen laki 2024",
+        "poliisi vakavan kansainvälisen rikoksen kieltäminen tapaukset"
+      ],
+      "results": [
+        {
+          "title": "Poliisi tutkii holokaustin kieltämistä ensimmäistä kertaa ...",
+          "url": "https://www.aamulehti.fi/rikos/art-2000012498336.html",
+          "snippet": "17 hours ago · Itä-Suomen poliisi tutkii holokaustin kieltämiseen liittyvää rikosepäilyä. Mies julkaisi X:ssä holokaustia kieltäviä ja juutalaisia halventavia tekstejä, kertoo tutkinnanjohtaja, rikoskomisario Jari-Matti Korhonen. Tammikuussa voimaan tulleesta rikoksesta voi saada sakkoja tai enintään kaksi vuotta vankeutta."
+        },
+        {
+          "title": "Poikkeuksellinen rikosepäily: Poliisi tutkii holokaustin ...",
+          "url": "https://www.hs.fi/suomi/art-2000012498190.html",
+          "snippet": "17 hours ago · Poikkeuksellinen rikosepäily: Poliisi tutkii holokaustin kieltämistä Itä-Suomen poliisi tutkii holokaustin kieltämiseen liittyvää rikosepäilyä. Mies julkaisi X:ssä holokaustia kieltäviä ja juutalaisia halventavia tekstejä, kertoo tutkinnanjohtaja, rikoskomisario Jari-Matti Korhonen."
+        },
+        {
+          "title": "Poliisi tutkii holokaustin kieltämiseen liittyvää rikosta ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/hs-poliisi-tutkii-holokaustin-kieltamiseen-liittyvaa-rikosepailya/9438776",
+          "snippet": "17 hours ago · Itä-Suomen poliisi tutkii Helsingin Sanomien mukaan rikosepäilyä, jossa mies julkaisi viestipalvelu X:ssä holokaustia kieltäviä ja juutalaisia halventavia tekstejä. Miehen epäillään syyllistyneen rikokseen Itä-Suomessa julkaisemalla tekstejä, joissa kielletään holokausti. Asiasta kertoo Helsingin Sanomat."
+        },
+        {
+          "title": "Suomen poliisi (@SuomenPoliisi) / X",
+          "url": "https://x.com/SuomenPoliisi",
+          "snippet": "Starting 1 October 2026, the police will communicate on X through a single national organisational account, @SuomenPoliisi. In addition, police press releases will be published automatically on @PoliisiTiedote."
+        },
+        {
+          "title": "Itä-Suomen poliisilaitos - Poliisi",
+          "url": "https://poliisi.fi/ita-suomen-poliisilaitos",
+          "snippet": "Itä-Suomen poliisilaitoksen alueella turvapaikkaa ja tilapäistä suojelua hakevia sekä heitä auttavia pyydetään ottamaan yhteyttä poliisiin ensisijaisesti sähköpostilla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 tukevat lähes kaikkia väittämistä: Itä-Suomen poliisi tutkii X-palvelussa julkaistuja holokaustia kieltäviä ja juutalaisia halventavia tekstejä. Tutkinnanjohtaja on rikoskomisario Jari-Matti Korhonen. Lähde 1 vahvistaa rangaistusasteikon (sakot tai max. 2 vuotta vankeutta) ja lain voimaantulon tammikuussa.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitaan kiihottaminen kansanryhmää vastaan sekä se, että poliisi on kirjannut ainakin yhden muun vastaavan epäilyn. Näitä yksityiskohtia ei mainita lyhyissä katkelmissa (lähteet 1–3).\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 3 ovat keskenään yhteneviä ja kertovat samasta uutisesta. Lähteet 4 ja 5 ovat yleisiä tiedotteita, jotka eivät liity tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtaisempi kuin annetut katkelmat ja sen tiedot täsmäävät täysin muiden uutislähteiden kanssa. Se perustuu Helsingin Sanomien raportointiin, mikä käy ilmi useammasta lähteestä."
+    }
+  }
+}

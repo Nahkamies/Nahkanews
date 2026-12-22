@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-prinssi-william-ja-prinsessa-catherine-julkaisivat",
+  "title": "Prinssi William ja prinsessa Catherine julkaisivat perinteiset joulukorttikuvansa",
+  "summary": "Prinssi William, prinsessa Catherine ja heidän lapsensa George, Charlotte ja Louis ovat julkaisseet joulukorttikuvansa, joissa perhe hakee joulukuusta metsästä. Kuvat saivat paljon kehuja, mutta sosiaalisessa mediassa huomio kiinnittyi erityisesti siihen, että perheen jäsenet raahaavat kuusta väärästä päästä eli latvasta kiinni. Perhe on nyt palannut perinteisempään joulutunnelmaan viime vuoden jälkeen, jolloin huhtikuussa otetut kuvat herättivät kritiikkiä tunnelman puutteesta.",
+  "created_at": "2026-12-22T17:11:30Z",
+  "date": "2026-12-22",
+  "time": "18:00",
+  "published_at": "2026-12-22T18:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-22_fe76a8ef.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3289716193&src=rss",
+      "text": "Prinssi William ja prinsessa Catherine lapsineen ovat julkaisseet perinteiset joulukorttikuvansa.\nTänä vuonna kuninkaallinen perhe näyttää olevan joulukuusimetsällä. Kuusipuuta raahaa ensin William, muu perhe taka-alalla, sitten perheen kuopus prinssi Louis ja Catherine. Eräässä kuvassa prinssi George ja Louis kuljettavat kuusta yhdessä prinsessa Charlotte vieressä hymyillen. Perhe kuljettaa kuvissa kuusta paljain käsin.\n– Toivotamme kaikille oikein hyvää joulua, perhe kirjoittaa julkaisussa.\nKuvakimaran lopuksi koko perhe poseeraa yhdessä ruskaisessa metsässä.\nKommenttikentässä moni kehuu kuvia.\n– Tämä saattaa olla suosikkini kaikista joulukorteistanne!\n– Miten kaunis kokoelma kuvia!\n– No tässäpä vasta jouluinen perhekuva.\n– Hyvää joulua! Kauniita kuvia kauniista perheestä.\nOsassa Williamin otteet joulukuusen kanssa ovat herättäneet hilpeyttä.\n– Kaikki, jotka ovat joskus vetäneet kuusta, tietävät, että vedät sitä väärästä päästä. Siinä jotain, jonka olisi voinut ottaa huomioon kuvauksissa. Kivoja kuvia silti, eräs kommentoija huomauttaa.\nSekä William, Louis että George raahaavat joulukuusta latvasta.\n– Tämä perhe ei ymmärrä, kuinka raahata kuusta, toinen toteaa.\n– Bro, kannat puuta takaperin... naljailee kolmas.\n– Pilaat puun raahaamalla sitä havujen vastaisesti. Voit vetää sitä tarttumalla rungosta kiinni tai ottamalla kiinni alimmista oksista lähellä kantaa, neljäs ohjeistaa.\nKuninkaallinen perhe näyttää kuitenkin ottaneen opikseen viime vuoden joulukortin saamasta palautteesta. Vuoden 2025 joulukorttikuvat oli otettu vehreässä huhtikuussa, ja niistä monen mielestä puuttui joulutunnelma.",
+      "original_title": "William ja Catherine julkaisivat perinteisen joulukorttikuvansa – erikoinen yksityiskohta vei huomion: ”Tämä perhe ei ymmärrä” (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-22_fe76a8ef.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti julkaistuista kuvista ja niihin tulleista sosiaalisen median reaktioista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti julkaistuista kuvista ja niihin tulleista sosiaalisen median reaktioista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "William",
+        "url": "https://en.wikipedia.org/wiki/William"
+      },
+      {
+        "title": "Katherine",
+        "url": "https://en.wikipedia.org/wiki/Katherine"
+      },
+      {
+        "title": "Louis",
+        "url": "https://en.wikipedia.org/wiki/Louis"
+      },
+      {
+        "title": "George",
+        "url": "https://en.wikipedia.org/wiki/George"
+      },
+      {
+        "title": "Charlotte",
+        "url": "https://en.wikipedia.org/wiki/Charlotte"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Prinssi William, prinsessa Catherine ja heidän lapsensa ovat julkaisseet joulukorttikuvia.",
+        "Kuvissa perhe on joulukuusimetsällä ja kuljettaa kuusta paljain käsin.",
+        "Kuvissa William, Louis ja George raahaavat joulukuusta latvasta kiinni.",
+        "Perhe on kirjoittanut julkaisussa toivottavansa kaikille oikein hyvää joulua.",
+        "Vuoden 2025 joulukorttikuvat oli otettu huhtikuussa."
+      ],
+      "queries": [
+        "Prince William Princess Catherine Christmas card photos",
+        "Prince William family Christmas tree forest photos",
+        "Prince William George Louis Christmas tree photos",
+        "Prince William Catherine Christmas 2025 card photos"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
