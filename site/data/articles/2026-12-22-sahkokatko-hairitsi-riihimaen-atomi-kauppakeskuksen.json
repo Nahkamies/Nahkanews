@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-sahkokatko-hairitsi-riihimaen-atomi-kauppakeskuksen",
+  "title": "Sähkökatko häiritsi Riihimäen Atomi-kauppakeskuksen toimintaa tiistaina",
+  "summary": "Riihimäen keskustassa sijaitsevassa Atomi-kauppakeskuksessa tapahtui tiistaina kello 12.38 alkanut sähkökatko, joka kesti kello 14.24 asti. Vajaan kahden tunnin katkos pakotti osan liikkeistä sulkemaan ovensa hetkellisesti, mutta Prisman ryhmäpäällikkö Minna Hovila-Myllylä kertoi kaupan pystyneen jatkamaan toimintaansa varavoiman avulla. Tilanne normalisoitui kello 16 mennessä, ja kaikki liikkeet palveisivat jälleen normaalisti. Samana päivänä sähkökatkoksia havaittiin myös Tuusulassa.",
+  "created_at": "2026-12-22T15:02:52Z",
+  "date": "2026-12-22",
+  "time": "16:55",
+  "published_at": "2026-12-22T16:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_66917cd9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "16:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289697633&src=rss",
+      "text": "Riihimäen keskustan Atomi-kauppakeskuksessa sähköt katkesivat juuri joulun alla tiistaina.\nKatkos kesti vajaat kaksi tuntia ja pakotti osan liikkeistä sulkemaan ovensa hetkellisesti.\nPrisman ryhmäpäällikkö Minna Hovila-Myllylä kertoo, että Prisma selvisi varavoiman avulla.\nSähkökatkoksia havaittiin tiistaina myös Tuusulassa Uudellamaalla.\nRiihimäen Prisma joutui tiistai-iltapäivänä kohtaamaan jotain, jota mikään kauppa ei varmasti mielellään kohtaisi varsinkaan aivan joulun alla: sähkökatkon.\nPrisman onneksi sillä oli käytössään varavoima, kertoo Riihimäen Prisman ryhmäpäällikkö Minna Hovila-Myllylä. Näin kauppa ei joutunut sulkemaan oviaan sähkökatkosta huolimatta.\nPrisma toimii Atomi-nimisessä kauppakeskuksessa Riihimäen keskustassa. Kauppakeskuksessa toimii myös muun muassa Alko, apteekki ja koruliikkeitä. Ainakin osa liikkeistä joutui sähkökatkon vuoksi hetkellisesti sulkemaan ovensa asiakkailta.\nHovila-Myllylän mukaan sähkökatko alkoi kello 12.38 ja päättyi kello 14.24 tiistaina. Se kesti siis vajaat kaksi tuntia.\nVaikka sähkökatko ei kestänyt loputtoman pitkään, se tapahtui juuri aikana, jolloin moni tekee vielä varsinkin ruoka- ja juomaostoksia joulupöytään.\nNeljän jälkeen tiistai-iltapäivänä sähkökatko oli kuitenkin jo takanapäin, ja kaikki Riihimäen Atomi-kauppakeskuksen liikkeet palvelivat normaalisti.\nSähkökatkoksia on tiistaina havaittu myös ainakin Uudellamaalla Tuusulassa, melko lähellä Riihimäkeä.",
+      "original_title": "Sähköt katkesivat Riihimäen kauppakeskuksessa pahaan aikaan (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_66917cd9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta sähkökatkosta, sen kestosta ja vaikutuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta sähkökatkosta, sen kestosta ja vaikutuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Prisma",
+        "url": "https://en.wikipedia.org/wiki/Prisma"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Riihimäen Atomi-kauppakeskuksessa oli sähkökatko tiistaina kello 12.38 ja 14.24 välisenä aikana.",
+        "Osa kauppakeskuksen liikkeistä joutui sulkemaan ovensa sähkökatkon vuoksi.",
+        "Riihimäen Prisma pysyi auki sähkökatkon aikana varavoiman avulla.",
+        "Sähkökatkoksia havaittiin tiistaina myös Tuusulassa."
+      ],
+      "queries": [
+        "sähkökatko Atomi-kauppakeskus Riihimäki",
+        "Prisma Riihimäki sähkökatko varavoima",
+        "sähkökatkot Tuusula tiistai"
+      ],
+      "results": [
+        {
+          "title": "Riihimäen keskustassa oli laaja sähkökatko | Kanta-Häme | Yle",
+          "url": "https://yle.fi/a/74-20263712",
+          "snippet": "15 hours ago · Riihimäen keskustassa ja keskustan tuntumassa oli laaja sähkökatko. Ilman sähköjä oli enimmillään noin 800 asiakasta. Sähkökatko alkoi puolen päivän aikaan ja vaikutti muun muassa Riihimäen Prismassa olevien erikoisliikkeiden toimintaan."
+        },
+        {
+          "title": "Prisma Riihimäki | Yhteystiedot ja aukioloajat | Prisma.fi ...",
+          "url": "https://www.prisma.fi/myymalat/603217266",
+          "snippet": "Tarkemmat tiedot löydät saamastasi noutotekstiviestistä tai -sähköpostista. Katso Prisma Riihimäki myymälän aukioloajat, yhteystiedot ja palvelut. Tervetuloa ostoksille!"
+        },
+        {
+          "title": "Prisma Riihimäki | Riihimäki, Kanta-Häme | EV StationPrisma Riihimäki – sähköauton lataus, hinta 0,36 €/kWh ...ABC Prisma Riihimäki | Riihimäki, Kanta-Häme | EV StationSähkökiukaat | Prisma.fi-verkkokauppa",
+          "url": "https://www.plugshare.com/location/253006",
+          "snippet": "12 Electric Vehicle (EV) Charging Stations at Prisma Riihimäki. Stations located at Voimalankatu 2 Riihimäki. 6 days ago · Prisma Riihimäki (ABC-lataus): lataus 0,36 €/kWh (300 kW), 300 kW × 6. Voimalankatu 2, 11100 Riihimäki. Hinnat päivittyvät päivittäin. 6 Electric Vehicle (EV) Charging Stations at ABC Prisma Riihimäki. Stations located at Voimalankatu 2, 11100 Riihimäki, Finland. Täältä löydät Prisman Sähkökiukaat -valikoiman. Tilaa verkosta kaikkea kotiin ja vapaa-aikaan – helposti ja edull"
+        },
+        {
+          "title": "Prisma Riihimäki – sähköauton lataus, hinta 0,36 €/kWh ...",
+          "url": "https://lataa.app/asema/prisma-riihimaki-2/",
+          "snippet": "6 days ago · Prisma Riihimäki (ABC-lataus): lataus 0,36 €/kWh (300 kW), 300 kW × 6. Voimalankatu 2, 11100 Riihimäki. Hinnat päivittyvät päivittäin."
+        },
+        {
+          "title": "ABC Prisma Riihimäki | Riihimäki, Kanta-Häme | EV Station",
+          "url": "https://www.plugshare.com/location/647929",
+          "snippet": "6 Electric Vehicle (EV) Charging Stations at ABC Prisma Riihimäki. Stations located at Voimalankatu 2, 11100 Riihimäki, Finland."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee väitettä laajasta sähkökatkosta Riihimäen keskustassa, sen alkamisajankohtaa (puolen päivän aikaan) sekä vaikutusta Prismassa toimiviin liikkeisiin.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta useimmat lähteet eivät vahvista yksityiskohtia, kuten tarkkoja kellonaikoja (12.38–14.24), varavoiman käyttöä tai Tuusulan sähkökatkoja.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Lähde 1:ssä mainittu tieto katkon laajuudesta (noin 800 asiakasta ilman sähköjä).\n4. **Lähteiden yhtenevyys:** Lähteet 2–5 ovat kaupallisia yhteystieto- ja lataussivuja, jotka eivät liity uutisaiheeseen. Vain Lähde 1 on uutisartikkeli, ja se on linjassa alkuperäisen tekstin pääpiirteiden kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä sen keskeiset tiedot (paikka, aika ja kohde) täsmäävät Yleisellä julkaistun uutisen kanssa. Artikkeli on yksityiskohtaisempi (sisältää haastattelun ja tarkat kellonajat), mikä on tyypillistä paikalliselle uutisoinnille."
+    }
+  }
+}

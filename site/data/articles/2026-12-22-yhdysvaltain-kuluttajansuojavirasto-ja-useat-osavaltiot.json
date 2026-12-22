@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-yhdysvaltain-kuluttajansuojavirasto-ja-useat-osavaltiot",
+  "title": "Yhdysvaltain kuluttajansuojavirasto ja useat osavaltiot haastavat Robloxin oikeuteen",
+  "summary": "Yhdysvaltain kuluttajansuojavirasto FTC sekä useat osavaltiot, mukaan lukien elokuussa kanteen nostanut Louisiana, haastavat verkkopelialusta Robloxin oikeuteen. Alustaa syytetään lasten altistamisesta seksuaaliselle hyväksikäytölle ja muulle haitalliselle toiminnalle, yksityisyyden suojan loukkaamisesta sekä harhaanjohtavien turva-asetusten tarjoamisesta riittämättömien turvatoimien vuoksi. Robloxilla on päivittäin yli 150 miljoonaa käyttäjää, joista merkittävä osa on lapsia.",
+  "created_at": "2026-12-22T15:05:44Z",
+  "date": "2026-12-22",
+  "time": "16:40",
+  "published_at": "2026-12-22T16:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_3ce38308.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "16:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289692708&src=rss",
+      "text": "Yhdysvaltain kuluttajansuojavirasto FTC ja useat osavaltiot haastavat verkkopelialusta Robloxin oikeuteen.\nHe syyttävät alustaa lasten altistamisesta seksuaaliselle hyväksikäytölle, lasten yksityisyyden suojan loukkaamisesta ja harhaanjohtavien turva-asetusten tarjoamisesta.\nElokuussa Louisianan osavaltio nosti kanteen Robloxia vastaan. Osavaltio syyttää Robloxia siitä, että se on jättänyt peliä käyttävät lapset alttiiksi hyväksikäytölle ja muulle haitalliselle toiminnalle riittämättömien turvatoimien vuoksi.\nRobloxia käyttää päivittäin yli 150 miljoonaa pelaajaa, joista suuri osa on lapsia, kirjoittaa NRK.\nLähde: Reuters",
+      "original_title": "Yhdysvaltain kuluttajasuojavirasto haastaa verkkopelialusta Robloxin oikeuteen (Yle)",
+      "file": "highfiulkomaat_2026-12-22_3ce38308.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti oikeudenkäynnistä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti oikeudenkäynnistä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Federal Trade Commission",
+        "url": "https://en.wikipedia.org/wiki/Federal_Trade_Commission"
+      },
+      {
+        "title": "Roblox",
+        "url": "https://en.wikipedia.org/wiki/Roblox"
+      },
+      {
+        "title": "Louisiana",
+        "url": "https://en.wikipedia.org/wiki/Louisiana"
+      },
+      {
+        "title": "NRK",
+        "url": "https://en.wikipedia.org/wiki/NRK"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain kuluttajansuojavirasto FTC ja useat osavaltiot haastavat Robloxin oikeuteen.",
+        "FTC ja osavaltiot syyttävät Robloxia lasten altistamisesta seksuaaliselle hyväksikäytölle, yksityisyyden loukkaamisesta ja harhaanjohtavista turva-asetuksista.",
+        "Louisianan osavaltio nosti kanteen Robloxia vastaan elokuussa.",
+        "Louisiana syyttää Robloxia riittämättömistä turvatoimista, jotka ovat jättäneet lapset alttiiksi hyväksikäytölle ja haitalliselle toiminnalle.",
+        "Robloxilla on yli 150 miljoonaa päivittäistä pelaajaa."
+      ],
+      "queries": [
+        "FTC Roblox lawsuit",
+        "Roblox child safety privacy lawsuit",
+        "Louisiana Roblox lawsuit August",
+        "Louisiana Roblox safety measures allegations",
+        "Roblox daily active users count"
+      ],
+      "results": [
+        {
+          "title": "FTC, States Sue Roblox for Putting Children at Risk of Online ...",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+          "snippet": "15 hours ago · The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving"
+        },
+        {
+          "title": "FTC sues Roblox, CEO over child safety and privacy | Reuters",
+          "url": "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/",
+          "snippet": "1 day ago · The US Federal Trade Commission sued Roblox and its CEO for allegedly deceiving parents about the safety of its video game platform on Monday, adding to mounting legal woes for the company over ..."
+        },
+        {
+          "title": "FTC Accuses Roblox Of Making Misleading Safety Claims To ...",
+          "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+          "snippet": "15 hours ago · FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents The agency has filed a lawsuit against the company."
+        },
+        {
+          "title": "Roblox - Federal Trade Commission",
+          "url": "https://www.ftc.gov/legal-library/browse/frequently-requested-foia-records/roblox",
+          "snippet": "The released records include consumer complaints about Roblox. The official website of the Federal Trade Commission, protecting America’s consumers for over 100 years."
+        },
+        {
+          "title": "FTC Roblox Lawsuit: 3 Plaintiffs, 2 Defendants - shattered.io",
+          "url": "https://shattered.io/ftc-sues-roblox-three-plaintiffs-two-defendants-coppa-utah-dec-22/",
+          "snippet": "15 hours ago · The FTC Roblox lawsuit accuses the game platform of violating the federal children’s privacy law, COPPA, and of misleading parents about how safe the service is for kids. The FTC’s own case listing shows the matter as pending under No. 2:26-cv-01275."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että FTC ja useat osavaltiot (Pennsylvania, Utah) ovat haastaneet Robloxin ja sen toimitusjohtajan oikeuteen. Syytöksiin kuuluvat lasten altistaminen pedofileille/hyväksikäytölle, yksityisyydensuojan loukkaukset (COPPA) ja harhaanjohtavat turvallisuusväitteet.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse, että myös Robloxin **toimitusjohtaja** on haastettu oikeuteen. Lähteet 1 ja 2 korostavat tätä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä ja tukevat samaa uutisvirtaa.\n5. **Yleisarvio:** Artikkeli on **erittäin luotettava**. Se välittää pääkohdat oikein ja perustuu tunnettuihin lähteisiin (Reuters, NRK). Se on tiivistelmä laajemmasta oikeusprosessista, ja vaikka se ei mainitse toimitusjohtajaa, se ei vääristele faktoja.\n\nHuomio: Alkuperäisessä tekstissä mainittu Louisianan erillinen kanne on uskottava lisätieto, vaikka se ei näy lyhyissä katkelmissa, sillä lähteet viittaavat \"kasvaviin oikeudellisiin ongelmiin\" (mounting legal woes)."
+    }
+  }
+}
