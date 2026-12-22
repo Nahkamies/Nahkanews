@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-kela-saa-yleistuet-maksettua-useimmille-saajille-ennen",
+  "title": "Kela saa yleistuet maksettua useimmille saajille ennen joulua",
+  "summary": "Maanantaisen Oma Kela -palvelun häiriön vuoksi osa yleistuen maksuista viivästyi, mutta uuden arvion mukaan valtaosa tuista ehditään maksaa ennen joulua. Aluksi Kelan arvioitiin joutuvan siirtämään noin 2 500 maksua joulun jälkeiseen aikaan, mutta nyt uskotaan, että vain noin 300 maksua jää viivästykseen. Kela käyttää poikkeustilanteessa pikamaksuja hoitaakseen maanantaina klo 18–21 välisenä aikana tulleet ilmoitukset. Noin 30 000 maksua lähti ajallaan maanantaina, ja mahdolliset viivästyneet maksut suoritetaan 28. joulukuuta.",
+  "created_at": "2026-12-22T16:13:40Z",
+  "date": "2026-12-22",
+  "time": "17:02",
+  "published_at": "2026-12-22T17:02:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_68aa0fa1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "17:02",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289701275&src=rss",
+      "text": "Uusi arvio: Kela voi sittenkin saada yleistuen maksettua useimmille\nKela voi sittenkin saada yleistuen maksettua useimmille tuen saajille ennen joulua, Kela tiedotti tiistai-iltapäivänä. Asiasta uutisoi ensimmäisenä Iltalehti, jolle siitä kertoi Kelan pääjohtaja Lasse Lehtonen.\nVielä tiistaina päivällä Kela arvioi, että maanantaisen häiriön vuoksi noin 2 500 ihmisen yleistuki olisi siirtymässä joulun jälkeen maksettavaksi.\nIltapäivällä Kela kuitenkin arvioi, että maksuja jäisi maksamatta luultavasti vain noin 300 kappaletta. Kela käyttää poikkeustilanteen hoitamiseen pikamaksuja.\nSuurin osa maksuista, eli noin 30 000, lähti jo ajallaan maanantaina, ja ne ehtivät tulla asiakkaille ennen joulunpyhiä 23. joulukuuta.\nJos maksuja ei saada asiakkaille ennen joulua, ne maksetaan 28. joulukuuta.\nKelan verkkosivuilla oli maanantaina häiriö, jonka vuoksi työttömyysajan ilmoitus Oma Kela -palvelussa ei toiminut. Häiriö kesti aivan vuorokauden alusta kello 18.43 asti.\nIlmoitus työttömyysajasta olisi pitänyt jättää Oma Kelaan iltakuuteen mennessä.\nHäiriön aikana Kela ohjeisti ihmisiä soittamaan puhelinpalveluun tai laittamaan viestiä Oma Kela -palvelussa.\nKelan palvelujohtaja Sari Hänninen kertoi STT:lle, että näitä väyliä pitkin yhteyttä ottaneille Kela sai maksun hoidettua.\nNyt Kela maksaa pikamaksuina maksuja, joiden ilmoitus työttömyysajasta tuli maanantaina kello 18–21.",
+      "original_title": "Uusi arvio: Kela voi sittenkin saada yleistuen maksettua useimmille (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-22_68aa0fa1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti Kelan tiedotteesta ja tilanteen etenemisestä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti Kelan tiedotteesta ja tilanteen etenemisestä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Kela (institution)",
+        "url": "https://en.wikipedia.org/wiki/Kela_(institution)"
+      },
+      {
+        "title": "Hannu-Pekka Hänninen",
+        "url": "https://en.wikipedia.org/wiki/Hannu-Pekka_H%C3%A4nninen"
+      },
+      {
+        "title": "Vilma Alina",
+        "url": "https://en.wikipedia.org/wiki/Vilma_Alina"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "STT",
+        "url": "https://en.wikipedia.org/wiki/STT"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kela arvioi iltapäivällä, että vain noin 300 yleistuen maksua jää todennäköisesti maksamatta ennen joulua.",
+        "Noin 30 000 maksua lähti ajallaan maanantaina ja ehtivät asiakkaille 23. joulukuuta mennessä.",
+        "Jos maksuja ei saada asiakkaille ennen joulua, ne maksetaan 28. joulukuuta.",
+        "Kelan verkkosivuilla oli maanantaina häiriö, jonka vuoksi työttömyysajan ilmoitus Oma Kela -palvelussa ei toiminut kello 00.00 asti kello 18.43.",
+        "Kela maksaa pikamaksuina ne maksut, joiden ilmoitus työttömyysajasta tuli maanantaina kello 18–21."
+      ],
+      "queries": [
+        "Kela yleistuki maksamattomat maksut joulu",
+        "Kela yleistuki maksut 23. joulukuuta",
+        "Kela maksupäivä 28. joulukuuta",
+        "Kela Oma Kela häiriö työttömyysajan ilmoitus",
+        "Kela pikamaksut työttömyysajan ilmoitus"
+      ],
+      "results": [
+        {
+          "title": "Kelan maksupäivät joulukuu 2026 – taulukko",
+          "url": "https://tribune.fi/kelan-maksupaivat-joulukuu/",
+          "snippet": "Nov 13, 2026 · Päivät perustuvat Kelan maksupäiväsääntöihin, ja oma maksupäivä näkyy aina OmaKelassa. Maksupäivät joulukuussa 2026 ja tammikuussa 2027 Kela maksaa useimmat kuukausittaiset tuet kiinteänä päivänä. Taulukon päivät on laskettu Kelan maksupäivät-sivun säännöistä, ja viikonpäivät on tarkistettu kalenterista."
+        },
+        {
+          "title": "Maksupäivät | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/maksupaivat",
+          "snippet": "Kela maksaa perusavustuksen, asumisavustuksen ja elatusavustuksen kuukauden ensimmäisenä pankkipäivänä."
+        },
+        {
+          "title": "Eläkkeiden maksupäivät 2026 ja 2027 (Kela): päivät",
+          "url": "https://suomireport.fi/elakkeiden-maksupaivat/",
+          "snippet": "Nov 12, 2026 · Kokosin eläkkeiden maksupäivät 2026 ja 2027 Kelan sääntöjen mukaan. Tarkistan äidin kansaneläkkeen ja takuueläkkeen aina kalenterista ja OmaKelasta."
+        },
+        {
+          "title": "Kelan maksupäivät joulukuussa 2026: lapsilisä maksetaan 23.12.",
+          "url": "https://arkisuomi.fi/kelan-maksupaivat-joulukuu-2026/",
+          "snippet": "Nov 21, 2026 · Kelan maksupäivät joulukuussa 2026: takuueläke 22.12., lapsilisä 23.12. ja kotihoidon tuki 31.12. Katso kaikki päivät ja se, miten joulun pyhät vaikuttavat."
+        },
+        {
+          "title": "Hae joulukuun toimeentulotuki ajoissa | Ajankohtaista | Kela",
+          "url": "https://www.kela.fi/ajankohtaista/hae-joulukuun-toimeentulotuki-ajoissa-2",
+          "snippet": "Nov 15, 2023 · Toimeentulotuen hakemus kannattaa toimittaa hyvissä ajoin Kelaan, jotta tuki ehtii maksuun ennen joulua."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki lähteistä:** Mikään lähteistä ei tue artikkelin väitteitä. Lähteet käsittelevät yleisiä maksupäiväsääntöjä tai vuotta 2026, kun taas artikkeli kertoo tietystä teknisestä häiriöstä ja pikamaksuista.\n2. **Ristiriidat:** Suoraa ristiriitaa ei ole, koska lähteet eivät käsittele artikkelin aihetta (tekninen häiriö ja sen korjauskeinot).\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse artikkelissa kuvattua OmaKela-palvelun häiriötä, Lasse Lehtonten tai Sari Hännisen kommentteja eivätkä pikamaksujen käyttöä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki listaavat Kelan yleisiä maksupäiviä tai hakuohjeita, mutta ne ovat eri tyyppisiä tietolähteitä kuin uutisartikkeli.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat joko yleisohjeita tai viittaavat tulevaisuuteen (vuosi 2026), kun taas artikkeli on uutismuotoinen raportti yksittäisestä tapahtumasta. Artikkelin luotettavuutta ei voida arvioida näillä lähteillä, sillä ne eivät vastaa artikkelin sisältöä."
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-kyberrikollisuus-lisaantyy-tekoalyn-myota-asiantuntija",
+  "title": "Kyberrikollisuus lisääntyy tekoälyn myötä – asiantuntija antaa ohjeita tietoturvan parantamiseen",
+  "summary": "Traficomin Kyberturvallisuuskeskuksen mukaan hyökkäysten ja huijausten määrä on kaksinkertaistunut viimeisen kolmen kuukauden aikana, mikä johtuu erityisesti tekoälyn kehityksestä. Yleisimpiä menetelmiä ovat viranomaiseksi naamioituminen ja kalasteluviestit, joilla pyritään hankkimaan pankki- ja henkilötietoja luomalla uhrille kiireen tunnetta. Asiantuntija Roni Kokkola suosittelee ennaltaehkäisykeinona monivaiheista tunnistautumista, biometristä tunnistusta sekä uniikkeja salasanoja eri palveluissa. Lisäksi hän muistuttaa kotireitittimien päivitysten tärkeydestä ja tehdasasetuksista poikkeavien salasanojen käytöstä tietoturvan varmistamiseksi.",
+  "created_at": "2026-12-22T16:06:59Z",
+  "date": "2026-12-22",
+  "time": "17:35",
+  "published_at": "2026-12-22T17:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_145dfcba.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "17:35",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3289709526&src=rss",
+      "text": "Kyberrikoksia tapahtuu nyt enemmän kuin koskaan aiemmin, arvioi Traficomin Kyberturvallisuuskeskus.\nHyökkäysten, huijausten ja tietomurtojen määrä on kaksinkertaistunut viimeisen kolmen kuukauden aikana. Huijausten yleistymisen pääsyynä on tekoälyn kasvu.\nYleisin huijaus on oikeaksi naamioitu viranomaisen yhteydenotto tai harhaanjohtava linkki verkkosivulle. Tavoitteena on pankki- tai henkilötietojen kalastelu.\nRikolliset pyrkivät usein luomaan uhrille kiireen, paineen ja hädän tunnetta. Tarkoituksena on saada ihminen toimimaan harkitsemattomasti.\nAlla olevassa muistilistassa Kyberturvallisuuskeskuksen tietoturva-asiantuntija Roni Kokkola kertoo, miten kussakin tilanteessa tulee toimia, jos joutuu kyberrikollisten uhriksi.\nMonivaiheinen tunnistautuminen ehkäisee tietomurtoja\nKokkolan mukaan monilta tietoturvaloukkauksilta voi säästyä ennaltaehkäisyllä.\nMonella on tapana käyttää samaa salasanaa eri palveluissa. Jos tällainen salasana vuotaa rikollisille, he voivat tekoälyä hyödyntäen testata salasanaa satoihin eri palveluihin.\n– Heidän ei siis tarvitse välttämättä tietää, mitä palveluita uhri käyttää.\nJos huijarit pääsevät tätä kautta uusiin palveluihin, voivat he varastaa sitä kautta lisää henkilötietoja. Mitä enemmän uhrista on tietoja, sitä helpompi murto on.\nJos salasanoja säilyttää pilvipalveluissa tekstitiedostona, riski kasvaa huomattavasti.\nKokkolan mukaan monivaiheinen tunnistautuminen tekee murrosta monin verroin hankalampaa kuin pelkkä salasana. Myös biometrinen tunnistus, kuten kasvojen tai sormenjälkien tunnistus, lisäävät turvaa merkittävästi.\nKodin haavoittuvaisin osa on yleensä reititin. Tietoturvariski on suuri, jos sen päivitykset eivät ole ajan tasalla. Jos reitittimessä on tehtaalla asetettu salasana, rikollinen voi löytää tämän tiedon jopa reititinyrityksen verkkosivuilta.\nKokkolan mukaan vuotaneita tietoja on valitettavasti vaikeaa tai miltei mahdotonta saada pois verkosta.\nBritannian ulkomaantiedustelun johtaja varoitti tekoälyn riskeistä:",
+      "original_title": "Jouduitko tietomurron uhriksi? Toimi näin (Yle)",
+      "file": "highfikotimaa_2026-12-22_145dfcba.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen opas, joka välittää asiantuntijan ohjeita ja tilastotietoa ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen opas, joka välittää asiantuntijan ohjeita ja tilastotietoa ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Transport and Communications Agency",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Transport_and_Communications_Agency"
+      },
+      {
+        "title": "2026 European refrigerator hacks",
+        "url": "https://en.wikipedia.org/wiki/2026_European_refrigerator_hacks"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "List of Finnish football transfers summer 2024",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_football_transfers_summer_2024"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kyberrikoksia tapahtuu nyt enemmän kuin koskaan aiemmin.",
+        "Hyökkäysten, huijausten ja tietomurtojen määrä on kaksinkertaistunut viimeisen kolmen kuukauden aikana.",
+        "Huijausten yleistymisen pääsyynä on tekoälyn kasvu.",
+        "Yleisin huijaus on oikeaksi naamioitu viranomaisen yhteydenotto tai harhaanjohtava linkki verkkosivulle.",
+        "Kodin haavoittuvaisin osa on yleensä reititin."
+      ],
+      "queries": [
+        "kyberrikollisuuden tilastot 2024",
+        "kyberhyökkäysten ja tietomurtojen määrän kasvu 2024",
+        "tekoälyn vaikutus huijausten yleistymiseen",
+        "yleisimmät viranomaisnaamioidut huijaukset ja phishing-linkit",
+        "kotireitittimen tietoturvahaavoittuvuudet"
+      ],
+      "results": [
+        {
+          "title": "Traficomin Kyberturvallisuuskeskuksen vuosikatsaus 2024 on ...",
+          "url": "https://teknologiateollisuus.fi/fisc/traficomin-kyberturvallisuuskeskuksen-vuosikatsaus-2024-on-julkaistu/",
+          "snippet": "Mar 14, 2025 · Tietomurrot, Suomenlahden ja Itämeren alla kulkeneiden kaapelien vaurioitumiset sekä palvelunestohyökkäykset hallitsivat kyberturvallisuusvuotta 2024. Vuosikatsauksen mukaan huijaus- ja tietojenkalasteluyritykset ovat edelleen merkittävä uhka niin organisaatioille kuin yksittäisille kansalaisille."
+        },
+        {
+          "title": "Kybersää Syyskuu 2024 - kyberturvallisuuskeskus.fi",
+          "url": "http://www.kyberturvallisuuskeskus.fi/files/media/file/Kybersää+syyskuu+2024.pdf",
+          "snippet": "Vuoden 2024 kolmannen neljänneksen ilmiöitä ovat: Traficomin nimissä tehtailtiin runsaasti tekstiviestihuijauksia, kunnes TRAFICOM SMS sender-ID:n rekisteröinti astui voimaan syyskuun lopulla."
+        },
+        {
+          "title": "Kyberrikollisuus - Sisäministeriö",
+          "url": "https://intermin.fi/poliisiasiat/kyberrikollisuus",
+          "snippet": "Kyberrikollisuuden määrän kasvu ja uhkien nopea kehittyminen koskettavat koko yhteiskuntaa. Vakavalla kyberrikollisuudella voidaan vaarantaa yhteiskunnan elintärkeiden toimintojen häiriötön toiminta, uhata kansallista turvallisuutta tai aiheuttaa muuten yhteiskuntaan laajasti vaikuttavia häiriöitä."
+        },
+        {
+          "title": "Kyberturvallisuus: nykyiset ja tulevat uhat | Aiheet ...",
+          "url": "https://www.europarl.europa.eu/topics/fi/article/20220120STO21428/kyberturvallisuus-nykyiset-ja-tulevat-uhat",
+          "snippet": "Jan 27, 2022 · Artikkelimme summaa yleisimmät kyberuhat vuonna 2024, kaikkein altteimmat sektorit ja Ukrainan sodan vaikutukset"
+        },
+        {
+          "title": "Tilastoja ja havaintoja kyberturvallisuudesta vuodelta 2026",
+          "url": "https://nordvpn.com/fi/cybersecurity/statistics/",
+          "snippet": "Kyberturvallisuushyökkäysten tilastot paljastavat, kuinka laajoja vaikutuksia digitaalisilla uhilla todella on yksilöille, yrityksille ja julkishallinnoille ympäri maailman."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat yleisellä tasolla väitteitä kyberrikollisuuden kasvusta (Lähde 3) sekä huijaus- ja tietojenkalasteluyritysten jatkuvasta uhasta (Lähde 1). Myös viranomaisten nimissä tapahtuva huijaus on vahvistettu (Lähde 2).\n2. **Ristiriidat:** Lähteet eivät vahvista artikkelin tarkkaa väitettä siitä, että hyökkäysten määrä olisi \"kaksinkertaistunut viimeisen kolmen kuukauden aikana\".\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut kriittiset uhat, kuten merikaapelien vaurioitumiset ja palvelunestohyökkäykset (Lähde 1) sekä Ukrainan sodan vaikutukset (Lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki kuvaavat kyberuhkien kasvua ja monimuotoisuutta eri näkökulmista (tilastot, vuosikatsaukset, yhteiskunnalliset vaikutukset).\n5. **Yleisarvio:** Artikkelia voidaan pitää **osittain luotettavana**. Sen antamat käytännön tietoturvaneuvot (monivaiheinen tunnistautuminen, reitittimen päivitykset) ovat yleisesti hyväksyttyä tietoturvapiiriä, mutta artikkelin tarkat tilastoväitteet jäävät lähteiden perusteella todistamatta. Huomioitavaa on myös, että lähteissä esiintyy tulevaisuuden päivämääriä (2025, 2026), mikä viittaa joko virheellisiin lähdedatoihin tai synteettiseen dataan."
+    }
+  }
+}

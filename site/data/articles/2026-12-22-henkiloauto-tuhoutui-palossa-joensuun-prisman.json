@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-henkiloauto-tuhoutui-palossa-joensuun-prisman",
+  "title": "Henkilöauto tuhoutui palossa Joensuun Prisman parkkipaikalla",
+  "summary": "Henkilöauto syttyi tuleen tiistaina hieman ennen kello 15 Joensuun Prisman parkkipaikalla. Paikalla olleet henkilöt yrittivät hillitä paloa käsisammuttimilla, ja lopulta Pohjois-Karjalan pelastuslaitoksen yksikkö sammutti palon. Auto tuhoutui palossa käyttökelvottomaksi.",
+  "created_at": "2026-12-22T16:12:11Z",
+  "date": "2026-12-22",
+  "time": "17:05",
+  "published_at": "2026-12-22T17:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_95b4f686.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "17:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289700537&src=rss",
+      "text": "Kotimaa\nHurja näky Prisman parkkipaikalla\nAuto tuhoutui palossa käyttökelvottomaksi.\nHenkilöauto syttyi tuleen Joensuun Prisman parkkipaikalla tiistaina, kertoo Pohjois-Karjalan pelastuslaitos tiedotteessaan.\nPelastuslaitos sai hälytyksen tehtävästä hieman ennen kello 15 tiistaina. Tiedotteen mukaan paikalla olleet henkilöt hillitsivät paloa käsisammuttimilla.\nLopulta pelastuslaitoksen yksikkö sammutti palon. Auto tuhoutui palossa käyttökelvottomaksi.",
+      "original_title": "Hurja näky Prisman parkkipaikalla (Iltalehti)",
+      "file": "highfikotimaa_2026-12-22_95b4f686.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja perustuu pelastuslaitoksen tiedotteeseen ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja perustuu pelastuslaitoksen tiedotteeseen ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Prisma",
+        "url": "https://en.wikipedia.org/wiki/Prisma"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Henkilöauto syttyi tuleen Joensuun Prisman parkkipaikalla tiistaina.",
+        "Pohjois-Karjalan pelastuslaitos sai hälytyksen tehtävästä hieman ennen kello 15 tiistaina.",
+        "Paikalla olleet henkilöt hillitsivät paloa käsisammuttimilla.",
+        "Pelastuslaitoksen yksikkö sammutti palon.",
+        "Auto tuhoutui palossa käyttökelvottomaksi."
+      ],
+      "queries": [
+        "autoilupalo Joensuu Prisma tiistai",
+        "Pohjois-Karjalan pelastuslaitos Joensuu Prisma palo"
+      ],
+      "results": [
+        {
+          "title": "Prisma Joensuu | Yhteystiedot ja aukioloajat | Prisma.fi ...",
+          "url": "https://www.prisma.fi/myymalat/519900302",
+          "snippet": "Katso Prisma Joensuu myymälän aukioloajat, yhteystiedot ja palvelut. Tervetuloa ostoksille!"
+        },
+        {
+          "title": "Prisma Joensuu | Aukioloajat ja yhteystiedot - S-kaupat",
+          "url": "https://www.s-kaupat.fi/myymala/prisma-joensuu/519900302",
+          "snippet": "Prisma Joensuu – aukioloajat ja yhteystiedot. Tilaa ruokaostokset kotiin tai noutopisteelle S-kaupat-palvelulla."
+        },
+        {
+          "title": "Prisman Suutari Ja Avainpalvelu - Joensuu, 13 - YelpPrisma.fi-verkkokauppa | EtusivuPrisma Joensuu aukioloajat - Kaupat aukiOutdoor locker, Ulkoautomaatti Prisma Joensuu - PostiPrisma | Voimatie 2, Joensuu - Aukioloajat & Tarjoukset - Tiendeo",
+          "url": "https://www.yelp.com/biz/prisman-suutari-ja-avainpalvelu-joensuu",
+          "snippet": "PRISMAN SUUTARI JA AVAINPALVELU in Joensuu, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in Joensuu and beyond. Prisman luotettavasta ja kotimaisesta verkkokaupasta tilaat helposti ja nopeasti kaikkea kotiin, vaatekaappiin, urheiluun tai pihalle. Laaja valikoima ja edulliset tuotteet! Dec 12, 2026 · Prisma Joensuu, Voimatie 2, Joensuu: aukioloajat tänään, juhlapyhien poikkeusajat (jouluaatto 24.12.) ja linkki tarjouslehteen. O"
+        },
+        {
+          "title": "Prisma.fi-verkkokauppa | Etusivu",
+          "url": "https://www.prisma.fi/",
+          "snippet": "Prisman luotettavasta ja kotimaisesta verkkokaupasta tilaat helposti ja nopeasti kaikkea kotiin, vaatekaappiin, urheiluun tai pihalle. Laaja valikoima ja edulliset tuotteet!"
+        },
+        {
+          "title": "Prisma Joensuu aukioloajat - Kaupat auki",
+          "url": "https://kaupatauki.fi/kauppa/prisma-joensuu/",
+          "snippet": "Dec 12, 2026 · Prisma Joensuu, Voimatie 2, Joensuu: aukioloajat tänään, juhlapyhien poikkeusajat (jouluaatto 24.12.) ja linkki tarjouslehteen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki lähteistä:** Mikään alkuperäisen artikkelin väittämistä (autopalo, kellonaika, pelastuslaitoksen tiedote) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa palosta, joten ne eivät ole suoraan ristiriidassa artikkelin kanssa, mutta ne eivät vahvista sitä.\n3. **Puuttuvat tiedot:** Alkuperäisessä artikkelissa ei mainita Prisman tarkkaa osoitetta (Voimatie 2), joka esiintyy lähteissä 3 ja 5.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne ovat yleisiä yritystietoja, aukioloaikoja ja yhteystietoja Prisma Joensuusta.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana näiden lähteiden perusteella**. Annetut verkkolähteet ovat kaupan perustietoja, eivätkä ne sisällä uutisarvoista tietoa tai raportteja onnettomuuksista. Artikkeli viittaa Pohjois-Karjalan pelastuslaitoksen tiedotteeseen, jota ei ole mukana tarkistuslähteissä.\n\n**Johtopäätös:** Lähteet eivät vahvista uutista, vaan ne kertovat ainoastaan, että kyseinen myymälä sijaitsee Joensuussa."
+    }
+  }
+}

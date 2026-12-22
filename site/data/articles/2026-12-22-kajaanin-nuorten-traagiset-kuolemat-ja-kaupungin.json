@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-kajaanin-nuorten-traagiset-kuolemat-ja-kaupungin",
+  "title": "Kajaanin nuorten traagiset kuolemat ja kaupungin toivottomuuden tunne",
+  "summary": "Iltalehden artikkeli kuvaa Kajaanin raskasta syksyä, jolloin useiden nuorten traagiset kuolemat ovat murentaneet kaupungin asukkaiden mielialaa. Paikalliset asukkaat kertovat kokemuksistaan ja kuvailevat kaupungissa vallitsevaa toivottomuutta sekä surua, joka on vaikuttanut laajasti yhteisöön.",
+  "created_at": "2026-12-22T16:12:23Z",
+  "date": "2026-12-22",
+  "time": "17:05",
+  "published_at": "2026-12-22T17:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_52771065.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "17:05",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3289700592&src=rss",
+      "text": "Kotimaa ”Se on hirveää” Menimme Kajaaniin, jossa syksy on ollut musertava. Useita nuoria on kuollut traagisesti. Paikalliset puhuvat nyt suoraan siitä, miltä tuntuu elää kaupungissa, josta kaikki toivo tuntuu kadonneen. Anniina Sonerva Tänään klo 17:03 Lue myös Soitin entiselle koulukiusaajalleni yli 30 vuoden jälkeen – Hänen reaktionsa yllätti täysin Mieli14.12. 6:00 Jesse, 25, jäi loukkuun uppoavaan autoon ja hukkui – Äidin sanat kuskin kohtaamisesta hiljentävät Kotimaa12.12. 9:04 Tästä kaupungista muuttavat pois kissat ja koiratkin – Paikallisen Riinan sanat pysäyttivät: ”Minä olen ainut, joka on jäänyt” Kotimaa28.11. 13:36 ”Poikani kuoli eilen, löysin hänet huoneestaan”, Juha kirjoitti ja romahti – Valkealalainen mies on menettänyt vaimon ja kolme lasta Mieli7.2. 9:35 Jerry, 25, otti viimeisen Instagram-kuvansa kello 10.42 – Seuraavana aamuna hän oli poissa Kotimaa3.1. 10:05",
+      "original_title": "Menimme Kajaaniin – Hiljaisella torilla Aulikki lausui synkät sanat (Iltalehti)",
+      "file": "highfikotimaa_2026-12-22_52771065.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ole pelkkä uutinen, vaan se käyttää vahvasti latautunutta kieltä ja kuvailevaa otetta luodakseen tunnelman kaupungin yleisestä mielentilasta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ole pelkkä uutinen, vaan se käyttää vahvasti latautunutta kieltä ja kuvailevaa otetta luodakseen tunnelman kaupungin yleisestä mielentilasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Kajaani",
+        "url": "https://en.wikipedia.org/wiki/Kajaani"
+      },
+      {
+        "title": "Mario Mieli",
+        "url": "https://en.wikipedia.org/wiki/Mario_Mieli"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kajaanissa on kuollut useita nuoria syksyn aikana."
+      ],
+      "queries": [
+        "nuorten kuolemat Kajaani syksy 2024"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

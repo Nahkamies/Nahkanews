@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-laaja-xbox-verkon-kayttokatko-esti-pelaajien",
+  "title": "Laaja Xbox-verkon käyttökatko esti pelaajien kirjautumisen maailmanlaajuisesti",
+  "summary": "Microsoftin Xbox-verkko kärsi tiistaina laajasta käyttökatkosta, joka alkoi Suomen aikaa keskipäivällä. Häiriö vaikutti lähes kaikkiin Xbox-konsoleihin (Series X|S, One, 360), Windowsin Xbox-sovellukseen, pilvipelaamiseen sekä Android- ja Apple-laitteisiin. Ongelma esti käyttäjiä kirjautumasta sisään ja tekemästä käyttöä vaativia toimintoja, kuten pelaamasta Minecraftia tai muita moninpelejä, pakottaen käyttäjät offline-tilaan. Xbox Support vahvisti vian ja työskenteli korjauksen eteen, vaikka työt kestivät odotettua pidempään. Katko on osa viime kuukausien yleisempää trendiä, jossa Microsoftin ja muiden palveluntarjoajien verkkopalvelut ovat kohdanneet häiriöitä ja kyberturvahaasteita.",
+  "created_at": "2026-12-22T16:11:15Z",
+  "date": "2026-12-22",
+  "time": "17:07",
+  "published_at": "2026-12-22T17:07:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-22_d190b3be.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "17:07",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3289704034&src=rss",
+      "text": "Xbox-verkko koki laajan käyttökatkon, joka häiritsi pelaajia ympäri maailmaa\nJulkaistu:\nMicrosoftin Xbox-verkko kärsi tiistaina laajasta käyttökatkosta, joka esti monia pelaajia kirjautumasta sisään ja käyttämästä pelejä ja sovelluksia. Häiriö alkoi Xboxin tilasivun mukaan noin kello 5.30 Yhdysvaltain itäistä aikaa (keskipäivällä Suomen aikaa), ja se luokiteltiin suureksi käyttökatkokseksi.\nOngelma vaikutti laajasti: Xbox Series X|S- ja Xbox One -konsoleihin, Xbox 360:een, pilvipelaamiseen, taaksepäin yhteensopiviin peleihin, Windowsin Xbox-sovellukseen sekä Android- ja Apple-laitteisiin. Monilla käyttäjillä kirjautuminen ei onnistunut lainkaan, istunnot katkesivat kesken tai pelejä merkittiin ei-saatavilla oleviksi. Käytännössä kaikki kirjautumista vaativat toiminnot, kuten valtaosa peleistä, sovelluksista ja sosiaalisista ominaisuuksista, olivat pois käytöstä, mikä pakotti pelaajat offline-tilaan, jos se ylipäätään oli mahdollista.\nDowndetector-palvelussa havaittiin nopeasti ilmoitusten jyrkkä kasvu, ja tuhannet käyttäjät raportoivat ongelmista Xbox Networkiin kirjautumisessa ja Microsoftiin liittyvissä peleissä, kuten Minecraftissa ja suurissa moninpeleissä. Xbox Support kertoi X-palvelussa olevansa tietoinen ongelmasta ja työskentelevänsä ratkaisun löytämiseksi, mutta ei aluksi avannut vian tarkempaa syytä. Tilasivulla vihjattiin ajoittain, että korjaus olisi lähellä, mutta myöhemmin todettiin työn kestävän odotettua pidempään. Katko on osa viime kuukausien laajempaa jatkumoa, jossa Microsoftin ja muiden toimijoiden verkkopalvelut ovat kärsineet häiriöistä ja kyberturvahaasteista.\n- Xbox is down. See which devices are hit by the major outage. CBS News\n- Xbox suffers major outage that’s preventing users from signing in Android Authority\n- Major outage takes down Xbox network, ‘most games’ MobileSyrup\n- Xbox Is Officially Down Again as Microsoft Scrambles for a Fix Polygon\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "Xbox-verkko koki laajan käyttökatkon, joka häiritsi pelaajia ympäri maailmaa (Uutiskooste / Pelit)",
+      "file": "highfilifestyle_2026-12-22_d190b3be.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta käyttökatkosta, sen vaikutuksista ja lähteistä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta käyttökatkosta, sen vaikutuksista ja lähteistä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Xbox",
+        "url": "https://en.wikipedia.org/wiki/Xbox"
+      },
+      {
+        "title": "Microsoft",
+        "url": "https://en.wikipedia.org/wiki/Microsoft"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Microsoftin Xbox-verkko kärsi tiistaina laajasta käyttökatkosta.",
+        "Häiriö alkoi noin kello 5.30 Yhdysvaltain itäistä aikaa (keskipäivällä Suomen aikaa).",
+        "Käyttökatko vaikutti Xbox Series X|S-, Xbox One- ja Xbox 360 -konsoleihin, pilvipelaamiseen, Windowsin Xbox-sovellukseen sekä Android- ja Apple-laitteisiin.",
+        "Downdetector-palvelussa raportoitiin tuhansien käyttäjien kokemia ongelmia kirjautumisessa ja peleissä.",
+        "Xbox Support vahvisti X-palvelussa olevansa tietoinen ongelmasta ja työskentelevänsä sen ratkaisemiseksi."
+      ],
+      "queries": [
+        "Microsoft Xbox network outage Tuesday",
+        "Xbox service outage start time Eastern Time",
+        "Xbox outage affected consoles and apps",
+        "Downdetector Xbox login and game issues",
+        "Xbox Support X account outage update"
+      ],
+      "results": [
+        {
+          "title": "XBOX Status | XBOX Support",
+          "url": "https://support.xbox.com/en-US/xbox-live-status",
+          "snippet": "Check the XBOX services, games, and apps for any service outages."
+        },
+        {
+          "title": "Xbox Network (Xbox Live) down? Current problems and outages | USXbox is down for thousands. See which devices may be affected ...Downdetector - Check real-time service problems and outages | USMajor Xbox Network outage leaves players unable to sign in or ...Xbox Live Servers Are Going Down Across Co",
+          "url": "https://downdetector.com/status/xbox-live/",
+          "snippet": "Real-time problems and outages for Xbox Network (Xbox Live). Is Xbox Network (Xbox Live) down? Here you see what is going on. 1 hour ago · More than 2,000 users had reported issues with Xbox Live as of 8 a.m. EST, according to Downdetector, which tracks tech outages. Check if services are down based on real-time user reports. Downdetector shows live status updates and outages people are experiencing. 16 hours ago · A major Xbox Network outage appears to be preventing players from going online, p"
+        },
+        {
+          "title": "Xbox is down for thousands. See which devices may be affected ...",
+          "url": "https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/",
+          "snippet": "1 hour ago · More than 2,000 users had reported issues with Xbox Live as of 8 a.m. EST, according to Downdetector, which tracks tech outages."
+        },
+        {
+          "title": "Downdetector - Check real-time service problems and outages | US",
+          "url": "https://downdetector.com/",
+          "snippet": "Check if services are down based on real-time user reports. Downdetector shows live status updates and outages people are experiencing."
+        },
+        {
+          "title": "Major Xbox Network outage leaves players unable to sign in or ...",
+          "url": "https://www.trueachievements.com/news/xbox-network-outage-down-december-2026",
+          "snippet": "16 hours ago · A major Xbox Network outage appears to be preventing players from going online, playing games on consoles and PC, and using the Xbox app."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Xbox-verkko koki laajan käyttökatkon, joka esti pelaajia kirjautumasta sisään ja käyttämästä palveluita konsoleilla, PC:llä ja Xbox-sovelluksella. Myös Downdetectorin raportoimat tuhannet häiriöilmoitukset ja Xbox Supportin tiedottaminen ovat linjassa lähteiden kanssa.\n2. **Ristiriidat:** Varsinaisia ristiriitoja ei löydy, mutta lähteet eivät tarkenna tarkkaa alkamisaikaa (klo 5.30 EST) tai kaikkia yksittäisiä laitteita (kuten Android/Apple), joita artikkeli mainitsee.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin annetut katkelmat. Lähteet eivät mainitse artikkelissa esitettyä kontekstia viime kuukausien yleisistä kyberturvahaasteista tai Minecraftin erityisestä mainitsemisesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki raportoivat samasta laajasta käyttökatkosta ja viittaavat Downdetectorin tietoihin.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se on kooste useista uutislähteistä (CBS News, Polygon jne.), ja sen keskeiset väittämät on vahvistettu annetuilla verkkolähteillä. Yksityiskohtaisuus johtuu siitä, että artikkeli on kooste useammasta laajemmasta lähteestä kuin mitä tarkistuksessa käytetyt lyhyet katkelmat olivat."
+    }
+  }
+}
