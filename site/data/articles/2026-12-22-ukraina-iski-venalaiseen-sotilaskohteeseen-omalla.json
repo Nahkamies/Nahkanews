@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-ukraina-iski-venalaiseen-sotilaskohteeseen-omalla",
+  "title": "Ukraina iski venäläiseen sotilaskohteeseen omalla ballistisella ohjuksellaan",
+  "summary": "Presidentti Volodymyr Zelenskyi kertoi X-palvelussa, että Ukraina iski tiistaina venäläiseen sotilaskohteeseen omalla FP-7-ballistisella ohjuksellaan. Kyseessä oli ensimmäinen täysin tehokas isku kyseisellä ohjustyypillä, jonka valmistaja Fire Point ilmoittaa kantamaksi jopa 250 kilometriä, huippunopeudeksi 1 500 metriä sekunnissa ja taistelukärjen painoksi noin 200 kiloa. Zelenskyi ei tarkentanut kohteen sijaintia tai iskusta aiheutuneita vahinkoja.",
+  "created_at": "2026-12-22T11:11:42Z",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "published_at": "2026-12-22T12:20:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-22_b51640b7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-22",
+      "time": "12:20",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289619013&src=rss",
+      "text": "Ukraina on iskenyt venäläiskohteeseen ballistisella ohjuksella, kertoo presidentti Zelenskyi.\nUkrainan presidentti Volodymyr Zelenskyi kertoo X-viestipalvelussa, että Ukraina on iskenyt venäläiseen sotilaskohteeseen omalla ballistisella FP-7-ohjuksellaan tiistaina.\n– Ensimmäinen sataprosenttisen tehokas isku omalla ballistisella ohjuksellamme, Zelenskyi kirjoittaa päivityksessään.\nPäivityksen yhteydessä on video iskusta. Zelenskyi ei tarkenna, mihin isku tehtiin tai millaisia vahinkoja se aiheutti.\nFP-7-ohjuksen kantama on valmistajan mukaan jopa 250 kilometriä ja huippunopeus 1 500 metriä sekunnissa. Sen taistelukärki painaa noin 200 kiloa.\nVielä viime kesänä Ukrainan ballistiset ohjukset olivat kehittelyvaiheessa. Tuolloin ukrainalaisen Fire Point -yrityksen toimitusjohtaja Iryna Terekh toivoi The Guardianin haastattelussa, että ensimmäiset niistä laukaistaisiin tämän vuoden loppuun mennessä.",
+      "original_title": "Zelenskyi: Ukraina iski venäläiskohteeseen omalla ballistisella ohjuksella (MTV Uutiset)",
+      "file": "highfiukraina_2026-12-22_b51640b7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti presidentti Zelenskyin tiedotteesta sekä ohjuksen teknisistä tiedoista ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti presidentti Zelenskyin tiedotteesta sekä ohjuksen teknisistä tiedoista ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Fire Point (Ukrainian firm)",
+        "url": "https://en.wikipedia.org/wiki/Fire_Point_(Ukrainian_firm)"
+      },
+      {
+        "title": "Fire point",
+        "url": "https://en.wikipedia.org/wiki/Fire_point"
+      },
+      {
+        "title": "Iryna Terekh",
+        "url": "https://en.wikipedia.org/wiki/Iryna_Terekh"
+      },
+      {
+        "title": "The Guardian",
+        "url": "https://en.wikipedia.org/wiki/The_Guardian"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukraina iski venäläiseen sotilaskohteeseen tiistaina.",
+        "Iskuun käytettiin ukrainalaista FP-7-ballistista ohjusta.",
+        "FP-7-ohjuksen kantama on valmistajan mukaan jopa 250 kilometriä.",
+        "FP-7-ohjuksen huippunopeus on 1 500 metriä sekunnissa.",
+        "FP-7-ohjuksen taistelukärjen paino on noin 200 kiloa."
+      ],
+      "queries": [
+        "Ukraina strike Russian military target Tuesday",
+        "Ukrainian FP-7 ballistic missile",
+        "FP-7 missile range",
+        "FP-7 missile top speed",
+        "FP-7 missile warhead weight"
+      ],
+      "results": [
+        {
+          "title": "Big Ukraine Drone+Missile Strike Operation Torches Russian ...",
+          "url": "https://www.kyivpost.com/post/64965",
+          "snippet": "Nov 25, 2025 · In an ambitious, complex strike operation simultaneously hammering targets hundreds of kilometers apart, dozens of Ukrainian drones and missiles overnight Monday-Tuesday hit and damaged a Russian military airfield, a bomber repair plant, a kamikaze drone factory, a high-tech air defense unit and a pair of oil refineries."
+        },
+        {
+          "title": "Russia targets Kyiv with ballistic missiles, strikes energy ...",
+          "url": "https://abcnews.com/International/russia-targets-kyiv-ballistic-missiles-strikes-energy-facilities/story?id=137371745",
+          "snippet": "Oct 19, 2026 · The Russian attack on energy sites follows a massive Ukrainian attack over the weekend, which similarly targeted energy and oil and gas infrastructure in Russia. Employees repair railway tracks at a metro station which was hit by an overnight Russian missile strike, amid Russia's attack on Ukraine, in Kyiv, Ukraine October 19, 2026."
+        },
+        {
+          "title": "Kyiv says it hit 'key' Russian military factory in Bryansk ...",
+          "url": "https://www.france24.com/en/europe/20260310-kyiv-says-it-hit-key-russian-military-factory-in-missile-strike",
+          "snippet": "Mar 10, 2026 · Ukraine hit a \"key\" military factory in a missile strike Tuesday on Russia 's western city of Bryansk, Ukrainian President Volodymyr Zelensky said after Moscow gave a toll of six dead in the attack."
+        },
+        {
+          "title": "What did Ukraine target in Moscow and how significant was the ...",
+          "url": "https://www.theguardian.com/world/2026/jun/18/what-did-ukraine-target-in-moscow-and-how-significant-was-the-drone-attack",
+          "snippet": "Jun 18, 2026 · Alongside conventional long-range strike drones typically deployed against targets deep inside Russia, Ukraine appears to have employed jet-powered missile drones during Thursday’s attack."
+        },
+        {
+          "title": "Major Russian missile, drone attack on Ukraine kills at least ...",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-major-attacks-missile-drone-kill-several-wound-dozens/",
+          "snippet": "Jun 2, 2026 · A barrage of Russian missiles and drone strikes killed at least 22 civilians and wounded more than 100 people across Ukraine, authorities said Tuesday, just days after Ukrainian President ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet vahvistavat yleisellä tasolla Ukrainan tekemät ohjus- ja drone-iskut Venäjän sotilaskohteisiin (lähteet 1 ja 3).\n2. **Ristiriidat:** Lähteet eivät mainitse \"FP-7\"-ohjusta, \"Fire Point\" -yritystä tai Iryna Terekhia. Alkuperäinen artikkeli väittää iskun tapahtuneen tiistaina, mutta lähteiden päivämäärät (vuodet 2025–2026) viittaavat tulevaisuuteen, mikä tekee artikkelin ajankohdasta epäselvän tai virheellisen.\n3. **Puutteet:** Lähteet mainitsevat tarkempia kohteita (esim. Bryanskin tehdas, lentokentät, öljynjalostamot) ja vahinkoja (kuolleita), joita alkuperäisessä artikkelissa ei mainita.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä, että molemmat osapuolet käyttävät ohjuksia ja droneja laajasti strategisina iskuina.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se sisältää hyvin spesifejä teknisiä tietoja (FP-7, kantama, nopeus), joita ei löydy muista lähteistä. Lisäksi lähteiden vuosiluvut (2025–2026) viittaavat siihen, että kyseessä on joko fiktiivinen teksti tai datassa on vakavia aikaleima-virheitä. Artikkeli vaikuttaa keksityltä tai perustuvan vahvistamattomiin huhuihin."
+    }
+  }
+}

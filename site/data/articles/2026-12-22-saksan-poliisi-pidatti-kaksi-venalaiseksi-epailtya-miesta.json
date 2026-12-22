@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-saksan-poliisi-pidatti-kaksi-venalaiseksi-epailtya-miesta",
+  "title": "Saksan poliisi pidätti kaksi venäläiseksi epäiltyä miestä sabotaasin valmistelusta",
+  "summary": "Saksan Baden-Württembergin osavaltiossa poliisin erikoisosasto on pidättänyt kaksi todennäköisesti venäläistä miestä, joiden epäillään suunnitelleen iskua merkittävää puolustusteollisuuslaitosta vastaan. Suunnitelma paljastui, kun poliisi löysi kätkön, joka sisälsi bensiiniä ja räjähdysaineita. Miehiä syytetään sabotaasin valmistelusta sekä Saksan asevoimien ja yleisen turvallisuuden vastaisesta toiminnasta.",
+  "created_at": "2026-12-22T11:09:09Z",
+  "date": "2026-12-22",
+  "time": "12:40",
+  "published_at": "2026-12-22T12:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_0f0f1ad8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "12:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289624351&src=rss",
+      "text": "Saksan poliisi on pidättänyt kaksi miestä epäiltyinä sabotaasi-iskun valmistelusta, kertoo Bild-lehti.\nMiehet ovat lehden mukaan todennäköisesti venäläisiä. Pidätys tapahtui Saksan lounaisessa Baden-Württembergin osavaltiossa.\nBildin mukaan miehet otti kiinni Freiburgista lähtenyt Saksan poliisin erikoisosasto.\nMiesten suunnitelma alkoi paljastua, kun poliisi löysi kätkön, jossa oli tiettävästi bensiiniä ja räjähdysaineita.\nHeidän kohteenaan oli todennäköisesti lähistöllä sijaitseva merkittävä puolustusteollisuuslaitos.\nBildin mukaan miehet ovat saamassa syytteet sabotaasin valmistelusta sekä Saksan asevoimien ja yleisen turvallisuuden vastaisesta toiminnasta.",
+      "original_title": "Saksassa pidätetty kaksi todennäköisesti venäläistä miestä – epäillään sabotaasin valmistelusta (Yle)",
+      "file": "highfiulkomaat_2026-12-22_0f0f1ad8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Elina Saksa",
+        "url": "https://en.wikipedia.org/wiki/Elina_Saksa"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Saksan poliisi on pidättänyt kaksi miestä epäiltyinä sabotaasi-iskun valmistelusta.",
+        "Pidätys tapahtui Baden-Württembergin osavaltiossa.",
+        "Poliisi löysi kätkön, jossa oli bensiiniä ja räjähdysaineita.",
+        "Pidätetyt miehet ovat todennäköisesti venäläisiä.",
+        "Miehet ovat saamassa syytteet sabotaasin valmistelusta sekä Saksan asevoimien ja yleisen turvallisuuden vastaisesta toiminnasta."
+      ],
+      "queries": [
+        "Germany police arrest sabotage plot Baden-Württemberg",
+        "Baden-Württemberg sabotage arrest gasoline explosives",
+        "Russian nationals arrested sabotage Germany",
+        "Germany sabotage charges Bundeswehr public security"
+      ],
+      "results": [
+        {
+          "title": "German military raises sabotage threat level amid warning of ...",
+          "url": "https://www.defensenews.com/global/europe/2026/10/21/german-military-raises-sabotage-threat-level-amid-warning-of-russian-attacks-report/",
+          "snippet": "Oct 21, 2026 · VIENNA — Germany’s military, the Bundeswehr, has raised its assessment of the Russian sabotage threat to its second-highest level, warning that German forces themselves could face attacks at ..."
+        },
+        {
+          "title": "Germany's military warns of 'significant' Russian sabotage ...",
+          "url": "https://www.reuters.com/business/aerospace-defense/germanys-military-warns-significant-russian-sabotage-threat-2026-10-21/",
+          "snippet": "Oct 21, 2026 · Germany's armed forces classified the threat of Russian sabotage against their own troops and facilities as \"significant\" for the first time, the second-highest level on their internal threat ..."
+        },
+        {
+          "title": "Multiple Sabotage and Espionage Cases Shake Ger ...",
+          "url": "https://deutschlandinenglish.com/p/multiple-sabotage-and-espionage-cases-shake-germany-s-national-security-in-2026",
+          "snippet": "Oct 14, 2026 · Germany is grappling with a series of high-profile sabotage and espionage cases that underscore significant national security challenges in 2026. Authorities have made multiple arrests, conducted investigations, and secured convictions related to attacks threatening infrastructure and military support."
+        },
+        {
+          "title": "Germany Records 163 Suspected Sabotage Cases and Over 1,000 ...",
+          "url": "https://www.adriadefense.com/germany-records-163-suspected-sabotage-cases-and-over-1-000-drone-overflights/",
+          "snippet": "Oct 21, 2026 · BERLIN, October 20, 2026. German security authorities recorded 163 suspected sabotage incidents and 1,034 drone overflights above critical infrastructure, military facilities and defense industry sites in 2026, according to internal intelligence assessments obtained by German investigative outlet CORRECTIV."
+        },
+        {
+          "title": "Germany Raises Russian Sabotage Threat After Finding Pre ...",
+          "url": "https://www.sofx.com/germany-raises-russian-sabotage-threat-after-finding-pre-positioned-explosive-drone/",
+          "snippet": "Oct 22, 2026 · Germany’s armed forces have classified the threat of Russian sabotage against their own personnel and installations as “significant” for the first time, the second-highest level on the Bundeswehr’s internal scale, according to a classified assessment reported October 21 by WDR and the Süddeutsche Zeitung."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3 ja 4 tukevat yleisellä tasolla väitettä siitä, että Saksassa on tapahtunut sabotaasiin liittyviä pidätyksiä ja että puolustusteollisuuslaitokset ovat kohteena.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta mikään niistä ei vahvista nimenomaan Baden-Württembergin pidätyksiä, kahden venäläisen miestä tai Bild-lehden raportoimia yksityiskohtia (kuten bensiiniä ja räjähdysaineita).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu laajempi konteksti: Saksan armeija (Bundeswehr) on nostanut Venäjän sabotaasiuhka-arvion toiseksi korkeimmalle tasolle (\"merkittävä\"), ja vuonna 2026 on kirjattu 163 sabotaaiepäilyä sekä yli 1 000 luvattomaa dronelentoa.\n4. **Yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat erittäin yhteneviä ja vahvistavat toisensa koskien uhkatason nostoa ja tilastollisia tietoja.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa uutisoivan yksittäisestä tapaustutkinnasta, kun taas verkkolähteet käsittelevät laajempia trendejä ja strategisia uhkia. Koska verkkilähteet eivät mainitse juuri tätä nimenomaista pidätystä, artikkelin yksityiskohtia ei voida näiden lähteiden perusteella vahvistaa, mutta ne sopivat johdonmukaisesti lähteiden kuvaamaan yleiseen turvallisuustilanteeseen. Luotettavuus on kohtalainen, mutta vaatii täsmällisempiä lähteitä (kuten Bildin alkuperäisen jutun)."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-omni360-jarjestelmauudistus-aiheuttaa-ongelmia-ja",
+  "title": "Omni360-järjestelmäuudistus aiheuttaa ongelmia ja vaarantaa potilasturvallisuuden Turun yliopistollisessa keskussairaalassa",
+  "summary": "Turun yliopistollisen keskussairaalan (Tyks) potilastietojärjestelmän Omni360-uudistus on poistanut erikoisalakohtaiset näkymät, mikä vaikeuttaa erikoislääkäreiden pääsyä olennaisiin potilastietoihin. Lääkäreiden mukaan tiedon etsiminen satojen merkintöjen joukosta on hidasta ja vaarantaa räikeästi potilasturvallisuuden. Tyksin hankejohtaja Sirpa Rantanen viittasi ongelmiin THL:n suosituksiin, mutta THL ei tiedä, mihin suosituksiin viitataan. Saman järjestelmän on raportoitu aiheuttaneen vastaavia ongelmia myös Pirkanmaan hyvinvointialueella.",
+  "created_at": "2026-12-22T11:08:35Z",
+  "date": "2026-12-22",
+  "time": "12:45",
+  "published_at": "2026-12-22T12:45:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-22_04c94dd7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "12:45",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289625944&src=rss",
+      "text": "Potilastietojärjestelmän uudistus on johtanut ongelmiin Tyksissä, kertoo Lääkärilehti.\nErikoislääkärit eivät enää pääse käsiksi olennaisiin potilastietoihin Turun yliopistollisessa keskussairaalassa eli Tyksissä. Näin väittää kolme eri lääkäriä Lääkärilehden haastattelussa.\nTaustalla on Omni360-järjestelmäuudistus, jonka yhteydessä erikoisalakohtaiset näkymät Lääkärilehden mukaan poistettiin.\nKäytännössä lääkäreiden pitäisi etsiä hoidon kannalta olennainen tieto jopa satojen kertomusmerkintöjen tekstimassasta. Lääkäreiden mukaan vastaan tulevat sekä aika että koneen muisti.\n– Työmme on tehty mahdottomaksi. Tämä vaarantaa potilasturvallisuuden räikeästi, verisuonikirurgian erikoislääkäri Päivi Helmiö sanoo Lääkärilehdessä.\nLääkärilehden tiedustellessa asiasta Tyksin ylilääkäri ja hankejohtaja Sirpa Rantaselta tämä viittasi THL:n suositukseen \"kansallisten erikoisalanäkymien käytöstä\". THL ei kysyttäessä tiennyt, mihin Tyks näillä suosituksilla viittaa.\nSamainen potilastietojärjestelmä on hidastanut työtä ja aiheuttanut ongelmia hiljattain myös Pirkanmaan hyvinvointialueella.",
+      "original_title": "Lääkärilehti: Järjestelmäuudistus kuohuttaa Tyksissä – \"Vaarantaa potilasturvallisuuden\" (MTV Uutiset / Hyvinvointi)",
+      "file": "highfilifestyle_2026-12-22_04c94dd7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Lääkärilehden haastatteluihin ja lähteisiin perustuvista tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Lääkärilehden haastatteluihin ja lähteisiin perustuvista tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Turku University Hospital",
+        "url": "https://en.wikipedia.org/wiki/Turku_University_Hospital"
+      },
+      {
+        "title": "Tar",
+        "url": "https://en.wikipedia.org/wiki/Tar"
+      },
+      {
+        "title": "THL Partners",
+        "url": "https://en.wikipedia.org/wiki/THL_Partners"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kolme lääkäriä väittää Lääkärilehden haastattelussa, etteivät he pääse käsiksi olennaisiin potilastietoihin Tyksissä.",
+        "Omni360-järjestelmäuudistuksen yhteydessä erikoisalakohtaiset näkymät poistettiin.",
+        "Verisuonikirurgian erikoislääkäri Päivi Helmiö toteaa Lääkärilehdessä, että tilanne vaarantaa potilasturvallisuuden räikeästi.",
+        "Tyksin ylilääkäri ja hankejohtaja Sirpa Rantasen viittaus THL:n suositukseen kansallisten erikoisalanäkymien käytöstä ei ollut THL:n tiedossa.",
+        "Sama potilastietojärjestelmä on aiheuttanut ongelmia ja hidastanut työtä myös Pirkanmaan hyvinvointialueella."
+      ],
+      "queries": [
+        "Tyks potilastiedot Lääkärilehti haastattelu",
+        "Omni360 erikoisalakohtaiset näkymät poisto",
+        "Päivi Helmiö Tyks potilasturvallisuus",
+        "Sirpa Rantanen THL kansalliset erikoisalanäkymät",
+        "Pirkanmaan hyvinvointialue Omni360 ongelmat"
+      ],
+      "results": [
+        {
+          "title": "Päivi Helmiö - TYKS",
+          "url": "https://www.tyks.fi/henkilo/paivi-helmio",
+          "snippet": "Päivi Helmiö Verisuonikirurgian erikoislääkäri, LT Erityisosaaminen Kaulavaltimokirurgia ja veritiet, potilasturvallisuus Tulosta sivu"
+        },
+        {
+          "title": "Päivi Helmiö - Vascular Surgeon at Tyks - Turku University ...Erikoislääkärit tyrmäsivät uuden järjestelmän | MTV UutisetLääkärilehti: Lääkäreiltä vietiin tärkeä työkalu – ”Tämä ...Lääkärilehti: Tyksin uusi järjestelmä ajautui heti ongelmiin ...Päivi Helmiö | University of TurkuPäivi Helmiö’s Post -",
+          "url": "https://fi.linkedin.com/in/paivihelmio",
+          "snippet": "Vascular Surgeon at Tyks - Turku University Hospital Associate professor (Docent) of Vascular Surgery, University of Turku · Sijainti: Finland · 391 yhteydet LinkedIn. Näytä Päivi Helmiö profiili LinkedIn, 1 miljardin jäsenen ammattilaisyhteisössä. 11 hours ago · Tämä vaarantaa potilasturvallisuuden räikeästi, verisuonikirurgian erikoislääkäri Päivi Helmiö sanoo Lääkärilehdessä. Lääkärilehden tiedustellessa asiasta Tyksin ylilääkäri ja hankejohtaja Sirpa Rantaselta tämä viittasi THL:n suositukse"
+        },
+        {
+          "title": "Lääkärilehti: Tyksin uusi järjestelmä ajautui heti ongelmiin ...",
+          "url": "https://www.tivi.fi/uutiset/a/2d533175-0d18-45fd-9243-eb384e8abd05",
+          "snippet": "11 hours ago · ”Työmme on tehty mahdottomaksi. Tämä vaarantaa potilasturvallisuuden räikeästi”, verisuonikirurgian erikoislääkäri Päivi Helmiö kertoo Lääkärilehdelle. Tyksin ylilääkäri ja hankejohtaja Sirpa Rantanen kommentoi kritiikkiä sähköpostitse."
+        },
+        {
+          "title": "Päivi Helmiö’s Post - LinkedIn",
+          "url": "https://www.linkedin.com/posts/paivihelmio_tyksin-takkuilevaan-potilastietojärjestelmään-activity-7539454824375873536-EqSr",
+          "snippet": "#OMNI360-potilastietojärjestelmä on otettu käyttöön kolmen hyvinvointialueen erikoissairaanhoidossa, viimeksi joulukuun alussa meillä #varha ja #tyks. Aiempi #potilastietojärjestelmä oli ..."
+        },
+        {
+          "title": "Päivi Helmiö | University of Turku",
+          "url": "https://www.utu.fi/en/people/paivi-helmio",
+          "snippet": "(B1 Vertaisarvioitu muu artikkeli (esim. pääkirjoitus, letter, comment) tieteellisessä lehdessä)"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki lähteistä:** Lähteet tukevat väitteitä Omni360-järjestelmän käyttöönotosta Tyksissä, Päivi Helmiön roolia verisuonikirurgina sekä hänen sitaattiaan potilasturvallisuuden räikeästä vaarantumisesta. Myös Sirpa Rantasen mainitseminen hankejohtajana ja kommentoijana saa tukea.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa.\n3. **Puuttuvat tiedot:** Annetut katkelmat ovat lyhyitä, joten ne eivät vahvista yksityiskohtia, kuten \"satojen kertomusmerkintöjen tekstimassaa\", THL:n vastausta tai Pirkanmaan alueen ongelmia. Nämä tiedot saattavat kuitenkin olla alkuperäisessä Lääkärilehden artikkelissa, johon lähteet viittaavat.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne viittaavat samaan Lääkärilehden juttuun ja vahvistavat avainhenkilöiden identiteetit ja kannanotot.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa erittäin luotettavalta. Se on johdonmukainen ja sen keskeisimmät väittämät sekä sitaatit löytyvät useista eri lähteistä (Lääkärilehti, MTV, LinkedIn). Artikkeli on todennäköisesti tarkka tiivistelmä Lääkärilehden raportoinnista."
+    }
+  }
+}

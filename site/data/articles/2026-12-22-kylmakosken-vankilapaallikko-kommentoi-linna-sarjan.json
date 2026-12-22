@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-kylmakosken-vankilapaallikko-kommentoi-linna-sarjan",
+  "title": "Kylmäkosken vankilapäällikkö kommentoi Linna-sarjan kuvausta ja vankila-arken todellisuutta",
+  "summary": "Linna-sarjan katsojat ovat kritisoineet ohjelmaa siitä, että elämä suljetussa vankilassa näyttää liian leppoisalta. Kylmäkosken vankilan yksikönpäällikkö Katja Kirilov selventää, että kuvausryhmällä ei ollut pääsyä kaikkiin tiloihin ja osa vankila-arken karuimmista ja pysäyttävimmistä hetkistä jätettiin tarkoituksella pois lähetyksestä. Kirilov avaa vankilan todellista toimintaa, vangeille sallittuja asioita sekä valvontaan liittyviä käytäntöjä.",
+  "created_at": "2026-12-22T11:13:14Z",
+  "date": "2026-12-22",
+  "time": "12:05",
+  "published_at": "2026-12-22T12:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-22_31393641.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-22",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3289614713&src=rss",
+      "text": "Linna-sarjan kuvausryhmällä ei ollut asiaa tiettyihin tiloihin. Kylmäkosken vankilapäällikkö kertoo, mitä niissä tapahtuu ja mikä karu näky jäi kokonaan sarjan ulkopuolelle. Samalla hän vastaa kysymyksiin, jotka ovat jääneet askarruttamaan monia tv-katsojia.\nLinna-sarjan katsojat ovat ihmetelleet, kuinka leppoisalta elämä suljetussa vankilassa voikaan näyttää. Kaikkea ei kuitenkaan näytetty televisiossa.\nKylmäkosken vankilan yksikönpäällikkö Katja Kirilov kertoo, mitkä poikkeuksellisen pysäyttävät hetket jätettiin tarkoituksella pois, vaikka ne ovat iso osa vankilan arkea. Samalla hän paljastaa, mitä kaikkea vangeille sallitaan ja millaisia asioita vankilan seinien sisällä tapahtuu ilman vartijoiden valvontaa.",
+      "original_title": "Linna-sarja sai katsojat ärsyyntymään – vankilan päällikkö paljastaa totuuden kulissien takaa: ”Siihen on syynsä” (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-22_31393641.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali raportti, joka välittää vankilapäällikön antamia vastauksia ja faktatietoja tv-sarjan kuvauksista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali raportti, joka välittää vankilapäällikön antamia vastauksia ja faktatietoja tv-sarjan kuvauksista."
+    },
+    "wikipedia": [
+      {
+        "title": "Linna",
+        "url": "https://en.wikipedia.org/wiki/Linna"
+      },
+      {
+        "title": "Kylmäkoski",
+        "url": "https://en.wikipedia.org/wiki/Kylm%C3%A4koski"
+      },
+      {
+        "title": "2007 European Curling Championships",
+        "url": "https://en.wikipedia.org/wiki/2007_European_Curling_Championships"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Linna-sarjan kuvausryhmällä ei ollut pääsyä tiettyihin tiloihin.",
+        "Katja Kirilov toimii Kylmäkosken vankilan yksikönpäällikkönä.",
+        "Sarjasta jätettiin tarkoituksella pois tiettyjä vankilan arkeen kuuluvia hetkiä."
+      ],
+      "queries": [
+        "Linna-sarja kuvausryhmä pääsy vankilaan",
+        "Katja Kirilov Kylmäkosken vankila yksikönpäällikkö",
+        "Linna-sarja vankilan arki poistetut kohtaukset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

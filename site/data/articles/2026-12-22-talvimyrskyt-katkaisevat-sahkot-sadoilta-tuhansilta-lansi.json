@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-talvimyrskyt-katkaisevat-sahkot-sadoilta-tuhansilta-lansi",
+  "title": "Talvimyrskyt katkaisevat sähköt sadoilta tuhansilta Länsi-Yhdysvalloissa ja uhkaavat joulumatkoja",
+  "summary": "Voimakkaat talvimyrskyt ovat jättäneet satoja tuhansia ihmisiä ilman sähköä Washingtonin, Kalifornian ja Oregonin osavaltioissa, ja pahin tilanne on Washingtonissa, jossa sähköt ovat poikki yli 230 000 ihmiseltä. Seattleen satoi poikkeukselliset 13 senttiä lunta. Myrskyjen odotetaan pyyhkäisevän mantereen yli joululoman aikana ja saavuttavan itärannikon tiistaina, jolloin niiden uskotaan vaikuttavan yli 300 miljoonaan ihmiseen. Viranomaiset varoittavat lentoliikenteen häiriöistä runsaan lumisateen ja kovan tuulen vuoksi, vaikka joulusesongin matkustajamäärän arvioidaan nousevan jopa 18 miljoonaan, mikä olisi yksi vilkkaimmista viimeiseen 20 vuoteen.",
+  "created_at": "2026-12-22T11:13:49Z",
+  "date": "2026-12-22",
+  "time": "12:00",
+  "published_at": "2026-12-22T12:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_c27e80ad.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289612859&src=rss",
+      "text": "Satoja tuhansia ihmisiä on jäänyt ilman sähköä viikonlopun talvimyrskyjen jälkeen Länsi-Yhdysvalloissa Washingtonin, Kalifornian ja Oregonin osavaltioissa, kertoo BBC.\nPahin tilanne on Washingtonin osavaltiossa, jossa yli 230 000 ihmistä on ilman sähköä. Seattleen satoi 13 senttiä lunta, mikä on lähestulkoon sama määrä, mitä kaupunkiin normaalisti sataa koko vuoden aikana.\nMyrskyjen odotetaan pyyhkäisevän mantereen yli joululoman aikana.\nKanadan ja Yhdysvaltojen viranomaiset ovat varoittaneet lentomatkustajia varautumaan häiriöihin, sillä voimakkaan talvimyrskyn odotetaan tuovan mukanaan vaarallisia tuulennopeuksia ja runsasta lumisadetta.\nSamalla yhdysvaltalaiset viranomaiset ovat ennustaneet, että tämä joulusesonki tulee olemaan yksi vilkkaimmista lentomatkustuksen kannalta viimeisten 20 vuoden aikana, ja matkustajamääräksi arvioidaan jopa 18 miljoonaa.\nMyrskyn odotetaan saavuttavan Yhdysvaltojen itärannikon tiistaina ja kestävän perjantaihin asti.\nMyrskyn uskotaan vaikuttavan yli 300 miljoonaan ihmiseen.",
+      "original_title": "Myrsky kurittaa Yhdysvaltoja – sähköt poikki sadoilta tuhansilta (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-22_c27e80ad.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti sääilmiöstä ja sen seurauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti sääilmiöstä ja sen seurauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Kanada",
+        "url": "https://en.wikipedia.org/wiki/Kanada"
+      },
+      {
+        "title": "Washington",
+        "url": "https://en.wikipedia.org/wiki/Washington"
+      },
+      {
+        "title": "Kalifornia",
+        "url": "https://en.wikipedia.org/wiki/Kalifornia"
+      },
+      {
+        "title": "Oregon",
+        "url": "https://en.wikipedia.org/wiki/Oregon"
+      },
+      {
+        "title": "Seattle",
+        "url": "https://en.wikipedia.org/wiki/Seattle"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Satoja tuhansia ihmisiä on jäänyt ilman sähköä Washingtonin, Kalifornian ja Oregonin osavaltioissa.",
+        "Washingtonin osavaltiossa yli 230 000 ihminen on ilman sähköä.",
+        "Seattleen satoi 13 senttiä lunta.",
+        "Joulusesongin lentomatkustajamääräksi arvioidaan jopa 18 miljoonaa.",
+        "Myrskyn uskotaan vaikuttavan yli 300 miljoonaan ihmiseen."
+      ],
+      "queries": [
+        "power outages Washington California Oregon",
+        "Washington state power outage 230000 people",
+        "Seattle snowfall 13 cm",
+        "holiday season air travel passenger estimates",
+        "storm impact 300 million people"
+      ],
+      "results": [
+        {
+          "title": "US winter storm cuts power to 230,000 in Washington, Oregon",
+          "url": "https://www.nationpress.com/international/winter-storm-darkens-230000-in-us-northwest",
+          "snippet": "1 day ago · Frequently Asked Questions How many people lost power in the US winter storm? More than 230,000 homes and businesses lost electricity across Washington and Oregon, according to PowerOutage.us. Washington accounted for 171,208 outages and Oregon for 60,849."
+        },
+        {
+          "title": "US Winter Storm Causes Power Outages for 230,000 Homes Ahead ...",
+          "url": "https://gulfnews.com/world/americas/us-winter-storm-leaves-230000-without-power-1.500790912",
+          "snippet": "1 day ago · A powerful winter storm leaves over 230,000 homes and businesses in Washington and Oregon without power, causing travel chaos ahead of Christmas."
+        },
+        {
+          "title": "PSE | Outage Map and Restoration Times",
+          "url": "https://www.pse.com/en/outage/outage-map",
+          "snippet": "Report a power outage to Puget Sound Energy or see where the power is out. You can use the PSE outage map to see current outages, as well as restoration times. Restoration times are estimates. During a major storm, it can take 24 hours or longer to provide updated information on power restoration."
+        },
+        {
+          "title": "Washington Power Outage Map, December 2026",
+          "url": "https://poweroutage.us/area/state/washington",
+          "snippet": "Washington Outage Summary Right now, 151,941 homes and businesses are without power in Washington. That's 4.28% of the 3,552,933 customers we track across the state. Last updated: 6m ago. Washington currently has the 1st most power outages in the US and ranks 1st for percentage of customers affected nationwide."
+        },
+        {
+          "title": "Hundreds of Thousands Without Power After Snowstorms Pound ...",
+          "url": "https://townhall.com/news/amy-curtis/2026/12/21/seattle-power-outage-n2688418",
+          "snippet": "1 day ago · At least 400,000 people, including 50,000 in the Seattle area, are without power in Washington state after a major snowstorm slammed the region yesterday."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat sähkökatkot Washingtonissa ja Oregonissa sekä matkustushäiriöt ennen joulua. Myös sähkökatkojen kokonaismäärä (yli 230 000) mainitaan useissa lähteissä.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, että pahin tilanne on Washingtonissa, jossa *yli 230 000* on ilman sähköä. Lähteet 1 ja 2 kuitenkin kertovat, että 230 000 on *yhteensä* Washingtonin ja Oregonin määrä. Lähde 5 puolestaan puhuu jopa 400 000 ihmisestä Washingtonissa, mikä on ristiriidassa muiden lukujen kanssa.\n3. **Puutokset:** Lähteet eivät vahvista Seattlen lumimäärää (13 cm), lentomatkustajien määrää (18 miljoonaa) tai väitettä, että myrsky vaikuttaisi 300 miljoonaan ihmiseen. Nämä tiedot puuttuvat vertailulähteistä kokonaan.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat yhteneviä. Lähde 4 antaa reaaliaikaisen, pienemmän luvun (n. 152 000), ja Lähde 5 antaa huomattavasti suuremman arvion (400 000), mikä viittaa epävarmuuteen tarkasta henkilömäärästä.\n5. **Yleisarvio:** Artikkeli on **osittain luotettava**. Perusasetelma (myrsky ja sähkökatkot) pitää, mutta numerotiedot ovat sekavia ja osa väittämistä on tarkistämättömiä annettujen lähteiden perusteella."
+    }
+  }
+}
