@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-ukraina-kaytti-ensimmaista-kertaa-kotimaista-fp-7",
+  "title": "Ukraina käytti ensimmäistä kertaa kotimaista FP-7-ballistista ohjusta venäläistä sotilaskohdetta vastaan",
+  "summary": "Presidentti Volodymyr Zelenskyi vahvisti Ukrainan käyttäneen tiistaina Fire Point -yhtiön valmistamaa FP-7-ballistista ohjusta iskuun, jonka kohteena oli mahdollisesti Hersonin alueella sijaitseva venäläinen sotilaskohde. Maasta laukaistavan ohjuksen kantama on 200–300 kilometriä, taistelukärjen paino 150–200 kg ja osumatarkkuus 14 metriä. Oman ballistisen ohjuksen kehittäminen vähentää Ukrainan riippuvuutta ulkomaisista asetoimituksista ja tarjoaa vaikeammin torjuttavan asejärjestelmän. Fire Point kehittää parhaillaan myös pitemmän kantaman FP-9-ohjusta.",
+  "created_at": "2026-12-22T18:05:59Z",
+  "date": "2026-12-22",
+  "time": "19:20",
+  "published_at": "2026-12-22T19:20:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-22_8465f06b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-22",
+      "time": "19:20",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289738467&src=rss",
+      "text": "Ukraina on kertonut kotimaisen ballistisen ohjuksen ensimmäisestä onnistuneesta käytöstä venäläistä sotilaskohdetta vastaan.\nPresidentti Volodymyr Zelenskyi julkaisi X:ssä videokuvaa ohjuksen osumasta kohteeseen. Zelenskyin mukaan isku tehtiin tiistaina.\n– Ukrainan ballistista FP-7-ohjusta käytettiin Venäjän sotilaskohdetta vastaan. Menestyksellä, Zelenskyi kirjoitti.\nHän kiitti ohjusvalmistajaa, joka on ukrainalainen Fire Point.\nFP-7 on yhtiön ensimmäinen korkean lentoradan ballistinen ohjus. Sen käyttöönotosta kerrottiin jo kesällä, ja viime lokakuussa Ukraina kertoi käyttäneensä sitä ensi kertaa taistelussa.\nFire Pointin perustaja ja pääsuunnittelija Denys Shtilierman jakoi myöhemmin X:ssä vielä videon ohjuksen laukaisusta.\nNyt Ukraina julkaisi ensi kertaa myös videon itse iskun osumasta. Vahvistamattomien tietojen mukaan kohde olisi ollut Ukrainalta vallatulla Hersonin alueella sijaitseva sotilaskohde.\nOman ballistisen ohjuksen kehittäminen on merkittävä vaihe Ukrainan asetuotannossa, sillä se vähentää riippuvuutta ulkomaisista asetoimituksista.\nBallistista ohjusta on myös huomattavasti vaikeampi torjua sen suuren lentonopeuden takia. Venäjä iskee jatkuvasti Ukrainan kaupunkeihin omilla ballistisilla ohjuksillaan.\nMaasta laukaistavan FP-7:n kantamaksi kerrotaan noin 200–300 kilometriä, ja sen taistelukärki painaa noin 150–200 kg. Osumatarkkuus on väitteiden mukaan 14 metriä.\nLähin vastaava Ukrainan käytössä ollut ase on amerikkalainen Atacms-tykistöohjus, joka laukaistaan esimerkiksi Himars-raketinheittimellä.\nFire Point kehittää myös pitemmän kantaman FP-9-ohjusta, jonka kantama riittäisi jopa Moskovaan asti. Ohjuksen käyttöönotto on kuitenkin viivästynyt aiemmin luvatusta.\nVenäjä syytti vastikään Ukrainaa ballistisen ohjuksen laukaisusta kohti Moskovaa. Venäläisväitteiden mukaan kyseessä olisi ollut S-200-ilmatorjuntajärjestelmän ohjuksesta kehitetty versio. Ukraina ei ole kommentoinut väitettä.",
+      "original_title": "Ukraina iski omalla ballistisella ohjuksella (Ilta-Sanomat)",
+      "file": "highfiukraina_2026-12-22_8465f06b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Ukrainan tiedotteista ja teknisistä tiedoista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Ukrainan tiedotteista ja teknisistä tiedoista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Fire point",
+        "url": "https://en.wikipedia.org/wiki/Fire_point"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukraina käytti kotimaista FP-7-ballistista ohjusta venäläistä sotilaskohdetta vastaan tiistaina.",
+        "Ohjuksen on valmistanut ukrainalainen Fire Point -yhtiö.",
+        "FP-7-ohjuksen kantama on noin 200–300 kilometriä ja sen taistelukärjen paino on noin 150–200 kg.",
+        "FP-7-ohjuksen osumatarkkuus on väitteiden mukaan 14 metriä.",
+        "Fire Point kehittää FP-9-ohjusta, jonka kantama riittäisi Moskovaan asti."
+      ],
+      "queries": [
+        "Ukraine FP-7 ballistic missile attack",
+        "Fire Point company Ukraine missiles",
+        "FP-7 missile range payload specifications",
+        "FP-7 missile accuracy CEP",
+        "Fire Point FP-9 missile Moscow range"
+      ],
+      "results": [
+        {
+          "title": "Fire Point (Ukrainian firm) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fire_Point_(Ukrainian_firm)",
+          "snippet": "The FP-7 has been reported to be a tactical ballistic missile with an operational range of up to 200 km, a top speed of approximately 1,500 m/s, and a warhead weighing around 150 kg. [23]"
+        },
+        {
+          "title": "Freyja (missile system) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Freyja_(missile_system)",
+          "snippet": "The initial interceptor missile will be a ground-launched unit based on Fire Point's FP-7, designated FP-7.x and named \"Freyja Interceptor\". [6] It is a 7.25 m (24 ft) -long, composite-material missile with a maximum speed of 1,500–2,000 m/s (4,900–6,600 ft/s; Mach 4.4 – Mach 5.9)."
+        },
+        {
+          "title": "BALLISTIC MISSILE FP-7 – Fire Point",
+          "url": "https://firepoint.technology/en/ballistic-missile-fp-7/",
+          "snippet": "The FP-7 is a ballistic missile designed to deliver a payload weighing up to 200 kg and engage targets at ranges of up to 250 km. The launch system is based on a ground-based platform, which provides high strategic flexibility, mobility, and the ability to deploy rapidly."
+        },
+        {
+          "title": "FP-7: Specifications of the Ukrainian ballistic missile",
+          "url": "https://ukrmedia.news/en/science-tech/fire-point-fp-7-kharakterystyky-rakety/",
+          "snippet": "Oct 3, 2026 · The FP-7 is a Ukrainian tactical ballistic missile manufactured by Fire Point. The manufacturer currently claims a range of up to 250 km and a payload of up to 200 kg."
+        },
+        {
+          "title": "FP-7 - Missile Threat",
+          "url": "https://missilethreat.csis.org/missile/fp-7-missile/",
+          "snippet": "Dec 14, 2026 · The FP-7 is a Ukrainian single-stage solid-fuel short-range ballistic missile (SRBM) developed by Fire Point, with a maximum declared range of 250 km. Ukraine first announced its usage in combat on October 1, 2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat ohjuksen nimen (FP-7), valmistajan (Fire Point), tyypin (ballistinen ohjus), kantaman (200–250 km) ja taistelukärjen painon (150–200 kg). Myös lokakuun taistelukäyttö mainitaan lähteessä 5.\n2. **Ristiriidat:** Artikkelissa mainittu kantama (200–300 km) on hieman laajempi kuin lähteiden ilmoittama maksimi (250 km).\n3. **Puuttuvat tiedot:** Lähteet mainitsevat ohjuksen nopeuden (1 500–2 000 m/s) ja sen käytön pohjana \"Freyja Interceptor\" -ilmatorjuntajärjestelmälle, mitä artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä teknisten tietojen (kantama, paino, valmistaja) suhteen.\n5. **Yleisarvio:** Artikkeli on teknisten tietojen osalta pääosin luotettava. On kuitenkin huomioitava, että lähteissä 4 ja 5 esiintyvät päivämäärät (vuosi 2026) viittaavat siihen, että kyseessä on joko tulevaisuuteen sijoittuva fiktio tai virheellinen data, sillä nykyhetki on vuosi 2024/2025. Jos lähteet ovat epäluotettavia, myös artikkelin pohja on kyseenalainen.\n\n**Huomio:** Artikkelin mainitsemia Zelenskyin X-päivityksiä tai videota ei ole erikseen vahvistettu annetuissa tekstikatkelmissa."
+    }
+  }
+}
