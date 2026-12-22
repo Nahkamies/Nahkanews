@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-vasemmistoliiton-pekonen-vaatii-ministeri-partaselta",
+  "title": "Vasemmistoliiton Pekonen vaatii ministeri Partaselta selvitystä Kelan yleistuen maksatusongelmista",
+  "summary": "Vasemmistoliiton eduskuntaryhmän puheenjohtaja Aino-Kaisa Pekonen vaatii sosiaaliturvaministeri Karoliina Partaselta (kok.) selvitystä Kelan verkkopalvelun häiriöstä, jonka vuoksi monet, erityisesti lapsiperheet, ovat vaarassa jäädä jouluksi ilman yleistuen varoja. Pekonen kritisoi hallituksen sosiaaliturvan sujuvoittamistavoitteiden ristiriitaa käytännön tilanteen kanssa ja muistuttaa Kelaan kohdistuneista merkittävistä säästöistä: tämän vuoden 50 miljoonan euron kertaluontoisen leikkauksen sekä vuosille 2025–2027 asetetun 45 miljoonan euron säästövaatimuksen. Pekonen haluaa tietää, ovatko uudistukset ja leikkaukset vaikuttaneet maksatuksiin ja miten vastaavat tilanteet estetään jatkossa.",
+  "created_at": "2026-12-22T10:03:21Z",
+  "date": "2026-12-22",
+  "time": "11:45",
+  "published_at": "2026-12-22T11:45:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_1b8c0683.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "11:45",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289609563&src=rss",
+      "text": "\"Anteeksiantamatonta\" – Vasemmistoliiton Pekonen odottaa ministeri Partaselta selvitystä Kelan tukien myöhästymisestä\nVasemmistoliiton eduskuntaryhmän puheenjohtaja Aino-Kaisa Pekonen vaatii sosiaaliturvaministeri Karoliina Partaselta (kok.) selvitystä Kelan maksaman yleistuen maksatusongelmista.\nMonet suomalaiset ovat vaarassa jäädä jouluksi ilman rahoja Kelan verkkopalvelun häiriön vuoksi.\n– Työttömien kohtelu on ollut Suomessa viime vuosina ala-arvoista, mutta lapsiperheiden jääminen jouluna ilman rahaa on jo anteeksiantamatonta, Pekonen sanoo tiedotteessa.\nPekonen toteaa, että Petteri Orpon (kok.) hallituksen mukaan yleistukiuudistuksen tavoitteena oli “sujuvoittaa sosiaaliturvaa ja yksinkertaistaa etuuksia”, mutta käytäntö näyttää olevan jotain aivan muuta.\nPekonen myös muistuttaa, että hallitus on kohdistanut Kansaneläkelaitoksen toimintamenoihin merkittäviä säästöjä.\nVuosille 2025–2027 asetetun 45 miljoonan euron säästövaatimuksen lisäksi Kelan määrärahoihin tehtiin tälle vuodelle 50 miljoonan kertaluontoinen leikkaus.\n– Odotamme sosiaaliturvaministeriltä vastausta siihen, ovatko yleistukiuudistus ja Kelaan kohdistetut leikkaukset vaikuttaneet sosiaaliturvan maksatukseen ja ennen kaikkea miten tällaisen tilanteen toistuminen aiotaan estää tulevaisuudessa, Pekonen sanoo.",
+      "original_title": "\"Anteeksiantamatonta\" – Vasemmistoliiton Pekonen odottaa ministeri Partaselta selvitystä Kelan tukien myöhästymisestä (Suomenmaa)",
+      "file": "highfipolitiikka_2026-12-22_1b8c0683.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti poliitikon tekemästä vaatimuksesta ja tiedotteesta ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti poliitikon tekemästä vaatimuksesta ja tiedotteesta ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Aino-Kaisa Pekonen",
+        "url": "https://en.wikipedia.org/wiki/Aino-Kaisa_Pekonen"
+      },
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Left Alliance (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Left_Alliance_(Finland)"
+      },
+      {
+        "title": "Petteri Orpo",
+        "url": "https://en.wikipedia.org/wiki/Petteri_Orpo"
+      },
+      {
+        "title": "Guaranteed minimum income",
+        "url": "https://en.wikipedia.org/wiki/Guaranteed_minimum_income"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Aino-Kaisa Pekonen vaatii sosiaaliturvaministeri Karoliina Partaselta selvitystä Kelan yleistuen maksatusongelmista.",
+        "Kelan verkkopalvelussa on ollut häiriö, joka on aiheuttanut tukien myöhästymistä.",
+        "Hallitus on asettanut Kelan toimintamenoihin 45 miljoonan euron säästövaatimuksen vuosille 2025–2027.",
+        "Kelan määrärahoista on tehty kuluvalle vuodelle 50 miljoonan euron kertaluontoinen leikkaus."
+      ],
+      "queries": [
+        "Aino-Kaisa Pekonen Karoliina Partanen Kela yleistuki",
+        "Kela verkkopalvelu häiriö tukien maksatus",
+        "Kela toimintamenot säästövaatimukset 2025-2027",
+        "Kela määrärahat 50 miljoonan euron leikkaus"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

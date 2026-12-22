@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-liikennekuolemien-maara-kasvoi-vuonna-2025",
+  "title": "Liikennekuolemien määrä kasvoi vuonna 2025",
+  "summary": "Onnettomuustietoinstituutin raportin mukaan tieliikenteessä kuoli vuonna 2025 yhteensä 170 ihmistä, mikä on 15 enemmän kuin edellisvuonna. Kuolleiden määrä kasvoi myös jalankulkijoiden ja pyöräilijöiden osalta kahdeksalla henkilöllä. Kolmannes kuolemaan johtaneiden moottoriajoneuvo-onnettomuuksien kuljettajista oli päihtyneitä, ja tutkijalautakuntien mukaan noin 20 ihmistä olisi voinut selvitä hengissä, jos he olisivat käyttäneet turvavyötä.",
+  "created_at": "2026-12-22T10:07:58Z",
+  "date": "2026-12-22",
+  "time": "11:10",
+  "published_at": "2026-12-22T11:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_0260ee01.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "11:10",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3289598533&src=rss",
+      "text": "Liikenneonnettomuuksien määrä kasvoi viime vuonna hieman edellisvuodesta, selviää Onnettomuustietoinstituutin tänään julkaistusta vuosiraportista.\nVuonna 2025 tieliikenteessä kuoli 170 ihmistä, mikä on 15 enemmän kuin edellisvuonna. Jalankulkijoita ja pyöräilijöitä kuoli kahdeksan edellisvuotta enemmän.\nKolmannes kuolemaan johtaneen moottoriajoneuvo-onnettomuuden aiheuttaneista kuljettajista oli päihtyneitä.\nTurmissa kuolleista ihmistä vain hieman yli puolet käytti turvavyötä. Parikymmentä olisi voinut selvitä hengissä turvavyötä käyttämällä, arvioivat liikenneonnettomuuksien tutkijalautakunnat.",
+      "original_title": "Liikenneonnettomuuksissa kuoli viime vuonna enemmän ihmisiä kuin edellisvuonna (Yle)",
+      "file": "highfikotimaa_2026-12-22_0260ee01.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi Onnettomuustietoinstituutin tilastoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi Onnettomuustietoinstituutin tilastoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Liikenneonnettomuuksien määrä kasvoi viime vuonna hieman edellisvuodesta.",
+        "Vuonna 2025 tieliikenteessä kuoli 170 ihmistä, mikä on 15 enemmän kuin edellisvuonna.",
+        "Jalankulkijoita ja pyöräilijöitä kuoli kahdeksan edellisvuotta enemmän.",
+        "Kolmannes kuolemaan johtaneen moottoriajoneuvo-onnettomuuden aiheuttajista oli päihtyneitä.",
+        "Hieman yli puolet turmissa kuolleista ihmisistä käytti turvavyötä."
+      ],
+      "queries": [
+        "liikenneonnettomuuksien määrä Suomi viime vuosi",
+        "tieliikenteen kuolonuhrit 2025",
+        "jalankulkijoiden ja pyöräilijöiden kuolemantapaukset liikenteessä",
+        "päihtyneisyys kuolemaan johtaneissa moottoriajoneuvo-onnettomuuksissa",
+        "turvavyön käyttö liikenneonnettomuuksien kuolleilla"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

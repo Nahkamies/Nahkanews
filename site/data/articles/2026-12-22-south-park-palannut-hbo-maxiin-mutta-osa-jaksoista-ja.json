@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-south-park-palannut-hbo-maxiin-mutta-osa-jaksoista-ja",
+  "title": "South Park palannut HBO Maxiin, mutta osa jaksoista ja erikoisjaksoista puuttuu",
+  "summary": "South Park on palannut HBO Maxin valikoimaan, ja palvelusta on nyt katsottavissa sarjan 26 ensimmäistä tuotantokautta eli yhteensä 235 jaksoa. Valikoimasta puuttuvat kuitenkin viimeisimmät jaksot sekä spesiaalijaksot, kuten The Pandemic Special (2020) ja The Streaming Wars (2022). Suomessa Viaplay tarjoaa edelleen kattavamman valikoiman sisältäen kaudet 1–28 ja erikoisjaksot. South Park -elokuva on saatavilla Prime Videosta, ja sarjan 30. kausi on vahvistettu vuodelle 2027.",
+  "created_at": "2026-12-22T10:09:14Z",
+  "date": "2026-12-22",
+  "time": "11:05",
+  "published_at": "2026-12-22T11:05:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-22_98f5dc6a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289597909&src=rss",
+      "text": "South Park palasi HBO Maxiin, mutta listalta puuttuu vielä monta jaksoa\nSouth Park on palannut pitkän tauon jälkeen HBO Maxin valikoimaan.\nSouth Parkin tähän mennessä julkaistusta 29 tuotantokaudesta HBO Maxista voi nyt katsoa ensimmäiset 26. Tarjolla on siis kaikkiaan 235 jaksoa, missä riittää varmasti hyvin katsottavaa joululoman ajaksi.\nLoppujen 16 jakson julkaisemisesta HBO Maxissa ei ole tietoa.\nPalvelusta ei myöskään löydy South Parkin spesiaalijaksoja kuten The Pandemic Special (2020) ja The Streaming Wars (2022).\nNäin ollen Viaplay on edelleen paras palvelu Suomessa South Parkin katseluun. Siellä tarjolla on kaudet 1-28 sekä edellä mainitut erikoisjaksot. Taannoin USA:ssa päättyneen 29. kauden saapumisesta Suomeen Viaplayhin ei kuitenkaan vielä ole tietoa.\nVuoden 1999 elokuvaa South Park: Isompi, Pidempi & Leikkaamaton (South Park: Bigger, Longer & Uncut) ei löydy palveluista kummastakaan. Törkyanimaation voi kuitenkin löytää suoratoistona Prime Videosta ja vuokra- ja myyntiversioina eri vod-palveluista.\nSouth Parkin 30. kausi on jo ehditty vahvistaa vuodelle 2027.\nSouth Park vaihtaa taas nimeään – sarja jatkuu ensi vuonna 10 jaksolla",
+      "original_title": "South Park palasi HBO Maxiin, mutta listalta puuttuu vielä monta jaksoa (Muropaketti / Elokuvat)",
+      "file": "highfilifestyle_2026-12-22_98f5dc6a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti sisältää faktapohjaista uutisointia, mutta tekee myös vertailevia johtopäätöksiä ja suosituksia palveluiden välillä.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti sisältää faktapohjaista uutisointia, mutta tekee myös vertailevia johtopäätöksiä ja suosituksia palveluiden välillä."
+    },
+    "wikipedia": [
+      {
+        "title": "South Park",
+        "url": "https://en.wikipedia.org/wiki/South_Park"
+      },
+      {
+        "title": "HBO Max",
+        "url": "https://en.wikipedia.org/wiki/HBO_Max"
+      },
+      {
+        "title": "Viaplay",
+        "url": "https://en.wikipedia.org/wiki/Viaplay"
+      },
+      {
+        "title": "The Pandemic Special",
+        "url": "https://en.wikipedia.org/wiki/The_Pandemic_Special"
+      },
+      {
+        "title": "South Park: The Streaming Wars",
+        "url": "https://en.wikipedia.org/wiki/South_Park%3A_The_Streaming_Wars"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "South Park on palannut HBO Maxin valikoimaan.",
+        "HBO Maxissa on katsottavissa South Parkin ensimmäiset 26 tuotantokautta (yhteensä 235 jaksoa).",
+        "HBO Maxista puuttuvat spesiaalijaksot The Pandemic Special (2020) ja The Streaming Wars (2022).",
+        "Viaplay tarjoaa kaudet 1–28 sekä edellä mainitut erikoisjaksot.",
+        "South Parkin 30. kausi on vahvistettu vuodelle 2027."
+      ],
+      "queries": [
+        "South Park HBO Max availability",
+        "South Park HBO Max seasons episodes count",
+        "South Park Pandemic Special Streaming Wars HBO Max",
+        "Viaplay South Park seasons specials",
+        "South Park season 30 release date 2027"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-17-vuotiaiden-ajokorttihakemuksia-hylataan-entista",
+  "title": "17-vuotiaiden ajokorttihakemuksia hylätään entistä enemmän tiukentuneen lainsäädännön vuoksi",
+  "summary": "Toukokuussa tiukentuneen ajokorttilain seurauksena 17-vuotiaiden poikkeuslupahakemuksia hylätään nyt kaksinkertaisesti; KSML:n mukaan hylkäysten määrä nousi keskimäärin 53:sta 106:een kuukaudessa. Traficomin mukaan lupa myönnetään nykyään vain säännölliseen ja perustavaan tarpeeseen, kuten koulumatkoihin, jos matka on yli 7 km ja joukkoliikenne on puutteellinen tai matka-aika ylittää 1,5 tuntia. Urheiluharrastuksen perusteella lupaa saa vain tavoitteellisesta harjoittelusta, josta on esitettävä Suomen Olympiakomitean jäsenliiton todistus. Lisäksi lokakuusta lähtien alaikäisten kuljettajien on käytettävä näkyvää tunnusta, eikä lupaa myönnetä henkilöille, jotka ovat olleet ajokiellossa.",
+  "created_at": "2026-12-22T10:07:15Z",
+  "date": "2026-12-22",
+  "time": "11:20",
+  "published_at": "2026-12-22T11:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_3896b201.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "11:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289600909&src=rss",
+      "text": "17-vuotiaiden ajokorttihakemuksia hylätään entistä enemmän. Keskisuomalaisen mukaan hakemuksia on hylätty kaksi kertaa enemmän sen jälkeen kun ajokorttilaki tiukentui toukokuussa.\nTammi- ja heinäkuussa kielteisiä päätöksiä tehtiin KSML:n mukaan keskimäärin 53 kuukaudessa. Elo–marraskuussa vastaava luku oli 106.\nTraficomin mukaan tällä hetkellä poikkeusluvan saa vain, jos nuorella on säännöllinen ja perustava tarve kulkea autolla ja kohtuullisten matkojen rajat ylittyvät.\nMatkan tulee olla yli 7 km ja tilanteen sellainen, että joukkoliikennettä ei ole käytettävissä tai yhdensuuntainen matka kestäisi sillä 1,5 tuntia. Lisäksi kulkemisen pitää olla tarpeellista vähintään neljästi viikossa.\nKoulumatkaan poikkeusluvan voi saada, jos matka ylittää kohtuullisten matkojen rajan. Urheiluharrastuksen perusteella ei enää saa noin vain poikkeuslupaa. Nyt hakemukseen pitää liittää Suomen Olympiakomitean jäsenliiton todistus tavoitteellisesta harjoittelusta.\nAlle 18-vuotiaiden kuljettajien tulee myös käyttää alaikäisen kuljettajan tunnusta. Sen käyttö on ollut pakollista lokakuusta alkaen. Tunnuksen tulee olla kiinni näkyvällä paikalla.\nPoikkeuslupaa ei voi saada, jos nuori on tai on aiemmin ollut ajokiellossa.",
+      "original_title": "KSML: 17-vuotiaiden ajokortti­hakemuksia hylätään nyt urakalla (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_3896b201.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu tilastoihin ja viranomaistietoihin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu tilastoihin ja viranomaistietoihin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "KSML",
+        "url": "https://en.wikipedia.org/wiki/KSML"
+      },
+      {
+        "title": "Finnish Transport and Communications Agency",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Transport_and_Communications_Agency"
+      },
+      {
+        "title": "Figure skating at the 2026 Winter Olympics",
+        "url": "https://en.wikipedia.org/wiki/Figure_skating_at_the_2026_Winter_Olympics"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "17-vuotiaiden ajokorttihakemusten hylkäysten määrä on kaksinkertaistunut toukokuun lakimuutoksen jälkeen.",
+        "KSML:n mukaan kielteisiä päätöksiä tehtiin tammi-heinäkuussa keskimäärin 53 kuukaudessa ja elo-marraskuussa 106 kuukaudessa.",
+        "Poikkeusluvan saaminen edellyttää, että matka on yli 7 km ja joukkoliikennettä ei ole tai matka kestäisi sillä 1,5 tuntia.",
+        "Poikkeusluvan saaminen edellyttää, että kulkeminen on tarpeellista vähintään neljästi viikossa.",
+        "Alaikäisen kuljettajan tunnuksen käyttö on ollut pakollista lokakuusta alkaen."
+      ],
+      "queries": [
+        "17-vuotiaiden ajokorttihakemusten hylkäykset toukokuun lakimuutos",
+        "KSML 17-vuotiaiden ajokorttihakemusten hylkäykset 2024",
+        "ajokortti poikkeuslupa alle 18-vuotiaat kriteerit",
+        "alaikäisen kuljettajan tunnus pakollinen lokakuu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

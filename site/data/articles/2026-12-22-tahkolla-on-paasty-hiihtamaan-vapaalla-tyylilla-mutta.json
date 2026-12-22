@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-tahkolla-on-paasty-hiihtamaan-vapaalla-tyylilla-mutta",
+  "title": "Tahkolla on päästy hiihtämään vapaalla tyylillä, mutta latuja ei ole vielä valmistettu",
+  "summary": "Lumen vähyyden vuoksi Tahkolle ei ole vielä pystytty tekemään varsinaisia hiihtolatuja, mutta latujen pohjustukset on tehty. Tämän ansiosta innokkaimmat hiihtäjät ovat päässeet aloittamaan kauden luisteluhiihtämällä Nilsiän ja Tahkon välisellä alueella.",
+  "created_at": "2026-12-22T10:10:34Z",
+  "date": "2026-12-22",
+  "time": "09:31",
+  "published_at": "2026-12-22T09:31:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_541a58d8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "09:31",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3289605266&src=rss",
+      "text": "Tahkolla on päästy jo hiihtämään vapaalla tyylillä, latuja ei vielä ole Tahkolle ei ole saatu tehtyä vielä latuja lumen vähyyden vuoksi. Latuja on kuitenkin pohjustettu, joten luisteluhiihto onnistuu. Arkistokuva. Ulla Tuovinen Minna-Liisa Mathalt Tänään 11:31 Innokkaimmat hiihtäjät ovat jo aloittaneet hiihtokauden Tahkolla. Hiihtämään on päässyt Nilsiän ja Tahkon välillä vapaalla tyylillä. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Tahkolla on päästy jo hiihtämään vapaalla tyylillä, latuja ei vielä ole (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-22_541a58d8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote nykyisestä hiihtokelistä ja latujen tilanteesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote nykyisestä hiihtokelistä ja latujen tilanteesta."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Tahkolla ei ole vielä saatu tehtyä hiihtolatuja lumen vähyyden vuoksi.",
+        "Latuja on pohjustettu.",
+        "Luisteluhiihto onnistuu Tahkolla.",
+        "Hiihtäminen onnistuu vapaalla tyylillä Nilsiän ja Tahkon välillä."
+      ],
+      "queries": [
+        "Tahkolla hiihtoladut lumen vähyys",
+        "Tahko hiihtoladut pohjustus",
+        "Tahko luisteluhiihto tilanne",
+        "Nilsiä Tahko vapaa hiihto reitti"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

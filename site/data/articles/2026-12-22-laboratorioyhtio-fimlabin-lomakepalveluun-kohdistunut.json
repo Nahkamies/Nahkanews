@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-laboratorioyhtio-fimlabin-lomakepalveluun-kohdistunut",
+  "title": "Laboratorioyhtiö Fimlabin lomakepalveluun kohdistunut tekoälyavusteinen tietomurto",
+  "summary": "Hyvinvointialueiden omistaman laboratorioyhtiö Fimlabin sähköiseen lomakepalveluun on kohdistunut tekoälyavusteinen tietomurto, jossa ulkopuolinen taho on ladannut tietoja noin 500 lomakkeesta. Tietomurto koskee 1. lokakuuta 2025 jälkeen täytettyjä lomakkeita, joilla asiakkaat ovat tilanneet näytteenottotarvikkeita kotiin. Vuotaneet tiedot sisältävät muun muassa nimiä, henkilötunnuksia, yhteystietoja sekä tilaus- ja näytteenottotietoja, mutta laboratoriotutkimusten tuloksia ei ole päästy käsiksi. Fimlab sulki palvelun heti havaitsemisen jälkeen ja on tehnyt ilmoitukset poliisille, tietosuojavaltuutetulle sekä Kyberturvallisuuskeskukselle.",
+  "created_at": "2026-12-22T10:02:56Z",
+  "date": "2026-12-22",
+  "time": "11:50",
+  "published_at": "2026-12-22T11:50:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle",
+    "Keski-Suomi"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfilifestyle_2026-12-22_88b2e2ce.txt",
+    "highfikeskisuomi_2026-12-22_3c21224a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "11:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289610005&src=rss",
+      "text": "Fimlabiin kohdistunut tietomurto ei koske laboratoriotuloksia.\nLaboratorioyhtiö Fimlabin lomakepalveluun on kohdistunut tietomurto. Tietomurto koskee kotiin tilattujen näytteenottotarvikkeiden yhteydessä lomakkeilla ilmoitettuja henkilötietoja.\nLomakkeilla ei ole laboratoriotutkimusten tuloksia, yhtiö kertoo tiedotteessa.\nTietomurto koskee tällä tietoa noin 500:aa lomaketta, jotka on täytetty 1. lokakuuta 2025 jälkeen.\nFimlab sulki lomakepalvelun tietomurron havaitsemisen jälkeen.\nYhtiö on tehnyt ilmoitukset tietosuojavaltuutetulle ja Kyberturvallisuuskeskukselle sekä rikosilmoituksen poliisille.",
+      "original_title": "Fimlabissa tietomurto (MTV Uutiset / Hyvinvointi)",
+      "file": "highfilifestyle_2026-12-22_88b2e2ce.txt"
+    },
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-22",
+      "time": "11:25",
+      "url": "https://high.fi/rd.cfm?rid=1200&sid=3289602086&src=rss",
+      "text": "Laboratorioyhtiö Fimlabin sähköiseen lomakepalveluun on kohdistunut tekoälyavusteinen tietomurto.\nFimlabin mukaan ulkopuolinen taho on päässyt luvattomasti lomakepalvelua tukevaan järjestelmään ja ladannut lomakkeille tallennettuja tietoja.\nLomakkeet sisältävät asiakkaiden itse ilmoittamia tietoja. Fimlabin mukaan muun muassa nimiä, henkilötunnuksia, yhteystietoja sekä tilauksiin ja näytteenottoon liittyviä tietoja. Laboratoriotutkimusten tuloksia lomakkeilla ei ole.\nKyseessä on erillinen järjestelmä, jolla asiakas tilaa näytteenottotarvikkeita.\nFimlab on Pirkanmaan, Kanta-Hämeen, Keski-Suomen, Päijät-Hämeen ja Pohjanmaan hyvinvointialueiden omistama laboratorioyhtiö.\nTietomurto koskee noin 500 lomaketta, jotka on täytetty vuoden 2025 lokakuun ensimmäisen päivän jälkeen.\nLaboratorioyhtiön mukaan lomakepalvelu suljettiin heti tietomurron havaitsemisen jälkeen. Fimlab kertoo, että murtautumismekanismi oli tekoälyavusteinen.\nTietosuojavaltuutetun toimistolle, Kyberturvallisuuskeskukselle sekä poliisille on ilmoitettu, kertoo Fimlab.\nFimlab on Suomen suurin terveydenhuollon laboratorioyhtiö.\nUutinen päivittyy",
+      "original_title": "Hyvinvointialueiden omistamaan Fimlabiin on kohdistunut tietomurto (Yle)",
+      "file": "highfikeskisuomi_2026-12-22_3c21224a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi tietomurrosta, joka perustuu yhtiön tiedotteisiin ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi tietomurrosta, joka perustuu yhtiön tiedotteisiin ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Westeri",
+        "url": "https://en.wikipedia.org/wiki/Westeri"
+      },
+      {
+        "title": "Extortion",
+        "url": "https://en.wikipedia.org/wiki/Extortion"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "Office of the Data Protection Ombudsman",
+        "url": "https://en.wikipedia.org/wiki/Office_of_the_Data_Protection_Ombudsman"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Fimlabin sähköiseen lomakepalveluun, jolla tilataan näytteenottotarvikkeita, on kohdistunut tekoälyavusteinen tietomurto.",
+        "Tietomurto koskee noin 500 lomaketta, jotka on täytetty 1. lokakuuta 2025 jälkeen.",
+        "Vuotaneet tiedot sisältävät asiakkaiden itse ilmoittamia tietoja, kuten nimiä, henkilötunnuksia ja yhteystietoja, mutta eivät laboratoriotutkimusten tuloksia.",
+        "Fimlab sulki lomakepalvelun tietomurron havaitsemisen jälkeen.",
+        "Fimlab on tehnyt ilmoitukset tietosuojavaltuutetulle, Kyberturvallisuuskeskukselle ja poliisille."
+      ],
+      "queries": [
+        "Fimlab sähköinen lomakepalvelu tietomurto",
+        "Fimlab data breach October 2025",
+        "Fimlab tietovuoto henkilötiedot",
+        "Fimlab lomakepalvelun sulkeminen tietomurto",
+        "Fimlab ilmoitus tietosuojavaltuutetulle Kyberturvallisuuskeskukselle poliisille"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

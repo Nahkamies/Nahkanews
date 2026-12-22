@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-id-software-harkitsi-perfect-dark-pelin-kehittamista",
+  "title": "id Software harkitsi Perfect Dark -pelin kehittämistä, mutta hanke jäi toteutumatta",
+  "summary": "id Softwaren studiopomo Marty Stratton vahvisti IGN:lle, että studio harkitsi aikanaan oman versionsa Perfect Dark -pelisarjasta. Projekti eteni konseptitaiteen vaiheeseen, mutta pelattavuutta ei ehditty kehittää, ja idea lopulta kuopattiin osana studion normaalia ideoiden testausta. Samaan aikaan Microsoft ilmoitti lakkauttaneensa The Initiativen kehittämän uuden Perfect Dark -projektin, joka oli julkistettu vuonna 2020. id Software ei ole vielä paljastanut seuraavaa peliään.",
+  "created_at": "2026-12-22T10:07:34Z",
+  "date": "2026-12-22",
+  "time": "11:15",
+  "published_at": "2026-12-22T11:15:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-22_432ed3ae.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "11:15",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289600620&src=rss",
+      "text": "Huhu Doomin tekijöiden uudesta pelistä piti paikkansa, mutta nyt idea on kuopattu\nPerfect Dark olisi voinut saada vaihtoehtoisessa maailmassa pelin id Softwarelta.\nid Softwaren huhuiltiin aikanaan työstävän peliä Perfect Dark -pelisarjaan liittyen ja tämä huhu on osoittautunut todeksi.\nStudiopomo Marty Stratton paljasti kehittäjien leikitelleen hetken ajatuksella kehittää oma versio rakastetusta pelisarjasta, uutisoi IGN. id Software usutti konseptitaiteilijat tekemään luomuksia projektia varten, mutta mitään pelattavuuteen liittyvää ei kuitenkaan ennätetty tekemään.\nHänen mukaansa studio vain testasi ideoita ja asioita, mikä on heille perin normaalia.\nThe Iniative oli kehittämässä uutta peliä Perfect Darkista, joka julkistettiin vuonna 2020. Pelistä julkaistiin vieläpä tyylikästä pelikuvaa, kunnes Microsoft ilmoitti lakkauttaneensa projektin.\nid Software ei ole sen sijaan paljastanut vielä studion seuraavaa peliä.",
+      "original_title": "Huhu Doomin tekijöiden uudesta pelistä piti paikkansa, mutta nyt idea on kuopattu (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-22_432ed3ae.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti IGN-sivuston uutisesta ja studiopomon paljastuksista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti IGN-sivuston uutisesta ja studiopomon paljastuksista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Doom (franchise)",
+        "url": "https://en.wikipedia.org/wiki/Doom_(franchise)"
+      },
+      {
+        "title": "Perfect Dark",
+        "url": "https://en.wikipedia.org/wiki/Perfect_Dark"
+      },
+      {
+        "title": "Id Software",
+        "url": "https://en.wikipedia.org/wiki/Id_Software"
+      },
+      {
+        "title": "Doom (2016 video game)",
+        "url": "https://en.wikipedia.org/wiki/Doom_(2016_video_game)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "id Software harkitsi aikanaan Perfect Dark -pelisarjaan liittyvän pelin kehittämistä.",
+        "id Softwaren konseptitaiteilijat tekivät luomuksia Perfect Dark -projektia varten.",
+        "id Software ei toteuttanut projektissa pelattavuuteen liittyviä vaiheita.",
+        "The Initiative kehitti uutta Perfect Dark -peliä, joka julkistettiin vuonna 2020.",
+        "Microsoft lakkautti The Initiativen kehittämän Perfect Dark -projektin."
+      ],
+      "queries": [
+        "id Software Perfect Dark game development",
+        "id Software Perfect Dark concept art",
+        "The Initiative Perfect Dark 2020 announcement",
+        "Microsoft cancel The Initiative Perfect Dark project"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

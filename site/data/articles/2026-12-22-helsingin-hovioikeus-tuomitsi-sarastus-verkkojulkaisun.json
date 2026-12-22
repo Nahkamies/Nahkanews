@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-helsingin-hovioikeus-tuomitsi-sarastus-verkkojulkaisun",
+  "title": "Helsingin hovioikeus tuomitsi Sarastus-verkkojulkaisun päätoimittajan kiihottamisesta kansanryhmää vastaan",
+  "summary": "Helsingin hovioikeus on tuominnut Sarastus-verkkojulkaisun päätoimittajan sakkoihin kiihottamisesta kansanryhmää vastaan. Tuomio koskee kymmenen vuotta sitten julkaistua tekstiä, jossa hovioikeuden mukaan uhataan, panetellaan ja solvataan maahanmuuttajataustaisia muslimeja uskonnon sekä kansallisen ja etnisen alkuperän perusteella. Aiemmin kesällä 2024 käräjäoikeus oli hylännyt syytteen sananvapausperusteluilla, mutta hovioikeus kumosi päätöksen ja määräsi kyseisen kirjoituksen poistettavaksi verkkosivuilta.",
+  "created_at": "2026-12-22T10:04:21Z",
+  "date": "2026-12-22",
+  "time": "11:31",
+  "published_at": "2026-12-22T11:31:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_bc53f97f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "11:31",
+      "url": "https://high.fi/rd.cfm?rid=1583&sid=3289604877&src=rss",
+      "text": "Politiikka\n22.12.2026 09:31 ・ Päivitetty: 22.12.2026 09:31\nSarastus-lehden muslimitekstit toivat kiihotustuomion\nHelsingin hovioikeus on tuominnut Sarastus-verkkojulkaisun päätoimittajan sakkoihin kiihottamisesta kansanryhmää vastaan.\nAiemmin kesällä 2024 käräjäoikeus oli hylännyt syytteen sananvapausperusteluilla.\nTuomio koskee kymmenen vuotta sitten julkaistua tekstiä äärioikeistolaiseksi luonnehditussa Sarastus-julkaisussa.\nHOVIOIKEUDEN mukaan tekstissä uhataan, panetellaan ja solvataan maahanmuuttotaustaisia muslimeja heidän uskontonsa sekä kansallisen ja etnisen alkuperänsä perusteella.\nHovioikeus määräsi tuomiossaan kirjoituksen poistettavaksi verkkosivuilta.\nKommentit\nArtikkeleita voi kommentoida yhden vuorokauden ajan julkaisuhetkestä. Kirjoita asiallisesti ja muita kunnioittaen. Ylläpito pidättää oikeuden poistaa sopimattomat viestit ja estää kirjoittajaa kommentoimasta.",
+      "original_title": "Sarastus-lehden muslimitekstit toivat kiihotustuomion (Demokraatti.fi)",
+      "file": "highfipolitiikka_2026-12-22_bc53f97f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti hovioikeuden antamasta tuomiosta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti hovioikeuden antamasta tuomiosta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Nazi-Maoism",
+        "url": "https://en.wikipedia.org/wiki/Nazi-Maoism"
+      },
+      {
+        "title": "Appellate court",
+        "url": "https://en.wikipedia.org/wiki/Appellate_court"
+      },
+      {
+        "title": "Incitement to ethnic or racial hatred",
+        "url": "https://en.wikipedia.org/wiki/Incitement_to_ethnic_or_racial_hatred"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin hovioikeus on tuominnut Sarastus-verkkojulkaisun päätoimittajan sakkoihin kiihottamisesta kansanryhmää vastaan.",
+        "Käräjäoikeus oli aiemmin kesällä 2024 hylännyt syytteen sananvapausperusteluilla.",
+        "Tuomio koskee kymmenen vuotta sitten julkaistua tekstiä.",
+        "Hovioikeuden mukaan tekstissä uhataan, panetellaan ja solvataan maahanmuuttotaustaisia muslimeja.",
+        "Hovioikeus määräsi kyseisen kirjoituksen poistettavaksi verkkosivuilta."
+      ],
+      "queries": [
+        "Helsingin hovioikeus Sarastus päätoimittaja kiihottaminen",
+        "Sarastus päätoimittaja käräjäoikeus päätös 2024",
+        "Sarastus verkkojulkaisu kiihottaminen kansanryhmää vastaan tuomio",
+        "Helsingin hovioikeus Sarastus maahanmuuttajien solvaminen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

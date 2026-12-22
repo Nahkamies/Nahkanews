@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-asiantuntija-neuvoo-toimintaohjeet-sisatiloihin",
+  "title": "Asiantuntija neuvoo toimintaohjeet sisätiloihin eksyneiden viuhukkilajien hämähäkkien kohtaamiseen",
+  "summary": "Ilta-Sanomien uutisessa käsitellään tilannetta, jossa kotiin on eksynyt suuri viuhukkilajiin kuuluva hämähäkki. Artikkeli perustuu lukijan kokemukseen ja asiantuntijan neuvoihin siitä, miten vastaavassa tilanteessa tulisi toimia, kun luonnonvarainen hämähäkki päätyy sisätiloihin.",
+  "created_at": "2026-12-22T10:03:34Z",
+  "date": "2026-12-22",
+  "time": "11:40",
+  "published_at": "2026-12-22T11:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_fe268a1c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "11:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289606590&src=rss",
+      "text": "Kotimaa Älä tee näin, jos löydät kotoasi tällaisen hämähäkin Aili oli lähdössä kouluun, kun huomasi patterin välissä suuren hämähäkin. Asiantuntijan mukaan viuhukkilajiin kuuluvat isot hämähäkit saattavat välillä eksyä sisätiloihin. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi Sulje Soitimme asiantuntijalle. Saatat yllättyä siitä, miten vastaavassa tilanteessa kannattaa toimia. Emmi Moilanen 11:39 Lue lisää kirjoittajalta Emmi Moilanen Aiheeseen liittyvää Aleksi kuuli hirveän huminan – sitten veneiden katot repesivät ”Herranjumala”, totesi mies Minnalle, kun huomasi jonkin välkehtivän edessä Seuraa ja lue artikkeliin liittyviä aiheita EläimetKotiLukijan video Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi",
+      "original_title": "Älä tee näin, jos löydät kotoasi tällaisen hämähäkin (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_fe268a1c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on faktapohjainen raportti arkisesta tapahtumasta, joka perustuu asiantuntijan antamiin ohjeisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on faktapohjainen raportti arkisesta tapahtumasta, joka perustuu asiantuntijan antamiin ohjeisiin."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Aili huomasi suuren hämähäkin patterin välissä lähtiessään kouluun.",
+        "Viuhukkilajiin kuuluvat isot hämähäkit saattavat eksyä sisätiloihin."
+      ],
+      "queries": [
+        "Aili hämähäkki patterin välissä",
+        "viuhukkilaji sisätiloissa"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

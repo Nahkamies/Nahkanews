@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-kelan-jarjestelmahairio-viivastyttaa-osan-tyottomien",
+  "title": "Kelan järjestelmähäiriö viivästyttää osan työttömien yleistukimaksuista",
+  "summary": "Maanantaina 22.12.2026 tapahtuneen järjestelmähäiriön vuoksi jopa 2 500 työttömän yleistuen maksu voi viivästyä joulun jälkeiseen aikaan. Häiriö johtui palvelun ylikuormittumisesta, kun työttömyysajan ilmoitusten palautuspäivää oli aikaistettu, jotta tuet ehtisivät perille ennen jouluaattoa. Noin 30 000 maksua lähti kuitenkin ajallaan, ja Kela selvittää parhaillaan mahdollisuutta saada puuttuvat maksut asiakkaille vielä ennen joulua. Yleistuki korvasi keväällä 2026 aiemmat peruspäivärahan ja työmarkkinatuen.",
+  "created_at": "2026-12-22T10:06:48Z",
+  "date": "2026-12-22",
+  "time": "11:20",
+  "published_at": "2026-12-22T11:20:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_37e5e5d1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "11:20",
+      "url": "https://high.fi/rd.cfm?rid=1583&sid=3289602188&src=rss",
+      "text": "Työmarkkinat\n22.12.2026 09:20 ・ Päivitetty: 22.12.2026 09:21\nTyöttömille ikävä jouluyllätys: osa Kelan tukimaksuista viivästyy\nKelan järjestelmissä maanantaina olleen häiriön vuoksi jopa 2 500:n työttömän ihmisen yleistuki voi siirtyä joulun jälkeen maksettavaksi, laitos kertoo.\nHäiriö johtui palvelun aikaistetuista maksuista ja ylikuormittumisesta. Työttömyysajan ilmoituksen palautuspäivää oli tarkoituksella aikaistettu, jotta tuki ehtisi tulla ennen jouluaattoa.\nNOIN 30 000 maksua lähti ajallaan, ja ne ehtivät asiakkaiden pankkitileille ennen joulunpyhiä. Kela selvittää vielä mahdollisuutta saada puuttuvia maksuja perille ennen joulua.\nYleistuki tuli käyttöön työttömille tämän vuoden keväällä, ja sillä korvattiin aiemmat peruspäiväraha ja työmarkkinatuki.\nKommentit\nArtikkeleita voi kommentoida yhden vuorokauden ajan julkaisuhetkestä. Kirjoita asiallisesti ja muita kunnioittaen. Ylläpito pidättää oikeuden poistaa sopimattomat viestit ja estää kirjoittajaa kommentoimasta.",
+      "original_title": "Työttömille ikävä jouluyllätys: osa Kelan tukimaksuista viivästyy (Demokraatti.fi)",
+      "file": "highfipolitiikka_2026-12-22_37e5e5d1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Kelan järjestelmähäiriöstä ja sen vaikutuksista maksujen aikatauluihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Kelan järjestelmähäiriöstä ja sen vaikutuksista maksujen aikatauluihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelan järjestelmissä oli maanantaina häiriö.",
+        "Jopa 2 500 työttömän ihmisen yleistuen maksu voi viivästyä joulun jälkeiseen aikaan.",
+        "Häiriö johtui palvelun ylikuormittumisesta ja aikaistetuista maksuista.",
+        "Noin 30 000 maksua lähti ajallaan ennen joulunpyhiä.",
+        "Yleistuki korvasi keväällä peruspäivärahan ja työmarkkinatuen."
+      ],
+      "queries": [
+        "Kela järjestelmähäiriö maanantai",
+        "Kela yleistuki maksuviivästykset joulu",
+        "Kela palvelun ylikuormittuminen maksuviivästykset",
+        "Kela yleistuki peruspäiväraha työmarkkinatuki 2024"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
