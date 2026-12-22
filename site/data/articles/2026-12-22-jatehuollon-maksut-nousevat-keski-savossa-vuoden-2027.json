@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-jatehuollon-maksut-nousevat-keski-savossa-vuoden-2027",
+  "title": "Jätehuollon maksut nousevat Keski-Savossa vuoden 2027 alusta",
+  "summary": "Keski-Savon alueen jätehuollon taksoihin tehdään 7 prosentin yleiskorotus vuoden 2027 alusta alkaen. Korotus kohdistuu kaikkiin euromääräisiin maksuihin, ja sen taustalla ovat erityisesti korkeat polttoainekustannukset. Taksan muut määräykset pysyvät ennallaan.",
+  "created_at": "2026-12-22T04:05:42Z",
+  "date": "2026-12-22",
+  "time": "03:00",
+  "published_at": "2026-12-22T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_58767e0a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3289503270&src=rss",
+      "text": "Jätehuollon maksut nousevat Keski-Savossa ensi vuonna\nErityisesti korkeat polttoainekustannukset luovat korotuspainetta.\nJätehuollon hinnat nousevat Keski-Savon alueella vuoden 2027 alusta, kun jätehuollon taksoihin tehdään 7 prosentin yleiskorotus. Korotus kohdistuu kaikkiin euromääräisiin maksuihin, ja taksan muut määräykset säilyvät ennallaan.\nVain tilaajille",
+      "original_title": "Jätehuollon maksut nousevat Keski-Savossa ensi vuonna (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-22_58767e0a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote jätehuollon taksien noususta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote jätehuollon taksien noususta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Central Finland",
+        "url": "https://en.wikipedia.org/wiki/Central_Finland"
+      },
+      {
+        "title": "Tampere",
+        "url": "https://en.wikipedia.org/wiki/Tampere"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jätehuollon hinnat nousevat Keski-Savon alueella vuoden 2027 alusta.",
+        "Jätehuollon taksoihin tehdään 7 prosentin yleiskorotus.",
+        "Korotus kohdistuu kaikkiin euromääräisiin maksuihin.",
+        "Taksan muut määräykset säilyvät ennallaan.",
+        "Korkeat polttoainekustannukset luovat korotuspainetta."
+      ],
+      "queries": [
+        "Keski-Savon jätehuollon hinnat 2027",
+        "Keski-Savon jätehuollon taksojen korotus 2027",
+        "Keski-Savon jätehuolto taksamuutokset 2027"
+      ],
+      "results": [
+        {
+          "title": "Hinnasto – Keski-Savon jätehuolto",
+          "url": "https://www.keskisavonjatehuolto.fi/asiointi/hinnasto/",
+          "snippet": "Jätetaksa koskee koko Keski-Savon Jätehuollon toimialuetta, minkä vuoksi esimerkiksi 240 litran jäteastian tyhjennyshinta on samansuuruinen kiinteistön sijaintikunnasta riippumatta."
+        },
+        {
+          "title": "Pirkanmaan Jätehuollon kuntavastuulliset hinnat 2027",
+          "url": "https://pjhoy.fi/kuntavastuulliset-hinnat-2027/",
+          "snippet": "Pirkanmaan Jätehuollon kuntavastuulliset hinnat 2027 Alueellinen jätehuoltolautakunta päätti 8.12. kokouksessa vuoden 2027 jätetaksat. Taksoissa päätettiin muun muassa jäteastioiden tyhjennyshinnat ja jätteiden vastaanottohinnat, sako- ja umpikaivolietteiden tyhjennyshinnat. Hintoihin tuli vain maltillisia muutoksia."
+        },
+        {
+          "title": "Jätehuollon hinnasto 2027 - HSY",
+          "url": "https://julkaisu.hsy.fi/jatehuollon-hinnasto-2027.html",
+          "snippet": "Jätetaksa 1.1.2027 alkaen 1 § Jätetaksan perusteet ja soveltamisala 2 § Jätemaksun maksaminen ja jätemaksumuistutuksen tekeminen 3 § HSY:n toissijaiselle jätehuoltovastuulle kuuluvien palveluiden taksa 4 § Keräysvälineiden vuokraaminen HSY:ltä 5 § Jätehuollon vuosimaksuasiakkuus Alueelliset sekajätepisteet Sortti-asemien ..."
+        },
+        {
+          "title": "Jätehuollon maksut nousevat Keski-Savossa ensi vuonna",
+          "url": "https://www.warkaudenlehti.fi/paikalliset/10061438",
+          "snippet": "4 hours ago · Jätehuollon hinnat nousevat Keski-Savon alueella vuoden 2027 alusta, kun jätehuollon taksoihin tehdään 7 prosentin yleiskorotus. Korotus kohdistuu kaikkiin euromääräisiin maksuihin, ja taksan muut määräykset säilyvät ennallaan."
+        },
+        {
+          "title": "Hinnat kotitalouksille ja vapaa-ajan kiinteistöille",
+          "url": "https://lsjh.fi/hinnat/kotitalouksille-ja-vapaa-ajan-kiinteistoille/",
+          "snippet": "Hinnat sisältävät arvonlisäveron 25,5 % ja perustuvat Lounais-Suomen jätehuoltolautakunnan hyväksymään taksaan. Tällä sivulla esitellyt hinnat koskevat kuntien jätehuoltovastuulle – eli Lounais-Suomen Jätehuollon järjestettäväksi – kuuluvaa kotitalouksien, vapaa-ajan asumisen sekä saostus- ja umpisäiliölietteen jätehuoltoa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 4 tukee täysin artikkelin väitteitä vuoden 2027 alusta alkavasta 7 prosentin yleiskorotuksesta Keski-Savon alueella.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Muut lähteet (1, 2, 3, 5) käsittelevät eri alueita (Pirkanmaa, HSY, Lounais-Suomi) tai yleistä hinnastoa, eivätkä ne tuo uutta olennaista tietoa nimenomaan Keski-Savon korotuksesta. Alkuperäinen artikkeli mainitsee polttoainekustannukset syynä, mitä muut lähteet eivät vahvista tai mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään vertailukelpoisia, sillä ne koskevat eri jätehuoltoalueita. Vain Lähde 4 on samaa aihetta käsittelevä.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä sen keskeiset tiedot (ajankohta, prosenttiosuus ja kohdealue) löytyvät identtisinä myös Lähde 4:stä. Huomioitavaa on kuitenkin, että artikkeli puhuu \"ensi vuodesta\", vaikka korotus tapahtuu vasta vuonna 2027, mikä viittaa siihen, että teksti on joko vanhentunut tai aikamääre on epätarkka suhteessa nykyhetkeen."
+    }
+  }
+}
