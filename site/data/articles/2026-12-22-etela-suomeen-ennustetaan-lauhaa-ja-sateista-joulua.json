@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-etela-suomeen-ennustetaan-lauhaa-ja-sateista-joulua",
+  "title": "Etelä-Suomeen ennustetaan lauhaa ja sateista joulua",
+  "summary": "Ilmatieteen laitoksen meteorologi Tuukka Keräsen mukaan koko Suomeen on tulossa lauhaa joulusäätä, ja Etelä-Suomessa lämpötilat voivat joulupäivänä ja tapaninpäivänä nousta yli viiteen asteeseen. Lounais-Suomessa sataa vettä, kun taas Pohjois-Suomessa ja Kainuussa sataa lunta; Lapissa lämpötilat pysyvät muutamassa pakkasasteessa. Vaikka suuressa osassa maata on lumipeite, Uusimaalla, Varsinais-Suomessa ja Satakunnassa lunta on virallisesti nolla senttiä. Joululiikenteessä on huomioitava sateet Etelä- ja Itä-Suomessa, ja jouluaattona on annettu mahdollisesti vaarallisen ajokelin varoitukset etelään, kaakkoon ja itään.",
+  "created_at": "2026-12-22T21:02:49Z",
+  "date": "2026-12-22",
+  "time": "22:50",
+  "published_at": "2026-12-22T22:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_10f9779f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "22:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289795564&src=rss",
+      "text": "Nyt se näyttää varmalta: Etelä-Suomeen on tulossa musta joulu.\nIlmatieteen laitoksen päivystävä meteorologi Tuukka Keränen kertoo, että koko maahan on luvassa varsin lauhaa joulusäätä.\nLapissakin liikutaan vain muutamissa pakkasasteissa. Pohjoisimmassa Lapissa kylmimmillään pakkanen voi olla kymmenen asteen tuntumassa.\nEtelässä lämpömittari voi joulupäivänä ja tapaninpäivänä näyttää yli viittä lämpöastetta.\nJoulupäivänä ja tapaninpäivänä Lounais-Suomessa sataa vettä. Tapaninpäivänä Keski-Suomessa sataa lunta.\nSunnuntaina sataa lähes koko maassa. Sateet tulevat Keski-Suomea myöten vetenä. Kainuussa ja Pohjois-Suomessa sataa lunta.\nValkoista joulua vietetään kuitenkin suuressa osassa Suomea. Lumiraja kulkee tällä hetkellä kaakon kulmalta Salpausselän eteläpuolelta Porin korkeudelle.\n– Satakunta, Varsinais-Suomi ja Uusimaa ovat virallisten mittareiden mukaan nollassa sentissä lumen suhteen. Siellä parilla asemalla, kuten Espoon Nuuksiossa ja Lohjalla, on vielä lumia. Varmaan lumia on paikoin pihoilla laikuittain, Keränen sanoo.\nLahden korkeudella lumipeite on hento kaksi senttiä. Keski-Suomessa lunta on kymmenkunta senttiä.\n– On mahdollista, että aatonaattona ja vielä jouluaattonakin idässäkin tulla joitakin senttejä lisää lunta. Voi olla, että itäiselle Uudellemaallekin saattaa tulla hentoinen lumipeite jouluaattoaamuksi.\nJoululiikenteessä keskiviikkona kannattaa huomioida, että Etelä- ja Itä-Suomessa on sadealue. Etelässä sade tulee vetenä, mutta pohjoisempaan mennessä sade muuttuu lumeksi, varsinkin Etelä-Savossa ja Pohjois-Karjalassa. Sade kiihtyy iltaa kohden.\n– Vähän tämä ajokeliin vaikuttaa. Se kannattaa huomioida, jos on sinne suunnalle ajamassa.\nJouluaattona etelään, kaakkoon ja itään on annettu mahdollisesti vaarallisen ajokelin varoitukset.\nJoulupäivänä ja tapaninpäivänä mahdollisesti vaarallinen ajokeli siirtyy Pohjois-Karjalaan, Kainuuseen, Savoon ja Pohjanmaalle.",
+      "original_title": "Tällainen on joulunajan sää (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_10f9779f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti välittää neutraalisti Ilmatieteen laitoksen meteorologin antamia sääennusteita ja faktatietoja tulevasta säästä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti välittää neutraalisti Ilmatieteen laitoksen meteorologin antamia sääennusteita ja faktatietoja tulevasta säästä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Academy of Science and Letters",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Academy_of_Science_and_Letters"
+      },
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmatieteen laitoksen meteorologi Tuukka Keränen ennustaa koko maahan lauhaa joulusäätä.",
+        "Etelä-Suomessa lämpötila voi joulupäivänä ja tapaninpäivänä olla yli viiden asteen.",
+        "Lounais-Suomessa sataa vettä joulupäivänä ja tapaninpäivänä, ja Keski-Suomessa sataa lunta tapaninpäivänä.",
+        "Satakunnassa, Varsinais-Suomessa ja Uusimaalla lumen määrä on virallisten mittareiden mukaan nollassa sentissä.",
+        "Jouluaattona etelään, kaakkoon ja itään on annettu mahdollisesti vaarallisen ajokelin varoitukset."
+      ],
+      "queries": [
+        "Tuukka Keränen sääennuste joulu",
+        "Etelä-Suomen lämpötila joulupäivä tapaninpäivä",
+        "Lounais-Suomen ja Keski-Suomen sää joulupäivä tapaninpäivä",
+        "lumen määrä Satakunta Varsinais-Suomi Uusimaa",
+        "vaarallinen ajokeli varoitukset jouluaatto Suomi"
+      ],
+      "results": [
+        {
+          "title": "Lumitilanne – Ajantasainen lumikartta ja lumen syvyys ...",
+          "url": "https://www.lumitilanne.fi/",
+          "snippet": "21 hours ago · Katso ajantasainen lumitilanne ja lumen syvyys suoraan kartalta. Reaaliaikaiset mittaustulokset koko Suomesta yhdellä silmäyksellä."
+        },
+        {
+          "title": "Lumitilastot - Ilmatieteen laitosLumen syvyys - Foreca.fiTalviseuranta - Ilmatieteen laitosSuomi lukuina - TilastokeskusLumen syvyys paikkakunnittain – Hae Suomen lumensyvyydet ...Lumitilanne Suomi – Katso lumikartta ja lumen syvyys Suomessa ...",
+          "url": "https://www.ilmatieteenlaitos.fi/lumitilastot",
+          "snippet": "Ensimmäiset lumisateet satelevat tunturien huipuille jo varhain, tavallisesti elo-syyskuussa. Ensilumi on satanut sääasemilla virallisesti silloin, kun lumensyvyysmittari näyttää aamulla klo 8 (kesäaikana klo 9) syksyllä ensimmäisen kerran lumen syvyydeksi vähintään 1 cm. Ensimmäinen ehjä lumipeite ja pysyvä lumipeite saapuvat eri puolille maatamme... See full list on ilmatieteenlaitos.fi Lumipeite on yleensä paksuimmilla vasta kevään korvalla maaliskuun puolivälissä, Lapissa usein vasta huhtiku"
+        },
+        {
+          "title": "Lumen syvyys - Foreca.fi",
+          "url": "https://www.foreca.fi/lumensyvyys",
+          "snippet": "Päivittäiset lumensyvyyshavainnot koko Suomesta. Katso myös paikkakuntasi tarkempi sääennuste. [area] ja muut kaupungit Suomesta ja ulkomailta."
+        },
+        {
+          "title": "Lumen syvyys paikkakunnittain – Hae Suomen lumensyvyydet ...",
+          "url": "https://www.lumitilanne.fi/lumen-syvyys/",
+          "snippet": "1 day ago · Lumen syvyys Suomessa – Tarkista oman paikkakuntasi lumitilanne Kuinka paljon lunta on satanut omalle kotipaikkakunnallesi tai lomakohteeseesi? Hae alta minkä tahansa Suomen kunnan, hiihtokeskuksen tai havaintoaseman virallinen lumensyvyys ja lämpötila."
+        },
+        {
+          "title": "Lumitilanne Suomi – Katso lumikartta ja lumen syvyys Suomessa ...",
+          "url": "https://www.kotimaankohteet.fi/kohteet/laskettelukeskukset/lumitilanne/",
+          "snippet": "Tarkista lumitilanne Suomi ja suunnittele täydellinen lumiloma yhdellä vilkaisulla. Avaa lumikartta ja tarkista lumen syvyys helposti kartalta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki lähteistä:** Mikään alkuperäisen artikkelin konkreettisista väittämistä (lämpötilat, sademäärät, paikalliset lumisyvyydet tai ajokelivaroitukset) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Suoria ristiriitoja ei voida todeta, koska lähteet eivät sisällä sääennusteita tai ajankohtaisia havaintoja.\n3. **Puuttuva tieto:** Alkuperäinen artikkeli on yksityiskohtainen sääennuste, kun taas lähteet ovat ainoastaan yleisiä linkkejä ja kuvauksia palveluista (lumikartat, tilastot ja hakusivut), joista lumensyvyyksiä *voi* tarkistaa. Lähteistä puuttuu kaikki artikkelissa mainittu varsinainen säädata.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki viittaavat lumen syvyyden seurantaan ja mittaustapaan.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet eivät ole uutisia tai ennusteita, vaan työkaluja tiedon hakuun. Artikkeli itsessään viittaa asiantuntijaan (Tuukka Keränen), mutta ilman varsinaista dataa lähteistä se jää tarkistamatta.\n\n**Johtopäätös:** Annetut lähteet ovat riittämättömiä artikkelin faktantarkistukseen."
+    }
+  }
+}
