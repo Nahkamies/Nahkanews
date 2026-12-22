@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-espanjalaiset-turistit-suosivat-poroja-huskyja-ja",
+  "title": "Espanjalaiset turistit suosivat poroja, huskyja ja joulupukkia Lapin Salla Wilderness Parkissa",
+  "summary": "Lapin Salla Wilderness Parkissa eletään kiivainta sesonkia, ja yrittäjä Timo Tuuhan mukaan asiakaskunnassa näkyy tällä hetkellä erityisesti espanjalaisia. Espanjalaisten matkailijoille tärkeimpiä kokemuksia Lapissa ovat porot, huskyt ja joulupukki. Tuuhan mukaan ulkomaalaiset mieltävät porot usein lemmikkimäisiksi eläimiksi, kun taas suomalaiset suhtautuvat niihin varovaisemmin. Sää on tällä hetkellä nollan tuntumassa, mikä on porojen optimaalista 10–20 pakkasasteen viihtyvyyttä lämpimämpää.",
+  "created_at": "2026-12-22T13:05:32Z",
+  "date": "2026-12-22",
+  "time": "14:35",
+  "published_at": "2026-12-22T14:35:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-22_08ee2874.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "14:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289657478&src=rss",
+      "text": "Erityisesti espanjalaiset viihtyvät Lapin maisemissa Salla Wilderness Parkissa joulun lähestyessä.\nLapissa Salla Wilderness Parkissa eletään kiivainta sesonkiaikaa.\nPaikan yrittäjä Timo Tuuha kertoo MTV:lle, että eniten heillä näkyy asiakaskunnassa tällä hetkellä espanjalaisia. Tuuha paljastaa kolme espanjalaisille tärkeintä asiaa Lapin-matkailussa.\n– Porot, huskyt ja joulupukki. Onhan poro eksoottinen eläin. Ulkomaalaiset mieltävät poron monesti halittavaksi lemmikkieläimeksi, kun taas suomalaisilla on luontainen kunnioitus poroa kohtaan. Vähän varotaan ja ollaan epäileväisiä, kun on aika iso eläin kyseessä, Tuuha kertoo.\nPoro on vahvasti talvieläin, joka viihtyy parhaiten 10–20 pakkasasteessa.\n– Nyt on pikkuisen liian lämmin keli, kun ollaan lähellä nollaa, Tuuha toteaa.\nLue myös: Tältä näyttävät joulun pahimmat ruuhkahuiput: \"Lähde aamulla\"\nLue uusimmat lifestyle-artikkelit!\nHuomenta Suomen löydät MTV Katsomosta!",
+      "original_title": "Espanjalaiset viihtyvät joulun aikaan poropuistossa – nämä ovat heille kolme tärkeintä asiaa Lapissa (MTV Uutiset)",
+      "file": "highfilifestyle_2026-12-22_08ee2874.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu yrittäjän antamiin tietoihin ajankohtaisesta tilanteesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu yrittäjän antamiin tietoihin ajankohtaisesta tilanteesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Salla National Park",
+        "url": "https://en.wikipedia.org/wiki/Salla_National_Park"
+      },
+      {
+        "title": "2009 World Artistic Gymnastics Championships – Men's qualification",
+        "url": "https://en.wikipedia.org/wiki/2009_World_Artistic_Gymnastics_Championships_%E2%80%93_Men%27s_qualification"
+      },
+      {
+        "title": "Lapland (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Lapland_(Finland)"
+      },
+      {
+        "title": "Reindeer",
+        "url": "https://en.wikipedia.org/wiki/Reindeer"
+      },
+      {
+        "title": "Husky",
+        "url": "https://en.wikipedia.org/wiki/Husky"
+      },
+      {
+        "title": "Santa Claus",
+        "url": "https://en.wikipedia.org/wiki/Santa_Claus"
+      },
+      {
+        "title": "Spaniards",
+        "url": "https://en.wikipedia.org/wiki/Spaniards"
+      },
+      {
+        "title": "MTV3",
+        "url": "https://en.wikipedia.org/wiki/MTV3"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Salla Wilderness Parkissa on tällä hetkellä kiivain sesonkiaika.",
+        "Salla Wilderness Parkin asiakaskunnassa on tällä hetkellä eniten espanjalaisia.",
+        "Espanjalaisille tärkeimmät asiat Lapin-matkailussa ovat porot, huskyt ja joulupukki.",
+        "Poro on talvieläin, joka viihtyy parhaiten 10–20 pakkasasteessa.",
+        "Sää on tällä hetkellä lähellä nollaa."
+      ],
+      "queries": [
+        "Salla Wilderness Park peak season",
+        "Salla Wilderness Park Spanish tourists",
+        "Spanish tourists Lapland preferences reindeer huskies Santa",
+        "reindeer ideal winter temperature",
+        "current weather Salla Finland"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

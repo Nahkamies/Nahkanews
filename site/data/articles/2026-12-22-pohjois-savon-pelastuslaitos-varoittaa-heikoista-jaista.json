@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-pohjois-savon-pelastuslaitos-varoittaa-heikoista-jaista",
+  "title": "Pohjois-Savon pelastuslaitos varoittaa heikoista jäistä Kuopion seudulla",
+  "summary": "Pohjois-Savon pelastuslaitos kehottaa välttämään jäille menemistä Kuopion seudulla joulun aikaan, sillä jää on vielä hyvin heikkoa. Varoitus tuli tiistaina sen jälkeen, kun Kuopion Savilahdessa oli ollut pilkkimiehiä, vaikka pelastuslaitos korostaa, ettei jäille tule lähteä missään nimessä.",
+  "created_at": "2026-12-22T13:16:55Z",
+  "date": "2026-12-22",
+  "time": "11:43",
+  "published_at": "2026-12-22T11:43:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_d210e308.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "11:43",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3289651334&src=rss",
+      "text": "Pohjois-Savon pelastuslaitos jäille lähtemisestä: \"Ei missään nimessä\" Kuopion Savilahdessa tiistaina pilkillä ollut mies oli varustautunut jäälle menemiseen asianmukaisesti. Pelastuslaitos varoittaa jäiden kuitenkin olevan vielä hyvin heikot. Aake Roininen Asta Tenhunen Tänään 13:43 Ei, ei, ei missään nimessä. Niin Pohjois-Savon pelastuslaitoksen kokeneet pelastajat sanovat jäille menemisestä jouluna Kuopion seudulla. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Pohjois-Savon pelastuslaitos jäille lähtemisestä: \"Ei missään nimessä\" (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-22_d210e308.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti pelastuslaitoksen varoituksesta ja tietystä tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti pelastuslaitoksen varoituksesta ja tietystä tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Savilahti",
+        "url": "https://en.wikipedia.org/wiki/Savilahti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion Savilahdessa oli tiistaina mies pilkkimässä.",
+        "Kyseinen mies oli varustautunut jäälle menemiseen asianmukaisesti.",
+        "Pohjois-Savon pelastuslaitos varoittaa, että jäät ovat vielä hyvin heikot.",
+        "Pohjois-Savon pelastuslaitos vastustaa jäille menemistä jouluna Kuopion seudulla."
+      ],
+      "queries": [
+        "Kuopio Savilahdelta pilkkiminen tiistaina",
+        "Pohjois-Savon pelastuslaitos jäätiedote Kuopio",
+        "Pohjois-Savon pelastuslaitos jäiden kunto joulu 2024"
+      ],
+      "results": [
+        {
+          "title": "Kuopio - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kuopio",
+          "snippet": "Long-distance transport connections from Kuopio include Pendolino and InterCity trains from Kuopio railway station to several destinations around Finland, operated by VR, as well as multiple daily departures from Kuopio Airport on Finnair to Helsinki."
+        },
+        {
+          "title": "Kirpputori Kuopio Savilahti – jopa 250 pöytää | Bella Kirppis",
+          "url": "https://bellakirppis.fi/myymalat/kuopio-savilahti/",
+          "snippet": "Savilahden Bella Kirppis on tilava itsepalvelukirpputori Kuopion Volttikadulla. Hyvät julkiset yhteydet ja ilmainen pysäköinti. Tule tekemään löytöjä!"
+        },
+        {
+          "title": "Savilahti Kuopio",
+          "url": "https://www.savilahti.com/",
+          "snippet": "Oct 5, 2026 · Kuopion kaupunki avaa Savilahden Vanhan Varikon alueen julkiseen tonttihakuun. Ensimmäisessä vaiheessa on haettavana kolme tonttia osoitteista Sarastuskaari 12 ja 16 sekä Neulaniementie 10 kerrostaloasuntotuotantoa varten. Tontit sijaitsevat Savilahden Vanhan Varikon […]"
+        },
+        {
+          "title": "Etusivu - Keilakukko Kuopio",
+          "url": "https://www.keilakukkokuopio.fi/",
+          "snippet": "KEILAKUKKO Kuopio sijaitsee aivan Kuopion torin ytimessä ja tarjoaa teille monipuoliset tilat keilailun, biljardin ja dartsin pelailuun sekä ihan vain oleskeluun – eli erittäin viihtyisä tapa viettää illanistujaiset ystävien kanssa!"
+        },
+        {
+          "title": "Kuopion hääpaikat: 10 vaihtoehtoa unohtumattomiin juhliin",
+          "url": "https://blog.venuu.fi/haapaikat-kuopio/",
+          "snippet": "Oct 2, 2025 · Suunnitteletko häitä ja etsit hääpaikkaa Kuopiossa? Täällä Pohjois-Savon sydämessä yhdistyvät kauniit maisemat, persoonalliset juhlatilat ja lämmin tunnelma. Ne ovat juuri niitä elementtejä, joita unohtumaton hääpäivä kaipaa! 💒."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä (pelastuslaitoksen varoitus, jäille lähteminen tai Savilahden tapahtuma) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä ne käsittelevät täysin eri aiheita.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu kaikki lähteissä mainittu tieto Kuopion liikenneyhteyksistä, kirpputoreista, tonttihauista, keilailusta ja hääpaikoista.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki liittyvät Kuopioon, mutta ne käsittelevät eri palveluita ja aiheita.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat täysin epäolennaisia uutisartikkelin aiheeseen (jääturvallisuus) nähden. Ne kertovat Kuopion kaupungista yleisesti, eivätkä ne tarjoa mitään tietoa pelastuslaitoksen toiminnasta tai sääolosuhteista. Artikkelin luotettavuutta ei voida näiden lähteiden avulla arvioida."
+    }
+  }
+}

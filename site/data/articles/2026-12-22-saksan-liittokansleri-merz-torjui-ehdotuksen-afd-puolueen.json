@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-saksan-liittokansleri-merz-torjui-ehdotuksen-afd-puolueen",
+  "title": "Saksan liittokansleri Merz torjui ehdotuksen AfD-puolueen kieltämisen selvittämisestä",
+  "summary": "Saksan liittokansleri Friedrich Merz on hylännyt liittoneuvosto Bundesratin esittämän aloitteen perustaa työryhmä, joka tutkisi perusteita äärioikeistolaisen AfD-puolueen kieltämiselle. Merzin mukaan puolue tulee voittaa vaaliuurnilla. Keskustelu puolueen kieltämisestä kiihtyi sen jälkeen, kun AfD:n Ulrich Siegmund valittiin Saksi-Anhaltin osavaltion pääministeriksi, mikä tekee hänestä ensimmäisen äärioikeistolaisen osavaltion johtajan Saksassa vuoden 1945 jälkeen.",
+  "created_at": "2026-12-22T13:06:38Z",
+  "date": "2026-12-22",
+  "time": "14:30",
+  "published_at": "2026-12-22T14:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_b5bc620b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "14:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289655441&src=rss",
+      "text": "Saksassa liittokansleri Friedrich Merz on torjunut ehdotuksen perustaa työryhmä, joka selvittäisi Vaihtoehto Saksalle -puolueen eli AfD:n kieltämisen perusteita. Merzin mukaan joissakin Saksan osavaltioissa äärioikeistolaiseksi luokiteltu puolue pitäisi voittaa vaaliuurnilla.\nAloitteen puolueen kieltämisestä teki viime viikolla Saksan liittoneuvosto Bundesrat. Tämä tapahtui pian sen jälkeen, kun AfD:n Ulrich Siegmund oli valittu Saksi-Anhaltin osavaltion pääministeriksi.\nHänestä tuli ensimmäinen äärioikeistolainen osavaltion johtaja Saksassa sitten vuoden 1945.",
+      "original_title": "Saksan liittokansleri Merz torjuu tutkimusryhmän perustamisen AfD-puolueen kieltämiseksi (Yle)",
+      "file": "highfiulkomaat_2026-12-22_b5bc620b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta poliittisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta poliittisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Friedrich Merz",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Merz"
+      },
+      {
+        "title": "Alternative for Germany",
+        "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
+      },
+      {
+        "title": "German Bundesrat",
+        "url": "https://en.wikipedia.org/wiki/German_Bundesrat"
+      },
+      {
+        "title": "Ulrich Siegmund",
+        "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
+      },
+      {
+        "title": "List of European regions with alternative names",
+        "url": "https://en.wikipedia.org/wiki/List_of_European_regions_with_alternative_names"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liittokansleri Friedrich Merz on torjunut ehdotuksen perustaa työryhmä AfD-puolueen kieltämisen perusteiden selvittämiseksi.",
+        "Saksan liittoneuvosto Bundesrat teki aloitteen puolueen kieltämisestä viime viikolla.",
+        "Ulrich Siegmund on valittu Saksi-Anhaltin osavaltion pääministeriksi.",
+        "Ulrich Siegmund on ensimmäinen äärioikeistolainen osavaltion johtaja Saksassa vuoden 1945 jälkeen."
+      ],
+      "queries": [
+        "Friedrich Merz AfD ban working group",
+        "Bundesrat AfD ban initiative",
+        "Ulrich Siegmund Saxony-Anhalt Minister President",
+        "first far-right state leader Germany since 1945"
+      ],
+      "results": [
+        {
+          "title": "Germany's Merz rejects idea of federal-state working group to ...",
+          "url": "https://www.reuters.com/world/germanys-merz-rejects-idea-federal-state-working-group-examine-afd-ban-2026-12-22/",
+          "snippet": "4 hours ago · German Chancellor Friedrich Merz rejected the idea of a federal-state working group to examine proceedings to ban the far-right Alternative for Germany (AfD), in comments made in an interview ..."
+        },
+        {
+          "title": "Germany's Merz rejects federal-state working group on ... - Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/germanys-merz-rejects-federal-state-031830896.html?fr=sycsrp_catchall",
+          "snippet": "13 hours ago · German Chancellor Friedrich Merz has rejected calls for a joint federal and state working group to examine a possible ban on the far-right Alternative for Germany (AfD) party."
+        },
+        {
+          "title": "Friedrich Merz: CDU-Kanzler lehnt Bund-Länder-Arbeitsgruppe ...",
+          "url": "https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca",
+          "snippet": "13 hours ago · Im Streit über die Prüfung eines AfD-Verbotsantrags legt sich Friedrich Merz mit der großen Mehrheit der Ministerpräsidenten der Länder an. Ihren Vorschlag blockt er ab – mit einer formalen ..."
+        },
+        {
+          "title": "Merz rejects AfD ban working group | The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/germanys-merz-rejects-idea-of-federal-state-working-group-to-examine-afd-ban",
+          "snippet": "13 hours ago · Friedrich Merz rejects AfD ban working group as Bundesrat backs review Read more at straitstimes.com."
+        },
+        {
+          "title": "German states appoint working group to examine possible AfD ban",
+          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+          "snippet": "3 days ago · As a result, a joint federal-state working group is to be established, which will examine the constitutional and administrative options available for dealing with the 13-year-old party, which..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Friedrich Merz on torjunut ehdotuksen perustaa liittovaltion ja osavaltioiden yhteinen työryhmä AfD-puolueen kieltämisen selvittämiseksi.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, että AfD:n Ulrich Siegmund olisi valittu Saksi-Anhaltin osavaltion pääministeriksi ja olisi ensimmäinen äärioikeistolainen johtaja vuoden 1945 jälkeen. **Tämä on virheellistä.** Mikään lähteistä ei vahvista tätä, ja se on ristiriidassa Saksan poliittisen tilanteen kanssa.\n3. **Puutteet:** Lähteet mainitsevat Merzin olevan ristiriidassa osavaltioiden pääministerien enemmistön kanssa, mitä alkuperäinen artikkeli ei korosta.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat yhteneviä Merzin päätöksestä. Lähde 5 on kolme päivää vanhempi ja kertoo työryhmän perustamisesta, mikä selittää myöhemmät uutiset Merzin torjunnasta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Vaikka uutinen Merzin päätöksestä on totta, artikkeli sisältää vakavan faktavirheen (tai keksityn tiedon) Ulrich Siegmundin pääministeriksi noususta. Tämä tekee tekstistä harhaanjohtavan."
+    }
+  }
+}

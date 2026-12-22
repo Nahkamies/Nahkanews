@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-jyvaskylan-liikuntapaikat-jarjestavat-maksuttomia",
+  "title": "Jyväskylän liikuntapaikat järjestävät maksuttomia yleisövuoroja joululoman aikana",
+  "summary": "Jyväskylän kaupunki tarjoaa joululomalla maksuttomia ja avoimia yleisövuoroja Huhtahallissa, Monitoimitalon palloilusalissa, Hippoksen harjoitusjäähallissa, Tikkakosken jäähallissa sekä ulkotekojäillä. Vuoroilla voi harrastaa muun muassa koripalloa, salibandya, jalkapalloa ja luistelua. Ennakkoilmoittautumista ei vaadita, ja sisäänpääsy tapahtuu saapumisjärjestyksessä. Luisteluvuorojen ajantasaiset tiedot ja mahdolliset ylimääräiset vuorot päivitetään viikoittain Timmi-varauskalenteriin, ja kaikki aikataulut löytyvät Liikuntapalvelujen verkkosivuilta.",
+  "created_at": "2026-12-22T13:14:12Z",
+  "date": "2026-12-22",
+  "time": "12:41",
+  "published_at": "2026-12-22T12:41:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-22_1f51c2a2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-22",
+      "time": "12:41",
+      "url": "https://high.fi/rd.cfm?rid=1787&sid=3289664274&src=rss",
+      "text": "Joululoman ylimääräisiä yleisövuoroja järjestetään Huhtahallissa, Monitoimitalon palloilusalissa, Hippoksen harjoitusjäähallissa, Tikkakosken jäähallissa sekä kaupungin ulkotekojäillä. Vuoroilla voi esimerkiksi pelata koripalloa, salibandya ja jalkapalloa sekä luistella mailalla tai ilman mailaa.\nMaksuttomille yleisövuoroille ei tarvitse ilmoittautua ennakkoon, vaan mukaan pääsee saapumisjärjestyksessä tilan sallimissa rajoissa.\nLuisteluvuorojen ajantasaiset tiedot Timmi-varauskalenterista\nHuhtahallin ja jäähallien viikoittaiset maksuttomat yleisövuorot järjestetään liikuntapaikkojen aukioloaikojen mukaisesti myös joululoman aikana.\nLuistelijoiden kannattaa seurata jäähallien ja ulkotekojäiden Timmi-varauskalenteria, johon päivitetään vakituisten vuorojen lisäksi mahdolliset ylimääräiset yleisöluisteluvuorot. Ylimääräiset vuorot julkaistaan kalenterissa viikon alussa.\nJäähallien ja ulkotekojäiden vapaita luisteluvuoroja voi tarkastella Timmi-varauskalenterin kautta.\nKaikki joululoman ylimääräiset maksuttomat yleisövuorot ja niiden aikataulut löytyvät Liikuntapalvelujen loma-aikojen toiminta -verkkosivuilta.\nLisätietoja:\n-projektipäällikkö Janina Kauppinen, p. 040 829 3688, janina.kauppinen[a]jyvaskyla.fi\n-palveluesihenkilö Tuire Järvinen, p. 040 737 2282, tuire.jarvinen[a]jyvaskyla.fi",
+      "original_title": "Jyväskylän liikuntapaikat tarjoavat maksutonta tekemistä joululomalle (Jyväskylän kaupunki)",
+      "file": "highfikeskisuomi_2026-12-22_1f51c2a2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää käytännön tietoa kaupungin tarjoamista palveluista ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää käytännön tietoa kaupungin tarjoamista palveluista ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "2025 Finnish Cup",
+        "url": "https://en.wikipedia.org/wiki/2025_Finnish_Cup"
+      },
+      {
+        "title": "Kastelli community centre",
+        "url": "https://en.wikipedia.org/wiki/Kastelli_community_centre"
+      },
+      {
+        "title": "Hippopotamus",
+        "url": "https://en.wikipedia.org/wiki/Hippopotamus"
+      },
+      {
+        "title": "List of Finnish MPs",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_MPs"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joululoman ylimääräisiä maksuttomia yleisövuoroja järjestetään Huhtahallissa, Monitoimitalon palloilusalissa, Hippoksen harjoitusjäähallissa, Tikkakosken jäähallissa sekä kaupungin ulkotekojäillä.",
+        "Maksuttomille yleisövuoroille ei tarvitse ilmoittautua ennakkoon.",
+        "Huhtahallin ja jäähallien viikoittaiset maksuttomat yleisövuorot järjestetään liikuntapaikkojen aukioloaikojen mukaisesti myös joululoman aikana.",
+        "Ylimääräiset luisteluvuorot julkaistaan Timmi-varauskalenterissa viikon alussa.",
+        "Kaikki joululoman ylimääräiset maksuttomat yleisövuorot ja niiden aikataulut on julkaistu Liikuntapalvelujen loma-aikojen toiminta -verkkosivuilla."
+      ],
+      "queries": [
+        "Joululoman maksuttomat yleisövuorot Jyväskylä",
+        "Huhtahalli Monitoimitalo Hippos Tikkakoski luisteluajat",
+        "Timmi-varauskalenteri ylimääräiset luisteluvuorot",
+        "Liikuntapalvelut loma-aikojen toiminta Jyväskylä"
+      ],
+      "results": [
+        {
+          "title": "Yleisöluistelu | Jyväskylä.fi",
+          "url": "https://www.jyvaskyla.fi/liikunta/liikuntapaikat/jaahallit-ja-luistelupaikat/yleisoluistelu",
+          "snippet": "Jäähallien ja ulkotekojäiden yleisöluisteluvuorot ovat kaikille avoimia ja maksuttomia. Vakituiset ja viikoittaiset yleisövuorot julkaistaan kauden alussa tällä verkkosivulla. Lisävuorot lisätään Timmi-varausjärjestelmään viikon alussa."
+        },
+        {
+          "title": "Huhtahallin ja jäähallien maksuttomat yleisövuorot ...",
+          "url": "https://www.jyvaskyla.fi/uutiset/2026-09-01_huhtahallin-ja-jaahallien-maksuttomat-yleisovuorot-kaynnistyvat",
+          "snippet": "Sep 1, 2026 · Kaikenikäisille kuntalaisille suunnatut maksuttomat yleisövuorot Huhtahallissa ja Jyväskylän jäähalleissa ovat jälleen käynnissä."
+        },
+        {
+          "title": "Kauneimmat joululaulut 2026 - Jyväskylän seurakunta",
+          "url": "https://www.jyvaskylanseurakunta.fi/joulu/kauneimmat-joululaulut",
+          "snippet": "Jyväskylän seurakunta - Kauneimmat joululaulut 2026 Kauneimmat joululaulut Jyväskylän seurakunnassa Arkihuolesi kaikki heitä! Ajankohtaiset tiedot Jyväskylän seurakunnan Kauneimmat joululaulut -tilaisuuksista löydät näiltä sivuilta. Perinteisen joulumusiikkitapahtuman aloitti jo vuonna 1973 Suomen Lähetysseura. Tilaisuuksissa kerätään vapaaehtoinen kolehti, jolla tuetaan ..."
+        },
+        {
+          "title": "Joulun tapahtumat Keski-Suomessa – Visit Jyväskylä Region",
+          "url": "https://visitjyvaskyla.fi/joulun-tapahtumakooste/",
+          "snippet": "Dec 15, 2026 · Katso alta Jyväskylän ja Keski-Suomen joulukonsertit, joululounaat, joulumyyjäiset ja joulumarkkinat! #visitjyvaskylaregion. Muutokset aikatauluihin ovat mahdollisia, joten tarkistathan tiedot suoraan tapahtuman linkin takaa."
+        },
+        {
+          "title": "Joulunajan maksuttomat tapahtumat Jyväskylässä",
+          "url": "https://www.jva.fi/blogit/kurkkaa-kotiin/joulunajan-maksuttomat-tapahtumat-jyvaskylassa",
+          "snippet": "Dec 9, 2025 · Kaupunki pukeutuu jälleen joulun tunnelmaan. Tarjolla on monipuolisia elämyksiä, joista monet ovat maksuttomia kaikille kävijöille. Keskustan jouluvalot ovat syttyneet! Linkki järjestää jo tutuksi tulleen Tonttulakkipäivän lauantaina 13.12.25."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väittämää siitä, että Huhtahallissa ja jäähalleissa järjestetään maksuttomia yleisövuoroja ja että lisävuorot päivitetään Timmi-järjestelmään viikon alussa.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista nimenomaan joululoman ylimääräisiä vuoroja tai tiettyjä paikkoja (kuten Monitoimitaloa).\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita muita joulun ajan maksuttomia tapahtumia, kuten jouluvaloja tai Tonttulakkipäivää (Lähde 5), joita muut lähteet nostavat esiin.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähteet 1 ja 2 keskittyvät liikuntaan, kun taas lähteet 3, 4 ja 5 käsittelevät yleisiä joulutapahtumia.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta ja yksityiskohtaiselta tiedotteelta. Se perustuu kaupungin viralliseen toimintaan, jota lähteet 1 ja 2 tukevat yleisellä tasolla. Artikkeli on kuitenkin hyvin kapea-alainen, keskittyen vain liikuntapaikkoihin, kun taas muut lähteet tarjoavat laajemman kuvan joulun tarjonnasta."
+    }
+  }
+}

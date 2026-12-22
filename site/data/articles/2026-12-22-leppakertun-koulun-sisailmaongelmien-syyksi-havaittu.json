@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-leppakertun-koulun-sisailmaongelmien-syyksi-havaittu",
+  "title": "Leppäkertun koulun sisäilmaongelmien syyksi havaittu ilmanvaihtojärjestelmän toimintahäiriöt",
+  "summary": "Leppäkertun koulun kahdeksan vuoden ikäisessä ilmanvaihtojärjestelmässä on esiintynyt ajoittaisia toimintahäiriöitä, jotka ovat aiheuttaneet sisäilman tunkkaisuutta sekä ali- ja ylipaineisuutta luokissa ja käytävillä. Ongelmien korjaamiseksi järjestelmään suunnitellaan nyt muutoksia.",
+  "created_at": "2026-12-22T13:15:34Z",
+  "date": "2026-12-22",
+  "time": "12:00",
+  "published_at": "2026-12-22T12:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_b7d23516.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3289648186&src=rss",
+      "text": "Leppäkertun koulun sisäilmaongelmien syy on selvillä\nKahdeksan vuoden ikäiseen ilmanvaihtojärjestelmään suunnitellaan nyt muutoksia.\nLeppäkertun koulun ilmanvaihtojärjestelmässä on havaittu ajoittaisia toimintahäiriöitä. Sisäilman tunkkaisuuden lisäksi luokissa ja käytävillä on esiintynyt ali- ja ylipaineisuutta.\nVain tilaajille",
+      "original_title": "Leppäkertun koulun sisäilmaongelmien syy on selvillä (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-22_b7d23516.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti koulun sisäilmaongelmien syystä ja suunnitelluista toimenpiteistä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti koulun sisäilmaongelmien syystä ja suunnitelluista toimenpiteistä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Leppäkertun koulun ilmanvaihtojärjestelmä on kahdeksan vuoden ikäinen.",
+        "Leppäkertun koulun ilmanvaihtojärjestelmässä on havaittu ajoittaisia toimintahäiriöitä.",
+        "Koulun luokissa ja käytävillä on esiintynyt ali- ja ylipaineisuutta.",
+        "Koulun sisäilmassa on esiintynyt tunkkaisuutta.",
+        "Koulun ilmanvaihtojärjestelmään suunnitellaan muutoksia."
+      ],
+      "queries": [
+        "Leppäkertun koulu ilmanvaihtojärjestelmä ikä",
+        "Leppäkertun koulu ilmanvaihto toimintahäiriöt",
+        "Leppäkertun koulu sisäilma paineongelmat",
+        "Leppäkertun koulu sisäilma tunkkaisuus",
+        "Leppäkertun koulu ilmanvaihtojärjestelmä muutossuunnitelmat"
+      ],
+      "results": [
+        {
+          "title": "Leppäkertun koulu - Pshyvinvointialue",
+          "url": "https://pshyvinvointialue.fi/palvelukanava/leppakertun-koulu/",
+          "snippet": "Leppäkertun koulu on otettu käyttöön joulukuussa 2018 ja sijaitsee Leppävirran keskustassa. Koulussa opetetaan perusopetuksen luokkia 1-6 sekä erityisopetuksen vuosiluokkia 1-6. Leppäkertun koululla toimii valvottu aamu- ja iltapäivätoimintaryhmä."
+        },
+        {
+          "title": "Leppäkertun koulu - Peda.net",
+          "url": "https://peda.net/id/fc923ea69c5",
+          "snippet": "Koulukuraattori on paikalla Leppäkertun koululla maanantaisin, tiistaisin ja torstaisin. Koulukuraattorin luokse voi hakeutua keskustelemaan oppilas itse tai vanhemman, opettajan, terveydenhoitajan tai muun tahon ohjaamana. Yhteyden saa joko puhelimitse, sähköpostilla tai Wilman kautta."
+        },
+        {
+          "title": "Ilmanvaihdon saneeraussuunnittelu koulurakennukseen",
+          "url": "https://www.theseus.fi/bitstream/handle/10024/784088/Lehtinen_Valle.pdf?sequence=2",
+          "snippet": "Ongelmana oli ilmamääärän nouseminen nykyisillä sisäilmatavoitteilla. Työssa tutkittiin erilaisia ilmanvaihtoratkaisuja ja tehtiin energialaskelmat eri ilmanvaihtotavoille. Energialaskelmien lisäksi tutkittiin ilmamäääräsäätimillä toteutetun tarpeenmukaisen ilmanvaihtojärjestelmän kannattavuutta."
+        },
+        {
+          "title": "Toimimaton ilmanvaihto? 5 oiretta ja ratkaisut | IV-huolto",
+          "url": "https://www.levotek.fi/l/kodin-ilmanvaihto-ei-toimi-5-yleista-oiretta-ja-mita-iv-asentaja-voi-tehda/",
+          "snippet": "Aug 29, 2026 · Toimiva ilmanvaihto on rakennuksen terveyden ja asukkaiden hyvinvoinnin kannalta yhtä kriittinen osa kuin vesikatto tai lämmitys, mutta sen toimintahäiriöt ovat usein salakavalia. Moni tottuu huonoon sisäilmaan ja olettaa sen olevan normaalia, kunnes oireet pahenevat."
+        },
+        {
+          "title": "Kuraattoripalvelut Leppäkertun koulu - Pshyvinvointialue",
+          "url": "https://pshyvinvointialue.fi/palvelukanava/kuraattoripalvelut-leppakertun-koulu/",
+          "snippet": "Voit ottaa yhteyttä opiskeluhuollon kuraattoriin puhelimitse. Avoinna arkisin kello 7–17, muulloin kello 9–16."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue artikkelin väitteitä sisäilmaongelmista, paineisuudesta tai suunnitelluista muutoksista Leppäkertun koulussa.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele koulun sisäilmaa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse koulun perustamisvuotta (2018), opetusluokkia tai kuraattoripalveluita, jotka mainitaan lähteissä 1, 2 ja 5.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 5 ovat yhteneviä ja kuvaavat koulun perustietoja ja palveluita. Lähde 3 on yleinen suunnittelukuvaus ja lähde 4 yleinen opas, jotka eivät liity nimenomaan Leppäkertun kouluun.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida annettujen lähteiden perusteella todentaa. Toimitettu lähdemateriaali ei sisällä tietoa koulun ilmanvaihdosta, joten artikkelin väitteiden luotettavuutta ei voida vahvistaa eikä kumota näiden lähteiden avulla.\n\n**Huomio:** Alkuperäinen teksti on maksumuurin takana (\"Vain tilaajille\"), mikä rajoittaa tiedon saatavuutta, mutta annetut verkkolähteet eivät tarjoa tukea uutisen sisällölle."
+    }
+  }
+}

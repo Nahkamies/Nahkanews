@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-kaksi-miesta-pidatetty-saksan-freiburgissa",
+  "title": "Kaksi miestä pidätetty Saksan Freiburgissa asevalmistajaan kohdistuneen sabotaasisuunnitelman epäilyllä",
+  "summary": "Freiburgin erikoisjoukot (SEK) ovat pidättäneet kaksi miestä, joita epäillään Venäjälle tehdystä vakoilusta sekä hyökkäyksen suunnittelusta paikallista asevalmistajaa vastaan. Epäiltyjen uskotaan yrittäneen vaikuttaa perustuslain vastaisesti Saksan asevoimiin ja turvallisuusviranomaisiin. Poliisi löysi tutkinnassa maanalaisen varaston, jossa säilytettiin bensiiniä ja räjähteitä. Epäillyt ovat tällä hetkellä tutkintavankeudessa, ja liittovaltion yleisen syyttäjän odotetaan puuttuvan asiaan pian.",
+  "created_at": "2026-12-22T13:13:10Z",
+  "date": "2026-12-22",
+  "time": "14:00",
+  "published_at": "2026-12-22T14:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_c4076b2b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "14:00",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289647514&src=rss",
+      "text": "Saksalaisen Bild-lehden tietojen mukaan Freiburgin erikoisjoukot (SEK) ovat pidättäneet kaksi miestä. Heitä epäillään ison asevalmistajan kimppuun kohdistuvan hyökkäyksen suunnittelusta.\nKaksi epäiltyä vakoojaa on tällä hetkellä tutkintavankeudessa. Bild-lehden tietojen mukaan heitä epäillään sabotaasitarkoituksessa harjoitetusta vakoilutoiminnasta. Bildin mukaan heidän epäillään vakoilleen Venäjälle. Lisäksi heitä syytetään siitä, että he ovat yrittäneet perustuslain vastaisesti vaikuttaa Saksan asevoimiin Bundeswehriin ja alueen turvallisuusviranomaisiin.\nSuunnitelmat olivat ilmeisesti jo pitkällä. Poliisi löysi myös maanalaisen varaston, jossa epäiltyjen kerrottiin säilyttäneen bensiiniä ja räjähteitä. Liittovaltion yleinen syyttäjä ei ole vielä puuttunut asiaan, mutta se voi tapahtua pian.\nHyökkäyksen väitetyn kohteen sanotaan olevan erään aseteollisuusyrityksen tärkeä toimipaikka Freiburgissa.",
+      "original_title": "Bild: Sabotaasi­epäily Saksassa – poliisi löysi maan­alaisen varaston (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-22_c4076b2b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti poliisitoimenpiteistä ja epäilyistä viitaten ulkoiseen lähteeseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti poliisitoimenpiteistä ja epäilyistä viitaten ulkoiseen lähteeseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Bild",
+        "url": "https://en.wikipedia.org/wiki/Bild"
+      },
+      {
+        "title": "SEK",
+        "url": "https://en.wikipedia.org/wiki/SEK"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Freiburgin erikoisjoukot (SEK) ovat pidättäneet kaksi miestä.",
+        "Pidätettyjä epäillään vakoilleen Venäjälle sabotaasitarkoituksessa.",
+        "Epäiltyjä syytetään perustuslain vastaisesta vaikuttamisesta Saksan asevoimiin (Bundeswehr) ja turvallisuusviranomaisiin.",
+        "Poliisi löysi maanalaisen varaston, jossa oli bensiiniä ja räjähteitä.",
+        "Hyökkäyksen kohteena oli erään aseteollisuusyrityksen toimipaikka Freiburgissa."
+      ],
+      "queries": [
+        "Freiburg SEK arrests Russian spying sabotage",
+        "Russian spying sabotage arrests Germany",
+        "unconstitutional influence Bundeswehr security authorities Germany",
+        "Freiburg police underground gasoline explosives cache",
+        "Freiburg defense industry company attack plot"
+      ],
+      "results": [
+        {
+          "title": "Germany arrests 2 for allegedly spying for Russia, plotting ...",
+          "url": "https://apnews.com/article/germany-russia-spying-sabotage-ukraine-arrests-927490085e244ba72d84e4a374ee198b",
+          "snippet": "Apr 18, 2024 · Prosecutors say two German-Russian men have been arrested in Germany on suspicion of espionage. One of them is accused of agreeing to carry out attacks on potential targets including U.S. military facilities in hopes of sabotaging aid for Ukraine."
+        },
+        {
+          "title": "SEK nimmt zwei Männer fest – Anschlag auf Rüstungsfirma in ...",
+          "url": "https://www.heute.at/s/anschlagsplaene-auf-ruestungsfirma-vereitelt-120300356",
+          "snippet": "13 hours ago · Anschlagspläne in Freiburg: Zwei mutmaßliche russische Spione wurden festgenommen. Ziel soll der Rüstungskonzern Northrop Grumman gewesen sein."
+        },
+        {
+          "title": "Freiburg: Anschlag verhindert! Sprengstoff war in Erddepot ...",
+          "url": "https://www.bild.de/regional/baden-wuerttemberg/anschlag-auf-ruestungsfirma-in-freiburg-geplant-sek-nimmt-zwei-maenner-fest-6b2a2b599418357c2b2fc471",
+          "snippet": "13 hours ago · Zwei mutmaßliche russische Spione in U-Haft! Sie sollen einen Anschlag auf einen Rüstungskonzern geplant haben. Ermittler entdeckten offenbar Sprengstoff."
+        },
+        {
+          "title": "Sprengstoff in Freiburg entdeckt: Zwei Männer festgenommen",
+          "url": "https://www.kleinezeitung.at/artikel/41571957/sprengstoff-anschlag-in-deutschland-vereitelt-russische-spione",
+          "snippet": "13 hours ago · Zwei mutmaßliche russische Spione sitzen laut einem Bericht in Untersuchungshaft. Ermittler fanden Benzin und Sprengstoff in einem Erddepot."
+        },
+        {
+          "title": "German police arrest Kazakh national suspected of ties to ...",
+          "url": "https://apnews.com/article/germany-russia-defense-intelligence-kazakh-sergei-b85b87874760bdd687082be450cff89b",
+          "snippet": "Apr 29, 2026 · German police have arrested a Kazakh national suspected of spying for Russia. Prosecutors said Wednesday that Sergei K. allegedly passed information about Germany's defense industry and possible sabotage targets to Russian intelligence."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat kahden miehen pidätyksen Freiburgissa, epäilyt Venäjän hyväksi vakoilusta, sabotaasisuunnitelmat asevalmistajaa kohtaan sekä bensiinin ja räjähteiden löytymisen maanalaisesta varastosta/kätköstä.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole, mutta alkuperäinen artikkeli on yleisluontoisempi kuin lähteet.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu hyökkäyksen kohteen nimi (**Northrop Grumman**) sekä tieto siitä, että kohteisiin ovat voineet kuulua myös Yhdysvaltain sotilastukikohdat Ukrainan avun estämiseksi.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä ja käsittelevät samaa tapausta. Lähde 5 vaikuttaa olevan eri tapaus (kazakstanilainen kansalainen, päiväys vuodelta 2026), eikä se liity Freiburgin pidätyksiin.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **luotettava**, sillä se toistaa Bild-lehden raportoimia tietoja, jotka vahvistuvat muista saksankielisistä ja kansainvälisistä lähteistä. Se on kuitenkin tiivistelmä, josta puuttuvat tarkemmat yksityiskohdat kohteista."
+    }
+  }
+}

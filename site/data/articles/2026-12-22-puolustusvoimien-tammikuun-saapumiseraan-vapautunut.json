@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-puolustusvoimien-tammikuun-saapumiseraan-vapautunut",
+  "title": "Puolustusvoimien tammikuun saapumiserään vapautunut palveluspaikkoja",
+  "summary": "Maa- ja Ilmavoimien joukko-osastoihin on vapautunut palveluspaikkoja tammikuun 4. päivänä alkavaan saapumiserään 1/2027. Paikkoja on saatavilla erityisesti Jääkäriprikaatiin Rovaniemelle, Maasotakouluun Haminaan ja Ilmasotakouluun Tikkakoskelle sekä muutamasta muusta yksiköstä. Paikoista voivat tiedustella aluetoimistolta ne, jotka ovat jo käyneet kutsunnoissa tai naisten vapaaehtoisten valintatilaisuudessa ja on määrätty myöhempään erään. Paikat täytetään hakujärjestyksessä.",
+  "created_at": "2026-12-22T13:07:09Z",
+  "date": "2026-12-22",
+  "time": "14:30",
+  "published_at": "2026-12-22T14:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_5d8386b5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "14:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289655919&src=rss",
+      "text": "Maa- ja Ilmavoimien joukko-osastoihin on vapautunut palveluspaikkoja tammikuuksi, Puolustusvoimat kertoo. Yksittäisiä palveluspaikkoja on vapautunut Jääkäriprikaatiin Rovaniemelle, Maasotakouluun Haminaan ja Ilmasotakouluun Tikkakoskelle.\nMuutamia yksittäisiä aloituspaikkoja löytyy myös muutamasta muusta joukko-osastosta.\nSaapumiserä 1/2027 aloittaa palveluksensa 4. tammikuuta eli kahden viikon kuluttua.\nVapautuneita paikkoja voivat tiedustella ne, jotka ovat jo käyneet kutsunnoissa tai naisten vapaaehtoisten asepalveluksen valintatilaisuudessa käyneet henkilöt, jotka on määrätty myöhempään saapumiserään.\nÄkkilähdön armeijaan voi saada olemalla yhteydessä aluetoimistoon mahdollisimman pian. Aluetoimistosta saa tarkemmat ohjeet hakemiseen.\nVapaat paikat täytetään hakujärjestyksessä.",
+      "original_title": "Äkkilähtö armeijaan? Näin se on mahdollista (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_5d8386b5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää Puolustusvoimien tiedon vapautuneista palveluspaikoista ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää Puolustusvoimien tiedon vapautuneista palveluspaikoista ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Jaeger Brigade",
+        "url": "https://en.wikipedia.org/wiki/Jaeger_Brigade"
+      },
+      {
+        "title": "Army Academy (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Army_Academy_(Finland)"
+      },
+      {
+        "title": "Air Force Academy (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Air_Force_Academy_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Maa- ja Ilmavoimien joukko-osastoihin on vapautunut palveluspaikkoja tammikuuksi.",
+        "Palveluspaikkoja on vapautunut Jääkäriprikaatiin Rovaniemelle, Maasotakouluun Haminaan ja Ilmasotakouluun Tikkakoskelle.",
+        "Saapumiserä 1/2027 aloittaa palveluksensa 4. tammikuuta.",
+        "Vapautuneita paikkoja voivat tiedustella kutsunnoissa tai naisten vapaaehtoisten valintatilaisuudessa käyneet, jotka on määrätty myöhempään saapumiserään.",
+        "Vapaat paikat täytetään hakujärjestyksessä."
+      ],
+      "queries": [
+        "Finnish Defence Forces January service vacancies",
+        "Jääkäriprikaati Rovaniemi service vacancies",
+        "Maasotakoulu Hamina service vacancies",
+        "Ilmasotakoulu Tikkakoski service vacancies",
+        "Finnish Defence Forces intake 1/2027 start date"
+      ],
+      "results": [
+        {
+          "title": "New conscripts will start their service in January ...",
+          "url": "https://puolustusvoimat.fi/en/-/new-conscripts-will-start-their-service-in-january",
+          "snippet": "Dec 20, 2024 · On Monday, January 6, 2025, new conscripts will start their service at the units of the Finnish Defence Forces and the Finnish Border Guard. In contingent 1/25, approximately 12,000 new conscripts will begin their service, of which about 400 are women."
+        },
+        {
+          "title": "How to apply for work in the Defence Forces - pvrekry.fi",
+          "url": "https://pvrekry.fi/en/vacancies/",
+          "snippet": "You can apply for work at the Finnish Defence Forces valtiolle.fi, where we publish the open positions. We recommend setting up a search alert so that you will receive an email alert of any tasks that may interest you."
+        },
+        {
+          "title": "Contingent 1/26 to start service in the Army - merivoimat.fi",
+          "url": "https://merivoimat.fi/en/-/1950813/contingent-1-26-to-start-service-in-the-army",
+          "snippet": "Dec 22, 2025 · The next contingent of conscripts will begin their military service on Monday, 5 January, 2026. Approximately 9500 conscripts will start their service in the Army brigade-level units."
+        },
+        {
+          "title": "Defence jobs in Finland: 135+ open roles",
+          "url": "https://www.defencejobs.org/jobs/country/finland",
+          "snippet": "Finland's defence industry is led by Patria, a state-owned defence and aerospace group. Alongside Patria, a cluster of defence tech companies are concentrated in the Helsinki metropolitan area, with Helsinki and neighbouring Espoo accounting for over 90% of tracked openings."
+        },
+        {
+          "title": "Jobs for civilians and soldiers - Puolustusvoimat",
+          "url": "https://puolustusvoimat.fi/en/jobs-for-civilians-and-soldiers",
+          "snippet": "Jobs for civilians and soldiers The Defence Forces employs professionals from a variety of fields in more than 1,000 different tasks. We value everyone’s contribution. To keep up our strong performance, we need both military and civilian personnel who know what they are doing."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Mikään lähteistä ei suoraan tue artikkelin väitteitä vapautuneista palveluspaikoista tai hakuohjeista aluetoimistoon.\n2. **Ristiriidat:** Artikkelin päivämäärät ovat ristiriidassa lähteiden kanssa. Artikkeli puhuu saapumiserästä 1/2027 ja aloituksesta 4. tammikuuta, kun taas Lähde 1 mainitsee erän 1/25 (aloitus 6.1.2025) ja Lähde 3 erän 1/26 (aloitus 5.1.2026).\n3. **Puutteet:** Lähteet keskittyvät yleiseen palveluksen aloitukseen, siviili- ja ammattisotilasrekrytointiin sekä puolustusteollisuuteen, kun taas artikkeli käsittelee nimenomaan vapautuneita varusmiespaikkoja.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia, mutta ne käsittelevät eri asioita (varusmiespalveluksen yleiset aloitukset vs. palkkatyö).\n5. **Yleisarvio:** Artikkeli on **erittäin epäluotettava**. Se vaikuttaa sisältävän virheellisiä vuosilukuja (2027) ja päivämääriä, jotka eivät täsmää virallisten lähteiden kanssa. Lisäksi annetut lähteet eivät vahvista artikkelin keskeistä väitettä \"äkkilähdöistä\" armeijaan."
+    }
+  }
+}

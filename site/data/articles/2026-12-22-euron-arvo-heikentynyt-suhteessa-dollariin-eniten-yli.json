@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-euron-arvo-heikentynyt-suhteessa-dollariin-eniten-yli",
+  "title": "Euron arvo heikentynyt suhteessa dollariin eniten yli kymmeneen vuoteen",
+  "summary": "Euro on heikentynyt kuluvan vuoden aikana lähes 9 prosenttia Yhdysvaltain dollariin nähden, laskien noin 1,07 dollariin. Financial Timesin mukaan kyseessä on suurin vuosipudotus yli kymmeneen vuoteen. Heikentymisen taustalla ovat Lähi-idän konfliktin aiheuttama energian hintojen nousu, Yhdysvaltain ja euroalueen välinen korkoero sekä Ranskan taloudelliset ja poliittiset riskit.",
+  "created_at": "2026-12-22T13:05:08Z",
+  "date": "2026-12-22",
+  "time": "14:35",
+  "published_at": "2026-12-22T14:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_1d3486ef.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "14:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289657479&src=rss",
+      "text": "Euron heikentymisen taustalla ovat Lähi-itä, Yhdysvallat ja Ranska.\nEuro on matkalla kohti suurinta vuosipudotustaan suhteessa Yhdysvaltain dollariin yli kymmeneen vuoteen, kertoo Financial Times. Euro on heikentynyt tämän vuoden aikana lähes 9 prosenttia dollariin nähden, noin 1,07 dollariin.\nLehden mukaan euron heikentymisen taustalla ovat öljyn ja kaasun hinnannousu Lähi-idän konfliktin vuoksi, Yhdysvaltain ja euroalueen välinen korkoero ja Ranskan taloudelliset ja poliittiset riskit.",
+      "original_title": "FT: Euron arvo heikentymässä suhteessa dollariin eniten yli 10 vuoteen (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-22_1d3486ef.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Financial Timesin uutista euron arvon kehityksestä ja luettelee faktapohjaiset syyt ilman kirjoittajan omaa mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Financial Timesin uutista euron arvon kehityksestä ja luettelee faktapohjaiset syyt ilman kirjoittajan omaa mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Euro",
+        "url": "https://en.wikipedia.org/wiki/Euro"
+      },
+      {
+        "title": "Financial Times",
+        "url": "https://en.wikipedia.org/wiki/Financial_Times"
+      },
+      {
+        "title": "Robin Tihi",
+        "url": "https://en.wikipedia.org/wiki/Robin_Tihi"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Euro on matkalla kohti suurinta vuosipudotustaan suhteessa Yhdysvaltain dollariin yli kymmeneen vuoteen.",
+        "Euro on heikentynyt kuluvan vuoden aikana lähes 9 prosenttia dollariin nähden.",
+        "Euron arvo on noin 1,07 dollaria.",
+        "Euron heikentymisen taustalla ovat öljyn ja kaasun hinnannousu Lähi-idän konfliktin vuoksi.",
+        "Euron heikentymisen taustalla ovat Yhdysvaltain ja euroalueen välinen korkoero sekä Ranskan taloudelliset ja poliittiset riskit."
+      ],
+      "queries": [
+        "Euro USD exchange rate annual decline 2024",
+        "Euro USD exchange rate current value",
+        "Middle East conflict impact Euro USD exchange",
+        "US Eurozone interest rate differential 2024",
+        "France economic political risks Euro exchange rate"
+      ],
+      "results": [
+        {
+          "title": "EUR to USD Exchange Rate History for 2024",
+          "url": "https://www.exchange-rates.org/exchange-rate-history/eur-usd-2024",
+          "snippet": "Jan 1, 2024 · The EUR/USD rate is down -6.23% in 2024. This means the Euro decreased in value compared to the US Dollar. To view rates between the Euro and the US Dollar for a particular year, click on one of the links below. What was the average Euro to US Dollar exchange rate in 2024?"
+        },
+        {
+          "title": "EUR to USD Exchange Rate in 2024 — Monthly Averages | FxRates",
+          "url": "https://fxrates.com/history/eur-to-usd-rate/2024",
+          "snippet": "See the EUR to USD exchange rate in 2024 — average, high and low mid-market rate for every month, plus year open, close and change."
+        },
+        {
+          "title": "EUR/USD Exchange Rate in 2024 | LiveRates.io",
+          "url": "https://www.liverates.io/historical/eur-usd/2024",
+          "snippet": "Apr 10, 2026 · Historical Euro to US Dollar exchange rates for 2024. Daily rates, high, low, and annual change."
+        },
+        {
+          "title": "Euro to US Dollar History: 2024 - Exchange Rates UK",
+          "url": "https://www.exchangerates.org.uk/EUR-USD-spot-exchange-rates-history-2024.html",
+          "snippet": "Jan 1, 2024 · Euro to US Dollar (EUR/USD) exchange rate history for 2024 with daily rates, monthly averages, yearly high/low and historical chart."
+        },
+        {
+          "title": "EUR/USD exchange rate in 2024: every value, high and low",
+          "url": "https://forecasteconomy.com/currencies/indicator/eur-usd/2024",
+          "snippet": "Jan 2, 2024 · EUR/USD exchange rate in 2024: 256 values, annual average — 1.08 USD. Official data: European Central Bank."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että euron arvo on laskenut suhteessa dollariin vuonna 2024.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää euron heikenneen lähes 9 %, mutta Lähde 1 ilmoittaa pudotukseksi -6,23 %. Artikkelin mainitsema kurssi 1,07 $ on lähellä Lähteen 5 keskiarvoa (1,08 $), mutta tarkka prosentuaalinen pudotus poikkeaa lähteistä.\n3. **Puutteet:** Lähteet ovat puhtaasti tilastollisia; ne eivät mainitse artikkelissa esitettyjä syitä (Lähi-itä, korkoerot, Ranskan riskit). Näiden syiden oikeellisuutta ei voida vahvistaa annetuista lähteistä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne tarjoavat kaikki historiallista valuuttadataa vuodelta 2024.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain epävarma**. Vaikka trendi (euron heikentyminen) pitää paikkansa, numeerinen tieto (9 % vs 6,23 %) on ristiriidassa. Lisäksi artikkelin analyyttiset väittämät syistä jäävät täysin tarkistamatta, koska lähteet sisältävät vain raakaa dataa, eivät talousanalyysia. Artikkeli nojaa Financial Timesiin, jota ei ole mukana vertailulähteissä."
+    }
+  }
+}

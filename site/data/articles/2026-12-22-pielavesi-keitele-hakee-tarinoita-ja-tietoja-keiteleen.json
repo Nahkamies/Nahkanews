@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-pielavesi-keitele-hakee-tarinoita-ja-tietoja-keiteleen",
+  "title": "Pielavesi-Keitele hakee tarinoita ja tietoja Keiteleen torikuusesta",
+  "summary": "Pielavesi-Keitele -lehti pyytää lukijoitaan lähettämään tietoja, muistoja ja arvauksia Keiteleen torilla kasvavasta elävästä kuusesta. Toimitus hakee tietoa kuusen istutusajankohdasta, istuttajista sekä sen nykyisestä korkeudesta. Tarinoita ja tietoja voi lähettää sähköpostitse tai puhelimitse vuoden loppuun saakka, ja valittuja kertomuksia julkaistaan lehdessä sekä verkkosivuilla.",
+  "created_at": "2026-12-22T13:15:59Z",
+  "date": "2026-12-22",
+  "time": "12:00",
+  "published_at": "2026-12-22T12:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_a8a2181b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3289648829&src=rss",
+      "text": "Kuuntele juttu\nLukijamme pohti, mahtaako koko maakunnassa olla yhtä komeaa elävää kuusta torilla kuin Keiteleellä on.\nMutta kuka muistaa, milloin se on siihen istutettu ja ketkä kuusta ovat olleet istuttamassa? Tuleeko mieleen jotain kuuseen liittyvää tarinaa?\nKuka arvaa, kuinka korkea kuusi nyt on?\nTietoja kuusen syntyhistoriasta, kuuseen liittyviä muistoja ja arvauksia kuusen koosta voi lähettää osoitteeseen pieke@pielavesi-keitele.fi tai puhelimitse numeroon 0400 340405 vuoden loppuun saakka.\nKuusitarinoita voidaan julkaista verkkosivuilla ja lehdessä.",
+      "original_title": "Keiteleelläkö maakunnan komein elävä torikuusi? (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-22_a8a2181b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote, joka pyytää lukijoilta tietoja ja muistoja paikallisesta kuusesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote, joka pyytää lukijoilta tietoja ja muistoja paikallisesta kuusesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Lake Keitele",
+        "url": "https://en.wikipedia.org/wiki/Lake_Keitele"
+      },
+      {
+        "title": "Pielavesi",
+        "url": "https://en.wikipedia.org/wiki/Pielavesi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Keiteleellä on elävä kuusi torilla.",
+        "Tietoja kuusen historiasta, muistoja ja kokoarvauksia voi lähettää osoitteeseen pieke@pielavesi-keitele.fi vuoden loppuun saakka.",
+        "Tietoja kuusen historiasta, muistoja ja kokoarvauksia voi lähettää puhelimitse numeroon 0400 340405 vuoden loppuun saakka.",
+        "Kuusitarinoita voidaan julkaista verkkosivuilla ja lehdessä."
+      ],
+      "queries": [
+        "Keitele tori elävä kuusi",
+        "Pielavesi-Keitele kuusen historia muistot"
+      ],
+      "results": [
+        {
+          "title": "Keiteleelläkö maakunnan komein elävä torikuusi? | Paikalliset ...",
+          "url": "https://www.pielavesi-keitele.fi/paikalliset/10066051",
+          "snippet": "13 hours ago · Kuka arvaa, kuinka korkea kuusi nyt on? Tietoja kuusen syntyhistoriasta, kuuseen liittyviä muistoja ja arvauksia kuusen koosta voi lähettää osoitteeseen pieke@pielavesi-keitele.fi tai puhelimitse numeroon 0400 340405 vuoden loppuun saakka. Kuusitarinoita voidaan julkaista verkkosivuilla ja lehdessä."
+        },
+        {
+          "title": "Keitele | Myydään - Tori",
+          "url": "https://www.tori.fi/recommerce/forsale/search?q=keitele",
+          "snippet": "Torista löydät 426 ilmoitusta hakusanalla \"keitele\". Katso ensin Torista ja koe löytämisen ilo!"
+        },
+        {
+          "title": "Keitele - Tori",
+          "url": "https://www.tori.fi/recommerce/forsale/search?location=1.100008.110239",
+          "snippet": "Torista löydät 271 Myydään-ilmoitusta alueella Keitele. Katso ensin Torista ja koe löytämisen ilo!"
+        },
+        {
+          "title": "Tori - Keitele",
+          "url": "https://keitele.fi/asuminen-ja-ymparisto/asuminen/tori/",
+          "snippet": "Lavan molemmin puolin on katetut, suojaisat aitta-malliset myyntikojut vapaasti torimyyntiin käytettävissä. Myyntikojuja ei tarvitse varata ja ne ovat aina auki. Sähkön, pöytiä ja tuoleja saa tarvittaessa kysymällä. Torihinnasto (sis. alv): Tervetuloa torille!"
+        },
+        {
+          "title": "Etusivu - Keitele Group - Puukauppaa kuten sinä haluat",
+          "url": "https://www.keitelegroup.fi/",
+          "snippet": "Perheyritys Keitele on metsänomistajan luotettava kumppani. Tutustu osaamiseemme ja pyydä tarjous leimikostasi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 1 tukee täysin alkuperäisen artikkelin väittämiä. Se on identtinen teksti, joka vahvistaa kyselyn Keitelen torikuusesta, yhteystiedot ja tavoitteen kerätä muistoja ja korkeusarvauksia.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tietoa torin myyntikojuista (Lähde 4) tai paikallisesta puukaupasta (Lähde 5), mutta nämä eivät liity artikkelin aiheeseen (torikuuseen).\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3, 4 ja 5 eivät liity aiheeseen, vaan ne ovat kauppapaikka-ilmoituksia tai yritysesittelyitä. Vain Lähde 1 on relevantti ja se on täysin yhtenevä alkuperäisen tekstin kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava tiedonhakuun perustuva paikallisuutinen/kysely. Se on johdonmukainen ja Lähde 1 vahvistaa sen sisällön. Kyseessä on yhteisöllinen haku, ei uutinen, joka vaatisi monimutkaista faktantarkistusta."
+    }
+  }
+}
