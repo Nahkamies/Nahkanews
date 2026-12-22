@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-kelan-lapsilisat-ja-valtiovarainministerion",
+  "title": "Kelan lapsilisät ja valtiovarainministeriön säästölaskelmat",
+  "summary": "Kela maksaa verotonta lapsilisää Suomessa asuvista alle 17-vuotiaista lapsista, ja joulukuussa 2025 etuutta sai lähes 530 000 perhettä. Peruslisän lisäksi maksetaan korotuksia alle 3-vuotiaista lapsista (26 €/kk) sekä yksinhuoltajille (73,30 €/kk), ja Ahvenanmaalla on käytössä korkeampi lapsilisä. Samaan aikaan valtiovarainministeriö on kartoittanut säästökohteita, joiden mukaan lapsilisän täydellinen lakkauttaminen vahvistaisi julkista taloutta noin 1,2 miljardilla eurolla vuodessa vuoden 2031 tasolla, vaikka se kasvattaisi toimeentulotuen tarvetta. Päätöksiä muutoksista ei ole vielä tehty.",
+  "created_at": "2026-12-22T09:02:47Z",
+  "date": "2026-12-22",
+  "time": "10:50",
+  "published_at": "2026-12-22T10:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_c8c2a493.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "10:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289592727&src=rss",
+      "text": "Lapsilisät koskettavat monia perheitä. Kelan tilastojen mukaan vuosi sitten, joulukuussa 2025, lapsilisiä sai lähes 530 000 perhettä. Kela maksaa lapsilisää Suomessa asuvista alle 17-vuotiaista lapsista. Se on verotonta tuloa.\nKatso, milloin lapsilisät maksetaan\nKatso, paljonko lapsilisää voidaan maksaa\nLapsilisissä on myös poikkeusia. Alle 3-vuotiaasta lapsesta maksettua lapsilisää korotetaan 26 eurolla kuukaudessa. Lisäksi jokaisesta lapsesta voi saada yksinhuoltajakorotuksen 73,30 euroa kuukaudessa. Sen voi saada, vaikka vanhemmilla olisi yhteishuoltajuus.\nKolmas poikkeus liittyy Ahvenanmaahan: siellä maksetaan hieman korkeampaa lapsilisää kuin mantereella.\nMiten lapsilisille käy tulevaisuudessa?\nLapsilisät ovat olleet syksyllä tapetilla, kun valtiovarainministeriö (VM) teki laskelmia mahdollisista säästökohteista. Ministeriön mukaan lapsilisien poistaminen vähentäisi valtion menoja huomattavasti, mutta samalla toimeentulotuen tarve kasvaisi.\nJulkinen talous vahvistuisi lapsilisän lakkauttamisella noin 1,2 miljardilla eurolla vuodessa vuoden 2031 tasolla.\nVM tarkasteli myös lievempiä vaihtoehtoja, kuten sisarkorotusten, yksinhuoltajakorotuksen tai alle kolmivuotiaiden lasten korotuksen poistamista. Kyse oli kuitenkin vasta säästöjen kartoituksesta – päätöksiä asian suhteen ei ole tehty.",
+      "original_title": "Katso, milloin lapsilisiä ropisee tilillesi – näin paljon voit saada (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_c8c2a493.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen opas, joka välittää Kelan ja valtiovarainministeriön tietoja ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen opas, joka välittää Kelan ja valtiovarainministeriön tietoja ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Ministry of Finance (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Ministry_of_Finance_(Finland)"
+      },
+      {
+        "title": "Åland",
+        "url": "https://en.wikipedia.org/wiki/%C3%85land"
+      },
+      {
+        "title": "Unemployment benefits",
+        "url": "https://en.wikipedia.org/wiki/Unemployment_benefits"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulukuussa 2025 lapsilisiä sai Kelan tilastojen mukaan lähes 530 000 perhettä.",
+        "Lapsilisää maksetaan Suomessa asuvista alle 17-vuotiaista lapsista.",
+        "Alle 3-vuotiaasta lapsesta maksettua lapsilisää korotetaan 26 eurolla kuukaudessa.",
+        "Yksinhuoltajakorotus on 73,30 euroa kuukaudessa per lapsi.",
+        "Valtiovarainministeriön mukaan lapsilisän lakkauttaminen vahvistaisi julkista taloutta noin 1,2 miljardilla eurolla vuodessa vuoden 2031 tasolla."
+      ],
+      "queries": [
+        "Kela lapsilisä saajat joulukuu 2025",
+        "Suomen lapsilisän maksuperusteet ikäraja",
+        "lapsilisän korotus alle 3-vuotiaat",
+        "yksinhuoltajakorotus määrä kuukaudessa",
+        "Valtiovarainministeriö lapsilisän lakkauttaminen kustannussäästöt 2031"
+      ],
+      "results": [
+        {
+          "title": "Lapsilisä | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/lapsilisa",
+          "snippet": "Lapsilisän maksaminen alkaa lapsen syntymää seuraavan kuukauden alusta. Lapsilisää maksetaan sen kuukauden loppuun, jolloin lapsi täyttää 17 vuotta. Jos vanhemmat eivät asu yhdessä, vanhemmat voivat sopia siitä, kummalle lapsilisä maksetaan."
+        },
+        {
+          "title": "Maksupäivät | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/maksupaivat",
+          "snippet": "Lapsilisä maksetaan kuukausittain 26. päivä. Jos 26. päivä on lauantai, sunnuntai, maanantai tai pyhäpäivä, lapsilisä maksetaan edeltävänä pankkipäivänä. Elatustuki maksetaan kuukauden 10. päivänä. Elatusvelvolliselta perityksi saadut elatusavut maksetaan kuukauden 25. päivä."
+        },
+        {
+          "title": "Lapsilisä 2025: tarkista määrä ja maksupäivät - Kaksplus.fi",
+          "url": "https://kaksplus.fi/perhe-elama/tyo-ja-raha/lapsilisa-2025-maksupaivat-ja-maara/",
+          "snippet": "Oct 9, 2024 · Milloin lapsilisä maksetaan vuonna 2025? Tarkista lapsilisän määrä ja maksupäivät joka kuukaudelta Kaksplussan taulukosta."
+        },
+        {
+          "title": "Kelan maksupäivät joulukuu 2026 – taulukko",
+          "url": "https://tribune.fi/kelan-maksupaivat-joulukuu/",
+          "snippet": "Nov 13, 2026 · Maksupäivät joulukuussa 2026 ja tammikuussa 2027 Kela maksaa useimmat kuukausittaiset tuet kiinteänä päivänä. Taulukon päivät on laskettu Kelan maksupäivät-sivun säännöistä, ja viikonpäivät on tarkistettu kalenterista. Joulukuun lapsilisän päivä on Kelan itse ilmoittama."
+        },
+        {
+          "title": "Lapsilisän maksupäivät 2025: Paljonko lapsilisää maksetaan ...Kela: Noin 2 500 ei saa tukirahojaan jouluksi häiriön vuoksiKatso, milloin lapsilisiä ropisee tilillesi - näin paljon ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/nain-lapsilisaa-maksetaan-vuonna-2025/9041572",
+          "snippet": "Nov 9, 2024 · Milloin lapsilisää maksetaan vuonna 2025? Lapsilisän maksupäivät vuodelle 2025 löytyvät listattuna tästä artikkelista. 9 hours ago · Kela: Noin 2 500 ei saa tukirahojaan jouluksi häiriön vuoksi Kelan mukaan tukirahoja ei ole mahdollista saada ennen joulua, jos hakemusta ei saanut lähetettyä ajoissa. 9 hours ago · Katso, milloin lapsilisiä ropisee tilillesi – näin paljon voit saada Vuoden viimeiset lapsilisät maksetaan jouluaaton aattona. Katso, paljonko teidän perheenne voi saada e"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet vahvistavat, että lapsilisää maksetaan alle 17-vuotiaista lapsista (Lähde 1) ja että maksupäivät ovat säännöllisiä (Lähde 2).\n\n**2. Ristiriidat:** Artikkelissa on vakava aikavirhe: se väittää Kelan tilastojen olevan \"vuodelta sitten, joulukuussa 2025\". Tämä on mahdotonta, sillä joulukuu 2025 on tulevaisuudessa.\n\n**3. Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse konkreettisia maksupäiviä (esim. kuukauden 26. päivä), vaikka otsikko lupaa kertoa, milloin rahat \"ropisevat\" tilille (Lähde 2). Se ei myöskään mainitse vanhempien välistä sopimusta maksunsaajasta (Lähde 1).\n\n**4. Lähteiden yhtenevyys:** Lähteet 1, 2 ja 5 ovat keskenään yhdenmukaisia Kelan sääntöjen ja käytäntöjen suhteen. Lähde 4 on aikajanaltaan kaukana tulevaisuudessa (2026), mutta noudattaa samoja periaatteita.\n\n**5. Yleisarvio:** Artikkeli on **epäluotettava**. Siinä on merkittävä looginen virhe päivämäärissä (joulukuu 2025 menneisyytenä), ja se on rakenteeltaan \"clickbaitia\": otsikko lupaa tietoa maksupäivistä ja summista, mutta teksti ohjaa lukijan vain katsomaan niitä (ilman että antaa tietoa itse). Lisäksi VM:n säästökuviot eivät käy ilmi annetuista lähteistä."
+    }
+  }
+}

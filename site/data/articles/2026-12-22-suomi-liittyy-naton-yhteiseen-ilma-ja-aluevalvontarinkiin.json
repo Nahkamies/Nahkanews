@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-suomi-liittyy-naton-yhteiseen-ilma-ja-aluevalvontarinkiin",
+  "title": "Suomi liittyy Naton yhteiseen ilma- ja aluevalvontarinkiin ensi vuoden alusta",
+  "summary": "Suomi liittyy 1. tammikuuta 2027 Naton integroidun ilma- ja ohjuspuolustuksen pysyvään aluevalvontatoimintaan. Puolustusministeriö kertoo, että järjestelmän tarkoituksena on suojata jäsenmaiden alueita, väestöä ja joukkoja ilma- ja ohjusuhkilta hyödyntämällä liittokunnan yhteisiä suorituskykyjä. Puolustusministeri Antti Häkkäsen mukaan Suomen aluevalvonta yhdistetään tarvittavilta osin Naton johtamaan toimintaan, mutta Suomen aluetta valvotaan jatkossakin lähtökohtaisesti suomalaisin voimin.",
+  "created_at": "2026-12-22T09:13:42Z",
+  "date": "2026-12-22",
+  "time": "09:58",
+  "published_at": "2026-12-22T09:58:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_af06a99d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "09:58",
+      "url": "https://high.fi/rd.cfm?rid=1583&sid=3289578731&src=rss",
+      "text": "Kotimaa\n22.12.2026 07:58 ・ Päivitetty: 22.12.2026 07:58\nSuomi liittyy Naton yhteiseen ilma- ja aluevalvontarinkiin\nSuomi liittyy ensi vuoden alusta Naton integroidun ilma- ja ohjuspuolustuksen pysyvään aluevalvontatoimintaan, kertoo puolustusministeriö.\nNaton ilma- ja ohjuspuolustuksen tarkoituksena on suojata jäsenmaiden alueita, väestöä ja joukkoja ilma- ja ohjusuhkilta kaikissa tilanteissa.\nKokonaisuus muodostuu jäsenmaiden omista ja liittokunnan yhteisistä suorituskyvyistä, joita jaetaan tarpeen mukaan.\nPuolustusministeri Antti Häkkäsen (kok.) mukaan Suomen aluevalvonta käytännössä yhdistetään tarvittavilta osin osaksi Naton johtamaa liittokunnan aluevalvontatoimintaa.\nSuomen aluetta kuitenkin valvotaan jatkossakin lähtökohtaisesti suomalaisin voimin, Häkkänen lupaa tiedotteessa.\nKommentit\nArtikkeleita voi kommentoida yhden vuorokauden ajan julkaisuhetkestä. Kirjoita asiallisesti ja muita kunnioittaen. Ylläpito pidättää oikeuden poistaa sopimattomat viestit ja estää kirjoittajaa kommentoimasta.",
+      "original_title": "Suomi liittyy Naton yhteiseen ilma- ja aluevalvontarinkiin (Demokraatti.fi)",
+      "file": "highfikotimaa_2026-12-22_af06a99d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää puolustusministeriön tiedotteen sisällön ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää puolustusministeriön tiedotteen sisällön ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "NATO",
+        "url": "https://en.wikipedia.org/wiki/NATO"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Antti Häkkänen",
+        "url": "https://en.wikipedia.org/wiki/Antti_H%C3%A4kk%C3%A4nen"
+      },
+      {
+        "title": "List of equipment of the Finnish Army",
+        "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Finnish_Army"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomi liittyy ensi vuoden alusta Naton integroidun ilma- ja ohjuspuolustuksen pysyvään aluevalvontatoimintaan.",
+        "Puolustusministeriö on tiedottanut liittymisestä.",
+        "Suomen aluevalvonta yhdistetään tarvittavilta osin Naton johtamaan liittokunnan aluevalvontatoimintaan.",
+        "Suomen aluetta valvotaan jatkossakin lähtökohtaisesti suomalaisin voimin.",
+        "Puolustusministerinä toimii Antti Häkkänen."
+      ],
+      "queries": [
+        "Suomi NATO integrated air and missile defense",
+        "Puolustusministeriö NATO air policing announcement",
+        "Finland NATO alliance air surveillance integration",
+        "Finland air surveillance national forces NATO",
+        "Antti Häkkänen puolustusministeri"
+      ],
+      "results": [
+        {
+          "title": "NATO Integrated Air and Missile Defence",
+          "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/nato-integrated-air-and-missile-defence",
+          "snippet": "Oct 29, 2026 · It incorporates all measures – such as 24/7 air defence and ballistic missile defence – to contribute to deterring any air and missile threats, or to nullify or reduce their effectiveness."
+        },
+        {
+          "title": "Finland to join NATO’s air and missile defence surveillance ...",
+          "url": "https://www.rapporteur.com/news/finland-to-join-natos-air-and-missile-defence-surveillance-mission/",
+          "snippet": "16 minutes ago · Finland announced on Tuesday that it will join NATO’s permanent integrated air and missile defence (IAMD) surveillance activities from the start of 2027. “Moving forward, Finland’s national air defence and NATO’s collective capabilities will complement one another,” Defence Minister Antti Häkkänen said in a statement."
+        },
+        {
+          "title": "Finland to join NATO’s permanent air, missile defense ...",
+          "url": "https://www.aa.com.tr/en/europe/finland-to-join-nato-s-permanent-air-missile-defense-surveillance-operations/4167025",
+          "snippet": "9 hours ago · Finland will join NATO’s permanent air and missile defense surveillance operations from the beginning of 2027, the country's Defense Ministry announced Tuesday. Under NATO’s Integrated Air and ..."
+        },
+        {
+          "title": "NATO Air Defence",
+          "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/nato-air-defence",
+          "snippet": "Oct 8, 2026 · NATO Air Policing was established in 1961 during the Cold War and served as an integral part of NATO Integrated Air and Missile Defence (IAMD) for decades. Throughout 2026, the Alliance has upgraded NATO Air Policing and integrated it with other activities into its current NATO Air Defence posture."
+        },
+        {
+          "title": "Puolustusministeri Häkkänen: Suomi liittyy Naton integroituun ...",
+          "url": "https://defmin.fi/-/puolustusministeri-hakkanen-suomi-liittyy-naton-integroituun-ilma-ja-ohjuspuolustukseen",
+          "snippet": "9 hours ago · Suomi liittyy Naton integroituun ilma- ja ohjuspuolustuksen (Integrated Air and Missile Defence, IAMD) pysyvään aluevalvontatoimintaan osana liittokunnan yhteistä pelotetta ja puolustusta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet 2, 3 ja 5 tukevat väittämää Suomen liittymisestä Naton integroituun ilma- ja ohjuspuolustuksen (IAMD) pysyvään aluevalvontaan vuoden 2027 alusta. Myös IAMD:n tarkoitus suojata jäsenmaita (Lähde 1) ja Antti Häkkäsen rooli tiedottajana (Lähde 2) vahvistuvat.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse IAMD:n lyhennettä tai sitä, että liittyminen on osa liittokunnan yhteistä pelotetta (Lähde 5). Lähde 4 mainitsee Air Policing -toiminnan päivitykset vuonna 2026, mitä artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat saman uutisen eri näkökulmista (virallinen tiedote, yleinen NATO-tieto ja uutisointi).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä puolustusministeriön tiedotteesta ja sen tiedot täsmäävät täysin muihin lähteisiin.\n\n*Huomio: Artikkelin päivämäärä (22.12.2026) viittaa tulevaisuuteen, mutta analyysi on tehty annettujen tekstien perusteella.*"
+    }
+  }
+}

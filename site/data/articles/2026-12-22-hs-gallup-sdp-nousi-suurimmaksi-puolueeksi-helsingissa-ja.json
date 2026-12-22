@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-hs-gallup-sdp-nousi-suurimmaksi-puolueeksi-helsingissa-ja",
+  "title": "HS-gallup: SDP nousi suurimmaksi puolueeksi Helsingissä ja kokoomuksen kannatus romahti",
+  "summary": "Joulukuussa noin tuhannelta helsinkiläiseltä tehty Helsingin Sanomien gallup osoittaa merkittävää muutosta pääkaupungin poliittisessa kannatuksessa. SDP on noussut suurimmaksi puolueeksi 22 prosentin kannatuksella, kun taas kokoomuksen kannatus on pudonnut 18,5 prosenttiin, mikä on puolueen alhaisin lukema Helsingissä 60 vuoteen. Vasemmistoliitto on noussut voimakkaasti 17,9 prosenttiin, kun sen vuoden 2023 vaalitulos oli 11,8 prosenttia. Keskustan kannatus nousi 2,6 prosenttiin, kun taas RKP:n kannatus laski; vihreiden ja perussuomalaisten lukemat pysyivät ennallaan. Kokoomuksen heikennystä selittävät osaltaan kärkinimien, kuten Ben Zyskowiczin, Aura Sallan ja Elina Valtosen, puuttuminen ehdokaslistoilta. Jos tulos toteutuu, kokoomus voi menettää jopa kaksi paikkaa SDP:lle ja vasemmistoliitolle kevään eduskuntavaaleissa.",
+  "created_at": "2026-12-22T09:14:18Z",
+  "date": "2026-12-22",
+  "time": "09:57",
+  "published_at": "2026-12-22T09:57:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_4220432a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "09:57",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289578579&src=rss",
+      "text": "HS-gallup: Helsingissä muhii vasemmistojytky – kokoomus romahti\nHelsingin vaalipiirissä on käynnissä vasemmistojytky, joka muuttaa pääkaupungin poliittista karttaa kevään eduskuntavaaleissa, kertoo Helsingin Sanomien gallup.\nVasemmistoliitto on loikannut 17,9 prosenttiin ja noussut aivan kokoomuksen tuntumaan. Vielä vuoden 2023 vaaleissa puolueen ennätyslukema oli 11,8 prosentin kannatus.\nPerinteisesti porvarijohtoisen Helsingin kärkikolmikko on mennyt uusiksi. SDP on noussut suurimmaksi puolueeksi 22 prosentilla, kun taas kokoomus on romahtanut 18,5 prosenttiin. Pudotusta edellisvaaleista on 7,9 prosenttiyksikköä, eikä kokoomus ole alittanut 20 prosentin rajaa Helsingin eduskuntavaaleissa 60 vuoteen.\nMuista puolueista keskustan kannatus näyttää kyselyssä pientä nousua viime vaalien 1,6 prosentista 2,6 prosenttiin. Vihreiden ja perussuomalaisten lukemat ovat kutakuinkin vuoden 2023 vaalien tasolla, kun taas RKP:n kannatus on laskussa.\nJos gallupluvut toteutuvat 23 kansanedustajaa valitsevassa vaalipiirissä, kokoomus voi menettää jopa kaksi nykyisistä seitsemästä paikastaan SDP:lle ja vasemmistoliitolle.\nKokoomuksen asemaa nakertaa myös kärkinimien poistuminen, sillä vuoden 2023 vaaleissa yhteensä 49 354 ääntä tuoneet Ben Zyskowicz, Aura Salla ja Elina Valtonen eivät ole mukana Helsingin ehdokaslistoilla.\nKyselyyn vastasi noin tuhat helsinkiläistä joulukuussa.",
+      "original_title": "HS-gallup: Helsingissä muhii vasemmistojytky – kokoomus romahti (Suomenmaa)",
+      "file": "highfipolitiikka_2026-12-22_4220432a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Helsingin Sanomien gallupin tuloksia ja vertaa niitä aiempiin vaalilukuihin ilman kirjoittajan omia mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Helsingin Sanomien gallupin tuloksia ja vertaa niitä aiempiin vaalilukuihin ilman kirjoittajan omia mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "SDP",
+        "url": "https://en.wikipedia.org/wiki/SDP"
+      },
+      {
+        "title": "National Coalition Party",
+        "url": "https://en.wikipedia.org/wiki/National_Coalition_Party"
+      },
+      {
+        "title": "Left Alliance (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Left_Alliance_(Finland)"
+      },
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Sanomien joulukuussa noin tuhannelta helsinkiläiseltä tehdyssä gallupissa SDP on suurin puolue 22 prosentin kannatuksella.",
+        "Kokoomuksen kannatus Helsingissä on gallupin mukaan 18,5 prosenttia, mikä on 7,9 prosenttiyksikön pudotus vuoden 2023 vaaleihin verrattuna.",
+        "Vasemmistoliiton kannatus Helsingissä on noussut gallupissa 17,9 prosenttiin (vuoden 2023 vaaleissa 11,8 prosenttia).",
+        "Keskustan kannatus on noussut gallupissa 2,6 prosenttiin (vuoden 2023 vaaleissa 1,6 prosenttia).",
+        "Ben Zyskowicz, Aura Salla ja Elina Valtonen eivät ole mukana Helsingin ehdokaslistoilla."
+      ],
+      "queries": [
+        "Helsingin Sanomat Helsinki puoluetukikysely joulukuu",
+        "Kokoomus kannatus Helsinki 2023 vaalit vertailu",
+        "Vasemmistoliitto kannatus Helsinki 2023 vaalit vertailu",
+        "Keskusta kannatus Helsinki 2023 vaalit vertailu",
+        "Ben Zyskowicz Aura Salla Elina Valtonen ehdokaslistat Helsinki"
+      ],
+      "results": [
+        {
+          "title": "Gallupit | HS.fi - Helsingin Sanomat",
+          "url": "https://www.hs.fi/aihe/gallupit/",
+          "snippet": "Helsingin Sanomat kävi jututtamassa jäätelökioskien asiakkaita heidän jäätelövalinnoistaan. Lakritsi ja pistaasi olivat makuja, jotka jakoivat asiakkaiden mielipiteitä."
+        },
+        {
+          "title": "HU: Wille Rydman syyttää Helsinkiä ”joulukakkailusta”",
+          "url": "https://www.is.fi/politiikka/art-2000012493135.html",
+          "snippet": "1 day ago · HU: Wille Rydman syyttää Helsinkiä ”joulukakkailusta” Rydman jatkaa joulukeskustelua Helsingin Uutisissa julkaistussa kolumnissaan."
+        },
+        {
+          "title": "Helsinki juhlisti Suomen kansalaisuuden viime vuonna saaneita ...",
+          "url": "https://www.hel.fi/fi/uutiset/helsinki-juhlisti-suomen-kansalaisuuden-viime-vuonna-saaneita-asukkaitaan-1",
+          "snippet": "6 days ago · Helsingin ulkomaalaistaustaisista asukkaista 3 384 henkilöä sai Suomen kansalaisuuden vuonna 2025. Helsinki juhlisti heitä järjestämällä pormestarin kansalaisuusjuhlan. Useita satoja vieraita kokoava juhla järjestettiin kaupungintalolla tiistaina 15. joulukuuta."
+        },
+        {
+          "title": "Helsinkiläiset huoltajat tyytyväisiä kouluihin ja opettajiin",
+          "url": "https://www.hel.fi/fi/uutiset/helsinkilaiset-huoltajat-tyytyvaisia-kouluihin-ja-opettajiin",
+          "snippet": "Sep 29, 2026 · Helsingin kaupunki toteutti jälleen huoltajakyselynsä tämän vuoden toukokuussa. Kyselyyn vastasi yhteensä 4574 huoltajaa, joiden lapset käyvät koulua Helsingin kaupungin suomen- ja ruotsinkielisissä kouluissa. Kyselyn perusteella huoltajat ovat yleisesti ottaen hyvin tyytyväisiä kouluihin."
+        },
+        {
+          "title": "Helsingin Sanomat - Uutiset | HS.fi",
+          "url": "https://www.hs.fi/",
+          "snippet": "Eduskuntavaaleissa voidaan nähdä historiallinen vallan siirtymä oikealta vasemmalle Helsingissä. Kelan järjestelmissä oli maanantaina tekninen häiriö, joka vaikutti yleistuen ja yleisen asumistuen hakemiseen. Ihmissuhteet, hyvinvointi, ulkonäkö, treeni ja arkea helpottavat reseptit. MAINOS Akunkesto on suomalaisille puhelimen tärkein ominaisuus."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Vain Lähde 5 mainitsee lyhyesti mahdollisen \"historiallisen vallan siirtymän oikealta vasemmalle Helsingissä\", mikä antaa hyvin heikon ja yleisluontoisen tuen artikkelin pääteemalle.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka suoraan kumoaisi artikkelin tarkkoja prosenttilukuja tai henkilönimiä, koska lähteet eivät käsittele kyseistä gallupia yksityiskohtaisesti.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin yksityiskohtainen, kun taas lähteet ovat pirstaleisia ja käsittelevät pääosin aivan eri aiheita (jäätelömakuja, kansalaisuusjuhlia, koulukyselyitä ja teknisiä häiriöitä).\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne ovat eri aihepiirien uutiskatkelmia.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella. Lähteet eivät vahvista artikkelin esittämiä tarkkoja lukuja, puolueiden kannatusmuutoksia tai ehdokaslistojen tietoja. Artikkeli vaikuttaa yksityiskohtaiselta, mutta sille ei löydy riittävää faktapohjaa toimitetuista verkkolähteistä."
+    }
+  }
+}

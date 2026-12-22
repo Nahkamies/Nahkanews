@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-joulun-saaennuste-ita-suomeen-pohjois-savossa-lunta-ja",
+  "title": "Joulun sääennuste Itä-Suomeen: Pohjois-Savossa lunta ja Pohjois-Karjalassa vetisempää",
+  "summary": "Pohjois-Savossa ja Pohjois-Karjalassa on tällä hetkellä 10–25 senttimetriä lunta, mikä vastaa alueiden tavanomaista joulun ajan tilannetta. Jouluaattoa edeltävä sää on lauhkeaa ja pilvistä, ja aattoyönä etelästä saapuva sadealue tuo Pohjois-Savoon lunta, kun taas Pohjois-Karjalassa sade voi olla vetisempää lämpötilan ollessa nollan yläpuolella. Tapaninpäivän tienoilla lännestä saapuva matalapaine voi tuoda mukanaan laajoja sateita ja voimakasta tuulta, ja joulun jälkeen lämpötila vaihtelee pakkasen ja suojan välillä, mikä aiheuttaa tienpintojen vuorottelevaista jäätymistä ja sulamista.",
+  "created_at": "2026-12-22T09:05:04Z",
+  "date": "2026-12-22",
+  "time": "10:30",
+  "published_at": "2026-12-22T10:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_38aea633.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "10:30",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3289586971&src=rss",
+      "text": "Pohjois-Savossa ja Pohjois-Karjalassa on tällä hetkellä lunta 10–25 senttimetriä paikasta riippuen, eikä lumi ole sulamassa jouluksi.\n– Lumi on aika kosteaa, ja puissa ei välttämättä ole lunta, sanoo Ylen meteorologi Aleksi Lohtander.\nLumimäärä vastaa alueilla pitkälti tavanomaisen joulun ajan tilannetta. Kuopiossa lumen syvyys on tähän aikaan vuodesta keskimäärin 17–18 senttimetriä ja Joensuussa reilu 20 senttimetriä.\nSää pysyy jouluna lauhana ja pilvisenä. Aatonaattona voi esiintyä sumua, ja lämpötila on lähellä nollaa. Aattoyönä etelästä saapuu sadealue, joka tuo pääasiassa lunta. Etenkin Pohjois-Karjalassa sade voi olla vetisempää lämpötilan ollessa hieman nollan yläpuolella, kun taas Pohjois-Savossa sataa todennäköisemmin lunta.\nEnnuste on epävarma, koska pienialaisen matalapaineen sijainti ja ajoitus voivat vielä muuttua.\nTapaninpäivän tienoilla Itä-Suomeen on luvassa uusi matalapaine lännestä. Se voi tuoda mukanaan laajoja sateita ja paikoin voimakasta tuulta. Joulun jälkeen lämpötila vaihtelee pakkasen ja suojan puolella.\nTienpinnat voivat vuorotellen jäätyä ja sulaa.",
+      "original_title": "Joulun sääennuste: Pohjois-Savossa sataa lunta, Pohjois-Karjalassa ehkä vetisempää (Yle)",
+      "file": "highfipohjoissavo_2026-12-22_38aea633.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin ja tilastoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin ja tilastoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      },
+      {
+        "title": "North Karelia",
+        "url": "https://en.wikipedia.org/wiki/North_Karelia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savossa ja Pohjois-Karjalassa on tällä hetkellä 10–25 senttimetriä lunta.",
+        "Kuopion lumen syvyys on tähän aikaan vuodesta keskimäärin 17–18 senttimetriä ja Joensuussa reilu 20 senttimetriä.",
+        "Jouluaattona lämpötila on lähellä nollaa ja sää on lauhkea ja pilvinen.",
+        "Jouluaattoyönä etelästä saapuu sadealue, joka tuo pääasiassa lunta.",
+        "Tapaninpäivän tienoilla Itä-Suomeen on luvassa uusi matalapaine lännestä."
+      ],
+      "queries": [
+        "lumen syvyys Pohjois-Savo Pohjois-Karjala",
+        "Kuopio Joensuu lumen syvyys keskiarvo",
+        "sääennuste Jouluaatto Suomi",
+        "sääennuste Jouluaattoyö lumi",
+        "Itä-Suomi sääennuste Tapaninpäivä matalapaine"
+      ],
+      "results": [
+        {
+          "title": "Lumitilastot: Kuopio Maaninka",
+          "url": "https://www.jemma.mobi/lumitilastot?a=Kuopio+Maaninka",
+          "snippet": "Mittausasemia on yhteensä n. 140 kpl, joista tosin osa sijaitsee samoilla paikkakunnilla. Valitsemalla valikosta paikan ja vuoden näet kyseisen sääaseman mitatun lumensyvyyden sekä vuorokauden keskilämmöt. Lumen syvyys (cm) Keskilämpö Lumen syvyys ja keskilämmöt kaudella 7/2026 - 6/2027 30.06. 25.07. 19.08. 13.09. 08.10. 02.11. 27.11."
+        },
+        {
+          "title": "Lumitilastot - Ilmatieteen laitosLumen syvyys paikkakunnittain – Hae Suomen lumensyvyydet ...Lumitilanne – Ajantasainen lumikartta ja lumen syvyys ...Lumen syvyys - Foreca.fiLumen syvyys Joensuu - Foreca.fiKuopion taidelukio Lumit – keskiarvo ja pisterajat 2026",
+          "url": "https://www.ilmatieteenlaitos.fi/lumitilastot",
+          "snippet": "Ensimmäiset lumisateet satelevat tunturien huipuille jo varhain, tavallisesti elo-syyskuussa. Ensilumi on satanut sääasemilla virallisesti silloin, kun lumensyvyysmittari näyttää aamulla klo 8 (kesäaikana klo 9) syksyllä ensimmäisen kerran lumen syvyydeksi vähintään 1 cm. Ensimmäinen ehjä lumipeite ja pysyvä lumipeite saapuvat eri puolille maatamme... See full list on ilmatieteenlaitos.fi Lumipeite on yleensä paksuimmilla vasta kevään korvalla maaliskuun puolivälissä, Lapissa usein vasta huhtiku"
+        },
+        {
+          "title": "Lumen syvyys paikkakunnittain – Hae Suomen lumensyvyydet ...",
+          "url": "https://www.lumitilanne.fi/lumen-syvyys/",
+          "snippet": "1 day ago · Lumen syvyys Suomessa – Vesi.fi-palvelusta tuotu karttanäkymä kuvaa alueiden keskimääräistä lumensyvyyttä, jonka paikkakohtaiset havainnot mitataan Ilmatieteen laitoksen automaattiasemilla aukeilta alueilta."
+        },
+        {
+          "title": "Lumitilanne – Ajantasainen lumikartta ja lumen syvyys ...",
+          "url": "https://www.lumitilanne.fi/",
+          "snippet": "1 day ago · Katso ajantasainen lumitilanne ja lumen syvyys suoraan kartalta. Reaaliaikaiset mittaustulokset koko Suomesta yhdellä silmäyksellä."
+        },
+        {
+          "title": "Lumen syvyys - Foreca.fi",
+          "url": "https://www.foreca.fi/lumensyvyys",
+          "snippet": "Keväisin lumen syvyyksissä voi olla suurta alueellista vaihtelua, koska lumi sulaa hyvin erilaiseen tahtiin riippuen siitä, tarkastellaanko lumen syvyyttä aukeilla ja aurinkoisilla alueilla vai varjoisilla ja metsäisillä havaintopisteillä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Mikään artikkelin konkreettisista väittämistä (lumimäärät, sääennusteet tai meteorologin kommentit) ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Suoria ristiriitoja ei löydy, sillä lähteet eivät sisällä ajankohtaisia sääennusteita tai tarkkoja lumimääriä jouluksi.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse meteorologi Aleksi Lohtanderia, joulun sääennustetta, matalapaineita tai tiettyjä lumen syvyyksiä Kuopiossa ja Joensuussa. Lähteet 1–5 ovat yleisiä tilastopalveluita tai ohjeistuksia lumen mittaamisesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki viittaavat yleiseen lumitilanteen seurantaan ja mittausmenetelmiin.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat vain yleisiä linkkejä ja katkelmia sääpalveluista, eivätkä ne sisällä artikkelissa mainittua uutissisältöä. Artikkeli vaikuttaa kuitenkin tyypilliseltä sääuutiselta, mutta sen faktat vaatisivat varsinaisen sääennusteen tai ajantasaisen lumikartan tarkistamista.\n\n**Johtopäätös:** Annetut lähteet ovat riittämättömiä artikkelin sisällön varmentamiseen."
+    }
+  }
+}

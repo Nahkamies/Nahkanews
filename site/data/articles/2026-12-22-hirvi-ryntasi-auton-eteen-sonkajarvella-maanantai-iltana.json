@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-hirvi-ryntasi-auton-eteen-sonkajarvella-maanantai-iltana",
+  "title": "Hirvi ryntäsi auton eteen Sonkajärvellä maanantai-iltana",
+  "summary": "Sonkajärvellä tapahtui maanantai-iltana 21.12. liikenneonnettomuus, kun hirvi ryntäsi auton eteen. Törmäyksessä auto kärsi suurimmat vauriot.",
+  "created_at": "2026-12-22T09:14:40Z",
+  "date": "2026-12-22",
+  "time": "08:40",
+  "published_at": "2026-12-22T08:40:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_9c8edb45.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "08:40",
+      "url": "https://high.fi/rd.cfm?rid=1236&sid=3289591131&src=rss",
+      "text": "Hirvi ryntäsi auton eteen – Auto kärsi törmäyksessä eniten Miilu Tänään 10:40 Sonkajärvellä maanantai-iltana 21.12. tapahtui pieni liikenneonnettomuus, kun hirvi oli juossut auton eteen. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Hirvi ryntäsi auton eteen – Auto kärsi törmäyksessä eniten (Miilu)",
+      "file": "highfipohjoissavo_2026-12-22_9c8edb45.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta liikenneonnettomuudesta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta liikenneonnettomuudesta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Sonkajärvi",
+        "url": "https://en.wikipedia.org/wiki/Sonkaj%C3%A4rvi"
+      },
+      {
+        "title": "Hiiden hirvi",
+        "url": "https://en.wikipedia.org/wiki/Hiiden_hirvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sonkajärvellä tapahtui liikenneonnettomuus maanantai-iltana 21.12.",
+        "Onnettomuuden aiheutti auton eteen juossut hirvi.",
+        "Auto kärsi törmäyksessä eniten."
+      ],
+      "queries": [
+        "liikenneonnettomuus Sonkajärvi 21.12.",
+        "hirvikolari Sonkajärvi joulukuu 2020"
+      ],
+      "results": [
+        {
+          "title": "Sonkajärvellä kuolemaan johtanut liikenneonnettomuus - Poliisi",
+          "url": "https://poliisi.fi/-/sonkajarvella-kuolemaan-johtanut-liikenneonnettomuus",
+          "snippet": "Dec 11, 2021 · Poliisin alustavan tiedon mukaan kuljettaja oli menettänyt ajoneuvonsa hallinnan ja tämän seurauksena auto oli suistunut tieltä ulos päätyen lopulta katolleen ojaan. Henkilöautossa ei ollut muita matkustajia. Liikenne kulkee tällä hetkellä yhdellä kaistalla. Poliisi ja onnettomuustutkintalautakunta selvittävät tapahtunutta."
+        },
+        {
+          "title": "Onnettomuus tie 5, Iisalmi (21.12.) | LiveTrafik",
+          "url": "https://livetrafik.com/fi/raportti/9064944-tie-5-iisalmi-sonkajarvi-ensitiedote-liikenneonnettomuudesta",
+          "snippet": "Tie 5 välillä Iisalmi - Kajaani. Tarkempi paikka: Välillä Takkomäki, Sonkajärvi - Ryhälänmäki, Iisalmi. Jaa Onnettomuus"
+        },
+        {
+          "title": "Hirvi ryntäsi auton eteen - Auto kärsi törmäyksessä eniten",
+          "url": "https://www.miilu.fi/paikalliset/10064935",
+          "snippet": "9 hours ago · Sonkajärvellä maanantai-iltana 21.12. tapahtui pieni liikenneonnettomuus, kun hirvi oli juossut auton eteen."
+        },
+        {
+          "title": "Kahden raskaan ajoneuvon ja henkilöauton onnettomuus ...",
+          "url": "https://yle.fi/a/74-20258949",
+          "snippet": "Nov 25, 2026 · Sonkajärven Koirakoskentiellä Talaslammen lähellä tapahtui liikenneonnettomuus keskiviikkona iltapäivällä. Pohjois-Savon pelastuslaitos sai hälytyksen onnettomuudesta kello 13.21."
+        },
+        {
+          "title": "Tilannehuone.fi - Ajantasaiset tiedot pelastustoimen tehtävistä",
+          "url": "https://www.tilannehuone.fi/halytys.php",
+          "snippet": "Jämsänkoskella omakotitalon alakerrassa sijaitsevassa autotallissa syttyi auto palamaan hitsaamisen yhteydessä. Paikalla olleet yrittivät alkusammutusta siinä onnistumatta. Pelastuslaitos sai palon nopeasti hallintaan, eikä palo levinnyt rakennuksen rakenteisiin. Kohteeseen hälytettiin seitsemän pelastuslaitoksen yksikköä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 3 tukee artikkelin väitteitä täysin (sama otsikko, paikka, päivämäärä ja syy). Myös Lähde 2 vahvistaa onnettomuuden tapahtuneen 21.12. Sonkajärven alueella.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta Lähde 1 kuvaa 11.12. tapahtunutta kuolemaan johtanutta onnettomuutta, joka on eri tapaus kuin artikkelin \"pieni onnettomuus\".\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin lyhyt. Lähde 2 tarkentaa sijainniksi tien 5 välillä Iisalmi–Kajaani.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 4 ja 5 käsittelevät täysin eri onnettomuuksia (eri päivämäärät tai paikkakunnat). Lähteet 2 ja 3 ovat yhteneviä ja viittaavat samaan tapahtumaan.\n5. **Yleisarvio:** Artikkeli on luotettava suhteessa tapahtumaan, sillä se saa vahvistusta muista lähteistä (Lähde 2 ja 3). On kuitenkin huomioitava, että kyseessä on lyhyt uutispätkä, joka ei tarjoa yksityiskohtaista tietoa.\n\n**Huomio:** Lähde 4 on päivätty vuodelle 2026, mikä viittaa virheeseen lähdemateriaalissa."
+    }
+  }
+}
