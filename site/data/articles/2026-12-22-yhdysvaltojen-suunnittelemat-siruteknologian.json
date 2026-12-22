@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-yhdysvaltojen-suunnittelemat-siruteknologian",
+  "title": "Yhdysvaltojen suunnittelemat siruteknologian vientirajoitukset herättävät vastustusta EU:ssa ja Kiinassa",
+  "summary": "Yhdysvaltain päättäjät ovat hyväksyneet lakiesityksiä, joilla tiukennetaan tekoälyteknologian kannalta kriittisten sirujen vientirajoituksia, erityisesti Kiinan suuntaan. Yhdysvallat pyrkii saamaan myös liittolaisensa noudattamaan vastaavia rajoituksia, mutta EU-komission puheenjohtaja Ursula von der Leyen on kehottanut harkitsemaan toimia uudelleen. Kiina on puolestaan uhannut ryhtyvän päättäväisiin toimiin rajoitusten toteutuessa. Lopullinen päätös on presidentti Donald Trumpin käsissä, ja hän saattaa käyttää veto-oikeuttaan, sillä hän on aiemmin vastustanut tekoälyteknologian rajoittamista.",
+  "created_at": "2026-12-22T05:04:33Z",
+  "date": "2026-12-22",
+  "time": "06:20",
+  "published_at": "2026-12-22T06:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_f830d638.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "06:20",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289521896&src=rss",
+      "text": "Yhdysvaltain kaavailemia siruteknologian vientirajoituksia arvostellaan EU:ssa ja Kiinassa.\nYhdysvalloissa päättäjät ovat hyväksyneet lakiesityksiä, joiden tavoitteena on tiukentaa tekoälyteknologian kannalta ratkaisevan tärkeiden sirujen vientirajoituksia.\nPäättäjät pyrkivät myös saamaan maan liittolaiset noudattamaan vastaavanlaisia vientirajoituksia, erityisesti Kiinaan suuntautuvien toimitusten kohdalla.\nKiina on ilmoittanut, että maa ryhtyy päättäväisiin toimiin, jos vientirajoitukset menevät läpi.\nYhdysvaltain kaavailemilla ajoituksilla voi olla vaikutusta myös muihin maihin, ja esimerkiksi EU on vastustanut toimenpiteitä. EU-komission puheenjohtaja Ursula von der Leyen kehottaa yhdysvaltalaispäättäjiä harkitsemaan asiaa uudelleen.\nVientirajoitukset vaativat Yhdysvaltain presidentin Donald Trumpin hyväksynnän. Trump on vastustanut tekoälyteknologiaan liittyviä rajoituksia ja voi käyttää veto-oikeuttaan lakiesityksiä vastaan.",
+      "original_title": "Siruteknologian vientirajoitusten tiukentaminen etenee Yhdysvalloissa – EU älähti (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-22_f830d638.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti eri osapuolten kannoista ja poliittisista tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti eri osapuolten kannoista ja poliittisista tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "European Union",
+        "url": "https://en.wikipedia.org/wiki/European_Union"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "Ursula von der Leyen",
+        "url": "https://en.wikipedia.org/wiki/Ursula_von_der_Leyen"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain päättäjät ovat hyväksyneet lakiesityksiä, joilla tiukennetaan tekoälyteknologian kannalta kriittisten sirujen vientirajoituksia.",
+        "Yhdysvallat pyrkii saamaan liittolaisensa noudattamaan vastaavia vientirajoituksia erityisesti Kiinan kohdalla.",
+        "Kiina on ilmoittanut ryhtyvänsä päättäväisiin toimiin, jos vientirajoitukset toteutuvat.",
+        "EU-komission puheenjohtaja Ursula von der Leyen on kehottanut Yhdysvaltain päättäjiä harkitsemaan toimenpiteitä uudelleen.",
+        "Vientirajoitukset vaativat presidentti Donald Trumpin hyväksynnän, ja hänellä on mahdollisuus käyttää veto-oikeuttaan."
+      ],
+      "queries": [
+        "US AI chip export restrictions legislation",
+        "US allies China AI chip export controls",
+        "China response US AI chip export restrictions",
+        "Ursula von der Leyen US AI chip restrictions",
+        "Donald Trump AI chip export restrictions veto"
+      ],
+      "results": [
+        {
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "snippet": "10 hours ago · Provisions of the bill incorporated versions of the AI Overwatch act, the Chip Security act and the Match act, three separate bills lawmakers had been pushing to strengthen export-control laws."
+        },
+        {
+          "title": "House passes bill to tighten AI export controls after Nvidia ...",
+          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+          "snippet": "7 hours ago · The House has approved legislation designed to prevent foreign adversaries from gaining access to American companies’ most advanced computer chips."
+        },
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of ...",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+          "snippet": "1 day ago · The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent ..."
+        },
+        {
+          "title": "US Senate passes export-control legislation amid Nvidia ...",
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+          "snippet": "2 days ago · The US Senate passed export-control legislation early on Sunday after pressure mounted on lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs Nvidia and ..."
+        },
+        {
+          "title": "US House unanimously passes export-control bill in emphatic ...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+          "snippet": "2 hours ago · The latest legislation gives Congress power over advanced chip exports and imposes new regulations for businesses to track their chips to combat smuggling."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Yhdysvaltain kongressi (sekä senaatti että edustajainhuone) on hyväksynyt lakiesityksiä, joilla tiukennetaan tekoälysirujen vientirajoituksia ja estetään teknologian pääsy \"vastustajamaiden\" (erityisesti Kiinan) käsiin.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, että rajoitukset vaativat presidentti Donald Trumpin hyväksynnän ja että hän vastustaa niitä. Toimitettujen lähteiden perusteella tätä ei voida vahvistaa; lähteet keskittyvät vain kongressin päätöksiin.\n3. **Puuttuvat tiedot:** Lähteet mainitsevat merkittävänä taustatekijänä Nvidian ympärillä olevan skandaalin ja salakuljetuksen estämisen, joita alkuperäinen artikkeli ei mainitse. Myöskään EU:n tai von der Leyenin reaktioita ei mainita lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään hyvin yhteneviä: kaikki raportoivat kongressin hyväksymistä vientirajoituksista ja niiden tavoitteesta rajoittaa pääsyä kehittyneeseen siruteknologiaan.\n5. **Yleisarvio:** Artikkeli on osittain luotettava perusasiassa (vientirajoitukset), mutta se sisältää poliittisia yksityiskohtia (EU:n reaktiot, Trumpin kanta), joita ei löydy vertailulähteistä. Ilman lisälähteitä artikkelin loppuosio on tarkistamaton."
+    }
+  }
+}

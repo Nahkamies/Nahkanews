@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-s-ryhma-ja-lidl-lobaavat-uusia-muutoksia-kaupan-saantelyyn",
+  "title": "S-ryhmä ja Lidl lobaavat uusia muutoksia kaupan sääntelyyn",
+  "summary": "Iltalehden paljastama aineisto osoittaa, kuinka suuret kauppatoimijat, erityisesti S-ryhmä ja Lidl, pyrkivät vaikuttamaan poliittiseen päätöksentekoon Suomessa. Artikkelissa kuvataan kauppajättien harjoittamaa lobbausta ja painostusta, jolla tavoitellaan alkoholilain muutosten jälkeisiä uusia sääntelymuutoksia kaupan alalla.",
+  "created_at": "2026-12-22T05:06:07Z",
+  "date": "2026-12-22",
+  "time": "06:05",
+  "published_at": "2026-12-22T06:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_e3ed996b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289517332&src=rss",
+      "text": "Kotimaa\nAlkoholilaki oli vasta alkua\nJättimäinen aineisto paljastaa, millaista kabinettipeliä isot pelurit harrastavat. Näin poliitikkoja yritetään Suomessa lobata. Löysimme poikkeuksellista painostusta ja isojen kauppatoimijoiden seuraavan peliliikkeen. Tätä erityisesti S-ryhmä rummuttaa nyt kovaa läpi.",
+      "original_title": "Alkoholilaki oli vasta alkua: Tätä jättimuutosta S-ryhmä ja Lidl ajavat nyt kulisseissa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-22_e3ed996b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei tyydy vain raportoimaan tapahtumia, vaan se tulkitsee aineiston perusteella kauppatoimijoiden strategioita ja kuvaa tilannetta \"kabinettipelinä\" ja \"painostuksena\".",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei tyydy vain raportoimaan tapahtumia, vaan se tulkitsee aineiston perusteella kauppatoimijoiden strategioita ja kuvaa tilannetta \"kabinettipelinä\" ja \"painostuksena\"."
+    },
+    "wikipedia": [
+      {
+        "title": "S Group",
+        "url": "https://en.wikipedia.org/wiki/S_Group"
+      },
+      {
+        "title": "Lidl",
+        "url": "https://en.wikipedia.org/wiki/Lidl"
+      },
+      {
+        "title": "Legal drinking age",
+        "url": "https://en.wikipedia.org/wiki/Legal_drinking_age"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "S-ryhmä ja Lidl ajavat tiettyä muutosta kulisseissa.",
+        "S-ryhmä rummuttaa parhaillaan läpi tiettyä seuraavaa peliliikettä."
+      ],
+      "queries": [
+        "S-ryhmä Lidl yhteinen muutos",
+        "S-ryhmä uusi strateginen peliliike"
+      ],
+      "results": [
+        {
+          "title": "S-ryhmä ja Carrefour yhteistyöhön: Tavoitteena haasta Lidl ...HS: S-ryhmä laittoi joulun alla nämä tuotteet alennukseen ...Lidl-pomon antennit nousivat pystyyn: ”Emme tiedä, mitä S ...S-ryhmä pihistelee – Lidl valtaa lisää tilaa | YleLidl Suomi. Se kannattaa.Ajankohtaista – S-ryhmäFront Page – S-ryh",
+          "url": "https://www.mtvuutiset.fi/makuja/artikkeli/vapise-lidl-s-ryhma-tarayttaa-merkittavan-muutoksen-valikoimiinsa-nain-se-nakyy-rainbow-tuotteissa/8140102",
+          "snippet": "S-ryhmä ryhtyy yhteistyöhön maailman suurimpiin kuuluvan päivittäistavarakaupan ketjun kanssa. Ketju pyrkii näin parantamaan kilpailuasemaansa muun muassa Lidlin kanssa. 1 day ago · S-ryhmä ja Lidl myyvät hedelmiä ja vihanneksia 20 prosentin alennuksella, Helsingin Sanomat kertoo. S-ryhmä aloitti oman alekampanjansa viikko sitten maanantaina, Lidl heti perään tiistaina. Lidlin hedelmä- ja vihannesosaston päällikkö Jarno Sinkkonen ei myönnä HS:lle, että Lidlin ... Jan 19, 2015 · Lidl on seurannut"
+        },
+        {
+          "title": "HS: S-ryhmä laittoi joulun alla nämä tuotteet alennukseen ...",
+          "url": "https://www.iltalehti.fi/talous/a/53f2dd55-f8bd-450e-bd3c-83fb2dbdd106",
+          "snippet": "1 day ago · S-ryhmä ja Lidl myyvät hedelmiä ja vihanneksia 20 prosentin alennuksella, Helsingin Sanomat kertoo. S-ryhmä aloitti oman alekampanjansa viikko sitten maanantaina, Lidl heti perään tiistaina. Lidlin hedelmä- ja vihannesosaston päällikkö Jarno Sinkkonen ei myönnä HS:lle, että Lidlin ..."
+        },
+        {
+          "title": "Lidl-pomon antennit nousivat pystyyn: ”Emme tiedä, mitä S ...S-ryhmä pihistelee – Lidl valtaa lisää tilaa | YleLidl Suomi. Se kannattaa.Ajankohtaista – S-ryhmäFront Page – S-ryhmä",
+          "url": "https://www.is.fi/kotimaa/art-2000000865113.html",
+          "snippet": "Jan 19, 2015 · Lidl on seurannut S-ryhmän ruoka-alea tähän asti vain julkisuuteen tulleiden hintojen perusteella. Sipponen myöntää, että he eivät vielä tiedä, millaisia hinnanalennuksia heille on tulossa. Varmaa kuitenkin on, että hintoja katsotaan lähiaikoina Lidlissäkin suurennuslasin läpi. Jan 21, 2015 · Ruoka-alella on oma hintansa. S-ryhmä vähentää rakentamista ja tulee toimeen vähemmällä väellä. Lidl sen sijaan laajentaa myymäläverkostoaan. Lidl tarjoaa laadukkaan valikoiman kotimaisia ja "
+        },
+        {
+          "title": "S-ryhmä pihistelee – Lidl valtaa lisää tilaa | Yle",
+          "url": "https://yle.fi/a/3-7752682",
+          "snippet": "Jan 21, 2015 · Ruoka-alella on oma hintansa. S-ryhmä vähentää rakentamista ja tulee toimeen vähemmällä väellä. Lidl sen sijaan laajentaa myymäläverkostoaan."
+        },
+        {
+          "title": "Lidl Suomi. Se kannattaa.",
+          "url": "https://www.lidl.fi/",
+          "snippet": "Lidl tarjoaa laadukkaan valikoiman kotimaisia ja kansainvälisiä suosikkeja sinulle, joka haluat tehdä ostoksesi edullisesti ja helposti."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea lähteistä.\n2. **Ristiriidassa olevat väittämät:** Alkuperäinen artikkeli väittää S-ryhmän ja Lidlin ajavan yhteistä \"jättimuutosta\" kulisseissa. Lähteet taas kuvaavat yrityksiä kovina kilpailijoina, jotka seuraavat toistensa hintoja ja taistelevat markkinaosuuksista.\n3. **Puuttuvat tiedot:** Lähteet keskittyvät hintakilpailuun (hedelmien ja vihannesten alennukset), S-ryhmän yhteistyöhön Carrefourin kanssa sekä myymäläverkostojen kehitykseen. Alkuperäisessä artikkelissa mainittua \"jättimuutosta\", alkoholilakia tai lobbausta ei mainita lähteissä lainkaan.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään johdonmukaisia ja käsittelevät kaupan alan kilpailutilannetta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se käyttää klikkiotsikkoa ja sensaatiomaista kieltä (\"kabinettipeli\", \"painostus\"), mutta ei tarjoa konkreettisia faktoja. Toimitettu lähdeaineisto ei tue artikkelin väitteitä, vaan osoittaa yritysten olevan kilpailusuhteessa, ei yhteistyössä lobbaamassa. Artikkeli vaikuttaa harhaanjohtavalta."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-ulkomaiset-kyberrikolliset-aiheuttivat-laajoja-hairioita",
+  "title": "Ulkomaiset kyberrikolliset aiheuttivat laajoja häiriöitä Australian kauppoihin ja virastoihin",
+  "summary": "Australian tiedusteluviranomaiset syyttävät ulkomaisia kyberrikollisia viimeisen kahden viikon aikana lukuisiin yrityksiin ja virastoihin kohdistuneista hyökkäyksistä. Hyökkäykset ovat häirinneet pankkeja, terveydenhuoltoa ja vähittäiskauppaa, ja erityisesti suurin kauppaketju Woolworths on kärsinyt varastoinnin ja kuljetusten häiriöistä, mikä on johtanut tyhjiin hyllyihin. Woolworthsin verkkokauppa on ollut poissa käytöstä kahden viikon ajan, eikä sen odoteta palautuvan ennen uutta vuotta. Pääministeri Anthony Albanese on vakuuttanut hallituksen tekevän kaikkensa toimitusketjujen sujuvuuden varmistamiseksi joulun ja uudenvuoden aikana.",
+  "created_at": "2026-12-22T05:07:14Z",
+  "date": "2026-12-22",
+  "time": "06:00",
+  "published_at": "2026-12-22T06:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_943c5872.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "06:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289516736&src=rss",
+      "text": "Australiassa kauppoja pahasti häirinneistä kyberhyökkäyksistä syytetään ulkomaisia rikollisia.\nAustraliassa lukuisiin yrityksiin ja muun muassa suurten kauppaketjujen järjestelmiin kohdistettujen kyberhyökkäysten takana ei ole valtiollinen toimija. Asiasta kertovat Australian tiedusteluviranomaiset.\nViranomaiset syyttävät hyökkäyksistä ulkomaisia kyberrikollisia, jotka käyttävät hyväkseen satunnaisia löytämiään haavoittuvuuksia.\nAustraliaa ovat häirinneet lukuisat kyberhyökkäykset viimeisten kahden viikon aikana. Niillä on ollut vaikutuksia niin vähittäiskauppaan, pankkeihin, terveydenhuoltoon, palvelualoihin kuin liittovaltion ja osavaltioiden virastoihinkin.\nTyhjiä hyllyjä australialaisessa Woolworths-myymälässä 16. joulukuuta.AFP / Lehtikuva\nWoolworthsin hyllyt tyhjinä\nYksi pahimmin kärsineistä toimijoista on ollut Australian suurin kauppaketju Woolworths, jonka myymälöissä monet hyllyt ovat ammottaneet tyhjyyttään tuotteiden kuljetuksen ja varastoinnin häiriintymisen takia.\nKetjun verkkokauppapalvelut ovat olleet poissa käytöstä jo kahden viikon ajan eivätkä todennäköisesti palaudu ennen uutta vuotta. Muussa toiminnassa on nähty elpymistä viime päivinä.\nAustralian pääministeri Anthony Albanese sanoi tiistaina, että hallitus tekee kaikkensa suojellakseen kuluttajia ja yrittäjiä ja varmistaakseen toimitusketjujen sujuvuuden läpi joulun ja uudenvuoden.",
+      "original_title": "Ruokakauppojen hyllyt tyhjenivät Australiassa – jäljet johtavat kyberrikollisiin (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-22_943c5872.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta viitaten viranomaistietoihin ja pääministerin puheisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta viitaten viranomaistietoihin ja pääministerin puheisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Australia",
+        "url": "https://en.wikipedia.org/wiki/Australia"
+      },
+      {
+        "title": "Woolworth",
+        "url": "https://en.wikipedia.org/wiki/Woolworth"
+      },
+      {
+        "title": "Anthony Albanese",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Albanese"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Australian tiedusteluviranomaisten mukaan kyberhyökkäysten takana ei ole valtiollinen toimija, vaan ulkomaiset kyberrikolliset.",
+        "Australiaa on häirinnyt lukuisia kyberhyökkäyksiä viimeisten kahden viikon aikana.",
+        "Hyökkäykset ovat vaikuttaneet vähittäiskauppaan, pankkeihin, terveydenhuoltoon, palvelualoihin sekä liittovaltion ja osavaltioiden virastoihin.",
+        "Woolworths-kauppaketjun hyllyt ovat tyhjentyneet kuljetusten ja varastoinnin häiriintymisen vuoksi.",
+        "Woolworthsin verkkokauppapalvelut ovat olleet poissa käytöstä kahden viikon ajan."
+      ],
+      "queries": [
+        "Australia cyber attacks foreign cybercriminals",
+        "Australia cyber attacks last two weeks",
+        "Australia cyber attacks retail banks healthcare government",
+        "Woolworths Australia supply chain disruptions",
+        "Woolworths Australia online services outage"
+      ],
+      "results": [
+        {
+          "title": "2026 Australian cyberattacks - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks",
+          "snippet": "Dec 10, 2026 · The wave of cyberattacks increased and escalated in November - December 2026 impacting large Australian retailers including Coles and Woolworths and government departments, as well as various loyalty platforms impacting a wide range of retailers."
+        },
+        {
+          "title": "Supermarkets, banks, government departments: Australia reels ...",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+          "snippet": "Dec 11, 2026 · NAB is among at least 20 Australian companies and two government departments to have fallen victim to a cyber-attack in the past fortnight, including the supermarket giant Woolworths,..."
+        },
+        {
+          "title": "Australian Data Breaches 2026: The Full List | IronSights",
+          "url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+          "snippet": "5 hours ago · Australian data breaches in 2026: the full list. Every data breach, ransomware attack and extortion case disclosed by an Australian organisation this year, in the order it became public. One line per incident, grouped by month, with a source for each. This is the plain reading list."
+        },
+        {
+          "title": "Australia cyber-attacks: what we know so far about the wave ...",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+          "snippet": "4 days ago · By Thursday 10 December, the cyber-attacks had spread to at least 15 Australian companies and one government department, with the federal government urging people to protect themselves in..."
+        },
+        {
+          "title": "Banks, super funds and insurers called to emergency cyber ...",
+          "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+          "snippet": "Dec 10, 2026 · Australia's biggest companies have been called to an emergency briefing with the Australian Signals Directorate and the banking and corporate regulators to address the latest wave of cyber attacks."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat kyberhyökkäysten aallon joulukuussa 2026, kohteina olleet suuret kauppaketjut (Woolworths, Coles), pankit ja valtion virastot sekä hyökkäysten keston (noin kaksi viikkoa).\n2. **Ristiriidat:** Lähteissä ei mainita nimenomaan \"tyhjiä hyllyjä\" tai kuljetushäiriöitä, vaan keskitytään tietomurtoihin ja järjestelmien häiriöihin. Myöskään syyllisten identiteettiä (ulkomaiset rikolliset vs. valtiolliset toimijat) tai pääministeri Albanesen kommentteja ei mainita annetuissa katkelmissa.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita Coles-ketjua tai NAB-pankkia, jotka esiintyvät lähteissä merkittävinä uhreina.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne vahvistavat hyökkäysten laajuuden, ajankohdan ja kohteiden tyypit.\n5. **Yleisarvio:** Artikkeli on osittain luotettava perusfaktojen (ajankohta, kohteet) osalta. Kuitenkin yksityiskohtaiset väitteet hyllyjen tyhjenemisestä ja syyllisten profiilista jäävät lähteiden perusteella vahvistamatta. Artikkeli saattaa liioitella fyysisiä vaikutuksia (tyhjät hyllyt) suhteessa lähteiden kuvaamiin digitaalisiin tietomurtoihin."
+    }
+  }
+}
