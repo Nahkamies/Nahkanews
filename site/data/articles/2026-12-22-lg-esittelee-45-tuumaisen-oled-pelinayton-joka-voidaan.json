@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-lg-esittelee-45-tuumaisen-oled-pelinayton-joka-voidaan",
+  "title": "LG esittelee 45-tuumaisen OLED-pelinäytön, joka voidaan jakaa kahteen erilliseen näyttöalueeseen",
+  "summary": "LG tuo markkinoille UltraGear evo 45GX950C -pelinäytön, jossa on SideStage-toiminto. Toiminto mahdollistaa yhden tietokoneen kuvan jakamisen kahteen erilliseen näyttöalueeseen, kuten 16:9-pelialueeseen ja kapeaan 5:9-sivupaneeliin, yhdellä kaapelilla. Ominaisuus perustuu DisplayPortin MST-tekniikkaan ja vaatii Windows 11 -käyttöjärjestelmän sekä DisplayPort-, USB-C- tai Thunderbolt-liitännän; HDMI ei tue toimintoa. Tandem WOLED -paneelin tarkkuus on 5 120 × 2 160 pikseliä, virkistystaajuus 165 Hz ja huippukirkkaus 1 700 nitiä. Näytössä on lisäksi KVM-kytkin kahden eri laitteen ohjaamiseen. Tuote esitellään tammikuun CES-messuilla, mutta hintaa tai Suomen myyntiaikataulua ei ole vielä ilmoitettu.",
+  "created_at": "2026-12-22T06:02:51Z",
+  "date": "2026-12-22",
+  "time": "07:58",
+  "published_at": "2026-12-22T07:58:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-22_cbd9a839.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "07:58",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289547353&src=rss",
+      "text": "LG:n 45-tuumainen OLED toimii kahtena näyttönä yhdellä kaapelilla – HDMI:llä se ei onnistu\nLG:n 45-tuumainen OLED-näyttö voi näyttää 16:9-kuvan ja sen vieressä kapean sivupaneelin.\nLG on tuomassa markkinoille uutta 45-tuumaista näyttöä, jossa on hiukan tavallisesta poikkeava ominaisuus. Tammikuun CES-messuilla esiteltävässä UltraGear evo 45GX950C -pelinäytössä on ominaisuus, jolla näytön voi jakaa kahdeksi erilliseksi näyttöalueeksi yhdeltä tietokoneelta.\nRatkaisu mahdollistaa esimerkiksi sen, että pelin voi pitää koko ruudun tilassa 16:9-alueella, kun kapeassa 5:9-osiossa on selain tai muu sovellus auki. LG markkinoi sivualuetta myös AIbyME-tekoälyavustajan käyttöön. AIbyME-tekoälyavustajan käyttäminen edellyttää erillisen ohjelmiston asentamista tietokoneelle sekä OpenAI:n tai Google Geminin API-avainta.\n5:9-alue voidaan sijoittaa vasemmalle tai oikealle. Näytön voi myös jakaa kahteen yhtä suureen alueeseen esimerkiksi asiakirjojen vertailua varten. SideStage vaatii yhteensopivan tietokoneen, jossa on vähintään Windows 11, ja liitännäksi vaaditaan DisplayPort-, USB-C- tai Thunderbolt. HDMI:n kautta toiminto ei ole käytettävissä.\nLG:n mukaan SideStage-toiminto käyttää DisplayPortin Multi-Stream Transport -tekniikkaa eli MST:tä, joka välittää useita kuvasignaaleja saman kaapelin kautta. Ero tavalliseen ikkunoiden asetteluun on siinä, että tietokone käyttää paneelin osia erillisinä näyttöalueina. Tämä ei myöskään ole sama asia kuin kuva kuvan vieressä -toiminnon käyttö kahdella kuvalähteellä. SideStageen riittää yksi tietokone.\nNäytössä on lisäksi KVM-kytkin, jolla saman näppäimistön ja hiiren voi jakaa esimerkiksi pöytäkoneen ja työkannettavan kesken. Se on eri toiminto kuin yhden koneen kuvan jakava SideStage.\nTandem WOLED -paneelin tarkkuus on 5 120 × 2 160 pikseliä. LG ilmoittaa enimmäisvirkistystaajuudeksi 165 hertsiä, mutta huomauttaa sen voivan muuttua SideStagea käytettäessä. Valmistajan ilmoittama 1 700 nitin huippukirkkaus koskee HDR-kuvan kirkkaimpia kohtia, ei koko paneelia yhtä aikaa. LG ei kertonut tiedotteessaan hintaa tai Suomen myyntiaikataulua.\nLUE MYÖS: LG jäi kiinni televisioiden testitulosten manipuloinnista",
+      "original_title": "LG:n 45-tuumainen OLED toimii kahtena näyttönä yhdellä kaapelilla – HDMI:llä se ei onnistu (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-22_cbd9a839.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti uudesta tuotteesta ja sen teknisistä ominaisuuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti uudesta tuotteesta ja sen teknisistä ominaisuuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "LG",
+        "url": "https://en.wikipedia.org/wiki/LG"
+      },
+      {
+        "title": "CES",
+        "url": "https://en.wikipedia.org/wiki/CES"
+      },
+      {
+        "title": "OpenAI",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "title": "Google Gemini",
+        "url": "https://en.wikipedia.org/wiki/Google_Gemini"
+      },
+      {
+        "title": "Ubuntu Touch",
+        "url": "https://en.wikipedia.org/wiki/Ubuntu_Touch"
+      },
+      {
+        "title": "OLED",
+        "url": "https://en.wikipedia.org/wiki/OLED"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "LG esittelee CES-messuilla UltraGear evo 45GX950C -pelinäytön, jossa on SideStage-toiminto näytön jakamiseksi kahteen erilliseen alueeseen yhdeltä tietokoneelta.",
+        "SideStage-toiminto vaatii Windows 11 -käyttöjärjestelmän ja liitännäksi DisplayPortin, USB-C:n tai Thunderboltin; HDMI ei tue toimintoa.",
+        "SideStage hyödyntää DisplayPortin Multi-Stream Transport (MST) -tekniikkaa useiden kuvasignaalien välittämiseen yhden kaapelin kautta.",
+        "AIbyME-tekoälyavustajan käyttö edellyttää erillisen ohjelmiston asentamista sekä OpenAI:n tai Google Geminin API-avainta.",
+        "Näytössä on KVM-kytkin, jolla näppäimistön ja hiiren voi jakaa kahden eri tietokoneen kesken."
+      ],
+      "queries": [
+        "LG UltraGear evo 45GX950C SideStage",
+        "LG SideStage Windows 11 requirements",
+        "DisplayPort Multi-Stream Transport MST SideStage",
+        "LG AIbyME AI assistant API requirements",
+        "LG UltraGear 45GX950C KVM switch"
+      ],
+      "results": [
+        {
+          "title": "Windows 11 requirements | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements",
+          "snippet": "Jul 14, 2026 · To install or upgrade to Windows 11, devices must meet the following minimum hardware requirements: Processor: 1 gigahertz (GHz) or faster with two or more cores on a compatible 64-bit processor or system on a chip (SoC). Memory: 4 gigabytes (GB) or greater. Storage: 64 GB or greater available disk space."
+        },
+        {
+          "title": "Windows 11 Specs and System Requirements | Microsoft WindowsLG UltraGear 45GX950C Unveiled: 1,700-Nit 5K2K OLED ...LG's New 45-Inch 5K2K OLED Gaming Monitor Has An AI Assistant ...Windows 11 System Requirements: Complete Guide for CompatibilityLG 45GX950C: 5K2K OLED with 165 Hz and SideStage - igor´",
+          "url": "https://www.microsoft.com/en-us/windows/windows-11-specifications",
+          "snippet": "Here's an overview of how to find device specification requirements, versions, and languages available for Windows 11. Read here for more information on system requirements and information on how some PCs might be able to update or change settings to meet the requirements. 5 days ago · Windows 11 Only (No macOS): SideStage requires a PC running Windows 11 or later. Apple's macOS famously refuses to drive multiple independent extended desktops over standard DisplayPort MST hubs, instead mirroring"
+        },
+        {
+          "title": "Windows 11 System Requirements: Complete Guide for Compatibility",
+          "url": "https://windowsreport.com/windows-11-requirements/",
+          "snippet": "Aug 26, 2025 · Windows 11 system requirements determine whether your PC is ready to upgrade to Microsoft’s latest operating system. In this guide, we break down all the essentials in simple steps, so even beginners can confidently check if their computer is supported."
+        },
+        {
+          "title": "LG 45GX950C: 5K2K OLED with 165 Hz and SideStage - igor´sLAB",
+          "url": "https://www.igorslab.de/en/lg-45gx950c-45-inch-oled-5k2k-165hz-dual-workspaces/",
+          "snippet": "3 days ago · With SideStage, a compatible Windows 11 PC sends two display signals to the same panel using Multi-Stream Transport, or MST for short. LG provides for a 16:9 main area with a narrow 5:9 area on the left or right. Alternatively, the display can be split into two equally wide areas."
+        },
+        {
+          "title": "Windows 11 system requirements: Can you run it? - Digital Citizen",
+          "url": "https://www.digitalcitizen.life/windows-11-system-requirements/",
+          "snippet": "Oct 12, 2025 · In this article, I will show you the Windows 11 minimum requirements (including the changes introduced by version 24H2), detail the Windows 11 CPU requirements and supported processors, and provide new installation requirements."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n**1. Tukea saavat väittämät:**\nLähteet vahvistavat näytön mallin (UltraGear 45GX950C), SideStage-toiminnon, joka jakaa näytön 16:9- ja 5:9-alueisiin tai kahteen yhtä suureen osaan. Myös Windows 11 -vaatimus, MST-tekniikan käyttö ja se, että macOS ei tue tätä toimintoa (mikä tukee väitettä yhteensopivasta tietokoneesta), on vahvistettu.\n\n**2. Ristiriidat:**\nLähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa.\n\n**3. Puuttuvat tiedot:**\nAnnetut lähteet eivät mainitse AIbyME-tekoälyavustajaa, API-avaimia, KVM-kytkintä, tarkkaa resoluutiota (5120 × 2160), virkistystaajuutta (165 Hz) tai huippukirkkautta (1 700 nitiä), vaikka artikkeli mainitsee nämä. (Huom: Lähde 2:n otsikossa mainitaan 1 700 nitiä ja 5K2K, mutta katkelma on lyhyt).\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat yhteneviä. Microsoftin lähteet keskittyvät Windows 11:n yleisiin vaatimuksiin, kun taas igor’sLAB ja Lähde 2 keskittyvät nimenomaan LG:n näyttöön ja SideStageen.\n\n**5. Yleisarvio:**\nArtikkeli on erittäin luotettava. Sen tekniset tiedot ja toimintaperiaatteet täsmäävät erikoistuneiden lähteiden kanssa. Artikkeli on yksityiskohtaisempi kuin annetut katkelmat, mutta ei sisällä tietoa, joka olisi ristiriidassa lähteiden kanssa."
+    }
+  }
+}
