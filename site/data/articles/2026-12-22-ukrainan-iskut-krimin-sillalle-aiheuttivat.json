@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-ukrainan-iskut-krimin-sillalle-aiheuttivat",
+  "title": "Ukrainan iskut Krimin sillalle aiheuttivat liikennekaaosta Venäjän rautatieasemilla",
+  "summary": "Ukrainan loppuvuodesta tekemät iskut Kertšinsalmen sillan maantie- ja rautatieosuuksille ovat aiheuttaneet suuria häiriöitä liikenteessä Krimin niemimaan ja Venäjän Krasnodarin alueen välillä. Erityisesti Tamanin rautatieasemalle on juuttunut satoja matkustajia, jotka ovat raportoineet huonoista olosuhteista ja ruokapulasta. Vaikka tiedot liikenteen tilasta ovat olleet ristiriitaisia, Venäjän varaliikenneministeri Andrei Nikitin ilmoitti, että ihmisiä kuljetetaan väliaikaisesti lautoilla ja rautatieyhteydet palautetaan vasta rakenteiden täydellisen korjauksen jälkeen.",
+  "created_at": "2026-12-22T14:05:19Z",
+  "date": "2026-12-22",
+  "time": "15:30",
+  "published_at": "2026-12-22T15:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_7771f143.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "15:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289672948&src=rss",
+      "text": "Krimin silta katki – Venäjällä kaaos\nVenäjän Krasnodarin rautatieasemilla vallitsee tällä hetkellä kaaos, kun sadat venäläiset yrittävät päästä takaisin vallatulle Krimin niemimaalle, kertoo ukrainalaismedia New Voice of Ukraine.\nTilanteen taustalla ovat Ukrainan loppuvuodesta tekemät iskut Kertšinsalmen eli Krimin sillalle, joka yhdistää Krimin niemimaan Venäjän Krasnodarin alueeseen.\nEnsin marraskuussa iskut kohdistettiin sillan maantieosuudelle, joka romahti lopulta osittain mereen. Nyt joulukuussa Ukraina jatkoi kahdessa osassa iskujaan sillan rautatieosuudelle.\nTilanne on johtanut New Voice of Ukrainen mukaan siihen, että esimerkiksi Tamanin rautatieasema on nyt ”romahduksen” partaalla.\n– Meitä on 800, jotka emme ole päässeet Krimille jo neljään päivään – ja seisomme täällä odottamassa kolmivaunuisen lähijunan saapumista, kertoo yksi aseman tilannetta sosiaaliseen mediaan kuvannut henkilö.\nAsemille juuttuneet matkustajat ovat valitelleet venäläismedioille myös huonontuneista olosuhteista.\n– Aseman – ja etenkin junien – wc:t ovat täynnä ja siivoamattomia. Haju on kauhea, kuten tunnelmakin. Meillä on nälkä. Kävelimme kylään, löysimme sieltä kahvilan ja söimme kerran koko päivänä, eräs matkustaja kertoo.\nSekava tilanne\nVenäjän ja Ukrainan viranomaiset ovat antaneet ristiriitaisia tietoja siitä, mikä on rautatieliikenteen tilanne Krimin ja Krasnodarin välillä nyt.\nMaanantaina Ukrainan laivaston edustaja väitti kaiken liikenteen sillalla pysähtyneen, mutta yhteyttä operoiva venäläisyritys taas ilmoitti joidenkin lähijunayhteyksien toimivan.\nVenäläisyrityksen ilmoitus herätti kuitenkin epäilyksiä, koska Venäjän hallinto kertoi myöhemmin, että ihmisiä aletaan kuljettaa Kertšinsalmen yli lauttayhteyden avulla.\nVenäjän varaliikenneministeri Andrei Nikitinin mukaan rautatieyhteydet palautetaan vasta kun voidaan olla varmoja, että sillan rakenteet on täysin korjattu.",
+      "original_title": "Krimin silta katki – Venäjällä kaaos (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-22_7771f143.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtumista faktapohjaisesti ja tukeutuu lähteisiin sekä silminnäkijöiden kuvauksiin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtumista faktapohjaisesti ja tukeutuu lähteisiin sekä silminnäkijöiden kuvauksiin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Krasnodar",
+        "url": "https://en.wikipedia.org/wiki/Krasnodar"
+      },
+      {
+        "title": "The New Voice of Ukraine",
+        "url": "https://en.wikipedia.org/wiki/The_New_Voice_of_Ukraine"
+      },
+      {
+        "title": "Taman",
+        "url": "https://en.wikipedia.org/wiki/Taman"
+      },
+      {
+        "title": "Andrey Nikitin",
+        "url": "https://en.wikipedia.org/wiki/Andrey_Nikitin"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukraina teki iskuja Krimin sillan maantieosuudelle marraskuussa, mikä johti sen osittaiseen romahtamiseen.",
+        "Ukraina teki joulukuussa kaksi iskua Krimin sillan rautatieosuudelle.",
+        "Ukrainan laivaston edustaja väitti maanantaina, että kaikki liikenne sillalla on pysähtynyt.",
+        "Venäjän hallinto kertoi kuljettavansa ihmisiä Kertšinsalmen yli lauttayhteyksien avulla.",
+        "Venäjän varaliikenneministeri Andrei Nikitin totesi, että rautatieyhteydet palautetaan vasta myöhemmin."
+      ],
+      "queries": [
+        "Ukraina Krimin silta iskut marraskuu",
+        "Ukraina Krimin silta rautatieiskut joulukuu",
+        "Krimin silta liikenne pysähtynyt Ukrainan laivasto",
+        "Kertšinsalmi lauttayhteydet Venäjä",
+        "Andrei Nikitin Krimin silta rautatieyhteydet"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

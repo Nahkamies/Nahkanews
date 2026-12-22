@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-xboxin-laaja-palvelukatkos-esti-pelaajia-kirjautumasta-ja",
+  "title": "Xboxin laaja palvelukatkos esti pelaajia kirjautumasta ja käyttämästä pelejään joulun alla",
+  "summary": "Microsoftin Xbox-palvelut kärsivät tiistaina laajasta käyttökatkosta, joka alkoi Yhdysvaltain itärannikon aamuna ja vaikutti kaikkiin konsoleihin sekä pilvipelaamiseen ja sovelluksiin eri alustoilla. Häiriö iski erityisesti tili- ja profiilitoimintoihin, mikä esti käyttäjiä kirjautumasta sisään ja pääsemästä käsiksi ostamiinsa peleihin ja sovelluksiin. Downdetector-sivustolle tuli tuhansia ilmoituksia ongelmista, ja vaikka Xbox ilmoitti tutkivansa vikaa, syytä ei julkistettu. Tapaus herätti keskustelua kyberturvallisuudesta sekä digitaalisten lisenssien riippuvuudesta verkkoyhteyksistä.",
+  "created_at": "2026-12-22T14:07:19Z",
+  "date": "2026-12-22",
+  "time": "15:06",
+  "published_at": "2026-12-22T15:06:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-22_315fa6bc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-22",
+      "time": "15:06",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3289671443&src=rss",
+      "text": "Xboxin palvelukatkos herättää huolta digitaalisista oikeuksista ja kyberturvallisuudesta joulun alla\nJulkaistu:\nMicrosoftin Xbox-palvelut kärsivät tiistaina laajasta käyttökatkosta vain muutama päivä ennen joulua. Häiriö alkoi aamulla Yhdysvaltain itärannikon aikaan, kun pelaajat alkoivat raportoida ongelmista kirjautumisessa. Osa käyttäjistä ei päässyt lainkaan Xbox-profiiliinsa, ja jo sisäänkirjautuneita heitettiin ulos palvelusta kesken käytön.\nKatkos vaikutti erityisesti tili- ja profiilitoimintoihin, mikä esti kirjautumista vaativien palveluiden käytön. Tämä tarkoitti, että suurin osa peleistä, sovelluksista ja sosiaalisista ominaisuuksista oli poissa käytöstä. Häiriö koski kaikkia Xbox-konsoleita sekä pilvipelaamista ja Xbox-sovelluksia Windows-, Apple- ja Android-laitteilla. Downdetector-sivusto vastaanotti tuhansia ilmoituksia ongelmista, etenkin pelien käynnistämisessä ja palvelinyhteyksissä.\nXbox kertoi X-palvelussa ja tilannesivullaan tutkivansa vikaa ja pyrkivänsä palauttamaan palvelut mahdollisimman pian, mutta ei kommentoinut syytä. Käyttäjien turhautuminen purkautui verkossa, ja osa epäili kyberhyökkäystä tai kritisoi toistuvia katkoksia juuri juhlapyhien alla. Katkos nosti jälleen esiin huolen siitä, kuinka vahvasti digitaaliset pelit ja lisenssit ovat sidottuja verkon toimivuuteen, kun osa pelaajista ei päässyt käsiksi edes ostamiinsa peleihin.\n- An Xbox outage is stopping users from playing most games Engadget\n- Major Xbox outage stops some gamers from logging in and playing games BBC News\n- Microsoft suffers major outage as Xbox Live goes down just days before Christmas Mail Online\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "Xboxin palvelukatkos herättää huolta digitaalisista oikeuksista ja kyberturvallisuudesta joulun alla (Uutiskooste / Pelit)",
+      "file": "highfilifestyle_2026-12-22_315fa6bc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on automaattisesti luotu uutiskooste, joka raportoi faktapohjaisesti tapahtuneesta palvelukatkoksesta ja sen vaikutuksista ilman kirjoittajan omaa mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on automaattisesti luotu uutiskooste, joka raportoi faktapohjaisesti tapahtuneesta palvelukatkoksesta ja sen vaikutuksista ilman kirjoittajan omaa mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Xbox",
+        "url": "https://en.wikipedia.org/wiki/Xbox"
+      },
+      {
+        "title": "Microsoft",
+        "url": "https://en.wikipedia.org/wiki/Microsoft"
+      },
+      {
+        "title": "Downdetector",
+        "url": "https://en.wikipedia.org/wiki/Downdetector"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      },
+      {
+        "title": "Engadget",
+        "url": "https://en.wikipedia.org/wiki/Engadget"
+      },
+      {
+        "title": "BBC News",
+        "url": "https://en.wikipedia.org/wiki/BBC_News"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Microsoftin Xbox-palveluissa oli tiistaina laaja käyttökatkos.",
+        "Häiriö alkoi Yhdysvaltain itärannikon ajassa aamulla.",
+        "Katkos vaikutti tili- ja profiilitoimintoihin, mikä esti kirjautumisen ja pääsyn peleihin sekä sovelluksiin.",
+        "Häiriö koski Xbox-konsoleita, pilvipelaamista sekä Xbox-sovelluksia Windows-, Apple- ja Android-laitteilla.",
+        "Downdetector-sivusto vastaanotti tuhansia ilmoituksia ongelmista."
+      ],
+      "queries": [
+        "Microsoft Xbox service outage Tuesday",
+        "Xbox outage US East Coast morning",
+        "Xbox account profile login issues",
+        "Xbox cloud gaming app outage Windows Apple Android",
+        "Downdetector Xbox outage reports"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

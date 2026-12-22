@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-hongkongilainen-demokratia-aktivisti-jimmy-lai-on",
+  "title": "Hongkongilainen demokratia-aktivisti Jimmy Lai on joutunut sairaalaan",
+  "summary": "Hongkongilainen mediamoguli ja demokratia-aktivisti Jimmy Lai on joutunut sairaalaan, kertoo paikallinen media. 79-vuotias Lai on ollut vankeudessa vuodesta 2020 lähtien, ja helmikuussa hänet tuomittiin 20 vuodeksi vankeuteen valtion vastaisesta toiminnasta Kiinan turvallisuuslain nojalla. Lain terveydentila on herättänyt aiemmin huolta, sillä hän on kärsinyt muun muassa diabeteksesta, kohonneesta verenpaineesta ja merkittävästä painonlaskusta. Syyttäjien mukaan Laita on pidetty eristyssellissä hänen omasta toiveestaan, mutta hänen nykyisestä kunnostaan tai sairaalan sijainnista ei ole tarkempaa tietoa.",
+  "created_at": "2026-12-22T14:14:25Z",
+  "date": "2026-12-22",
+  "time": "10:55",
+  "published_at": "2026-12-22T10:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_ca8e6d5b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "10:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289593451&src=rss",
+      "text": "Hongkongilainen demokratia-aktivisti ja mediamoguli Jimmy Lai on joutunut sairaalaan, kertoo paikallinen media. 79-vuotias Lai tuomittiin helmikuussa 20 vuoden vankeusrangaistukseen valtion vastaisesta toiminnasta.\nLain kunnosta tai sijainnista ei ole tietoa. Lain kunto on herättänyt aiemminkin huolta. Tammikuussa Lain asianajaja kertoi hänen laihtuneen yli 10 kiloa kuluneen vuoden aikana. Lain kerrottiin kärsineen kohonneesta verenpaineesta, diabeteksesta sekä näköä ja alaraajoja koskevista ongelmista.\nSyyttäjien mukaan Laita on pidetty eristyssellissä häirinnän välttämiseksi hänen omasta toiveestaan.\nHongkongilainen Lai on ollut telkien takana vuodesta 2020, jolloin hänet pidätettiin Kiinan masinoiman uuden turvallisuuslain nojalla.",
+      "original_title": "Hongkongin demokratia-aktivisti Jimmy Lai on joutunut sairaalaan (Yle)",
+      "file": "highfiulkomaat_2026-12-22_ca8e6d5b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Jimmy Lai",
+        "url": "https://en.wikipedia.org/wiki/Jimmy_Lai"
+      },
+      {
+        "title": "Hong Kong",
+        "url": "https://en.wikipedia.org/wiki/Hong_Kong"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jimmy Lai on joutunut sairaalaan.",
+        "Jimmy Lai tuomittiin helmikuussa 20 vuoden vankeusrangaistukseen valtion vastaisesta toiminnasta.",
+        "Jimmy Lai on laihtunut yli 10 kiloa vuoden 2023 ja 2024 välisenä aikana.",
+        "Jimmy Lai on kärsinyt kohonneesta verenpaineesta, diabeteksesta sekä näkö- ja alaraajavaivoista.",
+        "Jimmy Lai on ollut vangittuna vuodesta 2020 lähtien."
+      ],
+      "queries": [
+        "Jimmy Lai hospitalization",
+        "Jimmy Lai 20 year sentence state security",
+        "Jimmy Lai weight loss 2023 2024",
+        "Jimmy Lai health conditions diabetes hypertension",
+        "Jimmy Lai detention since 2020"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

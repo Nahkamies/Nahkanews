@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-yhdysvaltain-kongressi-hyvaksyi-siruteknologian-2",
+  "title": "Yhdysvaltain kongressi hyväksyi siruteknologian vientirajoitusten tiukentamisen",
+  "summary": "Yhdysvaltain edustajainhuone hyväksyi maanantaina äänin 331–0 senaatin aiemmin hyväksymät lakiesitykset, joilla tiukennetaan tekoälyteknologian kannalta kriittisten sirujen vientirajoituksia. Toimenpiteet ovat herättäneet vastustusta EU:ssa ja Kiinassa, joka on uhannut ryhtyä päättäväisiin toimiin. Rajoitukset vaativat vielä presidentti Donald Trumpin hyväksynnän, mutta hän on aiemmin vastustanut tekoälyteknologian rajoituksia ja voi käyttää veto-oikeuttaan.",
+  "created_at": "2026-12-22T14:09:56Z",
+  "date": "2026-12-22",
+  "time": "14:40",
+  "published_at": "2026-12-22T14:40:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_e26dd093.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "14:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289658383&src=rss",
+      "text": "Yhdysvalloissa päättäjät ovat hyväksyneet lakiesityksiä, joiden tavoitteena on tiukentaa tekoälyteknologian kannalta ratkaisevan tärkeiden sirujen vientirajoituksia.\nKiina on ilmoittanut, että maa ryhtyy päättäväisiin toimiin, jos vientirajoitukset menevät läpi. Rajoituksilla voi olla vaikutusta myös muihin maihin, ja EU on esimerkiksi vastustanut toimenpiteitä.\nEdustajainhuone hyväksyi rajoitustoimet maanantaina äänin 331–0. Lakiesitykset hyväksyttiin senaatissa jo viime viikon puolella.\nVientirajoitukset vaativat vielä Yhdysvaltain presidentin Donald Trumpin hyväksynnän. Trump on vastustanut tekoälyteknologiaan liittyviä rajoituksia ja voi käyttää veto-oikeuttaan lakiesityksiä vastaan.",
+      "original_title": "Yhdysvalloissa päättäjät hyväksyivät siruteknologian vientirajoituksien tiukentamisen (Yle)",
+      "file": "highfipolitiikka_2026-12-22_e26dd093.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista lakiesitysten hyväksymisistä ja osapuolten kannoista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista lakiesitysten hyväksymisistä ja osapuolten kannoista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain päättäjät ovat hyväksyneet lakiesitykset tekoälysirujen vientirajoitusten tiukentamiseksi.",
+        "Yhdysvaltain edustajainhuone hyväksyi rajoitustoimet maanantaina äänin 331–0.",
+        "Lakiesitykset hyväksyttiin Yhdysvaltain senaatissa edellisen viikon aikana.",
+        "EU on vastustanut kyseisiä vientirajoitustoimenpiteitä.",
+        "Lakiesitykset vaativat vielä presidentti Donald Trumpin hyväksynnän tullakseen voimaan."
+      ],
+      "queries": [
+        "US AI chip export restrictions legislation",
+        "US House of Representatives AI chip vote 331-0",
+        "US Senate AI chip export restrictions",
+        "EU opposition US AI chip export restrictions",
+        "Donald Trump AI chip export legislation approval"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-talvimyrskyt-aiheuttavat-satoja-lentoperuutuksia-ja",
+  "title": "Talvimyrskyt aiheuttavat satoja lentoperuutuksia ja sähkökatkoja Yhdysvalloissa joululiikenteen kiihtyessä",
+  "summary": "Voimakkaat vesi- ja lumisateet ovat aiheuttaneet merkittäviä häiriöitä Yhdysvaltain lentoliikenteessä, ja tiistaina peruttiin yli 800 lentoa. Myrsky on aiheuttanut kymmenien tuhansien sähkökatkoja länsirannikolla ja pysäyttänyt liikennettä muun muassa Seattlen lentoasemalla. Sääolosuhteiden ennustetaan leviävän joulumatkustusviikolla Keskilänteen ja itäosiin, mikä uhkaa miljoonien matkustajien suunnitelmia. Useat lentoyhtiöt tarjoavat ilmaisia lippujen vaihtoja, ja vastaavia lumisateita on varoitettu myös Kanadassa.",
+  "created_at": "2026-12-22T14:05:43Z",
+  "date": "2026-12-22",
+  "time": "15:25",
+  "published_at": "2026-12-22T15:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_bd5cbb87.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "15:25",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289671683&src=rss",
+      "text": "Yhdysvalloissa joululiikenne takkuaa lentoliikenteen myöhästymisten ja peruutusten vuoksi, kertoo BBC. Tiistaina yhteensä yli 800 saapuvaa ja lähtevää lentoa on peruttu. Lentoliikenteessä on ollut häiriöitä voimakkaan sateen tai lumentulon vuoksi. Länsirannikolla kymmenet tuhannet ovat ilman sähköjä myrskyn vuoksi.\nCNN:n mukaan talvimyrsky uhkaa jo miljoonien joulumatkustamista. Useat lentoyhtiöt ovat ilmoittaneet, että matkustajat voivat vaihtaa ilmaiseksi lippunsa toiselle lennolle.\nMaanantaina voimakkaat vesi- ja lumisateet pysäyttivät liikennettä Seattlen lentoasemalla Yhdysvaltain luoteisosassa.\nEnnusteiden mukaan vaikeat sääolosuhteet ulottuvat joulumatkustusviikolla myös Keskilänteen ja Yhdysvaltain itäosiin.\nMyös Kanadassa on varoitettu voimakkaasta lumisateesta, joka tuo osaan maata 20-30 senttimetriä lunta.",
+      "original_title": "Satoja lentoja myöhässä Yhdysvalloissa joululiikenteen kiihtyessä (Yle)",
+      "file": "highfiulkomaat_2026-12-22_bd5cbb87.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti ajankohtaisesta tapahtumasta, joka perustuu uutistoimistojen tiedotteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti ajankohtaisesta tapahtumasta, joka perustuu uutistoimistojen tiedotteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tiistaina Yhdysvalloissa peruttiin yhteensä yli 800 saapuvaa ja lähtevää lentoa.",
+        "Länsirannikolla kymmenet tuhannet ihmiset ovat ilman sähköjä myrskyn vuoksi.",
+        "Maanantaina vesi- ja lumisateet pysäyttivät liikennettä Seattlen lentoasemalla.",
+        "Useat lentoyhtiöt ovat sallineet lippujen ilmaisen vaihdon toiselle lennolle.",
+        "Kanadassa on varoitettu voimakkaasta lumisateesta, joka tuo osaan maata 20–30 senttimetriä lunta."
+      ],
+      "queries": [
+        "US flight cancellations Tuesday",
+        "US West Coast power outages storm",
+        "Seattle airport traffic water snow Monday",
+        "airlines free flight rebooking storm",
+        "Canada heavy snowfall warning 20-30 cm"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

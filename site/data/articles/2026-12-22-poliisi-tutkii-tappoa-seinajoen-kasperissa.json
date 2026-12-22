@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-poliisi-tutkii-tappoa-seinajoen-kasperissa",
+  "title": "Poliisi tutkii tappoa Seinäjoen Kasperissa",
+  "summary": "Poliisi tutkii perjantaina 18.12. Seinäjoen Kasperin kaupunginosassa tapahtunutta epäiltyä henkirikosta tappona. Hätäkeskuksen hälytyksen jälkeen poliisi löysi kerrostaloasunnosta elottoman miehen, joka kuoli elvytysyrityksistä huolimatta. Tapahtumapaikalla ulkoa kiinniotettu mies vangittiin Etelä-Pohjanmaan käräjäoikeudessa tiistaina 22.12. todennäköisin syin taposta epäiltynä. Poliisi on suorittanut teknistä ja taktista tutkintaa, ja esitutkinta on edelleen kesken.",
+  "created_at": "2026-12-22T14:03:02Z",
+  "date": "2026-12-22",
+  "time": "15:45",
+  "published_at": "2026-12-22T15:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_4fc812de.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "15:45",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289678356&src=rss",
+      "text": "Poliisi tutkii epäiltyä henkirikosta Seinäjoella.\nRikoksen epäillään tapahtuneen Kasperin kaupunginosassa perjantaina 18.12. Tällä hetkellä tapausta tutkitaan tappona.\nHätäkeskus hälytti poliisin perjantaina Kasperiin hengen ja terveyden suojaan liittyvän tehtävän vuoksi. Tapahtumapaikalla poliisi tapasi ulkona miehen, jonka voinnin myös ensihoito tarkasti.\nTehtävän yhteydessä poliisi tarkasti kerrostaloasunnon, josta löytyi eloton mies. Mies kuoli tapahtumapaikalla elvytysyrityksistä huolimatta.\nPoliisi otti ulkona tavatun miehen kiinni. Etelä-Pohjanmaan käräjäoikeus vangitsi miehen todennäköisin syin taposta epäiltynä tiistaina 22.12.\nPoliisi teki viikonlopun aikana teknistä ja taktista tutkintaa tapahtumien selvittämiseksi. Esitutkinta jatkuu edelleen.",
+      "original_title": "Epäilty henkirikos Seinäjoella (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_4fc812de.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Seinäjoki",
+        "url": "https://en.wikipedia.org/wiki/Sein%C3%A4joki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi tutkii epäiltyä henkirikosta Seinäjoen Kasperin kaupunginosassa.",
+        "Rikoksen epäillään tapahtuneen perjantaina 18.12.",
+        "Kerrostaloasunnosta löytyi eloton mies, joka kuoli tapahtumapaikalla.",
+        "Poliisi otti tapahtumapaikalla ulkoa tavatun miehen kiinni.",
+        "Etelä-Pohjanmaan käräjäoikeus vangitsi miehen taposta epäiltynä tiistaina 22.12."
+      ],
+      "queries": [
+        "henkirikos Seinäjoki Kasperi joulukuu 2020",
+        "Seinäjoki Kasperi kuollut mies 18.12.",
+        "Etelä-Pohjanmaan käräjäoikeus tappo vangitseminen 22.12."
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
