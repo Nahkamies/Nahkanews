@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-donald-trumpin-unelias-olemus-herattaa-keskustelua",
+  "title": "Donald Trumpin unelias olemus herättää keskustelua sosiaalisessa mediassa",
+  "summary": "Yhdysvaltain presidentti Donald Trump (80) on herättänyt kritiikkiä videolla, jossa hän vaikuttaa uneliaalta Trump Accounts -aloitteen esittelytilaisuudessa maanantaina. Samankaltaista torkahtelua on havaittu myös viime viikon G20-huippukokouksessa Miamissa. Trumpin terveydentilaa on kyseenalaistettu myös käsien mustelmien ja nilkkojen turvotuksen vuoksi, joita Valkoinen talo on selittänyt aspiriinin käytöllä, kättelemisellä ja kroonisella laskimoiden vajaatoiminnalla.",
+  "created_at": "2026-12-22T20:06:49Z",
+  "date": "2026-12-22",
+  "time": "21:15",
+  "published_at": "2026-12-22T21:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_560e6d2d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "21:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289770017&src=rss",
+      "text": "Kiusallinen video leviää – Onko Trumpilla kaikki hyvin?\nYhdysvaltain presidentillä Donald Trumpilla, 80, vaikutti olevan jälleen kerran vaikeuksia pysyä hereillä, The Daily Beast kertoo.\nTrump vaikutti varsin uneliaalta maanantaina järjestetyssä tilaisuudessa, jossa esiteltiin presidentin yhdysvaltalaislapsille sijoitustilejä avaavaa Trump Accounts -aloitetta.\nTrump myös selasi tilaisuuden aikana kansiotaan kovaäänisesti muiden puhuessa.\nYllä oleva video tilaisuudesta onkin herättänyt arvostelua sosiaalisessa mediassa.\n– Mies, joka kutsui [Yhdysvaltain entistä presidenttiä Joe] Bidenia ”uneliaaksi Joeksi”, nukkuu itse puhujakorokkeella, yksi viestipalvelu X:n käyttäjä kirjoittaa.\n– Viekää hänet vanhainkotiin, toinen käyttäjä veistelee.\nKyse ei ole ensimmäisestä kerrasta, kun Trumpin unelias olemus herättää huomiota.\nTrump näytti torkahtelevan useaan otteeseen myös viime viikolla Floridan Miamissa järjestettyä G20-huippukokousta seuratessaan.\nToisella kaudellaan olevan Trumpin terveydentila onkin herättänyt kysymyksiä. Huomiota ovat herättäneet muun muassa Trumpin käsissä esiintyneet mustelmat sekä turvonneet nilkat.\nValkoinen talo on selittänyt mustelmia päivittäisellä aspiriinin käytöllä ja sillä, että Trump kättelee paljon ihmisiä. Nilkkojen turvotusta on selitetty puolestaan kroonisella laskimoiden vajaatoiminnalla.",
+      "original_title": "Kiusallinen video leviää – Onko Trumpilla kaikki hyvin? (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-22_560e6d2d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi tapahtumasta, vaan tulkitsee videon sisältöä (\"vaikutti olevan vaikeuksia\"), nostaa esiin laajempia terveydentilaan liittyviä kysymyksiä ja yhdistelee eri havaintoja kokonaisuudeksi.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi tapahtumasta, vaan tulkitsee videon sisältöä (\"vaikutti olevan vaikeuksia\"), nostaa esiin laajempia terveydentilaan liittyviä kysymyksiä ja yhdistelee eri havaintoja kokonaisuudeksi."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Joe Biden",
+        "url": "https://en.wikipedia.org/wiki/Joe_Biden"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump vaikutti uneliaalta Trump Accounts -aloitteen esittelytilaisuudessa maanantaina.",
+        "Donald Trump selasi kansiotaan kovaäänisesti muiden puhuessa kyseisessä tilaisuudessa.",
+        "Donald Trump näytti torkahtelevan useaan otteeseen Floridan Miamissa järjestetyssä G20-huippukokouksessa viime viikolla.",
+        "Donald Trumpin käsissä on esiintynyt mustelmia ja hänen nilkkansa ovat olleet turvonneet.",
+        "Valkoinen talo on selittänyt mustelmat aspiriinin käytöllä ja kättelemisellä sekä nilkkojen turvotuksen kroonisella laskimoiden vajaatoiminnalla."
+      ],
+      "queries": [
+        "Donald Trump Trump Accounts presentation behavior",
+        "Donald Trump Miami G20 summit sleep",
+        "Donald Trump bruises swollen ankles",
+        "White House Donald Trump aspirin venous insufficiency"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

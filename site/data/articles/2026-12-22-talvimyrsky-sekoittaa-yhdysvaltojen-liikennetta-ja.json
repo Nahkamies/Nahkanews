@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-talvimyrsky-sekoittaa-yhdysvaltojen-liikennetta-ja",
+  "title": "Talvimyrsky sekoittaa Yhdysvaltojen liikennettä ja sähköverkkoja joulun alla",
+  "summary": "Voimakas talvimyrsky on aiheuttanut laajoja häiriöitä Yhdysvaltojen länsirannikolla, erityisesti Washingtonin, Oregonin ja Kalifornian osavaltioissa, joissa yli 200 000 ihmistä on jäänyt ilman sähköä ja Seattlen liikenne on pysähtynyt. Torstaina 22. joulukuuta yli 1 000 lentoa viivästyi ja noin 200 peruttiin, ja myrskyn ennustetaan liikkuvan Keskilännen kautta itärannikolle jouluaattoon mennessä.",
+  "created_at": "2026-12-22T20:05:15Z",
+  "date": "2026-12-22",
+  "time": "21:25",
+  "published_at": "2026-12-22T21:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_b4cd3bfc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "21:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289772766&src=rss",
+      "text": "Ulkomaat\nHyytävä ennuste USA:n joulusta\nJoulun lentoliikenteen sekoittaneen talvimyrskyn odotetaan iskevän Yhdysvaltain itärannikolle jouluaattoon mennessä.\nLumimyrsky sekoittaa Yhdysvaltain länsirannikon lentoliikennettä vuoden vilkkaimpana kuuluvana matkustuspäivänä, kertovat NBC News ja BBC.\nFlightRadarin mukaan yli 1000 lentoa oli viivästynyt ja noin 200 peruttu torstaina 22. joulukuuta. BBC:n mukaan myrsky liikkuu kohti Keskilänttä ja sen ennustetaan osuvan itärannikolle torstaina jouluaattona.\nYli 200 000 amerikkalaista on ilman sähköä, suurin osa Washingtonissa. NBC:n mukaan Seattlen tiet ovat täyttyneet lumesta eivätkä bussit pääse liikkeelle. Washingtonin lisäksi pahiten ovat kärsineet Oregonin ja Kalifornian osavaltiot.",
+      "original_title": "Hyytävä ennuste USA:n joulusta (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-22_b4cd3bfc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti sääilmiön vaikutuksista, joka perustuu uutistoimistojen ja datalähteiden tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti sääilmiön vaikutuksista, joka perustuu uutistoimistojen ja datalähteiden tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "NBC News",
+        "url": "https://en.wikipedia.org/wiki/NBC_News"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Talvimyrskyn ennustetaan iskevän Yhdysvaltain itärannikolle jouluaattoon mennessä.",
+        "Torstaina 22. joulukuuta yli 1000 lentoa oli viivästynyt ja noin 200 peruttu FlightRadarin mukaan.",
+        "Yli 200 000 amerikkalaista on ilman sähköä, pääasiassa Washingtonin osavaltiossa.",
+        "Seattlen tiet ovat täyttyneet lumesta, mikä on estänyt bussiliikenteen.",
+        "Oregonin ja Kalifornian osavaltiot ovat kärsineet myrskystä pahiten Washingtonin lisäksi."
+      ],
+      "queries": [
+        "winter storm US East Coast Christmas Eve",
+        "FlightRadar flight delays cancellations December 22",
+        "Washington state power outages winter storm",
+        "Seattle snow bus traffic disruptions",
+        "winter storm impact Oregon California Washington"
+      ],
+      "results": [
+        {
+          "title": "Snow routes - King County, Washington",
+          "url": "https://kingcounty.gov/en/dept/metro/routes-and-service/snow-routes",
+          "snippet": "During most snow conditions and if Metro is operating on an Emergency Snow Network (ESN) plan, this bus will follow the special snow routing shown on the map. Additionally, a shuttle will provide service between South Kirkland Park & Ride and Kirkland Transit Center."
+        },
+        {
+          "title": "Riding transit in winter | Snow reroutes | Sound Transit",
+          "url": "https://www.soundtransit.org/ride-with-us/riding-transit-winter/snow-reroutes",
+          "snippet": "590 Tacoma – Seattle No planned snow reroute, use all regular stops NB and SB. Check service alerts for any active reroute information."
+        },
+        {
+          "title": "Snow Service - Community Transit",
+          "url": "https://www.communitytransit.org/snow-service",
+          "snippet": "Snow routes show the safest paths our buses will take when snow or icy road conditions affect service. On snow days, buses may not travel on hills or other hard-to-reach areas and some buses may miss stops to stay on main roads."
+        },
+        {
+          "title": "Snow Plow Routes - Transportation | seattle.gov",
+          "url": "https://www.seattle.gov/transportation/projects-and-programs/safety-first/winter-weather-response/snow-plow-routes",
+          "snippet": "Learn about snow plow routes, check out our live Winter Weather Response Map, and more."
+        },
+        {
+          "title": "Winter Weather Response - Transportation | seattle.gov",
+          "url": "https://www.seattle.gov/transportation/projects-and-programs/safety-first/winter-weather-response",
+          "snippet": "Learn more about how to keep Seattle moving safely during a storm on our Getting Around page. Our goal is to achieve bare and wet pavement on specified streets within 12 hours after a significant lull in the storm."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Annetut lähteet eivät tue artikkelin konkreettisia väitteitä (lentoperuutukset, sähkökatkot tai myrskyn ajoitus), sillä ne ovat yleisiä ohjeistuksia talviliikenteestä, eivät uutisraportteja.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, koska lähteet eivät käsittele tiettyä sääilmiötä, vaan kuvaavat Seattlen alueen pysyviä talvitoimenpiteitä.\n3. **Puutteet:** Lähteistä puuttuu kaikki artikkelissa mainittu uutisarvoinen tieto (NBC:n ja BBC:n raportit, FlightRadarin tilastot, sähkökatkojen määrä).\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne ovat kaikki Seattlen ja Washingtonin alueen liikennevirastojen virallisia ohjeita lumisäästä.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat teknisiä ohjeita, kun taas artikkeli on uutinen. Artikkeli viittaa NBC:hen ja BBC:hen, mutta näitä lähteitä ei ole annettu tarkistettavaksi. Tämän aineiston perusteella artikkelin luotettavuutta ei voida todentaa, ja se vaikuttaa olevan eri kontekstissa kuin tarjotut lähteet."
+    }
+  }
+}
