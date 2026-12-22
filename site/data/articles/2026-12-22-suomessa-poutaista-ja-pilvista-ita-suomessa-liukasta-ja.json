@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-suomessa-poutaista-ja-pilvista-ita-suomessa-liukasta-ja",
+  "title": "Suomessa poutaista ja pilvistä, Itä-Suomessa liukasta ja Lapissa pakkasta",
+  "summary": "Ilmatieteen laitoksen mukaan sää on tänään lähes koko maassa pilvinen ja poutainen. Pohjoisessa aamun lumisateet heikensivät ajokeliä, mutta sateet väistyvät aamupäivään mennessä. Kainuussa ja Pohjois-Karjalassa sataa vielä, ja Itä-Suomen jalkakäytävät voivat olla liukkaita. Etelä- ja keskisuomessa lämpötilat ovat muutaman asteen plussalla ja nollaraja kulkee Oulun seudulla, kun taas Lapissa sää selkenee ja pakkasta on 5–15 astetta.",
+  "created_at": "2026-12-22T07:16:20Z",
+  "date": "2026-12-22",
+  "time": "01:01",
+  "published_at": "2026-12-22T01:01:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_efbbd740.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "01:01",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289557558&src=rss",
+      "text": "Tänään on poutaista ja pilvistä – idässä voi olla liukasta\n\t\t\t\tAamun ajokeli voi olla huono pohjoisessa sateiden vuoksi. \n\t\t\t\n\t\t\t\t\t\t\t\t\tSää\n\t\t\t\t\t\nSää on tänään poutainen ja lähes koko maassa pilvinen, kerrotaan Ilmatieteen laitokselta. \nVielä aamulla pohjoisessa ajokeli voi olla huono lumisateiden vuoksi, mutta sateet väistyvät aamupäivän aikana, sää poutaantuu ja ajokeli on tavanomaisen talvista.\nKainuussa ja Pohjois-Karjalassa kuitenkin vielä sataa tänään. Jalkakäytävät voivat olla liukkaita Itä-Suomen alueella, jos jäisille kaduille kertyy vettä.\nMaan etelä- ja keskiosassa on pilvistä ja lämpötilat ovat muutaman asteen plussan puolella. Lämpötilojen nollaraja kulkee Ilmatieteen laitoksen mukaan Oulun seutuvilla.\nLapissa sää selkenee ja pakkasta voi olla 5–15 astetta.",
+      "original_title": "Tänään on poutaista ja pilvistä – idässä voi olla liukasta (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-22_efbbd740.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka perustuu suoraan Ilmatieteen laitoksen tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka perustuu suoraan Ilmatieteen laitoksen tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sää on tänään poutainen ja lähes koko maassa pilvinen.",
+        "Kainuussa ja Pohjois-Karjalassa sataa tänään.",
+        "Maan etelä- ja keskiosassa lämpötilat ovat muutaman asteen plussan puolella.",
+        "Lämpötilojen nollaraja kulkee Oulun seutuvilla.",
+        "Lapissa sää selkenee ja lämpötila on -5...-15 astetta."
+      ],
+      "queries": [
+        "tämän päivän sääennuste Suomi",
+        "sää Kainuu Pohjois-Karjala tänään",
+        "lämpötilat Etelä-Suomi Keski-Suomi tänään",
+        "lämpötila Oulu tänään",
+        "sää ja lämpötila Lappi tänään"
+      ],
+      "results": [
+        {
+          "title": "Suomi: Sää ja lämpötilat tänään",
+          "url": "http://ilma.info/",
+          "snippet": "1 day ago · Tarkista sääennuste Suomessa: lämpötila, tuuli, ilmankosteus, pilvisyys ja sademäärä. Sää tänään – mukaan lukien aurinkoajat."
+        },
+        {
+          "title": "Sää | Säätiedot ja lämpötilat | Iltalehti",
+          "url": "https://www.iltalehti.fi/saa",
+          "snippet": "Katso paikkakuntakohtaiset säätiedot ja ennusteet kaikkialta Suomesta ja maailmalta."
+        },
+        {
+          "title": "Suomen havainto- ja ennustekartat - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/suomen-havainto-ja-ennustekartat",
+          "snippet": "Sää huomenna ja sää ylihuomenna -kartat päivittyvät aina meteorologin muuttaessa ennustetta. Näin tapahtuu yli kymmenen kertaa vuorokaudessa. Merkit ovat kyseisen paikan päällä. Kyseessä ovat pistearvot eivätkä aluekeskiarvot. Ylin ja alin lämpötila. Kuluvan vuorokauden ylin ja alin lämpötila -kartat päivittyvät 3 tunnin välein."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Räntä- ja lumisateet painottuvat maan keski- ja pohjoisosaan. Päivälämpötila on aivan etelässä ja lännessä nollassa tai vähän sen yläpuolella, muuten on heikkoa pakkasta. Tapaninpäivänä ovat sateet yleisiä koko maassa. Etelässä sataa vettä, maan keskiosassa myös räntää. Pohjoisessa on lumisateista. Päivitetty 21.12. 16.51"
+        },
+        {
+          "title": "Vesitilanne | Vesi.fi",
+          "url": "https://www.vesi.fi/vesitilanne/",
+          "snippet": "Sää jatkuu Etelä- ja Länsi-Suomessa lauhana, ja lumien sulanta ja vesisateet nostavat jokien pintoja selvästi ajankohdan keskimääräisiä tasoja korkeammalle ensi viikon alkupuolen aikana. Vesi voi tulvia pelloille ja muille alaville alueille jokien ja purojen varsilla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Mitään konkreettisia sääväittämistä ei voida vahvistaa, sillä lähteet 1–3 ovat vain yleisiä linkkejä sääpalveluihin, eivätkä sisällä tämän päivän ennustetta.\n2. **Ristiriidassa olevat väittämät:** Lähde 4 on ristiriidassa artikkelin kanssa: se ennustaa räntä- ja lumisateita maan keski- ja pohjoisosaan sekä heikkoa pakkasta suurimmassa osassa maata, kun taas artikkeli väittää sään olevan poutaista ja etelä- ja keskiosassa plussaa.\n3. **Puuttuvat tiedot:** Lähde 4 mainitsee Tapaninpäivän sateet ja Lähde 5 varoittaa tulvavaroituksista Etelä- ja Länsi-Suomessa, mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä. Lähteet 1–3 ovat yleisiä portaaleja, kun taas lähteet 4 ja 5 tarjoavat eri painotuksilla sää- ja vesitilannetietoa.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida pitää luotettavana tämän aineiston perusteella. Se on ristiriidassa ainoan varsinaisen ennustelähteen (Lähde 4) kanssa, ja muut lähteet ovat liian yleisiä vahvistamaan artikkelin yksityiskohtaisia väitteitä."
+    }
+  }
+}

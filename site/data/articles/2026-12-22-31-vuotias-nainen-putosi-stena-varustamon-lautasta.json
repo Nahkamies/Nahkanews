@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-31-vuotias-nainen-putosi-stena-varustamon-lautasta",
+  "title": "31-vuotias nainen putosi Stena-varustamon lautasta Itämereen",
+  "summary": "31-vuotias nainen putosi tiistain vastaisena yönä noin kello 1.30 Iso-Beltin salmeen Saksasta Ruotsiin matkalla olleen Stena-varustamon lautan kyydistä. Tanskan puolustusvoimien meripelastuspalvelu JRCC ja poliisi johtavat naisen etsintöjä Iso-Beltin sillan läheisyydessä. Poliisi on ilmoittanut tapahtuneesta naisen omaisille, ja vaikka tutkinta on kesken, tähän mennessä mikään ei viittaa rikokseen.",
+  "created_at": "2026-12-22T07:03:18Z",
+  "date": "2026-12-22",
+  "time": "08:50",
+  "published_at": "2026-12-22T08:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_a0825968.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "08:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289559917&src=rss",
+      "text": "Ulkomaat\nNainen putosi laivasta Itämereen\nTapahtumien kulku ei ole vielä kokonaisuudessaan poliisin tiedossa.\n31-vuotias nainen putosi tiistain vastaisena yönä Ruotsiin matkalla olleen lautan kyydistä, Tanskan poliisi kertoo uutistoimisto Ritzaulle.\nTapahtuneesta uutisoi myös muun muassa Tanskan yleisradioyhtiö DR.\nNainen tippui Iso-Beltin salmeen, mistä poliisi sai ilmoituksen noin kello 1.30.\nStena-varustamon lautta oli matkalla Saksasta Ruotsiin.\nTanskan puolustusvoimien meripelastuspalvelu JRCC johtaa Iso-Beltin sillan lähistöllä naisen etsintöjä, joihin osallistuu myös poliisi.\nPoliisin mukaan naisen omaisille on ilmoitettu tapahtuneesta.\nTapahtumiin johtaneet olosuhteet eivät ole vielä kokonaisuudessaan poliisin tiedossa. Paikallinen poliisi kertoi kuitenkin TV2:lle, ettei mikään viittaa rikokseen.",
+      "original_title": "Nainen putosi laivasta Itämereen (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-22_a0825968.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu viranomaistietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu viranomaistietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Baltic Sea",
+        "url": "https://en.wikipedia.org/wiki/Baltic_Sea"
+      },
+      {
+        "title": "Stena",
+        "url": "https://en.wikipedia.org/wiki/Stena"
+      },
+      {
+        "title": "Rescue coordination centre",
+        "url": "https://en.wikipedia.org/wiki/Rescue_coordination_centre"
+      },
+      {
+        "title": "Ator, the Fighting Eagle",
+        "url": "https://en.wikipedia.org/wiki/Ator,_the_Fighting_Eagle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "31-vuotias nainen putosi tiistain vastaisena yönä Ruotsiin matkalla olleen lautan kyydistä.",
+        "Nainen putosi Iso-Beltin salmeen, mistä poliisi sai ilmoituksen noin kello 1.30.",
+        "Kyseessä oli Stena-varustamon lautta, joka oli matkalla Saksasta Ruotsiin.",
+        "Tanskan puolustusvoimien meripelastuspalvelu JRCC johtaa etsintöjä Iso-Beltin sillan lähistöllä.",
+        "Paikallisen poliisin mukaan mikään ei viittaa rikokseen."
+      ],
+      "queries": [
+        "nainen putosi lautan kyydistä Iso-Beltin salmeen",
+        "Stena lautta Saksa Ruotsi onnettomuus",
+        "JRCC etsinnät Iso-Beltin silta",
+        "nainen putosi laivasta Iso-Beltin salmi Ruotsi"
+      ],
+      "results": [
+        {
+          "title": "Iso-Belt – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Iso-Belt",
+          "snippet": "Vuonna 1997 salmen yli avattiin kaksiosainen Ison-Beltin silta, joka yhdistää Fynin ja Sjællandin saaret Sprogøn saaren kautta. Fynistä Sprogøhön kulkee matala auto- ja rautatiesilta (läntinen silta)."
+        },
+        {
+          "title": "Ison-Beltin silta – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Ison-Beltin_silta",
+          "snippet": "Ison-Beltin salmen keskellä on rakennustöiden yhteydessä laajennettu Sprogø-saari. Salmen itärannalta Sprogølle maantieliikenne kulkee sillalla ja rautatieliikenne kulkee kahdessa vierekkäisessä tunnelissa."
+        },
+        {
+          "title": "Tanska kehotti välttämään Ison-Beltin salmea, syynä laivaston ...",
+          "url": "https://www.aamulehti.fi/ulkomaat/art-2000010338303.html",
+          "snippet": "Apr 4, 2024 · Tanskan viranomaiset kehottivat torstaina kaikkia laivoja välttämään yhtä maailman vilkkaimmista meriväylistä, Ison-Beltin salmea. Myös alueen ilmatila suljettiin. Tanskan puolustusvoimien mukaan sulun syynä oli laivaston viallinen ohjus, jota ei heti saatu poistettua käytöstä."
+        },
+        {
+          "title": "Tanska kehottaa välttämään Ison-Beltin salmea, viallinen ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/tanska-kehotti-valttamaan-ison-beltin-salmea-syyna-laivaston-viallinen-ohjus/8911658",
+          "snippet": "Apr 4, 2024 · Tanskan viranomaiset kehottivat torstaina kaikkia laivoja välttämään yhtä maailman vilkkaimmista meriväylistä, Ison-Beltin salmea. Myös alueen ilmatila suljettiin. Tanskan puolustusvoimien mukaan sulun syynä oli laivaston viallinen ohjus, jota ei heti saatu poistettua käytöstä."
+        },
+        {
+          "title": "Iso sukellusvene liikkuu Itämerellä – Tanskan armeija lähti ...",
+          "url": "https://www.iltalehti.fi/ulkomaat/a/be2f7e25-7de7-46ec-a2e3-f4596e276afb",
+          "snippet": "Feb 3, 2025 · Tanskalaiset viranomaiset havaitsivat suuren sukellusveneen Ison-Beltin salmella Tanskassa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä (naisen putoaminen laivasta, henkilötiedot, Stena-varustamo tai etsinnät) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele kyseistä onnettomuutta.\n3. **Puuttuva tieto:** Lähteet käsittelevät Ison-Beltin sillan maantiedettä (Lähde 1–2), viallista ohjusta huhtikuussa 2024 (Lähde 3–4) sekä sukellusvenehälytystä helmikuussa 2025 (Lähde 5). Mikään näistä ei liity artikkelin uutiseen.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia, mutta ne käsittelevät eri aiheita (maantiede, sotilasoperaatiot).\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet eivät sisällä tietoa onnettomuudesta, joten ne eivät toimi todisteina artikkelin oikeellisuuden puolesta tai sitä vastaan. Artikkeli vaikuttaa uutiselta, jolle ei ole tarjottu vastaavia uutislähteitä vertailuun, vaan ainoastaan yleistä tietoa samalta maantieteelliseltä alueelta."
+    }
+  }
+}
