@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-74-vuotias-mies-pidatetty-floridassa-vuonna-1985",
+  "title": "74-vuotias mies pidätetty Floridassa vuonna 1985 tapahtuneen murhan epäiltynä",
+  "summary": "Yhdysvaltain viranomaiset pidättivät 2. joulukuuta Georgian osavaltiossa 74-vuotiaan Robert Larry Rayn epäiltynä 63-vuotiaan Charles Collinsin murhasta. Collins, entinen laivastoveteraani ja vartija, kuoli vammoihinsa syyskuussa 1985 murtovarkauden yhteydessä tapahtuneen pahoinpitelyn seurauksena. Tapaus pysyi ratkaisemattomana 41 vuotta, kunnes huhtikuussa uudelleen avattu tutkinta toi esiin vanhan kasettinauhoitteen, jolla Ray tunnustaa osallistuneensa rikokseen. Poliisi ei ole vielä julkistanut nauhoitteen tarkempaa sisältöä tai tiedot toisesta rikokseen osallistuneesta epäillystä.",
+  "created_at": "2026-12-22T22:04:45Z",
+  "date": "2026-12-22",
+  "time": "23:05",
+  "published_at": "2026-12-22T23:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_e81db0f6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "23:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289799987&src=rss",
+      "text": "74-vuotias mies on pidätetty Yhdysvalloissa epäiltynä Floridassa vuonna 1985 tapahtuneesta veteraanin murhasta, kertoo The Independent.\nTutkijat pääsivät miehen jäljille vuosikymmeniä vanhan kasettinauhoitteen avulla.\nTutkijat ottivat 41 vuotta vanhan rikostapauksen uudelleen käsittelyyn huhtikuussa. Tutkinta-aineiston joukosta löytyi kasettinauhoite, jolla Robert Larry Ray tunnustaa osallistuneensa rikokseen.\nJatkotutkinnassa viranomaiset saivat kerättyä riittävästi näyttöä Rayn pidättämiseksi.\nRay otettiin kiinni 2. joulukuuta lähellä kotiaan Georgian osavaltiossa. Häntä syytetään murhasta, jonka epäillään tapahtuneen murtovarkauden yhteydessä.\nUhri, 63-vuotias Charles Collins, työskenteli iltavuorossa vartijana hedelmäpakkaamossa Floridassa 12. syyskuuta 1985. Poliisin mukaan kaksi yritykseen murtautumista yrittänyttä henkilöä pahoinpiteli Collinsin vakavasti.\nSeuraavaan työvuoroon saapunut työntekijä löysi Collinsin ja soitti hätänumeroon. Aiemmin laivastossa palvellut Collins kuoli vammoihinsa sairaalassa muutamaa päivää myöhemmin.\nRikostutkinta ei edennyt vuosikymmeniin todisteiden puutteen vuoksi.\nPoliisi ei ole toistaiseksi kertonut tarkemmin kasettinauhoitteen sisällöstä tai toisesta rikokseen osallistuneeksi epäillystä henkilöstä.",
+      "original_title": "Murha pysyi mysteerinä 41 vuotta – sitten tutkijat löysivät vanhan kasettinauhan (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-22_e81db0f6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti pidätyksestä ja rikostapauksen kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti pidätyksestä ja rikostapauksen kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ray Wylie Hubbard",
+        "url": "https://en.wikipedia.org/wiki/Ray_Wylie_Hubbard"
+      },
+      {
+        "title": "Phil Collins",
+        "url": "https://en.wikipedia.org/wiki/Phil_Collins"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "74-vuotias Robert Larry Ray on pidätetty Georgian osavaltiossa 2. joulukuuta epäiltynä murhasta.",
+        "Uhri oli 63-vuotias Charles Collins, joka kuoli vammoihinsa muutaman päivän kuluttua 12. syyskuuta 1985 tapahtuneesta pahoinpitelystä.",
+        "Rikos tapahtui Floridassa hedelmäpakkaamossa murtovarkauden yhteydessä.",
+        "Tutkijat löysivät huhtikuussa uudelleen käsittelyyn otetusta aineistosta kasettinauhoitteen, jolla Robert Larry Ray tunnustaa osallistuneensa rikokseen.",
+        "Uhri Charles Collins oli entinen laivaston veteraani ja työskenteli kuolinhetkellään vartijana."
+      ],
+      "queries": [
+        "Robert Larry Ray Georgia arrest murder",
+        "Charles Collins murder Florida 1985",
+        "Robert Larry Ray confession cassette tape",
+        "Charles Collins Navy veteran security guard Florida"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-maanjaristys-lantisessa-granadassa-espanjassa",
+  "title": "Maanjäristys läntisessä Granadassa Espanjassa",
+  "summary": "Espanjan läntisessä Granadassa tapahtui tiistaina kello 18.33 voimakkuudeltaan 4,7 magnitudin maanjäristys, jonka keskus sijaitsi kahden kilometrin syvyydessä Cacínissa. Järistys tuntui laajasti Granadan lisäksi Jaénin, Almerían ja Malagan maakunnissa. Tapauksessa ei raportoitu loukkaantuneita eikä merkittäviä rakenteellisia vahinkoja, vaikka joissakin rakennuksissa havaittiinkin kosmeettisia vaurioita.",
+  "created_at": "2026-12-22T22:02:53Z",
+  "date": "2026-12-22",
+  "time": "23:50",
+  "published_at": "2026-12-22T23:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_f9a430e1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "23:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289811366&src=rss",
+      "text": "Ulkomaat\nMaa järisi suomalaisten suosikkikohteessa\nKahden kilometrin syvyydessä sattuneen järistyksen keskus sijaitsi Cacínissa.\nLäntisessä Granadassa Espanjassa tapahtui tiistaina kello 18.33 maanjäristys, jonka voimakkuudeksi Espanjan kansallinen maantieteellinen instituutti (IGN) vahvisti 4,7 magnitudia, kertoo El Pais.\nKahden kilometrin syvyydessä sattuneen järistyksen keskus sijaitsi Cacínissa, noin 50 kilometrin päässä Granadan kaupungista.\nAndalusian hätäkeskusviraston mukaan järistys tuntui laajalti Granadan lisäksi myös Jaénin, Almerían ja Malagan maakunnissa, mukaan lukien rannikolla ja Malagan kaupungissa.\nRakenteellisia vahinkoja ei ole raportoitu, mutta joissakin keskuksen läheisissä rakennuksissa on havaittu kosmeettisia vaurioita. Kenenkään ei myöskään ole raportoitu loukkaantuneen.",
+      "original_title": "Maa järisi suomalaisten suosikki­kohteessa (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-22_f9a430e1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti maanjäristyksestä, joka perustuu viranomaistietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti maanjäristyksestä, joka perustuu viranomaistietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Eviva España",
+        "url": "https://en.wikipedia.org/wiki/Eviva_Espa%C3%B1a"
+      },
+      {
+        "title": "Granada",
+        "url": "https://en.wikipedia.org/wiki/Granada"
+      },
+      {
+        "title": "Cacín River",
+        "url": "https://en.wikipedia.org/wiki/Cac%C3%ADn_River"
+      },
+      {
+        "title": "IGN",
+        "url": "https://en.wikipedia.org/wiki/IGN"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Espanjan läntisessä Granadassa tapahtui tiistaina kello 18.33 maanjäristys.",
+        "Espanjan kansallinen maantieteellinen instituutti (IGN) vahvisti järistyksen voimakkuudeksi 4,7 magnitudia.",
+        "Järistyksen keskus sijaitsi Cacínissa, noin 50 kilometrin päässä Granadan kaupungista ja kahden kilometrin syvyydessä.",
+        "Järistys tuntui laajalti Granadan lisäksi Jaénin, Almerían ja Malagan maakunnissa.",
+        "Raportteja loukkaantuneista tai rakenteellisista vahingoista ei ole, mutta joissakin rakennuksissa havaittiin kosmeettisia vaurioita."
+      ],
+      "queries": [
+        "earthquake Granada Spain Tuesday 18:33",
+        "IGN Spain Granada earthquake 4.7 magnitude",
+        "Cacín Granada earthquake epicenter depth",
+        "Granada earthquake impact Jaén Almería Málaga",
+        "Granada earthquake structural damage reports"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

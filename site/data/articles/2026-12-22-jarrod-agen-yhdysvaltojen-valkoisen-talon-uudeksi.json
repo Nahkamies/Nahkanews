@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-jarrod-agen-yhdysvaltojen-valkoisen-talon-uudeksi",
+  "title": "Jarrod Agen Yhdysvaltojen Valkoisen talon uudeksi viestintäjohtajaksi",
+  "summary": "Valkoinen talo on nimittänyt Jarrod Agenin uudeksi viestintäjohtajaksi korvaamaan joulukuun alussa eronneen Steven Cheungin. Agen on aiemmin toiminut Donald Trumpin hallinnossa kansallisen energianeuvoston johdossa sekä Mike Pencen viestintäjohtajana. Tehtävässään Agen tulee työskennellä tiiviisti uuden lehdistösihteerin Mike Waltzin kanssa. Agen on tunnettu erityisesti pyrkimyksistään lisätä Yhdysvaltojen öljyn- ja kaasuntuotantoa sekä vähentää fossiilisten polttoaineiden sääntelyä.",
+  "created_at": "2026-12-22T22:04:00Z",
+  "date": "2026-12-22",
+  "time": "23:20",
+  "published_at": "2026-12-22T23:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_8bfbd17e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "23:20",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289803146&src=rss",
+      "text": "Yhdysvalloissa Valkoisen talon uudeksi viestintäjohtajaksi on valittu Jarrod Agen. Valkoinen talo vahvisti valinnan uutistoimisto AFP:lle.\nAgen korvaa tehtävissä Steven Cheungin, joka ilmoitti erostaan joulukuun alussa. Cheung tuli tunnetuksi kovasanaisesta sosiaalisen median kielestään toimittajia ja poliittisia vastustajiaan vastaan.\nAgen on toiminut presidentti Donald Trumpin hallinnossa kansalliseen energiaan keskittyvän neuvoston johdossa. Hän on ollut eturintamassa hallinnon pyrkimyksissä lisätä Yhdysvaltojen öljyn- ja kaasuntuotantoa sekä keventää fossiilisiin polttoaineisiin kohdistuvaa sääntelyä.\nPolitico-lehden mukaan Agenin on määrä työskennellä tiiviissä yhteistyössä Valkoisen talon tuoreen lehdistösihteerin Mike Waltzin kanssa.\nAgen on toiminut aiemmin Trumpin ensimmäisellä virkakaudella silloisen varapresidentti Mike Pencen viestintäjohtajana.\nLähteet: AFP, Reuters",
+      "original_title": "Valkoisen talon viestintäjohtajaksi Jarrod Agen (Yle)",
+      "file": "highfiulkomaat_2026-12-22_8bfbd17e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti henkilövalinnasta ja se perustuu suoraan uutistoimistojen lähteisiin ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti henkilövalinnasta ja se perustuu suoraan uutistoimistojen lähteisiin ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Jarrod Agen on valittu Valkoisen talon uudeksi viestintäjohtajaksi.",
+        "Jarrod Agen korvaa tehtävässä Steven Cheungin.",
+        "Jarrod Agen on toiminut Donald Trumpin hallinnossa kansalliseen energiaan keskittyvän neuvoston johdossa.",
+        "Jarrod Agen on toiminut aiemmin Mike Pencen viestintäjohtajana.",
+        "Jarrod Agenin on määrä työskennellä tiiviissä yhteistyössä lehdistösihteeri Mike Waltzin kanssa."
+      ],
+      "queries": [
+        "Jarrod Agen White House Communications Director",
+        "Steven Cheung Jarrod Agen replacement",
+        "Jarrod Agen National Energy Council Donald Trump",
+        "Jarrod Agen Mike Pence Communications Director",
+        "Jarrod Agen Mike Waltz collaboration"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
