@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-31-vuotias-nainen-putosi-stena-line-lautalta-itamereen",
+  "title": "31-vuotias nainen putosi Stena Line -lautalta Itämereen Tanskassa",
+  "summary": "31-vuotias nainen putosi tiistain vastaisena yönä noin kello 01.30 Stena Line -varustamon lautalta, joka oli matkalla Kielistä Göteborgiin. Putoaminen tapahtui Tanskassa Ison-Beltin sillan ja salmen kohdalla. Tanskan puolustusvoimien meripelastuspalvelu ja poliisi etsivät naista neljällä aluksella. Läheinen ilmoitti naisen kadonneeksi, ja poliisin mukaan mikään ei tällä hetkellä viittaa rikokseen. Omaisille on ilmoitettu tapahtuneesta.",
+  "created_at": "2026-12-22T08:04:41Z",
+  "date": "2026-12-22",
+  "time": "09:55",
+  "published_at": "2026-12-22T09:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_0da191c2.txt",
+    "highfiulkomaat_2026-12-22_d414f78f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "09:55",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3289577569&src=rss",
+      "text": "Tanskassa etsitään laivalta pudonnutta naista.\nKolmekymppinen nainen on pudonnut mereen Stena Line -varustamon lautalta Ison-Beltin sillan paikkeilla Tanskassa. Asiasta uutisoi muun muassa Tanskan TV2.\nNaista etsitään parhaillaan Tanskan puolustusvoimien meripelastuspalvelun sekä poliisin voimin. Etsinnöissä on mukana neljä alusta.\nAlus, jolta nainen putosi, oli matkalla Saksasta Ruotsiin, ruotsalaisen SVT:n mukaan tarkemmin Kielistä Göteborgiin.\nPutoaminen tapahtui tiistain vastaisena yönä, ja naisen ilmoitti SVT:n mukaan kadonneeksi hänen läheisensä.\nTanskan poliisin mukaan mikään ei viittaa siihen, että kyseessä olisi rikos.\nOmaisille on tiettävästi ilmoitettu tapahtuneesta.\nIson-Beltin silta Tanskassa. Arkistokuva.",
+      "original_title": "Nainen putosi laivalta Itämereen – etsinnät käynnissä (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-22_0da191c2.txt"
+    },
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "09:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289564709&src=rss",
+      "text": "31-vuotias nainen on pudonnut mereen Saksasta Ruotsiin matkalla olleelta alukselta tiistain vastaisena yönä. Nainen putosi mereen Ison-Beltin salmen kohdalla Tanskassa.\nTanskan yleisradion mukaan poliisi sai ilmoituksen tapauksesta puoli kahden aikaan aamuyöllä paikallista aikaa.\nViranomaiset etsivät naista Ison-Beltin sillan ympäristössä. Uutisen mukaan naisen omaisille on ilmoitettu tapahtuneesta. Poliisin mukaan mikään ei tässä kohtaa viittaa rikokseen.",
+      "original_title": "31-vuotias nainen putosi laivalta Itämereen (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-22_d414f78f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat tapahtuneesta neutraalisti ja faktapohjaisesti viitaten viranomaislähteisiin ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat tapahtuneesta neutraalisti ja faktapohjaisesti viitaten viranomaislähteisiin ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Stena Line",
+        "url": "https://en.wikipedia.org/wiki/Stena_Line"
+      },
+      {
+        "title": "Channel 2",
+        "url": "https://en.wikipedia.org/wiki/Channel_2"
+      },
+      {
+        "title": "SVT",
+        "url": "https://en.wikipedia.org/wiki/SVT"
+      },
+      {
+        "title": "Baltic Sea",
+        "url": "https://en.wikipedia.org/wiki/Baltic_Sea"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "31-vuotias nainen putosi Stena Line -varustamon lautalta Ison-Beltin sillan/salmen kohdalla Tanskassa tiistain vastaisena yönä.",
+        "Alus oli matkalla Saksasta (Kielistä) Ruotsiin (Göteborgiin).",
+        "Tanskan puolustusvoimien meripelastuspalvelu ja poliisi etsivät naista neljällä aluksella.",
+        "Tanskan poliisi sai ilmoituksen tapauksesta noin kello 01.30 paikallista aikaa.",
+        "Tanskan poliisin mukaan mikään ei viittaa siihen, että kyseessä olisi rikos."
+      ],
+      "queries": [
+        "nainen putosi Stena Line lautalta Tanska",
+        "Stena Line Kiel Göteborg onnettomuus",
+        "Tanskan meripelastuspalvelu etsinnät Iso-Belti",
+        "Stena Line woman overboard Great Belt Bridge"
+      ],
+      "results": [
+        {
+          "title": "Stena Scandinavica | Ferry to Kiel and Gothenburg | Stena Line",
+          "url": "https://www.stenaline.co.uk/our-ferries/stena-scandinavica",
+          "snippet": "Stena Scandinavica sails between Germany and Sweden on our Kiel-Gothenburg route. Onboard you’ll find all that you need for a great trip. Book online today!"
+        },
+        {
+          "title": "Ferry to Gothenburg and Kiel | Stena Line",
+          "url": "https://www.stenalinetravel.com/routes/kiel-gothenburg",
+          "snippet": "Nov 30, 2014 · Travel by ferry to Gothenburg and Kiel with Stena Line. Discover low cost fares when you sail direct to Sweden and Germany. Book online today."
+        },
+        {
+          "title": "Färja till Göteborg och Kiel - Stena Line",
+          "url": "https://www.stenaline.se/rutter/goteborg-kiel",
+          "snippet": "Dec 19, 2013 · Res med färja till Göteborg och Kiel med Stena Line. Upptäck låga priser när du seglar direkt till Sverige och Tyskland. Boka online idag."
+        },
+        {
+          "title": "Stena Germanica | Ferry to Kiel and Gothenburg | Stena Line",
+          "url": "https://www.stenalinetravel.com/ferries/stena-germanica",
+          "snippet": "Dec 7, 2026 · Travel between Kiel and Gothenburg onboard Stena Germanica and enjoy a high level of comfort, quality and service. Book online today!"
+        },
+        {
+          "title": "Gothenburg – Kiel - StenaLine.com",
+          "url": "https://stenaline.com/about-us/route-network/gothenburg-kiel/",
+          "snippet": "Book your shipment with Stena Line Freight today. Our overnight sailing from and to Kiel and Gothenburg is the ideal crossing for arriving well rested, ready to continue your trip onwards into Sweden or Germany."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet 1–5 vahvistavat, että Stena Line liikennöi reitillä Kiel (Saksa) – Göteborg (Ruotsi), mikä tukee molempien artikkelien tietoa aluksen reitistä.\n2. **Ristiriidat:** Lähteiden välillä ei ole suoria ristiriitoja.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Ilta-Sanomien mainitsema tarkempi kellonaika (puoli kahden aamuyöllä) sekä naisen tarkka ikä (31 vuotta), vaikka artikkelissa mainitaan \"kolmekymppinen\".\n4. **Yhtenevyys:** Lähteet ovat yhteneviä. Uutisartikkelit täydentävät toisiaan, ja varustamon omat sivut vahvistavat reittitiedot.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on johdonmukainen toisen uutislähteen kanssa ja sen perustiedot (varustamo ja reitti) on varmistettu virallisista lähteistä.\n\n**Huomio:** Toimitettu \"muut lähteet\" -lista sisältää vain markkinointimateriaalia reiteistä, ei tietoa itse onnettomuustapahtumasta. Onnettomuuden yksityiskohdat (henkilö, sijainti, etsinnät) perustuvat uutisartikkelien väliseen vertailuun."
+    }
+  }
+}

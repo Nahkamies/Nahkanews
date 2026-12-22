@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-foodwatch-julkisti-kuvia-norjalaisen-lohikasvattamon",
+  "title": "Foodwatch julkisti kuvia norjalaisen lohikasvattamon kalojen huonosta kunnosta",
+  "summary": "Kuluttajajärjestö Foodwatch on julkaissut kuvia ja videota, joissa esiintyy ihovaurioita, epämuodostumia ja lohitäitartuntoja sairastaneita lohia. Materiaalin kerrotaan olevan peräisin maailman suurimman lohituottajan Mowin kasvattamoilta viime kesältä. Mowi on kutsunut kuvia järkyttäviksi, mutta kiistää todisteiden riittävyyden siitä, että kuvat olisivat nimenomaan sen tiloista.",
+  "created_at": "2026-12-22T08:04:07Z",
+  "date": "2026-12-22",
+  "time": "09:55",
+  "published_at": "2026-12-22T09:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-22_ba661838.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-22",
+      "time": "09:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289577121&src=rss",
+      "text": "Kohukuvat suomalaisten jouluherkusta julki\nNorjassa kasvatetun lohen ongelmallisuus on noussut jälleen puheenaiheeksi, kun kuluttajajärjestö Foodwatch julkaisi kuvamateriaalia norjalaiselta lohikasvattamolta.\nVideolla ja kuvissa näkyy, miten kasvattamoissa olevilla lohilla on muun muassa ihovaurioita, epämuodostumia, verestäviä silmiä sekä lohitäitartuntoja.\nNorjalainen kasvatettu lohi on ollut perinteisesti suomalaistenkin suosiossa, ja se kuuluu myös monen joulupöytään.\nFoodwatchin mukaan kuvamateriaali on saatu viime kesänä norjalaisen elintarvikejätin Mowin lohikasvattamoilta.\nMowi on maailman suurin kasvatetun lohen tuottaja. Yritys kommentoi kuvamateriaalia aiemmin uutistoimisto AFP:lle ja totesi sen olevan ”järkyttävää”. Mowi kuitenkin sanoi, ettei sille ole toimitettu todisteita siitä, että kyseessä olisivat juuri sen kalakasvattamot.",
+      "original_title": "Kohukuvat suomalaisten jouluherkusta julki (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-22_ba661838.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Foodwatchin julkaisemasta kuvamateriaalista ja yrityksen vastauksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Foodwatchin julkaisemasta kuvamateriaalista ja yrityksen vastauksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Foodwatch",
+        "url": "https://en.wikipedia.org/wiki/Foodwatch"
+      },
+      {
+        "title": "Mowi",
+        "url": "https://en.wikipedia.org/wiki/Mowi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuluttajajärjestö Foodwatch on julkaissut kuvamateriaalia norjalaiselta lohikasvattamolta.",
+        "Kuvamateriaalissa näkyy lohilla ihovaurioita, epämuodostumia, verestäviä silmiä ja lohitäitartuntoja.",
+        "Foodwatchin mukaan kuvamateriaali on peräisin Mowi-yhtiön lohikasvattamoilta viime kesältä.",
+        "Mowi on maailman suurin kasvatetun lohen tuottaja.",
+        "Mowi on todennut AFP:lle, ettei sille ole toimitettu todisteita siitä, että kuvissa olevat kasvattamot olisivat sen omistamia."
+      ],
+      "queries": [
+        "Foodwatch Mowi salmon farm images",
+        "Mowi salmon skin lesions deformities sea lice",
+        "Foodwatch Mowi salmon farm allegations 2023",
+        "Mowi world largest farmed salmon producer",
+        "Mowi response AFP Foodwatch images"
+      ],
+      "results": [
+        {
+          "title": "Bleeding eyes, open wounds: foodwatch publishes images ...",
+          "url": "https://www.foodwatch.org/en/bleeding-eyes-open-wounds-foodwatch-publishes-images-showing-massive-animal-suffering-at-norwegian-salmon-factories",
+          "snippet": "Dec 15, 2026 · Salmon with bleeding eyes, open wounds and severe lice infestation – foodwatch has been leaked images from Norwegian salmon farms showing massive animal suffering. The images come from three fish factories operated by the Mowi group, the world’s largest salmon producer."
+        },
+        {
+          "title": "Salmon-footage | FW DE - foodwatch.org",
+          "url": "https://www.foodwatch.org/de/presse/downloads/salmon-footage",
+          "snippet": "Video foodwatch was leaked images from three fish farms belonging to the Mowi Group, the world’s largest salmon producer. The images reveal the grim reality of intensive salmon farming in Norway."
+        },
+        {
+          "title": "Norwegian salmon ban call over farmed fish welfare | The ...",
+          "url": "https://www.straitstimes.com/world/europe/shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
+          "snippet": "6 days ago · According to Foodwatch, the images were taken last summer at three fish farms in Norway operated by Mowi, the world’s largest producer of farmed salmon."
+        },
+        {
+          "title": "German organization calls for Norwegian salmon boycott after ...",
+          "url": "https://www.intrafish.com/aquaculture/german-organization-calls-for-norwegian-salmon-boycott-after-publishing-disturbing-images/2-1-2090341",
+          "snippet": "5 days ago · German advocacy group Foodwatch called for a retail boycott of Norwegian farmed salmon on Tuesday, citing what it describes as unacceptable animal welfare conditions."
+        },
+        {
+          "title": "Shocking video of farmed Norwegian salmon prompts call for banGrim Footage Sparks Norwegian Salmon Ban PushFoodwatch Accuses Mowi Salmon Farms in Norway of Abuse",
+          "url": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
+          "snippet": "6 days ago · According to Foodwatch, the images were taken last summer at three fish farms in Norway operated by Mowi, the world's largest producer of farmed salmon. 4 days ago · Foodwatch released videos and photos on December 15 showing dead fish and salmon with severe skin damage. The group said the leaked footage came from three Norwegian farms run by Mowi and showed heavy lice infestations. 5 days ago · Foodwatch published photos and videos on December 15 showing dead and injured salmon at "
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat Foodwatchin julkaiseman kuvamateriaalin, kalojen vauriot (ihovauriot, verestävät silmät, lohitäit), Mowin aseman maailman suurimpana tuottajana sekä kuvien olevan viime kesältä Norjasta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Mowin kiistelleen kuvien olevan sen kasvattamoilta. Kaikki viisi lähdettä kuitenkin toteavat yksiselitteisesti, että kuvat ovat nimenomaan Mowin kasvattamoilta.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tieto siitä, että Foodwatch on vaatinut norjalaisen kasvatetun lohen boikotointia ja jopa kieltoa.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneviä ja tukevat toisiaan yksityiskohdissa (kolme kasvattamoa, aikataulu, vauriot).\n5. **Yleisarvio:** Artikkeli on pääosin luotettava, mutta se on epätarkka Mowin reaktiosta. Se antaa ymmärtää Mowin kiistävän kuvien alkuperän, kun taas lähteet esittävät asian faktana. Lisäksi artikkeli jättää mainitsematta Foodwatchin vaatimukset boikotista, mikä on keskeinen osa uutista."
+    }
+  }
+}

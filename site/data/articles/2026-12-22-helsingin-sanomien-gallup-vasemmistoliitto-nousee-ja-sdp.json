@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-helsingin-sanomien-gallup-vasemmistoliitto-nousee-ja-sdp",
+  "title": "Helsingin Sanomien gallup: Vasemmistoliitto nousee ja SDP nousisi suurimmaksi puolueeksi Helsingissä",
+  "summary": "Helsingin Sanomien tuoreen gallupin mukaan Helsingin vaalipiirissä on tapahtumassa suuri muutos, jossa Kokoomuksen kannatus laskisi lähes kahdeksalla prosenttiyksiköllä (18,5 %) ja Vasemmistoliitto nousisi noin kuudella prosenttiyksiköllä lähes samalle tasolle (17,9 %). SDP nousisi vaalipiirin suurimmaksi puolueeksi, mikä kääntäisi Helsingin poliittisen painopisteen vasemmiston puolelle. Muutoksia näkyy myös ehdokaslistoilla: elinkeiniministeri Elina Valtonen siirtyy Uudenmaan vaalipiiriin, Ben Zyskowicz ei ole enää ehdolla ja SDP:n Ville Merinen siirtyy Pirkanmaalta Helsingin ehdokkaaksi. Helsingin vaalipiiri on maan toiseksi suurin, ja sieltä valitaan 23 kansanedustajaa.",
+  "created_at": "2026-12-22T08:15:10Z",
+  "date": "2026-12-22",
+  "time": "09:05",
+  "published_at": "2026-12-22T09:05:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_1738104e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "09:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289564653&src=rss",
+      "text": "Vasemmistoliitto on nousemassa lähes kokoomuksen tasolle Helsingissä, kertoo Helsingin Sanomien gallup.\nKokoomuksen kannatus on romahtamassa lähes 8 prosenttiyksikköä, kun vasemmistoliiton kannatus nousee noin 6 prosenttiyksikköä.\nSdp nousisi Helsingin suurimmaksi puolueeksi, ja Helsinki heilahtaisi vasemmiston puolelle.\nElinkeinoministeri Elina Valtonen siirtyy Uudellemaalle ja kansanedustaja Ben Zyskowicz ei ole enää ehdolla.\nHelsingin vaalipiirissä on tapahtumassa kevään eduskuntavaaleissa suuri muutos, jos Helsingin Sanomien tuoreen vaalipiirikohtaisen gallupin kannatusluvut käyvät toteen.\nKokoomus olisi romahtamassa viime eduskuntavaaliensa tuloksesta Helsingin vaalipiirissä lähes kahdeksan prosenttiyksikköä, ja vastaavasti vasemmistoliiton tulos nousisi noin kuusi prosenttiyksikköä. Ne olisivat lähes tasoissa: kokoomus saa HS:n gallupissa 18,5 prosentin kannatuksen ja vasemmistoliitto 17,9 prosentin kannatuksen.\nSuurimman puolueen paikan ottaisi Sdp. Helsinki heilahtaisi siis perinteisestä porvarivallasta vasemmiston puolelle.\nHelsingin vaalipiiri on tärkeä seurattava, koska se on Uudenmaan jälkeen maan toiseksi suurin vaalipiiri.\nHelsingistä valitaan 23 kansanedustajaa eli yli kymmenes koko Arkadianmäen kokoonpanosta.\nVaalipiirissä on näissäkin vaaleissa odotettavissa kovia kamppailuita. Esimerkiksi Sdp:n ääniharava, kansanedustaja Ville Merinen, siirtyy Pirkanmaan vaalipiiristä Helsingin vaalipiirin ehdokkaaksi. Toisaalta taas äänikuningatar, elinkeinoministeri Elina Valtonen (kok), siirtyy Helsingistä Uudellemaalle.\nHelsingissä paljon ääniä kerännyt Suomen pitkäaikaisin kansanedustaja Ben Zyskowicz (kok) taas ei ole ehdolla vaaleissa.",
+      "original_title": "HS: Vasemmistoliitto suuntaamassa kohti jytkyä Helsingissä (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-22_1738104e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Helsingin Sanomien gallupin tuloksista ja ehdokasmuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Helsingin Sanomien gallupin tuloksista ja ehdokasmuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Left Alliance (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Left_Alliance_(Finland)"
+      },
+      {
+        "title": "National Coalition Party",
+        "url": "https://en.wikipedia.org/wiki/National_Coalition_Party"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Sanomien gallupin mukaan Kokoomuksen kannatus Helsingissä on 18,5 prosenttia ja Vasemmistoliiton 17,9 prosenttia.",
+        "Helsingin Sanomien gallupin mukaan SDP nousisi Helsingin suurimmaksi puolueeksi.",
+        "Kokoomuksen kannatus on laskenut lähes 8 prosenttiyksikköä ja Vasemmistoliiton noussut noin 6 prosenttiyksikköä edellisiin vaaleihin verrattuna.",
+        "Elinkeinoministeri Elina Valtonen siirtyy Helsingin vaalipiiristä Uudenmaan vaalipiiriin.",
+        "Kansanedustaja Ben Zyskowicz ei ole ehdolla vaaleissa."
+      ],
+      "queries": [
+        "Helsingin Sanomat gallup Kokoomus Vasemmistoliitto Helsinki",
+        "Helsingin Sanomat gallup SDP Helsinki suurin puolue",
+        "Kokoomus Vasemmistoliitto kannatusmuutos Helsinki vaalit",
+        "Elina Valtonen vaalipiiri Uusimaa",
+        "Ben Zyskowicz vaaliehdokkuus"
+      ],
+      "results": [
+        {
+          "title": "Edessä on jännitysnäytelmä: Sdp johtaa niukasti kokoomusta ...",
+          "url": "https://www.hs.fi/politiikka/art-2000011115828.html",
+          "snippet": "Mar 23, 2025 · Kuntavaaleissa Sdp saisi tuoreen gallupin perusteella nyt 21,8 prosentin osuuden äänistä, kun kokoomusta äänestäisi 20 prosenttia. Ero kärkipuolueiden kannatuksessa mahtuu gallupin virhemarginaaliin, joten vaalien asetelmassa kytee suuri jännitys."
+        },
+        {
+          "title": "Sdp on kasvattanut etumatkaansa kokoomukseen vaalien ...",
+          "url": "https://www.hs.fi/politiikka/art-2000011150871.html",
+          "snippet": "Apr 8, 2025 · Sdp on suosituin puolue tulevissa kunta- ja aluevaaleissa Helsingin Sanomien teettämän mittauksen mukaan. Kuntavaaleissa Sdp:n kannatus on 22,3 prosenttia, kokoomuksen 20,1 prosenttia ja keskustan 14,8 prosenttia."
+        },
+        {
+          "title": "HS-gallup: Sdp suosituin puolue - Ilta-Sanomat",
+          "url": "https://www.is.fi/politiikka/art-2000009974168.html",
+          "snippet": "Nov 7, 2023 · Oppositiopuolue Sdp on noussut pääministeripuolue kokoomuksen ohi suosituimmaksi puolueeksi, ilmenee Helsingin Sanomien kannatusmittauksesta. Jos eduskuntavaalit järjestettäisiin nyt, keräisi Sdp 21,5 prosenttia äänistä."
+        },
+        {
+          "title": "HS: Kärki vaihtui puoluegallupissa - Ilta-Sanomat",
+          "url": "https://www.is.fi/politiikka/art-2000009917336.html",
+          "snippet": "Oct 12, 2023 · Kokoomus on noussut Sdp:n ohitse Suomen suosituimmaksi puolueeksi Helsingin Sanomien puoluegallupissa. Kokoomuksen kannatus pysyi 21 prosentissa, mutta kuukausi sitten julkaistun edeltävän gallupin ykköspuolue Sdp menetti kannatustaan 0,9 prosenttiyksikköä. Sdp:n kannatus on nyt 20,7 prosenttia."
+        },
+        {
+          "title": "HS-gallup: SDP on suurin puolue - Verkkouutiset",
+          "url": "https://www.verkkouutiset.fi/a/hs-gallup-sdp-on-suurin-puolue/",
+          "snippet": "Oct 16, 2024 · SDP:n kannatus nousi Helsingin Sanomien teettämässä gallupissa 22,8 prosenttiin. Puolueen kannatus on viimeksi ollut näin ylhäällä alkuvuonna 2016. Nousua edelliseen kyselyyn oli 0,8 prosenttiyksikköä. Kokoomuksen kannatus laski 1,2 prosenttiyksikköä 19,4 prosenttiin, mikä on HS:n mukaan tämän vaalikauden matalin lukema."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n1. **Tuki:** Lähteet tukevat väitettä, että SDP on noussut kokoomuksen ohi suosituimmaksi puolueeksi (Lähteet 1, 2, 3, 5).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Kokoomuksen kannatuksen romahtaneen 18,5 prosenttiin ja Vasemmistoliiton nousseen 17,9 prosenttiin Helsingissä. Lähteet eivät mainitse Vasemmistoliiton kannatusta tai näitä tarkkoja lukuja. Lähteiden Kokoomus-luvut vaihtelevat 19,4–21 % välillä, mikä on korkeampi kuin artikkelissa.\n3. **Puutteet:** Lähteet keskittyvät yleiseen kannatukseen tai kunta- ja aluevaaleihin, kun taas artikkeli keskittyy eduskuntavaaleihin, yksittäisiin ehdokkaisiirtoihin (Valtonen, Merinen) ja Zyskowiczin ehdokkuuteen. Näistä ei ole mainintaa lähteissä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä: SDP on noussut kärkeen ja Kokoomuksen kannatus on laskenut, vaikka tarkat prosentit vaihtelevat mittausajankohdan mukaan.\n5. **Yleisarvio:** Artikkeli on **epäluotettava** tai ainakin vahvistamaton. Se antaa hyvin tarkkoja lukuja ja henkilökohtaisia tietoja, joita mikään annetuista lähteistä ei vahvista. Artikkeli vaikuttaa tulkitsevan tiettyä paikallista gallupia, jota ei ole mukana vertailulähteissä."
+    }
+  }
+}

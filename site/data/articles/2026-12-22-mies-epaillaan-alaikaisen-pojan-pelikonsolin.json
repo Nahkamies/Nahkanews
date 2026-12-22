@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-mies-epaillaan-alaikaisen-pojan-pelikonsolin",
+  "title": "Mies epäillään alaikäisen pojan pelikonsolin ryöstämisestä Kuopiossa",
+  "summary": "Itä-Suomen poliisi epäilee 1980-luvun alkupuolella syntynyttä kuopiolaista miestä ryöstöstä, joka tapahtui sunnuntaina Kuopiossa. Mies oli sopinut alaikäisen pojan kanssa Playstation-konsolin ostamisesta, mutta otti kauppojen yhteydessä laitteen, uhkaili poikaa ja kieltäytyi maksamasta sovittua hintaa. Poliisi tavoitti epäillyn tämän kotoaan, ja varastettu konsoli on palautettu omistajalleen.",
+  "created_at": "2026-12-22T08:07:51Z",
+  "date": "2026-12-22",
+  "time": "09:50",
+  "published_at": "2026-12-22T09:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-22_98409ad9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-22",
+      "time": "09:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289576283&src=rss",
+      "text": "Aikuisen miehen epäillään ryöstäneen alaikäiseltä pojalta pelikonsolin, tiedottaa Itä-Suomen poliisi. Tapaus sattui sunnuntaina Kuopiossa.\nPoika oli sopinut myyvänsä Playstation-konsolin miehelle. Poliisin mukaan kauppahinnasta oli sovittu etukäteen. Kauppoja tehdessä mies kuitenkin otti konsolin, uhkaili poikaa ja kieltäytyi maksamasta sovittua hintaa.\nPojan vanhemmat ottivat hätäkeskukseen yhteyttä. Mies tavoitettiin kotoaan, ja asunnosta löytynyt konsoli palautettiin pojalle.\nPoliisi epäilee 1980-luvun alkupuolella syntynyttä miestä ryöstöstä. Sekä mies että poika ovat kuopiolaisia.",
+      "original_title": "Epäily: Mies ryösti pojan pleikkarin (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-22_98409ad9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "PlayStation",
+        "url": "https://en.wikipedia.org/wiki/PlayStation"
+      },
+      {
+        "title": "New Valamo",
+        "url": "https://en.wikipedia.org/wiki/New_Valamo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mies on epäilty alaikäisen pojan pelikonsolin ryöstöstä.",
+        "Tapaus sattui sunnuntaina Kuopiossa.",
+        "Mies otti konsolin, uhkaili poikaa ja kieltäytyi maksamasta sovittua hintaa.",
+        "Konsoli löytyi miehen asunnosta ja se palautettiin pojalle.",
+        "Epäilty on 1980-luvun alkupuolella syntynyt kuopiolainen mies."
+      ],
+      "queries": [
+        "pelikonsolin ryöstö Kuopio sunnuntai",
+        "Kuopio pelikonsolin ryöstö epäilty 1980-luku"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

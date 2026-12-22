@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-lentokoneen-ikkunoiden-pienilla-reiilla-on-kaksi-tarkeaa",
+  "title": "Lentokoneen ikkunoiden pienillä reiillä on kaksi tärkeää tehtävää",
+  "summary": "Lentokoneen ikkunan alareunassa oleva pieni reikä sijaitsee kolmesta akryylilevystä koostuvan rakenteen keskimmäisessä levyssä. Reiän ensisijainen tehtävä on tasaa ilmanpainetta ikkunakerrosten välillä, jolloin suurin painekuormitus kohdistuu uloimpaan levyyn ja keskimmäinen levy toimii turvavarmistuksena. Lisäksi reikä ehkäisee kosteuden kertymistä levyjen väliin, mikä vähentää ikkunoiden huurtumista ja parantaa matkustajien näkyvyyttä.",
+  "created_at": "2026-12-22T08:16:20Z",
+  "date": "2026-12-22",
+  "time": "08:58",
+  "published_at": "2026-12-22T08:58:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-22_f7c89428.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-22",
+      "time": "08:58",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3289563178&src=rss",
+      "text": "Lentokoneen ikkunassa olevalla pikkuruisella reiällä on kaksikin tärkeää tehtävää\nJos suosit lentokoneessa ikkunapaikkaa, olet saattanut kiinnittää huomiota ikkunan alareunassa olevaan pikkuruiseen reikään.\nHarva tulee kuitenkaan maisemia katsellessaan ajatelleeksi, miksi lentokoneen ikkunaan on ylipäätään tehty reikä.\nKyseessä ei suinkaan ole valmistusvirhe, vaan pienellä reiällä on kaksikin tärkeää tehtävää.\nReikä auttaa tasaamaan ilmanpainetta\nGood Housekeeping -sivuston mukaan lentokoneen ikkuna koostuu kolmesta akryylilevystä, joista jokaisella on oma tehtävänsä.\nUloin levy on suunniteltu kestämään matkustamon ja ulkoilman välinen paine-ero. Keskimmäinen levy toimii varmistuksena, ja matkustajaa lähimpänä oleva levy suojaa ikkunan muita kerroksia esimerkiksi naarmuilta.\nPikkuruinen reikä sijaitsee näistä kolmesta levyistä keskimmäisessä.\nKun lentokone lentää noin 11 kilometrin korkeudessa, on ulkoilman paine huomattavasti alhaisempi kuin paineistetussa matkustamossa.\nIkkunassa olevan reiän ansiosta ilmanpaine pääsee tasaantumaan ikkunan kerrosten välillä siten, että suurin painekuormitus kohdistuu uloimpaan levyyn. Keskimmäinen levy jää näin toimimaan varmistuksena, jos uloin levy vaurioituu.\nReikä auttaa myös pitämään ikkunan kirkkaana\nPienellä reiällä on turvallisuuteen liittyvän tehtävän lisäksi toinenkin käytännöllinen tarkoitus.\nSe auttaa ehkäisemään kosteuden kertymistä ikkunan kerrosten väliin ja vähentää siten ikkunan huurtumista.\nIlman reikää kosteus voisi jäädä levyjen väliin ja haitata näkyvyyttä ikkunasta ulos.\nLähde: Good Housekeeping",
+      "original_title": "Lentokoneen ikkunassa olevalla pikkuruisella reiällä on kaksikin tärkeää tehtävää (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-22_f7c89428.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen selitys teknisestä asiasta, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen selitys teknisestä asiasta, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Lentokoneen ikkuna koostuu kolmesta akryylilevystä.",
+        "Ikkunan alareunassa olevan pienen reiän sijainti on keskimmäisessä levyssä.",
+        "Reikä tasaa ilmanpainetta ikkunan kerrosten välillä siten, että suurin painekuormitus kohdistuu uloimpaan levyyn.",
+        "Reikä ehkäisee kosteuden kertymistä ikkunan kerrosten väliin ja vähentää huurtumista.",
+        "Uloin levy on suunniteltu kestämään matkustamon ja ulkoilman välinen paine-ero."
+      ],
+      "queries": [
+        "airplane window acrylic layers",
+        "airplane window bleed hole location",
+        "airplane window bleed hole pressure equalization",
+        "airplane window bleed hole condensation fogging",
+        "airplane outer window pane pressure resistance"
+      ],
+      "results": [
+        {
+          "title": "Why Airplane Windows Have a Tiny Hole - theflyingengineer.com",
+          "url": "https://theflyingengineer.com/airplane-window-hole/",
+          "snippet": "Nov 15, 2026 · It measures about 1 millimetre (0.040 inch) across and sits near the bottom of the middle window pane. Cabin air passes through this hole into the gap between the middle and outer panes. This keeps the pressure equal on both sides of the middle pane."
+        },
+        {
+          "title": "Airplane window hole: what the tiny hole is for | AirHelp",
+          "url": "https://www.airhelp.com/en-int/blog/airplane-window-hole/",
+          "snippet": "Oct 23, 2026 · If you've ever snapped a photo from a window seat, you've probably spotted it: a tiny hole near the bottom of the pane. Don't worry, it's meant to be there. That tiny airplane window hole is called a bleed hole, or breather hole. It's drilled into the middle of three acrylic panes."
+        },
+        {
+          "title": "What Is the Bleed Hole in an Airplane Window? | Exien Blog",
+          "url": "https://exienent.com/en/blog/airplane-window-bleed-hole/",
+          "snippet": "Sep 11, 2026 · The tiny hole near the bottom of an airplane window is called a bleed hole or breather hole, and it is there on purpose. It sits in the middle of three panes and lets cabin air into the gap between the middle and outer panes, so the outer pane carries the pressure load while the middle pane stays in reserve as a backup."
+        },
+        {
+          "title": "Here's Why There's a Tiny Hole in Airplane Windows",
+          "url": "https://www.sciencealert.com/here-s-why-there-s-a-tiny-hole-in-airplane-windows",
+          "snippet": "Aug 5, 2016 · The middle pane is the one with the bleed hole, and the whole system is completed by the outer pane - the most important one, since it protects you from the pressure difference outside."
+        },
+        {
+          "title": "Why Is There a Tiny Hole in Airplane Windows? - Good Housekeeping",
+          "url": "https://www.goodhousekeeping.com/travel/travel-tips-and-planning/a71524276/tiny-hole-airplane-windows/",
+          "snippet": "Jun 8, 2026 · The bleed hole helps equalize pressure between the window layers so the outer pane bears most of the pressure load, exactly as it was designed to do, while the middle pane remains a backup."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetusta artikkelista:\n\n**1. Tukea saavat väittämät:**\nLähteet tukevat lähes kaikkia teknisiä väitteitä: ikkuna koostuu kolmesta akryylilevystä, reikä sijaitsee keskimmäisessä levyssä ja sen päätehtävänä on tasaa ilmanpainetta kerrosten välillä. Tämä varmistaa, että uloin levy kantaa pääasiallisen painekuormituksen ja keskimmäinen toimii varmistuksena.\n\n**2. Ristiriidat:**\nLöydetyissä lähteissä ei ole suoria ristiriitoja artikkelin kanssa.\n\n**3. Puuttuvat tiedot:**\nAlkuperäinen artikkeli ei mainitse reiän teknistä nimitystä (*bleed hole* tai *breather hole*) eikä sen tarkkaa kokoa (n. 1 mm), jotka mainitaan lähteissä 1, 2 ja 3.\n\n**4. Lähteiden yhteneväisyys:**\nKaikki viisi lähdettä ovat keskenään täysin yhteneviä reiän sijainnin ja paineentasaustehtävän suhteen.\n\n**5. Yleisarvio:**\nArtikkeli on erittäin luotettava. Se perustuu suoraan Good Housekeepingin lähteeseen, ja sen tiedot on vahvistettu useista muista teknisistä lähteistä. Huurtumisen ehkäisy on looginen seuraus paineen tasaamisesta ja kosteuden hallinnasta, vaikka kaikki lyhyet katkelmat eivät sitä erikseen korostaneet."
+    }
+  }
+}
