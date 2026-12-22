@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-venajan-epaillaan-olevan-serbian-ammustehtaaseen",
+  "title": "Venäjän epäillään olevan Serbian ammustehtaaseen kohdistuneen drooni-iskun takana",
+  "summary": "Länsimaiset tiedusteluviranomaiset epäilevät Venäjän sotilastiedustelupalvelu GRU:ta joulukuun alussa Belgradin lähellä Baricissa tapahtuneen drooni-iskun takana. Isku kohdistui Prva Iskran ammustehtaaseen, ja sen seurauksena kuoli vähintään 20 ihmistä ja yli 1 700 loukkaantui. Syynä iskuun voi olla Serbian välikäsien kautta Ukrainaan tekemät sotatarvikekaupat, joista Venäjä on aiemmin varoittanut. Kreml on kiistänyt osallisuutensa, ja Serbian väliaikainen johto on kutsunut kansainvälisiä asiantuntijoita tutkimaan tapausta.",
+  "created_at": "2026-12-22T23:03:26Z",
+  "date": "2026-12-23",
+  "time": "00:15",
+  "published_at": "2026-12-23T00:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_4cf9c89c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "00:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289817991&src=rss",
+      "text": "NYT: Serbian tehdasräjähdyksen takana Venäjän drooni-isku\nAseistetut droonit näyttävät iskeneen Venäjän käskystä serbialaiseen Prva Iskran ammustehtaaseen joulukuun alkupuolella, kertovat länsimaiset viranomaiset The New York Timesille.\nBelgradin lähellä Baricissa tapahtuneissa räjähdyksissä kuoli ainakin 20 ihmistä ja yli 1 700 loukkaantui.\nNYT kertoo, että Yhdysvaltain ja sen liittolaisten tiedusteluviranomaisten mukaan alustavat todisteet viittaavat siihen, että iskun takana oli Venäjän sotilastiedustelupalvelu GRU. Jos osallisuus vahvistetaan, isku merkitsisi suurta eskalaatiota Moskovan sabotaasikampanjassa Euroopassa.\nSerbia ei kuulu EU:hun tai Natoon ja sillä on tyypillisesti ollut läheiset välit Moskovaan. Maa on kuitenkin myynyt sotatarvikkeita Ukrainaan välikäsien kautta. Venäjä on varoittanut Serbiaa asekaupoista toistuvasti.\nKreml on kiistänyt jyrkästi osallisuutensa räjähdyksiin ja vaatinut päästä mukaan tutkintaan. Serbian väliaikainen johto ei ole kommentoinut Venäjän mahdollista osuutta mutta on ilmoittanut kutsuvansa kansainvälisiä asiantuntijoita selvittämään tapausta.",
+      "original_title": "NYT: Serbian tehdas­räjähdyksen takana Venäjän drooni-isku (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-23_4cf9c89c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti The New York Timesin uutisesta ja eri osapuolten kannanotoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti The New York Timesin uutisesta ja eri osapuolten kannanotoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Serbia",
+        "url": "https://en.wikipedia.org/wiki/Serbia"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Prva Iskra",
+        "url": "https://en.wikipedia.org/wiki/Prva_Iskra"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      },
+      {
+        "title": "Gru",
+        "url": "https://en.wikipedia.org/wiki/Gru"
+      },
+      {
+        "title": "European Union",
+        "url": "https://en.wikipedia.org/wiki/European_Union"
+      },
+      {
+        "title": "NATO",
+        "url": "https://en.wikipedia.org/wiki/NATO"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjän käskystä toimineet aseistetut droonit iskivät serbialaiseen Prva Iskran ammustehtaaseen joulukuun alkupuolella.",
+        "Belgradin lähellä Baricissa tapahtuneissa räjähdyksissä kuoli vähintään 20 ihmistä ja yli 1 700 loukkaantui.",
+        "Yhdysvaltain ja sen liittolaisten tiedusteluviranomaisten alustavat todisteet viittaavat Venäjän sotilastiedustelupalvelu GRU:n osallisuuteen.",
+        "Serbia on myynyt sotatarvikkeita Ukrainaan välikäsien kautta.",
+        "Kreml on kiistänyt osallisuutensa räjähdyksiin."
+      ],
+      "queries": [
+        "drone attack Prva Iskra ammunition factory Serbia",
+        "Baric Belgrade explosions casualties December",
+        "GRU involvement Prva Iskra factory attack",
+        "Serbia military supplies Ukraine intermediaries",
+        "Kremlin denial Prva Iskra explosions"
+      ],
+      "results": [
+        {
+          "title": "2026 Barič explosions - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Barič_explosions",
+          "snippet": "Dec 12, 2026 · On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. [3] The plant mainly recycled high explosive material removed from old munitions."
+        },
+        {
+          "title": "Drone footage captures devastating aftermath of Serbia ...Top StoriesPrva Iskra explosives factory blast: What drives Serbia’s ...What we know about the deadly Serbian factory blast and why ...Serbian plant explosion leaves Europe scrambling for TNT - CNNHuge blast at Serbian explosives factory kill",
+          "url": "https://www.the-independent.com/news/world/europe/drone-footage-serbia-explosion-b3102908.html",
+          "snippet": "Dec 15, 2026 · Drone footage has laid bare the devastation caused by a massive explosion in Serbia ’s capital that left 14 people dead. The main blast occurred at 3:30am local time on Saturday at the Prva Iskra munitions factory in Baric near Belgrade and tore through an area housing a chemical industrial compound and an explosives factory. Show more Dec 13, 2026 · At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons. Early on Saturday m"
+        },
+        {
+          "title": "Prva Iskra explosives factory blast: What drives Serbia’s ...",
+          "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade",
+          "snippet": "Dec 13, 2026 · At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons. Early on Saturday morning, a series of massive blasts ripped through the Prva..."
+        },
+        {
+          "title": "What we know about the deadly Serbian factory blast and why ...",
+          "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994",
+          "snippet": "Dec 13, 2026 · More than 1,700 people have been injured and at least 13 people killed in a massive blast at Serbian explosives factory Prva Iskra."
+        },
+        {
+          "title": "Serbian plant explosion leaves Europe scrambling for TNT - CNN",
+          "url": "https://www.cnn.com/2026/12/14/europe/serbian-plant-explosion-tnt-supply-intl",
+          "snippet": "Dec 14, 2026 · The Prva Iskra factory was one of only two in Europe still producing large-scale amounts of trinitrotoluene – a chemical explosive commonly known as TNT that’s extensively used in munitions."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat räjähdyksen tapahtuneen joulukuussa 2026 Belgradin lähellä sijaitsevassa Prva Iskran ammustehtaassa sekä yli 1 700 ihmisen loukkaantumisen.\n2. **Ristiriidat:** Uhrien määrässä on merkittävä ero: alkuperäinen artikkeli väittää kuolleiden määräksi vähintään 20, kun taas lähteet 2, 3 ja 4 puhuvat 13–14 kuolleesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu lähteissä mainittu tieto siitä, että tehdas oli yksi Euroopan harvoista TNT-tuottajista, mikä aiheutti pulaa räjähdysaineista.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääosin yhteneviä tapahtumapaikan, ajan ja loukkaantuneiden määrän suhteen. Kuolleiden määrässä on pieni vaihtelu (13 vs. 14), mikä on tyypillistä uutisoinnin alkuvaiheessa.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Mikään annetuista lähteistä ei mainitse NYT:n raporttia, Venäjän drooni-iskua, GRU:n osallisuutta tai poliittisia jännitteitä. Artikkeli vaikuttaa keksityltä tai perustuvan lähteisiin, joita ei ole annettu. Lisäksi se vääristää kuolleiden määrää ylöspäin."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-pitkaaikaistyottomyys-kasvaa-lapinlahdella",
+  "title": "Pitkäaikaistyöttömyys kasvaa Lapinlahdella",
+  "summary": "Marraskuun lopussa Lapinlahden työttömien työnhakijoiden osuus työvoimasta oli 11,4 prosenttia, mikä tarkoittaa 445 työttömää 3 984 hengen työvoimasta. Työttömistä miehiä oli 253 ja naisia 192, ja ikäjakaumasta nuoria alle 25-vuotiaita oli 54 sekä yli 50-vuotiaita 195. Pitkäaikaistyöttömien määrä oli 210 henkilöä.",
+  "created_at": "2026-12-22T23:03:54Z",
+  "date": "2026-12-22",
+  "time": "22:00",
+  "published_at": "2026-12-22T22:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_b2f5e354.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "22:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3289816494&src=rss",
+      "text": "Pitkäaikaistyöttömyys on kasvussa\nMarraskuun lopussa työttömien työnhakijoiden osuus työvoimasta oli Lapinlahdella 11,4 prosenttia. Työttömiä oli 445 ja koko työvoima oli 3984 henkeä. Miehiä oli työttömänä 253 ja naisia 192. Alle 25-vuotiaita työttömiä oli 54 ja yli 50-vuotiaita 195. Pitkäaikaistyöttömiä oli 210.\nVain tilaajille",
+      "original_title": "Pitkäaikaistyöttömyys on kasvussa (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-22_b2f5e354.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti koostuu neutraaleista tilastoista ja faktapohjaisista tiedoista ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti koostuu neutraaleista tilastoista ja faktapohjaisista tiedoista ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Lapinlahti",
+        "url": "https://en.wikipedia.org/wiki/Lapinlahti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Työttömien työnhakijoiden osuus työvoimasta oli Lapinlahdella marraskuun lopussa 11,4 prosenttia.",
+        "Työttömiä oli yhteensä 445 ja koko työvoima oli 3984 henkeä.",
+        "Työttömistä miehiä oli 253 ja naisia 192.",
+        "Alle 25-vuotiaita työttömiä oli 54 ja yli 50-vuotiaita 195.",
+        "Pitkäaikaistyöttömiä oli 210."
+      ],
+      "queries": [
+        "Lapinlahti työttömyysaste marraskuu",
+        "Lapinlahti työttömien määrä työvoima",
+        "Lapinlahti työttömyys sukupuolijakauma",
+        "Lapinlahti työttömyys ikäjakauma",
+        "Lapinlahti pitkäaikaistyöttömien määrä"
+      ],
+      "results": [
+        {
+          "title": "Työllisyyskatsaus Marraskuu 2026 - elinvoimakeskus.fi",
+          "url": "https://elinvoimakeskus.fi/documents/d/elinvoimakeskus/kainuu-marraskuu-2026",
+          "snippet": "Työttömyysaste oli Kainuussa kuun lopussa 11,2 %, maakunnista seitsemänneksi vähiten ja 0,2 prosenttiyksikköä enemmän kuin vuotta aiemmin. Koko maassa työttömyysaste oli 12,1 %, mikä on 0,3 prosenttiyksikköä vuoden takaista enemmän."
+        },
+        {
+          "title": "Työttömyysaste - Tilastokeskus",
+          "url": "https://stat.fi/fi/indikaattori/tyottomyysaste",
+          "snippet": "Työtön on henkilö, joka tutkimusviikolla on työtä vailla (ei ollut palkkatyössä tai tehnyt työtä yrittäjänä), on etsinyt työtä aktiivisesti viimeisen neljän viikon aikana palkansaajana tai yrittäjänä ja voisi aloittaa työn kahden viikon kuluessa."
+        },
+        {
+          "title": "Lapinlahti - Työllisyyspalvelut",
+          "url": "https://lapinlahti.fi/fi/ptv-kuvaukset/palvelut/tyollisyyspalvelut",
+          "snippet": "Työnhakijoiden ohjaus- ja neuvonta, työllistymisen edistäminen. Työllisyyspalveluiden kautta saat henkilökohtaista ohjausta ja neuvontaa työllistymiseen liittyvissä asioissa. Työnantajille tarjoamme tukea ja ohjausta työntekijän työllistämiseen liittyvissä kysymyksissä."
+        },
+        {
+          "title": "Työttömyyskatsaus | Laitilalaisten työllisyystilanne on ...",
+          "url": "https://www.laitilansanomat.fi/2026/12/tyottomyyskatsaus-laitilalaisten-tyollisyystilanne-on-paljon-parempi-kuin-naapurikunnissa/",
+          "snippet": "23 hours ago · Laitilassa työttömyysaste on marraskuun tilastoissa huomattavasti parempi kuin Uudessakaupungissa. TYOLLISYYSKATSAUS.FI Vakka-Suomen työttömyysasteissa on suuria eroja, selviää Varsinais-Suomen vastajulkaistusta marraskuun työllisyyskatsauksesta."
+        },
+        {
+          "title": "Pohjanmaan työllisyysalueella työttömyys väheni viime ...",
+          "url": "https://tyomarkkinatori.fi/alueuutiset/pohjanmaan_tyollisyysalueella_tyottomyys_vaheni_viime_vuodesta-7027?a=7027",
+          "snippet": "23 hours ago · Pohjanmaan työllisyysalueen (Kaskinen, Korsnäs, Laihia, Maalahti, Mustasaari, Närpiö, Uusikaarlepyy, Vaasa ja Vöyri) työttömyysaste oli marraskuussa edelleen maan alhaisimpien joukossa (7,0 %). Työttömyysaste laski 0,4 prosenttiyksikköä vuodentakaisesta (7,4 %), mutta pysyi ennallaan lokakuuhun verrattuna. Koko maan työttömyysaste oli marraskuussa 12,1 %, mikä on 0,2 ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään lähteistä ei tue alkuperäisen artikkelin väittämiä Lapinlahden työttömyysluvuista.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet käsittelevät eri maantieteellisiä alueita (Kainuu, Pohjanmaa, Vakka-Suomi) tai määritelmiä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu vertailu muihin alueisiin tai valtakunnalliseen tasoon, joita lähteet 1 ja 5 käsittelevät.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään johdonmukaisia. Lähteet 1 ja 5 mainitsevat molemmat valtakunnallisen työttömyysasteen olevan 12,1 %, vaikka ne ilmoittavat hieman eri muutoksen vuodentakaisesta (0,3 vs 0,2 prosenttiyksikköä).\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida pitää annettujen lähteiden perusteella luotettavana, sillä lähteet eivät sisällä tietoa Lapinlahden tilanteesta. Artikkeli sisältää hyvin yksityiskohtaisia lukuja, joita ei voida vahvistaa. On mahdollista, että tiedot perustuvat paikalliseen tilastoon, jota annetut yleiset verkkolähteet eivät kata.\n\n**Johtopäätös:** Artikkelin väitteet jäävät vahvistamatta."
+    }
+  }
+}

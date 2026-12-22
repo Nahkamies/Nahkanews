@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-spacex-onnistui-ensimmaista-kertaa-talteenottamaan",
+  "title": "SpaceX onnistui ensimmäistä kertaa talteenottamaan Starship-raketin molemmat vaiheet samalla lennolla",
+  "summary": "Texasista maanantaina kello 23.14 Suomen aikaa laukaistu Starship-avaruusalus ja sen Super Heavy -kantoraketti saatiin molemmat kiinni laukaisutorniin 16. koelennon aikana. Kantoraketti palautettiin muutaman minuutin kuluttua laukaisusta ja itse avaruusalus noin 22 tuntia myöhemmin, kun se oli kiertänyt maapallon 14 kertaa. Elon Muskin omistama SpaceX kehittää järjestelmää täysin uudelleenkäytettäväksi laskeakseen kustannuksia ja lisätäkseen laukaisutiheyttä, mikä on välttämätöntä ihmisten ja rahdin kuljettamiseksi Kuuhun sekä Marsiin.",
+  "created_at": "2026-12-22T23:02:54Z",
+  "date": "2026-12-23",
+  "time": "00:30",
+  "published_at": "2026-12-23T00:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_13c325e6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "00:30",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289822692&src=rss",
+      "text": "Avaruusyhtiö SpaceX teki tiistaina historiaa, kun se onnistui ensimmäistä kertaa saamaan talteen Starship-rakettinsa molemmat vaiheet samalla lennolla, kertoo Reuters.\nStarship-avaruusalus laukaistiin avaruuteen Texasista maanantaina noin kello 23.14 Suomen aikaa. SpaceX sai Super Heavy -kantorakettinsa kiinni laukaisutornin mekaanisilla käsivarsilla muutamia minuutteja laukaisun jälkeen.\nStarship saatiin kiinni laukaisutornilla tiistaina, noin 22 tuntia laukaisun jälkeen. Kyseessä oli aluksen 16. koelento.\nAvaruusalus kiersi AP:n mukaan maapallon 14 kertaa ennen paluutaan.\nYhtiö yritti kaksoiskiinniottoa aiemmin marraskuussa, jolloin avaruusalus saatiin kiinni, mutta kantoraketin kiinniotosta jouduttiin luopumaan.\nSpaceX:n omistaja Elon Musk onnitteli henkilökuntaa avaruusaluksen paluun jälkeen. Muskin mukaan sekä kantoraketti että avaruusalus ovat hyvässä kunnossa, ja molempia aiotaan käyttää uudelleen.\n– Uudelleenkäytettävyys on tärkeä läpimurto, jota tarvitaan, jotta elämää voidaan levittää usealle planeetalle. Se on mahdotonta kertakäyttöisillä raketeilla, Musk sanoo X:ssä.\nMusk perusti SpaceX-avaruusyhtiön vuonna 2002. Yhtiö kehittää Starshipia täysin uudelleenkäytettäväksi rakettijärjestelmäksi, jolla on tarkoitus kuljettaa ihmisiä ja rahtia muun muassa Kuuhun ja Marsiin.\nKäyttämällä raketin molempia vaiheita uudelleen SpaceX pyrkii pienentämään avaruuslentojen kustannuksia ja lisäämään laukaisujen tiheyttä.",
+      "original_title": "SpaceX teki historiaa – Elon Musk riemuitsee (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-23_13c325e6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta rakettilennosta ja sen tuloksista viitaten lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta rakettilennosta ja sen tuloksista viitaten lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "SpaceX",
+        "url": "https://en.wikipedia.org/wiki/SpaceX"
+      },
+      {
+        "title": "Elon Musk",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      },
+      {
+        "title": "SpaceX Starship",
+        "url": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+      },
+      {
+        "title": "Super Heavy",
+        "url": "https://en.wikipedia.org/wiki/Super_Heavy"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SpaceX sai talteen Starship-raketin molemmat vaiheet samalla lennolla.",
+        "Starship-avaruusalus laukaistiin Texasista maanantaina noin kello 23.14 Suomen aikaa.",
+        "Super Heavy -kantoraketti saatiin kiinni laukaisutornin mekaanisilla käsivarsilla muutamia minuutteja laukaisun jälkeen.",
+        "Starship-avaruusalus saatiin kiinni laukaisutornilla tiistaina, noin 22 tuntia laukaisun jälkeen.",
+        "Kyseessä oli aluksen 16. koelento, ja se kiersi maapallon 14 kertaa ennen paluutaan."
+      ],
+      "queries": [
+        "SpaceX Starship recovery both stages flight",
+        "Starship launch Texas Monday",
+        "Super Heavy booster launch tower catch",
+        "Starship spacecraft launch tower catch",
+        "Starship 16th test flight orbit details"
+      ],
+      "results": [
+        {
+          "title": "SpaceX recovered Starship and its booster together for the ...",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "snippet": "2 hours ago · SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
+        },
+        {
+          "title": "SpaceX catches both Starship stages in historic rocket recovery",
+          "url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery",
+          "snippet": "1 hour ago · SpaceX has pulled off a historic double catch, recovering both the Super Heavy booster and Starship upper stage during Flight 16."
+        },
+        {
+          "title": "SpaceX to recover Starship upper stage today, wrapping up ...",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+          "snippet": "23 hours ago · SpaceX will attempt to finish off the historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how to watch it live."
+        },
+        {
+          "title": "SpaceX wraps Starship test flight with recovery of booster ...",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+          "snippet": "3 hours ago · SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster."
+        },
+        {
+          "title": "SpaceX successfully recovers both Starship stages - dw.com",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430",
+          "snippet": "SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että SpaceX onnistui ensimmäistä kertaa saamaan talteen molemmat vaiheet (Super Heavy -kantoraketti ja Starship-ylävaihe) samalla lennolla (Flight 16). Tämä on historiallinen saavutus, jolla pyritään pienentämään kustannuksia.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin pääväitteiden kanssa.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse tarkkoja kellonaikoja, kierrosmääriä maapallon ympäri, marraskuun yritystä tai Elon Muskin tarkkoja sitaatteja. Nämä tiedot ovat artikkelissa, mutta niitä ei voida vahvistaa annetuista lyhyistä katkelmista.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat täysin yhteneväisiä keskenään; kaikki vahvistavat molempien vaiheiden onnistuneen talteenoton Flight 16 -lennolla.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Sen keskeisimmät faktat (molemmat vaiheet talteen, Flight 16, historiallinen merkitys) täsmäävät kaikkian lähteisiin. Yksityiskohtaisemmat tiedot (kuten kellonajat ja Muskin kommentit) ovat tyypillistä uutisraportointia, joka täydentää lähteiden yleisempää vahvistusta."
+    }
+  }
+}
