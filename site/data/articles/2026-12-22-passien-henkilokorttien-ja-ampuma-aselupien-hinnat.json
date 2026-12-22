@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-passien-henkilokorttien-ja-ampuma-aselupien-hinnat",
+  "title": "Passien, henkilökorttien ja ampuma-aselupien hinnat laskevat vuoden 2027 alusta",
+  "summary": "Vuoden 2027 tammikuusta alkaen passien ja henkilökorttien hinnat laskevat. Passi maksaa jatkossa 42 euroa henkilökohtaisesti haettuna ja 35 euroa sähköisesti (aiemmin 48 ja 42 euroa). Henkilökortin hinta laskee 57 euroon henkilökohtaisesti ja 51 euroon sähköisesti (aiemmin 59 ja 53 euroa). Myös ampuma-aseluvan hinta putoaa 149 eurosta 120 euroon. Hintamuutokset ajoittuvat ajankohtaan, jolloin vuoden 2022 koronapandemian jälkeisen matkustusbuumin myötä myönnettyjen passien voimassaolo päättyy.",
+  "created_at": "2026-12-22T12:06:41Z",
+  "date": "2026-12-22",
+  "time": "13:40",
+  "published_at": "2026-12-22T13:40:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_099859a7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "13:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289641821&src=rss",
+      "text": "Passin ja henkilökortin hinta laskee vuoden 2027 alusta.\nTammikuusta alkaen passi maksaa 42 euroa, jos hakemuksen laittaa vireille henkilökohtaisesti, ja 35 euroa sähköisen asioinnin kautta. Aiemmin hinnat ovat olleet 48 ja 42 euroa.\nHenkilökorttienkin hinta laskee. Henkilökohtaisesti haettu henkilökortti maksaa jatkossa 57 euroa aiemman 59 euron sijaan. Sähköisesti haettu henkilökortti maksaa jatkossa 51 euroa 53 euron sijaan.\nVuonna 2027 tulee kuluneeksi viisi vuotta passien myöntämisen ennätysvuodesta 2022. Silloin passeja myönnettiin paljon, koska ihmiset alkoivat jälleen matkustella koronapandemian jälkeen, ja heidän passinsa olivat vanhentuneet pandemiasulun aikana.\nKoska passi on voimassa viisi vuotta, ensi vuodelle voidaan odottaa passihakemusten sumaa.\nMyös ampuma-aseluvan hinta laskee vuoden alusta.\nNykyinen maksu on 149 euroa. Jatkossa luvan saa 120 eurolla.",
+      "original_title": "Ensi viikolla saa halvemman passin (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-22_099859a7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote hinnanmuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote hinnanmuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Passi",
+        "url": "https://en.wikipedia.org/wiki/Passi"
+      },
+      {
+        "title": "Finnish identity card",
+        "url": "https://en.wikipedia.org/wiki/Finnish_identity_card"
+      },
+      {
+        "title": "List of political parties in Finland",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Passin ja henkilökortin hinta laskee vuoden 2027 alusta.",
+        "Passin hinta on tammikuusta alkaen 42 euroa henkilökohtaisesti ja 35 euroa sähköisesti.",
+        "Henkilökortin hinta on tammikuusta alkaen 57 euroa henkilökohtaisesti ja 51 euroa sähköisesti.",
+        "Ampuma-aseluvan hinta laskee 149 eurosta 120 euroon vuoden alusta.",
+        "Vuosi 2022 oli passien myöntämisen ennätysvuosi."
+      ],
+      "queries": [
+        "passin ja henkilökortin hinta 2027",
+        "passin hinta tammikuu 2027",
+        "henkilökortin hinta tammikuu 2027",
+        "ampuma-aseluvan hinta 2027",
+        "passien myöntäminen ennätysvuosi 2022"
+      ],
+      "results": [
+        {
+          "title": "Poliisin maksuihin muutoksia – passin ja aselupien maksut ...",
+          "url": "https://valtioneuvosto.fi/-/1410869/poliisin-maksuihin-muutoksia-passin-ja-aselupien-maksut-laskevat",
+          "snippet": "12 hours ago · Passin ja henkilökortin hinta laskee Vuoden 2027 alusta alkaen passi maksaa henkilökohtaisesti vireille laitettuna 41 euroa (nykyinen maksu 48 euroa) ja sähköisen asioinnin kautta 35 euroa (nykyinen maksu 42 euroa). Henkilökorttien hinta laskee puolestaan 2 euroa."
+        },
+        {
+          "title": "Pelipassien ja vakuutusten hinnat vuodelle 2027 - palloliitto.fi",
+          "url": "https://www.palloliitto.fi/ajankohtaista/pelipassien-ja-vakuutusten-hinnat-vuodelle-2027",
+          "snippet": "Nov 11, 2026 · Pelipassien hinnoissa maltillisia korotuksia, vakuutusten hintoihin ei muutoksia kaudelle 2027."
+        },
+        {
+          "title": "Passin ja henkilökortin maksut laskevat Suomessa vuoden 2027 ...",
+          "url": "https://tradersunion.com/fi/news/economic-data/show/4819405-finland-passport-id-card-fees-2027/",
+          "snippet": "12 hours ago · Passin hakumaksu laskee Suomessa seitsemän euroa ja henkilökortin kaksi euroa vuoden 2027 alussa, kun ennätysvuonna 2022 myönnettyjä passeja uusitaan runsaasti."
+        },
+        {
+          "title": "Changes to police fees in 2027: passport and firearms licence ...",
+          "url": "https://intermin.fi/en/-/changes-to-police-fees-in-2027-passport-and-firearms-licence-fees-to-fall?languageId=fi_FI",
+          "snippet": "12 hours ago · Passin ja henkilökortin hinta laskee Vuoden 2027 alusta alkaen passi maksaa henkilökohtaisesti vireille laitettuna 41 euroa (nykyinen maksu 48 euroa) ja sähköisen asioinnin kautta 35 euroa (nykyinen maksu 42 euroa). Henkilökorttien hinta laskee puolestaan 2 euroa."
+        },
+        {
+          "title": "Passin ja henkilökortin hinnat laskevat - Verkkouutiset",
+          "url": "https://www.verkkouutiset.fi/a/passin-ja-henkilokortin-hinnat-laskevat-3/",
+          "snippet": "12 hours ago · Passin ja henkilökortin hinta laskee. Vuoden 2027 alusta alkaen passi maksaa henkilökohtaisesti vireille laitettuna 41 euroa (nykyinen maksu 48 euroa) ja sähköisen asioinnin kautta 35 euroa (nykyinen maksu 42 euroa)."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä passin ja henkilökortin hinnan laskusta vuoden 2027 alusta, sähköisen passin hintaa (35 €), nykyisiä hintoja (48 €/42 €) sekä perustelua vuoden 2022 ennätysmääristä.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää henkilökohtaisesti haetun passin hinnaksi 42 €, mutta lähteet 1, 4 ja 5 ilmoittavat sen olevan 41 €. Myös ampuma-aseluvan hinnanlasku ei mainitse lähteissä lainkaan, joten sitä ei voida vahvistaa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi henkilökorttien hinnoista (57 €/51 €), kun lähteet mainitsevat vain 2 euron laskun.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 3, 4 ja 5 ovat keskenään yhteneviä. Lähde 2 käsittelee urheilun pelipasseja, eikä se liity aiheeseen.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava, mutta sisältää pienen virheen passin hinnassa (42 € vs 41 €) ja sisältää aselupaan liittyvän väitteen, jolle ei löydy tukea annetuista lähteistä.\n\n**Huomio:** Alkuperäisen artikkelin otsikko \"Ensi viikolla\" on ristiriidassa tekstin \"vuoden 2027 alusta\" kanssa, mikä viittaa huolimattomuuteen."
+    }
+  }
+}

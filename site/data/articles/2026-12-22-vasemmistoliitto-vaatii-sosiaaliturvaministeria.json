@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-vasemmistoliitto-vaatii-sosiaaliturvaministeria",
+  "title": "Vasemmistoliitto vaatii sosiaaliturvaministeriä vastuuseen Kelan maksatushäiriöistä",
+  "summary": "Vasemmistoliiton eduskuntaryhmän puheenjohtaja Aino-Kaisa Pekonen kritisoi sosiaaliturvaministeri Karoliina Partasta (kok) Kelan verkkopalvelun häiriöstä, jonka vuoksi osa työttömistä jää ilman rahoja joulun alla. Kelan mukaan rahat tulevat tilille aikaisintaan 28. joulukuuta. Pekonen kysyy, johtuuko tilanne hallituksen tekemistä leikkauksista, joihin kuuluu tämän vuoden 50 miljoonan euron kertaluontoinen leikkaus sekä vuosille 2025–2027 asetettu 45 miljoonan euron säästövaatimus, ja vaatii ministeriltä vastausta siihen, miten vastaavat ongelmat estetään jatkossa.",
+  "created_at": "2026-12-22T12:04:16Z",
+  "date": "2026-12-22",
+  "time": "13:50",
+  "published_at": "2026-12-22T13:50:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-22_6422f8a6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-22",
+      "time": "13:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289644733&src=rss",
+      "text": "Vasemmistoliiton eduskuntaryhmän puheenjohtaja Aino-Kaisa Pekonen vaatii sosiaaliturvaministeri Karoliina Partasta (kok) vastuuseen tilanteesta, jossa etuuksia jää maksamatta juuri ennen joulua.\n– Työttömien kohtelu on ollut Suomessa viime vuosina ala-arvoista, mutta lapsiperheiden jääminen jouluna ilman rahaa on jo anteeksiantamatonta. Orpon hallituksen mukaan yleistukiuudistuksen tavoitteena oli ”sujuvoittaa sosiaaliturvaa ja yksinkertaistaa etuuksia”, mutta käytäntö näyttää olevan jotain aivan muuta, Pekonen sanoo.\nVastikään uutisoitiin, että Kelan verkkopalvelun häiriön takia moni suomalainen työtön jää ilman rahoja juuri joulun alla. Rahat tulisivat Kelan mukaan tilille aikaisintaan 28. joulukuuta.\nLue lisää: Hurja uutinen Kelasta: osa saa rahaa ehkä vasta joulun jälkeen\nPekonen kysyy, liittyykö tapaus jotenkin Kelan leikkauksiin, joita hallitus on tehnyt.\nPekonen muistuttaa, että hallitus on kohdistanut Kelan menoihin merkittäviä säästöjä. Vuosille 2025–2027 asetetun 45 miljoonan euron säästövaatimuksen lisäksi Kelan määrärahoihin tehtiin tälle vuodelle 50 miljoonan kertaluontoinen leikkaus.\n– Odotamme sosiaaliturvaministeriltä vastausta siihen, ovatko yleistukiuudistus ja Kelaan kohdistetut leikkaukset vaikuttaneet sosiaaliturvan maksatukseen ja ennen kaikkea miten tällaisen tilanteen toistuminen aiotaan estää tulevaisuudessa, Pekonen sanoo.",
+      "original_title": "Vasemmistoliiton Pekonen kysyy, johtuiko Kela-ongelma hallituksen leikkauksista – ”Anteeksiantamatonta” (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-22_6422f8a6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti poliitikon esittämistä kysymyksistä ja vaatimuksista sekä toistaa faktat Kelan häiriöstä ja säästötoimista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti poliitikon esittämistä kysymyksistä ja vaatimuksista sekä toistaa faktat Kelan häiriöstä ja säästötoimista."
+    },
+    "wikipedia": [
+      {
+        "title": "Aino-Kaisa Pekonen",
+        "url": "https://en.wikipedia.org/wiki/Aino-Kaisa_Pekonen"
+      },
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelan verkkopalvelussa on ollut häiriö, jonka vuoksi osa työttömistä jää ilman rahoja joulun alla.",
+        "Kelan mukaan rahat tulevat tilille aikaisintaan 28. joulukuuta.",
+        "Hallitus on tehnyt Kelan määrärahoihin tämän vuoden aikana 50 miljoonan euron kertaluontoisen leikkauksen.",
+        "Vuosille 2025–2027 Kelan menoihin on asetettu 45 miljoonan euron säästövaatimus.",
+        "Aino-Kaisa Pekonen on vaatinut sosiaaliturvaministeri Karoliina Partasta vastuuseen tilanteesta."
+      ],
+      "queries": [
+        "Kela verkkopalvelu häiriö työttömyysrahat joulukuu 2024",
+        "Kela maksuaikataulu työttömyysetuudet 28. joulukuuta",
+        "Kela määrärahojen leikkaukset 50 miljoonaa euroa 2024",
+        "Kela säästövaatimus 2025-2027 45 miljoonaa euroa",
+        "Aino-Kaisa Pekonen Karoliina Partas Kela häiriö vastuu"
+      ],
+      "results": [
+        {
+          "title": "Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/",
+          "snippet": "Kansaneläkelaitos, Kela, hoitaa Suomessa asuvien sosiaaliturvaa eri elämäntilanteissa."
+        },
+        {
+          "title": "Työttömyystuet | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/tyottomyystuet",
+          "snippet": "Jos jäät työttömäksi, voit saada työttömyystukea Kelasta tai työttömyyskassasta."
+        },
+        {
+          "title": "Kelan häiriö on ohi – moni jännittää edelleen, saapuuko ...",
+          "url": "https://yle.fi/a/74-20263499",
+          "snippet": "1 day ago · Häiriö on koskenut 20 000–24 000 Kelan asiakasta. Yleistuen hakemisen määräaika umpeutui, ennen kuin häiriö päättyi."
+        },
+        {
+          "title": "Kelan häiriö korjattu, työttömien joulu vaakalaudalla – Nyt ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/640fb5b3-04ec-482f-b8d7-6cf87e468c91",
+          "snippet": "23 hours ago · Kelan häiriö korjattu, työttömien joulu vaakalaudalla – Nyt puhuu Lasse Lehtonen Työttömien täytyi tehdä työttömyysajan ilmoitus maanantaina kello 18 mennessä, jotta yleistuki voidaan maksaa ennen joulua."
+        },
+        {
+          "title": "Kelalla oli häiriö työttömyysajan ilmoituksessa | Kaleva",
+          "url": "https://www.kaleva.fi/kelan-hairio-koskee-jopa-24-000-asiakasta-nain-ilm/13821596",
+          "snippet": "1 day ago · Kela kertoi sivuillaan maanantaina, että yleistuen ja yleisen asumistuen hakemuksessa oli häiriö. Työttömyysajan ilmoituksen tallennus ei onnistunut osalla asiakkaista. Kela ilmoitti häiriön päättymisestä maanantaina illalla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3, 4 ja 5 tukevat väitettä Kelan verkkopalvelun häiriöstä, joka vaikutti työttömien työttömyysajan ilmoituksiin ja yleistuen maksuun juuri ennen joulua.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin kanssa, mutta ne eivät myöskään vahvista Aino-Kaisa Pekosen kommentteja tai mainittuja leikkaussummia.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi tieto häiriön laajuudesta (20 000–24 000 asiakasta, Lähde 3) sekä tarkka syy viivästykseen (määräajan umpeutuminen ennen häiriön korjausta, Lähteet 3 ja 4).\n4. **Lähteiden yhteneväisyys:** Lähteet 3, 4 ja 5 ovat keskenään yhteneviä ja kuvaavat samaa teknistä häiriötä. Lähteet 1 ja 2 ovat yleistä informaatiota Kelasta.\n5. **Yleisarvio:** Artikkeli on todennäköisesti luotettava. Sen keskeinen uutisarvo (Kelan häiriö ja sen vaikutus työttömiin) on vahvistettu useissa riippumattomissa lähteissä. Poliittiset kommentit ja budjettiluvut ovat Pekosen esittämiä väitteitä, joita ei voida vahvistaa annetuista lyhyistä katkelmista, mutta ne eivät myöskään ole ristiriidassa niiden kanssa."
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-pelastuslaitos-tarkisti-vaitetyn-jaihin-putoamisen",
+  "title": "Pelastuslaitos tarkisti väitetyn jäihin putoamisen Kuopion Savilahdessa",
+  "summary": "Pohjois-Savon pelastuslaitos lähti tiistaina puolenpäivän aikaan tutkimaan ilmoitusta jäihin pudonneesta henkilöstä Kuopion Savilahdessa. Paikan päällä todettiin, ettei kukaan ollut pudonnut, vaan ilmoittaja oli erehtynyt luulemaan kumartunutta pilkkijää hätätilanteessa olevaksi. Päivystävä palomestari Petteri Lintunen muistutti tilanteen yhteydessä, ettei jäille meno ole Kuopion alueella vielä turvallista leudon sään ja sateiden heikentäessä jäätä.",
+  "created_at": "2026-12-22T12:04:36Z",
+  "date": "2026-12-22",
+  "time": "13:50",
+  "published_at": "2026-12-22T13:50:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_2af595fc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "13:50",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3289644213&src=rss",
+      "text": "Pohjois-Savon pelastuslaitos kävi tiistaina puolenpäivän aikaan tarkastamassa, onko ihminen pudonnut jäihin Kuopion Savilahdessa. Kukaan ei ollut pudonnut, mutta päivystävä palomestari Petteri Lintunen ihmettelee sitä, että jäällä oli useita pilkkijöitä.\nLintunen sanoo, että jäille meno ei ole vielä turvallista Kuopion alueella. Hän huomasi Savilahden rannasta uveavantoja, jotka kertovat jään heikkoudesta.\n– Leudon sään ja sateiden takia se heikkenee entisestään koko ajan.\nSavilahden tapauksessa jäihin pudonneesta ilmoituksen tehnyt henkilö katsoi tilannetta kauempaa, ja erehtyi luulemaan pilkkijän pudonneen, kun tämä kumartui alaspäin.\nLintunen sanoo, että ilmoittaja toimi oikein.\n– Se oli asiallinen ilmoitus.",
+      "original_title": "Pilkkijät jo liikkeellä Kuopiossa – pelastuslaitos kävi paikalla tarkistamassa ilmoituksen jäihin pudonneesta (Yle)",
+      "file": "highfipohjoissavo_2026-12-22_2af595fc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ja välittää pelastuslaitoksen antaman tiedon.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ja välittää pelastuslaitoksen antaman tiedon."
+    },
+    "wikipedia": [
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      },
+      {
+        "title": "Savilahti",
+        "url": "https://en.wikipedia.org/wiki/Savilahti"
+      },
+      {
+        "title": "2026 Finnish Cup",
+        "url": "https://en.wikipedia.org/wiki/2026_Finnish_Cup"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savon pelastuslaitos tarkasti tiistaina puolenpäivän aikaan ilmoituksen jäihin pudonneesta henkilöstä Kuopion Savilahdessa.",
+        "Savilahdessa ei ollut pudonnut ketään jäihin.",
+        "Savilahden jäällä oli useita pilkkijöitä.",
+        "Päivystävä palomestari Petteri Lintunen havaitsi Savilahden rannasta uveavantoja.",
+        "Ilmoitus jäihin pudonneesta johtui siitä, että ilmoittaja luuli pilkkijän pudonneen tämän kumartuessa."
+      ],
+      "queries": [
+        "Pohjois-Savon pelastuslaitos Savilahti jäihin pudonnut",
+        "Savilahti Kuopio jäihin pudonnut henkilö",
+        "Petteri Lintunen palomestari Savilahti uveavannot"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

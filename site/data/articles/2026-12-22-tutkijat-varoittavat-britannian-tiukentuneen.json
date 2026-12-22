@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-tutkijat-varoittavat-britannian-tiukentuneen",
+  "title": "Tutkijat varoittavat Britannian tiukentuneen maahanmuuttopolitiikan heikentävän maan tiedettä",
+  "summary": "Yli sata huippututkijaa, mukaan lukien kolme nobelistia, on julkaissut The Times -lehdessä avoimen kirjeen, jossa he varoittavat Britannian uusien maahanmuuttosäännösten rapauttavan tiedettä. Ensi vuoden alusta pysyvän oleskeluluvan myöntämisen edellytetty työskentelyjakso pitenee viidestä vuodesta kymmeneen vuoteen, eikä opiskelua tai tutkimustyötä lasketa enää mukaan tähän ajanjaksoon. Tutkijat pelkäävät, että tiukennukset vähentävät Britannian houkuttelevuutta kansainvälisten huippututkijoiden silmissä ja uhkaavat tieteen tulevaisuutta maassa.",
+  "created_at": "2026-12-22T12:09:58Z",
+  "date": "2026-12-22",
+  "time": "13:15",
+  "published_at": "2026-12-22T13:15:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-22_4d7b3c39.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-22",
+      "time": "13:15",
+      "url": "https://high.fi/rd.cfm?rid=1100&sid=3289635233&src=rss",
+      "text": "Britannia tiukentaa pysyvien oleskelulupien myöntämistä.\nTiukentuva maahantulomaahanmuuttopolitiikka huolestuttaa tieteentekijöitä, jotka ovat julkaisseet avoimen kirjeen The Times-lehdessä.\n102 allekirjoittajan joukossa on kolme nobelistia. Kirjoittajat ovat huolissaan uusista säännöksistä, jotka ”uhkaavat tieteen tulevaisuutta”.\nTutkijat arvioivat tiukennusten vähentävän Britannian houkuttelevuutta huipputason tutkijoiden keskuudessa.\nPysyvää oleskelulupaa ei jatkossa saa lähes automaattisesti viiden vuoden työskentelyn jälkeen. Ensi vuoden alusta jakso on kymmenen vuotta.\nOpiskelun tai tutkimustyön ei jatkossa katsota kuuluvan oleskeluajanjaksoon.\nAFP",
+      "original_title": "Huippututkijat varoittavat Britannian uuden maahanmuuttopolitiikan rapauttavan tiedettä (Yle)",
+      "file": "highfitiede_2026-12-22_4d7b3c39.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tutkijoiden avoimesta kirjeestä ja maahanmuuttosäännösten muutoksista ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tutkijoiden avoimesta kirjeestä ja maahanmuuttosäännösten muutoksista ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Britannia",
+        "url": "https://en.wikipedia.org/wiki/Britannia"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Britannia tiukentaa pysyvien oleskelulupien myöntämistä.",
+        "102 tutkijaa, mukaan lukien kolme nobelistia, on julkaissut avoimen kirjeen The Times -lehdessä.",
+        "Pysyvän oleskeluluvan myöntämisen edellyttämä työskentelyjakso pitenee viidestä vuodesta kymmeneen vuoteen ensi vuoden alusta.",
+        "Opiskelua tai tutkimustyötä ei jatkossa lasketa mukaan oleskeluajanjaksoon."
+      ],
+      "queries": [
+        "UK permanent residency rules changes",
+        "102 researchers open letter The Times",
+        "UK permanent residency work period 5 to 10 years",
+        "UK residency rules study research time exclusion"
+      ],
+      "results": [
+        {
+          "title": "List of open letters by academics - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_open_letters_by_academics",
+          "snippet": "List of open letters by academics This article lists notable open letters that were initiated by scientists or other academics or have a substantial share of academic signees."
+        },
+        {
+          "title": "‘Disgraceful’: UK researchers condemn new residency rules as ...",
+          "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+          "snippet": "18 hours ago · ‘Disgraceful’: UK researchers condemn new residency rules as threat to science Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval ..."
+        },
+        {
+          "title": "Read the Letter Scientists Sent to the Trump Administration ...",
+          "url": "https://www.nytimes.com/interactive/2025/03/31/health/scientists-letter.html",
+          "snippet": "Mar 31, 2025 · Astoundingly, the Trump administration is destabilizing this enterprise by gutting funding for research, firing thousands of scientists, removing public access to scientific data, and pressuring ..."
+        },
+        {
+          "title": "Latest news & breaking headlines | The Times and The Sunday Times",
+          "url": "https://www.thetimes.com/",
+          "snippet": "The latest breaking UK, US, world, business and sport news from The Times and The Sunday Times. Go beyond today's headlines with in-depth analysis and comment."
+        },
+        {
+          "title": "Open Letters: Our Opinion-Writing Contest - The New York Times",
+          "url": "https://www.nytimes.com/2026/01/22/learning/open-letters-our-opinion-writing-contest.html",
+          "snippet": "Jan 22, 2026 · We invite students to write public-facing letters to people or groups about issues that matter to them. Contest dates: Feb. 25 to April 8, 2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 2 tukee väitteitä siitä, että Britannian tutkijat tuomitsevat uudet oleskelulupisäännöt tieteen uhkana ja että odotusaika pysyvään oleskelulupaan on kaksinkertaistunut.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista tarkkoja yksityiskohtia, kuten allekirjoittajien määrää (102) tai nobelistien lukumäärää (3).\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi säännöistä (5 $\\rightarrow$ 10 vuotta, opiskeluajan laskeminen pois) kuin annetut lyhyet katkelmat.\n4. **Lähteiden yhtenevyys:** Lähde 2 on linjassa alkuperäisen artikkelin kanssa. Lähteet 1, 4 ja 5 ovat yleisiä sivustokuvauksia, eivätkä ne tarjoa spesifiä tietoa tapauksesta. Lähde 3 käsittelee täysin eri aihetta (Trumpin hallinto Yhdysvalloissa).\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta. Se on AFP:n uutinen, ja sen keskeinen sanoma (Britannian tiukentuneet säännöt ja tutkijoiden vastalause) saa vahvistusta lähteestä 2. Muut lähteet ovat epärelevantteja, eivätkä ne kumoa artikkelin väitteitä."
+    }
+  }
+}
