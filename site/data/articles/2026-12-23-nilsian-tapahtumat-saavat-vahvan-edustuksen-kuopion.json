@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-nilsian-tapahtumat-saavat-vahvan-edustuksen-kuopion",
+  "title": "Nilsiän tapahtumat saavat vahvan edustuksen Kuopion kaupungin tapahtumakiihdyttämössä",
+  "summary": "Kuopion kaupunki on valinnut viisi tapahtumaa uuteen tapahtumakiihdyttämöön, joka käynnistyy vuonna 2027. Ohjelmaan valittiin kolme nilsiäläistä tapahtumaa: Tahkofest, Tahko MTB ja Nilsiän Taiteiden Juhla. Valitut tapahtumat saavat kehittämisohjelman myötä rahallista tukea sekä apua esimerkiksi markkinoinnin toteuttamiseen.",
+  "created_at": "2026-12-23T06:11:03Z",
+  "date": "2026-12-23",
+  "time": "05:00",
+  "published_at": "2026-12-23T05:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_27a7bb57.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "05:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3289924079&src=rss",
+      "text": "Peräti kolme viidestä Kuopion kaupungin uuteen tapahtumakiihdyttämöön valitusta tapahtumasta järjestetään Nilsiässä\nOhjelmaan valituille tapahtumille voidaan tarjota rahallista kehittämistukea sekä apua esimerkiksi markkinointiin.\nNilsiä ja Tahko saivat vahvan edustuksen Kuopion kaupungin uuteen tapahtumakiihdyttämöön. Vuonna 2027 käynnistyvään kehittämisohjelmaan valittiin viisi tapahtumaa, joista kolme on nilsiäläisiä: Tahkofest, Tahko MTB ja Nilsiän Taiteiden Juhla.\nVain tilaajille",
+      "original_title": "Peräti kolme viidestä Kuopion kaupungin uuteen tapahtumakiihdyttämöön valitusta tapahtumasta järjestetään Nilsiässä (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-23_27a7bb57.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kaupungin tekemästä valinnasta ja valituista tapahtumista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kaupungin tekemästä valinnasta ja valituista tapahtumista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      },
+      {
+        "title": "Nilsiä",
+        "url": "https://en.wikipedia.org/wiki/Nilsi%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion kaupungin uuteen tapahtumakiihdyttämöön valittiin viisi tapahtumaa.",
+        "Kolme valituista tapahtumista järjestetään Nilsiässä.",
+        "Nilsiäläiset valitut tapahtumat ovat Tahkofest, Tahko MTB ja Nilsiän Taiteiden Juhla.",
+        "Kehittämisohjelma käynnistyy vuonna 2027.",
+        "Ohjelmaan valituille tapahtumille voidaan tarjota rahallista kehittämistukea ja apua esimerkiksi markkinointiin."
+      ],
+      "queries": [
+        "Kuopion kaupunki tapahtumakiihdyttämö valitut tapahtumat",
+        "Nilsiä valitut tapahtumat tapahtumakiihdyttämö",
+        "Tahkofest Tahko MTB Nilsiän Taiteiden Juhla",
+        "Kuopion kaupunki tapahtumakiihdyttämö 2027",
+        "Kuopion kaupunki tapahtumien kehittämistuki markkinointi"
+      ],
+      "results": [
+        {
+          "title": "Tapahtumakiihdyttämö - Kuopio",
+          "url": "https://www.kuopio.fi/vapaa-aika-ja-hyvinvointi/tapahtumat/tapahtumakiihdyttamo/",
+          "snippet": "Tapahtumakiihdyttämöön valittaville tapahtumille voidaan tarjota: pitkäjänteistä tukea 1–3 vuoden kehittämiskokonaisuuteen. Mahdolliset useammalle vuodelle ulottuvat tukipäätökset tehdään ehdollisina. Mitä hakemuksessa tulee esittää? Hakemus toimitetaan vapaamuotoisena PDF-tiedostona."
+        },
+        {
+          "title": "Kuopion alueen tapahtumakalenterit - Kuopio",
+          "url": "https://www.kuopio.fi/vapaa-aika-ja-hyvinvointi/tapahtumat/kuopion-alueen-tapahtumakalenterit/",
+          "snippet": "Löydä tapahtumia ja ilmoita omat tapahtumasi näihin ilmaisiin kalentereihin. Tapahtumakalenterista löydät kaikki Kuopion, Tahkon ja Pohjois-Savon tapahtumat ajankohdan tai aihealueen mukaan jaoteltuna. Kuopion Seinä on Kuopion kaupungin ylläpitämä tapahtumakalenteri."
+        },
+        {
+          "title": "Tapahtumat Arkistot - Kuopio Uutiset",
+          "url": "https://kuopiouutiset.fi/tapahtumat/",
+          "snippet": "Nov 29, 2026 · Kuopion seudulla ammutaan uudenvuodenaattona 31.12.2026 kolme ilotulitusta: Kunnonpaikka klo 20, Tahko klo 21 ja Bellanranta klo 22. Omat raketit ovat kiellettyjä ydinkeskustassa, Petosella ja Tahkon keskustassa."
+        },
+        {
+          "title": "Tapahtumat - Kuopio",
+          "url": "https://www.hellokuopio.fi/tapahtumat/",
+          "snippet": "Tapahtumat Kuopiossa - löydä festarit, livekeikat, urheilutapahtumat, teatteriesitykset, näyttelyt, ruokatapahtumat, konsertit, tanssit ja erikoisuudet."
+        },
+        {
+          "title": "Kuopion tapahtumat: kalenterit, tulevat tapahtumat ja ...",
+          "url": "https://kuopiouutiset.fi/kuopio-tapahtumat-uutiset/",
+          "snippet": "Dec 7, 2026 · Mistä Kuopion tapahtumat löytyvät, mitä on tulossa syksyllä 2026 ja talvella 2027 ja missä konsertit, teatteri ja ottelut pidetään."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 1 tukee väitettä siitä, että tapahtumakiihdyttämö tarjoaa kehitystukea (1–3 vuoden kokonaisuudet).\n2. **Ristiriidat:** Lähteissä ei ole mainintoja valituista tapahtumista (Tahkofest, Tahko MTB, Nilsiän Taiteiden Juhla), niiden määrästä (viisi) tai nimenomaisesta käynnistysvuodesta 2027. Näitä ei voida vahvistaa tai kumota annettujen lähteiden perusteella.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Lähde 1:ssä mainittua hakemusmenettelyä (vapaamuotoinen PDF).\n4. **Lähteiden yhteneväisyys:** Lähteet 2–5 ovat yleisiä tapahtumakalentereita tai uutisia, jotka eivät liity tapahtumakiihdyttämö-ohjelmaan. Vain Lähde 1 käsittelee samaa aihetta kuin artikkeli.\n5. **Yleisarvio:** Alkuperäisen artikkelin yksityiskohtia (valitut tapahtumat ja lukumäärät) ei voida varmentaa annetuista lähteistä, sillä ne ovat liian yleisiä. Artikkeli vaikuttaa kuitenkin johdonmukaiselta ja Lähde 1 vahvistaa ohjelman perusidean. Luotettavuus on \"ei varmistettavissa\" tämän rajatun aineiston perusteella, vaikka se ei sisällä selkeitä valheita."
+    }
+  }
+}
