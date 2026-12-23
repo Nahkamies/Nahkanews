@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-jari-jolkkosen-joulutervehdys-ja-loyto-antikvariaatista",
+  "title": "Jari Jolkkosen joulutervehdys ja löytö antikvariaatista",
+  "summary": "Jari Jolkkonen kertoo joulutervehdyksessään löytäneensä antikvariaatista keisari Augustuksen muistelmateoksen, jonka mukaan keisari kirjoitti teoksen Roomassa vuonna 14 jaa. ennen kuolemaansa.",
+  "created_at": "2026-12-23T04:07:40Z",
+  "date": "2026-12-23",
+  "time": "03:00",
+  "published_at": "2026-12-23T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_36a792a7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3289895140&src=rss",
+      "text": "Piispan joulutervehdys Kaksi poikaa Jari Jolkkonen Tänään 5:00 Tein antikvariaatista hämmästyttävän löydön, jouluevankeliumissa mainitun keisari Augustuksen muistelmateoksen. Keisari kirjoitti sen Roomassa vuonna 14 jKr. hieman ennen kuolemaansa. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Piispan joulutervehdys | Kaksi poikaa (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-23_36a792a7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kirjoittajan henkilökohtainen tervehdys ja sisältää satiirista tai humoristista otetta, mikä on tyypillistä kolumnistiselle tyylille.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kirjoittajan henkilökohtainen tervehdys ja sisältää satiirista tai humoristista otetta, mikä on tyypillistä kolumnistiselle tyylille."
+    },
+    "wikipedia": [
+      {
+        "title": "Julius Caesar",
+        "url": "https://en.wikipedia.org/wiki/Julius_Caesar"
+      },
+      {
+        "title": "Jari Jolkkonen",
+        "url": "https://en.wikipedia.org/wiki/Jari_Jolkkonen"
+      },
+      {
+        "title": "Rooma Mehra",
+        "url": "https://en.wikipedia.org/wiki/Rooma_Mehra"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirjoittaja on tehnyt antikvariaatista löydön keisari Augustuksen muistelmateoksen.",
+        "Keisari Augustus kirjoitti kyseisen teoksen Roomassa vuonna 14 jKr.",
+        "Teos on kirjoitettu hieman ennen keisari Augustuksen kuolemaa."
+      ],
+      "queries": [
+        "keisari Augustuksen muistelmateos antikvariaatti",
+        "Augustus memoirs Rome 14 AD",
+        "keisari Augustuksen muistelmat kuoleman jälkeen"
+      ],
+      "results": [
+        {
+          "title": "Livia Drusilla – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Livia_Drusilla",
+          "snippet": "Augustuksen seuraaja keisarina oli Tiberius. Julia kuoli myöhemmin samana vuonna ja Tiberiuksen mahdollinen kilpailija Agrippa Postumus murhattiin pian Augustuksen kuoleman jälkeen. Tiberius alkoi tehdä pesäeroa äitiinsä ja esti erilaisten arvonimien myöntämisen Livialle ja itselleen."
+        },
+        {
+          "title": "Augustus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Augustus",
+          "snippet": "Kuolemansa jälkeen hänet julistettiin pian jumalaksi, ja hänen adoptioisänsä nimestä Caesar ja hänen kunnianimestään Augustus tuli myös tulevien keisarien arvonimiä."
+        },
+        {
+          "title": "Keisari Augustus nousi valtaan kepulikonstein | historienet.fi",
+          "url": "https://historianet.fi/sivilisaatiot/rooman-valtakunta/keisari-augustus-nousi-valtaan-kepulikonstein/",
+          "snippet": "Oct 21, 2019 · Augustuksen dynastian hauraus paljastui pian hänen kuoltuaan, sillä keisaridynastia olisi vaatinut johtoonsa oikeanlaisen miehen. Tiberiuksesta tuli vanhemmiten epäluuloinen diktaattori, joka teloitutti satoja viattomia ihmisiä ja vetäytyi erakoksi Caprin saarelle."
+        },
+        {
+          "title": "Augustuksen mausoleumi Roomassa avattu pitkään jatkuneen ...",
+          "url": "https://agricolaverkko.fi/tietosanomat/__trashed/",
+          "snippet": "Apr 7, 2021 · Augustuksen mausoleumi Roomassa on vihdoin avattu vuonna 2006 alkaneen ja hyvin pitkään jatkuneen restauroinnin jälkeen. Mausoleumi rakennettiin alun perin keisari Augustuksen aloitteesta vuonna 31 eaa. hautapaikaksi, jonne lukuisat hallitsevan eliitin tuhkakuurnat sittemmin haudattiin."
+        },
+        {
+          "title": "Rooman Keisarit - Antiikin Historia ja Kulttuuri",
+          "url": "https://antiikinhistoriajakulttuuri.com/rooman-keisarit/",
+          "snippet": "Apr 5, 2018 · Neljän keisarin vuosi on nimitys, jota käytetään vuodesta 69, jolloin Rooman valtakuntaa hallitsi neljä keisaria peräjälkeen. Nämä olivat Galba, Otho, Vitellius ja Vespasianus."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Mikään lähteistä ei tue väitettä Augustuksen muistelmateoksen löytymisestä. Lähteet vahvistavat ainoastaan Augustuksen olleen keisari.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Augustuksen kirjoittaneen muistelmat vuonna 14 jKr. Historian tiedot (ja lähteet) vahvistavat Augustuksen kuolleen vuonna 14 jKr., mutta mistään lähteestä ei käy ilmi, että hän olisi kirjoittanut tällaisen teoksen.\n3. **Puutteet:** Alkuperäinen artikkeli jättää mainitsematta Augustuksen perinnön, hänen seuraajansa Tiberiuksen tai mausoleuminsa, joista muut lähteet kertovat.\n4. **Lähteiden yhtenevyys:** Verkkolähteet ovat keskenään yhteneviä ja tarjoavat faktapohjaista historiallista tietoa Rooman keisareista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se vaikuttaa satiirilta tai huonolta vitsiltä, sillä keisari Augustuksen \"muistelmateos\" ei ole tunnettu historiallinen fakta. Teksti on todennäköisesti kirjoitettu viihdetarkoituksessa, ei uutisena."
+    }
+  }
+}

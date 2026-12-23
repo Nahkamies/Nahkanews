@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-kymmenia-kaivostyolaisia-jumissa-tulvissa-boliviassa",
+  "title": "Kymmeniä kaivostyöläisiä jumissa tulvissa Boliviassa",
+  "summary": "Boliviassa ainakin 35 kaivostyöläistä on jäänyt jumiin kultakaivokseen Mapirin alueella, noin 300 kilometriä La Pazista pohjoiseen, kun jokivesi tulvi kaivoksen sisäänkäynnistä. Työntekijät ovat hakeutuneet tuuletuskuilujen kautta korkeimmille kohdille odottamaan veden laskua. Alueen tulvissa on kuollut ainakin kuusi ihmistä ja kymmeniä on kateissa. Viranomaisten mukaan onnettomuudet johtuvat El Niño -sääilmiöstä, joka on aiheuttanut vakavia sään ääri-ilmiöitä myös Perussa ja Paraguayssa.",
+  "created_at": "2026-12-23T04:02:42Z",
+  "date": "2026-12-23",
+  "time": "05:40",
+  "published_at": "2026-12-23T05:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_49c22720.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "05:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3289902202&src=rss",
+      "text": "Boliviassa ainakin 35 kaivostyöläistä on jäänyt jumiin kultakaivokseen tulvimisen vuoksi, kertoo maan hallitus.\nOnnettomuus tapahtui maanalaisessa kaivoksessa Mapirin alueella, joka sijaitsee noin 300 kilometriä pohjoiseen La Pazin suurkaupungista. Kaivoksen ainoasta sisäänkäynnistä alkoi tulvia jokivettä.\nKaivoksen sisällä olleet kiipesivät tuuletuskuilujen kautta kaivoksen korkeimpiin kohtiin odottamaan vedenpinnan laskua.\nLisäksi ainakin kuusi ihmistä on kuollut ja kymmeniä on kateissa alueen tulvissa.\nViranomaisen mukaan tulviminen liittyy aluetta piinaavaan El Niño -sääilmiöön, jonka huippu on vielä edessä. El Niño on muutaman vuoden välein toistuva ilmiö, joka syntyy Tyynellä valtamerellä ja vaikuttaa säähän eri puolilla maapalloa.\nSääilmiö on johtanut sään ääri-ilmiöihin myös muualla Etelä-Amerikassa. Esimerkiksi naapurimaa Perussa yli 320 ihmistä on kuollut viimeisimmässä mutavyöryssä ja Paraguayssa tulvat peittivät lähes kokonaisen kylän.\nLähde: AFP",
+      "original_title": "Kymmeniä jumissa kaivoksessa El Niñon voimistamissa tulvissa Boliviassa (Yle)",
+      "file": "highfiulkomaat_2026-12-23_49c22720.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu uutistoimisto AFP:n tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu uutistoimisto AFP:n tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Bolivia",
+        "url": "https://en.wikipedia.org/wiki/Bolivia"
+      },
+      {
+        "title": "El Niño–Southern Oscillation",
+        "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+      },
+      {
+        "title": "Mapiri",
+        "url": "https://en.wikipedia.org/wiki/Mapiri"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Boliviassa ainakin 35 kaivostyöläistä on jäänyt jumiin kultakaivokseen tulvimisen vuoksi.",
+        "Onnettomuus tapahtui Mapirin alueella sijaitsevassa maanalaisessa kaivoksessa.",
+        "Alueen tulvissa on kuollut ainakin kuusi ihmistä ja kymmeniä on kateissa.",
+        "Perussa on kuollut yli 320 ihmistä viimeisimmässä mutavyöryssä.",
+        "Paraguayssa tulvat peittivät lähes kokonaisen kylän."
+      ],
+      "queries": [
+        "Bolivia gold mine flood Mapiri miners",
+        "Mapiri Bolivia mine accident",
+        "Mapiri Bolivia floods deaths missing",
+        "Peru mudslide deaths 320",
+        "Paraguay floods village submerged"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

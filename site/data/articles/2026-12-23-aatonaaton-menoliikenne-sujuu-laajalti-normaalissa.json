@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-aatonaaton-menoliikenne-sujuu-laajalti-normaalissa",
+  "title": "Aatonaaton menoliikenne sujuu laajalti normaalissa ajokelissä",
+  "summary": "Aatonaattona joulun viettoon lähtevät voivat päivällä ajella laajalti normaalissa ajokelissä, vaikka etelästä saapuva sadealue tuo vesisateita maan etelä- ja itäosiin. Iltaa ja yötä kohden sade muuttuu itäosissa lumeksi, mikä heikentää ajokeliä, kun taas lännessä sää pysyy pilvipoutaisena. Lämpötilat etelä- ja keskiosissa vaihtelevat 0 ja +3 asteen välillä ja pohjoisessa esiintyy lumikuuroja. Jouluaaton sää on pilvinen ja lauha, lämpötilojen ollessa lähes koko maassa -3 ja +3 asteen välillä, ja säässä esiintyy sumua sekä hajanaisia vesi- ja räntäsateita.",
+  "created_at": "2026-12-23T04:03:11Z",
+  "date": "2026-12-23",
+  "time": "05:40",
+  "published_at": "2026-12-23T05:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_7d5f2b9f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "05:40",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3289903073&src=rss",
+      "text": "Aatonaattona joulun viettoon lähtevät voivat vielä päivällä ajella laajalti normaalissa ajokelissä.\nSuomeen saapuu sadealue etelästä. Sateita tulee maan etelä- ja itäosissa, ja ne ovat enimmäkseen vettä iltapäivällä. Iltaa ja yötä kohden sade muuttuu lumisemmaksi maan itäosassa. Silloin ajokeli heikkenee.\nMaan länsiosassa aatonaattoa vietetään pilvipoutaisessa säässä. Lämpötila on maan etelä- ja keskiosissa 0 ja +3 asteen välillä. Pohjoisessa tulee lumikuuroja, pakkanen on heikkoa ja tuuli puhaltaa kohtalaisesti etelästä.\nJouluaaton sää on pilvinen ja lauha. Maan etelä- ja keskiosissa on monin paikoin sumuista. Lännessä tulee hajanaisia vesi- ja räntäsateita. Pohjoisessa liikkuu lumikuuroja. Lämpötila on lähes koko maassa -3 ja +3 asteen välillä.",
+      "original_title": "Aatonaaton menoliikenne sujuu laajalti normaalissa ajokelissä (Yle)",
+      "file": "highfikotimaa_2026-12-23_7d5f2b9f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Aatonaattona sadealue saapuu Suomeen etelästä.",
+        "Aatonaattona sateet ovat maan etelä- ja itäosissa iltapäivällä enimmäkseen vettä.",
+        "Aatonaattona lämpötila on maan etelä- ja keskiosissa 0 ja +3 asteen välillä.",
+        "Pohjoisessa tulee aatonaattona lumikuuroja ja tuuli puhaltaa kohtalaisesti etelästä.",
+        "Jouluaatona lämpötila on lähes koko maassa -3 ja +3 asteen välillä."
+      ],
+      "queries": [
+        "sääennuste Suomi aatonaatto",
+        "sateet Suomen etelä- ja itäosissa aatonaatto",
+        "lämpötila Suomen etelä- ja keskiosissa aatonaatto",
+        "lumikuurot ja tuuli Pohjois-Suomessa aatonaatto",
+        "sääennuste Suomi jouluaatto lämpötila"
+      ],
+      "results": [
+        {
+          "title": "Kansallinen sää nyt | AccuWeather",
+          "url": "https://www.accuweather.com/fi/fi/finland-weather",
+          "snippet": "Get the Suomi weather forecast including weather radar and current conditions in Suomi across major cities."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/ilm",
+          "snippet": "Sää ilm - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        },
+        {
+          "title": "Sää Helsinki - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/paikallissaa/?forecast=mid",
+          "snippet": "4 hours ago · Sää helsinki - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Lapissa tilapäisesti selkenee ja kylmenee, muualla sää jatkuu pilvisenä ja lauhana. Keskiviikkona maan etelä- ja itäosaan saapuu etelästä vesi- ja lumisadealue, eniten sataa kaakossa. Lappiin leviää lännestä hajanaisia sateita, jotka tulevat pääasiassa lumena. Pilvisyys on runsasta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 5 tukee väitettä etelästä saapuvasta vesi- ja lumisadealueesta sekä yleistä pilvisyyttä ja lauhaa säätä.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löydy, sillä lähteet ovat hyvin yleisluontoisia.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi lämpötilojen ja ajokelin suhteen. Lähde 5 mainitsee tarkemmin, että eniten sataa kaakossa ja Lapissa tilapäisesti selkenee.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat vain palveluiden etusivuja/linkkejä ilman varsinaista säädataa. Vain Lähde 5 sisältää ennusteen, joka on pääpiirteissään linjassa artikkelin kanssa.\n5. **Yleisarvio:** Artikkelia on vaikea vahvistaa täysin, koska tarjotut verkkolähteet (1–4) eivät sisällä faktatietoa. Lähde 5 antaa kuitenkin viitteellistä tukea sääilmiöille, joten artikkeli vaikuttaa uskottavalta, mutta sen tarkat yksityiskohdat (kuten lämpötilat) jäävät vertailematta.\n\n**Huomio:** Lähteet 1–4 ovat hyödyttömiä faktantarkistuksessa, sillä ne ovat vain sivustojen otsikoita/kuvauksia."
+    }
+  }
+}

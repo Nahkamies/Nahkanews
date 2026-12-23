@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-oikaisu-vestorin-tilojen-remonttiin-liittyvassa-uutisessa",
+  "title": "Oikaisu Vestorin tilojen remonttiin liittyvässä uutisessa",
+  "summary": "Sisä-Savon uutisessa 17.12.2026 julkaistussa jutussa \"Vestorissa Vesannolla valmistaudutaan muuttoon\" oli virhe tilojen kunnostukseen liittyen. Oikaisun mukaan Vestorin uusia tiloja ei remontoida parhaillaan, vaan tilat tullaan remontoimaan toimintaa vastaavaksi myöhemmin.",
+  "created_at": "2026-12-23T04:06:50Z",
+  "date": "2026-12-23",
+  "time": "03:00",
+  "published_at": "2026-12-23T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_8fa57947.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3289893930&src=rss",
+      "text": "Oikaisu Tänään 5:00 Kuuntele juttu Kuuntelu epäonnistui. Päivitä sivu ja yritä uudelleen. Oikaisu 17.12.2026 julkaistussa jutussa Vestorissa Vesannolla valmistaudutaan muuttoon oli virhe. Vestorin uusia tiloja ei remontoida parhaillaan, vaan tiloja tullaan remontoimaan toimintaa vastaavaksi.",
+      "original_title": "Oikaisu (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-23_8fa57947.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen oikaisuilmoitus, jossa korjataan aiemmin julkaistua virheellistä tietoa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen oikaisuilmoitus, jossa korjataan aiemmin julkaistua virheellistä tietoa."
+    },
+    "wikipedia": [
+      {
+        "title": "Vest",
+        "url": "https://en.wikipedia.org/wiki/Vest"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vestorin uusia tiloja ei remontoida parhaillaan.",
+        "Vestorin uusia tiloja tullaan remontoimaan toimintaa vastaavaksi.",
+        "17.12.2026 julkaistussa jutussa \"Vestorissa Vesannolla valmistaudutaan muuttoon\" oli virhe."
+      ],
+      "queries": [
+        "Vestor uudet tilat remontti",
+        "Vestor tilojen remontointi toimintaa vastaavaksi",
+        "Vestorissa Vesannolla valmistaudutaan muuttoon\" artikkeli virhe 17.12.2026"
+      ],
+      "results": [
+        {
+          "title": "Remontointi ja rakentaminen kiinteistöverotuksessa - vero.fi",
+          "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/kiinteistovero/remontointi-perusparannukset-ja-rakentaminen/",
+          "snippet": "Sep 21, 2026 · Remontointi, perusparannukset ja rakentaminen vaikuttavat kiinteistöveroon. Verohallinto saa muilta viranomaisilta tiedot uusista rakennuksista ja rakennusten muutoksista, joihin on haettu rakentamislupaa."
+        },
+        {
+          "title": "Yrityksen toimitilojen remontointi: luvat, sopimukset ja ...",
+          "url": "https://taloekspertti.fi/yrityksen-toimitilojen-remontointi/",
+          "snippet": "Oct 6, 2026 · Toimitilaremontissa kaksi asiaa ratkaistaan ennen kuin yksikään urakoitsija tulee katsomaan tilaa: kuka saa päättää muutoksista ja tarvitaanko niihin rakentamislupa. Vuokratilassa päättäjä on vuokranantaja. Jos remontti muuttaa tilan käyttötarkoitusta olennaisesti, lupa tarvitaan aina."
+        },
+        {
+          "title": "Remonttikustannusten jakaminen oikeudenmukaisesti?",
+          "url": "https://omataloyhtio.fi/artikkelit/viikon-kysymys-remonttikustannusten-jakaminen-oikeudenmukaisesti/",
+          "snippet": "Nyt yhtiökokouksessa päätettiin tehdä viiden huoneiston kosteiden tilojen remontti kokonaan yhtiön laskuun sillä perusteella, ettei huoneistoihin synny kalliita kosteusvauriota."
+        },
+        {
+          "title": "Osakkaan oma-aloitteisen remontin kustannukset",
+          "url": "https://www.kiinteistoliitto.fi/blogit/lakipahkina/osakkaanoma-aloitteisenremontinkustannukset/",
+          "snippet": "Apr 13, 2021 · Osakkaalla on laaja oikeus tehdä muutostöitä hallinnassaan olevissa tiloissa. Muutostyöoikeus koskee kaikkia osakkaan hallinnassa olevia tiloja, kuten myös esimerkiksi mahdollista autotallia, piha-aluetta tai kellarikomeroa. Osakkaan hallinnassa olevat tilat ilmenevät yhtiön yhtiöjärjestyksestä."
+        },
+        {
+          "title": "Miten osakkaan muutostyöremontin vastuu ja kustannukset ...",
+          "url": "https://vuorma.fi/miten-osakkaan-muutostyoremontin-vastuu-ja-kustannukset-jakautuvat/",
+          "snippet": "Miten osakkaan muutostyöremontin vastuu ja kustannukset jakautuvat? Asunto-osakeyhtiölaki määrittelee eri rakennusosien kunnossapitovastuun jakautumisen osakkeenomistajan ja taloyhtiön välillä. Vastuunjaon tulkitsemiseen on apuna vastuunjakotaulukko."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteissä ei ole mainintoja Vestorista, Vesannasta tai kyseisestä muutosta, joten suoria ristiriitoja ei voida todeta.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on lyhyt oikaisu. Muut lähteet käsittelevät yleisiä remontointiohjeita, verotusta ja lakiasioita, jotka eivät liity artikkelin aiheeseen.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki käsittelevät remontointiin liittyvää yleistä sääntelyä ja hallintoa, mutta ne eivät liity toisiinsa tai uutisartikkeliin.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella, sillä lähteet ovat yleisluontoisia ohjeita eivätkä uutisartikkelin kaltaisia tietolähteitä. On kuitenkin huomattava, että artikkelin päivämäärä (17.12.2026) on tulevaisuudessa, mikä viittaa virheeseen tai fiktiiviseen tekstiin.\n\n**Johtopäätös:** Lähteet ovat täysin epärelevantteja artikkelin faktantarkistuksen kannalta."
+    }
+  }
+}
