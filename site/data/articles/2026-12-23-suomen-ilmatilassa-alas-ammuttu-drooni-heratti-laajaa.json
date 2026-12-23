@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-suomen-ilmatilassa-alas-ammuttu-drooni-heratti-laajaa",
+  "title": "Suomen ilmatilassa alas ammuttu drooni herätti laajaa kansainvälistä huomiota",
+  "summary": "Keski-Suomen yllä hävittäjän alas ampema epäilty drooni on noussut laajasti ulkomaisten medioiden, erityisesti brittilehtien ja Ruotsin median, otsikoihin. Brittilehdet Daily Mail, The Sun ja The Mirror uutisoivat tapahtumasta, ja The Sun yhdisti tilanteen Vladimir Putinin valmisteluihin lisäjoukkojen sijoittamisesta Suomen ja Ruotsin läheisyyteen. Ruotsissa tapaus nousi pääuutiseksi Expressenissä ja Aftonbladetissa; Ruotsin pääministeri Ulf Kristersson ilmoitti maansa olevan valmis auttamaan Suomea, ja asiantuntija everstiluutnantti Johan Huovinen kutsui tapausta vakavaksi.",
+  "created_at": "2026-12-23T14:04:29Z",
+  "date": "2026-12-23",
+  "time": "15:45",
+  "published_at": "2026-12-23T15:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_8fd30b83.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "15:45",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290066704&src=rss",
+      "text": "Suomen droonitapaus nousi otsikoihin ulkomailla\nSuomen ilmatilaan saapuneesta ja alas ammutusta ilma-aluksesta on uutisoitu myös kansainvälisessä mediassa.\nTapaus on noteerattu muun muassa useissa brittilehdissä.\n– Hävittäjä avasi tulen ja ampui alas epäillyn droonin Keski-Suomen yllä, brittilehti Daily Mail kertoo.\nBrittilehti The Sun kertoo puolestaan otsikossaan, että ennen ”droonin” alas ampumista Venäjän presidentti Vladimir Putin määräsi aloittamaan valmistelut lisäjoukkojen sijoittamiseksi lähelle Suomea ja Ruotsia.\nBrittiläinen The Mirror kirjoitti puolestaan, että ihmisiä on kehotettu pysymään poissa.\nPääuutinen Ruotsissa\nSuomen droonitilanne nousi isoksi uutiseksi myös Ruotsissa.\nTapaus on noteerattu isosti ainakin Expressenin etusivulla. Jutussa siteerataan Ruotsin pääministeriä Ulf Kristerssonia, jonka mukaan Ruotsi on valmis auttamaan naapurimaataan.\nMyös ruotsalainen Aftonbladet on uutisoinut tapauksesta näyttävästi. Radio Aftonbladet haastatteli tapauksesta everstiluutnantti Johan Huovista.\n– Tätä voidaan pitää vakavana tapauksena, kun otetaan huomioon, että tilanteessa päätettiin lähettää suomalainen hävittäjäkone seuraamaan droonia pidemmän aikaa, asiantuntija arvioi.",
+      "original_title": "Suomen droonitapaus nousi otsikoihin ulkomailla (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-23_8fd30b83.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti siitä, miten ulkomaiset mediat ovat uutisoineet tietystä tapahtumasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti siitä, miten ulkomaiset mediat ovat uutisoineet tietystä tapahtumasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Ulf Kristersson",
+        "url": "https://en.wikipedia.org/wiki/Ulf_Kristersson"
+      },
+      {
+        "title": "Eurovision Song Contest 2025",
+        "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2025"
+      },
+      {
+        "title": "Daily Mail",
+        "url": "https://en.wikipedia.org/wiki/Daily_Mail"
+      },
+      {
+        "title": "Sun",
+        "url": "https://en.wikipedia.org/wiki/Sun"
+      },
+      {
+        "title": "Mirror",
+        "url": "https://en.wikipedia.org/wiki/Mirror"
+      },
+      {
+        "title": "Expressen",
+        "url": "https://en.wikipedia.org/wiki/Expressen"
+      },
+      {
+        "title": "Aftonbladet",
+        "url": "https://en.wikipedia.org/wiki/Aftonbladet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Hävittäjä ampui alas epäillyn droonin Keski-Suomen yllä.",
+        "Brittilehti Daily Mail on uutisoinut tapauksesta.",
+        "Brittilehti The Sun on uutisoinut, että Vladimir Putin määräsi valmistelut lisäjoukkojen sijoittamiseksi Suomen ja Ruotsin lähelle ennen droonin alas ampumista.",
+        "Brittiläinen The Mirror on kirjoittanut, että ihmisiä on kehotettu pysymään poissa.",
+        "Ruotsin pääministeri Ulf Kristersson on todennut Ruotsin olevan valmis auttamaan Suomea."
+      ],
+      "queries": [
+        "hävittäjä ampui alas droonin Keski-Suomi",
+        "Daily Mail drone shot down Finland",
+        "Vladimir Putin additional troops Finland Sweden",
+        "The Mirror drone incident Finland warnings",
+        "Ulf Kristersson Sweden help Finland drone"
+      ],
+      "results": [
+        {
+          "title": "Hävittäjä ampui alas todennäköisen droonin Pohjois ...",
+          "url": "https://yle.fi/a/74-20263881",
+          "snippet": "14 hours ago · Hävittäjä ampui alas Suomen ilmatilaan saapuneen todennäköisen droonin Pohjois-Pohjanmaalla Pyhäjärvellä Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen. Pihtipudas sijaitsee Keski-Suomen puolella. Ilmavoimat otti seurantaan Suomea kohti suunnanneen, erittäin todennäköisesti miehittämättömän ilma-aluksen."
+        },
+        {
+          "title": "Ilmavoimat ampui alas droonin lähellä Pihtipudasta ...",
+          "url": "https://www.ksml.fi/uutissuomalainen/10070543",
+          "snippet": "14 hours ago · Ilmavoimat torjui Suomen ilmatilaan saapuneen kohteen keskiviikkona puoliltapäivin Pyhäjärven Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen kello 11.55."
+        },
+        {
+          "title": "Droonin alasampuminen - Keskisuomalainen",
+          "url": "https://www.ksml.fi/aihe/droonin-alasampuminen",
+          "snippet": "14 hours ago · Droonin alasampuminen – täältä löydät kaikki aiheeseen liittyvät juttumme."
+        },
+        {
+          "title": "Paikalliset viljelijät droonin pudottamisesta: ”Eihän ...",
+          "url": "https://www.maaseuduntulevaisuus.fi/uutiset/e1dce076-3bbe-4634-a0cd-99ffafdf61c1",
+          "snippet": "14 hours ago · Suomen Ilmavoimien Hornet-hävittäjä ampui keskiviikkona alkuiltapäivästä alas droonin Havukkamäen alueella noin 20 kilometrin päässä Pihtiputaalta. Paikka sijaitsee Keski-Suomen ja Pohjois-Pohjanmaan rajamailla Pyhäjärvellä. MT tavoitti paikallisia viljelijöitä kommentoimaan tilannetta."
+        },
+        {
+          "title": "Ilmavoimat ampui Suomeen saapuneen droonin – IL: Kantoi ...",
+          "url": "https://www.kauppalehti.fi/uutiset/a/31425bfa-d4b6-477d-ac8f-b5b22c76320c",
+          "snippet": "14 hours ago · Ilmavoimat ampui Suomeen saapuneen droonin – IL: Kantoi mahdollisesti räjähteitä Ilmavoimat torjui Pihtiputaan lähellä kohteen, joka on mahdollisesti miehittämätön ilma-alus. Ilma-alus. Suomen ilmavoimien Hornet-hävittäjä ampui keskiviikkona Pohjois-Pohjanmaalla Suomen ilmatilassa kohteen, jonka epäillään olevan drooni."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Suomen ilmavoimien hävittäjä ampui alas droonin/miehittämättömän ilma-aluksen Pyhäjärven Havukkamäen alueella, lähellä Pihtipudasta (Keski-Suomen ja Pohjois-Pohjanmaan rajamailla).\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa, mutta lähteet eivät vahvista artikkelin väitteitä ulkomaisten medioiden (Daily Mail, The Sun, The Mirror, Expressen, Aftonbladet) raportoinnista tai Putinin joukkojen siirroista.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut tarkat yksityiskohdat: tapahtumapaikka (Havukkamäki/Pyhäjärvi), kellonaika (11.55) sekä tieto siitä, että kohde olisi mahdollisesti kantanut räjähteitä.\n4. **Lähteiden yhteneväisyys:** Lähteet 1–5 ovat keskenään yhdenmukaisia tapahtuman perusfaktojen (aika, paikka, toiminta) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli keskittyy tapauksen kansainväliseen näkyvyyteen, kun taas vertailulähteet keskittyvät itse tapahtumaan. Koska lähteet eivät käsittele ulkomaista mediakuvastoa, artikkelin väitteitä näistä ei voida vahvistaa tai kumota. Itse droonitapauksen osalta artikkeli on linjassa lähteiden kanssa, mutta hyvin yleispiirteinen. Luotettavuus on kohtalainen, mutta se vaatisi ulkomaisia lähteitä varmistukseksi."
+    }
+  }
+}

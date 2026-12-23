@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-keiteleen-seurakuntatalolla-vietettiin-kehitysvammaisten",
+  "title": "Keiteleen seurakuntatalolla vietettiin kehitysvammaisten joulujuhlaa",
+  "summary": "Keiteleen seurakuntatalolla järjestettiin viime viikolla kehitysvammaisten joulujuhla, jossa juhlijat viettivät aikaa rennoissa tunnelmissa ja Joulupukki jakoi lahjoja.",
+  "created_at": "2026-12-23T14:14:10Z",
+  "date": "2026-12-23",
+  "time": "13:00",
+  "published_at": "2026-12-23T13:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_728c7a41.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3290057748&src=rss",
+      "text": "Joulupukki jakoi jo lahjoja Keiteleen seurakuntatalolla\nKehitysvammaisten joulujuhlaa vietettiin rennoissa tunnelmissa pilke silmäkulmassa. Katso kuvat.\nKehitysvammaisten joulujuhlaa vietettiin Keiteleen seurakuntatalolla rennoissa tunnelmissa viime viikolla.\nVain tilaajille",
+      "original_title": "Joulupukki jakoi jo lahjoja Keiteleen seurakuntatalolla (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-23_728c7a41.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, neutraali ja raportoi faktapohjaisesti tapahtuneesta paikallisesta tilaisuudesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, neutraali ja raportoi faktapohjaisesti tapahtuneesta paikallisesta tilaisuudesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kehitysvammaisten joulujuhlaa vietettiin Keiteleen seurakuntatalolla.",
+        "Joulupukki jakoi lahjoja kyseisessä juhlassa.",
+        "Tapahtuma järjestettiin viime viikolla."
+      ],
+      "queries": [
+        "Keiteleen seurakuntatalo kehitysvammaisten joulujuhla"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

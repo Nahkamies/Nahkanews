@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-jyvaskylan-viimeinen-kalakauppa-kalaliike-makinen",
+  "title": "Jyväskylän viimeinen kalakauppa Kalaliike Mäkinen lopettaa toimintansa",
+  "summary": "Vuonna 1929 perustettu Jyväskylän ainoa kalakauppa, Kalaliike Mäkinen, sulkee ovensa keskiviikkona. Yrittäjä Ursula Rautell kertoo lopettamisen syyksi tuoreen kalan menekkien vähentymisen ja liian monet hiljaiset kuukaudet, vaikka juhlapäivät olivatkin kiireisiä. Kyseessä ei ole konkurssi, vaan Rautell haluaa kokeilla uutta ja avaa ensi vuoden puolella ystävänsä kanssa paperi- ja taidetarvikeliikkeen yläkaupungille. Liikkeen sulkeminen jättää kaupungin ilman erikoistunutta kalakauppaa, ja asiakkaiden on jatkossa turvaututtava markettien tarjontaan.",
+  "created_at": "2026-12-23T14:05:03Z",
+  "date": "2026-12-23",
+  "time": "15:45",
+  "published_at": "2026-12-23T15:45:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-23_98949925.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-23",
+      "time": "15:45",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3290067045&src=rss",
+      "text": "Jyväskylässä vuosikymmenet toiminut kalakauppa lopettaa toimintansa tänään.\nKalaliike Mäkisen yrittäjä Ursula Rautell kertoo, että taustalla ei ole konkurssia, vaan muun muassa kalakaupan hankaloituminen ja hiipuminen.\nEsimerkiksi tuoreen kalan menekki on vähentynyt Rautellin mukaan huomattavasti.\nKalakaupan aloitti Jyväskylässä Ursulan isoisä vuonna 1929.\n– Jos olisi aina joulu, niin me jatkaisimme ilman muuta. Joulu, juhannus ja pääsiäinen ovat hyviä, mutta meillä on liikaa hiljaisia kuukausia, kuvailee Rautell.\nRautell kertoo myös, että hän täyttää ensi vuonna 60 vuotta ja halusi kokeilla vielä jotain uutta. Kalakauppias on toiselta ammatiltaan käsityöläinen ja on avaamassa ensi vuoden puolella ystävänsä kanssa yläkaupungille paperi- ja taidetarvikeliikkeen.\nRautell kuvailee kalaliikkeen viimeisen aukiolopäivän tunnelmia sekä haikeiksi että helpottuneiksi. Kanta-asiakkaat ovat pitkään kannatelleet kalakauppa. Heitä on jo monessa sukupolvessa.\n– Olen ollut helpottunut päätöksen jälkeen, mutta tietysti on haikeaa, kun on asiakkaita, jotka jäävät kaipaamaan kalakauppaa.\nAsiakkaat ovat hakeneet ahkerasti viime vuosina kalaliikkeen tiskeistä muun muassa kuhaa. Myös lohi on ollut kestosuosikki, mutta muikku ei kalakauppiaan mukaan enää innosta ihmisiä takavuosien tapaan.\nJyväskyläläinen Hemmi Hietajärvi oli keskiviikkona aamupäivällä yksi monista kalakaupan asiakkaista. Hän kertoo, että kalaliikkeen sillit kuuluvat joulupöytään.\n– Harmittaa todella paljon, että liike lopettaa. Olen tykännyt tukea tällaisia pieniä liikkeitä, kun olen itsekin yrittäjä. Jatkossa pitää turvautua markettien kalatarjontaan, jos toista kivijalkaliikettä ei löydy, Hietajärvi sanoo.",
+      "original_title": "Jyväskylän ainoa kalakauppa sulkee ovensa – yrittäjä: ”Jos olisi aina joulu, niin jatkaisimme” (Yle)",
+      "file": "highfikeskisuomi_2026-12-23_98949925.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti liikkeen sulkemisesta käyttäen suoria lainauksia yrittäjältä ja asiakkaalta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti liikkeen sulkemisesta käyttäen suoria lainauksia yrittäjältä ja asiakkaalta."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Kalaliike Mäkinen lopettaa toimintansa Jyväskylässä.",
+        "Kalakaupan aloitti Ursula Rautellin isoisä vuonna 1929.",
+        "Toiminnan lopettamisen taustalla ei ole konkurssi.",
+        "Ursula Rautell on avaamassa ystävänsä kanssa paperi- ja taidetarvikeliikkeen Jyväskylän yläkaupunkiin ensi vuoden puolella.",
+        "Ursula Rautell täyttää ensi vuonna 60 vuotta."
+      ],
+      "queries": [
+        "Kalaliike Mäkinen Jyväskylä lopettaa",
+        "Kalaliike Mäkinen perustaminen 1929",
+        "Ursula Rautell uusi liike Jyväskylä",
+        "Ursula Rautell paperi ja taidetarvikeliike yläkaupunki"
+      ],
+      "results": [
+        {
+          "title": "Jyväskylän ainoa kalakauppa sulkee ovensa – yrittäjä: ”Jos ...",
+          "url": "https://yle.fi/a/74-20263842",
+          "snippet": "14 hours ago · Jyväskylän yläkaupungilla toimiva Kalaliike Mäkinen on ollut auki viimeistä päivää jouluaaton aattona. Jyväskylässä vuosikymmenet toiminut kalakauppa lopettaa toimintansa tänään. Kalaliike Mäkisen yrittäjä Ursula Rautell kertoo, että taustalla ei ole konkurssia, vaan muun muassa ..."
+        },
+        {
+          "title": "Ursula Rautell - Entrepreneur at Kalaliike Mäkinen Ky | LinkedInKalaliike Mäkinen Ky Company Profile | JYVÄSKYLÄ, Keski-Suomi ...Kalaliike Mäkisen yrittäjä rakastaa käsitöitä: \"Kutsun ...Lähes satavuotiaan Kalaliike Mäkisen toiminta päättyy jouluna ...Ursula Rautell on kalakauppias jo... - Suur-Jyvä",
+          "url": "https://fi.linkedin.com/in/ursula-rautell-99488921",
+          "snippet": "Moni luova yrittäjä tuskailee päivittäin rakentaakseen elantoa vahvuuksistaan käsin. Key Principal: Ursula Rautell See more contacts Industry: Specialty Food Retailers , Food and Beverage Retailers , Retail Trade , Fish and seafood markets Mar 16, 2024 · Kalaliike Mäkisen yrittäjä Ursula Rautell on kalakauppias jo kolmannessa polvessa. Hän on myös käsityöläinen, minkä ansiosta kalaliikkeen ikkunassa ja sisustuksessa näkyy usein kalateemaista taidetta. Dec 1, 2026 · Lähes satavuotiaan Kalaliike M"
+        },
+        {
+          "title": "Kalaliike Mäkinen Ky Company Profile | JYVÄSKYLÄ, Keski-Suomi ...",
+          "url": "https://www.dnb.com/business-directory/company-profiles.kalaliike_mäkinen_ky.267494de00b918427e3f198231c9ea4e.html",
+          "snippet": "Key Principal: Ursula Rautell See more contacts Industry: Specialty Food Retailers , Food and Beverage Retailers , Retail Trade , Fish and seafood markets"
+        },
+        {
+          "title": "Kalaliike Mäkisen yrittäjä rakastaa käsitöitä: \"Kutsun ...",
+          "url": "https://www.sjl.fi/paikalliset/6630889",
+          "snippet": "Mar 16, 2024 · Kalaliike Mäkisen yrittäjä Ursula Rautell on kalakauppias jo kolmannessa polvessa. Hän on myös käsityöläinen, minkä ansiosta kalaliikkeen ikkunassa ja sisustuksessa näkyy usein kalateemaista taidetta."
+        },
+        {
+          "title": "Lähes satavuotiaan Kalaliike Mäkisen toiminta päättyy jouluna ...",
+          "url": "https://www.ksml.fi/paikalliset/10003041",
+          "snippet": "Dec 1, 2026 · Lähes satavuotiaan Kalaliike Mäkisen toiminta päättyy jouluna Jyväskylässä – yrittäjällä uusi liikeidea Vuonna 1929 aloittaneen Kalaliike Mäkisen perinteikäs tarina päättyy tänä jouluna."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä Kalaliike Mäkisen lopettamisesta, yrittäjä Ursula Rautellin henkilöllisyyttä, liikkeen perustamisvuotta (1929) sekä Rautellin taustaa käsityöläisenä.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei löydy. Lähde 1 vahvistaa artikkelin tiedot lopettamisesta ja syistä.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin lähteet. Lähteet eivät mainitse tarkasti paperi- ja taidetarvikeliikkeen avaamista, tiettyjä kalalajeja (kuha, muikku) tai asiakas Hemmi Hietajärven kommentteja. Lähde 2 ja 5 mainitsevat liikkeen olleen \"lähes satavuotias\", mikä täsmää perustamisvuoteen.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat saman perusasian: perinteikkään kalakaupan sulkemisen ja yrittäjän siirtymisen uusiin haasteisiin.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on todennäköisesti Yle-uutisen kopio (kuten otsikon suluissa oleva maininta viittaa), ja sen tiedot täsmäävät täysin muiden lähteiden kanssa. Artikkeli tarjoaa vain syvällisempää taustoitusta ja henkilökohtaisia näkemyksiä, joita lyhyet katkelmat eivät sisällä."
+    }
+  }
+}
