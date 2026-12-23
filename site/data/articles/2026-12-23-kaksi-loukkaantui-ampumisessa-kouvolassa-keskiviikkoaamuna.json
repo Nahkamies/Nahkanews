@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-kaksi-loukkaantui-ampumisessa-kouvolassa-keskiviikkoaamuna",
+  "title": "Kaksi loukkaantui ampumisessa Kouvolassa keskiviikkoaamuna",
+  "summary": "Kouvolan Viitakummun asuinalueella Viertolantiellä tapahtuneessa ampumisessa kaksi ihmistä loukkaantui keskiviikkona kello 8.15. Loukkaantuneet on kuljetettu sairaalaan, ja poliisi on ottanut väkivaltarikoksesta epäillyn henkilön kiinni. Paikalle hälytettiin useita poliisipartioita sekä ensihoito, mutta Kaakkois-Suomen poliisilaitoksen mukaan tilanteesta ei ollut vaaraa sivullisille. Poliisi tiedottaa asiasta tarkemmin myöhemmin esitutkinnan edetessä.",
+  "created_at": "2026-12-23T09:06:41Z",
+  "date": "2026-12-23",
+  "time": "10:15",
+  "published_at": "2026-12-23T10:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-23_47df619f.txt",
+    "highfikotimaa_2026-12-23_126c7774.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "10:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289973353&src=rss",
+      "text": "Kaksi ihmistä on loukkaantunut ampumavälikohtauksessa Kouvolassa keskiviikkoaamuna.\nPoliisi sai hälytyksen ampumisesta Viertolantielle kello 8.15. Loukkaantuneet on kuljetettu sairaalaan.\nPoliisi on ottanut väkivaltarikoksesta epäillyn henkilön kiinni. Paikalle hälytettiin useita poliisipartioita sekä ensihoito.\nTilanteesta ei ole vaaraa sivullisille.\nPoliisi ei kommentoi asiaa tässä vaiheessa enempää. Kaakkois-Suomen poliisilaitokselta kerrottiin, että poliisi tiedottaa asiasta tarkemmin, ”kun se on esitutkinnan kannalta mahdollista”.",
+      "original_title": "Ampuminen Kouvolassa – kaksi loukkaantunut (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-23_47df619f.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "10:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289972884&src=rss",
+      "text": "Kotimaa\nKahta ammuttu Kouvolassa\nLoukkaantuneet on viety sairaalaan.\nKaksi ihmistä loukkaantui ampumisessa Kouvolassa keskiviikkoaamuna, poliisi tiedottaa.\nPoliisilla oli usean partion tehtävä Viertolantiellä. Hälytys tuli kello 8.15.\nLoukkaantuneet on viety sairaalaan.\nPoliisi on ottanut väkivaltarikoksesta epäillyn kiinni. Tilanteesta ei aiheutunut vaaraa sivullisille, Kaakkois-Suomen poliisilaitoksen tiedotteessa kerrotaan.\nPoliisi kertoo tiedottavansa asiasta lisää, kun se on ”esitutkinnan kannalta mahdollista”.\nViertolantie sijaitsee Viitakummun asuinalueella, kolmisen kilometriä Kouvolan keskustasta koilliseen.",
+      "original_title": "Kahta ammuttu Kouvolassa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-23_126c7774.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit koostuvat neutraaleista, faktapohjaisista tiedoista ja poliisin tiedotteista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit koostuvat neutraaleista, faktapohjaisista tiedoista ja poliisin tiedotteista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kouvola",
+        "url": "https://en.wikipedia.org/wiki/Kouvola"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kouvolassa tapahtuneessa ampumisessa keskiviikkoaamuna loukkaantui kaksi ihmistä.",
+        "Poliisi sai hälytyksen ampumisesta Viertolantielle kello 8.15.",
+        "Loukkaantuneet on kuljetettu sairaalaan.",
+        "Poliisi on ottanut väkivaltarikoksesta epäillyn henkilön kiinni.",
+        "Viertolantie sijaitsee Viitakummun asuinalueella noin kolmen kilometrin päässä Kouvolan keskustasta koilliseen."
+      ],
+      "queries": [
+        "ampuminen Kouvola Viertolantie",
+        "Kouvola Viertolantie ampuminen loukkaantuneet",
+        "Kouvola Viertolantie väkivaltarikos pidätys"
+      ],
+      "results": [
+        {
+          "title": "Viertolan koulusurma – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Viertolan_koulusurma",
+          "snippet": "Viertolan koulusurma oli Vantaalla Viertolan koulun Jokirannan opetuspisteessä 2. huhtikuuta 2024 tapahtunut ampumavälikohtaus. Kohtauksessa yksi henkilö kuoli ja kaksi loukkaantui vakavasti. [1] Sekä tekijä että uhrit olivat tapahtumahetkellä 12-vuotiaita saman luokan oppilaita. Teosta epäilty saatiin kiinni nopeasti välikohtauksen jälkeen Helsingin puolelta Siltamäestä. Häntä ..."
+        },
+        {
+          "title": "Kahta ammuttu Kouvolassa - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/34695dc0-8311-4cf5-85d0-f44c68a6aa67",
+          "snippet": "9 hours ago · Tilanteesta ei aiheutunut vaaraa sivullisille, Kaakkois-Suomen poliisilaitoksen tiedotteessa kerrotaan. Poliisi kertoo tiedottavansa asiasta lisää, kun se on ”esitutkinnan kannalta mahdollista”. Viertolantie sijaitsee Viitakummun asuinalueella, kolmisen kilometriä Kouvolan keskustasta koilliseen."
+        },
+        {
+          "title": "Ampuminen Kouvolassa – kaksi loukkaantunut - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012499569.html",
+          "snippet": "9 hours ago · Kaksi ihmistä on viety sairaalaan. Kaksi ihmistä on loukkaantunut ampumavälikohtauksessa Kouvolassa keskiviikkoaamuna. Poliisi sai hälytyksen ampumisesta Viertolantielle kello 8.15. Loukkaantuneet on kuljetettu sairaalaan. Poliisi on ottanut väkivaltarikoksesta epäillyn henkilön kiinni ..."
+        },
+        {
+          "title": "80 m² Viertolantie 1, 45200 Kouvola Rivitalo 3h vuokrattavana ...",
+          "url": "https://asunnot.oikotie.fi/vuokra-asunnot/kouvola/24826795",
+          "snippet": "Perustiedot Sijainti Viertolantie 1, 45200 Kouvola Kaupunginosa Viitakumpu Asuinpinta-ala 80 m² Huoneiston kokoonpano 2.5h + k + s + parveke/terassi"
+        },
+        {
+          "title": "Ansmar, Kouvola, Viertolantie 7 D - Cylex-paikallishaku",
+          "url": "https://www.cylex.fi/yritys/ansmar-14173552.html",
+          "snippet": "Nov 3, 2026 · Tarkista Ansmar paikassa Kouvola, Viertolantie 7 D Cylexista ja etsi ☎ 040 4173..., kontaktitiedot."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat kaikkia alkuperäisen artikkelin väittämät: kaksi loukkaantunutta, tapahtumapaikka Viertolantie Kouvolassa, hälytysaika 8.15, epäillyn kiinniotto, sivullisten turvallisuus sekä poliisin tiedotuslinja.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden 2 ja 3 kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi sijaintikuvaus (Viitakummun asuinalue, n. 3 km keskustasta koilliseen), joka mainitaan Iltalehden lähteessä.\n4. **Lähteiden yhtenevyys:** Lähteet 2 ja 3 ovat täysin yhteneviä. Lähde 1 (Wikipedia) käsittelee täysin eri tapahtumaa (Vantaan koulusurma), vaikka paikannimi \"Viertola\" on sama. Lähteet 4 ja 5 ovat vain osoitetietoja.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti muiden uutislähteiden (IS ja Iltalehti) tiedot. On tärkeää huomata, ettei artikkeli sekoita tapahtumaa Vantaalla tapahtuneeseen koulusurmaan, vaikka nimet ovat samankaltaisia."
+    }
+  }
+}

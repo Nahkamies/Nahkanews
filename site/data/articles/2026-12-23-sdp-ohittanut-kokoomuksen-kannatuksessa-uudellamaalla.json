@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-sdp-ohittanut-kokoomuksen-kannatuksessa-uudellamaalla",
+  "title": "SDP ohittanut kokoomuksen kannatuksessa Uudellamaalla Helsingin Sanomien gallupissa",
+  "summary": "Verian 9.–19.12.2026 keräämässä gallupissa SDP on noussut Uudellaman suurimmaksi puolueeksi 22,8 prosentin kannatuksella, kun taas kokoomuksen kannatus on romahtanut 19,5 prosenttiin (pudotus 6,7 prosenttiyksikköä). Perussuomalaiset ovat kolmantena 15,2 prosentilla, ja vasemmistoliitto on lähes kaksinkertaistanut kannatuksensa 9,1 prosenttiin. Myös vihreät, keskusta ja Liike Nyt ovat kasvattaneet kannatustaan viime eduskuntavaaleihin verrattuna. Tutkimukseen osallistui 1 003 henkilöä, ja suurimpien puolueiden virhemarginaali on noin 3,1 prosenttiyksikköä.",
+  "created_at": "2026-12-23T09:07:09Z",
+  "date": "2026-12-23",
+  "time": "10:10",
+  "published_at": "2026-12-23T10:10:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-23_1517773b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-23",
+      "time": "10:10",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289973053&src=rss",
+      "text": "HS: Kokoomus jäämässä demarien jalkoihin myös Uudellamaalla\nKokoomus on romahtanut Uudellamaalla 6,7 prosenttiyksikköä viime eduskuntavaalien tuloksesta, ilmenee Helsingin Sanomien tuoreesta gallup-kyselystä.\nSDP on puolestaan kasvattanut kannatustaan Uudellamaalla 2,9 prosenttiyksikköä. Nyt SDP:tä kannattaa 22,8 ja kokoomusta 19,5 prosenttia, kun tulos viime vaaleissa oli 26,2 prosenttia kokoomukselle ja 19,9 prosenttia SDP:lle.\nKolmanneksi suosituin puolue on perussuomalaiset 15,2 prosentin kannatuksella. Pudotusta viime vaalien tulokseen on tasan kolme prosenttiyksikköä.\nKärkikolmikon takana ovat vihreät (9,3%), vasemmistoliitto (9,1%), RKP (7,9%), keskusta (5,9%), Liike Nyt (4,9%) ja kristillisdemokraatit (3,0). Vasemmistoliiton kannatus, 9,1 prosenttia, on lähes kaksinkertainen verrattuna vuoden 2023 vaalien tulokseen, 4,6 prosenttia.\nSDP:n ja vasemmistoliiton lisäksi kannatustaan ovat Uudellamaalla kasvattaneet viime vaaleihin verrattuna muut oppositiopuolueet vihreät, keskusta ja Liike nyt.\nTutkimusaineiston keräsi Verian 9.–19.12.2026. Tutkimukseen osallistui 1 003 henkilöä. Tutkimuksen virhemarginaali on noin 3,1 prosenttiyksikköä suuntaansa suurimpien puolueiden kohdalla.",
+      "original_title": "HS: Kokoomus jäämässä demarien jalkoihin myös Uudellamaalla (Suomenmaa)",
+      "file": "highfipolitiikka_2026-12-23_1517773b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti gallup-kyselyn tuloksia ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti gallup-kyselyn tuloksia ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "National Coalition Party",
+        "url": "https://en.wikipedia.org/wiki/National_Coalition_Party"
+      },
+      {
+        "title": "SDP",
+        "url": "https://en.wikipedia.org/wiki/SDP"
+      },
+      {
+        "title": "Finns Party",
+        "url": "https://en.wikipedia.org/wiki/Finns_Party"
+      },
+      {
+        "title": "Green League",
+        "url": "https://en.wikipedia.org/wiki/Green_League"
+      },
+      {
+        "title": "Left Alliance (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Left_Alliance_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kokoomuksen kannatus Uudellamaalla on laskenut 6,7 prosenttiyksikköä viime eduskuntavaaleihin verrattuna.",
+        "SDP:n kannatus Uudellamaalla on 22,8 % ja kokoomuksen 19,5 %.",
+        "Perussuomalaisten kannatus Uudellamaalla on 15,2 %, mikä on 3 prosenttiyksikköä vähemmän kuin viime vaaleissa.",
+        "Vasemmistoliiton kannatus Uudellamaalla on 9,1 %, kun vuoden 2023 vaaleissa se oli 4,6 %.",
+        "Verian keräämään tutkimukseen osallistui 1 003 henkilöä aikavälillä 9.–19.12.2026."
+      ],
+      "queries": [
+        "Kokoomus kannatus Uusimaa vertailu eduskuntavaalit",
+        "SDP ja Kokoomus kannatus Uusimaa",
+        "Perussuomalaiset kannatus Uusimaa vertailu eduskuntavaalit",
+        "Vasemmistoliitto kannatus Uusimaa 2023 vs 2026",
+        "Verian tutkimus joulukuu 2026 kannatusmittaus"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

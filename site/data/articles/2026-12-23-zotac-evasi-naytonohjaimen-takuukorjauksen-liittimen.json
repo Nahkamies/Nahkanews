@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-zotac-evasi-naytonohjaimen-takuukorjauksen-liittimen",
+  "title": "Zotac eväsi näytönohjaimen takuukorjauksen liittimen naarmujen perusteella",
+  "summary": "Suomalaisen kuluttajan Zotac GeForce RTX 4070 Ti Super -näytönohjaimen takuukorjaus evättiin Saksan huollossa, koska PCIe-liittimessä havaittiin mikroskoopilla naarmuja. Asiakkaan mukaan kortti lakkasi toimimasta kokonaan, mutta valmistaja piti jäljet merkkinä virheellisestä käsittelystä ja hylkäsi pyynnön testaamatta laitteen toimintaa. Tapaus on herättänyt keskustelua Redditissä, ja asiakas joutuu nyt maksamaan myös tuotteen palautuskulut. Suomessa kuluttajalla voi olla oikeus hyvitykseen myyjältä lakisääteisen virhevastuun perusteella, vaikka valmistajan takuu olisi evätty tai jälleenmyyjän takuu päättynyt.",
+  "created_at": "2026-12-23T09:09:00Z",
+  "date": "2026-12-23",
+  "time": "10:06",
+  "published_at": "2026-12-23T10:06:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-23_542f040c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-23",
+      "time": "10:06",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3289971978&src=rss",
+      "text": "Suomesta ostetun näytönohjaimen takuukorjaus evättiin – asiakkaan mukaan liittimen naarmujen takia\nAsiakkaan mukaan näytönohjaimen takuuhuolto tutki PCIe-liitintä mikroskoopilla.\nSuomesta ostetun Zotacin GeForce RTX 4070 Ti Super -näytönohjaimen takuukäsittely herättää keskustelua Redditissä. Kortin omistaja kertoo valmistajan evänneen takuukorjauksen näytönohjaimen PCIe-liittimessä näkyvien naarmujen perusteella.\nReddit-käyttäjän mukaan alle kolme vuotta vanha näytönohjain ei enää tunnistunut edes tietokoneen BIOSissa. Käyttäjä oli kokeillut myös uutta emolevyä ja toista virtalähdettä. Samassa kokoonpanossa vanha GeForce GTX 1080 toimi ongelmitta.\nJälleenmyyjän antama takuu oli asiakkaan mukaan jo päättynyt, mutta valmistajan kolmen vuoden takuu oli yhä voimassa. Zotac hyväksyi huoltopyynnön, minkä jälkeen asiakas lähetti kortin Saksaan tutkittavaksi.\nHuollosta asiakas sai mikroskooppikuvia näytönohjaimen liittimestä. Hänen mukaansa Zotac piti naarmuja merkkinä virheellisestä käsittelystä.\nAsiakas itse katsoo jälkien syntyneen normaalissa käytössä ja kertoo pyytäneensä teknistä selvitystä siitä, miten ne voisivat estää kortin tunnistamisen kokonaan. Hänen mukaansa Zotac hylkäsi takuupyynnön testaamatta edes näytönohjaimen toimintaa. Hän kertoo joutuvansa nyt maksamaan myös näytönohjaimen palautuksesta Suomeen.\nTapauksesta uutisoi myös VideoCardz. Näytönohjaimen vian todellista syytä ei ole vahvistettu riippumattomasti, eikä valmistajan omaa selvitystä tapauksesta ole tullut julkisuuteen.\nSuomessa valmistajan takuuhuollon tekemä kielteinen päätös ei välttämättä tarkoita sitä, ettei kuluttajalla olisi enää oikeutta hyvitykseen. Kilpailu- ja kuluttajaviraston mukaan takuunantajan on vastuusta vapautuakseen osoitettava, että vika johtuu esimerkiksi asiakkaan huolimattomuudesta tai laitteen vääränlaisesta käsittelystä.\nOstaja voi reklamoida viallisesta tuotteesta myös myyjälle, vaikka jälleenmyyjän myöntämä takuu olisi jo päättynyt. Myyjän lakisääteinen virhevastuu määräytyy muun muassa tuotteen odotettavissa olevan käyttöiän perusteella. Vastuu ei kuitenkaan kata laitteen tavallista kulumista tai asiakkaan itse aiheuttamia vaurioita.\nLUE MYÖS: Nvidia hylkäsi RTX 5090:n takuukorjauksen haalistuneen sarjanumeron takia",
+      "original_title": "Suomesta ostetun näytönohjaimen takuukorjaus evättiin – asiakkaan mukaan liittimen naarmujen takia (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-23_542f040c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä kuluttajakiistasta viitaten lähteisiin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä kuluttajakiistasta viitaten lähteisiin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "ZOTAC",
+        "url": "https://en.wikipedia.org/wiki/ZOTAC"
+      },
+      {
+        "title": "GeForce RTX 40 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Zotac eväsi GeForce RTX 4070 Ti Super -näytönohjaimen takuukorjauksen PCIe-liittimen naarmujen perusteella.",
+        "Asiakkaan mukaan näytönohjain ei tunnistunut tietokoneen BIOSissa, vaikka emolevy ja virtalähde vaihdettiin.",
+        "Valmistajan kolmen vuoden takuu oli asiakkaan mukaan vielä voimassa, vaikka jälleenmyyjän takuu oli päättynyt.",
+        "Asiakas lähetti näytönohjaimen takuuhuoltoon Saksaan.",
+        "Asiakkaan mukaan Zotac hylkäsi takuupyynnön testaamatta näytönohjaimen toimintaa."
+      ],
+      "queries": [
+        "Zotac GeForce RTX 4070 Ti Super warranty denial",
+        "Zotac GPU warranty PCIe connector scratches",
+        "Zotac GPU not detected in BIOS troubleshooting",
+        "Zotac manufacturer warranty vs retailer warranty",
+        "Zotac Germany warranty repair process"
+      ],
+      "results": [
+        {
+          "title": "ZOTAC joins Santa's Naughty List, rejects GPU warranty over ...",
+          "url": "https://videocardz.com/newz/zotac-joins-santas-naughty-list-rejects-gpu-warranty-over-normal-pcie-wear",
+          "snippet": "5 days ago · The owner of a GeForce RTX 4070 Ti SUPER says ZOTAC rejected the warranty claim without electrical testing. The graphics card is less than three years old."
+        },
+        {
+          "title": "Zotac denies graphics card warranty claim: Dispute over PCIe",
+          "url": "https://www.pcgameshardware.de/Geforce-RTX-4070-Ti-Super-Grafikkarte-280115/News/zotac-graphics-card-warranty-claim-denied-pcie-contacts-1563099/",
+          "snippet": "A GeForce RTX 4070 Ti Super is no longer detected, according to its owner. Zotac reportedly denied warranty coverage over marks on the PCIe connector. The customer disputes the assessment."
+        },
+        {
+          "title": "ZOTAC Rejects RTX 4070 Ti SUPER RMA Over Normal ... - Wccftech",
+          "url": "https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear/",
+          "snippet": "5 days ago · The RTX 4070 Ti SUPER owner has shared evidence from ZOTAC’s service center, showing that the company denied the customer any warranty service"
+        },
+        {
+          "title": "Zotac denied warranty repairs for a GeForce RTX 4070 Ti Super ...",
+          "url": "https://en.gamegpu.com/news/zhelezo/zotac-otkazala-v-garantijnom-remonte-geforce-rtx-4070-ti-super-iz-za-obychnykh-sledov-na-kontaktakh-pcie",
+          "snippet": "6 days ago · A user experienced a warranty denial from Zotac support for a GeForce RTX 4070 Ti Super graphics card, which was completely unrecognized by any system. After sending the device to a service center, the company's specialists sent enlarged photos of the PCIe connector, taken under a microscope, and claimed that the gold contacts were severely ..."
+        },
+        {
+          "title": "Warranty - ZOTAC USA",
+          "url": "https://www.zotac.com/us/page/product-warranty-policy",
+          "snippet": "ZOTAC stands by the quality of our products and will ensure our products are manufactured to the strictest quality standards. The warranty period varies by region; please make sure you are viewing your regional ZOTAC webpage."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat lähes kaikkia keskeisiä väitteitä: kyseessä on RTX 4070 Ti Super, takuukorjaus evättiin PCIe-liittimen naarmujen/jälkien vuoksi, kortti ei tunnistunut järjestelmässä, huolto käytti mikroskooppikuvia ja sähköistä testausta ei tehty.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli sisältää Suomen kuluttajansuojalakiin ja Kilpailu- ja kuluttajavirastoon liittyvää kontekstia, jota kansainvälisissä lähteissä ei ole. Toisaalta lähteet eivät tarkenna palautuskustannuksia, mutta artikkeli mainitsee asiakkaan joutuvan maksamaan palautuksen.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat täysin yhteneviä ja raportoivat samasta Reddit-tapauksesta. Lähde 5 on yleinen takuusivu, joka ei liity yksittäiseen tapaukseen mutta vahvistaa takuuehtojen vaihtelevan alueittain.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se perustuu useisiin riippumattomiin teknologiasivustoihin ja on lisännyt tapaukseen hyödyllistä paikallista oikeudellista tietoa. Se on myös rehellinen siitä, ettei vian todellista syytä ole riippumattomasti vahvistettu."
+    }
+  }
+}
