@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-ilmavoimien-alas-ampuman-kohteen-etsinnat-pyhajarven",
+  "title": "Ilmavoimien alas ampuman kohteen etsinnät Pyhäjärven Havukkamäen alueella",
+  "summary": "Oulun poliisilaitos ja Puolustusvoimat etsivät Pyhäjärven Havukkamäen alueella Ilmavoimien alas ampumaa miehittämätöntä ilma-alusta. Jouluaatona alkanut mittava operaatio on vaarallinen, sillä kohteessa voi olla räjähteitä, ja etsintöjä vaikeuttavat pimeys, sumu sekä kostea pakkaskeli. Alue on eristetty, ja poliisi on varoittanut lähestymästä hylkyä tai sen osia. Raivaustoimien arvioidaan jatkuvan mahdollisesti seuraavaan päivään asti.",
+  "created_at": "2026-12-23T19:04:26Z",
+  "date": "2026-12-23",
+  "time": "20:35",
+  "published_at": "2026-12-23T20:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_5094c00b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "20:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290150894&src=rss",
+      "text": "Oulun poliisilaitos johtaa Ilmavoimien alas ampuman kohteen etsintää Pyhäjärven Havukkamäen alueella ja jatkaa sitä yhteistyössä Puolustusvoimien kanssa.\nMittava operaatio on jatkunut iltapäivästä asti. Alue on laaja, eikä siellä ole juuri asutusta.\n– Paikalla on useita poliisipartioita. Osa on matkalla sinne, ja toiset lähtevät vaihdossa kotiin, kertoo Oulun poliisilaitoksen viestintäpäällikkö Tero Väyrynen.\nLue lisää: Tämä kaikki tiedetään Suomeen itärajan yli tulleesta kohteesta kello 20\nAlue on eristetty. Poliisi on varoittanut, että miehittämättömän ilma-aluksen hylkyä tai sen osia ei saa lähestyä.\n– Vielä ei ole löytynyt mitään. Keli on hankala, kun on pimeää ja sumuista. Kostea pakkaskeli häiritsee lentotoimintaakin, Väyrynen toteaa.\nEtsintä on Väyrysen mukaan vaarallista.\n– Mehän emme tiedä varmasti, mitä etsitään. Se tiedetään, että lentävissä ilma-aluksissa voi olla räjähteitä. Tämä vaikeuttaa hommaa, ja työturvallisuus täytyy tietysti ottaa huomioon.\nVäyrysen mukaan erikoiskoulutetulle henkilöstölle on olemassa erityisiä suojavarusteita, joita käytetään tilanteen mukaan.\n– Kun kohde löytyy, niin raivaustoimet menevät hyvin mahdollisesti huomisen puolelle, Väyrynen kaavailee jouluaaton tapahtumia.",
+      "original_title": "Valtava poliisioperaatio – alas ammuttua kohdetta etsitään vaarallisissa olosuhteissa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-23_5094c00b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti meneillään olevasta tapahtumasta ja se perustuu suoraan poliisin viestintäpäällikön antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti meneillään olevasta tapahtumasta ja se perustuu suoraan poliisin viestintäpäällikön antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Oulu child murders",
+        "url": "https://en.wikipedia.org/wiki/Oulu_child_murders"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Lake Pyhäjärvi (Pyhäjärvi)",
+        "url": "https://en.wikipedia.org/wiki/Lake_Pyh%C3%A4j%C3%A4rvi_(Pyh%C3%A4j%C3%A4rvi)"
+      },
+      {
+        "title": "MTV3",
+        "url": "https://en.wikipedia.org/wiki/MTV3"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Oulun poliisilaitos johtaa Ilmavoimien alas ampuman kohteen etsintää Pyhäjärven Havukkamäen alueella yhteistyössä Puolustusvoimien kanssa.",
+        "Alue on eristetty, ja poliisi on varoittanut lähestymästä miehittämättömän ilma-aluksen hylkyä tai sen osia.",
+        "Etsintäoperaatio on alkanut iltapäivästä ja jatkunut pimeässä ja sumuisessa kelissä.",
+        "Kohdetta ei ollut artikkelin kirjoitushetkellä vielä löytynyt.",
+        "Lentävissä ilma-aluksissa voi olla räjähteitä, mikä vaikuttaa etsinnän työturvallisuuteen."
+      ],
+      "queries": [
+        "Oulun poliisilaitos Ilmavoimat etsintä Pyhäjärvi Havukkamäki",
+        "Ilmavoimat miehittämätön ilma-alus hylky Pyhäjärvi",
+        "Pyhäjärvi Havukkamäki etsintäoperaatio Ilmavoimat"
+      ],
+      "results": [
+        {
+          "title": "Oulun poliisilaitos johtaa Ilmavoimien alas ampuman kohteen ...",
+          "url": "https://ylilauta.org/satunnainen/29m8z9",
+          "snippet": "25 minutes ago · Oulun poliisilaitos johtaa Ilmavoimien alas ampuman kohteen etsintää Pyhäjärven Havukkamäen alueella ja jatkaa sitä yhteistyössä Puolustusvoimien kanssa. Mittava operaatio on jatkunut iltapäivästä asti. Alue on laaja, eikä siellä ole juuri asutusta. – Paikalla on useita poliisipartioita."
+        },
+        {
+          "title": "Poliisi etsii puolustusvoimien alas ampumaa kohdetta ...",
+          "url": "https://poliisi.fi/-/poliisi-etsii-puolustusvoimien-alas-ampumaa-kohdetta-pyhajarvella",
+          "snippet": "19 hours ago · Oulun poliisilaitos johtaa Pyhäjärven Havukkamäen alueella etsintöjä alas ammutun miehittämättömän ilma-aluksen löytämiseksi."
+        },
+        {
+          "title": "Poliisi etsii Pyhäjärvellä alas ammuttua dronea tai ilma ...",
+          "url": "https://pyhajarvensanomat.fi/2026/12/23/poliisi-etsii-pyhajarvella-alas-ammuttua-dronea/",
+          "snippet": "19 hours ago · Poliisi etsii Pyhäjärvellä alas ammuttua dronea tai ilma-alusta Oulun poliisilaitos ohjeistaa välttämään tarpeetonta liikkumista alueella, jonne miehittämätön ilma-alus pudotettiin. Oulun poliisilaitos johtaa Pyhäjärven Havukkamäen alueella etsintöjä alas ammutun miehittämättömän ilma-aluksen löytämiseksi."
+        },
+        {
+          "title": "Hornetit seurasivat miehittämätöntä kohdetta 25 minuuttia ...",
+          "url": "https://www.kaleva.fi/hornetit-seurasivat-miehittamatonta-kohdetta-25-mi/13825105",
+          "snippet": "19 hours ago · Hornetit seurasivat miehittämätöntä kohdetta 25 minuuttia ennen ampumista – Oulun poliisi johtaa etsintöjä Ilmavoimien Hornet-hävittäjä ampui alas droonin tai ohjuksen Pohjois-Pohjanmaan eteläosissa Pyhäjärvellä keskiviikkona puolen päivän aikaan."
+        },
+        {
+          "title": "Poliisi etsii Ilmavoimien F/A-18 Hornetin pudottaman lentävän ...",
+          "url": "https://www.lentoposti.fi/uutiset/poliisi_etsii_ilmavoimien_fa_18_hornetin_pudottaman_lent_v_n_kohteen_j_nteit_pyh_j_rvell",
+          "snippet": "19 hours ago · Oulun poliisilaitos johtaa Pyhäjärven Havukkamäen alueella etsintöjä alas ammutun miehittämättömän ilma-aluksen löytämiseksi. F/A-18 Hornet -hävittäjä torjui tunnistamattoman lentävän kohteen Pohjois-Pohjanmaan yllä Havukkamäellä 23. joulukuuta 2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä Oulun poliisilaitoksen johtamasta operaatiosta Pyhäjärven Havukkamäellä, yhteistyöstä Puolustusvoimien kanssa, alueen laajuudesta ja asutuksen vähäisyydestä. Myös kohteen miehittämättömyys vahvistuu.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkemmat tiedot siitä, että kyseessä oli F/A-18 Hornet -hävittäjä, joka seurasi kohdetta 25 minuuttia ennen ampumista keskiviikkona puolen päivän aikaan.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä ja vahvistavat keskeiset faktat (paikka, toimijat ja kohteen tyyppi).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtainen raportti, joka perustuu poliisin viestintäpäällikön suoriin kommentteihin, ja sen tiedot täsmäävät muihin lähteisiin. Se keskittyy etsintöjen kulkuun ja turvallisuuteen, kun taas muut lähteet painottavat tapahtuman teknisiä yksityiskohtia (Hornet-koneet)."
+    }
+  }
+}

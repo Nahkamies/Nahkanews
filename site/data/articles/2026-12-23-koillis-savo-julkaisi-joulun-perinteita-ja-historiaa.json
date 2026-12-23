@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-koillis-savo-julkaisi-joulun-perinteita-ja-historiaa",
+  "title": "Koillis-Savo julkaisi joulun perinteitä ja historiaa testaavan visan",
+  "summary": "Koillis-Savo on julkaissut lukijoilleen jouluteemaisen visan, jossa testataan tietoja joulun historiasta, erikoisista perinteistä ja yllättävistä yksityiskohdista. Visan tarkoituksena on haastaa erityisesti milleniaaleja testaamaan tietämystään 20 kysymyksen kautta.",
+  "created_at": "2026-12-23T19:10:53Z",
+  "date": "2026-12-23",
+  "time": "18:00",
+  "published_at": "2026-12-23T18:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_0d4253b0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3290142050&src=rss",
+      "text": "Luuletko tietäväsi joulusta kaiken? Saatat yllättyä!\nJouluun liittyy paljon muutakin kuin kinkkua, lahjoja ja joulupukki. Jouluvisamme haastaa tietosi joulun erikoisista perinteistä, historiasta ja yllättävistä yksityiskohdista.\nVastaa 20 kysymykseen ja selvitä, oletko todellinen joulutietäjä vai onko tonttukoulussa vielä opittavaa.",
+      "original_title": "Visa | Millenniaali, tunnetko joulun? – Testaa tietosi visassa (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-23_0d4253b0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali, viihdyttävä sisältötyyppi (visa), joka ei sisällä mielipiteitä tai syvällistä analyysia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali, viihdyttävä sisältötyyppi (visa), joka ei sisällä mielipiteitä tai syvällistä analyysia."
+    },
+    "wikipedia": [
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      },
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Artikkelissa on jouluvisa.",
+        "Visassa on 20 kysymystä.",
+        "Visan aiheina ovat joulun perinteet, historia ja yksityiskohdat."
+      ],
+      "queries": [
+        "jouluvisa 20 kysymystä",
+        "joulun perinteet historia ja yksityiskohdat visa"
+      ],
+      "results": [
+        {
+          "title": "Joulun historia -tietovisa – mistä perinteet tulevat",
+          "url": "https://tietoniekka.fi/visa/joulun-historia-ja-perinteet-visa",
+          "snippet": "Joulukuusi, kuusenkoristeet ja jopa joulu-sana ovat kulkeneet pitkän matkan. Tunnetko joulun historian ja tutuimpien perinteiden taustat?"
+        },
+        {
+          "title": "Suuri jouluvisa – tiesitkö tämän joulun perinteistä?",
+          "url": "https://yle.fi/a/20-295623",
+          "snippet": "Dec 23, 2019 · Rakkaimmat joululaulut, piparin tuoksu ja koristeltu kuusi. Joulu on vuoden tärkein juhla ja sen viettoon liittyy monenlaisia uusia ja vanhoja, mutta meille tärkeitä perinteitä. Testaa tietosi joulunvietosta!"
+        },
+        {
+          "title": "Joulun alkuperä ja historia – mistä joulun perinteet tulevat?",
+          "url": "https://www.ajatuksissa.fi/2026/11/30/mista-joulu-on-saanut-alkunsa-joulun-historia-vanhat-perinteet-ja-joulun-merkitys/",
+          "snippet": "Nov 30, 2026 · Mistä joulu sai alkunsa? Tutustu joulun historiaan, kristilliseen perinteeseen, vanhoihin talven juhliin ja siihen, miten joulu muotoutui nykyiseksi suomalaiseksi juhlapäiväksi."
+        },
+        {
+          "title": "Joulun alkuperä ja historia: mistä joulu on peräisin",
+          "url": "https://joulunaika.fi/joulun-alkupera-ja-historia/",
+          "snippet": "Nov 18, 2026 · Joulurauhan julistus ja muut aaton tavat ovat mukana Suomen joulun perinteitä ja tapoja käsittelevässä artikkelissa. Alla olevat artikkelit kertovat joulun muista puolista tarkemmin."
+        },
+        {
+          "title": "Strömsön joulutietovisa – testaa tietosi joulusta | Strömsö | YleTietovisa joulun perinteistä ympäri maailmaa - superprof.fiJoulu: Tutustu joulun historiaan täällä | historienet.fi",
+          "url": "https://yle.fi/a/20-10001862",
+          "snippet": "Dec 19, 2021 · Mitä tiedät lucia-pullista, joulukukista ja ovikransseista? Osallistu Strömsön tietovisaan ja saat samalla vinkkejä jouluaskarteluun, hyviin joulumakeisiin ja vielä kaupan päälle aimo annoksen joulun historiaa. Nov 6, 2025 · Joulun perinteet, tarinat ja hahmot perustuvat kunkin alueen omiin kulttuurisiin ja uskonnollisiin vaikutteisiin. Tässä tietovisassa testaamme tietosi joistakin erikoisimmista tavoista juhlistaa joulua eri maissa. Jouluun liittyy draamaa ja uskomuksia – ja tie"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että joulusta on olemassa tietovisoja, jotka käsittelevät joulun historiaa, perinteitä ja erikoisia yksityiskohtia (Lähteet 1, 2, 5).\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt, sillä alkuperäinen teksti on markkinointiteksti visalle, ei tietopitoinen artikkeli.\n3. **Puutteet:** Alkuperäisessä tekstissä ei mainita tarkemmin kristillistä taustaa, joulurauhaa tai kansainvälisiä perinteitä, joita muut lähteet painottavat (Lähteet 3, 4, 5). Kysymysten tarkkaa määrää (20 kpl) ei voida vahvistaa muista lähteistä, koska ne viittaavat eri visoihin.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneväisiä; ne kaikki käsittelevät joulun historiaa ja perinteitä joko tietovisojen tai artikkelien muodossa.\n5. **Yleisarvio:** Alkuperäinen teksti on luotettava siinä mielessä, että se on kutsu tietovisaan. Se ei esitä faktaväitteitä joulusta, vaan kuvailee visan sisältöä, mikä on linjassa muiden vastaavien joulun teemisten sisältöjen kanssa."
+    }
+  }
+}

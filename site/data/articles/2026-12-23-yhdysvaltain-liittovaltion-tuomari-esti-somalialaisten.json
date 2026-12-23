@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-yhdysvaltain-liittovaltion-tuomari-esti-somalialaisten",
+  "title": "Yhdysvaltain liittovaltion tuomari esti somalialaisten pakolaisten välittömät karkotukset",
+  "summary": "Liittovaltion tuomari Myong Joun esti keskiviikkona väliaikaisesti yli 4 400 somalialaistaustaisen pakolaisen karkottamisen Yhdysvalloista. Päätös tuli vastauksena ulkoministeri Marco Rubion linjaukseen, jonka mukaan pakolaisten oleskelulla olisi vakavia ulkopoliittisia seurauksia. Tuomari kielsi karkotusten täytäntöönpanon 8. tammikuuta asti käsitellessään asiaa koskevaa kannetta.",
+  "created_at": "2026-12-23T19:05:52Z",
+  "date": "2026-12-23",
+  "time": "20:20",
+  "published_at": "2026-12-23T20:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_0ec1eacb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "20:20",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290146184&src=rss",
+      "text": "Yhdysvaltain liittovaltion tuomari esti keskiviikkona väliaikaisesti yli 4 400 somalialaistaustaisen ihmisen välittömän karkottamisen. He ovat saapuneet maahan pakolaisina.\nTuomari Myong Joun antoi päätöksen, kun ulkoministeri Marco Rubion viimeviikkoisesta linjauksesta oli nostettu kanne. Rubion mukaan pakolaisten oleskelun jatkumisella Yhdysvalloissa olisi vakavia ulkopoliittisia seurauksia. Hänen päätöksensä olisi mahdollistanut karkotukset.\nJoun kielsi presidentti Donald Trumpin hallintoa panemasta linjausta täytäntöön 8. tammikuuta asti. Hän käsittelee sillä välin päätöstä koskevaa kannetta.\nValkoinen talo ei ole kommentoinut asiaa Reutersille.\nLähde: Reuters",
+      "original_title": "Yhdysvaltain liittovaltion tuomari esti Trumpin hallinnon karkotussuunnitelmat (Yle)",
+      "file": "highfiulkomaat_2026-12-23_0ec1eacb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti oikeuden päätöksestä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti oikeuden päätöksestä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Marco Rubio",
+        "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+      },
+      {
+        "title": "Myong J. Joun",
+        "url": "https://en.wikipedia.org/wiki/Myong_J._Joun"
+      },
+      {
+        "title": "Embassy of Finland, Moscow",
+        "url": "https://en.wikipedia.org/wiki/Embassy_of_Finland,_Moscow"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain liittovaltion tuomari Myong Joun esti väliaikaisesti yli 4 400 somalialaistaustaisen pakolaisen välittömän karkottamisen.",
+        "Tuomari Joun kielsi Trumpin hallintoa panemasta karkotuslinjausta täytäntöön 8. tammikuuta asti.",
+        "Kanne nostettiin ulkoministeri Marco Rubion viimeviikkoisesta linjauksesta.",
+        "Marco Rubion on väittänyt, että pakolaisten oleskelun jatkumisella Yhdysvalloissa olisi vakavia ulkopoliittisia seurauksia.",
+        "Valkoinen talo ei ole kommentoinut asiaa Reutersille."
+      ],
+      "queries": [
+        "Judge Myong Joun Somali refugee deportation stay",
+        "Judge Myong Joun Trump administration deportation order",
+        "Marco Rubio Somali refugee deportation policy",
+        "Marco Rubio foreign policy consequences Somali refugees"
+      ],
+      "results": [
+        {
+          "title": "Trump administration's Somali deportation plan paused by ...",
+          "url": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/",
+          "snippet": "25 minutes ago · U.S. District Judge Myong Joun, a Biden appointee, has paused enforcement of the plan through at least Jan. 8 while he weighs a broader legal challenge."
+        },
+        {
+          "title": "Judge Pauses Effort to Deport Thousands of Somali Refugees ...",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+          "snippet": "15 minutes ago · The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge."
+        },
+        {
+          "title": "Trump administration's Somali refugee deportation effort blocked",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/23/judge-blocks-trump-somali-refugee-deportation-effort/93363163007/",
+          "snippet": "21 minutes ago · U.S. District Judge Myong Joun in Boston issued the order in response to a lawsuit challenging Secretary of State Marco Rubio's decision last week to declare that the Somali refugees' continued ..."
+        },
+        {
+          "title": "US judge temporarily blocks Trump effort to deport Somali ...",
+          "url": "https://www.reuters.com/world/us-judge-temporarily-blocks-trump-effort-deport-somali-refugees-2026-12-23/",
+          "snippet": "13 minutes ago · A federal judge temporarily blocked US President Donald Trump's administration on Wednesday from making more than 4,400 Somali immigrants who were admitted to the US as refugees subject to ..."
+        },
+        {
+          "title": "Judge Temporarily Blocks Trump Effort To Deport Somali ...",
+          "url": "https://sg.news.yahoo.com/judge-temporarily-blocks-trump-effort-183457646.html",
+          "snippet": "19 hours ago · U.S. District Judge Myong Joun blocked the administration from implementing the policy through January 8 in order to preserve the status quo while he considers the legal challenge."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia artikkelin väittämiä: tuomari Myong Joun esti väliaikaisesti yli 4 400 somalialaistaustaisen pakolaisen karkottamisen, päätös koskee Trumpin hallintoa ja Marco Rubion linjausta, ja kielto on voimassa 8. tammikuuta asti.\n2. **Ristiriidat:** Artikkelissa ei ole havaittavissa ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Lähteissä mainitaan tarkentavana tietona, että tuomari Joun on presidentti Bidenin nimittämä ja että päätös annettiin Bostonissa. Alkuperäinen artikkeli ei mainitse näitä yksityiskohtia.\n4. **Lähteiden yhtenevyys:** Verkkolähteet ovat täysin yhteneviä keskenään; ne raportoivat samasta oikeuden päätöksestä, henkilöistä ja aikataulusta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä Reutersin uutisesta ja sen faktat täsmäävät muihin riippumattomiin lähteisiin."
+    }
+  }
+}
