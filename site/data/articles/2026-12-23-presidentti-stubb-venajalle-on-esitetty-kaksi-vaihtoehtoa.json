@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-presidentti-stubb-venajalle-on-esitetty-kaksi-vaihtoehtoa",
+  "title": "Presidentti Stubb: Venäjälle on esitetty kaksi vaihtoehtoa sodan päättämiseksi",
+  "summary": "Tasavallan presidentti Alexander Stubb kertoi Iltalehdelle, että Vladimir Putinille on tarjottu vaihtoehdoiksi joko rintamalinjan jäädyttäminen turvatakuilla tai Ukrainan Nato-jäsenyys Donbasin alueen luovuttamisen vastineeksi. Putin ei ole hyväksynyt ehtoja, mutta Stubb katsoo eurooppalaisten johtajien tehtäväksi korostaa Venäjän tappiollista asemaa ja jatkaa Ukrainan tukemista, kunnes Putin suostuu sopimukseen. Samaan aikaan Ukraina on edistynyt rintamalla valtaamalla 100 neliökilometriä Donetskin ja Luhanskin alueilla sekä käyttänyt ensimmäistä kertaa kotimaista ballistista ohjusta venäläistä kohdetta vastaan.",
+  "created_at": "2026-12-23T08:02:54Z",
+  "date": "2026-12-23",
+  "time": "09:55",
+  "published_at": "2026-12-23T09:55:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-23_afc0edbc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-23",
+      "time": "09:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3289967940&src=rss",
+      "text": "Tasavallan presidentti Alexander Stubb sanoo Iltalehden haastattelussa, että Venäjän presidentti Vladimir Putinille on annettu kaksi vaihtoehtoa.\n– Ensimmäinen on se, että jäädytetään rintamalinja nykyisille kohdilleen ja annetaan Ukrainalle turvatakuut. Toinen on se, että Ukraina luopuu Donbasista ja Ukrainasta tulee Nato-jäsen, Stubb sanoo.\nPutinille vaihtoehdot eivät ole kelvanneet. Ukrainan presidentti Volodymyr Zelenskyi taas on painottanut, että hän tai Ukraina eivät ole sopimuksen esteenä.\nHaastattelussa Stubb kertoo uskovansa, että eurooppalaisten johtajien tehtävä on nyt teroittaa Putinille noita kahta vaihtoehtoa ja Venäjän tappiollista asemaa rintamalla niin kauan, että Putin suostuu ehtoihin. Myös tukea Ukrainalle on jatkettava.\nLue lisää: Zelenskyi puhui Trumpin kanssa – kertoi ”uudesta askeleesta”\nViime aikoina Ukrainalla on mennyt rintamalla hyvin.\nZelenskyi kertoi eilen, että maa oli onnistunut ensimmäistä kertaa kotimaisen ballistisen ohjuksen käyttämisessä venäläistä sotilaskohdetta vastaan.\nOman ballistisen ohjuksen kehittäminen on merkittävä vaihe Ukrainan asetuotannossa, sillä se vähentää riippuvuutta ulkomaisista asetoimituksista.\nEilen kerrottiin myös, että Ukraina on vallannut takaisin vielä 100 neliökilometriä alueita Itä-Ukrainan Donetskin ja Luhanskin alueilla Vivaldi-operaation viimeisessä vaiheessa.",
+      "original_title": "Stubb IL:lle: Venäjälle annettu kaksi vaihtoehtoa (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-23_afc0edbc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti presidentin haastattelun sisällöstä ja rintamatilanteen faktoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti presidentin haastattelun sisällöstä ja rintamatilanteen faktoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "NATO",
+        "url": "https://en.wikipedia.org/wiki/NATO"
+      },
+      {
+        "title": "Donbas",
+        "url": "https://en.wikipedia.org/wiki/Donbas"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vladimir Putinille on annettu kaksi vaihtoehtoa: rintamalinjan jäädyttäminen turvatakuilla tai Ukrainan Nato-jäsenyys Donbasista luopumisen ehdolla.",
+        "Volodymyr Zelenskyi on ilmoittanut, ettei hän tai Ukraina ole sopimuksen esteenä.",
+        "Ukraina on käyttänyt ensimmäistä kertaa kotimaista ballistista ohjusta venäläistä sotilaskohdetta vastaan.",
+        "Ukraina on vallannut takaisin 100 neliökilometriä alueita Donetskin ja Luhanskin alueilla Vivaldi-operaation viimeisessä vaiheessa."
+      ],
+      "queries": [
+        "Putin options front line freeze NATO Ukraine",
+        "Zelenskyi position on peace agreement Ukraine",
+        "Ukraine first domestic ballistic missile Russian target",
+        "Operation Vivaldi Ukraine Donetsk Luhansk territory gain"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

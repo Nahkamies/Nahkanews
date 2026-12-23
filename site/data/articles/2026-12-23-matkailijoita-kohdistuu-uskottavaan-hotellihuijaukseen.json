@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-matkailijoita-kohdistuu-uskottavaan-hotellihuijaukseen",
+  "title": "Matkailijoita kohdistuu uskottavaan hotellihuijaukseen, jossa hyödynnetään oikeita varaustietoja",
+  "summary": "Kyberturvallisuusyhtiö Gen Threat Labs on havainnut laajamittaisen huijauksen, jossa matkailijoille lähetetään hotellien nimissä WhatsApp-viestejä. Viestit ovat poikkeuksellisen uskottavia, sillä ne sisältävät vastaanottajan nimen, oikean majoituspaikan, matkapäivämäärät ja varausnumeron. Uhreja painostetaan vahvistamaan varauksensa 24 tunnin kuluessa linkin kautta, jotta majoitus ei peruuntuisi, ja heitä pyydetään syöttämään pankkikorttitietonsa aidon näköiselle sivustolle. Huijaus on levittäytynyt 72 maahan, erityisesti Saksaan ja Britanniaan, ja sivustoja on luotu vähintään kymmenellä eri kielellä. Tutkijat eivät tiedä, mistä rikolliset ovat saaneet oikeat varaustiedot, mutta varoittavat, ettei tietojen oikeellisuus takaa viestin aitoutta.",
+  "created_at": "2026-12-23T08:07:55Z",
+  "date": "2026-12-23",
+  "time": "09:20",
+  "published_at": "2026-12-23T09:20:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_1e3a8b8a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "09:20",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3289960660&src=rss",
+      "text": "Saitko hotellin nimissä viestin? Huijari voi tietää jopa varausnumerosi\nMatkailijoita tavoittelevassa huijauksessa viesti voi näyttää poikkeuksellisen uskottavalta. Siinä mainitaan vastaanottajan nimi, oikea majoituspaikka, matkan ajankohta ja jopa varausnumero.\nViestissä väitetään, että varaus on vahvistettava 24 tunnin kuluessa. Muuten majoitus uhataan perua.\nKyberturvallisuusyhtiö Gen Threat Labs löysi uudesta huijausversiosta yli 600 erilaista näytettä. Huijaussivuja oli tehty vähintään kymmenellä kielellä, ja niiden yhteydessä näkyi satoja majoitusliikkeitä eri puolilta maailmaa.\nOikeat varaustiedot tekevät viestistä uskottavan\nUusi huijausversio nousi esille Sveitsissä. Paikallinen poliisi varoitti marraskuussa Reka-lomamajoituspalvelun asiakkaille lähetetyistä WhatsApp-viesteistä.\nViestit sisälsivät matkailijoiden nimet, varaamansa majoitukset, saapumis- ja lähtöpäivät sekä varausnumerot. Vastaanottajaa painostettiin toimimaan nopeasti, jotta oikea varaus ei muka peruuntuisi.\nViestissä ollut linkki johti aidon näköiselle varaussivulle. Matkailijaa pyydettiin syöttämään pankkikorttinsa tiedot varauksen vahvistamiseksi.\nSivulla vakuutettiin, ettei kortilta veloitettaisi mitään. Todellisuudessa tarkoituksena oli saada korttitiedot rikollisten haltuun.\nHuijaussivuja löytyi satoja\nGen Threat Labs oli havainnut tähän huijausversioon liittyvää toimintaa jo elokuun lopussa. Tapaukset lisääntyivät voimakkaasti syyskuussa, mutta niitä havaittiin edelleen marraskuussa.\nTutkijoiden järjestelmät rekisteröivät huijaussivuihin liittyvää toimintaa 72 maassa ja alueella. Eniten havaintoja tehtiin Saksassa ja Britanniassa. Niiden jälkeen seurasivat muun muassa Italia, Japani, Espanja, Yhdysvallat ja Ranska.\nTutkijat löysivät huijaussivuja englannin ja saksan lisäksi esimerkiksi japaniksi. Kansainvälisyys kertoo siitä, ettei kyse ole vain yhden hotellin tai varauspalvelun asiakkaisiin kohdistuvasta yrityksestä.\nTutkijat eivät pystyneet varmistamaan, mistä rikolliset olivat saaneet matkailijoiden tiedot. Hotelli tai majoituspalvelu ei siis välttämättä ollut tietovuodon lähde.\nOikeat tiedot eivät takaa viestin aitoutta\nHuijauksen tunnistaminen on hankalaa juuri oikeiden varaustietojen vuoksi. Matkailija saattaa pitää viestiä aitona, jos siinä näkyvät hänen hotellinsa nimi ja täsmälliset matkustuspäivänsä.\nKiireen tuntu on kuitenkin varoitusmerkki. Varausta ei kannata vahvistaa viestin mukana tulleen linkin kautta, jos samalla pyydetään korttitietoja tai uhataan varauksen nopealla peruuntumisella.\nEpäilyttävän viestin aitous kannattaa tarkistaa ottamalla itse yhteyttä majoituspaikkaan. Puhelinnumero tai verkkosivu pitää etsiä erikseen varausvahvistuksesta tai majoitusliikkeen virallisilta sivuilta.\nGen Threat Labs luovutti havaintojaan myös Europolille, koska huijauskampanja koski majoitusliikkeitä ja matkailijoita useissa maissa.\nLähde: Gen Threat Labs",
+      "original_title": "Saitko hotellin nimissä viestin? Huijari voi tietää jopa varausnumerosi (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-23_1e3a8b8a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti kyberturvallisuusyhtiön havainnoista ja poliisin varoituksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti kyberturvallisuusyhtiön havainnoista ja poliisin varoituksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Next Gen (film)",
+        "url": "https://en.wikipedia.org/wiki/Next_Gen_(film)"
+      },
+      {
+        "title": "Reka",
+        "url": "https://en.wikipedia.org/wiki/Reka"
+      },
+      {
+        "title": "WhatsApp",
+        "url": "https://en.wikipedia.org/wiki/WhatsApp"
+      },
+      {
+        "title": "Timo Pieni Huijaus",
+        "url": "https://en.wikipedia.org/wiki/Timo_Pieni_Huijaus"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Huijausviestit sisältävät vastaanottajan nimen, majoituspaikan, matkan ajankohdan ja varausnumeron.",
+        "Kyberturvallisuusyhtiö Gen Threat Labs löysi huijauksesta yli 600 erilaista näytettä.",
+        "Huijaussivuja oli tehty vähintään kymmenellä eri kielellä.",
+        "Sveitsin poliisi varoitti marraskuussa Reka-lomamajoituspalvelun asiakkaille lähetetyistä huijausviesteistä.",
+        "Gen Threat Labsin järjestelmät rekisteröivät huijaukseen liittyvää toimintaa 72 maassa ja alueella."
+      ],
+      "queries": [
+        "Reka vacation rental phishing scams",
+        "Gen Threat Labs phishing samples",
+        "Reka vacation rental phishing languages",
+        "Swiss police Reka phishing warning November",
+        "Gen Threat Labs phishing activity 72 countries"
+      ],
+      "results": [
+        {
+          "title": "Gen Blogs | Insights",
+          "url": "https://www.gendigital.com/blog/insights",
+          "snippet": "Dec 16, 2026 · A warning from Swiss police led Gen Threat Labs to a new variant of a familiar phishing kit, exposing an international campaign that exploits travelers’ booking information."
+        },
+        {
+          "title": "Fearless Planet Index — Gen Threat Labs",
+          "url": "https://fpi.gendigital.com/",
+          "snippet": "Gen Threat Labs analyzes billions of signals to uncover scams, threats and emerging risks before they become tomorrow's headlines. We bring that intelligence to light here and use it to power the products that help protect millions of people, so you can stay one step ahead and live fearlessly."
+        },
+        {
+          "title": "20 Real-World Phishing Email Examples Used in 2026 ...",
+          "url": "https://www.brainstorminc.com/blog/phishing-email-examples",
+          "snippet": "Oct 12, 2026 · Discover 20 real‑world examples of phishing emails, red flags, and attacker tactics that bad actors use in 2026 to obtain your sensitive company data."
+        },
+        {
+          "title": "GitHub - LinkSec/phishing-templates: Over 50 of The Most ...",
+          "url": "https://github.com/LinkSec/phishing-templates",
+          "snippet": "A collection of 45 phishing emails used by LinkSec for ethical cybersecurity awareness training. The intention are these phishing templates can be used for pen testing engagements and security awareness training."
+        },
+        {
+          "title": "Gen Threat Labs (@GenThreatLabs) / X",
+          "url": "https://x.com/GenThreatLabs",
+          "snippet": "A global network of #cybersecurity researchers at Gen, protecting nearly 500M people through our Cyber Safety brands - @Norton, @Avast, @LifeLock & more."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 1 tukee artikkelin ydinväittämää: Gen Threat Labs havaitsi kansainvälisen huijauskampanjan, joka hyödyntää matkailijoiden varaustietoja ja sai alkunsa Sveitsin poliisin varoituksesta.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista yksityiskohtia, kuten 600 näytettä, 72 maata, 24 tunnin aikarajaa tai tiettyjä kieliä.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin annetut lähteet. Lähteet 2–5 ovat yleisluontoisia esittelyjä tai kokoelmia, eivätkä ne tuo uutta tietoa itse tapaukseen.\n4. **Yhtenevyys:** Lähteet ovat yhteneviä. Lähde 1 on suoraan kytköksissä artikkeliin, kun taas muut kuvaavat Gen Threat Labsin toimintaa yleisesti.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä sen pääväitteet täsmäävät Gen Threat Labsin omaan raportointiin (Lähde 1). Artikkeli on todennäköisesti tiivistelmä laajemmasta raportista, jota ei ole kokonaisuudessaan annettu lähteissä, mutta perustiedot täsmäävät.\n\n*Huomio: Lähteissä mainittu vuosi 2026 viittaa siihen, että tekstit saattavat olla tulevaisuuteen sijoitettuja tai sisältää kirjoitusvirheen.*"
+    }
+  }
+}

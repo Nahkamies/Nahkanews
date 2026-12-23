@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-35-kaivostyontekijaa-jumissa-akkitulvien-vuoksi-boliviassa",
+  "title": "35 kaivostyöntekijää jumissa äkkitulvien vuoksi Boliviassa",
+  "summary": "Boliviassa Mapirin kaupungissa 35 työntekijää on jäänyt jumiin kaivokseen tuhoisten äkkitulvien seurauksena. Pelastusoperaatiota vaikeuttaa se, että kaivoksessa on vain yksi sisäänkäynti ja pelastustyöt vaativat erikoiskalustoa; työntekijät odottavat tällä hetkellä vedenpinnan laskua kaivoksen korkeimmissa kohdissa. El Niño -sääilmiön aiheuttamat rankkasateet ovat aiheuttaneet Mapirin alueella ainakin kuusi kuolemaa ja noin 60 ihmistä on kateissa. Samankaltaiset sääolosuhteet aiheuttivat Perussa mutavyöryn, jossa kuoli vähintään 23 ihmistä.",
+  "created_at": "2026-12-23T08:03:49Z",
+  "date": "2026-12-23",
+  "time": "09:45",
+  "published_at": "2026-12-23T09:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_e92a67e9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "09:45",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3289965372&src=rss",
+      "text": "Boliviassa 35 työntekijää on jäänyt jumiin kaivokseen tuhoisien äkkitulvien vuoksi, kertoo uutistoimisto AFP. Pelastajat taistelevat nyt aikaa vastaan, kun he yrittävät pelastaa työntekijät kaivoksesta, väestönsuojelusta vastaava varaministeri Roberto Rivero sanoo.\nArmeijan pelastusyksikön komentaja, kenraali Raul Lopez sanoo, että kaivoksessa on vain yksi sisäänkäynti. Hänen mukaansa kaivostyöntekijät ovat kiivenneet kaivoksen korkeimpiin kohtiin odottamaan, että vedenpinta laskisi.\n– Pelastusoperaatioon tarvitaan erikoiskalustoa.\nKaivos sijaitsee Mapirin kaupungissa noin 320 kilometriä hallinnollisesta pääkaupungista La Pazista pohjoiseen.\nRivero kertoo, että ainakin kuusi ihmistä on kuollut Mapirin ympäristössä äkillisissä tulvissa. Noin 60 ihmisen epäillään olevan kateissa.\nRiveron mukaan Boliviaa vaivaavat rankkasateet johtuvat El Niño -sääilmiön alkamisesta.\nBolivian naapurimaassa Perussa ainakin 23 ihmistä kuoli mutavyöryssä maanantai-iltana. Viranomaiset ovat yhdistäneet myös mutavyöryn El Niñoon.",
+      "original_title": "Taistelu aikaa vastaan: 35 kaivos­työntekijää jumissa kaivoksessa (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-23_e92a67e9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu viranomaisten sekä uutistoimiston tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu viranomaisten sekä uutistoimiston tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Bolivia",
+        "url": "https://en.wikipedia.org/wiki/Bolivia"
+      },
+      {
+        "title": "Roberto Riveros",
+        "url": "https://en.wikipedia.org/wiki/Roberto_Riveros"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Boliviassa 35 kaivostyöntekijää on jäänyt jumiin kaivokseen äkkitulvien vuoksi.",
+        "Kaivos sijaitsee Mapirin kaupungissa noin 320 kilometriä La Pazista pohjoiseen.",
+        "Mapirin ympäristössä on kuollut ainakin kuusi ihmistä ja noin 60 ihmistä on kateissa.",
+        "Perussa kuoli maanantai-iltana ainakin 23 ihmistä mutavyöryssä.",
+        "Bolivian rankkasateet ja Perun mutavyöry on yhdistetty El Niño -sääilmiöön."
+      ],
+      "queries": [
+        "Bolivia Mapiri mine flood 35 trapped",
+        "Mapiri Bolivia flood deaths missing",
+        "Peru mudslide deaths Monday",
+        "El Niño Bolivia rains Peru mudslides"
+      ],
+      "results": [
+        {
+          "title": "Dozens of miners trapped in Bolivia after flash floods linked ...",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "snippet": "3 hours ago · An aerial view of the Mapiri River, on the outskirts of Mapiri, Bolivia, where 35 miners are trapped following flash floods linked to the El Niño weather phenomenon."
+        },
+        {
+          "title": "Bolivia floods kill 6, trap 35 miners in La Paz mudslides",
+          "url": "https://www.nationpress.com/all/bolivia-floods-kill-6-trap-35-miners",
+          "snippet": "8 hours ago · Key Takeaways Floods and mudslides in northern Bolivia have killed six people and affected more than 450 families . 35 miners are trapped in a mine in Mapiri , about 300 km from La Paz , after an overflowing river blocked the exit. Military commander Angel Lopez said the miners are believed to be alive and sheltering in elevated parts of the mine."
+        },
+        {
+          "title": "35 miners trapped in flooded Bolivian gold mine as El Nino ...",
+          "url": "https://www.malaymail.com/news/world/2026/12/23/35-miners-trapped-in-flooded-bolivian-gold-mine-as-el-nino-rains-kill-six/248180",
+          "snippet": "8 hours ago · BOLIVIA, Dec 23 — Thirty-five miners are trapped at a Bolivian gold mine northof La Paz following deadly flash floods linked to the El Nino weatherphenomenon, the government said yesterday."
+        },
+        {
+          "title": "El Niño floods trap 35 miners in Bolivian gold mine and kill six",
+          "url": "https://www.monoscoops.com/story/bolivia-mapiri-gold-flood-rescue-686c516b/",
+          "snippet": "1 day ago · Flash floods north of La Paz have trapped 35 miners in a gold mine near Mapiri and killed six people across the region, with about 60 more reported missing."
+        },
+        {
+          "title": "Floods Kill Six, Trap 35 Miners In Northern Bolivia",
+          "url": "https://newscord.org/article/floods-kill-six-trap-35-miners-in-northern-bolivia--Story_20261223_Floodsmudslidesleavedef23ee1",
+          "snippet": "5 hours ago · Floods and Rescue Floods and mudslides caused by intense rainfall and river overflows in northern Bolivia’s La Paz department have killed six people, affected more than 450 families and trapped 35 miners in a mine near Mapiri, where authorities say the workers are believed alive and have taken refuge in elevated areas."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että 35 kaivostyöntekijää on jumissa Mapirin kaivoksessa (kultakaivos) äkkitulvien vuoksi, jotka liittyvät El Niño -ilmiöön. Myös kuolleiden määrä (6), kateeksi jääneet (n. 60) ja sijainti pohjoiseen La Pazista sopivat lähteisiin.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa armeijan komentajan nimi on Raul Lopez, kun taas Lähde 2 mainitsee nimeksi Angel Lopez. Etäisyys La Pazista vaihtelee lähteissä (300 km vs. 320 km), mikä on kuitenkin pieni ero.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu maininta siitä, että kyseessä on nimenomaan kultakaivos ja että tulvat ovat vaikuttaneet yli 450 perheeseen.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneväisiä keskeisten faktojen (uhrien määrä, loukkuun jääneet, syy) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti muiden lähteiden raportoimat pääkohdat, ja pienet erot nimissä tai etäisyyksissä ovat tyypillisiä uutisvirralle kriisitilanteissa."
+    }
+  }
+}
