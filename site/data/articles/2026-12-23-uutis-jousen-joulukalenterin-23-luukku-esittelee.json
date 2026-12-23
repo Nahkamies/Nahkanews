@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-uutis-jousen-joulukalenterin-23-luukku-esittelee",
+  "title": "Uutis-Jousen joulukalenterin 23. luukku esittelee maaninkalaisen Tuija Hätisen",
+  "summary": "Uutis-Jousen joulukalenterin 23. luukussa esitellään maaninkalainen Tuija Hätinen, joka toivoo valkoista joulua. Osana kalenteria vastaantulijoilta kysytään jouluaiheista kysymystä.",
+  "created_at": "2026-12-23T05:13:23Z",
+  "date": "2026-12-23",
+  "time": "04:00",
+  "published_at": "2026-12-23T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_23cc6a13.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3289908634&src=rss",
+      "text": "Joulukalenteri | Luukku 23 Maaninkalainen Tuija Hätinen toivoo valkoista joulua. Anniina Väisänen Anniina Väisänen Tänään 6:00 Uutis-Jousen joulukalenterissa kysytään vastaantulijoilta jouluaiheinen kysymys. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Joulukalenteri | Luukku 23 (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-23_23cc6a13.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, faktapohjainen uutislyhenne, joka raportoi paikallisesta joulukalenteritapahtumasta ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, faktapohjainen uutislyhenne, joka raportoi paikallisesta joulukalenteritapahtumasta ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "2024 Aurora Borealis Cup playoffs",
+        "url": "https://en.wikipedia.org/wiki/2024_Aurora_Borealis_Cup_playoffs"
+      },
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Maaninkalainen Tuija Hätinen toivoo valkoista joulua.",
+        "Uutis-Jousella on joulukalenteri.",
+        "Uutis-Jousen joulukalenterissa kysytään vastaantulijoilta jouluaiheinen kysymys."
+      ],
+      "queries": [
+        "Tuija Hätinen Maaninkalainen",
+        "Uutis-Jousi joulukalenteri",
+        "Uutis-Jousi joulukalenteri kysymykset"
+      ],
+      "results": [
+        {
+          "title": "Sonora Quest",
+          "url": "https://www.sonoraquest.com/patient-login/",
+          "snippet": "We can't find what you are looking for! ©2026 Sonora Quest Laboratories, All Rights Reserved. Digital Transformation by i·ology ®."
+        },
+        {
+          "title": "Sonora Quest",
+          "url": "https://www.sonoraquest.com/patients",
+          "snippet": "Sonora Quest Laboratories is an Arizona-based joint venture between Banner Health and Quest Diagnostics, making up one of the nation’s largest integrated lab..."
+        },
+        {
+          "title": "Sonora Quest",
+          "url": "https://www.sonoraquest.com/patients/knowledge-center/knowledge-pages/patient-results-portal/",
+          "snippet": "Sonora Quest offers easy, online access to lab results you can understand through an intuitive dashboard. Register an account today!"
+        },
+        {
+          "title": "Log in | Quest Diagnostics",
+          "url": "https://www.questdiagnostics.com/log-in",
+          "snippet": "You can even manage test results for your family or those in your care, schedule and receive medication reminders, and schedule appointments at Quest Diagnostics Patient Service Centers."
+        },
+        {
+          "title": "Login - CAS – Central Authentication Service - MyQuest",
+          "url": "https://myquest.questdiagnostics.com/web/login.action",
+          "snippet": "Don't have an account? Create an account. © 2026 Quest Diagnostics Incorporated. All rights reserved."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteet eivät sisällä tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, mutta ne eivät vahvista mitään sen väitteistä.\n3. **Puuttuvat tiedot:** Lähteet käsittelevät kokonaan eri aihetta (yhdysvaltalaisia laboratoriopalveluita), joten ne eivät täydennä artikkelin tietoja.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne kaikki liittyvät Sonora Quest Laboratories -yritykseen tai Quest Diagnosticsiin.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida todentaa annettujen lähteiden perusteella, sillä lähteet ovat täysin epäolennaisia suhteessa artikkelin aiheeseen (suomalainen joulukalenteri). Lähteet eivät ole vertailukelpoisia artikkelin kanssa, joten artikkelin luotettavuutta ei voida näiden perusteella arvioida."
+    }
+  }
+}
