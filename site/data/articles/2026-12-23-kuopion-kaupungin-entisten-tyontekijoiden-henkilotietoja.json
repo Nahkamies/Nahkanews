@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-kuopion-kaupungin-entisten-tyontekijoiden-henkilotietoja",
+  "title": "Kuopion kaupungin entisten työntekijöiden henkilötietoja vuotanut alihankkija Istekki",
+  "summary": "Kuopion kaupungin ICT-palveluiden alihankkijan, Istekin, järjestelmästä on vuotanut ulkopuolisille noin 15 000 vuoden 2021 käyttäjätunnusta. Tietoturvaloukkaus havaittiin 13. joulukuuta, ja vuotaneen aineiston sisältö koostuu pääasiassa kaupungin entisten työntekijöiden ja muiden konsernin palveluksessa olleiden nimistä ja sähköpostiosoitteista. Noin 5 000 tunnuksesta vuoti myös henkilötunnukset. Kuopion kaupunki selvittää asiantuntijoiden kanssa vuodon vaikutuksia ja syytä sille, miksi vanhaa aineistoa on säilytetty järjestelmässä. Kaupungin omat tietojärjestelmät ja palvelut eivät ole vaarantuneet.",
+  "created_at": "2026-12-23T16:10:24Z",
+  "date": "2026-12-23",
+  "time": "17:05",
+  "published_at": "2026-12-23T17:05:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_c0469a9a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "17:05",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3290089723&src=rss",
+      "text": "Kuopion kaupungin entisten työntekijöiden henkilötietoja on vuotanut ulkopuolisille.\nTietoturvaloukkaus havaittiin 13. joulukuuta. Tietovuoto on tapahtunut kaupungin alihankkijan Istekkin järjestelmässä. Istekki toimii kaupungin ICT-palveluiden sidosyksikkönä.\nUlkopuolinen taho on todennäköisesti päässyt käsiksi henkilötietoihin. Aineistossa on vuodelta 2021 peräisin olevia käyttäjätietoja kaupungin entisistä työntekijöistä ja muista henkilöistä.\nMateriaali sisältää noin 15 000 käyttäjätunnusta, jotka on poistettu käytöstä. Mukana on muun muassa nimiä ja sähköpostiosoitteita. Vuotaneista käyttäjätunnuksista noin 5 000 sisältää myös henkilötunnukset.\nVuoto koskee kaupungin entisten työntekijöiden lisäksi joitakin muita kaupunkikonsernin palveluksessa olleita. Heidän tunnuksiaan hallinnoitiin samassa teknisessä ympäristössä.\nKuopion kaupunki selvittää vuodon vaikutuksia yhdessä asiantuntijoiden kanssa. Se haluaa tarkempaa tietoa muun muassa siitä, miksi vuonna 2021 kerättyä aineistoa on yhä säilytetty järjestelmässä.\nKaupungin omat tietojärjestelmät eivät ole vaarantuneet eikä tietoturvaloukkaus vaikuta kaupungin palveluihin.",
+      "original_title": "Kuopion kaupungin entisten työntekijöiden tietoja vuoti alihankkijan järjestelmästä – mukana myös henkilötunnuksia (Yle)",
+      "file": "highfipohjoissavo_2026-12-23_c0469a9a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi tietovuodosta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi tietovuodosta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      },
+      {
+        "title": "Raimo Tuomainen",
+        "url": "https://en.wikipedia.org/wiki/Raimo_Tuomainen"
+      },
+      {
+        "title": "Pornography",
+        "url": "https://en.wikipedia.org/wiki/Pornography"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion kaupungin entisten työntekijöiden ja muiden henkilöiden tietoja on vuotanut alihankkija Istekin järjestelmästä.",
+        "Tietoturvaloukkaus havaittiin 13. joulukuuta.",
+        "Vuotanut aineisto on peräisin vuodelta 2021.",
+        "Vuoto sisältää noin 15 000 poistetussa käytössä ollutta käyttäjätunnusta, joihin kuuluu nimiä ja sähköpostiosoitteita.",
+        "Noin 5 000 vuotaneesta käyttäjätunnuksesta sisältää myös henkilötunnuksia."
+      ],
+      "queries": [
+        "Kuopio kaupunki Istek tietovuoto",
+        "Istek tietoturvaloukkaus 13 joulukuuta",
+        "Kuopio kaupunki Istek tietovuoto 2021",
+        "Istek tietovuoto käyttäjätunnukset sähköpostiosoitteet",
+        "Istek tietovuoto henkilötunnukset"
+      ],
+      "results": [
+        {
+          "title": "Kuopio – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Kuopio",
+          "snippet": "Kuopio oli Kuopion läänin pääkaupunki vuoteen 1997 asti, jolloin Kuopion lääni sekä Pohjois-Karjalan ja Mikkelin läänit yhdistettiin Itä-Suomen lääniksi, jonka pääkaupungiksi tuli Mikkeli."
+        },
+        {
+          "title": "Kuopion kaupungin ja konsernin entisen henkilöstön tietoja ...",
+          "url": "https://www.kuopio.fi/2026/12/23/kuopion-kaupungin-ja-konsernin-entisen-henkiloston-tietoja-vuotanut-tietoturvaloukkauksessa/",
+          "snippet": "16 hours ago · Kuopion kaupungin entisten työntekijöiden ja joidenkin konsernin entisten työntekijöiden tietoja on todennäköisesti päätynyt ulkopuolisten käsiin. Tietovuoto liittyy kaupungin aiemmin toteutettuun…"
+        },
+        {
+          "title": "Kuopion kaupungin entisten työntekijöiden tietoja vuoti ...",
+          "url": "https://yle.fi/a/74-20263925",
+          "snippet": "16 hours ago · Kuopion kaupungin entisten työntekijöiden henkilötiedot ovat todennäköisesti päätyneet ulkopuolisille. Vuoto tapahtui alihankkijan järjestelmässä."
+        },
+        {
+          "title": "Kuopion kaupungin entisiä työntekijöitä vakavan tietovuodon ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/10071807",
+          "snippet": "16 hours ago · Kuopion kaupungin entisten työntekijöiden ja konsernin joidenkin entisten työntekijöiden tietoja on todennäköisesti päätynyt ulkopuolisten käsiin. Kaupunki tiedotti asiasta keskiviikkona iltapäivällä."
+        },
+        {
+          "title": "Kuopio",
+          "url": "https://www.kuopio.fi/",
+          "snippet": "Tietovuoto liittyy kaupungin aiemmin toteutettuun tietojärjestelmän käyttöönottoprojektiin ja on tapahtunut Istekki Oy:n alihankkijan järjestelmässä. Tapahtumaa […]"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2, 3, 4 ja 5 tukevat väitteitä siitä, että Kuopion kaupungin ja konsernin entisten työntekijöiden tietoja on vuotanut ulkopuolisille alihankkijan järjestelmästä. Lähde 5 vahvistaa Istekki Oy:n kytköksen asiaan.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Lähde 5 mainitsee, että vuoto liittyy aiemmin toteutettuun tietojärjestelmän käyttöönottoprojektiin. Alkuperäisessä artikkelissa tätä yksityiskohtaa ei mainita.\n4. **Lähteiden yhteneväisyys:** Lähteet 2–5 ovat keskenään yhteneväisiä ja käsittelevät samaa tietoturvaloukkausta. Lähde 1 on täysin epäolennainen (Wikipedia-artikkeli kaupungin historiasta).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtaisempi kuin annetut katkelmat (sisältäen tarkat määrät ja päivämäärät), ja sen pääkohdat saavat vahvistusta useista muista lähteistä.\n\n**Huomio:** Alkuperäinen artikkeli vaikuttaa olevan Yle-uutisen kopio tai tiivistelmä, mikä selittää sen tarkkuuden suhteessa lyhyisiin hakutuloksiin."
+    }
+  }
+}

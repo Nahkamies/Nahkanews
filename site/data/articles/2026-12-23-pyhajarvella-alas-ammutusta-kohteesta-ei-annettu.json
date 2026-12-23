@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-pyhajarvella-alas-ammutusta-kohteesta-ei-annettu",
+  "title": "Pyhäjärvellä alas ammutusta kohteesta ei annettu vaaratiedotetta",
+  "summary": "Pyhäjärvellä alas ammutusta droonista tai ohjuksesta ei annettu väestölle vaaratiedotetta. Sisäministeriön varautumisjohtaja Jussi Korhonen kertoo, että vaikka valmiutta varoittamiseen nostettiin, Puolustusvoimien antaman uhka-arvion perusteella väestön varoittamista ei pidetty tarpeellisena.",
+  "created_at": "2026-12-23T16:10:49Z",
+  "date": "2026-12-23",
+  "time": "17:05",
+  "published_at": "2026-12-23T17:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_4c0974fa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "17:05",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290090615&src=rss",
+      "text": "Pyhäjärvellä alas ammutusta droonista tai ohjuksesta ei annettu vaaratiedotetta.\nVarautumisjohtaja Jussi Korhonen sisäministeriöstä kertoo, että he ehtivät nostaa omaa valmiuttaan varoittamistehtävää varten, mutta harkinnan jälkeen tiedotetta ei annettu.\n– Puolustusvoimilta saatujen tietojen mukaan uhka-arvio oli sen tyyppinen, että väestöä ei ollut nyt syytä varoittaa, Korhonen sanoo.",
+      "original_title": "Pyhäjärvellä alas ammutusta kohteesta ei vaaratiedotetta (Yle)",
+      "file": "highfikotimaa_2026-12-23_4c0974fa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tapahtumasta, joka perustuu viranomaisen suoraan lainaukseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tapahtumasta, joka perustuu viranomaisen suoraan lainaukseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Jussi Jääskeläinen",
+        "url": "https://en.wikipedia.org/wiki/Jussi_J%C3%A4%C3%A4skel%C3%A4inen"
+      },
+      {
+        "title": "Ministry of the Interior (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Ministry_of_the_Interior_(Finland)"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Lake Pyhäjärvi (Pyhäjärvi)",
+        "url": "https://en.wikipedia.org/wiki/Lake_Pyh%C3%A4j%C3%A4rvi_(Pyh%C3%A4j%C3%A4rvi)"
+      },
+      {
+        "title": "AIM-120 AMRAAM",
+        "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhäjärvellä ammuttiin alas drooni tai ohjus.",
+        "Tapauksesta ei annettu vaaratiedotetta.",
+        "Sisäministeriön varautumisjohtaja Jussi Korhonen kertoo, että valmiutta varoittamistehtävää varten nostettiin.",
+        "Päätös tiedotteen jättämisestä perustui Puolustusvoimilta saatuihin tietoihin ja uhka-arvioon."
+      ],
+      "queries": [
+        "drooni tai ohjus Pyhäjärvi",
+        "Pyhäjärvi drooni ohjus vaaratiedote",
+        "Jussi Korhonen Sisäministeriö varautumisjohtaja",
+        "Puolustusvoimat Pyhäjärvi uhka-arvio drooni"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven drooni: kohde tuli Venäjän suunnasta - Suomenmaa.fi",
+          "url": "https://www.suomenmaa.fi/uutiset/pyhajarven-drooni-venajan-suunnast/",
+          "snippet": "16 hours ago · Pyhäjärven drooni tai ohjus tuli Suomeen Venäjän suunnasta. Ilmavoimien komentaja kertoo, miksi Hornet ampui kohteen alas."
+        },
+        {
+          "title": "Alas ammuttu kohde oli drooni tai ohjus – nyt puhuvat ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012500384.html",
+          "snippet": "16 hours ago · Alas ammuttu kohde oli drooni tai ohjus – nyt puhuvat Havukkamäen ainoat vakituiset asukkaat Ilmavoimat ampui alas droonin Havukkamäellä keskiviikkona."
+        },
+        {
+          "title": "Todennäköinen drooni ammuttiin alas Pihtiputaan ja Pyhäjärven ...",
+          "url": "https://kotiseudunsanomat.fi/2026/12/23/todennakoinen-drooni-ammuttiin-alas-pihtiputaalla/",
+          "snippet": "16 hours ago · Puolustusvoimat eivät voi tässä vaiheessa vahvistaa oliko kyseessä drooni vai ohjus. Myöskään sitä, oliko tunnistamattomassa kohteessa mahdollisesti"
+        },
+        {
+          "title": "Drooni tai ohjus tuli itärajan yli | Uutiset | Yle",
+          "url": "https://yle.fi/a/74-20263911/64-3-316404",
+          "snippet": "16 hours ago · Tämän tiedämme nyt: Ilmavoimien hävittäjä ampui alas droonin tai ohjuksen Pyhäjärvellä Pohjois-Pohjanmaalla keskiviikkona hieman ennen puoltapäivää. Kohde tuli itärajan yli kaakosta ja lensi noin puoli tuntia Suomen ilmatilassa ennen kuin se ammuttiin alas. Nordic West Officen toimitusjohtaja Charly Salonius-Pasternak arvioi, että kohde oli venäläinen drooni. Rajavartiolaitos ..."
+        },
+        {
+          "title": "llmavoimat ampui alas droonin Pohjanmaalla | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/puolustusvoimat-lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella/9439154",
+          "snippet": "16 hours ago · En voi vahvistaa, oliko se drooni vai ohjus, mutta miehittämätön kohde itärajan yli kaakon suunnasta. Tästä kohteesta ei ole muuta kerrottavaa. (IL) Missä kohtaa rajan yli tarkalleen tämä drooni tai esine tuli? Ja mikä sen reitti Pihtiputaalle oli? Timo Herranen: Ihan tarkkaa paikkaa en kerro. Meillä on täydellinen tutkakuva ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Pyhäjärvellä ammuttiin alas kohde, joka oli joko drooni tai ohjus.\n2. **Ristiriidat:** Ei havaittu. Alkuperäinen artikkeli keskittyy vaaratiedotteeseen, kun taas muut lähteet keskittyvät tapahtuman kulkuun.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut yksityiskohdat: kohteen tulosuunta (Venäjän suunnasta/kaakosta), lentoaika Suomen ilmatilassa (noin 30 min) sekä se, että kohteen ampui alas Ilmavoimien hävittäjä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Pieniä eroja on terminologiassa (osa käyttää sanaa \"drooni\", osa \"drooni tai ohjus\"), mikä heijastaa Puolustusvoimien varovaisuutta kohteen tarkassa määrittelyssä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta hyvin kapea. Se raportoi vain yhdestä näkökulmasta (vaaratiedote) ja jättää kertomatta itse tapahtuman olennaiset yksityiskohdat, jotka löytyvät muista uutisista."
+    }
+  }
+}

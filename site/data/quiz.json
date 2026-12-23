@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T16:18:34Z",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T16:14:52Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Yhdysvaltain kongressi on hyväksynyt tekoälysirujen vientirajoituksia, ja Fimlabin sähköiseen lomakepalveluun on kohdistunut tietomurto. Lisäksi Kela-häiriö viivästyttää joidenkin tuenmaksuja joulun yli, ja kansanedustaja Atte Kalevalle on syntynyt neljäs lapsi.",
+  "intro": "Suomen ilmavoimat ampui alas tunnistamettoman lentolaitteen Keski-Suomessa, ja samana päivänä maailmalla koettiin merkittäviä uutisia kulttuurista ja politiikasta. Hollywood-legenda Clint Eastwood sekä muusikko Sami Pitkämö ovat menehtyneet. Lisäksi poliittisella kentällä Uudenmaan gallupasetelma kääntyi uuslukemiin ja Yhdysvalloissa väitellään tekoälysirujen viennistä.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-22-yhdysvaltain-kongressi-hyvaksyi-siruteknologian",
-      "article_title": "Yhdysvaltain kongressi hyväksyi siruteknologian vientirajoitusten tiukentamisen",
+      "article_id": "2026-12-23-venaja-piilottaa-sotilastukikohtia-yandex",
+      "article_title": "Venäjä piilottaa sotilastukikohtia Yandex-karttapalvelusta digitaalisilla valemetsillä",
       "category": "Ulkomaat",
-      "question": "Millä äänin Yhdysvaltain edustajainhuone hyväksyi siruteknologian vientirajoituksia koskevat lakiesitykset?",
+      "question": "Millä tavalla Venäjä on Telegraphin mukaan peittänyt arkaluonteisia sotilastukikohtia Yandex-karttapalvelussa?",
       "options": [
-        "Äänin 280–50",
-        "Äänin 331–0",
-        "Yksimielisesti äänin 435–0",
-        "Äänin 215–200"
+        "Korvaamalla alueet vanhoilla satelliittikuvilla",
+        "Käyttämällä digitaalisia valemetsiä",
+        "Poistamalla koko maastonäkymän mustalla ruudulla",
+        "Sumuttamalla kuva-aluetta sumuefektillä"
       ],
       "answer_index": 1,
-      "explanation": "Edustajainhuone hyväksyi lakiesitykset äänin 331–0."
+      "explanation": "Artikkelin mukaan Venäjä on peittänyt tukikohtia Yandexissa karkeilla valemetsä-muokkauksilla."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-22-hbo-max-julkaisee-uuden-harry-potter-sarjan-jouluna-ja",
-      "article_title": "HBO Max julkaisee uuden Harry Potter -sarjan jouluna ja The Pittin kolmoskauden tammikuussa",
-      "category": "Lifestyle",
-      "question": "Minkä ikärajasuosituksen HBO Max on antanut uudelle Harry Potter -sarjalleen?",
+      "article_id": "2026-12-23-japanilainen-tutkimus-vihjaa-mustan-etikkajuoman",
+      "article_title": "Japanilainen tutkimus vihjaa mustan etikkajuoman vähentävän alkoholinkulutusta",
+      "category": "Tiede",
+      "question": "Minkä nimisessä tiedelehdessä Tsukuban yliopiston tutkijoiden pilottitutkimus mustasta etikkajuomasta julkaistiin?",
       "options": [
-        "K7",
-        "K11",
-        "K9",
-        "K12"
+        "Appetite Science",
+        "Food & Function",
+        "Nature Medicine",
+        "Journal of Nutrition"
       ],
-      "answer_index": 2,
-      "explanation": "Uudelle Harry Potter -sarjalle on annettu K9-ikärajasuositus."
+      "answer_index": 1,
+      "explanation": "Tutkimus julkaistiin Food & Function -tiedelehdessä."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-22-jared-kushner-vaatii-eurooppaa-sopimukseen-venajan-kanssa",
-      "article_title": "Jared Kushner vaatii Eurooppaa sopimukseen Venäjän kanssa Yhdysvaltain jatkotuen ehdoksi",
-      "category": "Ukraina",
-      "question": "Mitä Yhdysvaltain edustaja Jared Kushner vaatii Eurooppaa tekemään Yhdysvaltain jatkotuen ehdoksi Ukrainalle?",
+      "article_id": "2026-12-23-hollywood-legenda-clint-eastwood-on-kuollut",
+      "article_title": "Hollywood-legenda Clint Eastwood on kuollut",
+      "category": "Viihde",
+      "question": "Mikä oli Clint Eastwoodin uran viimeiseksi jäänyt ohjaustyö vuonna 2024?",
       "options": [
-        "Luovuttamaan energiavaransa Yhdysvalloille",
-        "Tekemään Venäjän kanssa koko mantereen turvallisuusjärjestelyjä koskevan sopimuksen",
-        "Vähentämään puolustusmenojaan",
-        "Liittymään suoraan sotilaallisiin operaatioihin"
+        "Richard Jewell",
+        "Cry Macho",
+        "The Mule",
+        "Juror #2"
       ],
-      "answer_index": 1,
-      "explanation": "Kushner vaatii Eurooppaa tekemään Venäjän kanssa turvallisuusjärjestelyjä koskevan sopimuksen."
+      "answer_index": 3,
+      "explanation": "Eastwoodin viimeiseksi ohjausteokseksi jäi vuonna 2024 ilmestynyt trilleri Juror #2."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-22-kansanedustaja-atte-kalevalle-syntyi-neljas-lapsi",
-      "article_title": "Kansanedustaja Atte Kalevalle syntyi neljäs lapsi",
-      "category": "Politiikka",
-      "question": "Minkä ikäinen on kansanedustaja Atte Kalevan puoliso Leila Kaleva?",
+      "article_id": "2026-12-23-lapinlahden-kunta-siirtyy-talouden-tasapainottamisen",
+      "article_title": "Lapinlahden kunta siirtyy talouden tasapainottamisen jälkeen uuden kuntastrategian toimeenpanoon vuonna 2027",
+      "category": "Pohjois-Savo",
+      "question": "Paljonko Lapinlahden kunnan arvioidaan tekevän ylijäämää yhteensä vuosina 2027–2029?",
       "options": [
-        "47-vuotias",
-        "45-vuotias",
-        "50-vuotias",
-        "52-vuotias"
+        "Noin 1,2 miljoonaa euroa",
+        "Noin 180 000 euroa",
+        "Noin 3,0 miljoonaa euroa",
+        "Noin 570 000 euroa"
       ],
-      "answer_index": 2,
-      "explanation": "Atte Kaleva on 47-vuotias ja hänen vaimonsa Leila Kaleva on 50-vuotias."
+      "answer_index": 3,
+      "explanation": "Vuosien 2027–2029 aikana kunnalle arvioidaan kertyvän yhteensä noin 570 000 euron ylijäämä."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-22-suomessa-jarjestetaan-laittomaan-huumausaineeseen",
-      "article_title": "Suomessa järjestetään laittomaan huumausaineeseen perustuvia ayahuasca-retriittejä",
-      "category": "Kotimaa",
-      "question": "Mikä organisaatio on ollut taustalla Suomessa järjestetyissä ayahuasca-retriiteissä?",
+      "article_id": "2026-12-23-donald-trump-vastustaa-tekoalysirujen-laajempia",
+      "article_title": "Donald Trump vastustaa tekoälysirujen laajempia vientirajoituksia Kiinaan",
+      "category": "Ulkomaat",
+      "question": "Minkä Nvidian sirujen osalta Donald Trump katsoo vientirajoitusten olevan perusteltuja?",
       "options": [
-        "Mindful Spain",
-        "Awarun Global",
-        "Inner Mastery International",
-        "Nordic Wellness Group"
+        "Kokeellisten prototyyppisirujen",
+        "Blackwell-huippusirujen",
+        "Kaikkien markkinoilla olevien sirujen",
+        "Vanhojen sukupolvien perussirujen"
       ],
-      "answer_index": 2,
-      "explanation": "Retriittien taustalla toimii espanjalainen Inner Mastery International -organisaatio."
+      "answer_index": 1,
+      "explanation": "Trumpin mukaan rajoitusten tulisi koskea vain Nvidian Blackwell-huippusiruja ja tulevia vastaavia tuotteita."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-22-yhdysvaltain-kongressi-on-hyvaksynyt-tekoalysirujen",
-      "article_title": "Yhdysvaltain kongressi on hyväksynyt tekoälysirujen vientiä rajoittavan Export Controls Modernization Act -lain",
-      "category": "Ulkomaat",
-      "question": "Mikä laki yhdistää kolme aiempaa tekoälysirujen vientiä rajoittanutta aloitetta Yhdysvalloissa?",
+      "article_id": "2026-12-23-suomen-ilmavoimat-ampui-venajalta-tulleen",
+      "article_title": "Suomen ilmavoimat ampui Venäjältä tulleen miehittämättömän lentolaitteen alas Pihtiputaalla",
+      "category": "Kotimaa",
+      "question": "Millä alueella Suomen ilmavoimien hävittäjät ampuivat alas Venäjältä tulleen miehittämättömän lentolaitteen?",
       "options": [
-        "Export Controls Modernization Act",
-        "AI Security Act",
-        "Global Tech Protection Act",
-        "Chip Control Modernization Act"
+        "Helsingin ilmatilassa",
+        "Pihtiputaan luona",
+        "Kaakkois-Suomen rajalla",
+        "Pyhäjärven seudulla"
       ],
-      "answer_index": 0,
-      "explanation": "Uusi laki kantaa nimeä Export Controls Modernization Act."
+      "answer_index": 1,
+      "explanation": "Hornet-hävittäjät ampuivat lentolaitteen alas Pihtiputaan luona harvaanasutulla alueella."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-22-kokeellinen-alzheimer-laake-vahensi-tau-proteiinin-maaraa",
-      "article_title": "Kokeellinen Alzheimer-lääke vähensi tau-proteiinin määrää merkittävästi kliinisissä tutkimuksissa",
-      "category": "Tiede",
-      "question": "Kuinka paljon kokeellinen ARO-MAPT-lääke enimmillään vähensi terveiden koehenkilöiden keskushermoston tau-proteiinin määrää?",
+      "article_id": "2026-12-23-moskovan-shuhovin-radiotornin-purku-ja",
+      "article_title": "Moskovan Shuhovin radiotornin purku ja uudelleenrakentaminen herättää kiivasta vastustusta Venäjällä",
+      "category": "Ulkomaat",
+      "question": "Mikä yhtiö omistaa Moskovan Shuhovin radiotornin, jonka purkamisesta ja uudelleenrakentamisesta on päätetty?",
       "options": [
-        "Jopa 70 prosenttia",
-        "Jopa 95 prosenttia",
-        "Jopa 50 prosenttia",
-        "Jopa 85 prosenttia"
+        "Venäjän rautatiet RZD",
+        "Venäjän valtiollinen radio- ja televisiolähetysverkkoyhtiö RTRN",
+        "Valtiollinen kulttuuriperintövirasto Roskulttur",
+        "Moskovan kaupungin rakennusvirasto"
       ],
-      "answer_index": 3,
-      "explanation": "ARO-MAPT-lääke vähensi tau-proteiinin määrää keskushermostossa jopa 85 prosenttia."
+      "answer_index": 1,
+      "explanation": "Tornin omistaa Venäjän valtiollinen radio- ja televisiolähetysverkkoyhtiö RTRN."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-22-laboratorioyhtio-fimlabin-lomakepalveluun-kohdistunut",
-      "article_title": "Laboratorioyhtiö Fimlabin lomakepalveluun kohdistunut tekoälyavusteinen tietomurto",
-      "category": "Lifestyle",
-      "question": "Kuinka montaa lomaketta Fimlabin sähköiseen lomakepalveluun kohdistunut tekoälyavusteinen tietomurto koskee?",
+      "article_id": "2026-12-23-muusikko-sami-pitkamo-on-kuollut-akilliseen",
+      "article_title": "Muusikko Sami Pitkämö on kuollut äkilliseen sairauskohtaukseen",
+      "category": "Viihde",
+      "question": "Kuinka pitkään Sami Pitkämö toimi Tanssii tähtien kanssa -ohjelman orkesterin kapellimestarina?",
       "options": [
-        "Noin 500 lomaketta",
-        "Noin 1 000 lomaketta",
-        "Noin 100 lomaketta",
-        "Noin 5 000 lomaketta"
+        "Vuodesta 2010 alkaen",
+        "Vuodesta 2006 kevääseen 2026 asti",
+        "Vain yhden tuotantokauden ajan",
+        "Vuodesta 2015 alkaen"
       ],
-      "answer_index": 0,
-      "explanation": "Tietomurto koskee tietoja noin 500 lomakkeesta."
+      "answer_index": 1,
+      "explanation": "Pitkämö toimi kyseisen ohjelman kapellimestarina vuodesta 2006 kevääseen 2026 asti."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-22-varpaisjarven-apteekki-mukaan-muistisairauksien-ehkaisya",
-      "article_title": "Varpaisjärven apteekki mukaan muistisairauksien ehkäisyä selvittävään FinDementia-rokotetutkimukseen",
-      "category": "Pohjois-Savo",
-      "question": "Mitä rokotetta testataan valtakunnallisessa FinDementia-tutkimuksessa muistisairauksien ehkäisemiseksi?",
+      "article_id": "2026-12-23-ilmavoimat-ampui-alas-tunnistamattoman-kohteen-pyhajarven",
+      "article_title": "Ilmavoimat ampui alas tunnistamattoman kohteen Pyhäjärven alueella",
+      "category": "Kotimaa",
+      "question": "Kuka teki torjuntapäätöksen ja antoi tulikäskyn tunnistamattoman kohteen ampumiseksi alas Pyhäjärven alueella?",
       "options": [
-        "Influenssarokotetta",
-        "Vyöruusurokotetta",
-        "Pneumokokkirokotetta",
-        "Koronarokotetta"
+        "Kenraalimajuri Timo Herranen",
+        "Kenraali Janne Jaakkola",
+        "Presidentti Alexander Stubb",
+        "Pääministeri Petteri Orpo"
       ],
-      "answer_index": 1,
-      "explanation": "FinDementia-tutkimuksessa selvitetään vyöruusurokotteen mahdollista suojaavaa vaikutusta muistisairauksia vastaan."
+      "answer_index": 0,
+      "explanation": "Ilmavoimien komentaja kenraalimajuri Timo Herranen teki torjuntapäätöksen ja antoi tulikäskyn."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-22-kelan-verkkohairio-viivastyttaa-noin-2-500-henkilon",
-      "article_title": "Kelan verkkohäiriö viivästyttää noin 2 500 henkilön tukimaksut joulun yli",
-      "category": "Kotimaa",
-      "question": "Kuinka monen henkilön yleistuen maksu siirtyi Kelan verkkohäiriön vuoksi joulun jälkeiseen aikaan?",
+      "article_id": "2026-12-23-sdp-nousi-karkeen-uudenmaan-vaalipiirissa-ja-kokoomuksen",
+      "article_title": "SDP nousi kärkeen Uudenmaan vaalipiirissä ja kokoomuksen kannatus romahti HS-gallupissa",
+      "category": "Politiikka",
+      "question": "Mikä oli SDP:n kannatus Uudellamaalla Helsingin Sanomien tuoreen kannatusmittauksen mukaan?",
       "options": [
-        "Noin 2 500 henkilön",
-        "Noin 5 000 henkilön",
-        "Noin 10 000 henkilön",
-        "Noin 1 000 henkilön"
+        "15,2 prosenttia",
+        "26,0 prosenttia",
+        "19,5 prosenttia",
+        "22,8 prosenttia"
       ],
-      "answer_index": 0,
-      "explanation": "Alustavien arvioiden mukaan noin 2 500 henkilön yleistuen maksu siirtyi joulun jälkeiseen aikaan."
+      "answer_index": 3,
+      "explanation": "SDP nousi mittauksen mukaan suosituimmaksi puolueeksi Uudellamaalla 22,8 prosentin kannatuksella."
     }
   ]
 }

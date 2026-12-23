@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-asiantuntija-arvelee-havukkamaella-alas-ammutun-kohteen",
+  "title": "Asiantuntija arvelee Havukkamäellä alas ammutun kohteen olevan venäläinen",
+  "summary": "Nordic West Officen toimitusjohtaja Charly Salonius-Pasternak ja asiantuntija Henri Vanhanen arvioivat Ylen lähetyksessä, että Havukkamäellä alas ammuttu kohde oli venäläinen drooni, ei ohjus. Salonius-Pasternak piti epätodennäköisenä, että ukrainalainen drooni olisi harhautunut Suomeen, ja pohti samalla uuden droonivaroitusjärjestelmän käyttöä tilanteessa. Puolustusvoimat ja ilmavoimien komentaja Timo Herranen eivät vahvistaneet kohteen alkuperää tai syytä sen lentoonsa Suomen alueella, vaan ilmoittivat kohteen olleen drooni tai ohjus.",
+  "created_at": "2026-12-23T16:04:37Z",
+  "date": "2026-12-23",
+  "time": "17:45",
+  "published_at": "2026-12-23T17:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_af7edf51.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "17:45",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290101767&src=rss",
+      "text": "Nordic West Officen toimitusjohtaja Charly Salonius-Pasternak arveli Ylelle, että Havukkamäellä alas ammuttu drooni tai ohjus on venäläinen. Hän uskoo myös puolustusvoimien tietävän, että kyseessä on venäläinen kohde.\nHän pitää epätodennäköisenä, että yksittäinen ukrainalainen drooni olisi harhautunut Suomeen. Ylen erikoislähetyksessä vierailleen Salonius-Pasternakin mukaan julkisuuteen ei ole kerrottu mistään Ukrainan suuresta ohjushyökkäyksestä.\nSalonius-Pasternak ja turvallisuuspolitiikan asiantuntija Henri Vanhanen päättelivät kohteen lentovauhdista, että se ei missään nimessä ollut ohjus.\nNäistä arvioista ei ole tullut virallista vahvistusta. Puolustusvoimat kertoi iltapäivällä tiedotustilaisuudessaan ainoastaan sen, että alas ammuttu kohde oli drooni tai ohjus. Ilmavoimien komentaja Timo Herranen ei ottanut kantaa siihen, minkä valtion esine alas ammuttu kohde oli ja oliko se eksynyt reitiltään vai lentänyt tarkoituksella Suomeen.\nSalonius-Pasternak pohti Ylen lähetyksessä myös sitä, käytettiinkö uutta droonivaroitusjärjestelmää ollenkaan.\n– Jos alueen ihmiset eivät saaneet viestiä, kuka teki päätöksiä ja miksi? Koska olisihan se voinut tippua sieltä myös alas, hän sanoi.",
+      "original_title": "Yle: Asiantuntija arvelee alas ammutun kohteen olevan venäläinen (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-23_af7edf51.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti asiantuntijoiden arvioista ja viranomaisten tiedotuksesta ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti asiantuntijoiden arvioista ja viranomaisten tiedotuksesta ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ganoderma lucidum",
+        "url": "https://en.wikipedia.org/wiki/Ganoderma_lucidum"
+      },
+      {
+        "title": "History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki"
+      },
+      {
+        "title": "Aida Hadžialić",
+        "url": "https://en.wikipedia.org/wiki/Aida_Had%C5%BEiali%C4%87"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Charly Salonius-Pasternak arveli Ylelle, että Havukkamäellä alas ammuttu kohde on venäläinen.",
+        "Charly Salonius-Pasternak ja Henri Vanhanen päättelivät kohteen lentovauhdin perusteella, ettei se ollut ohjus.",
+        "Puolustusvoimat ilmoitti tiedotustilaisuudessaan, että alas ammuttu kohde oli drooni tai ohjus.",
+        "Ilmavoimien komentaja Timo Herranen ei ottanut kantaa kohteen alkuperämaahan tai siihen, oliko se eksynyt vai lentänyt Suomeen tarkoituksella.",
+        "Virallista vahvistusta Salonius-Pasternakin ja Vanhasen arvioista ei ole annettu."
+      ],
+      "queries": [
+        "Charly Salonius-Pasternak Yle Havukkamäki venäläinen kohde",
+        "Charly Salonius-Pasternak Henri Vanhanen kohde lentovauhti",
+        "Puolustusvoimat Havukkamäki drooni ohjus",
+        "Timo Herranen Havukkamäki kohde alkuperämaa",
+        "Salonius-Pasternak Vanhanen Havukkamäki arvio vahvistus"
+      ],
+      "results": [
+        {
+          "title": "Charly Salonius-Pasternak – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Charly_Salonius-Pasternak",
+          "snippet": "Salonius-Pasternak on asunut useita vuosia ulkomailla. Hän suoritti kansainvälisen ylioppilastutkinnon Brysselissä, minkä jälkeen hän opiskeli Connecticutin Wesleyan yliopistossa vuosina 1993–1997 ja suoritti Bachelor of Arts -tutkinnon pääaineenaan valtiotiede."
+        },
+        {
+          "title": "Charly Salonius-Pasternak: alas ammuttu kohde on venäläinen ...",
+          "url": "https://yle.fi/a/74-20263911/64-3-316416",
+          "snippet": "16 hours ago · Nordic West Officen toimitusjohtaja Charly Salonius-Pasternak arvioi, että kohde oli venäläinen drooni. Rajavartiolaitos on aloittanut esitutkinnan epäillystä alueloukkauksesta ja kertoo olleensa yhteydessä myös Venäjän rajavartiopalveluun. Yle teki erikoislähetyksen, jonka sisällä näytettiin Ilmavoimien tiedotustilaisuus."
+        },
+        {
+          "title": "Yle: Asiantuntija arvelee alas ammutun kohteen olevan venäläinen",
+          "url": "https://www.is.fi/kotimaa/art-2000012501299.html",
+          "snippet": "16 hours ago · Nordic West Officen toimitusjohtaja Charly Salonius-Pasternak arveli Ylelle, että Havukkamäellä alas ammuttu drooni tai ohjus on venäläinen. Hän uskoo myös puolustusvoimien tietävän, että kyseessä on venäläinen kohde."
+        },
+        {
+          "title": "Charly Salonius-Pasternak - CEO at Nordic West Office ...Charly Salonius-Pasternak - FIIA – Finnish Institute of ...Venäjän uhka on todellinen, mutta jatkuva varoittelu voi ...",
+          "url": "https://fi.linkedin.com/in/charly-salonius-pasternak-644a043a",
+          "snippet": "Leading an advisory and think tank - providing analysis and different perspectives on the world - to companies, third sector and national authorities. Previously researcher / analyst with private... Salonius-Pasternak is a Captain (reserves) in the Finnish Defence Forces and in 2020 he was made a Knight of the Order of the White Rose of Finland. Lectures and speeches at national and regional Defense Courses, the National Defense University, and at events organized by civic organizations. Aug 1, "
+        },
+        {
+          "title": "Charly Salonius-Pasternak - FIIA – Finnish Institute of ...",
+          "url": "https://fiia.fi/en/expert/charly-salonius-pasternak",
+          "snippet": "Salonius-Pasternak is a Captain (reserves) in the Finnish Defence Forces and in 2020 he was made a Knight of the Order of the White Rose of Finland. Lectures and speeches at national and regional Defense Courses, the National Defense University, and at events organized by civic organizations."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet 2 ja 3 vahvistavat, että Nordic West Officen toimitusjohtaja Charly Salonius-Pasternak arveli Ylelle Havukkamäellä alas ammutun kohteen olevan venäläinen ja uskoo puolustusvoimien tietävän tämän.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu lähteessä 2 maininta siitä, että Rajavartiolaitos on aloittanut esitutkinnan epäillystä alueloukkauksesta ja ollut yhteydessä Venäjän rajavartiopalveluun.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähteet 1, 4 ja 5 keskittyvät Salonius-Pasternakin taustaan, kun taas lähteet 2 ja 3 käsittelevät itse uutistapahtumaa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen keskeiset väittämät on vahvistettu muissa lähteissä, ja se raportoi asiantuntijan arvioita erottaen ne selkeästi virallisista tiedoista (Puolustusvoimien kanta). Artikkeli on yksityiskohtaisempi kuin tiivistetyt uutislähteet, mutta ei sisällä ristiriitaisuuksia."
+    }
+  }
+}

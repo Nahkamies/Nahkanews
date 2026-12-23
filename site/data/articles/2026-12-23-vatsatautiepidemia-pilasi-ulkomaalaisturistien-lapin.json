@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-vatsatautiepidemia-pilasi-ulkomaalaisturistien-lapin",
+  "title": "Vatsatautiepidemia pilasi ulkomaalaisturistien Lapin-loman Kemijärvessä",
+  "summary": "Brittiläisen Canterbury Travelin järjestämällä Lapin-matkalla Kemijärven Suomulla puhkesi raju vatsatautiepidemia, joka sairastutti useita matkailijoita, erityisesti lapsia. Irlantilainen matkailija Trish Ni Dhuill kertoi Newstalk-radiokanavalle matkanjärjestäjän vähättelleen tilannetta ja sallineen sairastuneiden lasten nousun bussiin, jossa oksentelu jatkui ilman asianmukaista puhdistusta. Epidemia johti jopa yhden lennon peruuttamiseen, ja useat turistit ovat ilmaisseet tyytymättömyytensä sosiaalisessa mediassa ja haastatteluissa.",
+  "created_at": "2026-12-23T16:08:42Z",
+  "date": "2026-12-23",
+  "time": "17:10",
+  "published_at": "2026-12-23T17:10:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_d427873c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "17:10",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3290093188&src=rss",
+      "text": "Lapin unelmaloma muuttui täydeksi helvetiksi – turistit raivoissaan\nUseiden ulkomaalaisten matkailijoiden Lapin-loma sai kurjan käänteen, kun raju vatsatauti alkoi levitä lomailijoiden keskuudessa. Turistit ovat jakaneet karuja kokemuksiaan sosiaalisessa mediassa ja lehtien haastatteluissa. Jopa yksi lento peruttiin.\nLapin Kansa uutisoi useiden matkailijoiden sairastuneen Kemijärven Suomulla.\nLapissa lomaillut Trish Ni Dhuill ryöpyttää matkanjärjestäjää irlantilaisen Newstalk-radiokanavan haastattelussa.\n– He tiesivät ongelmista ja eivät tehneet asialle mitään, sanoo matkalla ollut Trish Ni Dhuill.\nLapin Kansan mukaan matkanjärjestäjänä toimi brittiläinen Canterbury Travel. Jo 1970-luvulla perustettu yritys on järjestänyt matkoja Lappiin vuosikymmenten ajan.\nLapset oksensivat hotellissa ja bussissa\nTrishin perheen loma alkoi mukavissa merkeissä. Heti ensimmäisenä yönä yksi perheen lapsista alkoi kuitenkin oksentaa rajusti.\nTiistaiaamuun mennessä lapsen olo oli onneksi kohentunut. Hotellin vastaanotossa perheelle valkeni, ettei kyse ollut yksittäistapauksesta.\nTrishin kertoman mukaan lapsia oli oksentanut hotellin aulassa sekä matkailijoita kuljettamaan tarkoitetun bussin ulkopuolella.\nSairastuneet lapset päästettiin tästä huolimatta bussiin, jossa oksentelu jatkui. Myös Trishin edellisyönä sairastunut lapsi nousi kyytiin.\nTrish väittää joidenkin lasten oksentaneen bussin istuimille, joita ei kuitenkaan puhdistettu.\nKallis lomamatka meni pilalle\nTrishin mukaan matkanjärjestäjä vähätteli tilannetta eikä ryhtynyt riittäviin toimiin vatsataudin leviämisen ehkäisemiseksi.\nLopulta myös perheen toinen lapsi sairastui.\nPettymys oli valtava, sillä perhe oli suunnitellut Lapin-matkaa pitkään ja sijoittanut siihen huomattavan summan rahaa.\n– Se oli hullu kokemus, hän summaa irlantilaiskanavalle.\nLähde: IL",
+      "original_title": "Lapin unelmaloma muuttui täydeksi helvetiksi – turistit raivoissaan (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-23_d427873c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta vatsatautiepidemiasta ja lainaa matkailijoiden kokemuksia ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta vatsatautiepidemiasta ja lainaa matkailijoiden kokemuksia ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Esapekka Lappi",
+        "url": "https://en.wikipedia.org/wiki/Esapekka_Lappi"
+      },
+      {
+        "title": "Newstalk ZB",
+        "url": "https://en.wikipedia.org/wiki/Newstalk_ZB"
+      },
+      {
+        "title": "Canterbury",
+        "url": "https://en.wikipedia.org/wiki/Canterbury"
+      },
+      {
+        "title": "Lapin Kansa",
+        "url": "https://en.wikipedia.org/wiki/Lapin_Kansa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Useat ulkomaiset matkailijat sairastuivat vatsatautiin Kemijärven Suomulla.",
+        "Matkanjärjestäjänä toimi brittiläinen Canterbury Travel.",
+        "Yksi lento peruttiin vatsatautiepidemian vuoksi.",
+        "Trish Ni Dhuill kertoi Newstalk-radiokanavalle, että matkanjärjestäjä tiesi ongelmista eikä ryhtynyt toimiin.",
+        "Trish Ni Dhuill väittää, että sairastuneita lapsia päästettiin bussiin ja oksentaneita istuimia ei puhdistettu."
+      ],
+      "queries": [
+        "vatsatautiepidemia Kemijärven Suomulla matkailijat",
+        "Canterbury Travel Kemijärvi vatsatauti",
+        "Canterbury Travel flight cancellation stomach bug",
+        "Trish Ni Dhuill Newstalk Canterbury Travel",
+        "Canterbury Travel hygiene complaints Kemijärvi"
+      ],
+      "results": [
+        {
+          "title": "Vatsatautiepidemia piinaa turisteja Suomulla | Lapin Kansa",
+          "url": "https://www.lapinkansa.fi/vatsatautiepidemia-piinaa-turisteja-suomulla/13813246",
+          "snippet": "6 days ago · Sairastuneet kertovat olleensa Canterbury Travelin matkalla ja majoittuneensa Arctic Circle -hotellissa Suomulla. Emme tavoittaneet Arctic Circle -hotellin johtaja Emma Uskia kommentoimaan sairastumisia."
+        },
+        {
+          "title": "Suomutunturin vatsatautiepidemian aiheuttaja paljastui",
+          "url": "https://yle.fi/a/74-20263846",
+          "snippet": "16 hours ago · Kemijärvellä Suomutunturin hiihtokeskuksessa matkailijoita vaivannut vatsatautiepidemia on varmistunut noroviruksen aiheuttamaksi. Koillis-Lapin ympäristöterveydenhuollon johtava terveystarkastaja Elina Kostamovaara vahvistaa asian Ylelle tekstiviestillä. Yle kertoi tiistaina, että ..."
+        },
+        {
+          "title": "Vatsatautiepidemia Suomulla ei ole vielä ohi ... - Lapin Kansa",
+          "url": "https://www.lapinkansa.fi/vatsatautiepidemia-suomulla-ei-ole-viela-ohi-labor/13822864",
+          "snippet": "1 day ago · Joulukuun ajan matkailijoita piinannut vatsatautiepidemia sairastuttaa turisteja edelleen Kemijärven Suomulla. Sairastumisia on ollut pääasiassa Arctic Circle -hotellissa majoittuneilla matkailijoilla."
+        },
+        {
+          "title": "Suomun sairastapaukset vähentyneet – Ylen haastattelemat ...",
+          "url": "https://yle.fi/a/74-20263650",
+          "snippet": "1 day ago · Suomun sairastapaukset vähentyneet – Ylen haastattelemat matkailijat suhtautuvat epidemiaan rauhallisesti Kemijärvellä sijaitsevalla Suomutunturilla vatsatautiin sairastuneiden määrä on vähentynyt hyvää vauhtia. Kaikki terveystarkastajan tiedossa olevat tapaukset liittyvät Arctic Circle Hotellin asiakkaisiin."
+        },
+        {
+          "title": "LK: Raju vatsatauti piinaa turisteja Lapissa",
+          "url": "https://www.is.fi/kotimaa/art-2000012487913.html",
+          "snippet": "5 days ago · Raju vatsatauti piinaa turisteja Lapin Kemijärvellä, kertoo Lapin Kansa. Kemijärven Suomulle matkanneet turistit kertovat kokemuksistaan Visit Lapland -nimisessä Facebook-ryhmässä, LK toteaa. Sairastuneet kertovat olleensa matkayhtiön järjestämällä matkalla ja majoittuneensa hotellissa Suomulla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat vatsatautiepidemian Kemijärven Suomulla, matkailijoiden sairastumiset sekä matkanjärjestäjä Canterbury Travelin ja Arctic Circle -hotellin liittymisen tapauksiin.\n2. **Ristiriidat:** Merkittäviä suoria ristiriitoja ei ole, mutta lähteiden sävy vaihtelee: alkuperäinen artikkeli korostaa \"helvettiä\" ja raivoa, kun taas Lähde 4 mainitsee joidenkin matkailijoiden suhtautuvan tilanteeseen rauhallisesti.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto epidemian aiheuttajasta (norovirus, Lähde 2) sekä tarkka majoituspaikka (Arctic Circle -hotelli, Lähteet 1, 3, 4). Myös tieto epidemian jatkumisesta joulukuun ajan ja tapausten vähentymisestä puuttuu.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneväisiä. Ne vahvistavat saman tapahtumaketjun (paikka, hotelli, tauti) eri näkökulmista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on pääpiirteissään luotettava, sillä se perustuu Lapin Kansan ja Newstalkin raportointiin. Se on kuitenkin tyyliltään sensaatiomainen ja keskittyy yhteen yksittäiseen kokemukseen (Trish Ni Dhuill), jättäen pois viranomaistiedot taudin aiheuttajasta."
+    }
+  }
+}

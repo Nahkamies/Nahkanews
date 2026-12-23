@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-jatehuoltolakon-uhka-varjostaa-joulun-ja-uudenvuoden",
+  "title": "Jätehuoltolakon uhka varjostaa joulun ja uudenvuoden lomakauden Gran Canarialla",
+  "summary": "Gran Canarian Santa Lucía de Tirajanan, Agüimesin ja Ingenion kunnissa varaudutaan pitkäkestoiseen jätehuoltolakkoon, joka voi kestää joulunpyhien yli uudenvuoden sesonkiin saakka. Lakko uhkaa aiheuttaa roskien kasaantumista kaduille ja hajuhaittoja matkailun vilkkaimpana aikana. Suositut Playa del Inglés ja Maspalomas eivät kuulu lakon piiriin, mutta erityisesti omatoimimatkailijoita kehotetaan tarkistamaan majoituspaikkansa jätehuoltojärjestelyt. Tilanne on uutisoitu 19. joulukuuta, ja lakon peruuntuminen on ollut mahdollista sopimuksen myötä.",
+  "created_at": "2026-12-23T16:05:51Z",
+  "date": "2026-12-23",
+  "time": "17:25",
+  "published_at": "2026-12-23T17:25:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_f846bad2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "17:25",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3290097396&src=rss",
+      "text": "Ikävä uutinen Gran Canarialla lomailijoille – lakko uhkaa turistien suosikkipuuhaa\nMoni suomalainen pakenee joulunpyhiksi kotimaan pimeyttä Kanariansaarten lämpöön. Gran Canarialle suuntaavien lomailijoiden joulunviettoa varjostaa kuitenkin lakon uhka.\nStara uutisoi 19. joulukuuta, että kolmessa lomasaaren kunnassa varaudutaan pitkäkestoiseen jätehuoltolakkoon. Toteutuessaan lakko saattaa jatkua joulunpyhien yli aina uudenvuoden lomasesonkiin saakka.\nRoskat uhkaavat kasaantua kaduille\nTyötaistelu koskee Gran Canarian itä- ja kaakkoisosissa sijaitsevia Santa Lucía de Tirajanan, Agüimesin ja Ingenion kuntia.\nPitkittyessään lakko saattaa johtaa melko epämiellyttävään näkyyn. Tyhjentämättömät jäteastiat uhkaavat täyttyä ääriään myöten, ja kasaantuvat roskat saattavat aiheuttaa hajuhaittoja sekä houkutella paikalle eläimiä.\nLakon ajankohta on matkailun kannalta erityisen ikävä, sillä joulu ja uusivuosi lukeutuvat Kanariansaarten vilkkaimpiin lomasesonkeihin.\nSuosikkikohteet toistaiseksi turvassa\nSuomalaislomailijoiden onneksi suositut Playa del Inglés ja Maspalomas eivät ainakaan Staran uutisointihetkellä kuuluneet lakon piiriin.\nOmatoimimatkailijoiden kannattaa kuitenkin olla tarkkana etenkin silloin, kun majoitus sijaitsee lakon uhkaamissa kunnissa.\nEsimerkiksi Airbnb-asunnon vuokranneiden kannattaa selvittää etukäteen, miten majoituspaikan jätehuolto on järjestetty.\nJoulukuun 19. päivänä julkaistun uutisen mukaan lakon peruuntuminen oli vielä mahdollista, mikäli työriidan osapuolet pääsisivät sopuun. Lakon myöhempää tilannetta ei ole tässä artikkelissa tarkistettu.\nLähde: Stara",
+      "original_title": "Ikävä uutinen Gran Canarialla lomailijoille – lakko uhkaa turistien suosikkipuuhaa (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-23_f846bad2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti välittää faktapohjaista tietoa lakon uhasta ja sen vaikutuksista, perustuen toiseen uutislähteeseen ilman kirjoittajan henkilökohtaisia mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti välittää faktapohjaista tietoa lakon uhasta ja sen vaikutuksista, perustuen toiseen uutislähteeseen ilman kirjoittajan henkilökohtaisia mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Gran Canaria",
+        "url": "https://en.wikipedia.org/wiki/Gran_Canaria"
+      },
+      {
+        "title": "Santa Lucía de Tirajana",
+        "url": "https://en.wikipedia.org/wiki/Santa_Luc%C3%ADa_de_Tirajana"
+      },
+      {
+        "title": "Agüimes",
+        "url": "https://en.wikipedia.org/wiki/Ag%C3%BCimes"
+      },
+      {
+        "title": "Ingenio",
+        "url": "https://en.wikipedia.org/wiki/Ingenio"
+      },
+      {
+        "title": "Playa del Inglés",
+        "url": "https://en.wikipedia.org/wiki/Playa_del_Ingl%C3%A9s"
+      },
+      {
+        "title": "Maspalomas",
+        "url": "https://en.wikipedia.org/wiki/Maspalomas"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kolmessa Gran Canarian kunnassa varaudutaan jätehuoltolakkoon.",
+        "Lakko koskee Santa Lucía de Tirajanan, Agüimesin ja Ingenion kuntia.",
+        "Lakko saattaa jatkua joulunpyhien yli uudenvuoden lomasesonkiin saakka.",
+        "Playa del Inglés ja Maspalomas eivät kuuluneet lakon piiriin Staran uutisointihetkellä.",
+        "Stara uutisoi asiasta 19. joulukuuta."
+      ],
+      "queries": [
+        "waste collection strike Gran Canaria",
+        "Santa Lucía de Tirajana Agüimes Ingenio strike",
+        "Gran Canaria waste strike duration New Year",
+        "Playa del Inglés Maspalomas waste collection status",
+        "Stara news Gran Canaria waste strike December 19"
+      ],
+      "results": [
+        {
+          "title": "21%: Waste Strike Looms in South-East Gran Canaria",
+          "url": "https://cita.news/en/muellstreik-sureste-gran-canaria-aguimes-ingenio-2026.html",
+          "snippet": "Which municipalities would be affected? Agüimes, Ingenio and Santa Lucía de Tirajana. Under the padrón of 1 January 2025 they have 145,289 residents between them."
+        },
+        {
+          "title": "Canarian Weekly - Bin collection staff to go on strike over ...",
+          "url": "https://www.canarianweekly.com/posts/christmas-rubbish-collection-strike-gran-canaria",
+          "snippet": "Dec 15, 2026 · The industrial action will affect the municipalities of Santa Lucía de Tirajana, Agüimes and Ingenio, including the coastal areas of Arinaga and Pozo Izquierdo, as well as the heavily populated town of Vecindario. The strike was formally announced yesterday (Monday) following a ballot in which workers voted in favour of industrial action."
+        },
+        {
+          "title": "La historia vuelve a repetirse en El Ingenio de Santa Lucía ...",
+          "url": "https://www.laprovincia.es/gran-canaria/2026/09/25/historia-vuelve-repetirse-ingenio-santa-134657526.html",
+          "snippet": "Sep 25, 2026 · En el operativo participaron unos 60 efectivos terrestres y cinco medios aéreos, con el objetivo principal de impedir que las llamas avanzaran hacia el barranco de Tirajana y los palmerales ..."
+        },
+        {
+          "title": "Ingenio, Agüimes y Santa Lucía modernizan su red de residuos ...",
+          "url": "https://www.laprovincia.es/gran-canaria/2026/06/23/ingenio-aguimes-santa-lucia-modernizan-131720129.html",
+          "snippet": "Jun 23, 2026 · La actuación permitirá incorporar 525 contenedores de 800 litros para residuos, papel-cartón y envases en Ingenio, Agüimes y Santa Lucía de Tirajana."
+        },
+        {
+          "title": "Huelga de recogida de basura en el Sureste de Gran Canaria",
+          "url": "https://www.atlanticohoy.com/gran-canaria/huelga-basura-sureste-gran-canaria-subida-salarial_1571847_102.html",
+          "snippet": "El sureste de Gran Canaria vive días de tensión. Este lunes comenzó una huelga indefinida en el servicio de recogida de basura que cubre los municipios de Ingenio, Agüimes y Santa Lucía de Tirajana con los salarios de los trabajadores en el punto de mira."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tuki:** Lähteet 1, 2 ja 5 tukevat väittämää jätehuoltolakosta Gran Canarian kaakkoisosissa. Myös lakon piiriin kuuluvat kunnat (Santa Lucía de Tirajana, Agüimes ja Ingenio) täsmäävät.\n2. **Ristiriidat:** Alkuperäinen artikkeli viittaa joulukuun 19. päivään (vuotta ei mainita, mutta konteksti on joulu), kun taas lähteet 2, 3 ja 4 on päivätty vuodelle 2026. Tämä viittaa joko lähteiden virheellisiin päiväyksiin tai siihen, että uutinen on vanha/ajankohtansa ohittanut.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta lakon tarkemmista syistä (palkat, Lähde 5) sekä tarkemmat alueet, kuten Vecindario, Arinaga ja Pozo Izquierdo (Lähde 2).\n4. **Yhteensopivuus:** Lähteet 1, 2 ja 5 ovat keskenään yhteneviä lakon suhteen. Lähteet 3 ja 4 käsittelevät eri aiheita (palontorjunta ja jäteverkoston modernisointi), eivätkä ne liity lakkoon.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja vastaa lähteiden tietoja lakon sijainnista ja luonteesta. Suurin epäselvyys liittyy aikajanaan (vuosiluvut), mikä tekee uutisen ajankohtaisuuden arvioinnista vaikeaa."
+    }
+  }
+}
