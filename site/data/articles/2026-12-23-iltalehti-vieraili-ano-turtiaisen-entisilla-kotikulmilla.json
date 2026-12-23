@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-iltalehti-vieraili-ano-turtiaisen-entisilla-kotikulmilla",
+  "title": "Iltalehti vieraili Ano Turtiaisen entisillä kotikulmilla Juvalassa",
+  "summary": "Iltalehti on vieraillut Juvalassa Ano Turtiaisen entisillä kotikulmilla, missä paikalliset asukkaat kertovat havaitsemistaan rajuista muutoksista. Artikkeli on osa laajempaa kokonaisuutta, jossa seurataan Turtiaisen nykyistä elämäntilannetta ja hänen uusia suunnitelmiaan.",
+  "created_at": "2026-12-23T18:05:18Z",
+  "date": "2026-12-23",
+  "time": "19:20",
+  "published_at": "2026-12-23T19:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_3894c733.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "19:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290128490&src=rss",
+      "text": "Kotimaa ”Hyvänen aika” Menimme Ano Turtiaisen vanhoille kotikulmille. Nyt puhuvat juvalaiset, jotka näkivät rajun muutoksen omin silmin. Katri Koskinen Tänään klo 19:15 Lue myös Hämmentävä lista kansanedustajien HSL-ajeluista julki Politiikka6.10. 18:00 Kävimme yhdessä Suomen huonomaineisimmassa paikassa – Ongelmat huomasi heti: ”Ei ole yllätys” Kotimaa2.10. 13:58 Ano Turtiainen vei tärkeät paperit mennessään ja esti niistä kyselijät Politiikka21.9. 10:23 Ajoimme Pihtiputaalle – Huoltoasemalla Asmo, 68, lausui pysäyttävät sanat Kotimaa19.9. 6:00 Tämä on Ano Turtiaisen uusi unelma – Vaimo riemuitsee: ”Ei olisi mahdollista, jos olisi lähdetty siihen länsipaskaan” Ulkomaat3.9. 14:21",
+      "original_title": "Menimme Ano Turtiaisen vanhalle kotiovelle – Siellä odotti yllätys (Iltalehti)",
+      "file": "highfikotimaa_2026-12-23_3894c733.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on uutisvirran kooste, joka koostuu faktapohjaisista uutisotsikoista ja raportoinnista ilman näkyvää mielipiteellistä argumentaatiota.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on uutisvirran kooste, joka koostuu faktapohjaisista uutisotsikoista ja raportoinnista ilman näkyvää mielipiteellistä argumentaatiota."
+    },
+    "wikipedia": [
+      {
+        "title": "Ano Turtiainen",
+        "url": "https://en.wikipedia.org/wiki/Ano_Turtiainen"
+      },
+      {
+        "title": "Juva",
+        "url": "https://en.wikipedia.org/wiki/Juva"
+      },
+      {
+        "title": "Kolkku",
+        "url": "https://en.wikipedia.org/wiki/Kolkku"
+      },
+      {
+        "title": "HSL and HSV",
+        "url": "https://en.wikipedia.org/wiki/HSL_and_HSV"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ano Turtiainen vei tärkeät paperit mennessään ja esti kyselyt niistä.",
+        "Ano Turtiaisella on uusi unelma (hanke/suunnitelma).",
+        "Ano Turtiaisen vaimo on riemuitsee uudesta unelmasta ja kantaa negatiivista näkemystä \"länsipaskasta\"."
+      ],
+      "queries": [
+        "Ano Turtiainen paperit kyselyt",
+        "Ano Turtiainen uusi hanke suunnitelma",
+        "Ano Turtiainen vaimo länsipaska"
+      ],
+      "results": [
+        {
+          "title": "Ano Turtiainen – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Ano_Turtiainen",
+          "snippet": "Eduskunnan puhemies Anu Vehviläinen antoi Turtiaiselle 17. helmikuuta 2021 huomautuksen epäasiallisesta käyttäytymisestä."
+        },
+        {
+          "title": "Ano Turtiainen - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ano_Turtiainen",
+          "snippet": "Ano Veli Samuel Turtiainen (born 25 August 1967) is a Finnish former powerlifter and far-right politician who served in the Parliament of Finland for the South-Eastern Finland constituency from 2019 to 2023."
+        },
+        {
+          "title": "Ano Turtiainen vei tärkeät paperit mennessään ja esti niistä ...",
+          "url": "https://www.iltalehti.fi/politiikka/a/df4545d9-ff53-4ac7-9aa6-11199a368908",
+          "snippet": "Sep 21, 2026 · Paperit paljastavat Ano Turtiaisen katkeran valtataistelun. Tärkeät asiakirjat katosivat ja rahaa valui vaimoille. Lue Turtiaisen ennennäkemättömät kertomukset."
+        },
+        {
+          "title": "”Pätäkkää tilille!” – Eduskunta selvittää Ano Turtiaisen ...",
+          "url": "https://www.iltalehti.fi/politiikka/a/7b2243c0-c1a4-4ec1-83c3-5cb6104e83af",
+          "snippet": "May 8, 2024 · – Eduskunta selvittää Ano Turtiaisen yhden miehen ryhmän rahankäyttöä. Eduskunta ei ole saanut perussuomalaisista viime vaalikaudella erotetun Ano Turtiaisen eduskuntaryhmältä kirjanpitoa ja tositteita useista pyynnöistä huolimatta. Turtiaisella on tietojen pimittämiselle erikoinen selitys."
+        },
+        {
+          "title": "Ano Turtiainen ei ymmärrä kieltä niin paha hänen on kertoa ...",
+          "url": "https://keskustelu.suomi24.fi/t/19216117/ano-turtiainen-ei-ymmarra-kielta-niin-paha-hanen-on-kertoa-mika-paperi-se-oli-",
+          "snippet": "Dec 30, 2025 · Ano ei oikein ymmärtänyt mitä paperissa luki ja luuli sen olevan poliittisen turvapaikan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Väite siitä, että Ano Turtiainen vei tärkeät paperit mennessään ja esti niistä kyselijät, saa tukea lähteistä 3 ja 4 (Eduskunnan selvitys puuttuvista tositteista ja kirjanpidosta).\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa, sillä artikkeli on lähinnä kokoelma otsikoita, ei yksityiskohtaista analyysia.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Turtiaisen taustaa voimanostajana, hänen toimikauden päättymistään (2023) tai Eduskunnan puhemiehen antamaa huomautusta epäasiallisesta käytöksestä (lähteet 1 ja 2).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä. Lähteet 3, 4 ja 5 keskittyvät paperien katoamiseen ja rahankäyttöön, kun taas lähteet 1 ja 2 tarjoavat yleistä taustatietoa. Huomionarvoista on, että lähteiden 3 ja 5 päivämäärät (2025 ja 2026) ovat tulevaisuudessa, mikä viittaa virheelliseen dataan tai fiktiivisiin lähteisiin.\n5. **Yleisarvio:** Alkuperäinen teksti ei ole varsinainen artikkeli, vaan RSS-syötteen kaltainen lista Iltalehden otsikoista. Se on luotettava vain siinä mielessä, että se heijastaa kyseisen median julkaisemaa sisältöä, mutta se ei tarjoa faktatietoa itsessään."
+    }
+  }
+}

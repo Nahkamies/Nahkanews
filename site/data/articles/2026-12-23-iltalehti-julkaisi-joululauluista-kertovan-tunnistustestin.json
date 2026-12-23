@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-iltalehti-julkaisi-joululauluista-kertovan-tunnistustestin",
+  "title": "Iltalehti julkaisi joululauluista kertovan tunnistustestin",
+  "summary": "Iltalehti on julkaissut viihdyttävän testin, jossa osallistujien tulee tunnistaa tuttujen joululaulujen kertosäkeet, jotka on käännetty takaperin. Testissä on kymmenen kysymystä, ja oikeat vastaukset valitaan annettujen vaihtoehtojen joukosta.",
+  "created_at": "2026-12-23T18:04:51Z",
+  "date": "2026-12-23",
+  "time": "19:25",
+  "published_at": "2026-12-23T19:25:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_263ce932.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "19:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290129784&src=rss",
+      "text": "Viihdeuutiset\nJos saa tästä hullunkurisesta joululaulutestistä 10/10, olet todellinen himohoilottaja\nTunnistatko joululaulut takaperin käännettynä?\nTässä Iltalehden testissä tuttujen joululaulujen kertosäkeet on käännetty takaperin. Sinun on tunnistettava laulu ja valittava oikea vaihtoehto.\nMuista lähettää testi eteenpäin myös kaverillesi. Kumpi pärjää haasteessa paremmin?\nLisää Iltalehden testejä pääset tekemään tämän linkin takaa.\nOnnea matkaan!",
+      "original_title": "Jos saa tästä hullun­kurisesta joululaulu­testistä 10/10, olet todellinen himohoilottaja (Iltalehti)",
+      "file": "highfiviihde_2026-12-23_263ce932.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on lyhyt, neutraali viihdeuutinen, joka toimii linkkinä ja ohjeistuksena ulkopuoliseen tietovisaan.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on lyhyt, neutraali viihdeuutinen, joka toimii linkkinä ja ohjeistuksena ulkopuoliseen tietovisaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iltalehti on julkaissut joululaulutestin.",
+        "Testissä on tunnistettava joululaulujen kertosäkeet, jotka on käännetty takaperin.",
+        "Testissä on valittava oikea vaihtoehto tunnistamisen tueksi.",
+        "Testin maksimipistemäärä on 10/10."
+      ],
+      "queries": [
+        "Iltalehti joululaulutesti",
+        "Iltalehti joululaulutesti takaperin kertosäkeet"
+      ],
+      "results": [
+        {
+          "title": "Joulu - Iltalehti",
+          "url": "https://www.iltalehti.fi/joulu",
+          "snippet": "Dec 22, 2008 · Tekoälystä katastrofi? Tee oma silavakinkku! Kaikki uutiset ja artikkelit aiheesta Joulu. Iltalehti toimittaa kiinnostavia artikkeleita 24 tuntia vuorokaudessa. Klikkaa ja lue uusimmat jutut!"
+        },
+        {
+          "title": "Iltalehti | IL - Suomen suurin uutispalvelu",
+          "url": "https://www.iltalehti.fi/",
+          "snippet": "18 hours ago · Uutiset, urheilu, viihde, talous, sää, terveys, ruoka, matkailu, autot ja tyyli – Iltalehti, kaikki tuoreet uutiset yhdestä osoitteesta kellon ympäri!"
+        },
+        {
+          "title": "Testit | Iltalehti",
+          "url": "https://www.iltalehti.fi/testit",
+          "snippet": "Löydätkö oikeat paikat oikeille kirjaimille? Laita selkärangasta tuleva taito totiseen testiin. Kenen julkkiksen kanssa vietät joulun? Testaa, kuka tulisi tontuksesi. Tunnetko Tuntemattoman sotilaan? Vain todellinen tietäjä saa 10/10. Pysytkö kärryillä? Testaa, ymmärrätkö nämä 10 uutta sanaa."
+        },
+        {
+          "title": "Kenen julkkiksen kanssa vietät joulun? Testaa ... - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/b85565de-e514-4f0e-8222-a670b155828a",
+          "snippet": "3 days ago · Iltalehden leikkimielisessä testissä saat selville, kuka julkisuudesta tunnetuista suomalaisista sopisi parhaiten kanssasi tonttuiluun."
+        },
+        {
+          "title": "Joululaulutesti – saatko kaikki oikein? | Kotona",
+          "url": "https://www.meillakotona.fi/artikkelit/joululaulutesti",
+          "snippet": "Nov 29, 2024 · Testaa, tunnetko joululaulut! Vain todellinen tonttulan musiikkimaisteri saa yli 10 oikein. Jos osaat Sylvian joululaulun ja Petteri Punakuonon ulkoa vaikka unissasi ja karaokebravuurisi on John Lennonin ja Yoko Onon Happy Xmas (War is over), olet vahvoilla tässä testissä!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet 2 ja 3 vahvistavat, että Iltalehti julkaisee viihdesisältöjä ja erilaisia testejä.\n2. **Ristiriidat:** Mitään suoraa ristiriitaa ei löydy, mutta mikään lähde ei vahvista nimenomaan \"takaperin käännettyjen joululaulujen\" testausta.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita muiden lähteiden mainitsemia testejä (esim. julkkistonttu tai sanastotesti) tai muita jouluteemoja (kuten silavakinkku). Lähde 5 mainitsee joululaulutestin, mutta se on eri julkaisijalta (*Kotona*) ja sen mekaniikka poikkeaa alkuperäisestä tekstistä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteensopivia; ne kuvaavat Iltalehden ja muiden medioiden tyypillistä sisältöä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luonteeltaan mainos tai ohjaus Iltalehden testiin. Koska annetut verkkolähteet ovat vain yleisiä hakutuloksia tai katkelmia, ne eivät pysty vahvistamaan kyseisen testin tarkkaa sisältöä (takaperin kääntäminen). Artikkeli vaikuttaa uskottavalta viihdesisällöltä, mutta sen faktuaalinen vahvistaminen vaatisi pääsyn itse testilinkkiin."
+    }
+  }
+}

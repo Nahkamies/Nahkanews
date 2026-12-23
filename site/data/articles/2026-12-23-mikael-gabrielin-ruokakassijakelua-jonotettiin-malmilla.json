@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-mikael-gabrielin-ruokakassijakelua-jonotettiin-malmilla",
+  "title": "Mikael Gabrielin ruokakassijakelua jonotettiin Malmilla ja hallituksen politiikkaa kritisoitiin",
+  "summary": "Räppäri Mikael Gabriel järjesti perinteisen joulun ruokakassijakelun Malmilla, jonne ensimmäiset jonottajat saapuivat jo kello 5.00. Tapahtumassa nousi esiin kritiikkiä valtiovarainministeri Riikka Purran aiempaa puhetta kohtaan; jonottaja Anu kritisoi hallituksen toimintaa ja Purran nälkäisten lasten vanhempia koskevaa päihdeongelmaisiksi kutsumista tilanteessa, jossa ihmiset hakevat apua viimeisillään.",
+  "created_at": "2026-12-23T18:04:28Z",
+  "date": "2026-12-23",
+  "time": "19:30",
+  "published_at": "2026-12-23T19:30:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_48ba140f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "19:30",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3290132204&src=rss",
+      "text": "Mikael Gabrielin ruokakasseja jonotettiin tuntikausia – Anulta tiukat terveiset Riikka Purralle\nRäppäri Mikael Gabriel järjesti joulun perinteisen ruokakassijakelun Malmilla. Ensimmäiset jonottajat saapuivat paikalle jo aamuviideltä. IS:n haastattelema Anu täräyttää suorat sanat nälkäisten lasten vanhempia päihdeongelmaisiksi kutsuneelle valtiovarainministeri Riikka Purralle: ”Se, että oma hallitus mollaa maan rakoon kun ihmiset tulee tänne viimeisillään, niin se on hälyttävää omia kansalaisia kohtaan.”",
+      "original_title": "Mikael Gabrielin ruokakasseja jonotettiin tuntikausia – Anulta tiukat terveiset Riikka Purralle (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-23_48ba140f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tapahtuneesta jakelutapahtumasta ja välittää ulkopuolisen henkilön sanomaa ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tapahtuneesta jakelutapahtumasta ja välittää ulkopuolisen henkilön sanomaa ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Mikael Gabriel",
+        "url": "https://en.wikipedia.org/wiki/Mikael_Gabriel"
+      },
+      {
+        "title": "Anu",
+        "url": "https://en.wikipedia.org/wiki/Anu"
+      },
+      {
+        "title": "Riikka Purra",
+        "url": "https://en.wikipedia.org/wiki/Riikka_Purra"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mikael Gabriel järjesti ruokakassijakelun Malmilla.",
+        "Ensimmäiset jonottajat saapuivat jakelupaikalle kello 5.00.",
+        "Jonotus ruokakasseihin kesti tuntikausia.",
+        "Valtiovarainministeri Riikka Purra on kutsunut nälkäisten lasten vanhempia päihdeongelmaisiksi.",
+        "Anu-niminen henkilö kritisoi hallitusta ja Riikka Purran toimintaa IS:n haastattelussa."
+      ],
+      "queries": [
+        "Mikael Gabriel ruokakassijakelu Malmi",
+        "Mikael Gabriel ruokakassit jonotus Malmi",
+        "Riikka Purra nälkäisten lasten vanhemmat päihdeongelma",
+        "Anu IS-haastattelu Riikka Purra hallitus kritiikki"
+      ],
+      "results": [
+        {
+          "title": "Mikael Gabriel ja JVG jakoivat jälleen ruokakasseja vähä ...",
+          "url": "https://www.is.fi/viihde/art-2000009288228.html",
+          "snippet": "Dec 23, 2022 · Mikael Gabriel ja JVG jakoivat totuttuun tapaan Malmilla ruokaa, leluja ja vaatteita ihmisille joulun alla. – Tämä on meidän tapa tuoda meidän yhteisölle apua. Tämä on kuitenkin paikka, joka antoi mulle tosi turvallisen alustan elämään ja ylipäätänsä kasvamiseen."
+        },
+        {
+          "title": "Mikael Gabrielin ruokakasseja jonotettiin tuntikausia ...",
+          "url": "https://www.is.fi/viihde/art-2000012501439.html",
+          "snippet": "18 hours ago · Mikael Gabrielin ruokakasseja jonotettiin tuntikausia – Anulta tiukat terveiset Riikka Purralle Räppäri Mikael Gabriel järjesti joulun perinteisen ruokakassijakelun Malmilla. Ensimmäiset jonottajat saapuivat paikalle jo aamuviideltä."
+        },
+        {
+          "title": "Mikael Gabriel ja JVG jakoivat jälleen ruoka-apua Malmin ...",
+          "url": "https://www.iltalehti.fi/iltvuutiset/a/3fb66706-c670-4ab2-9e0f-9944806a935a",
+          "snippet": "Dec 23, 2019 · Artistien jo perinteeksi muodostunut ruokakassien jako tapahtui jouluaatonaattona. Sadat ihmiset jonottivat ruokakasseja Malmilla. ELLE NURMI. Hei, Iltalehden lukija. Voit lukea tämän yli kuusi kuukautta vanhan artikkelin, kun kirjaudut sisään Alma-tunnuksellasi. Mikäli sinulla ei ole vielä Alma-tunnusta, voit luoda sen helposti ja maksuttomasti."
+        },
+        {
+          "title": "Mikael Gabriel jakoi ruokakasseja vähävaraisille – ”Täältä ...",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/ccdcc71b-d997-42ca-a449-0261b64bb3e7",
+          "snippet": "Dec 23, 2023 · Paikalla oli Gabrielin lisäksi muiden muassa räppiduo JVG:n Jare Brand ja Ville Galle sekä meemitaiteilija Malmi Vice eli Valari Tynkkynen."
+        },
+        {
+          "title": "MALMIN JOULUJAKO 2026 Malmin... - Mikael 'MG' Gabriel | Facebook",
+          "url": "https://www.facebook.com/MikaelGabriel/posts/malmin-joulujako-2026-malmin-jouluinen-ruokajako-järjestetään-jo-12-kertaa-keski/1745639743600478/",
+          "snippet": "Dec 16, 2026 · Jaossa on tuttuun tyyliin 300 jouluista ruokakassia, pehmeitä- sekä kovia paketteja, ja muita yllätyksiä. Viime vuosien tapaan joulujako tapahtuu 23.12. klo 12.00 alkaen Ala-Malmin puolella yhteistyössä K- Citymarket Malmin kanssa. Tarkempi paikka on K-Citymarketin ulkopuolella, Malminkaaren katutasossa (Malminkaari 17-19)."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 4 tukevat väittämää ruokakassien jaosta Malmilla sekä jonotuksesta, joka alkoi jo aamuviideltä.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löydy, mutta Anun sitaattia Riikka Purralle ei mainita muissa lähteissä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta JVG:n (Jare ja Ville) sekä Malmi Vicen osallistumisesta jakeluun (Lähteet 1 ja 4). Lisäksi muissa lähteissä mainitaan jaetun ruoan lisäksi leluja ja vaatteita.\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtuman luonteesta, paikasta ja ajankohdasta. Huomionarvoista on, että Lähde 5 on päivätty vuodelle 2026, mikä vaikuttaa kirjoitusvirheeltä tai tulevaisuuden suunnitelmalta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava perusfaktojen (tapahtuma, paikka, aika) osalta. Se on kuitenkin luonteeltaan uutispätkä, joka keskittyy yhteen haastateltavaan ja poliittiseen näkökulmaan, jättäen pois muut osallistujat. Koska Lähde 2 on lähes identtinen alkuperäisen kanssa, tiedot ovat todennäköisesti peräisin samasta IS-lähteestä."
+    }
+  }
+}

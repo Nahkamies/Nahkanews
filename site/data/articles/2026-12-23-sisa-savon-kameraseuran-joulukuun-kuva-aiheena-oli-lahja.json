@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-sisa-savon-kameraseuran-joulukuun-kuva-aiheena-oli-lahja",
+  "title": "Sisä-Savon kameraseuran joulukuun kuva-aiheena oli lahja",
+  "summary": "Sisä-Savon kameraseuran joulukuun kuukauden kuvan aiheena oli lahja. Voittajakuvassa esiintyy Norjan lahjana Suomen talvelle kuvattu koskikara.",
+  "created_at": "2026-12-23T18:07:44Z",
+  "date": "2026-12-23",
+  "time": "17:30",
+  "published_at": "2026-12-23T17:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_88f85150.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "17:30",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3290133402&src=rss",
+      "text": "Kuukauden kuva | Joulukuun kuvan aihe oli lahja Norjan lahja Suomen talvelle – koskikara. Irma Kortekallio Toimitus Tänään 19:30 Sisä-Savon kameraseuran kuukauden kuvan aiheena joulukuussa oli lahja. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Kuukauden kuva | Joulukuun kuvan aihe oli lahja (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-23_88f85150.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, faktapohjainen raportti kameraseuran kuukausittaisesta aiheesta ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, faktapohjainen raportti kameraseuran kuukausittaisesta aiheesta ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Sisä-Savon kameraseuran kuukauden kuvan aiheena joulukuussa oli lahja.",
+        "Joulukuun kuvan aiheena oli koskikara."
+      ],
+      "queries": [
+        "Sisä-Savon kameraseura kuukauden kuva joulukuu",
+        "Sisä-Savon kameraseura koskikara kuva"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

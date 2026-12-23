@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-pirkanmaan-hyvinvointialue-muuttaa-henkilostoetujaan-ensi",
+  "title": "Pirkanmaan hyvinvointialue muuttaa henkilöstöetujaan ensi vuonna",
+  "summary": "Pirkanmaan hyvinvointialue (Pirha) poistaa ensi vuodesta alkaen työntekijöiltään ilmaiset kahvit, teet, maidot sekä lounasedun ja 150 euron rahalahjat 50- ja 60-vuotispäivien yhteydessä. Vastapainona liikunta-, kulttuuri-, työmatka- ja hyvinvointietu nousee 130 eurosta 230 euroon vuodessa. Muutokset perustuvat henkilöstökyselyyn, jossa jälkimmäistä etua pidettiin tärkeimpänä ja yhdenvertaisimpana. Kyse ei ole säästötoimista, sillä etujen kokonaiskustannukset pysyvät noin 5,8 miljoonassa eurossa. Pirhalla on yli 20 000 työntekijää.",
+  "created_at": "2026-12-23T18:05:51Z",
+  "date": "2026-12-23",
+  "time": "19:15",
+  "published_at": "2026-12-23T19:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_7685becf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "19:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290127720&src=rss",
+      "text": "Pirkanmaan hyvinvointialue poistaa ensi vuonna työntekijöiltään ilmaiset kahvit, teet ja maidot sekä lounasedun, kertoo Aamulehti.\nSamalla työntekijöiden liikunta-, kulttuuri-, työmatka- ja hyvinvointietu nousee 130 eurosta 230 euroon vuodessa.\nTyöntekijöiden 50- ja 60-vuotispäivien yhteydessä annetut 150 euron rahalahjat poistuvat.\nKyse ei ole säästötoimista, sillä henkilöstöetujen kokonaiskustannukset pysyvät ensi vuonna ennallaan noin 5,8 miljoonassa eurossa.\nMuutosten taustalla on Pirhan henkilöstökysely, jossa liikunta-, kulttuuri-, työmatka- ja hyvinvointietu koettiin tärkeimmäksi ja yhdenvertaisimmaksi henkilöstöeduksi.\nViime vuonna Pirhan vastaava päätös kahvien poistamisesta herätti niin suuren vastareaktion, että aluehallitus perui sen.\nPirhalla on yli 20 000 työntekijää.",
+      "original_title": "AL: Pirha vie työntekijöiltä ilmaiset kahvit ja maidot sekä lounasedun (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-23_7685becf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Pirkanmaan hyvinvointialueen tekemistä muutoksista henkilöstöetuihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Pirkanmaan hyvinvointialueen tekemistä muutoksista henkilöstöetuihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Egra",
+        "url": "https://en.wikipedia.org/wiki/Egra"
+      },
+      {
+        "title": "Aamulehti",
+        "url": "https://en.wikipedia.org/wiki/Aamulehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pirkanmaan hyvinvointialue poistaa työntekijöiltään ilmaiset kahvit, teet, maidot sekä lounasedun ensi vuonna.",
+        "Työntekijöiden liikunta-, kulttuuri-, työmatka- ja hyvinvointietu nousee 130 eurosta 230 euroon vuodessa.",
+        "Työntekijöiden 50- ja 60-vuotispäivien yhteydessä annetut 150 euron rahalahjat poistuvat.",
+        "Henkilöstöetujen kokonaiskustannukset pysyvät ensi vuonna ennallaan noin 5,8 miljoonassa eurossa.",
+        "Pirkanmaan hyvinvointialueella on yli 20 000 työntekijää."
+      ],
+      "queries": [
+        "Pirkanmaan hyvinvointialue henkilöstöedut muutokset 2025",
+        "Pirkanmaan hyvinvointialue liikunta ja kulttuurietu 2025",
+        "Pirkanmaan hyvinvointialue työntekijöiden juhlahuomiot poistuvat",
+        "Pirkanmaan hyvinvointialue henkilöstöetujen kustannukset 2025",
+        "Pirkanmaan hyvinvointialue työntekijöiden määrä"
+      ],
+      "results": [
+        {
+          "title": "Pirkanmaan hyvinvointialueen henkilöstöohjelma 2023-2025",
+          "url": "https://www.pirha.fi/documents/d/guest/2022-12-16-pirkanmaan-hva-henkilostoohjelma-lopullinen",
+          "snippet": "Dec 16, 2022 · Esimerkkejä toimenpitestä 2023-2025 • Uudistamme olemassa olevien henkilöstövoimavarojemme käyttöä, toimintamalleja ja työnkuvia siten, että ammattilaiset voivat keskittyä koulutustaan vastaaviin tehtäviin."
+        },
+        {
+          "title": "Tilinpäätös ja toimintakertomus 2025",
+          "url": "https://pirha.cloudnc.fi/download/noname/{31a69a26-5fd6-4082-8b5d-35d2568ae2b2}/72701",
+          "snippet": "Vuonna 2025 hyvinvointialue tarjosi työntekijöilleen ePassilla liikunta-, kulttuuri-, työmatka- ja hyvinvointiedun, joka oli suuruudeltaan 200 euroa henkilöä kohden sekä lounasedun, jossa työnantaja kustansi 25 % lounaan hinnasta."
+        },
+        {
+          "title": "Pirkanmaan hyvinvointialueen henkilöstöedut 2025",
+          "url": "https://pirha.cloudnc.fi/download/noname/{ad2b4702-0bfa-41e8-94fe-429c663cc754}/59920",
+          "snippet": "Pirkanmaan hyvinointialueen strategiassa 2023–2025 on neljä kärkiteemaa • Tärkeintä on ihminen: tavoitteenamme on erinomainen asiakaskokemus ja se, että pirkanmaalaiset suosittelevat palveluitamme."
+        },
+        {
+          "title": "Pirkanmaan hyvinvointialueen henkilöstöohjelma 2023 2025",
+          "url": "https://www.pirha.fi/documents/d/guest/pirkanmaan-hyvinvointialueen-henkilostoohjelma-2023-2025-tiivistelma",
+          "snippet": "Jotta hyvinvointialue onnistuu saavuttamaan henkilöstöohjelman tavoitteet ja siten pårjää haastavassa toimintaympäristössä sen täytyy kyetä varmistamaan henkilöstön saatavuus, pysyvyys ja riittävyys."
+        },
+        {
+          "title": "Pirkanmaan hyvinvointialue Pelastus- ja ensihoitopalvelut ...",
+          "url": "https://pelastustoimi.fi/documents/25266713/55623453/Omavalvontasuunnitelma+2025.pdf/6f964bfe-5cd7-d742-d940-811d908679a7/Omavalvontasuunnitelma+2025.pdf?t=1738238758478",
+          "snippet": "lvontaohjelmassa on avattu laajemmin koko tehtäväalueen omavalvonnan menettelyitä. Omavalvontasuunnitelman tavoitteisiksi vuodelle 2025 on nostettu pelastus- ja ensiohitopalveluiden toiminnan kannalta keskeisiä tavoitteita, joi"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Annetut lähteet eivät tue artikkelin konkreettisia väitteitä kahvien, maiden tai rahalahjojen poistamisesta eivätkä tarkkaa 230 euron korotusta.\n2. **Ristiriidat:** Lähde 2 on ristiriidassa artikkelin kanssa: se toteaa, että vuonna 2025 hyvinvointialue **tarjosi** lounasedun (työnantaja maksoi 25 %) ja 200 euron hyvinvointiedun, kun taas artikkeli väittää lounasedun poistuvan ja edun olevan 230 euroa.\n3. **Puutokset:** Lähteet keskittyvät strategisiin tavoitteisiin (ihminen, saatavuus, omavalvonta), kun taas artikkeli käsittelee yksityiskohtaisia henkilöstöetujen muutoksia.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia, mutta ne ovat luonteeltaan yleisiä ohjelmia tai raportteja, eivätkä ne vastaa artikkelin uutismaisia yksityiskohtia.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** tämän lähdeaineiston perusteella. Se on jopa ristiriidassa Lähteen 2 kanssa. On huomioitava, että lähteet ovat katkelmia, mutta ne eivät tarjoa tukea artikkelin väitteille. Artikkeli viittaa Aamulehteen, jota ei ole mukana vertailulähteissä."
+    }
+  }
+}
