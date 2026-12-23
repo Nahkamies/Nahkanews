@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-tyottomien-maara-kasvoi-leppavirralla-marraskuussa",
+  "title": "Työttömien määrä kasvoi Leppävirralla marraskuussa",
+  "summary": "Leppävirralla oli marraskuussa 384 työttömää työnhakijaa, mikä on 40 henkilöä enemmän kuin lokakuussa, mutta 20 henkilöä vähemmän kuin vuosi sitten. Itä-Suomen elinvoimakeskuksen mukaan kunnan pitkäaikaistyöttömyys kasvoi suhteellisesti kolmanneksi eniten Pohjois-Savon kunnista.",
+  "created_at": "2026-12-23T03:02:46Z",
+  "date": "2026-12-23",
+  "time": "02:00",
+  "published_at": "2026-12-23T02:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_3b15ce67.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "02:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3289877599&src=rss",
+      "text": "Työttömiä on Leppävirralla enemmän kuin lokakuussa, mutta vähemmän kuin vuosi sitten\nLeppävirran pitkäaikaistyöttömyys kasvoi suhteellisesti kolmanneksi eniten Pohjois-Savon kunnista.\nTyöttömien määrä kasvoi Leppävirralla marraskuussa edelliskuuhun verrattuna. Itä-Suomen elinvoimakeskuksen mukaan työttömiä työnhakijoita oli 384, mikä on 40 enemmän kuin lokakuussa mutta 20 vähemmän kuin vuotta aiemmin.\nVain tilaajille",
+      "original_title": "Työttömiä on Leppävirralla enemmän kuin lokakuussa, mutta vähemmän kuin vuosi sitten (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-23_3b15ce67.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tilastollisia tietoja työttömyyden kehityksestä ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tilastollisia tietoja työttömyyden kehityksestä ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      },
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Leppävirran työttömien määrä kasvoi marraskuussa lokakuuhun verrattuna.",
+        "Työttömiä työnhakijoita oli Leppävirralla marraskuussa 384.",
+        "Työttömien määrä oli marraskuussa 40 henkilöä enemmän kuin lokakuussa.",
+        "Työttömien määrä oli marraskuussa 20 henkilöä vähemmän kuin vuotta aiemmin.",
+        "Leppävirran pitkäaikaistyöttömyys kasvoi suhteellisesti kolmanneksi eniten Pohjois-Savon kunnista."
+      ],
+      "queries": [
+        "Leppävirta työttömien määrä marraskuu",
+        "Leppävirta työttömyystilastot marraskuu",
+        "Leppävirta työttömyyden kehitys 2023 2024",
+        "Pohjois-Savo pitkäaikaistyöttömyys kunnat vertailu"
+      ],
+      "results": [
+        {
+          "title": "Nuorten työttömyys kasvoi marraskuussa yli viisi ...",
+          "url": "https://www.hs.fi/visio/art-2000012496194.html",
+          "snippet": "1 day ago · Työllisten määrä kasvoi marraskuussa vuoden takaiseen verrattuna, käy ilmi Tilastokeskuksen työvoimatutkimuksesta. Työttömiä taas oli lähes saman verran vuoden takaiseen nähden. Nuorten 15–24-vuotiaiden työttömien osuus työvoimasta oli 25,7 prosenttia, mikä oli 5,2 prosentti ..."
+        },
+        {
+          "title": "Keski-Suomen työttömyys marraskuussa 14,8 % - sttinfo.fi",
+          "url": "https://www.sttinfo.fi/tiedote/72610691/keski-suomen-tyottomyys-marraskuussa-148-percent?lang=fi",
+          "snippet": "1 day ago · Tämä on 1 102 (6,2 %) enemmän kuin vuotta aikaisemmin vastaavana ajankohtana. Keski-Suomen työttömyysaste oli marraskuun lopussa 14,8 %. Koko maassa se oli 12,1 %. Keski-Suomen kunnissa työttömien työnhakijoiden määrä väheni edellisen vuoden vastaavaan ajankohtaan verrattuna Karstulassa, Keuruulla, Kinnulassa, Multialla ja ..."
+        },
+        {
+          "title": "Työllisiä enemmän ja työttömiä lähes saman verran ...",
+          "url": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8",
+          "snippet": "Työttömien määrä lähes ennallaan edellisvuoteen verrattuna 15–74-vuotiaita työttömiä oli vuoden 2026 marraskuussa 274 000 (virhemarginaali ±26 000), mikä oli lähes saman verran kuin vuosi sitten. Työttömiä miehiä oli 157 000 ja työttömiä naisia 117 000."
+        },
+        {
+          "title": "Työllisiä lähes saman verran ja työttömiä enemmän ...",
+          "url": "https://stat.fi/fi/julkaisu/cm0xphcme0gyk07w3hpeu8m25",
+          "snippet": "Nov 1, 2025 · 15–74-vuotiaiden kausitasoittamaton työttömyysaste, eli työttömien osuus työvoimasta, oli marraskuussa 9,7 %, kun se vuotta aiemmin oli 8,1 %. Miesten työttömyysaste oli 10,2 %, mikä oli 2,0 prosenttiyksikköä enemmän kuin vuosi sitten."
+        },
+        {
+          "title": "Palvelutiedote - tyollisyyskatsaus.fi",
+          "url": "https://www.tyollisyyskatsaus.fi/graph/tkat/tkat.aspx",
+          "snippet": "PDF files of the Employment Bulletins are available on Job Market Finland."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väittämät Leppävirran työttömyysluvuista.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet käsittelevät eri maantieteellisiä alueita (Koko Suomi, Keski-Suomi) tai eri aikajänteitä.\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy vain Leppävirralla, kun taas lähteet tarjoavat laajempia tilastoja valtakunnallisesta ja alueellisesta työllisyystilanteesta sekä nuorten työttömyydestä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat osittain ristiriitaisia tai kuvaavat eri mittareita. Lähde 1 ja 3 sanovat työttömien määrän olevan lähes ennallaan, kun taas Lähde 4 kertoo työttömien määrän kasvaneen. Lisäksi Lähde 3 mainitsee vuosiluvun 2026, mikä viittaa virheeseen tai ennusteeseen.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella, koska lähteet eivät sisällä tietoa Leppävirrasta. Artikkeli viittaa Itä-Suomen elinvoimakeskukseen, mutta tätä lähdettä ei ole mukana vertailussa. Artikkeli vaikuttaa paikalliselta uutiselta, jota yleiset tilastot eivät suoraan vahvista tai kumoa."
+    }
+  }
+}
