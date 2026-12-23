@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-ohjeita-aidon-joulukuusen-hoitoon-ja-sailyvyyden",
+  "title": "Ohjeita aidon joulukuusen hoitoon ja säilyvyyden varmistamiseen",
+  "summary": "Aidon joulukuusen pitämiseksi vihreänä ja neulasten putoamisen estämiseksi joulunpyhien yli on ratkaisevaa huolehtia riittävästä vedensaannista, oikeasta sulatuksesta sekä sopivasta sijoituspaikasta.",
+  "created_at": "2026-12-23T13:08:33Z",
+  "date": "2026-12-23",
+  "time": "10:26",
+  "published_at": "2026-12-23T10:26:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_e954db81.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "10:26",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3290043766&src=rss",
+      "text": "Näillä ohjeilla joulukuusi säilyy kauniina pyhien yli\nJoulukuusen hoidosta riittää erilaisia neuvoja ja uskomuksia. Tärkeintä kuusen säilymiselle on kuitenkin riittävä vedensaanti, oikea sulatus ja sopiva sijoituspaikka.\nAidon joulukuusen hoidosta riittää keskusteltavaa niin työpaikkojen kahvipöydissä kuin perheiden kesken. Monessa kodissa on omat, vuosien varrella hyväksi havaitut keinonsa, joilla kuusi pyritään pitämään vihreänä ja neulaset oksissa joulunpyhien yli.\nVain tilaajille",
+      "original_title": "Näillä ohjeilla joulukuusi säilyy kauniina pyhien yli (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-23_e954db81.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen opas, joka tarjoaa käytännön ohjeita joulukuusen hoitoon.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen opas, joka tarjoaa käytännön ohjeita joulukuusen hoitoon."
+    },
+    "wikipedia": [
+      {
+        "title": "Finland national football team",
+        "url": "https://en.wikipedia.org/wiki/Finland_national_football_team"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Riittävä vedensaanti on tärkeää joulukuusen säilymiselle.",
+        "Oikea sulatus on tärkeää joulukuusen säilymiselle.",
+        "Sopiva sijoituspaikka on tärkeää joulukuusen säilymiselle."
+      ],
+      "queries": [
+        "joulukuusen kastelu ja säilyvyys",
+        "joulukuusen sulattaminen ohjeet",
+        "joulukuusen sijoituspaikka ja säilyvyys"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

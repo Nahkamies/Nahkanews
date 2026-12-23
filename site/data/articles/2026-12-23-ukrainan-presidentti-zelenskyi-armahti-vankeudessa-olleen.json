@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-ukrainan-presidentti-zelenskyi-armahti-vankeudessa-olleen",
+  "title": "Ukrainan presidentti Zelenskyi armahti vankeudessa olleen suomalaisen avustustyöntekijän",
+  "summary": "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut Roope Mustosen, joka oli yli vuoden tutkintavankeudessa Pultavassa. Mustonen oli tuomittu neljän vuoden vankeuteen toukokuussa 2025 tapahtuneesta liikenneonnettomuudesta, jossa ihminen kuoli. Armahdusta puolsivat useat suomalaiset ja ukrainalaiset poliitikot sekä Euroopan parlamentin jäsen Pekka Toveri. Mustonen palautetaan Suomeen Suomen Kiovan-lähetystön avustuksella, vaikka hänellä on edelleen maksuvelvoitteita onnettomuuden uhrin leskelle.",
+  "created_at": "2026-12-23T13:05:54Z",
+  "date": "2026-12-23",
+  "time": "14:30",
+  "published_at": "2026-12-23T14:30:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-23_79d1fa5a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-23",
+      "time": "14:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290045649&src=rss",
+      "text": "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän Roope Mustosen.\nMustosen perhe ja asianajaja ovat saaneet vahvistuksen armahduksesta Suomen Kiovan-lähetystöltä. Sitä ei ole vielä julkaistu presidentin verkkosivuilla.\nToukokuussa 2025 Mustonen törmäsi Harkovan ja Pultavan läheisellä tiellä autoaan ajoradalla tutkineeseen mieheen, joka kuoli saamiinsa vammoihin myöhemmin sairaalassa.\nMustosen rikosasiaa puitiin eri asteen oikeuslaitoksissa yli vuoden, ja koko sen ajan suomalainen oli Pultavassa tutkintavankeudessa.\nMarraskuussa muutoksenhakutuomioistuin vahvisti neljän vuoden vankeustuomion. Sen jälkeen Mustonen siirrettiin parakkityyppiseen vankilaan, jossa on vapaammat olot kuin tutkinavankilassa.\nArmahdusta puolsivat useat poliitikot\nYle tavoitti Roope Mustosen isän Mika Mustosen puhelimitse. Perhe oli juuri kokoontunut Pohjois-Savoon viettämään joulua suvun piirissä, kun tuli tieto armahduksesta.\n– Tämä on kieltämättä paras joululahja ikinä, Mika Mustonen sanoo.\nKun ensimmäisen asteen tuomio vahvistui muutoksenhakutuomioistuimessa, Roope Mustonen haki siirtoa Suomeen ja armahdusta. Erillisen armahdushakemuksen lähettivät Ukrainan presidentille myös Mustosen asianajaja Myhailo Tarasenko ja Euroopan parlamentin jäsen Pekka Toveri (kok.).\nRoopen isä Mika Mustonen keräsi puoltokirjeitä armahdushakemuksiin. Armahdusta puolsivat useat suomalaiset ja ukrainalaiset poliitikot sekä Ukrainan asevoimien sotilas.\nTarasenko kertoi Ylelle, että alustavan suunnitelman mukaan hän hakee Mustosen huomenna vankilasta. Sen jälkeen Suomen lähetystön työntekijät toimittavat Mustosen ensin Kiovaan ja sen jälkeen takaisin Suomeen.\n– Roopelle jää vielä maksuvelvoitteita leskelle, mutta se ei ole este kotiinpaluulle. Hän on nyt vapaa henkilö, Tarasenko vahvistaa.",
+      "original_title": "Suomalainen avustustyöntekijä armahdettu Ukrainassa – perhe: ”Paras joululahja” (Yle)",
+      "file": "highfiukraina_2026-12-23_79d1fa5a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta armahduksesta ja sen taustoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta armahduksesta ja sen taustoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Pasi Mustonen",
+        "url": "https://en.wikipedia.org/wiki/Pasi_Mustonen"
+      },
+      {
+        "title": "Jouko Autero award",
+        "url": "https://en.wikipedia.org/wiki/Jouko_Autero_award"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän Roope Mustosen.",
+        "Roope Mustonen törmäsi toukokuussa 2025 Harkovan ja Pultavan läheisellä tiellä mieheen, joka kuoli myöhemmin sairaalassa.",
+        "Mustonen oli yli vuoden tutkintavankeudessa Pultavassa.",
+        "Muutoksenhakutuomioistuin vahvisti marraskuussa Mustosen neljän vuoden vankeustuomion.",
+        "Suomen Kiovan-lähetystö on vahvistanut armahduksen Mustosen perheelle ja asianajajalle."
+      ],
+      "queries": [
+        "Volodymyr Zelenskyi Roope Mustonen pardon",
+        "Roope Mustonen car accident Kharkiv Poltava 2025",
+        "Roope Mustonen detention Poltava Ukraine",
+        "Roope Mustonen court sentence Ukraine",
+        "Finland Embassy Kyiv Roope Mustonen pardon"
+      ],
+      "results": [
+        {
+          "title": "Volodymyr Zelenskyy - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+          "snippet": "During the early peace negotiations, Zelenskyy demanded a ceasefire and Russian withdrawal, said he was willing to discuss Ukraine becoming a neutral country if given \"real\" security guarantees, and was willing to negotiate the status of Crimea and Donbas."
+        },
+        {
+          "title": "Yle: Zelenskyi armahti suomalaisen Roope Mustosen",
+          "url": "https://www.ksml.fi/uutissuomalainen/10071353",
+          "snippet": "13 hours ago · Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän Roope Mustosen, Yle kertoo."
+        },
+        {
+          "title": "Kampen har börjat för att flytta Roope från Ukraina",
+          "url": "https://www.hbl.fi/finland/kampen-har-borjat-for-att-flytta-roope-fran-ukraina/",
+          "snippet": "Nov 18, 2026 · Ukrainsk domstol har fastställt den finländska hjälparbetaren Roope Mustonens dom: fyra års fängelse. Nu kan processen för att få honom till Finland börja. Den kan ändå bli längre än vad han och föräldrarna hoppats på."
+        },
+        {
+          "title": "Suomalainen avustustyöntekijä armahdettu Ukrainassa",
+          "url": "https://yle.fi/a/74-20263895",
+          "snippet": "13 hours ago · Asianajajan on tarkoitus hakea Mustonen pois vankilasta huomenna. Kuuntele juttu 2:12 Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän Roope Mustosen. Mustosen perhe ja asianajaja ovat saaneet vahvistuksen armahduksesta Suomen Kiovan-lähetystöltä. Sitä ei ..."
+        },
+        {
+          "title": "Finnish volunteer's prison sentence upheld in Ukraine",
+          "url": "https://hromadske.ua/en/society/274334-ukrainian-appeals-court-upholds-finnish-volunteers-four-year-sentence-over-fatal-crash",
+          "snippet": "Nov 13, 2026 · A Ukrainian appeals court has upheld the four-year prison sentence of Finnish aid volunteer Roope Mustonen, convicted over a traffic collision that killed a Ukrainian Security Service (SBU) colonel in May 2025."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 2 ja 4 vahvistavat presidentti Zelenskyin armahtaneen Roope Mustosen sekä tiedon kulun Suomen Kiovan-lähetystön kautta. Lähteet 3 ja 5 tukevat tietoa neljän vuoden vankeustuomiosta ja toukokuussa 2025 tapahtuneesta liikenneonnettomuudesta.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa, mutta lähteiden 3 ja 5 päivämäärät (vuosi 2026) ovat ristiriidassa artikkelin aikajanan kanssa, jossa tapahtumat sijoittuvat vuoteen 2025 ja joulun aikaan.\n3. **Puutokset:** Lähde 5 mainitsee tarkemman yksityiskohdan, jota alkuperäinen artikkeli ei kerro: onnettomuudessa menehtynyt mies oli Ukrainan turvallisuuspalvelun (SBU) eversti.\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä Mustosen kohtalosta ja oikeusprosessista, vaikka niiden aikaleimat vaihtelevat. Lähde 1 on epäolennainen, sillä se käsittelee yleisesti Zelenskyin rauha-aloitteita.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se on yksityiskohtainen ja sen keskeiset väittämät (armahdus, tuomio, onnettomuus) saavat vahvistusta useista muista lähteistä."
+    }
+  }
+}

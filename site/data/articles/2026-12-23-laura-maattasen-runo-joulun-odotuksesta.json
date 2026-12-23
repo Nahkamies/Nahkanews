@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-laura-maattasen-runo-joulun-odotuksesta",
+  "title": "Laura Määttäsen runo joulun odotuksesta",
+  "summary": "Uutis-Jousi on julkaissut lukija Laura Määttäsen kirjoittaman runon, jossa kuvataan joulun odotusta, valojen syttymistä koteihin ja hautausmaalle sekä toivetta lumisesta säästä.",
+  "created_at": "2026-12-23T13:08:19Z",
+  "date": "2026-12-23",
+  "time": "12:05",
+  "published_at": "2026-12-23T12:05:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_9146823b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3290040152&src=rss",
+      "text": "Lukijan runo | Joulun odotus Laura Määttänen Tänään 14:05 Kuuntele juttu Kuuntelu epäonnistui. Päivitä sivu ja yritä uudelleen. Ikkunoissa palaa värikkäät valot, silmissä tuikkii elämän ilo. Joulu pian on täällä, valkoinen maa olis hiljainen toive. Kynttilät syttyy kodeissa, hautausmaalla. Juhla hiljaa saapuu, kirkossa virsi jo soi. Virvatuli",
+      "original_title": "Lukijan runo | Joulun odotus (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-23_9146823b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on lukijan lähettämä runo, joka on luonteeltaan subjektiivinen ja taiteellinen ilmaisu.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on lukijan lähettämä runo, joka on luonteeltaan subjektiivinen ja taiteellinen ilmaisu."
+    },
+    "wikipedia": [
+      {
+        "title": "Malla Malmivaara",
+        "url": "https://en.wikipedia.org/wiki/Malla_Malmivaara"
+      },
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Laura Määttänen on kirjoittanut runon \"Joulun odotus\"."
+      ],
+      "queries": [
+        "Laura Määttänen runo Joulun odotus"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
