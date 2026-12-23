@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-leppavirran-vakiluvun-lasku-on-hidastunut",
+  "title": "Leppävirran väkiluvun lasku on hidastunut",
+  "summary": "Leppävirran väkiluku oli marraskuun lopussa 8 882 asukasta, mikä on 42 henkilöä vähemmän kuin vuoden alussa. Väestön vähenemistä on hillinnyt muuttovoitto, vaikka tammi-marraskuun aikana syntyneiden määrä (49) jäi selvästi kuolleiden määrän (123) alapuolelle.",
+  "created_at": "2026-12-23T10:09:19Z",
+  "date": "2026-12-23",
+  "time": "09:00",
+  "published_at": "2026-12-23T09:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_85bcb48c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "09:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3289986786&src=rss",
+      "text": "Leppävirran väkiluku vähenee viime vuotta hitaammin\nKunnassa syntyi tammi-marraskuussa 49 lasta ja kuoli 123 ihmistä.\nMuuttovoitto on hillinnyt väestön vähenemistä Leppävirralla. Marraskuun lopussa kunnassa oli 8 882 asukasta eli 42 vähemmän kuin vuodenvaihteessa.\nVain tilaajille",
+      "original_title": "Leppävirran väkiluku vähenee viime vuotta hitaammin (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-23_85bcb48c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tilastollisia tietoja väkiluvun kehityksestä ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tilastollisia tietoja väkiluvun kehityksestä ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Leppävirrassa syntyi tammi-marraskuussa 49 lasta.",
+        "Leppävirrassa kuoli tammi-marraskuussa 123 ihmistä.",
+        "Leppävirralla oli marraskuun lopussa 8 882 asukasta.",
+        "Leppävirran väkiluku oli marraskuun lopussa 42 henkilöä pienempi kuin vuodenvaihteessa."
+      ],
+      "queries": [
+        "Leppävirta syntyneet tammi-marraskuu",
+        "Leppävirta kuolleet tammi-marraskuu",
+        "Leppävirta väkiluku marraskuun loppu",
+        "Leppävirta väkiluvun muutos vuodenvaihteesta marraskuuhun"
+      ],
+      "results": [
+        {
+          "title": "Syntyneet - Tilastokeskus",
+          "url": "https://stat.fi/fi/tilasto/synt",
+          "snippet": "Apr 5, 2022 · Syntyneet-tilasto kuvaa syntyneiden määrää ja syntyvyyttä eri taustamuuttujien mukaan. Tilastossa on tietoja elävänä ja kuolleena syntyneistä lapsista, joiden äiti asuu synnytyksen ajankohtana vakinaisesti Suomessa. Tiedot saadaan väestötietojärjestelmästä ja julkaistaan kerran vuodessa."
+        },
+        {
+          "title": "SSHY - Leppävirta , Syntyneet, 1798-1850 - Kuva 335",
+          "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/leppavirta/syntyneet_1798-1850_tk2087/335.htm",
+          "snippet": "SSHY - Leppävirta , Syntyneet, 1798-1850 - Kuva 335"
+        },
+        {
+          "title": "SSHY - Leppävirta , Syntyneet, 1798-1850 - Kuva 332",
+          "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/leppavirta/syntyneet_1798-1850_tk2087/332.htm",
+          "snippet": "SSHY - Leppävirta , Syntyneet, 1798-1850 - Kuva 332"
+        },
+        {
+          "title": "Leppävirta – SshyWiki",
+          "url": "https://www.sukuhistoria.fi/wiki/index.php/Leppävirta",
+          "snippet": "Syntyneet ja kastetut (1762-1797) Vihityt (1780-1797) Kuolleet ja haudatut (1766-1797) Historiaa Erotettiin Kuopion pitäjästä (Tavisalmesta) vuonna 1639, joskin monet uuden pitäjän kylistä olivat kuuluneet hallinnollisesti Rantasalmen pitäjään. Leppävirran kirkkoherrat Ruotsin vallan aikana Matthias Henrici Montanus (1639-1676)"
+        },
+        {
+          "title": "Elinvoimaa, hyvinvointia ja puhdasta kasvua. - Leppävirta",
+          "url": "https://leppavirta.fi/",
+          "snippet": "Dec 7, 2026 · Tervetuloa Leppävirran kunnan kotisivuille. Täältä löydät tietoa palveluistamme, tapahtumistamme ja ajankohtaisista asioista."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus annetuista teksteistä:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteet eivät sisällä nykyajan väestötilastoja, joten ne eivät ole suorassa ristiriidassa artikkelin lukujen kanssa, mutta ne eivät vahvista niitä.\n3. **Puuttuvat tiedot:** Alkuperäisessä artikkelissa mainitut tarkat luvut (syntyneet, kuolleet, asukasluku) puuttuvat kokonaan lähteistä. Lähteet 2, 3 ja 4 käsittelevät historiallisia arkistoja (1700- ja 1800-luvut), eivät nykyhetkeä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne ovat erillisiä tietolähteitä (Tilastokeskus, SSHY, kunnan sivut), mutta ne eivät käsittele samaa asiaa kuin uutisartikkeli.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella todentaa. Annetut verkkolähteet ovat täysin epärelevantteja nykyisen väestökehityksen tarkistamiseen, sillä ne keskittyvät joko yleiseen tilastoinnin kuvaukseen, historiallisiin kirkonkirjoihin tai kunnan etusivulle. Artikkeli itsessään vaikuttaa tyypilliseltä paikallisuutiselta, mutta tarjotut lähteet eivät tue sen sisältöä."
+    }
+  }
+}

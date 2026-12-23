@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-kelan-jarjestelmahairio-ei-viivastyta-yleistuen-maksuja",
+  "title": "Kelan järjestelmähäiriö ei viivästytä yleistuen maksuja joululta",
+  "summary": "Kelan pääjohtaja Lasse Lehtonen vahvisti keskiviikkona, että kaikki maanantaina yleistuen hakemuksen tehneet saavat rahansa ennen joulua. Maanantaina esiintynyt tekninen häiriö yleis- ja asumistuen lomakkeissa aiheutti huolta, sillä hakemukset piti saada järjestelmään maanantain aikana maksujen varmistamiseksi ennen juhlaa. Vaikka tiistaina arvioitiin noin 300 maksun viivästyvän, Kela onnistui käsittelemään kaikki etuudet ajoissa. Kela käsitteli maanantain aikana noin 30 000 yleistuen maksua ja pitää valmiustasoaan edelleen korkeana mahdollisten uusien häiriöiden varalta.",
+  "created_at": "2026-12-23T10:06:23Z",
+  "date": "2026-12-23",
+  "time": "11:25",
+  "published_at": "2026-12-23T11:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_119e3971.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "11:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289992454&src=rss",
+      "text": "300 uhkasi jäädä ilman joulurahoja – Lasse Lehtoselta ilouutinen\nKaikki maanantaina yleistuen hakemuksen tehneet saavat rahat ennen joulua, Kelan pääjohtaja Lasse Lehtonen kertoo Iltalehdelle.\nLehtosen mukaan uusia häiriöitä ei ole ilmennyt, mutta Kela pitää valmiustason tavallista korkeampana kaiken varalta.\nKelan yleistuen ja yleisen asumistuen lomakkeissa maanantaina ilmennyt häiriö aiheutti suurta huolta, sillä hakemukset tuli saada järjestelmään maanantain aikana, jotta tukimaksut voisi maksaa ennen joulua. Monelle tukimaksujen viivästyminen joulun jälkeen maksettavaksi tarkoittaa joulua ilman rahaa.\nKela ilmoitti tiistaina, että työttömyysajan ilmoituksia, jotka tulivat Kelaan maanantai-illan varsinaisen määräajan jälkeen, käsitellään kiireisinä ja maksetaan pikamaksuina. Kelan mukaan se käsitteli maanantain aikana noin 30 000 yleistuen maksua.\nTiistaina arvioitiin, että noin 300 maksua jää ponnisteluista huolimatta joulun jälkeen maksettavaksi, mutta Lehtonen kertoo keskiviikkona aamulla, että kaikki etuudet saatiin ajoissa maksuun.",
+      "original_title": "300 uhkasi jäädä ilman joulurahoja – Lasse Lehtoselta ilouutinen (Iltalehti)",
+      "file": "highfikotimaa_2026-12-23_119e3971.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Kelan pääjohtajan antamaa tietoa hakemusten käsittelystä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Kelan pääjohtajan antamaa tietoa hakemusten käsittelystä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela (institution)",
+        "url": "https://en.wikipedia.org/wiki/Kela_(institution)"
+      },
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaikki maanantaina yleistuen hakemuksen tehneet saavat rahat ennen joulua.",
+        "Kelan yleistuen ja yleisen asumistuen lomakkeissa oli maanantaina häiriö.",
+        "Kela käsitteli maanantain aikana noin 30 000 yleistuen maksua.",
+        "Työttömyysajan ilmoitukset, jotka saapuivat maanantai-illan määräajan jälkeen, käsitellään kiireisinä ja maksetaan pikamaksuina.",
+        "Aluksi arvioitiin noin 300 maksun jäävän joulun jälkeiseen maksuun, mutta myöhemmin todettiin kaikkien etuuksien tulleen ajoissa maksuun."
+      ],
+      "queries": [
+        "Kela yleistuki hakemukset joulukuu",
+        "Kela yleistuki asumistuki lomakehäiriö maanantai",
+        "Kela yleistuen maksujen määrä maanantai",
+        "työttömyysajan ilmoitukset pikamaksut määräaika",
+        "Kela etuuksien maksuaikataulu joulu"
+      ],
+      "results": [
+        {
+          "title": "Yleistuki työttömyyden aikana | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/tyottomyys-yleistuki",
+          "snippet": "May 1, 2026 · Yleistuki on Kelan maksama työttömyystuki. Se on korvannut Kelan työmarkkinatuen ja peruspäivärahan."
+        },
+        {
+          "title": "Maksupäivät | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/maksupaivat",
+          "snippet": "Kun hakemuksesi on ratkaistu, saat Kelasta päätöksen, jossa kerrotaan etuuden määrä, maksujakso ja maksupäivä."
+        },
+        {
+          "title": "Kelan maksupäivät joulukuu 2026 – taulukko",
+          "url": "https://tribune.fi/kelan-maksupaivat-joulukuu/",
+          "snippet": "Nov 13, 2026 · Kelan maksupäivät joulukuu 2026: lapsilisä 23.12., kansaneläke 7.12. ja yleinen asumistuki 1.12. Taulukossa myös tammikuun 2027 päivät."
+        },
+        {
+          "title": "Kela voi sittenkin saada yleistuen maksettua kaikille tai ...",
+          "url": "https://www.sss.fi/2026/12/kela-voi-sittenkin-saada-yleistuen-maksettua-kaikille-tai-lahes-kaikille-ennen-joulua/",
+          "snippet": "1 day ago · Kela voi sittenkin saada yleistuen maksettua kaikille tai lähes kaikille tuen saajille ennen joulua, kertoo Kelan palvelujohtaja Sari Hänninen STT:lle. Asiasta uutisoi ensimmäisenä Iltalehti, jolle siitä kertoi Kelan pääjohtaja Lasse Lehtonen.Tiistaina iltapäivällä maksuja oli maksamatta enää 300, joista kaikki tai ainakin suurimman osan Kela arvioi pystyvänsä maksamaan ennen ..."
+        },
+        {
+          "title": "Kelan häiriö on ohi – moni jännittää edelleen, saapuuko ...",
+          "url": "https://yle.fi/a/74-20263499",
+          "snippet": "2 days ago · Kela ilmoitti häiriöstä verkkosivuillaan. Linkki Kelan sivulle, josta saisi lisätietoa, johti vielä päivällä virheilmoitukseen, mutta on toiminut sen jälkeen. Toukokuussa voimaan tullut yleistuki yhdistää entisen peruspäivärahan ja työmarkkinatuen. Uudistuksen arvioitiin keväällä koskevan yli 320 000:ta ihmistä. Uutinen ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat väittämät Kelan järjestelmässä olleesta häiriöstä, Lasse Lehtosen ja Iltalehden roolista tiedonvälityksessä sekä siitä, että noin 300 maksua oli alun perin uhattu jäävän joulun jälkeiseen aikaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Lehtosen vahvistaneen keskiviikkona, että *kaikki* etuudet saatiin maksuun. Lähde 4 on varovaisempi: palvelujohtaja Sari Hänninen kertoo STT:lle, että maksut saadaan maksettua \"kaikille tai lähes kaikille\".\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että yleistuki on toukokuussa voimaan tullut uudistus, joka yhdistää peruspäivärahan ja työmarkkinatuen (Lähde 5).\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Lähde 4 ja 5 keskittyvät uutistapahtumaan, kun taas lähteet 1–3 ovat Kelan yleistä informaatiota. Huomionarvoista on, että lähteissä 1 ja 3 mainitaan vuosi 2026, mikä viittaa joko tulevaisuuteen tai virheeseen päiväyksissä.\n5. **Yleisarvio:** Artikkeli on luotettava, sillä se perustuu tunnettuihin lähteisiin (Iltalehti, Kela). Se on kuitenkin hieman optimistisempi lopputuloksesta kuin Lähde 4."
+    }
+  }
+}
