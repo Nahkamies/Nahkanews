@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T22:07:03Z",
-  "count": 1942,
+  "generated_at": "2026-12-23T23:03:10Z",
+  "count": 1945,
   "articles": [
+    {
+      "id": "2026-12-24-spacex-rajoitti-starlink-palvelun-kayttoa-ukrainassa",
+      "title": "SpaceX rajoitti Starlink-palvelun käyttöä Ukrainassa droonien ohjaamisen vuoksi",
+      "summary": "Elon Muskin johtama SpaceX on rajoittanut Starlink-satelliittiyhteyksien käyttöä Ukrainassa lokakuusta alkaen, koska maa käytti järjestelmää droonisodankäyntiin vastoin sopimusehtoja. Rajoitukset koskevat erityisesti Starshield-palveluita ja ne on toteutettu asettamalla päätelaitteille fyysisen liikkumisnopeuden rajoituksia, mikä vaikeuttaa lennokkien ohjausta Venäjän miehittämillä alueilla. Ukraina kiistää saaneensa varoituksia väärinkäytöistä ja korostaa yhteyksien tärkeyttä puolustukselle, kun taas Yhdysvaltain kongressi on aloittanut tutkinnan maan riippuvuudesta SpaceX:stä. Tilanteen seurauksena SpaceX pyrkii siirtämään sotilaskäytön päätösvallan Yhdysvaltain hallitukselle rakentamalla erillistä Space Data Network -verkostoa.",
+      "date": "2026-12-24",
+      "time": "00:06",
+      "published_at": "2026-12-24T00:06:00",
+      "created_at": "2026-12-23T23:02:05Z",
+      "category": "Ukraina",
+      "source_names": [
+        "Ukraina"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-24-romania-syyttaa-venajaa-iskujen-tekemisesta-naton",
+      "title": "Romania syyttää Venäjää iskujen tekemisestä Naton aluevesille Mustallamerellä",
+      "summary": "Romania syyttää Venäjää Krimiltä laukaistujen droonien iskuista kolmeen kauppa-alukseen Romanian aluevesillä, mikä on osa Venäjän kiihdyttämää eskalaatiota Mustallamerellä. Samaan aikaan Venäjä teki massiivisen iskun Kiovaan juuri ennen joulunajan tulitaukoa, jolloin muun muassa Punaisen Ristin pääkonttori syttyi tuleen. Ukrainan presidentti Volodymyr Zelenskyi kertoi varoittaneensa Yhdysvaltain presidentti Donald Trumpia hyökkäyksestä, ja professori Veli-Pekka Tynkkynen arvioi Venäjän rohkaistuneen toimintaan Trumpin puheiden ja Euroopan riittävän heikon reagoinnin vuoksi. Mustastamerestä on tullut erittäin vaarallinen vesireitti, jossa on isketty jo yli 570 alukseen.",
+      "date": "2026-12-24",
+      "time": "00:05",
+      "published_at": "2026-12-24T00:05:00",
+      "created_at": "2026-12-23T23:02:41Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
     {
       "id": "2026-12-23-suomi-esti-venajan-varjolaivastoon-kuuluvan-tankkerin",
       "title": "Suomi esti Venäjän varjolaivastoon kuuluvan tankkerin suunnitteleman merikaapelirikon Suomenlahdella",
@@ -213,6 +243,21 @@
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-23-hartauspoiminta-muistuttaa-joulun-sanoman-keskittymisesta",
+      "title": "Hartauspoiminta muistuttaa joulun sanoman keskittymisestä rakkauteen ja riittävyyteen täydellisyyden sijaan",
+      "summary": "Matti ja Liisa pohtivat hartaudessaan joulun tuomia paineita, kuten täydellisyyden tavoittelua, taloudellisia huolia ja yksinäisyyttä, jotka voivat aiheuttaa ahdistusta erityisesti lapsiperheissä ja nuorilla. Tekstissä korostetaan, että Jeesuksen syntymä vaatimattomissa olosuhteissa opettaa, ettei juhlan ydin ole täydellisyydessä vaan Jumalan rakkaudessa ja läsnäolossa keskeneräisyyden keskellä. Kirjoittajat kehottavat joulun viettäjiä höllentämään vaatimuksiaan, antamaan toisilleen aikaa ja huomioimaan yksinäiset, muistuttaen jokaisen olevan tärkeä ja rakastettu.",
+      "date": "2026-12-23",
+      "time": "22:00",
+      "published_at": "2026-12-23T22:00:00",
+      "created_at": "2026-12-23T23:03:10Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "MIELIPIDE"
     },
     {
       "id": "2026-12-23-helsingin-hovioikeus-velvoittaa-tapahtumajarjestajan",
