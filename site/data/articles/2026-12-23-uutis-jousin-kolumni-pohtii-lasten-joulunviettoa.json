@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-uutis-jousin-kolumni-pohtii-lasten-joulunviettoa",
+  "title": "Uutis-Jousin kolumni pohtii lasten joulunviettoa aikuisten riitojen keskellä",
+  "summary": "Uutis-Jousin sivulause-kolumnissa pohditaan joulun perinteistä merkitystä rauhoittumisen ja läheisten ihmissuhteiden vahvistamisen aikana. Tekstissä korostetaan toivetta siitä, että jokainen lapsi voisi viettää joulun turvallisesti ilman pelkoa aikuisten välisistä riidoista.",
+  "created_at": "2026-12-23T17:15:55Z",
+  "date": "2026-12-23",
+  "time": "16:00",
+  "published_at": "2026-12-23T16:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_fbcd6d36.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "16:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3290106922&src=rss",
+      "text": "Sivulauseet Kunpa jokainen lapsi saisi viettää joulun ilman pelkoa aikuisten riidoista\nJoulua pidetään perinteisesti rauhoittumisen ja yhdessäolon aikana, jolloin vapaapäivät mahdollistavat yhteisen ajan rakkaiden kanssa. Monille joulu tarjoaa tilaisuuden pysähtyä kiireisen arjen keskellä ja vahvistaa läheisiä ihmissuhteita.\nVain tilaajille",
+      "original_title": "Sivulauseet | Kunpa jokainen lapsi saisi viettää joulun ilman pelkoa aikuisten riidoista (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-23_fbcd6d36.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kirjoitettu toiveellisella ja arvottavalla sävyllä, ja otsikon muotoilu viittaa kolumnistiseen pohdiskeluun.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kirjoitettu toiveellisella ja arvottavalla sävyllä, ja otsikon muotoilu viittaa kolumnistiseen pohdiskeluun."
+    },
+    "wikipedia": [
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tekstissä ei esitetä konkreettisia, todennettavissa olevia väittämisiä, vaan se sisältää ainoastaan yleisiä mielipiteitä ja pohdintoja joulun perinteistä."
+      ],
+      "queries": [
+        "Since the provided text states that there are no concrete, verifiable claims to extract, there are no search queries to generate."
+      ],
+      "results": [
+        {
+          "title": "Claim Evaluation Guidelines | PDF | Parody | Medicare (United ...",
+          "url": "https://www.scribd.com/document/660811488/CR-Claims-Experiment-Task-2-Guidelines-V-lf",
+          "snippet": "It describes a multi-question process for identifying the central claim of a document, evaluating suggested claims, searching for evidence, and assessing the trustworthiness and accuracy of claims and evidence."
+        },
+        {
+          "title": "Atomic Claim Extraction Prompt Template | Prompt Playbook",
+          "url": "https://inferensys.com/prompts/fact-checking-and-claims-verification-prompts/claim-extraction-and-decomposition/atomic-claim-extraction-prompt-template",
+          "snippet": "This prompt is built for verification pipeline engineers who need to transform unstructured source text into a structured list of atomic, independently verifiable claims."
+        },
+        {
+          "title": "V S : Evaluating the factuality of veriable claims in long ...",
+          "url": "https://aclanthology.org/2024.findings-emnlp.552.pdf",
+          "snippet": "Detecting factual errors in a long-form text at once is hard (Li et al., 2023). Decomposing a piece of long-form text into shorter sentences or search queries for factuality evaluation is commonly implemented in previous works (Kamoi et al., 2023; Gao et al., 2023; Wang et al., 2023; Min et al., 2023; Chern et al., 202"
+        },
+        {
+          "title": "Claimify: Extracting high-quality claims from language model ...",
+          "url": "https://www.microsoft.com/en-us/research/blog/claimify-extracting-high-quality-claims-from-language-model-outputs/",
+          "snippet": "Mar 19, 2025 · Claimify, created by Microsoft Research, is a novel LLM-based claim-extraction method that outperforms prior solutions to produce more accurate, comprehensive, and substantiated claims from LLM outputs."
+        },
+        {
+          "title": "Verifiable Claim: AI Prompting for Factual Accuracy",
+          "url": "https://inferensys.com/glossary/context-engineering-and-prompt-architecture/hallucination-mitigation-prompts/verifiable-claim",
+          "snippet": "Instructing a model to produce a literature review with verifiable claims ensures every assertion is traceable to a source. The prompt mandates a specific citation format (e.g., APA) and an evidence requirement for each key point."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole suoria ristiriitoja, sillä ne käsittelevät täysin eri aiheita.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on lyhyt mielipidepohjainen teksti joulusta, kun taas lähteet käsittelevät tekoälyä, väitteiden analysointia ja faktantarkistusmenetelmiä. Lähteissä ei mainita mitään artikkelin aihepiiristä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki liittyvät tekniseen tiedonkäsittelyyn, väitteiden erottamiseen (claim extraction) ja faktuaalisuuden arviointiin.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella todentaa faktuaalisesti, koska annetut lähteet eivät liity tekstin aiheeseen. Artikkeli vaikuttaa oleväistelyltä tai kolumnilta (\"Sivulauseet\"), ei uutiselta, jota voitaisiin verrata teknisiin ohjeistuksiin. Lähteet ovat täysin epärelevantteja suhteessa analysoitavaan tekstiin."
+    }
+  }
+}

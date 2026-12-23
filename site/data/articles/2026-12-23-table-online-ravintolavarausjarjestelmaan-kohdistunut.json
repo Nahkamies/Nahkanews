@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-table-online-ravintolavarausjarjestelmaan-kohdistunut",
+  "title": "Table online -ravintolavarausjärjestelmään kohdistunut tietomurto koskettaa jopa 1,6 miljoonaa ihmistä",
+  "summary": "Table online -palvelun vanhaan tietojärjestelmään on kohdistunut tietomurto, joka koskee noin 1,3–1,6 miljoonaa henkilöä ja noin 1 700 ravintolaa Suomessa ja Virossa. Murrossa on päästy käsiksi asiakkaiden nimiin, puhelinnumeroihin, sähköpostiosoitteisiin sekä varausperusteisiin tiedoihin vuosilta 2010–2026, mutta maksukorttitietoja ei ole vuotanut, sillä niitä ei tallenneta järjestelmään. Vuodettuja tietoja on käytetty WhatsApp-huijauksissa, joissa asiakkailta pyydetään perusteettomia ennakkomaksuja pöytävarauksien säilyttämiseksi.",
+  "created_at": "2026-12-23T17:06:44Z",
+  "date": "2026-12-23",
+  "time": "18:25",
+  "published_at": "2026-12-23T18:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_8abf09cd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "18:25",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290113661&src=rss",
+      "text": "Hyökkäykset yritysten tietojärjestelmiin jatkuvat. Nyt tietomurrosta ilmoittaa Table online -palvelu, jonka kautta voi varata ravintolaan pöydän.\nJärjestelmästä vietyjä tietoja on käytetty Whatsapp-huijauksissa, joissa asiakkailta vaaditaan ennakkomaksua pöytävarauksen säilyttämiseksi. Table online muistuttaa, ettei se koskaan pyydä maksuja Whatsappissa.\nTable online on hiljattain siirtynyt uuteen tietojärjestelmään. Murto tehtiin vanhaan järjestelmään, jossa oli varauksia vuosilta 2010–2026 noin 1 700 ravintolaan Suomessa ja Virossa.\nTietomurto koskee näillä näkymin 1,3–1,6:ta miljoonaa henkeä. Murrossa on päästy käsiksi muun muassa asiakkaiden nimiin, puhelinnumeroihin ja sähköpostiosoitteisiin sekä ravintolavaraukseen liittyviin tietoihin.\nTable online ei tallenna asiakkaiden maksukorttitietoja, joten niitä ei ole vuotanut mihinkään.",
+      "original_title": "Tietomurto ravintolavarausjärjestelmä Table onlineen (Yle)",
+      "file": "highfikotimaa_2026-12-23_8abf09cd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietomurron tapahtumista, kohteesta ja vaikutuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietomurron tapahtumista, kohteesta ja vaikutuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Online casino",
+        "url": "https://en.wikipedia.org/wiki/Online_casino"
+      },
+      {
+        "title": "WhatsApp",
+        "url": "https://en.wikipedia.org/wiki/WhatsApp"
+      },
+      {
+        "title": "Extortion",
+        "url": "https://en.wikipedia.org/wiki/Extortion"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Table online -palvelun vanhaan tietojärjestelmään on tehty tietomurto.",
+        "Murto koskee noin 1,3–1,6 miljoonaa henkilöä.",
+        "Tietomurto koskee noin 1 700 ravintolaa Suomessa ja Virossa ja varauksia vuosilta 2010–2026.",
+        "Murrossa on päästy käsiksi muun muassa asiakkaiden nimiin, puhelinnumeroihin, sähköpostiosoitteisiin ja varausitietoihin.",
+        "Järjestelmästä vietyjä tietoja on käytetty WhatsApp-huijauksissa, joissa on vaadittu ennakkomaksuja pöytävarauksista."
+      ],
+      "queries": [
+        "Table online tietomurto",
+        "Table online data breach number of people",
+        "Table online tietomurto ravintolat Suomi Viro",
+        "Table online data breach leaked information",
+        "Table online WhatsApp huijaukset pöytävaraukset"
+      ],
+      "results": [
+        {
+          "title": "List of data breaches - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_data_breaches",
+          "snippet": "This is a non-exhaustive list of reports about data breaches, using data compiled from various sources, including press reports, government news releases, and mainstream news articles."
+        },
+        {
+          "title": "Data Breach Tracker 2026: 264 Major Breaches in 51 Countries",
+          "url": "https://axis-intelligence.com/data-breach-tracker/",
+          "snippet": "Major personal-data breaches disclosed worldwide in 2026: 261 so far in 51 countries. Each figure keeps its unit (people, accounts, records…) and its status (confirmed, potentially exposed, attacker claim); only confirmed people are added up, once per incident."
+        },
+        {
+          "title": "Number of data breaches & victims U.S. 2025 | Statista",
+          "url": "https://www.statista.com/statistics/273550/data-breaches-recorded-in-the-united-states-by-number-of-breaches-and-records-exposed/",
+          "snippet": "Feb 15, 2026 · In 2025, the number of data compromises in the United States stood at 3,322 cases. Meanwhile, over 278.83 million individuals were affected in the same year by data compromises, including..."
+        },
+        {
+          "title": "Data Breach Statistics 2026: Global Costs, Causes & Trends",
+          "url": "https://scantitan.com/research/data-breach-statistics/",
+          "snippet": "Sep 20, 2026 · Explore verified data breach statistics for 2026, including breach counts, costs, causes, third-party risk, industries, AI, ransomware and major incidents."
+        },
+        {
+          "title": "Data Breach Statistics for 2026 - SentinelOne",
+          "url": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/data-breach-statistics/",
+          "snippet": "May 7, 2026 · GDPR reporting has revealed that the number of personal data breaches reported to European supervisory authorities rose by around 22% within the last year. As such, there is now a steady stream of reported data breaches at approximately 443 breaches daily on average."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väittämiä.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, sillä lähteet eivät käsittele Table onlinea.\n3. **Puutteet:** Lähteet ovat yleisiä tilastoja tietomurroista maailmanlaajuisesti tai Yhdysvalloissa, eivätkä ne tarjoa yksityiskohtia tästä nimenomaisesta tapauksesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki käsittelevät tietomurtojen yleistä esiintyvyyttä ja tilastoja vuosina 2025–2026.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Toimitetut lähteet (Wikipedia, Statista, SentinelOne jne.) ovat yleisiä tilastokokoelmia, eivätkä ne sisällä tietoa Table online -palvelusta, ravintolavarauksista tai kyseisestä tietomurrosta. Artikkeli vaikuttaa uutiselta, mutta sille ei löydy tukea tästä nimenomaisesta lähdeaineistosta."
+    }
+  }
+}

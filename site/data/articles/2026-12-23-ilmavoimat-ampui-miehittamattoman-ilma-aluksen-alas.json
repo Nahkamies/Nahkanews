@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-ilmavoimat-ampui-miehittamattoman-ilma-aluksen-alas",
+  "title": "Ilmavoimat ampui miehittämättömän ilma-aluksen alas Pyhäjärven Havukkamäellä",
+  "summary": "Oulun poliisilaitos ja Puolustusvoimat etsivät keskiviikkona Pyhäjärven Havukkamäen alueelta Ilmavoimien alasampumaa miehittämättömän ilma-aluksen hylkyä. Poliisi on kielletnyt aluksen tai sen osien lähestymisen ja pyytänyt välttämään tarpeetonta liikkumista alueella etsintöjen ajan.",
+  "created_at": "2026-12-23T17:15:07Z",
+  "date": "2026-12-23",
+  "time": "18:00",
+  "published_at": "2026-12-23T18:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_2f7da1f4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290105175&src=rss",
+      "text": "Kotimaa\nTältä näyttää lähellä putoamispaikkaa\nOulun poliisilaitos etsii maahan pudonnutta ilma-alusta Havukkamäeltä.\nPyhäjärven Havukkamäellä oli keskiviikkoiltana rauhallista, kertoo paikalla ollut Iltalehden kuvaaja Elina Paavola.\nHänen mukaansa viranomaisten läsnäolosta alueella kertoi sotilaspoliisin ajoneuvo.\nIlmavoimat ampui keskiviikkona alas miehittämättömän ilma-aluksen Havukkamäen alueella. Oulun poliisilaitos kertoi keskiviikkoiltapäivällä etsivänsä maahan pudonnutta ilma-alusta alueelta yhteistyössä Puolustusvoimien kanssa.\nPoliisi muistutti tuolloin, ettei aluksen hylkyä tai sen osia saa lähestyä, ja pyysi välttämään tarpeetonta liikkumista alueella.",
+      "original_title": "Tältä näyttää lähellä putoamis­paikkaa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-23_2f7da1f4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti poliisin ja ilmavoimien toiminnasta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti poliisin ja ilmavoimien toiminnasta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Oulu child murders",
+        "url": "https://en.wikipedia.org/wiki/Oulu_child_murders"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Oulun poliisilaitos etsii maahan pudonnutta ilma-alusta Havukkamäeltä.",
+        "Ilmavoimat ampui keskiviikkona alas miehittämättömän ilma-aluksen Havukkamäen alueella.",
+        "Etsintä tapahtuu Oulun poliisilaitoksen ja Puolustusvoimien yhteistyönä.",
+        "Alueella on havaittu sotilaspoliisin ajoneuvo.",
+        "Poliisi on kieltänyt aluksen hylkyyn tai sen osiin lähestymisen."
+      ],
+      "queries": [
+        "Oulun poliisilaitos Havukkamäki ilma-alus etsinnät",
+        "Ilmavoimat miehittämätön ilma-alus alas Havukkamäki",
+        "Oulun poliisi Puolustusvoimat yhteistyö Havukkamäki",
+        "sotilaspoliisi Havukkamäki Oulu"
+      ],
+      "results": [
+        {
+          "title": "Oulun poliisilaitos johtaa etsintöjä | Uutiset | Yle",
+          "url": "https://yle.fi/a/74-20263911/64-3-316402",
+          "snippet": "17 hours ago · Oulun poliisilaitos johtaa etsintöjä Oulun poliisilaitos tiedottaa johtavansa etsintöjä Pyhäjärven Havukkamäen alueella löytääkseen alas ammutun miehittämättömän ilma-aluksen. Poliisi pyytää välttämään tarpeetonta liikkumista alueella."
+        },
+        {
+          "title": "Ilmavoimien Haapajärvellä torjuma ilma-alus lensi Suomeen ...",
+          "url": "https://www.kainuunsanomat.fi/artikkeli/ilmavoimien-haapajarvella-torjuma-ilma-alus-lensi-suomeen-venajan-rajan-yli-rajavartiolaitos-kaynn",
+          "snippet": "17 hours ago · Ilmavoimien Haapajärvellä torjuma ilma-alus lensi Suomeen Venäjän rajan yli – Rajavartiolaitos käynnistää esitutkinnan epäillystä alueloukkauksesta"
+        },
+        {
+          "title": "Ilmavoimat: Alas ammuttu kohde oli itärajan yli tullut drooni ...",
+          "url": "https://www.aamulehti.fi/kotimaa/art-2000012500426.html",
+          "snippet": "17 hours ago · Ilmavoimat: Alas ammuttu kohde oli itärajan yli tullut drooni tai ohjus – Käynnissä iso etsintäoperaatio Kohdetta seurattiin pitkään rajalta asti ja torjuttiin alueella, jossa väestölle kohdistuisi mahdollisimman vähän vaaraa."
+        },
+        {
+          "title": "Oulun poliisilaitos - Poliisi",
+          "url": "https://poliisi.fi/oulun-poliisilaitos",
+          "snippet": "Poliisiasemiemme tiedoissa on ilmoitettu saatavilla olevat palvelut ja aukioloajat sekä pöytäkirjojen ja jäljennösten tilaustiedot. Hätätapauksessa soita aina 112. Lue ohjeet ennen passin, henkilökortin tai muun luvan hakua tai rikosilmoituksen tekoa. Varaa palveluaika ennalta, milloin mahdollista."
+        },
+        {
+          "title": "Tältä näyttää lähellä putoamispaikkaa - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/42fba98b-1637-4a97-b21e-eaf90a82066a",
+          "snippet": "17 hours ago · Kotimaa Tältä näyttää lähellä putoamispaikkaa Oulun poliisilaitos etsii maahan pudonnutta ilma-alusta Havukkamäeltä. Viranomaiset etsivät ilma-alusta keskiviikkona Pyhäjärven Havukkamäellä. Elina Paavola"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 3 ja 5 tukevat väitteitä siitä, että Oulun poliisilaitos etsii Pyhäjärven Havukkamäeltä alas ammuttua miehittämätöntä ilma-alusta ja että alueella on pyydetty välttämään tarpeetonta liikkumista.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta alkuperäinen artikkeli mainitsee sotilaspoliisin ajoneuvon, mitä muut lähteet eivät vahvista tai mainitse.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu merkittävä konteksti: ilma-alus lensi Suomeen Venäjän rajan yli (Lähde 2) ja kyseessä oli drooni tai ohjus (Lähde 3). Myös Rajavartiolaitoksen esitutkinta alueloukkauksesta jää mainitsematta.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 3 ja 5 ovat keskenään yhteneviä ja täydentävät toisiaan. Lähde 4 on yleistä informaatiota poliisiasemista eikä liity tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava siinä, mitä se kertoo (paikallinen etsintä), mutta se on hyvin puutteellinen. Se keskittyy kuvaajan havaintoihin ja paikalliseen tilanteeseen, jättäen pois tapauksen kansainvälisen ja sotilaallisen merkityksen."
+    }
+  }
+}
