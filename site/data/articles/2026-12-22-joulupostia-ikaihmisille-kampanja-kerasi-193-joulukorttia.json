@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-joulupostia-ikaihmisille-kampanja-kerasi-193-joulukorttia",
+  "title": "Joulupostia ikäihmisille -kampanja keräsi 193 joulukorttia Vieremällä",
+  "summary": "Luovan välittämisen yhteisö Siskot ja Simot järjesti valtakunnallisen joulukorttikampanjan 159 eri paikkakunnalla ikäihmisten iloksi. Vieremällä kampanja keräsi yhteensä 193 joulukorttia ikääntyneille vastaanottajille.",
+  "created_at": "2026-12-23T00:03:51Z",
+  "date": "2026-12-22",
+  "time": "23:00",
+  "published_at": "2026-12-22T23:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-22_5ea43796.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-22",
+      "time": "23:00",
+      "url": "https://high.fi/rd.cfm?rid=1236&sid=3289831708&src=rss",
+      "text": "Joulupostia ikäihmisille -kampanja keräsi 193 joulukorttia Vieremällä\nLuovan välittämisen yhteisö Siskot ja Simot järjesti jälleen joulukorttikampanjan ikäihmisille 159 paikkakunnalla. Vieremällä kampanja keräsi 193 joulukorttia ikääntyneille.\nVain tilaajille",
+      "original_title": "Joulupostia ikäihmisille -kampanja keräsi 193 joulukorttia Vieremällä (Miilu)",
+      "file": "highfipohjoissavo_2026-12-22_5ea43796.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kampanjan tuloksista ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kampanjan tuloksista ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Vieremä",
+        "url": "https://en.wikipedia.org/wiki/Vierem%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Siskot ja Simot -yhteisö järjesti joulukorttikampanjan ikäihmisille.",
+        "Kampanja toteutettiin 159 paikkakunnalla.",
+        "Vieremällä kampanja keräsi 193 joulukorttia."
+      ],
+      "queries": [
+        "Siskot ja Simot joulukorttikampanja ikäihmisille",
+        "Siskot ja Simot kampanja 159 paikkakuntaa",
+        "Vieremä Siskot ja Simot joulukortit"
+      ],
+      "results": [
+        {
+          "title": "Joulupostia ikäihmisille - Siskot ja Simot",
+          "url": "https://www.siskotjasimot.fi/joulupostia/",
+          "snippet": "Te kysyitte, me vastaamme: Siskojen ja Simojen Joulupostia ikäihmisille -kampanja tulee taas! Kampanjassa kerätään joulukortteja kotihoidon ja asumispalvelujen ikääntyneille asiakkaille."
+        },
+        {
+          "title": "Joulupostia ikäihmisille - Siskot ja Simot",
+          "url": "https://siskotjasimot.fi/kampanjat/joulupostia/",
+          "snippet": "Tältä sivulta löydät Joulupostia ikäihmisille -kampanjassa mukana olevat paikkakunnat ja keräyspisteet. Kosketa kortilla."
+        },
+        {
+          "title": "Joulupostia ikäihmisille -kampanja Rautavaaralla",
+          "url": "https://www.rautavaara.fi/joulupostia-ikaihmisille-kampanja-rautavaaralla/",
+          "snippet": "Oct 31, 2026 · Luovan välittämisen yhteisö Siskot ja Simot ry järjestää yhteistyökumppaneineen järjestyksessään neljännentoista Joulupostia ikäihmisille -kampanjan 3.11.–30.11.2026. Suuren suosion saavuttaneessa kampanjassa kerätään joulukortteja mm. kotihoidon ja asumispalvelujen ikääntyneille asiakkaille."
+        },
+        {
+          "title": "Joulupostia ikäihmisille -kampanja kutsuu Porin asukkaat ...",
+          "url": "https://www.pori.fi/uutinen/etusivun-uutiset/joulupostia-ikaihmisille-kampanja-kutsuu-porin-asukkaat-lahettamaan-joulukortteja-ikaantyneille/03/11/2025/",
+          "snippet": "Porin kaupunki osallistuu marras-joulukuussa Siskot ja Simot ry:n Joulupostia ikäihmisille -kampanjaan. Kampanjaan kerätään joulukortteja kaikissa Porin kirjastoissa sekä uimahallilla, ja kirjastoissa järjestetään kampanjan aikana myös yhteisiä joulukorttipajoja."
+        },
+        {
+          "title": "Joulupostia ikäihmisille-kampanja | Varkaus",
+          "url": "https://varkaus.fi/fi/sivu/joulupostia-ikaihmisille-kampanja",
+          "snippet": "Nov 30, 2026 · Luovan välittämisen yhteisö Siskot ja Simot ry järjestää yhteistyökumppaneineen järjestyksessään neljännentoista Joulupostia ikäihmisille -kampanjan 3.11.–30.11.2026. Suuren suosion saavuttaneessa kampanjassa kerätään joulukortteja kotihoidon ja asumispalvelujen ikääntyneille asiakkaille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Siskot ja Simot ry järjestää \"Joulupostia ikäihmisille\" -kampanjan, jossa kerätään kortteja ikääntyneille (mm. kotihoidon ja asumispalvelujen asiakkaille).\n2. **Ristiriidat:** Lähteissä ei ole mainintaa Vieremän korttimäärästä (193 kpl) eikä tarkasta paikkakuntien määrästä (159), joten näitä väitteitä ei voida vahvistaa tai kumota.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat kampanjan ajankohta (marraskuu), kampanjan järjestysnumero (14.) sekä tieto yhteistyökumppaneista ja keräyspisteistä (esim. kirjastot).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne kuvaavat kampanjan yleistä tarkoitusta ja toteutustapaa eri paikkakunnilla.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta paikallisuutiselta. Se sisältää tarkempia, paikallisia lukuja, joita yleisluontoiset kampanjailmoitukset eivät tyypillisesti sisällä. Koska perusasetelma (järjestäjä ja tarkoitus) täsmää lähteisiin, on syytä uskoa Vieremän lukuihin, vaikka niitä ei muista lähteistä löydykään."
+    }
+  }
+}

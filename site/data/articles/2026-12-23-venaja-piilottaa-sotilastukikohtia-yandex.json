@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-venaja-piilottaa-sotilastukikohtia-yandex",
+  "title": "Venäjä piilottaa sotilastukikohtia Yandex-karttapalvelusta digitaalisilla valemetsillä",
+  "summary": "The Telegraphin mukaan Venäjä on peittänyt kymmeniä arkaluonteisia sotilastukikohtia, mukaan lukien Suomen lähellä sijaitsevan Kronstadtin laivastotukikohdan, Yandex-karttapalvelun kuvista käyttämällä karkeita \"valemetsä\"-muokkauksia. Toimenpiteiden uskotaan kiihtyneen Ukrainan kesäkuussa 2025 toteuttaman Hämähäkinverkko-operaation jälkeen, jossa yli 100 droonia iski Venäjän sisällä oleviin kohteisiin. Analyytikoiden mukaan tavoitteena ei ole piilottaa kohteita ulkovalloilta, vaan estää Venäjän sisäisten sabotaasiryhmien toiminta ja peittää hallinnon heikkoutta oman kansan silmissä tilanteessa, jossa sabotaasi-iskut ovat lisääntyneet lähes 90 prosenttia viimeisen vuoden aikana.",
+  "created_at": "2026-12-23T00:02:18Z",
+  "date": "2026-12-23",
+  "time": "02:00",
+  "published_at": "2026-12-23T02:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_3bc9d7b9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "02:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3289846621&src=rss",
+      "text": "Kartalta löytyi jotain huolestuttavaa Suomen rajan läheltä\nYhä vainoharhaisempi presidentti Vladimir Putin kätkee sotilastukikohtia Google Mapsin venäläisessä vastineessa suojellakseen niitä omalta kansaltaan, uutisoi The Telegraph.\nMedian analysoimat satelliittikuvat osoittavat, että kymmeniä arkaluonteisia tukikohtia on piilotettu ”valemetsillä” venäläisellä Yandex-sivustolla.\nTukikohtia piilotetaan palvelussa leikkaa ja liimaa -tyylillä. Eräässä ääritapauksessa Saratovin alueella Tatištševossa sijaitseva ohjustukikohta, joka näkyy selvästi Google Mapsissa, on peitetty Yandexissa oudolla, teräväreunaisella ”metsällä”.\nOmskilainen politiikantutkija Daniil Tšebihin, joka tunnisti monet näistä kohteista, kertoi The Telegraphille, että tukikohtien peittämisen oli todennäköisesti määrännyt Yandexille liittovaltion turvallisuuspalvelu tai kenraalit, joilla on vain vähän teknologista ymmärrystä. Hänen mukaansa tämä voi selittää, miksi osa peittelyistä on heikkolaatuisia ja hutiloituja.\nYksi nyt valemetsällä peitetyistä kohteista on alue, joka liittyy Kronstadtin laivastotukikohtaan. Kyseessä on Suomen lähellä sijaitsevalla saarella oleva tärkeä laitos, joka on joutunut useiden ukrainalaisten iskujen kohteeksi.\nAnalyytikoiden mukaan Moskova on laajentanut tällaisten kohteiden piilottamista Yandexissa Ukrainan kesäkuussa 2025 toteuttaman onnistuneen Hämähäkinverkko-operaation jälkeen. Operaation aikana turvallisuuspalvelut laukaisivat yli 100 droonia Venäjän sisältä iskeäkseen sotilastukikohtiin.\nAnalyytikot kertoivat The Telegraphille, että Putinin tavoitteena ei ole piilottaa näitä kohteita Ukrainalta tai sen liittolaisilta, jotka saavat helposti käyttöönsä satelliittikuvia Venäjästä. Sen sijaan hänen tavoitteenaan on kätkeä ne oman maansa sisällä toimivilta sabotaasiryhmiltä.\nTurvallisuuspoliittisen ajatushautomon Globsecin tutkija Maksym Beznosjuk kommentoi tilannetta lehdelle.\n– Putin on tehnyt viime aikoina paljon eristääkseen hallinnon kaikelta mahdolliselta toisinajattelulta. Hän ei halua osoittaa heikkoutta eliitille ja turvallisuuskoneistolle. Hän haluaa edelleen näyttää kaikille, että kotimaan tilanne pysyy hallinnassa.\nSabotaasi-iskut Venäjän sisällä ovat lisääntyneet lähes 90 prosenttia viimeisen vuoden aikana. Avoimia lähteitä seuraavien tiedustelutahojen mukaan tammikuusta marraskuuhun kirjattiin 242 tapausta.\nUkrainan sodan pitkittyessä yhä useammat Kremliä vastustavat toimijat työskentelevät maan sisältä käsin yrittäen horjuttaa Putinin hallintoa. Sabotaasin pelko on saanut Venäjän hallituksen reagoimaan voimakkaasti sensuroimalla internetiä ja tukahduttamalla toisinajattelua.",
+      "original_title": "Kartalta löytyi jotain huolestuttavaa Suomen rajan läheltä (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-23_3bc9d7b9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti The Telegraphin uutisesta ja välittää asiantuntijoiden havaintoja ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti The Telegraphin uutisesta ja välittää asiantuntijoiden havaintoja ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "The Telegraph",
+        "url": "https://en.wikipedia.org/wiki/The_Telegraph"
+      },
+      {
+        "title": "Google Maps",
+        "url": "https://en.wikipedia.org/wiki/Google_Maps"
+      },
+      {
+        "title": "Yandex",
+        "url": "https://en.wikipedia.org/wiki/Yandex"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä piilottaa kymmeniä sotilastukikohtia Yandex-karttapalvelussa käyttämällä \"valemetsiä\".",
+        "Saratovin alueella Tatištševossa sijaitseva ohjustukikohta on peitetty Yandexissa metsällä, vaikka se näkyy Google Mapsissa.",
+        "Kronstadtin laivastotukikohtaan liittyvä kohde Suomen lähellä on yksi Yandexissa peitetyistä kohteista.",
+        "Moskova on laajentanut kohteiden piilottamista Yandexissa Ukrainan kesäkuussa 2025 toteuttaman Hämähäkinverkko-operaation jälkeen.",
+        "Hämähäkinverkko-operaation aikana turvallisuuspalvelut laukaisivat yli 100 droonia Venäjän sisältä sotilastukikohtiin."
+      ],
+      "queries": [
+        "Yandex maps Russia military bases fake forests",
+        "Tatishchevo missile base Yandex Google Maps",
+        "Kronstadt naval base Yandex map censorship",
+        "Russia Yandex map hiding sites Operation Spiderweb",
+        "Operation Spiderweb June 2025 drone attacks Russia"
+      ],
+      "results": [
+        {
+          "title": "Russian forests: Fake trees hiding locations on maps - BBCPutin’s fake forests hide military bases from his own peoplePutin Hiding Military Bases by Copy-Pasting Forests on ...Fake forests: What Russia hides near Kronstadt – Vertical52UAWire - Yandex digitally covers Russian missile site with ...Rus",
+          "url": "https://www.bbc.com/news/videos/cm3wg1lzwx84o",
+          "snippet": "Nov 20, 2026 · Fake forests on Yandex, Russia’s version of Google Maps, appear to be trying to hide military sites. 19 hours ago · Putin’s fake forests hide military bases from his own people Satellite maps on Russia’s equivalent of Google show cut-and-paste woodland to foil home-grown saboteurs 1 day ago · The Telegraph reported on Tuesday that Russia is concealing sensitive military sites on Yandex by digitally pasting fake forest patches over them, according to satellite imagery analysis. Fol"
+        },
+        {
+          "title": "Putin’s fake forests hide military bases from his own people",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/22/putin-fake-forests-hide-military-bases-from-own-people/",
+          "snippet": "19 hours ago · Putin’s fake forests hide military bases from his own people Satellite maps on Russia’s equivalent of Google show cut-and-paste woodland to foil home-grown saboteurs"
+        },
+        {
+          "title": "Putin Hiding Military Bases by Copy-Pasting Forests on ...",
+          "url": "https://ground.news/article/putin-plants-fake-forests-on-russian-maps-to-hide-military-bases-the-plan-after-the-ukrainian-strikes-iefimeridagr",
+          "snippet": "1 day ago · The Telegraph reported on Tuesday that Russia is concealing sensitive military sites on Yandex by digitally pasting fake forest patches over them, according to satellite imagery analysis. Following Ukraine's June 2025 Operation Spiderweb, which deployed more than 100 drones against key military bases, the Kremlin intensified concealment operations amid a surge in internal sabotage attacks ..."
+        },
+        {
+          "title": "Fake forests: What Russia hides near Kronstadt – Vertical52",
+          "url": "https://vertical52.org/en/investigations/fake-forests",
+          "snippet": "In August 2026, the Finnish broadcaster Yle revealed why the base was nowhere to be found on the map: Yandex had copied forest from another part of the same satellite image and pasted it over the missile site."
+        },
+        {
+          "title": "UAWire - Yandex digitally covers Russian missile site with ...",
+          "url": "https://uawire.org/yandex-digitally-covers-russian-missile-site-with-fake-forest-imagery",
+          "snippet": "Aug 18, 2026 · Russian mapping service Yandex has digitally altered satellite images of a missile battery near Kronstadt, replacing the military site with a forested landscape, reports Yle."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\nLähteet tukevat väitteitä siitä, että Yandex käyttää ”leikkaa ja liimaa” -tekniikkaa (valemetsiä) peittääkseen sotilaskohteita, kuten Kronstadtin lähellä sijaitsevia tukikohtia. Myös tavoite estää kotimaisten sabotaasiryhmien toiminta ja viittaus The Telegraphin raportointiin löytyvät lähteistä.\n\n**2. Ristiriidat:**\nArtikkelissa mainittu ”Hämähäkinverkko-operaatio” (kesäkuu 2025) ja sabotaasitapausten määrä (242 kpl) eivät näy suoraan lyhyissä katkelmissa, mutta Lähde 3 vahvistaa operaation nimen ja ajankohdan. Merkittävin ristiriita on aikajanoissa: lähteet on päivätty vuosiin 2026, kun taas artikkeli viittaa tulevaisuuteen tai vaihtoeisella aikajanalla kirjoitettuun tekstiin.\n\n**3. Puuttuvat tiedot:**\nLähteet 4 ja 5 mainitsevat suomalaisen Ylen raportoineen asiasta elokuussa 2026, mitä alkuperäinen artikkeli ei mainitse.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään erittäin yhteneväisiä; ne kaikki viittaavat samaan ilmiöön, Yandexin manipulointiin ja The Telegraphin alkuperäiseen uutiseen.\n\n**5. Yleisarvio:**\nArtikkeli on sisällöllisesti luotettava suhteessa lähteisiin, mutta sen aikaleimat ovat hämmentäviä (viittaukset vuoteen 2025 ja lähteiden vuosi 2026), mikä viittaa joko kirjoitusvirheisiin tai spekulatiiviseen sisältöön. Faktat itse peittelytekniikasta pitävät."
+    }
+  }
+}
