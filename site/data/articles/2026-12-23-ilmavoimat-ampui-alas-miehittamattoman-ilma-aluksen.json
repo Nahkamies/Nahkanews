@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-ilmavoimat-ampui-alas-miehittamattoman-ilma-aluksen",
+  "title": "Ilmavoimat ampui alas miehittämättömän ilma-aluksen Pohjanmaalla",
+  "summary": "Ilmavoimat torjui keskiviikkona kello 11.55 Hornet-hävittäjillä todennäköisesti miehittämättömän ilma-aluksen, joka oli tunkeutunut Suomen ilmatilaan. Kohdetta seurattiin pitkään rajalta asti, ja se pudotettiin torjuntatulella Havukkamäen alueelle, noin 20 kilometriä Pihtiputaalta pohjoiseen. Pudotus tehtiin alueelle, jossa vaara sivullisille oli mahdollisimman pieni, mutta viranomaiset ovat eristäneet alueen ja pyytäneet ihmisiä välttämään liikkumista siellä työrauhan takaamiseksi.",
+  "created_at": "2026-12-23T12:10:01Z",
+  "date": "2026-12-23",
+  "time": "13:00",
+  "published_at": "2026-12-23T13:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_3a44385e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290019588&src=rss",
+      "text": "Ilmavoimat avasi tulen Suomen ilmatilassa – Ilma-alus pudotettu maahan, IL seuraa\nIlmavoimat on ampunut alas Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen. Tiedotteen mukaan Ilmavoimat käytti ”torjuntatulta”.\nIlmavoimat havaitsi ilma-aluksen keskiviikkona. Tiedotteen mukaan Hornet-hävittäjät seurasivat kohdetta pitkään rajalta asti. Lopulta kohde torjuttiin ”alueella, jossa väestölle kohdistuisi mahdollisimman vähän vaaraa”.\nLaite putosi maahan Havukkamäen alueella, joka sijaitsee noin 20 kilometriä Pihtiputaalta pohjoiseen. Pudotus tehtiin kello 11.55.\nTiedotteen mukaan viranomaiset eristävät Havukkamäen aluetta, ja sivullisia pyydetään välttämään siellä liikkumista, jotta viranomaisille voidaan taata työrauha.\nIlmavoimat tiedotti asiasta pian sen jälkeen, kun Puolustusvoimat oli kello 12.53 kertonut lennokkitorjuntatehtävästä Pohjanmaalla.\nIltalehti seuraa tilannetta hetki hetkeltä alapuolelle aukeavassa seurannassa.",
+      "original_title": "Ilmavoimat avasi tulen Suomen ilmatilassa – Ilma-alus pudotettu maahan, IL seuraa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-23_3a44385e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista ja perustuu suoraan viranomaistiedotteisiin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista ja perustuu suoraan viranomaistiedotteisiin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Hornet",
+        "url": "https://en.wikipedia.org/wiki/Hornet"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat ampui alas Suomen ilmatilaan saapuneen, todennäköisesti miehittämättömän ilma-aluksen.",
+        "Hornet-hävittäjät seurasivat kohdetta rajalta asti ennen sen torjuntaa.",
+        "Ilma-alus putosi maahan Havukkamäen alueella, noin 20 kilometriä Pihtiputaalta pohjoiseen.",
+        "Pudotus tapahtui keskiviikkona kello 11.55.",
+        "Viranomaiset eristivät Havukkamäen aluetta ja pyysivät sivullisia välttämään liikkumista alueella."
+      ],
+      "queries": [
+        "Ilmavoimat ampui alas miehittämättömän ilma-aluksen",
+        "Hornet-hävittäjät seuranta ja torjunta Suomen ilmatila",
+        "ilma-alus putosi Havukkamäki Pihtiputaalla",
+        "Havukkamäki ilma-alus pudotus keskiviikko 11.55",
+        "Havukkamäki alue eristetty viranomaiset"
+      ],
+      "results": [
+        {
+          "title": "Miehittämätön sotilaallinen ilma-alus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Miehittämätön_sotilaallinen_ilma-alus",
+          "snippet": "Miehittämätön sotilaallinen ilma-alus (engl. unmanned combat aerial vehicle, UCAV) on sotilaskäyttöön suunniteltu miehittämätön ilma-alus, jolla voi olla useita eri käyttökohteita, kuten tiedustelu- ja taistelutehtävät."
+        },
+        {
+          "title": "Hävittäjä ampui alas Suomen ilmatilaan saapuneen ...",
+          "url": "https://yle.fi/a/74-20263881",
+          "snippet": "12 hours ago · Hävittäjä ampui alas Suomen ilmatilaan saapuneen todennäköisen droonin lähellä Pihtipudasta Ilmavoimat havaitsi Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen ja torjui sen tänään keskiviikkona."
+        },
+        {
+          "title": "Juuri nyt: llmavoimat ampui alas miehittämättömän ilma ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/puolustusvoimat-lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella/9439154",
+          "snippet": "12 hours ago · Juuri nyt: llmavoimat ampui alas miehittämättömän ilma-aluksen Pohjanmaalla Ilmavoimat seurasi alusta rajalta asti F/A-18 Hornet -hävittäjillä. Kuvituskuvaa. /All Over Press"
+        },
+        {
+          "title": "Ilmavoimat ampui alas droonin Pohjois-Pohjanmaalla | HS.fi",
+          "url": "https://www.hs.fi/suomi/art-2000012500406.html",
+          "snippet": "12 hours ago · Ilmavoimat otti seurantaan Suomea kohti suunnanneen erittäin todennäköisesti miehittämättömän ilma-aluksen ja seurasi sitä F/A-18 Hornet -hävittäjillään Suomen ilmatilassa, tiedotteessa kerrotaan. Ilmavoimien mukaan drooni ammuttiin alas alueella, jolla väestölle kohdistuisi mahdollisimman vähän vaaraa."
+        },
+        {
+          "title": "Puolustusvoimat: Hornet ampui alas droonin Pohjois ... - Kaleva",
+          "url": "https://www.kaleva.fi/puolustusvoimat-hornet-ampui-alas-droonin-pohjois/13824777",
+          "snippet": "12 hours ago · Puolustusvoimat tiedottaa, että Pohjois-Pohjanmaalla on ammuttu alas drooni. Ensitietojen mukaan paikka on Pyhäjärven Havukkamäessä 20 kilometriä Pihtiputaasta koilliseen Pohjois-Pohjanmaalla. Ilmavoimien tiedotteen mukaan se havaitsi ja otti seurantaan Suomen ilmatilaan saapuneen, todennäköisesti miehittämättömän ilma-aluksen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat lähes kaikkia artikkelin keskeisiä väitteitä: Ilmavoimat ampui alas todennäköisesti miehittämättömän ilma-aluksen (droonin) keskiviikkona, Hornet-hävittäjät seurasivat kohdetta rajalta asti ja torjunta tehtiin alueella, jossa vaara väestölle oli minimaalinen. Myös sijainti (Havukkamäki, n. 20 km Pihtiputaalta) on vahvistettu.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole. Lähde 5 tarkentaa sijainnin olevan Pihtiputaalta *koilliseen*, kun artikkeli sanoo *pohjoiseen*.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli mainitsee tarkat kellonajat (11.55 ja 12.53), joita ei ole lyhyissä katkelmissa muissa lähteissä. Muut lähteet eivät tuo esiin uutta olennaista tietoa, jota artikkelissa ei olisi.\n4. **Lähteiden yhtenevyys:** Lähteet 2–5 ovat keskenään erittäin yhteneviä ja vahvistavat saman tapahtumaketjun. Lähde 1 on yleinen sanakirjamainen määritelmä, jolla ei ole suoraa kytköstä uutistapahtumaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtainen ja sen tiedot täsmäävät useiden riippumattomien uutislähteiden (HS, Kaleva jne.) raportointiin."
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-sisa-savo-ilmestyi-joulun-vuoksi-poikkeuksellisesti",
+  "title": "Sisä-Savo ilmestyi joulun vuoksi poikkeuksellisesti etuajassa",
+  "summary": "Paikallislehti Sisä-Savon printtilehti ja näköislehti ilmestyivät joulunajan vuoksi poikkeuksellisesti keskiviikkona 23. joulukuuta, eli päivää normaalia aikaisemmin. Lehden verkkosivuilla nostetaan joulun aikaan esiin lukujuttuja vuoden 2026 varrelta, ja uutiset ovat saatavilla myös lehden uutissovelluksen kautta.",
+  "created_at": "2026-12-23T12:10:57Z",
+  "date": "2026-12-23",
+  "time": "11:00",
+  "published_at": "2026-12-23T11:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_7cea2bfb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3290023719&src=rss",
+      "text": "Joulun aikaan nostoina lukujuttuja vuoden 2026 varrelta paikallislehden verkkosivuilla\nKännykälle on mahdollista ladata uutissovellus, jolloin paikalliset uutiset ja näköislehdet ovat klikkauksen päässä.\nPaikallislehti Sisä-Savon printtilehti ja netistä löytyvä näköislehti ovat ilmestyneet joulunajan vuoksi poikkeuksellisesti jo päivää normaalia aikaisemmin eli keskiviikkona 23. joulukuuta.\nVain tilaajille",
+      "original_title": "Joulun aikaan nostoina lukujuttuja vuoden 2026 varrelta paikallislehden verkkosivuilla (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-23_7cea2bfb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote lehden ilmestymisajankohdasta ja palveluista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote lehden ilmestymisajankohdasta ja palveluista."
+    },
+    "wikipedia": [
+      {
+        "title": "Paikallislehti Sisä-Savo",
+        "url": "https://en.wikipedia.org/wiki/Paikallislehti_Sis%C3%A4-Savo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sisä-Savon printtilehti ilmestyi keskiviikkona 23. joulukuuta.",
+        "Sisä-Savon näköislehti ilmestyi keskiviikkona 23. joulukuuta.",
+        "Sisä-Savon lehti ilmestyi joulunajan vuoksi päivää normaalia aikaisemmin.",
+        "Sisä-Savon uutissovellus on ladattavissa kännykälle."
+      ],
+      "queries": [
+        "Sisä-Savo printtilehti 23. joulukuuta",
+        "Sisä-Savo näköislehti 23. joulukuuta",
+        "Sisä-Savo julkaisuaikataulu joulu",
+        "Sisä-Savo uutissovellus lataus"
+      ],
+      "results": [
+        {
+          "title": "Etusivu - Paikallislehti Sisä-Savo",
+          "url": "https://www.sisa-savolehti.fi/",
+          "snippet": "Tuoreimmat uutiset ja päivän Paikallislehti Sisä-Savo verkossa."
+        },
+        {
+          "title": "Joulukalenteri | 23. joulukuuta | Paikalliset | Itä-Häme",
+          "url": "https://www.itahame.fi/paikalliset/9974387",
+          "snippet": "12 hours ago · Joulukalenteri | 23. joulukuuta Kummelin Totuus Joulupukista -sketsissä paljastetaan, että joulupukki ei kulje porovaljakolla tai hevosen vetämällä reellä, vaan pikkuautolla – mutta minkä merkkisellä?"
+        },
+        {
+          "title": "Lehdet | Savon Sanomat",
+          "url": "https://www.savonsanomat.fi/nakoislehti/",
+          "snippet": "12 hours ago · Sovellus sisältää tuoreet juttumme, joita ilmestyy ympäri vuorokauden vuoden jokaisena päivänä sekä näköislehtemme liitteineen sekä näköislehtien arkiston. Asenna sovellus laitteesi sovelluskaupasta. Kaikki sisällöt voidaan julkaista kaikissa Mediakonserni Keskisuomalaisen medioissa."
+        },
+        {
+          "title": "Paikallislehti Sisä-Savo | Paikallislehden toimitus toivottaa ...",
+          "url": "https://www.instagram.com/p/CJJNCRRF7pp/",
+          "snippet": "31 likes, 0 comments - sisasavolehti on December 23, 2020: \"Paikallislehden toimitus toivottaa hyvää ja rauhallista joulua!"
+        },
+        {
+          "title": "Näköislehti | Paikallislehti Sisä-Savo",
+          "url": "https://www.sisa-savolehti.fi/nakoislehti/",
+          "snippet": "Paikalliset Pääkirjoitus & mielipide Urheilu Menoinfo Etusivu Näköislehti"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1 ja 5 vahvistavat, että Sisä-Savolla on verkkosivut ja näköislehti. Lähde 3 tukee yleisesti uutissovellusten ja näköislehtien saatavuutta (vaikkakin eri mediatalossa).\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee vuoden **2026**, mikä on looginen virhe, sillä teksti viittaa joulun ajan tapahtumiin nykyhetkessä tai menneisyydessä. Lähde 4 on vuodelta 2020, mikä viittaa siihen, että artikkeli saattaa olla vanha tai sisältää kirjoitusvirheen vuosiluvussa.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita, mihin vuoteen \"vuoden 2026 varrelta\" viittaa tai miksi se on nostettu esiin. Muut lähteet eivät vahvista tiedon julkaisupäivän siirtymistä keskiviikolle 23. joulukuuta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteensopivia, mutta ne ovat pirstaleisia ja osa (Lähde 2) liittyy täysin eri lehteen (Itä-Häme).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Vuosiluku 2026 on selkeä virhe, ja teksti vaikuttaa joko vanhalta uutiselta tai huonosti muokatulta pohjalta. Se ei tarjoa ajankohtaista tai tarkistettavaa tietoa."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-kaksi-loukkaantui-ampumisessa-kouvolassa-ja-yksi-henkilo",
+  "title": "Kaksi loukkaantui ampumisessa Kouvolassa ja yksi henkilö on otettu kiinni",
+  "summary": "Kouvolan Viertolantiellä tapahtuneessa ampumisessa keskiviikkoaamuna kaksi ihmistä loukkaantui, ja poliisi on ottanut yhden henkilön kiinni rikoksesta epäiltynä. Hätäkeskukseen tuli ilmoitus tapahtumista kello 8.15, mutta naapurina asunut 20-vuotias kertoi kuulleensa kovaa huutoa ja itkua jo noin puoli kahdeksalta, jota seurasi kova pauke. Poliisi totesi, ettei tilanteesta aiheutunut vaaraa sivullisille, mutta rikosnimikkeitä tai loukkaantuneiden tarkempia tietoja ei ole vielä julkistettu.",
+  "created_at": "2026-12-23T12:03:44Z",
+  "date": "2026-12-23",
+  "time": "13:55",
+  "published_at": "2026-12-23T13:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_f01acc22.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "13:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290035740&src=rss",
+      "text": "Kouvolan ampuminen: Naapuri, 20, kuuli huutoa vain hetki ennen laukauksia\nKouvolalainen Kiia Aittomäki, 20, havahtui aamulla karmeaan tilanteeseen: seinän takaa kuului kahden ihmisen kovaa huutoa.\n– Kuulin seinän takaa hirveää kiljuntaa, huutoa ja itkua. Meni 5–10 minuuttia, niin alkoi tapahtua, Aittomäki kertaa.\nKuului kova pauke. Aittomäki ihmetteli meteliä poikaystävälleen.\n– Poikaystävä arveli, että joku remontoi.\nKello oli Aittomäen arvion mukaan noin puoli kahdeksan aamulla. Aittomäki ei tämän jälkeen kuullut tai nähnyt mitään, ennen kuin luki uutisen ampumisesta kotitalossaan. Hän yhdisti kuulemansa paukkeen uutisiin.\nRoskia viedessään Aittomäki huomasi pihalla verijäljet ja poliisin tutkijat. Verijälkiä oli Aittomäen mukaan pitkällä matkalla, aina viereiselle kerrostalolle saakka.\nNuori nainen on asunut Viertolantiellä muutaman kuukauden. Keskiviikkoaamua lukuun ottamatta asuinalue on ollut rauhallinen.\nAittomäki ei juuri tunne naapureitaan mutta on kovasti huolissaan loukkaantuneiden voinnista. Tilanne on kaikin puolin pelottava.\n– Vaikka en tuntenut heitä (naapureita) yhtään, niin mietin, että toivottavasti jäävät henkiin.\nIso poliisioperaatio\nKaakkois-Suomen poliisi tiedotti kymmenen aikaan aamulla, että kaksi ihmistä loukkaantui ampumisessa Kouvolassa. Useita partioita ja ensihoito hälytettiin Viertolantielle kello 8.15.\nPoliisi on ottanut yhden ihmisen kiinni rikoksesta epäiltynä. Mitään rikosnimikkeitä poliisi ei tässä vaiheessa ole suostunut kertomaan. Myöskään sitä poliisi ei kommentoi, onko tilanteessa ollut osallisena aikuisia vai lapsia.\n– Tilanteesta ei aiheutunut vaaraa sivullisille, poliisi kertoo tiedotteessaan.",
+      "original_title": "Kouvolan ampuminen: Naapuri, 20, kuuli huutoa vain hetki ennen laukauksia (Iltalehti)",
+      "file": "highfikotimaa_2026-12-23_f01acc22.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta faktapohjaisesti käyttäen silminnäkijän havaintoja ja poliisin tiedotetta ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta faktapohjaisesti käyttäen silminnäkijän havaintoja ja poliisin tiedotetta ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Kouvolassa Viertolantiellä tapahtui ampuminen, jossa kaksi ihmistä loukkaantui.",
+        "Poliisi ja ensihoito hälytettiin paikalle kello 8.15.",
+        "Poliisi on ottanut yhden henkilön kiinni rikoksesta epäiltynä.",
+        "Poliisin mukaan tilanteesta ei aiheutunut vaaraa sivullisille.",
+        "Todistaja Kiia Aittomäki kuuli huutoa ja paukkeen noin puoli kahdeksan aamulla ja havaitsi myöhemmin verijälkiä pihalla."
+      ],
+      "queries": [
+        "ampuminen Kouvola Viertolantie",
+        "Kouvola Viertolantie ampuminen poliisi kiinni",
+        "Kiia Aittomäki Kouvola ampuminen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

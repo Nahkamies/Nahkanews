@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-tuhkarokkoepailyt-sveitsissa-ovat-johtaneet-kymmenien",
+  "title": "Tuhkarokkoepäilyt Sveitsissä ovat johtaneet kymmenien ihmisten karanteeniin",
+  "summary": "Sveitsissä 73 ihmistä on asetettu karanteeniin tuhkarokkoepäilyjen vuoksi, joista kolme tartuntaa on jo vahvistettu. Tapauksia on raportoitu erityisesti Baselin kaupungissa (46 karanteenissa) ja Basel-Landschaftin kantonissa (27 karanteenissa), ja altistuneita on yhteensä satoja. Karanteenissa on mukana myös yhdeksän alle kuuden kuukauden ikäistä vauvaa, ja altistumisia on havaittu myös Saksassa ja Ranskassa. WHO varoittaa uusien tartuntojen mahdollisuudesta joulun pyhien kokoontumisten aikana, ja huomauttaa rokotuskattavuuden heikentymisen lisänneen taudin esiintyvyyttä.",
+  "created_at": "2026-12-23T12:02:48Z",
+  "date": "2026-12-23",
+  "time": "14:00",
+  "published_at": "2026-12-23T14:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_aabcfbc5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "14:00",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3290037886&src=rss",
+      "text": "Sveitsissä 73 ihmistä on asetettu karanteeniin tuhkarokkoepäilyjen vuoksi. Paikallisviranomaisten mukaan kolme tartuntaa on vahvistettu tuhkarokoksi. Asiasta kertoo uutistoimisto Reuters.\nBaselin kaupungissa karanteenissa on 46 ihmistä. Naapurikantonissa Basel-Landschaftissa karanteeniin asetettuja on 27.\nBaselissa tuhkarokolle on altistunut ainakin 167 ja Basel-Landschaftissa 134 ihmistä.\nKaranteeniin asetettujen joukossa on ainakin yhdeksän alle kuuden kuukauden ikäistä vauvaa.\nLisäksi altistuneita on muissa Sveitsin kantoneissa sekä Saksassa ja Ranskassa.\nMaailman terveysjärjestön WHO:n tiedottajan mukaan uusia tartuntoja saattaa ilmetä joulun pyhinä, kun ihmisiä kokoontuu yhteen. Järjestön mukaan Sveitsin rokotuskattavuus on suositellulla 95 prosentin tasolla tai hieman sen alapuolella.\nTuhkarokko on pitkälti hävitetty kehittyneistä maista, mutta rokotuskattavuuden heikentyminen on johtanut taudin yleistymiseen joissakin maissa.\nTuhkarokko on erittäin tarttuva ja potentiaalisesti hengenvaarallinen infektio.\nSuomessa tuhkarokko on hyvin harvinainen, mutta sitä esiintyy edelleen ajoittain lähinnä rokottamattomilla lapsilla ja nuorilla.",
+      "original_title": "Vaarallinen tauti leviää Sveitsissä – lähes sata karanteeniin (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-23_aabcfbc5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu viranomaistietoihin sekä uutistoimiston lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu viranomaistietoihin sekä uutistoimiston lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Matias Petäistö",
+        "url": "https://en.wikipedia.org/wiki/Matias_Pet%C3%A4ist%C3%B6"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "title": "Basel",
+        "url": "https://en.wikipedia.org/wiki/Basel"
+      },
+      {
+        "title": "Basel-Landschaft",
+        "url": "https://en.wikipedia.org/wiki/Basel-Landschaft"
+      },
+      {
+        "title": "Who",
+        "url": "https://en.wikipedia.org/wiki/Who"
+      },
+      {
+        "title": "Saksa",
+        "url": "https://en.wikipedia.org/wiki/Saksa"
+      },
+      {
+        "title": "Taxonomy",
+        "url": "https://en.wikipedia.org/wiki/Taxonomy"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sveitsissä 73 ihmistä on asetettu karanteeniin tuhkarokkoepäilyjen vuoksi.",
+        "Kolme tartuntaa on vahvistettu tuhkarokoksi.",
+        "Baselissa tuhkarokolle on altistunut vähintään 167 ja Basel-Landschaftissa 134 ihmistä.",
+        "Karanteeniin asetettujen joukossa on vähintään yhdeksän alle kuuden kuukauden ikäistä vauvaa.",
+        "Sveitsin rokotuskattavuus on WHO:n mukaan 95 prosentin tasolla tai hieman sen alapuolella."
+      ],
+      "queries": [
+        "Switzerland measles quarantine 73 people",
+        "Switzerland confirmed measles cases",
+        "Basel Basel-Landschaft measles exposure numbers",
+        "Switzerland measles infants quarantine",
+        "Switzerland measles vaccination rate WHO"
+      ],
+      "results": [
+        {
+          "title": "Basel quarantines 73 people over measles outbreak",
+          "url": "https://www.swissinfo.ch/eng/prevention/basel-quarantines-73-people-over-measles-outbreak/92588670",
+          "snippet": "12 hours ago · Basel quarantines 73 people over measles outbreak In the cantons of Basel City and Basel Country, 73 people are in quarantine because they have been in contact with people infected with measles."
+        },
+        {
+          "title": "More than 70 quarantined in Swiss border city after measles ...",
+          "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+          "snippet": "1 day ago · More than 70 quarantined in Swiss border city after measles outbreak More than 350 people in Switzerland, France and Germany contact-traced after three cases were found in Basel last week."
+        },
+        {
+          "title": "Switzerland quarantines more than 70 people following measles ...",
+          "url": "https://www.independent.co.uk/news/world/europe/switzerland-basel-measles-outbreak-quarantine-b3107539.html",
+          "snippet": "1 hour ago · More than 70 people have been quarantined in Switzerland following a measles outbreak that has led to three confirmed cases of the disease, authorities said on Wednesday. Basel ’s government ..."
+        },
+        {
+          "title": "European city quarantines 73 people amid measles outbreak",
+          "url": "https://www.independent.co.uk/bulletin/news/measles-outbreak-switzerland-basel-europe-b3107541.html",
+          "snippet": "1 hour ago · More than 70 people have been quarantined in Switzerland following a measles outbreak that has resulted in three confirmed cases. Local authorities identified over 300 exposed individuals across ..."
+        },
+        {
+          "title": "Basel quarantines 73 people after measles cases, including ...",
+          "url": "https://antigua.news/2026/12/23/switzerland-basel-measles-outbreak-quarantine-73",
+          "snippet": "12 hours ago · Basel quarantines 73 people after measles cases, including nine infants Health authorities in two Swiss cantons report no new infections since three cases were announced, but continue monitoring contacts."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat 73 henkilön karanteenitilanteen, kolme vahvistettua tapausta Baselissa sekä altistumiset Sveitsissä, Saksassa ja Ranskassa. Myös yhdeksän vauvan maininta löytyy lähteistä.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli mainitsee tarkat altistuneiden määrät kantonikohtaisesti (167 ja 134) sekä WHO:n kommentit rokotuskattavuudesta ja joulun riskistä. Nämä yksityiskohdat puuttuvat lyhyistä katkelmista, mutta eivät ole ristiriidassa niiden kanssa.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat keskeiset luvut (73 karanteenissa, 3 vahvistettua tapausta).\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se perustuu uutistoimisto Reutersin tietoihin, ja kaikki tarkistettavissa olevat faktat täsmäävät muihin lähteisiin. Artikkeli on jopa yksityiskohtaisempi kuin annetut katkelmat."
+    }
+  }
+}

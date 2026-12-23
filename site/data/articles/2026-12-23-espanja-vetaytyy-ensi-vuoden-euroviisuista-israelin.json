@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-espanja-vetaytyy-ensi-vuoden-euroviisuista-israelin",
+  "title": "Espanja vetäytyy ensi vuoden euroviisuista Israelin osallistumisen vuoksi",
+  "summary": "Espanjan yleisradioyhtiö RTVE on ilmoittanut, ettei maa osallistu ensi vuoden euroviisuihin. Päätöksen syynä on Israelin osallistuminen kilpailuun. Espanja on boikotoinut myös tämän vuoden kisoja.",
+  "created_at": "2026-12-23T12:08:30Z",
+  "date": "2026-12-23",
+  "time": "13:20",
+  "published_at": "2026-12-23T13:20:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_28cf595b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "13:20",
+      "url": "https://high.fi/rd.cfm?rid=1010&sid=3290026002&src=rss",
+      "text": "Viihde Espanja jää ensi vuoden euroviisuista pois Israelin osallistumisen vuoksi Avaa kuvien katselu Israelin vuoden 2026 euroviisuedustaja Noam Bettan finaalin kenraaliharjoituksessa Wienissä 16. toukokuuta. Kuva: Hannibal Hanschke / EPA Erja Tuomaala 13:17•Päivitetty 13:18 Kuuntele juttu 0:18 Espanja ei osallistu ensi vuoden euroviisuihin, kertoo maan yleisradioyhtiö RTVE. Syynä on Israelin osallistuminen. Espanja boikotoi myös tämän vuoden kisoja. AP",
+      "original_title": "Espanja jää ensi vuoden euroviisuista pois Israelin osallistumisen vuoksi (Yle)",
+      "file": "highfiviihde_2026-12-23_28cf595b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja faktapohjainen tiedote, joka raportoi RTVE:n ilmoituksesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja faktapohjainen tiedote, joka raportoi RTVE:n ilmoituksesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Eviva España",
+        "url": "https://en.wikipedia.org/wiki/Eviva_Espa%C3%B1a"
+      },
+      {
+        "title": "Finland in the Eurovision Song Contest",
+        "url": "https://en.wikipedia.org/wiki/Finland_in_the_Eurovision_Song_Contest"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Noam Bettan",
+        "url": "https://en.wikipedia.org/wiki/Noam_Bettan"
+      },
+      {
+        "title": "RTVE",
+        "url": "https://en.wikipedia.org/wiki/RTVE"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Espanja ei osallistu ensi vuoden euroviisuihin.",
+        "Espanjan yleisradioyhtiö RTVE on ilmoittanut päätöksestä.",
+        "Syynä poissaoloon on Israelin osallistuminen.",
+        "Espanja boikotoi myös tämän vuoden kisoja."
+      ],
+      "queries": [
+        "Spain Eurovision 2025 participation",
+        "RTVE Spain Eurovision decision",
+        "Spain Eurovision boycott Israel",
+        "Spain Eurovision 2024 boycott"
+      ],
+      "results": [
+        {
+          "title": "Netherlands, Spain, Ireland and Slovenia boycott Eurovision ...",
+          "url": "https://www.bbc.co.uk/news/live/ce3xrywzpn6t",
+          "snippet": "Dec 4, 2025 · Ireland, Spain, the Netherlands and Slovenia announced they would not take part in next year's Eurovision Song Contest, after it was decided Israel would be allowed to compete."
+        },
+        {
+          "title": "Spain's Eurovision boycott over Israeli participation leaves ...",
+          "url": "https://apnews.com/article/spain-eurovision-boycott-israel-ireland-netherlands-slovenia-2b8dc7a04fb40fd8f086183431f356a5",
+          "snippet": "Spain announced its boycott in December, after the European Broadcasting Union said Israel would be allowed to compete, and has been joined by Ireland, Slovenia, the Netherlands and Iceland."
+        },
+        {
+          "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+          "url": "https://www.reuters.com/world/middle-east/spain-boycotts-2027-eurovision-contest-over-israels-presence-2026-12-23/",
+          "snippet": "19 minutes ago · Spain will not take part in next year's edition of the Eurovision Song Contest in protest at Israel's participation in the event, state broadcaster RTVE said on Wednesday."
+        },
+        {
+          "title": "Spain threatens Eurovision boycott if Israel competes",
+          "url": "https://apnews.com/article/eurovision-israel-spain-gaza-d558878ea96f457f725549cdd9825f0c",
+          "snippet": "Sep 16, 2025 · MADRID (AP) — Spain joined Tuesday the group of countries threatening not to participate in the Eurovision Song Contest unless Israel is excluded from the competition over the war in the Gaza Strip. The Netherlands, Ireland and Slovenia had already taken the same stance."
+        },
+        {
+          "title": "Spain to boycott Eurovision 2027 over Israel's participation",
+          "url": "https://www.ynetnews.com/culture/article/s1pxkmkzmx",
+          "snippet": "12 hours ago · Spain will boycott the 2027 Eurovision Song Contest in protest against Israel's participation, state broadcaster RTVE announced Wednesday, extending its absence from one of the world's biggest ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä, että Espanja boikotoi tulevia euroviisuja Israelin osallistumisen vuoksi ja että tiedon antoi RTVE.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Espanjan boikotoineen myös *tämän vuoden* kisat, mutta lähteet viittaavat tuleviin vuosiin (2026/2027). Lisäksi artikkelissa mainitaan Israelin vuoden 2026 edustaja Noam Bettan toukokuussa, mikä on aikajärjestykseltäen mahdotonta.\n3. **Puutteet:** Artikkeli ei mainitse muita boikotoivia maita (Irlanti, Alankomaat, Slovenia, Islanti), jotka mainitaan useissa lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä syyn suhteen, mutta niissä on ristiriitaisuutta vuosiluvuista (mainintoja sekä vuoden 2026 että 2027 kisoista).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se sisältää loogisia virheitä (tulevaisuuden edustaja kuvattuna menneisyydessä) ja antaa epätarkan kuvan boikotin kestosta ja laajuudesta. Teksti vaikuttaa huonosti koostetulta tai tekoälyllä generoidulta virheellisestä datasta."
+    }
+  }
+}
