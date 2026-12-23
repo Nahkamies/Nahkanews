@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-joulun-menoliikenteen-ruuhkahuippu-tanaan",
+  "title": "Joulun menoliikenteen ruuhkahuippu tänään",
+  "summary": "Tänään on joulun menoliikenteen vilkkain päivä, jolloin liikenne vilkastuu puoliltapäivin ja jatkuu voimakkaana iltaan asti. Ruuhkia odotetaan erityisesti pääkaupunkiseudun ulosmenoväylillä, valtateillä 4 ja 9 sekä Oulun seudulla ja Lapin matkailukohteissa. Poliisi valvoo liikennettä valtakunnallisesti, ja itäisessä Suomessa ajokeliä voivat heikentää räntä- tai lumisateet. Paluuliikenteen vilkkaimman päivän ennustetaan olevan tapaninpäivä, ja liikenneruuhkat jatkuvat vielä sunnuntaihin.",
+  "created_at": "2026-12-23T07:08:46Z",
+  "date": "2026-12-23",
+  "time": "08:30",
+  "published_at": "2026-12-23T08:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_e560e5e0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "08:30",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3289949336&src=rss",
+      "text": "Joululiikenteen ruuhkahuippu on tänään – tähän aikaan liikenne vilkastuu\nTänään on joulun menoliikenteen vilkkain päivä. Fintrafficin tieliikennekeskuksen mukaan liikenne alkaa vilkastua puoliltapäivin ja maanteillä on selvästi tavallista enemmän autoja iltaan asti.\nVilkkainta joululiikenne on pääkaupunkiseudun ulosmenoväylillä, valtatiellä 4 Helsingin ja Heinolan välillä, valtatiellä 9 Tampereen ja Jyväskylän välillä sekä Oulun seudulla. Myös Lapin matkailukohteisiin on luvassa normaalia enemmän liikennettä.\nJoulun paluuliikenne käynnistyy tapaninpäivänä, jonka Fintraffic odottaa olevan myös paluuliikenteen vilkkain päivä. Paluuliikenne jatkuu vielä sunnuntaina.\nPoliisi valvoo joulun meno- ja paluuliikennettä koko maassa.\nRäntä- tai lumisade voi heikentää tänään ajokeliä itäisessä Suomessa. Päivällä etelästä lähestyy sadealue, joka liikkuu päivän aikana pohjoisen suuntaan. Lämpötila on maan etelä- ja keskiosissa nollan paikkeilla, pohjoisessa hieman pakkasella.",
+      "original_title": "Joululiikenteen ruuhkahuippu on tänään – tähän aikaan liikenne vilkastuu (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-23_e560e5e0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää ajankohtaista tietoa viranomaisten (Fintraffic, poliisi) antamien tietojen perusteella.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää ajankohtaista tietoa viranomaisten (Fintraffic, poliisi) antamien tietojen perusteella."
+    },
+    "wikipedia": [
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tänään on joulun menoliikenteen vilkkain päivä.",
+        "Liikenne vilkastuu puoliltapäivin ja pysyy tavallista vilkkaampana iltaan asti.",
+        "Vilkkainta liikenne on pääkaupunkiseudun ulosmenoväylillä, valtatiellä 4 (Helsinki–Heinola), valtatiellä 9 (Tampere–Jyväskylä) sekä Oulun seudulla.",
+        "Fintraffic odottaa tapaninpäivän olevan paluuliikenteen vilkkain päivä.",
+        "Poliisi valvoo joulun meno- ja paluuliikennettä koko maassa."
+      ],
+      "queries": [
+        "joulun menoliikenteen vilkkain päivä",
+        "liikenteen ruuhka-ajat jouluna",
+        "vilkkaimmat tiet joulun menoliikenteessä",
+        "Fintraffic tapaninpäivän paluuliikenne ennuste",
+        "poliisin liikennevalvonta joulun meno- ja paluuliikenteessä"
+      ],
+      "results": [
+        {
+          "title": "Joulun menoliikenne on vilkkaimmillaan tänään | Uutisia ...",
+          "url": "https://yle.fi/a/74-20263796",
+          "snippet": "7 hours ago · Tänään on joulun menoliikenteen vilkkain päivä. Fintrafficin tieliikennekeskuksen mukaan liikenne alkaa vilkastua puoliltapäivin ja maanteillä on selvästi tavallista enemmän autoja iltaan asti. Vilkkainta joululiikenne on pääkaupunkiseudun ulosmenoväylillä, valtatiellä 4 Helsingin ja ..."
+        },
+        {
+          "title": "Huomenna joulun menoliikenteen vilkkain päivä, sää voi ...",
+          "url": "https://www.sss.fi/2026/12/huomenna-joulun-menoliikenteen-vilkkain-paiva-saa-voi-heikentaa-ajokelia-idassa/",
+          "snippet": "1 day ago · Joulun menoliikenteen vilkkain päivä on huomenna keskiviikkona. Fintrafficin tieliikennekeskuksen mukaan liikenne alkaa vilkastua puoliltapäivin ja maanteillä on tavallista enemmän autoja iltaan asti."
+        },
+        {
+          "title": "Joulun menoliikenteen vilkkain päivä on aatonaatto",
+          "url": "https://www.ilmatieteenlaitos.fi/tiedote/286502591",
+          "snippet": "Dec 20, 2016 · Joulun menoliikenteen ennustetaan olevan vilkkaimmillaan perjantaina 23.12. iltapäivällä. Menoliikenne kohdistuu etenkin Helsingistä pois johtaville teille. Viranomaiset muistuttavat, että joulun ajomatkoihin kannattaa varata riittävästi aikaa ja joulumieltä."
+        },
+        {
+          "title": "Joulun menoliikenteen vilkkain päivä on tänään | Uutisia ...",
+          "url": "https://yle.fi/a/74-20133033",
+          "snippet": "Dec 21, 2024 · Tänään lauantaina on odotettavasti joulun menoliikenteen vilkkain päivä, kertoo liikenteenohjausyhtiö Fintrafficin tieliikennekeskus. Menoliikenne alkoi jo torstai-iltana ja jatkuu aina jouluviikon alkupäiviin saakka."
+        },
+        {
+          "title": "Joulun menoliikenne on tänään vilkkaimmillaan | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/joulun-menoliikenne-on-tanaan-vilkkaimmillaan/9438876",
+          "snippet": "7 hours ago · Tänään on joulun menoliikenteen vilkkain päivä. Fintrafficin tieliikennekeskuksen mukaan liikenne alkaa vilkastua puoliltapäivin ja maanteillä on selvästi tavallista enemmän autoja iltaan asti. Vilkkainta joululiikenne on pääkaupunkiseudun ulosmenoväylillä, valtatiellä 4 Helsingin ja ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tukea saavat väittämät:** Lähteet 1, 4 ja 5 tukevat väitteitä siitä, että kyseinen päivä on menoliikenteen vilkkain, liikenne vilkastuu puoliltapäivin ja ruuhkautumista tapahtuu erityisesti pääkaupunkiseudun ulosmenoväylillä sekä valtatiellä 4.\n2. **Ristiriidat:** Lähde 2 väittää vilkkaimman päivän olevan keskiviikko ja Lähde 3 (vuodelta 2016) perjantai. Nämä ovat kuitenkin eri ajankohtina julkaistuja uutisia, eivät välttämättä ristiriitoja nykyhetken kanssa.\n3. **Puuttuvat tiedot:** Lähde 4 mainitsee, että menoliikenne alkoi jo torstai-iltana ja jatkuu jouluviikon alkuun, mitä alkuperäisessä artikkelissa ei mainita.\n4. **Lähteiden yhtenevyys:** Tuoreet lähteet (1, 4, 5) ovat keskenään yhteneviä ja vahvistavat saman tiedon. Lähde 3 on vanhentunut (2016).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa lähes sanasta sanaan useiden uutislähteiden (kuten MTV:n) tiedot, jotka perustuvat Fintrafficin tieliikennekeskuksen virallisiin tietoihin. Sääennuste ja poliisin valvonta ovat tyypillisiä täydentäviä tiedotuksia tällaisissa uutisissa."
+    }
+  }
+}

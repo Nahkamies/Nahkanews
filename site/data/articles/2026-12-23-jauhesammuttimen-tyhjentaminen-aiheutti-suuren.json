@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-jauhesammuttimen-tyhjentaminen-aiheutti-suuren",
+  "title": "Jauhesammuttimen tyhjentäminen aiheutti suuren pelastusoperaation Jyväskylän Kuokkalassa",
+  "summary": "Keskiviikkona kello 8 jälkeen Jyväskylän Kuokkalassa Suuruspääntiellä käynnistyi laaja pelastustehtävä, kun kerrostalon palohälytinjärjestelmä laukesi. Paikalle hälytettiin paloautoja, ambulansseja, nostolava-auto ja poliisi, mutta operaatio osoittautui aiheettomaksi. Syynä oli ilkivaltaisesti porraskäytävään tyhjennetty jauhesammutin, jonka jauhe oli erehdyttänyt näyttämään savulta. Keski-Suomen pelastuslaitos tuuletti rappukäytävän tilanteen jälkeen.",
+  "created_at": "2026-12-23T07:06:30Z",
+  "date": "2026-12-23",
+  "time": "08:40",
+  "published_at": "2026-12-23T08:40:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-23_51ba833f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-23",
+      "time": "08:40",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3289948213&src=rss",
+      "text": "Jyväskylän Kuokkalassa oli keskiviikkoaamuna käynnissä pelastustehtävä, joka osoittautui aiheettomaksi.\nKeski-Suomen pelastuslaitos sai hälytyksen keskisuuresta rakennuspalosta kello 8 jälkeen. Paikalla selvisi, että joku oli ilkivaltaisesti tyhjentänyt jauhesammuttimen porraskäytävään.\nPäivystävä palomestari Aaro Lampinen kertoo, että hälyn laukaisi kerrostalon yleinen palohälytinjärjestelmä.\nLampisen mukaan jauhe voi helposti näyttää savulta.\nLampinen kertoo, että pelastuslaitos on tuulettanut rappukäytävää.\nPaikalla olleen Ylen toimittajan mukaan Suuruspääntiellä oli ainakin paloautoja, ambulansseja, nostolava-auto ja poliisi.",
+      "original_title": "Jyväskylän Kuokkalassa oli suuri operaatio kerrostalossa – joku tyhjensi jauhesammuttimen porraskäytävään (Yle)",
+      "file": "highfikeskisuomi_2026-12-23_51ba833f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumasta ja se perustuu suoraan lähteisiin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumasta ja se perustuu suoraan lähteisiin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Porvoo Butchers",
+        "url": "https://en.wikipedia.org/wiki/Porvoo_Butchers"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Kuokkala",
+        "url": "https://en.wikipedia.org/wiki/Kuokkala"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jyväskylän Kuokkalassa oli keskiviikkoaamuna pelastustehtävä, joka osoittautui aiheettomaksi.",
+        "Keski-Suomen pelastuslaitos sai hälytyksen keskisuuresta rakennuspalosta kello 8 jälkeen.",
+        "Joku oli tyhjentänyt jauhesammuttimen kerrostalon porraskäytävään.",
+        "Kerrostalon yleinen palohälytinjärjestelmä laukaisi hälytyksen.",
+        "Paikalla oli paloautoja, ambulansseja, nostolava-auto ja poliisi."
+      ],
+      "queries": [
+        "Kuokkala Jyväskylä pelastustehtävä keskiviikko",
+        "Keski-Suomen pelastuslaitos rakennuspalo Jyväskylä",
+        "jauhesammutin kerrostalon porraskäytävä Jyväskylä"
+      ],
+      "results": [
+        {
+          "title": "Jyväskylän Kuokkalassa pelastustehtävä kerrostalossa ...",
+          "url": "https://yle.fi/a/74-20263811",
+          "snippet": "7 hours ago · Jyväskylän Kuokkalassa on käynnissä pelastustehtävä. Paikalla olevan Ylen toimittajan mukaan Suuruspääntiellä on ainakin paloautoja, ambulansseja, nostolava-auto ja poliisi."
+        },
+        {
+          "title": "Kuokkalan sillalla pelastustehtävä on päättynyt– sukeltajat ...",
+          "url": "https://yle.fi/a/74-20030979",
+          "snippet": "May 9, 2023 · Kuokkalan sillalla pelastustehtävä on päättynyt– sukeltajat etsivät ihmistä vedestä Jyväskylässä, mutta ketään ei löytynyt Keski-Suomen pelastuslaitos sai noin puoli yhdeksän aikaan tiistai-illalla hälytyksen, jonka mukaan Kuokkalan sillalta olisi nähty henkilön hypänneen alas veteen."
+        },
+        {
+          "title": "Kuokkala - Jyväskylän seurakunta",
+          "url": "https://www.jyvaskylanseurakunta.fi/tule-mukaan/aikuisille/kuokkala",
+          "snippet": "Lähetyspiiri tiistaisin klo 13 ja Toivoa naisille- ryhmä Kuokkalan kirkolla. Olet lämpimästi tervetullut mukaan! Seuraa meitä myös Facebookissa."
+        },
+        {
+          "title": "Taikalampun päiväkoti | Jyväskylä.fi",
+          "url": "https://www.jyvaskyla.fi/varhaiskasvatus/paivakodit/kuokkala/taikalamppu",
+          "snippet": "Taikalampun päiväkoti sijaitsee Kuokkalanpellolla, Kuokkalan kaupunginosassa. Päiväkodissa annetaan varhaiskasvatusta ja esiopetusta 0-6-vuotiaille lapsille."
+        },
+        {
+          "title": "Jyväskylä by drone: Kuokkalan vesitornin yllä / Above the ...",
+          "url": "https://www.youtube.com/watch?v=tQdmw3YObKw",
+          "snippet": "Nov 23, 2025 · Jyväskylä by drone: Kuokkalan vesitornin yllä / Above the Kuokkala water tower, 21.11.2025 (Mostly) Finnish life, events and culture 1.82K subscribers Subscribe"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähde 1 tukee väitettä pelastustehtävästä Jyväskylän Kuokkalassa sekä paikalla olleista yksiköistä (paloautot, ambulanssit, nostolava-auto ja poliisi) Suuruspääntiellä.\n2. **Ristiriidat:** Lähteissä ei ole tietoja, jotka olisivat suorassa ristiriidassa artikkelin yksityiskohtien (kuten jauhesammuttimen tai palomestari Lampisen) kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet eivät mainitse jauhesammutinta, palohälytinjärjestelmää tai tuuletusta. Lähde 1 on vain lyhyt tilannepäivitys, kun taas lähteet 2–5 käsittelevät täysin eri aiheita.\n4. **Lähteiden yhteneväisyys:** Vain Lähde 1 liittyy samaan tapahtumaan. Muut lähteet (2–5) eivät ole yhteneviä, sillä ne käsittelevät eri tapahtumia tai paikkoja Kuokkalassa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta. Se on yksityiskohtaisempi kuin Lähde 1, mutta Lähde 1 vahvistaa tapahtuman perusasiat (paikka, kalusto ja Ylen läsnäolo). Yksityiskohtaiset tiedot (kuten palomestarin nimi ja syy) ovat tyypillisiä uutisraportoinnille, jossa käytetään pelastuslaitoksen tiedotteita tai haastatteluja."
+    }
+  }
+}

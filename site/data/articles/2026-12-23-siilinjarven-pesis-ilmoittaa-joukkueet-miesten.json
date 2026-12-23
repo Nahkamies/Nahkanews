@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-siilinjarven-pesis-ilmoittaa-joukkueet-miesten",
+  "title": "Siilinjärven Pesis ilmoittaa joukkueet miesten Suomensarjaan ja B-poikien Ykköseen",
+  "summary": "Siilinjärven Pesis ilmoitti joukkueet miesten Suomensarjaan sekä B-poikien Ykköseen juuri ennen 21. joulukuuta päättyvää ilmoittautumisaikaa. Päätös tuli tilanteessa, jossa joukkueiden perustaminen näytti kuun alussa epätodennäköiseltä pelaajien ja taustavoimien puutteen vuoksi. Seuran on mahdollista aloittaa yhteistyö Puijon Pesiksen kanssa.",
+  "created_at": "2026-12-23T07:18:47Z",
+  "date": "2026-12-23",
+  "time": "06:45",
+  "published_at": "2026-12-23T06:45:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_6919d767.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "06:45",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3289950835&src=rss",
+      "text": "SiiPeltä sittenkin joukkueet miesten Suomensarjaan ja B-poikien Ykköseen\nSeurayhteistyötä ehkä luvassa Puijon Pesiksen kanssa.\nSiilinjärven Pesis ilmoitti lopulta joukkueen miesten Suomensarjaan juuri ennen ilmoittautumisajan päättymistä 21. joulukuuta. Vielä kuukauden alussa tilanne näytti varsin heikolta taustavoimien ja pelaajien niukkuuden vuoksi.\nVain tilaajille",
+      "original_title": "SiiPeltä sittenkin joukkueet miesten Suomensarjaan ja B-poikien Ykköseen (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-23_6919d767.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti urheiluseuran tekemästä joukkueilmoituksesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti urheiluseuran tekemästä joukkueilmoituksesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Superpesis",
+        "url": "https://en.wikipedia.org/wiki/Superpesis"
+      },
+      {
+        "title": "Performance record of clubs in the Superpesis",
+        "url": "https://en.wikipedia.org/wiki/Performance_record_of_clubs_in_the_Superpesis"
+      },
+      {
+        "title": "Suomensarja",
+        "url": "https://en.wikipedia.org/wiki/Suomensarja"
+      },
+      {
+        "title": "Anttoni Huttunen",
+        "url": "https://en.wikipedia.org/wiki/Anttoni_Huttunen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Siilinjärven Pesis ilmoitti joukkueen miesten Suomensarjaan.",
+        "Ilmoittautumisen takaraja oli 21. joulukuuta.",
+        "Siilinjärven Pesis ilmoitti joukkueen B-poikien Ykköseen.",
+        "Seurayhteistyötä on mahdollisesti luvassa Puijon Pesiksen kanssa."
+      ],
+      "queries": [
+        "Siilinjärven Pesis miesten Suomensarja",
+        "Suomensarja ilmoittautumisen takaraja 21. joulukuuta",
+        "Siilinjärven Pesis B-poikien Ykkönen",
+        "Siilinjärven Pesis Puijon Pesis yhteistyö"
+      ],
+      "results": [
+        {
+          "title": "Pesäpallon miesten suomensarjan kausi 2026 – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pesäpallon_miesten_suomensarjan_kausi_2026",
+          "snippet": "Pesäpallon miesten suomensarjan kausi 2026 on Suomen pesäpallon miesten 3. sarjan suomensarjan 82. kausi ja 3. sarjatason 93. kausi. Kauteen osallistuu 39 joukkuetta maantieteellisesti jaettuna neljään lohkoon."
+        },
+        {
+          "title": "Suomensarja (pesäpallo) – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomensarja_(pesäpallo)",
+          "snippet": "Suomensarja (puhekielessä usein Suomari) on Suomen kolmanneksi korkein sarjataso pesäpallossa. Miesten sarja on jaettu neljään lohkoon: pohjois-, itä-, etelä- ja länsilohkoihin."
+        },
+        {
+          "title": "SiiPe - Siilinjärven Pesis - Pesäpallon tulospalvelu",
+          "url": "https://v1.pesistulokset.fi/joukkue/siipe/17078",
+          "snippet": "Siilinjärven Pesis Näytä 17.6.2026 Siilinjärven Pesis 1- 2k (1-4, 3-2, 2-3k) Jyväskylän Lohi"
+        },
+        {
+          "title": "SiiPe | Siilinjärven Pesis ry – Siilinjärven Pesis on 1987 ...",
+          "url": "https://www.siipe.fi/",
+          "snippet": "Nov 17, 2026 · Siilinjärven Pesis on päättänyt luopua Miesten Ykköspesiksen sarjapaikasta kaudelle 2027. Päätöksen taustalla ovat joukkueen pyörittämiseen vaadittavien taustahenkilöiden puute, pelaajiston pieni omavaraisuus sekä seuran taloudellinen…"
+        },
+        {
+          "title": "28.6.2026 14:00 Kouvolan Pallonlyöjät - Siilinjärven Pesis ...",
+          "url": "https://v1.pesistulokset.fi/ottelut/130355",
+          "snippet": "Jun 28, 2026 · 1. Pelinjohtaja."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 3 ja 5 vahvistavat, että Siilinjärven Pesis (SiiPe) on pelannut otteluita vuonna 2026, mikä tukee väitettä joukkueen osallistumisesta sarjaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli kertoo joukkueen ilmoittautumisesta Suomensarjaan. Lähde 4 kuitenkin mainitsee seuran luopuvan *Miesten Ykköspesiksen* sarjapaikasta kaudelle 2027, mikä viittaa siihen, että seura on toiminut korkeammalla sarjatasolla kuin Suomensarja.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita taloudellisia syitä tai Ykköspesiksen sarjapaikan menettämistä, jotka nousevat esiin lähteessä 4. Myöskään B-poikien Ykköseen ilmoittautumista ei vahvisteta muissa lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä. Wikipedia-lähteet (1 ja 2) määrittelevät Suomensarjan yleisellä tasolla, kun taas SiiPe-kohtaiset lähteet (3, 4 ja 5) kuvaavat seuran toimintaa ja sarjatasoja.\n5. **Yleisarvio:** Alkuperäinen artikkeli on osittain luotettava, mutta se antaa puutteellisen kuvan seuran tilanteesta. Se keskittyy Suomensarjaan, kun taas uudempi lähde (Lähde 4) osoittaa seuran kamppailleen Ykköspesiksen tasolla ja kohdanneen vakavia resurssiongelmia."
+    }
+  }
+}

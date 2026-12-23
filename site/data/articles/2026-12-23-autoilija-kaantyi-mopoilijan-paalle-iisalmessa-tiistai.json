@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-autoilija-kaantyi-mopoilijan-paalle-iisalmessa-tiistai",
+  "title": "Autoilija kääntyi mopoilijan päälle Iisalmessa tiistai-iltana",
+  "summary": "Iisalmessa Kilpivirrantiellä tapahtuneessa liikenneonnettomuudessa tiistai-iltana mopoilija törmäsi eteen kääntyneen auton kylkeen. Mopon kyydissä olleet kaksi nuorta loukkaantuivat lievästi ja heidät kuljetettiin sairaalaan tutkittavaksi. Poliisi epäilee henkilöauton kuljettajaa liikenneturvallisuuden vaarantamisesta.",
+  "created_at": "2026-12-23T07:08:17Z",
+  "date": "2026-12-23",
+  "time": "08:30",
+  "published_at": "2026-12-23T08:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-23_79bf4b33.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-23",
+      "time": "08:30",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3289945013&src=rss",
+      "text": "Mopoilija törmäsi eteen kääntyneen auton kylkeen tiistai-iltana Iisalmessa.\nMolemmat mopon kyydissä olleet nuoret loukkaantuivat lievästi. Heidät kuljetettiin sairaalaan tutkittavaksi.\nOnnettomuus sattui Kilpivirrantiellä, kun Teollisuuskadulle kääntymässä ollut autoilija törmäsi Kilpivirrantietä pitkin ajaneeseen mopoilijaan.\nPoliisi epäilee henkilöauton kuljettajaa liikenneturvallisuuden vaarantamisesta.",
+      "original_title": "Autoilija kääntyi mopoilijan päälle Iisalmessa tiistai-iltana (Yle)",
+      "file": "highfipohjoissavo_2026-12-23_79bf4b33.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mopoilija törmäsi eteen kääntyneen auton kylkeen tiistai-iltana Iisalmessa.",
+        "Onnettomuus tapahtui Kilpivirrantiellä Teollisuuskadulle kääntyttäessä.",
+        "Mopon kyydissä olleet kaksi nuorta loukkaantuivat lievästi ja heidät kuljetettiin sairaalaan.",
+        "Poliisi epäilee henkilöauton kuljettajaa liikenneturvallisuuden vaarantamisesta."
+      ],
+      "queries": [
+        "mopo-onnettomuus Iisalmi Kilpivirrantie tiistai",
+        "Iisalmi liikenneonnettomuus Kilpivirrantie Teollisuuskatu",
+        "poliisi liikenneturvallisuuden vaarantaminen Iisalmi mopo"
+      ],
+      "results": [
+        {
+          "title": "Autoilija kääntyi mopoilijan päälle Iisalmessa tiistai-iltana",
+          "url": "https://yle.fi/a/74-20263809",
+          "snippet": "7 hours ago · Mopoilija törmäsi eteen kääntyneen auton kylkeen tiistai-iltana Iisalmessa. Molemmat mopon kyydissä olleet nuoret loukkaantuivat lievästi. Heidät kuljetettiin sairaalaan tutkittavaksi. Onnettomuus sattui Kilpivirrantiellä, kun Teollisuuskadulle kääntymässä ollut autoilija törmäsi Kilpivirrantietä pitkin ajaneeseen mopoilijaan. Poliisi epäilee henkilöauton kuljettajaa ..."
+        },
+        {
+          "title": "Motonet - Kilpivirrantie 8, 74120 Iisalmi, Finland - Cybo",
+          "url": "https://www.cybo.com/FI-biz/motonet_650",
+          "snippet": "About Motonet is located in Iisalmi, Northern Savonia. This business is working in the following industry: Auto Parts Store."
+        },
+        {
+          "title": "Isännöinti Timo Majahalme T:mi - Iisalmi, 15",
+          "url": "https://www.yelp.com/biz/isännöinti-timo-majahalme-t-mi-iisalmi",
+          "snippet": "ISÄNNÖINTI TIMO MAJAHALME T:MI in Iisalmi, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in Iisalmi and beyond."
+        },
+        {
+          "title": "Mopo-onnettomuudet | Yle.fi | Uutiset, urheilu, ilmiöt",
+          "url": "https://yle.fi/t/18-42859/fi",
+          "snippet": "Ylen uutiset aiheesta ”Mopo-onnettomuudet” nopeasti ja luotettavasti."
+        },
+        {
+          "title": "Motonet | Kilpivirrantie 8, Iisalmi - Aukioloajat & Tarjoukset",
+          "url": "https://www.tiendeo.fi/myymalat/iisalmi/motonet-kilpivirrantie/21375",
+          "snippet": "Älä missaa tilaisuutta vierailla Motonet -myymälässä osoitteessa Kilpivirrantie 8 ja nauttia täydellisestä ostokokemuksesta. Tutustu joulukuu:n ajan voimassa oleviin tarjouksiimme ja pysy ajan tasalla parhaista Motonet -tarjouksista Iisalmi:ssä. Tule käymään ja aloita säästäminen jo tänään!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteiden perusteella lähes kaikki artikkelin väittämät saavat tukea. Lähde 1 vahvistaa onnettomuuden sijainnin (Kilpivirrantie, kääntyminen Teollisuuskadulle), tapahtuma-ajan (tiistai-ilta), loukkaantumisten vakavuuden (lievät), sairaalakuljetuksen sekä poliisin epäilyn liikenneturvallisuuden vaarantamisesta.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on tiivis uutinen. Muut lähteet (2, 3, 5) ovat yrityshakemistoja, jotka eivät sisällä onnettomuuteen liittyvää lisätietoa.\n4. **Lähteiden yhtenevyys:** Lähde 1 on täysin yhtenevä alkuperäisen tekstin kanssa. Muut lähteet (2, 3, 4, 5) eivät liity itse uutistapahtumaan, vaan tarjoavat vain yleistä tietoa Iisalmesta ja Kilpivirrantiestä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä se on identtinen uutislähteen (Lähde 1) kanssa.\n\n**Huomio:** Lähde 1 vaikuttaa olevan sama uutinen kuin alkuperäinen artikkeli, mikä tekee vahvistuksesta itsestäänselvän."
+    }
+  }
+}

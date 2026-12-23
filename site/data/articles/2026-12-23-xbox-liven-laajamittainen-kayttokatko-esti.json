@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-xbox-liven-laajamittainen-kayttokatko-esti",
+  "title": "Xbox Liven laajamittainen käyttökatko esti verkkopelaamisen ja kirjautumisen useilla alustoilla",
+  "summary": "22. joulukuuta Xbox Live kärsi suuresta käyttökatkosta, joka alkoi noin klo 10:30 UTC ja vaikutti pelaajiin maailmanlaajuisesti. Häiriö esti sisäänkirjautumisen ja verkkopelaamisen konsoleilla, PC:llä sekä mobiililaitteilla, vaikuttaen myös pilvipelaamiseen ja digitaalisiin pelikirjastoihin. Microsoftin tukitiimi tutki ongelmaa, ja palveluiden asteittainen palautuminen alkoi klo 14:25 UTC jälkeen, vaikka osa käyttäjistä kohtasi edelleen vaikeuksia. Syytä käyttökatkoon ei ole erikseen kerrottu.",
+  "created_at": "2026-12-23T07:17:48Z",
+  "date": "2026-12-23",
+  "time": "06:55",
+  "published_at": "2026-12-23T06:55:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-23_8fb4fbf8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-23",
+      "time": "06:55",
+      "url": "https://high.fi/rd.cfm?rid=1051&sid=3289952883&src=rss",
+      "text": "XBOX Live kärsi suuresta käyttökatkosta 22. joulukuuta, joka esti pelaajia ympäri maailmaa kirjautumasta sisään ja pelaamasta verkossa konsolilla, PC:llä ja mobiililaitteilla.\nMicrosoftin tukisivu luokitteli häiriön suureksi käyttökatkoksi noin klo 10:30 UTC alkaen, ja se ilmoitti ongelman olevan jatkuva vielä klo 13:00 UTC. XBOX Support kirjoitti X-julkaisussaan, että sen tiimi tutki asiaa. \"Olemme tietoisia, että joillakin pelaajilla voi olla vaikeuksia kirjautua sisään XBOX Liveen. Tiimimme tutkii asiaa ja pyrkii palauttamaan kaiken normaaliin mahdollisimman pian\", tili kirjoitti.\nMitä katkos kaatoi\nKaikki, mikä vaatii sisäänkirjautuneen tilin, oli poissa pelistä. Tukisivu listaa useimmat pelit, sovellukset ja sosiaalisen toiminnan käyttökelvottomiksi käyttökatkon aikana, ja koska häiriö oli tilitasolla eikä missään yksittäisessä pelissä, kokonaiset digitaaliset pelikirjastot katkesivat kerralla.\nHäiriö ulottui kaikille alustoille, XBOX Series -konsolien kirjautumisesta pilvipelaamiseen, joten edes toimivan internetyhteyden omaavat pelaajat eivät voineet striimata peliä. Microsoftin tiimet luokittelivat häiriön viralliseksi incidiksi, ja pelaajat raportoivat, että konsolit pyysivät heitä yhdistämään XBOX-verkkoon siitä huolimatta, että yhteys oli jo olemassa.\nAsteittainen palautuminen käynnissä\nXBOXin tilasivun mukaan palautuminen \"kestää odotettua pidempään\". Microsoft ei ole kertonut, mikä käyttökatkon aiheutti tai milloin kaikki palvelut palautetaan.\nKlo 14:25 UTC julkaistussa päivityksessä XBOX Support kertoi havaitsevansa asteittaista palautumista. \"Kunnes asia on kokonaan selvitetty, joillakin pelaajilla voi olla edelleen vaikeuksia kirjautua sisään tai pelata verkossa\", tili kirjoitti ja lisäsi, että sen tiimit pyrkivät saamaan kaikki takaisin pelaamaan mahdollisimman pian.",
+      "original_title": "XBOX Liven käyttökatko esti sisäänkirjautumisen ja verkkopelaamisen kaikilla alustoilla (Gamereactor / Pelit)",
+      "file": "highfilifestyle_2026-12-23_8fb4fbf8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta palvelukatkosta, perustuen Microsoftin virallisiin tiedotteisiin ja tilannepäivityksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta palvelukatkosta, perustuen Microsoftin virallisiin tiedotteisiin ja tilannepäivityksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Xbox network",
+        "url": "https://en.wikipedia.org/wiki/Xbox_network"
+      },
+      {
+        "title": "Microsoft",
+        "url": "https://en.wikipedia.org/wiki/Microsoft"
+      },
+      {
+        "title": "Xbox Series X and Series S",
+        "url": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S"
+      },
+      {
+        "title": "Xbox",
+        "url": "https://en.wikipedia.org/wiki/Xbox"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "XBOX Live kärsi suuresta käyttökatkosta 22. joulukuuta.",
+        "Käyttökatko esti sisäänkirjautumisen ja verkkopelaamisen konsoleilla, PC:llä ja mobiililaitteilla.",
+        "Microsoftin tukisivu luokitteli häiriön suureksi käyttökatkoksi noin klo 10:30 UTC alkaen.",
+        "XBOX Support ilmoitti X-julkaisussaan tutkivansa kirjautumisongelmia.",
+        "XBOX Support ilmoitti klo 14:25 UTC julkaistussa päivityksessä havainneensa palveluiden asteittaista palautumista."
+      ],
+      "queries": [
+        "Xbox Live outage December 22",
+        "Xbox Live login and multiplayer issues December 22",
+        "Microsoft Xbox service status December 22 10:30 UTC",
+        "Xbox Support X post login issues December 22",
+        "Xbox Live service recovery December 22 14:25 UTC"
+      ],
+      "results": [
+        {
+          "title": "Xbox Live outage on December 22: what happened and is it ...",
+          "url": "https://applescoop.org/story/xbox-live-outage-december-22-2026-sign-in-down-what-happened",
+          "snippet": "1 day ago · Xbox sign-in failed for players worldwide on December 22, 2026, starting at 5:30 a.m. ET, according to Microsoft's Xbox status page."
+        },
+        {
+          "title": "Is Xbox Live down? What to know about outage - USA TODAY",
+          "url": "https://www.usatoday.com/story/tech/2026/12/22/xbox-live-down-outage/93344707007/",
+          "snippet": "18 hours ago · Xbox says it has resolved all issues connected to an outage caused by \"a syncing error\" that affected users on Tuesday morning, Dec. 22. In an update just before noon ET, the popular gaming ..."
+        },
+        {
+          "title": "Xbox Live Servers Beginning To Recover As Support Team Issues ...",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-live-servers-beginning-to-recover-as-support-team-issues-official-statement",
+          "snippet": "1 day ago · Update #3 [Tue 22nd Dec 2026, 5:48pm]: It's now been confirmed that today's server issue was caused by a \"syncing error\", as shared in an official statement by the Xbox Support team. \"Update: Most players should now be able to sign in again, and other online services are continuing to recover as our ..."
+        },
+        {
+          "title": "Xbox Live outage update: When it will end, what Microsoft is ...",
+          "url": "https://mashable.com/tech/xbox-live-down-outage-december-22-2026",
+          "snippet": "13 hours ago · Xbox Live is experiencing a major outage on Dec. 22, leaving players unable to sign in or access games. Here's the latest from Microsoft."
+        },
+        {
+          "title": "Is Xbox Network Down Right Now? Xbox Live Server Status ...",
+          "url": "https://www.vice.com/en/article/is-the-xbox-network-down-december-22-202/",
+          "snippet": "1 day ago · Is the Xbox Network down right now? Microsoft has responded to a major Xbox Live outage on December 22. Here is the latest Xbox Live server status."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että 22. joulukuuta tapahtui maailmanlaajuinen Xbox Live -käyttökatko, joka esti sisäänkirjautumisen ja verkkopelaamisen.\n2. **Ristiriidat:** Artikkelissa ei mainita syytä katkokseen, kun taas lähteet 2 ja 3 kertovat Microsoftin nimenneet syyksi \"synkronointivirheen\" (*syncing error*). Lisäksi lähteissä mainittu vuosi on 2026, kun taas alkuperäinen artikkeli ei mainitse vuotta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että Microsoft on jo vahvistanut ongelman olevan ratkaistu (Lähde 2).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä: ne vahvistavat saman päivämäärän, tapahtuman laajuuden ja syyn (synkronointivirhe).\n5. **Yleisarvio:** Artikkeli on luotettava kuvaus tapahtumien kulusta ja aikajanoista. Se on kuitenkin puutteellinen, koska se on kirjoitettu tilanteessa, jossa palautuminen oli vasta aluillaan, eikä se sisällä myöhemmin julkaistua tietoa vian syystä tai lopullisesta korjauksesta."
+    }
+  }
+}

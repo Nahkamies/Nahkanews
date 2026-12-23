@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-matkustajat-voivat-joissakin-tapauksissa-luovuttaa",
+  "title": "Matkustajat voivat joissakin tapauksissa luovuttaa ruumamatkatavarat lentoasemalle edellisenä iltana",
+  "summary": "Finavia muistuttaa, että osa lentoyhtiöistä tarjoaa mahdollisuuden viedä ruumaan menevät matkatavarat lentoasemalle jo lentoa edeltävänä iltana. Palvelu helpottaa erityisesti aikaisiin aamulentoihin valmistautumista, ja etukäteen tehdyllä lähtöselvityksellä matkustaja voi suunnata aamulla suoraan turvatarkastukseen. Koska palvelu ei ole kaikkien lentoyhtiöiden käytössä, matkustajia kehotetaan tarkistamaan oman lentoyhtiönsä käytännöt ja ehdot etukäteen sekä huolehtimaan tarvittavien tavaroiden jättämisestä käsimatkatavaroihin.",
+  "created_at": "2026-12-23T07:03:24Z",
+  "date": "2026-12-23",
+  "time": "08:45",
+  "published_at": "2026-12-23T08:45:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_9eabd4ca.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "08:45",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3289949855&src=rss",
+      "text": "Aikainen aamulento edessä? Hyödynnä palvelu, josta moni matkustaja ei tiedä\nAikaisissa aamulennoissa on se hyvä puoli, että lomakohteessa pääsee nauttimaan lomasta jo hyvissä ajoin päivällä. Kovinkaan moni ei kuitenkaan nauti siitä, että herätyskello soi keskellä yötä ja lentoasemalla pitäisi olla jo ennen auringonnousua.\nEtenkin ruumaan menevien matkatavaroiden kanssa matkustaessa kannattaa varata riittävästi aikaa lentoasemalla asioimiseen.\nOsan lähtöaamun tehtävistä voi kuitenkin hoitaa jo edellisenä iltana.\nVie matkalaukut lentoasemalle jo edellisenä iltana\nFinavia muistuttaa, että osa lentoyhtiöistä tarjoaa matkustajilleen mahdollisuuden tuoda ruumaan menevät matkatavarat lentoasemalle jo lentoa edeltävänä iltana.\nPalvelusta voi olla erityisen paljon hyötyä esimerkiksi lentoaseman läheisyydessä asuville tai lentoasemahotellissa yöpyville matkustajille.\nKun matkalaukut on luovuttanut jo edellisenä iltana ja lähtöselvityksen tehnyt etukäteen, voi lähtöaamuna suunnata suoraan turvatarkastukseen, mikäli muita lähtöselvitykseen liittyviä asioita ei tarvitse enää hoitaa.\nEtenkin lasten kanssa matkustaessa voi helpottaa kummasti, kun koko perheen matkalaukkuja ei tarvitse kuljettaa mukana aikaisin aamulla.\nTarkista oman lentoyhtiösi käytäntö\nKaikki lentoyhtiöt eivät tarjoa mahdollisuutta matkatavaroiden luovuttamiseen lentoa edeltävänä iltana.\nKannattaa siis tutustua oman lentoyhtiön tarjoamiin palveluihin ja niiden ehtoihin hyvissä ajoin ennen matkaa.\nMuista myös jättää käsimatkatavaroihin kaikki sellainen, mitä tarvitset vielä lähtöä edeltävänä iltana ja seuraavana aamuna.\nVaikka matkalaukut olisivat jo valmiiksi lentoyhtiön hallussa, kannattaa lentoasemalle saapua aamulla hyvissä ajoin lentoyhtiön suositusten mukaisesti.\nLähde: Finavia",
+      "original_title": "Aikainen aamulento edessä? Hyödynnä palvelu, josta moni matkustaja ei tiedä (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-23_9eabd4ca.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, informatiivinen palveluohje, joka välittää faktatietoa Finavian tarjoamasta mahdollisuudesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, informatiivinen palveluohje, joka välittää faktatietoa Finavian tarjoamasta mahdollisuudesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsinki Airport",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Airport"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Osa lentoyhtiöistä tarjoaa mahdollisuuden tuoda ruumaan menevät matkatavarat lentoasemalle jo lentoa edeltävänä iltana.",
+        "Kaikki lentoyhtiöt eivät tarjoa mahdollisuutta matkatavaroiden luovuttamiseen lentoa edeltävänä iltana.",
+        "Matkustaja voi suunnata suoraan turvatarkastukseen, jos matkalaukut on luovutettu edellisenä iltana ja lähtöselvitys on tehty etukäteen."
+      ],
+      "queries": [
+        "lentoyhtiöt matkatavaroiden luovutus edellisenä iltana",
+        "airlines early baggage drop off options",
+        "matkatavaroiden luovutus ennen lentoa turvatarkastus"
+      ],
+      "results": [
+        {
+          "title": "Voinko tehdä lähtöselvityksen lentoa edeltävänä iltana?",
+          "url": "https://www.finnair.com/fi-fi/usein-kysytyt-kysymykset/lähtöselvitys-ja-koneeseennousu/voinko-tehdä-lähtöselvityksen-lentoa-edeltävänä-iltana--1871970",
+          "snippet": "Jos lentosi lähtee Helsingistä, voit tuoda matkatavarat Bag Drop -tiskille lähtöä edeltävänä iltana klo 18.00–21.30. Yksi henkilö voi tehdä lähtöselvityksen koko perheen matkatavaroille, jos hänellä on hallussaan kaikki lentoliput ja matka-asiakirjat."
+        },
+        {
+          "title": "Tiesitkö, että matkatavarat voi viedä lentokentälle jo ...Bag Drop | Finnair SuomiMatkatavarat voi tuoda jo edellisenä iltana lentoasemallePyyntö matkatavaroiden tuomisesta ennakkoon hämmentää ...Baggage drop - LufthansaNäin toimit lähtöselvityksessä | Finavia",
+          "url": "https://www.is.fi/matkat/art-2000006406127.html",
+          "snippet": "Feb 13, 2020 · Finavia kertoo tiedotteessa, että osa lentoyhtiöistä, esimerkiksi Finnair, tarjoaa mahdollisuuden tuoda matkatavat kentälle jo edellisenä iltana. Tarkat tiedot matkatavaroiden luovuttamisesta etukäteen löytyvät lentoyhtiöiden omilta verkkosivuilta, Finavia kertoo. Jos sinulla on ruumaan meneviä matkatavaroita, voit jättää ne lentoasemasta riippuen joko itsepalveluautomaatille tai henkilökunnalle Bag Drop -tiskille. Feb 18, 1994 · Matkatavaroiden luovutuksen yhteydessä saa valmiin "
+        },
+        {
+          "title": "Matkatavarat voi tuoda jo edellisenä iltana lentoasemalle",
+          "url": "https://www.hs.fi/pkseutu/art-2000003309444.html",
+          "snippet": "Feb 18, 1994 · Matkatavaroiden luovutuksen yhteydessä saa valmiin tarkastuskortin lennolle ja matkustaja voi seuraavana päivänä mennä suoraan lähtöportille ja passintarkaskastukseen."
+        },
+        {
+          "title": "Pyyntö matkatavaroiden tuomisesta ennakkoon hämmentää ...",
+          "url": "https://yle.fi/a/3-5376847",
+          "snippet": "Jun 16, 2011 · Joitakin lentomatkalle lähtijöitä on hämmentänyt lentoyhtiö Finnairin lähettämät tekstiviestit, joissa kehotetaan tuomaan matkatavarat lentoasemalle jo edellisenä päivänä jonojen välttämiseksi."
+        },
+        {
+          "title": "Bag Drop | Finnair Suomi",
+          "url": "https://www.finnair.com/fi-fi/lähtöselvitys-finnairin-lennoille/bag-drop",
+          "snippet": "Jos sinulla on ruumaan meneviä matkatavaroita, voit jättää ne lentoasemasta riippuen joko itsepalveluautomaatille tai henkilökunnalle Bag Drop -tiskille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä, että osa lentoyhtiöistä (esim. Finnair) sallii ruumamatkatavaroiden tuomisen lentoasemalle jo edellisenä iltana. Myös ohje tarkistaa lentoyhtiön omat ehdot ja suositus saapua aamulla ajoissa ovat linjassa lähteiden kanssa.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on yleisluontoinen. Lähteet mainitsevat konkreettisia yksityiskohtia, kuten Helsingin lentoaseman Bag Drop -tiskien aukioloajat (18.00–21.30), mahdollisuuden käyttää itsepalveluautomaatteja sekä sen, että yksi henkilö voi hoitaa lähtöselvityksen koko perheen puolesta.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat palvelun olemassaolon ja ohjaavat tarkistamaan tarkat tiedot lentoyhtiöltä.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se välittää Finavian ja lentoyhtiöiden antaman tiedon oikein, vaikka jättääkin pois tarkat kellonajat ja tekniset yksityiskohdat (kuten Bag Drop -automaatit). Se toimii hyvänä yleisohjeena matkustajille."
+    }
+  }
+}
