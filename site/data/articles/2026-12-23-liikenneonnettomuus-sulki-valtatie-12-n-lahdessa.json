@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-liikenneonnettomuus-sulki-valtatie-12-n-lahdessa",
+  "title": "Liikenneonnettomuus sulki valtatie 12:n Lahdessa Villähteen kohdalla",
+  "summary": "Valtatie 12 on suljettu liikenteeltä Lahdessa Villähteen kohdalla tapahtuneen liikenneonnettomuuden vuoksi. Päijät-Hämeen pelastuslaitoksen mukaan onnettomuuspaikka sijaitsee noin viiden kilometrin päässä Joutjärven liittymästä Villähteen suuntaan. Pelastus- ja raivaustyöt ovat käynnissä, ja tienkäyttäjiä ohjataan tällä hetkellä kiertotielle Vanhalle Villähteentielle.",
+  "created_at": "2026-12-23T11:05:07Z",
+  "date": "2026-12-23",
+  "time": "12:45",
+  "published_at": "2026-12-23T12:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_d091efa7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "12:45",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290016148&src=rss",
+      "text": "Lahdessa on tapahtunut liikenneonnettomuus, jonka vuoksi valtatie 12 on suljettu liikenteeltä Villähteen kohdalla. Asiasta kertoo Päijät-Hämeen pelastuslaitos.\nTienkäyttäjiä ohjataan kiertotielle Vanhalle Villähteentielle.\nOnnettomuuden tarkempi tapahtumapaikka on noin viiden kilometrin päässä Joutjärven liittymästä Villähteen liittymän suuntaan.\nPelastus- ja raivaustyöt ovat käynnissä.\nUutinen päivittyy.",
+      "original_title": "Onnettomuus: Valtatie 12 on poikki (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-23_d091efa7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää ajankohtaista tietoa tapahtumasta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää ajankohtaista tietoa tapahtumasta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Highways in Finland",
+        "url": "https://en.wikipedia.org/wiki/Highways_in_Finland"
+      },
+      {
+        "title": "Lahti",
+        "url": "https://en.wikipedia.org/wiki/Lahti"
+      },
+      {
+        "title": "Villähde railway station",
+        "url": "https://en.wikipedia.org/wiki/Vill%C3%A4hde_railway_station"
+      },
+      {
+        "title": "Joutjärvi",
+        "url": "https://en.wikipedia.org/wiki/Joutj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lahdessa on tapahtunut liikenneonnettomuus.",
+        "Valtatie 12 on suljettu liikenteeltä Villähteen kohdalla.",
+        "Päijät-Hämeen pelastuslaitos on tiedottanut asiasta.",
+        "Tienkäyttäjiä ohjataan kiertotielle Vanhalle Villähteentielle.",
+        "Onnettomuuspaikka sijaitsee noin viiden kilometrin päässä Joutjärven liittymästä Villähteen liittymän suuntaan."
+      ],
+      "queries": [
+        "liikenneonnettomuus Lahti Valtatie 12",
+        "Valtatie 12 suljettu Villähde",
+        "Päijät-Hämeen pelastuslaitos tiedotteet",
+        "kiertotie Vanha Villähteentie",
+        "onnettomuus Valtatie 12 Joutjärvi Villähde"
+      ],
+      "results": [
+        {
+          "title": "Onnettomuus on katkaissut liikenteen valtatiellä 12 ... - Yle.fi",
+          "url": "https://yle.fi/a/74-20257509",
+          "snippet": "11 hours ago · Hämeen pelastuslaitos tiedottaa, että valtatie 12 Lahden ja Kouvolan välillä on poikki Villähteen kohdalla onnettomuuden takia. Kiertotienä toimii vanha Villähteentie. Finntrafficin liikennetiedotteen mukaan tarkempi paikka on Joutjärven liittymästä vajaat 5 kilometriä Villähteen liittymän suuntaan. Onnettomuuspaikan pelastus- ja raivaustyöt ovat käynnissä. Uutinen päivittyy."
+        },
+        {
+          "title": "Onnettomuus: Valtatie 12 on poikki - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012500303.html",
+          "snippet": "11 hours ago · Tie on suljettu Lahdessa onnettomuuden vuoksi. Lahdessa on tapahtunut liikenneonnettomuus, jonka vuoksi valtatie 12 on suljettu liikenteeltä Villähteen kohdalla. Asiasta kertoo Päijät-Hämeen pelastuslaitos. Tienkäyttäjiä ohjataan kiertotielle Vanhalle Villähteentielle. Onnettomuuden ..."
+        },
+        {
+          "title": "Liikenneonnettomuus Lahdessa valtatiellä 12 – tie poikki ...",
+          "url": "https://www.ess.fi/paikalliset/10070336",
+          "snippet": "11 hours ago · Valtatiellä 12 on sattunut liikenneonnettomuus välillä Lahti-Kouvola, kertoo Fintraffic Tieliikennekeskus. Tie on suljettu liikenteeltä."
+        },
+        {
+          "title": "Onnettomuus valtatie 12:lla Lahdessa – liikenne oli poikki ...",
+          "url": "https://www.ess.fi/paikalliset/kooste/9837866/juttu/9843350",
+          "snippet": "Oct 2, 2026 · Lahdessa sattui perjantai-iltana liikenneonnettomuus, jonka raivaustyöt katkaisivat liikenteen valtatie 12:lla noin kolmeksi tunniksi."
+        },
+        {
+          "title": "Valtatie 12:llä liikenneonnettomuus, liikenne oli poikki ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/valtatie-12-poikki-onnettomuuden-takia/8580274",
+          "snippet": "Nov 27, 2022 · Pälkäneellä tapahtui sunnuntaina viiden jälkeen iltapäivällä pakettiauton ja henkilöauton välinen liikenneonnettomuus, kertoi Pirkanmaan pelastuslaitos. Valtatie 12 eli Lahdentie oli onnettomuuden takia katkaistu liikenteeltä hieman Hämeenlinnantiestä Lahden suuntaan lähes neljä tuntia."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat lähes kaikkia väittämät: onnettomuus Lahdessa, valtatie 12 poikki Villähteen kohdalla, kiertotienä Vanha Villähteentie, sijainti n. 5 km Joutjärvestä sekä käynnissä olevat raivaustyöt.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Lähde 1 mainitsee \"Hämeen pelastuslaitoksen\", kun alkuperäinen artikkeli ja Lähde 2 mainitsevat \"Päijät-Hämeen pelastuslaitoksen\".\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta tieosuudesta (Lahti–Kouvola), joka esiintyy lähteissä 1 ja 3.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 käsittelevät samaa tai samankaltaista tapahtumaa Lahdessa. Lähde 5 on täysin eri onnettomuus (Pälkäne, 2022), eikä se liity asiaan. Lähde 4 viittaa tapahtumaan vuodelta 2026, mikä on todennäköisesti kirjoitusvirhe tai eri uutinen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on lähes sanasta sanaan yhtenevä Ilta-Sanomien (Lähde 2) ja Ylen (Lähde 1) raportoinnin kanssa."
+    }
+  }
+}
