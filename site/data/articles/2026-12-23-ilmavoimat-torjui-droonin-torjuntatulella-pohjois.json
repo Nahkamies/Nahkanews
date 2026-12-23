@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-ilmavoimat-torjui-droonin-torjuntatulella-pohjois",
+  "title": "Ilmavoimat torjui droonin torjuntatulella Pohjois-Pohjanmaalla keskiviikkona",
+  "summary": "Ilmavoimat torjui Hornet-hävittäjällä seurattua todennäköistä droonia keskiviikkona kello 11.55 Havukkamäellä, noin 20 kilometriä Pihtiputaasta koilliseen. Kohde torjuttiin torjuntatulella alueella, jossa vaara väestölle oli mahdollisimman pieni. Viranomaiset eristivät tapahtumapaikan risteyksen ja ympäröivät hiekkatiet, mutta silminnäkijän mukaan tilanne on pysynyt rauhallisena ja alue on vähäasutusta.",
+  "created_at": "2026-12-23T15:03:23Z",
+  "date": "2026-12-23",
+  "time": "16:30",
+  "published_at": "2026-12-23T16:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_c9520c81.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "16:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290080035&src=rss",
+      "text": "Kello puoli neljän aikaan risteyksessä Pyhäjärvellä on rauhallista, kuvailee IS:lle paikalla oleva ohikulkija.\nHän kertoo, että paikalla on paloauto eristämässä risteystä. Muutamia poliisiautoja on mennyt ohi. Hälytysajoneuvoilla ei ole ollut vilkkuja päällä.\n– Kaikki nämä hiekkatiet on suljettu, ohikulkija arvelee.\nHän asuu itse Pihtiputaalla, ja alue on hänelle laajemmin tuttu. Hän kuvailee aluetta lähes ”erämaaksi”.\n– Hyvin hiljaista ja rauhallista täällä on. Alueella ei ole juurikaan asutusta.\nIlmavoimat kertoo torjuneensa todennäköisen droonin Havukkamäellä Pohjois-Pohjanmaalla keskiviikkona päivällä.\nIlmavoimat seurasi droonia Hornetilla Suomen ilmatilassa ja käytti torjuntatulta.\nKohdetta seurattiin rajalta asti, ja se torjuttiin alueella, jossa tapauksesta kohdistui väestölle mahdollisimman vähän vaaraa.\nDrooni torjuttiin Havukkamäellä noin 20 kilometriä Pihtiputaasta koilliseen kello 11.55. Viranomaiset eristävät aluetta.",
+      "original_title": "Silminnäkijä kertoo – tältä alueella näyttää nyt (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-23_c9520c81.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta välikohtauksesta ja välittää silminnäkijän havaintoja sekä viranomaistietoja ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta välikohtauksesta ja välittää silminnäkijän havaintoja sekä viranomaistietoja ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Hornet",
+        "url": "https://en.wikipedia.org/wiki/Hornet"
+      },
+      {
+        "title": "Violations of non-combatant airspace during the Russo-Ukrainian war (2022–present)",
+        "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+        "title": "Kolkku",
+        "url": "https://en.wikipedia.org/wiki/Kolkku"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "North Ostrobothnia",
+        "url": "https://en.wikipedia.org/wiki/North_Ostrobothnia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat torjui todennäköisen droonin Havukkamäellä Pohjois-Pohjanmaalla keskiviikkona kello 11.55.",
+        "Ilmavoimat seurasi droonia Hornet-hävittäjällä ja käytti torjuntatulta.",
+        "Drooni torjuttiin noin 20 kilometriä Pihtiputaasta koilliseen.",
+        "Viranomaiset eristävät tapahtumapaikan aluetta.",
+        "Paikalla on ollut paloauto eristämässä risteystä ja poliisiautoja on kulkenut ohi."
+      ],
+      "queries": [
+        "Ilmavoimat drooni Havukkamäki Pohjois-Pohjanmaa",
+        "Hornet-hävittäjä drooni torjunta",
+        "drooni torjunta Pihtiputaan koillinen",
+        "Havukkamäki viranomaisten eristysalue"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

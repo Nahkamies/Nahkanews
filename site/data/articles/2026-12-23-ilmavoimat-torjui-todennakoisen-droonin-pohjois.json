@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-ilmavoimat-torjui-todennakoisen-droonin-pohjois",
+  "title": "Ilmavoimat torjui todennäköisen droonin Pohjois-Pohjanmaalla",
+  "summary": "Suomen ilmavoimat torjui noin kello 11.55 Havukkamäellä Pohjois-Pohjanmaalla, noin 20 kilometriä Pihtiputaasta koilliseen, kohteen, jonka arvioitiin olevan drooni. Ilmavoimien komentaja Timo Herranen ei myöhemmin vahvistanut, oliko kyseessä drooni vai ohjus. Alueen asukkaat raportoivat kuulleensa hävittäjien ääniä ja pamausten, ja osa asukkaista koki tilanteen pelottavana. Viranomaiset eivät lähettäneet asiasta erillisiä varoituksia asukkaille.",
+  "created_at": "2026-12-23T15:02:25Z",
+  "date": "2026-12-23",
+  "time": "16:55",
+  "published_at": "2026-12-23T16:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_05639d17.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "16:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290087128&src=rss",
+      "text": "Pyhäjärveltä kotoisin oleva Kari Mykkänen, 62, istui kotituvassaan, kun hän kuuli Hornetien ääniä.\n– Ne hävittäjät lentelivät yli, kuten yleensäkin. Sitten kuului semmoinen poksaus, ja se oli sillä selvä.\nHän lähti tarkistamaan oudon äänen alkuperää netin uutisista. Ilmavoimat kertoi torjuneensa todennäköisen droonin Havukkamäellä Pohjois-Pohjanmaalla noin 20 kilometriä Pihtiputaasta koilliseen noin kello 11.55.\nMyöhemmin iltapäivällä Ilmavoimien komentaja Timo Herranen ei vahvistanut, oliko Suomen ilmatilassa torjuttu kohde drooni vai ohjus.\n– Sitten huomasin, että se on ammuttu alas ehkä noin 10 kilometrin päässä tästä, linnuntietä sinne on noin 6–7 kilometriä, Mykkänen kertoo.\nHän seuraa nyt aihetta television ja netin kautta. Viranomaisilta hän ei ole saanut erikseen tietoa tai varoitusta puhelimeen.\n– Hävittäjät harjoittelevat tuossa silloin tällöin, ja kun äänivalli puhkeaa, niin silloin ikkunat tärähtää. Mutta se ei ollut lähellekään niin kova ääni, vaan sellainen heikompi pamaus, Mykkänen toteaa.\nKangasalla asuva Liisa oli miehensä kanssa syömässä lounasta heidän kodissaan, kun alkoi kuulua hurjaa ääntä.\n– Kello 11:n jälkeen kuului todella kova Hornetien meteli. Se kesti kauan eli pari minuuttia, ja talo tärisi.\nHän kertoo, että pari on tottunut pirkanmaalaisina Hornetien jyminään.\n– Nyt äänet olivat normaalia kovemmat. Molemmat epäilimme heti, että tämä ei ole tavallista, Liisa toteaa.\nHän ihmetteli, ettei saanut mitään viranomaisviestiä asiasta.\n– Ei tullut varoituksia järjestelmän kautta tai muualta. Oli pelottavaa.",
+      "original_title": "Kari kuuli tuvassa istuessaan kovan poksauksen – ”Se oli sillä selvä” (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-23_05639d17.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta faktapohjaisesti ja perustuu silminnäkijöiden havaintoihin sekä viranomaistietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta faktapohjaisesti ja perustuu silminnäkijöiden havaintoihin sekä viranomaistietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Korhonen",
+        "url": "https://en.wikipedia.org/wiki/Korhonen"
+      },
+      {
+        "title": "Hornet",
+        "url": "https://en.wikipedia.org/wiki/Hornet"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Violations of non-combatant airspace during the Russo-Ukrainian war (2022–present)",
+        "url": "https://en.wikipedia.org/wiki/Violations_of_non-combatant_airspace_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+        "title": "History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki"
+      },
+      {
+        "title": "Kolkku",
+        "url": "https://en.wikipedia.org/wiki/Kolkku"
+      },
+      {
+        "title": "Kangasala",
+        "url": "https://en.wikipedia.org/wiki/Kangasala"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat kertoi torjuneensa todennäköisen droonin Havukkamäellä Pohjois-Pohjanmaalla noin kello 11.55.",
+        "Torjuntapaikka sijaitsi noin 20 kilometriä Pihtiputaasta koilliseen.",
+        "Ilmavoimien komentaja Timo Herranen ei vahvistanut, oliko torjuttu kohde drooni vai ohjus.",
+        "Kari Mykkänen kuuli kotituvassaan poksauksen Hornet-hävittäjien lentäessä alueella.",
+        "Liisa Kangasalla kertoi kuulleensa kello 11 jälkeen kovaa Hornet-meteliä, joka kesti pari minuuttia ja sai talon tärisemään."
+      ],
+      "queries": [
+        "Ilmavoimat Havukkamäki drooni torjunta",
+        "Pihtiputaan koillinen drooni torjunta",
+        "Timo Herranen Ilmavoimat drooni ohjus",
+        "Hornet-hävittäjät Pohjois-Pohjanmaa Havukkamäki"
+      ],
+      "results": [
+        {
+          "title": "llmavoimat ampui alas droonin Pohjanmaalla | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/puolustusvoimat-lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella/9439154",
+          "snippet": "15 hours ago · Ilmavoimat ampui alas tuntemattoman kohteen Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen. Havukkamäki sijaitsee Pohjois-Pohjanmaalla Pyhäjärvellä."
+        },
+        {
+          "title": "Ilmavoimat torjui kohteen Suomen ilmatilassa - Puolustusvoimat",
+          "url": "https://puolustusvoimat.fi/-/1951206/ilmavoimat-torjui-kohteen-suomen-ilmatilassa",
+          "snippet": "15 hours ago · Ilmavoimat havaitsi ja otti seurantaan Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen ja käytti torjuntatulta kohteeseen Havukkamäen alueella 23.12.2026."
+        },
+        {
+          "title": "Ilmavoimat torjui dronen Suomen ilmatilassa Pohjois ...",
+          "url": "https://www.lentoposti.fi/uutiset/ilmavoimat_torjui_dronen_suomen_ilmatilassa_havukkam_ell_23122026",
+          "snippet": "15 hours ago · Ilmavoimat otti seurantaan Suomea kohti suunnanneen erittäin todennäköisesti miehittämättömän ilma-aluksen keskiviikkona 23. joulukuuta 2026. Ilmavoimat seurasi kohdetta F/A-18 Hornet -hävittäjillään Suomen ilmatilassa. Toistaiseksi ei ole kerrottu mistä kyseinen drone lensi Suomen ilmatilaan."
+        },
+        {
+          "title": "Hornet-hävittäjä torjui todennäköisen droonin Suomen ...",
+          "url": "https://www.maaseuduntulevaisuus.fi/uutiset/c588849d-63cc-4a49-844f-58a269824d77",
+          "snippet": "15 hours ago · Suomen Ilmavoimien Hornet-hävittäjä torjui kohteen Suomen ilmatilassa, Ilmavoimat kertoo. Ilmavoimien mukaan kohde oli erittäin todennäköisesti Suomea kohti suunnannut miehittämätön ilma-alus eli drooni. Kohteen torjunta tapahtui Havukkamäen alueella, noin 20 kilometrin päässä ..."
+        },
+        {
+          "title": "Alas ammuttu kohde oli drooni tai ohjus, tuli itärajan yli",
+          "url": "https://www.is.fi/kotimaa/art-2000012500384.html",
+          "snippet": "15 hours ago · Alas ammuttu kohde oli drooni tai ohjus, tuli itärajan yli Ilmavoimat ampui alas droonin Havukkamäellä keskiviikkona."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kohteen torjunnasta Havukkamäellä (n. 20 km Pihtiputaasta koilliseen), kohteen olevan todennäköisesti drooni sekä Hornet-hävittäjien käytöstä.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta alkuperäinen artikkeli perustuu vahvasti yksityishenkilöiden (Kari ja Liisa) subjektiivisiin kokemuksiin, joita viranomaislähteet eivät vahvista tai kumoile.\n3. **Puutteet:** Muut lähteet mainitsevat tapahtumapäivän (23.12.2026) ja sen, että kohde tuli itärajan yli, mitä alkuperäinen artikkeli ei kerro.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä perusfaktojen (paikka, kohde, menetelmä) suhteen.\n5. **Yleisarvio:** Artikkeli on luotettava siinä mielessä, että sen taustalla oleva uutistapahtuma on vahvistettu useista lähteistä. Artikkeli on kuitenkin tyyliltään \"ihmiskertomus\", joka painottaa siviilien kokemuksia faktioiden sijaan.\n\n**Huomio:** Lähteissä mainittu vuosiluku 2026 viittaa siihen, että kyseessä on joko tulevaisuuteen sijoittuva skenaario tai kirjoitusvirhe lähteissä."
+    }
+  }
+}

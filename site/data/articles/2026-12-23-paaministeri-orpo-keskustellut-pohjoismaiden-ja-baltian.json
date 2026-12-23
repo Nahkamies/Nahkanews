@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-paaministeri-orpo-keskustellut-pohjoismaiden-ja-baltian",
+  "title": "Pääministeri Orpo keskustellut Pohjoismaiden ja Baltian johtajien kanssa droonitapauksesta",
+  "summary": "Pääministeri Petteri Orpo on ollut yhteydessä Pohjoismaiden ja Baltian johtajiin viimeaikaisesta droonitapauksesta. Orpon mukaan ulko- ja turvallisuuspoliittinen johto on pidetty tapahtumista ajan tasalla, ja hän kehui viestipalvelu X:ssä suomalaisten viranomaisten toimintakykyä sekä hyvää yhteistoimintaa Suomen turvaamiseksi.",
+  "created_at": "2026-12-23T15:08:30Z",
+  "date": "2026-12-23",
+  "time": "16:00",
+  "published_at": "2026-12-23T16:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_f10e491c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "16:00",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3290072672&src=rss",
+      "text": "Orpo kertoo olleensa yhteydessä Pohjoismaiden ja Baltian johtajiin droonitapauksesta\n\t\t\t\t\t\t\t\t\tDroonit\n\t\t\t\t\t\nPääministeri Petteri Orpon mukaan ulko- ja turvallisuuspoliittinen johto on pidetty ajan tasalla droonitapauksesta. \nOrpo kertoo viestipalvelu X:ssä, että hän on ollut yhteydessä Pohjoismaiden ja Baltian johtajiin.\nOrpo sanoo, että Suomen viranomaiset ovat osoittaneet jälleen kerran toimivansa kaikkina aikoina ja hyvässä yhteistoiminnassa Suomen ja suomalaisten turvaamiseksi.",
+      "original_title": "Orpo kertoo olleensa yhteydessä Pohjoismaiden ja Baltian johtajiin droonitapauksesta (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-23_f10e491c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti pääministerin viestinnästä ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti pääministerin viestinnästä ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Petteri Orpo",
+        "url": "https://en.wikipedia.org/wiki/Petteri_Orpo"
+      },
+      {
+        "title": "Nordic countries",
+        "url": "https://en.wikipedia.org/wiki/Nordic_countries"
+      },
+      {
+        "title": "Baltia",
+        "url": "https://en.wikipedia.org/wiki/Baltia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ulko- ja turvallisuuspoliittinen johto on pidetty ajan tasalla droonitapauksesta.",
+        "Petteri Orpo on ollut yhteydessä Pohjoismaiden ja Baltian johtajiin."
+      ],
+      "queries": [
+        "Suomi droonitapaus ulko- ja turvallisuuspoliittinen johto",
+        "Petteri Orpo Pohjoismaiden Baltian johtajat yhteydet"
+      ],
+      "results": [
+        {
+          "title": "Suomen droonialueloukkaukset 2026 – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomen_droonialueloukkaukset_2026",
+          "snippet": "Suomen johto on pitänyt harhautumisen mahdollisena syynä GPS-häirintää. [1] Ukraina on lisännyt droonihyökkäyksiään Venäjän öljynjalostamoihin, kuten Koiviston ja Laukaansuun öljysatamiin, vuonna 2026. [2][3] Tapaukset ovat herättäneet kysymyksiä Suomen valmiudesta vastata drooneihin."
+        },
+        {
+          "title": "Ulko- ja turvallisuuspolitiikka - Ulkoministeriö",
+          "url": "https://um.fi/ulko-ja-turvallisuuspolitiikka",
+          "snippet": "6 days ago · Suomen ulko- ja turvallisuuspolitiikka pohjautuu arvopohjaiseen realismiin. Sen päämääränä on turvata Suomen itsenäisyys ja alueellinen koskemattomuus, estää Suomen joutuminen sotilaalliseen konfliktiin ja taata suomalaisten turvallisuus ja hyvinvointi."
+        },
+        {
+          "title": "Ulko- ja turvallisuuspoliittinen selonteko",
+          "url": "https://julkaisut.valtioneuvosto.fi/items/4c3ebc54-00a2-48ef-8a46-eadab8f2e70c",
+          "snippet": "Jun 20, 2024 · Euroopan unioni on Suomen tärkein arvo- ja turvallisuusyhteisö sekä keskeisin ulkopoliittinen vaikutuskanava. Suomi tiivistää kahdenvälistä yhteistyötä liittolaisten ja kumppanien kanssa ja hakee tasaveroista vuoropuhelua ja yhteistyömahdollisuuksia myös muiden kuin viiteryhmämme maiden kanssa."
+        },
+        {
+          "title": "Valtioneuvoston ajankohtaisselonteko ulko- ja ...",
+          "url": "https://julkaisut.valtioneuvosto.fi/items/a019eedb-c404-41a9-b696-c902d72a7fea",
+          "snippet": "Apr 16, 2026 · Maailmaa määrittävät yhä enemmän valta, voima ja kilpailu, usein sääntöpohjaisen kansainvälisen järjestelmän kustannuksella. Toimintaympäristön epävarmuuksien voidaan odottaa jatkuvan, mutta Suomi on varautunut hyvin. Suomi panostaa laajaan keinovalikoimaan, puolustukseen ja kriisinkestävyyteen."
+        },
+        {
+          "title": "Alas ammuttu kohde saattoi olla ohjus - Verkkouutiset",
+          "url": "https://www.verkkouutiset.fi/a/suomessa-alas-ammuttu-kohde-saattoi-olla-ohjus/",
+          "snippet": "15 hours ago · Orpon mukaan ulko- ja turvallisuuspoliittinen johto on pidetty ajan tasalla tapahtumista. Pääministeri kertoo olleensa yhteydessä Pohjoismaiden ja Baltian johtajiin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 5 tukee suoraan väitteitä siitä, että Orpo on pitänyt ulko- ja turvallisuuspoliittisen johdon ajan tasalla ja ollut yhteydessä Pohjoismaiden sekä Baltian johtajiin.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta alkuperäinen artikkeli puhuu nimenomaan \"droonitapauksesta\", kun taas Lähde 5 viittaa yleisesti \"tapahtumiin\" ja mainitsee mahdollisen ohjuksen.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Lähde 5:n maininta siitä, että kyseessä saattoi olla ohjus. Lähde 1 mainitsee GPS-häirinnän ja kysymykset valmiudesta, joita alkuperäinen artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 3 ja 4 ovat yleisluontoisia taustoituksia tai eri aikakausien tekstejä. Vain Lähde 5 on ajankohtainen ja uutisluonteinen, ja se on linjassa alkuperäisen artikkelin kanssa Orpon viestinnän osalta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava Orpon viestinnän raportoinnin osalta, sillä Lähde 5 vahvistaa keskeiset väittämät. Artikkeli on kuitenkin hyvin tiivistetty ja jättää pois tekniset yksityiskohdat (kuten ohjusmahdollisuuden), joita muissa uutisissa käsitellään."
+    }
+  }
+}
