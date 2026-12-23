@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-norwegianin-kone-joutui-keskeyttamaan-nousun",
+  "title": "Norwegianin kone joutui keskeyttämään nousun moottorihäiriön vuoksi Oslon lentoasemalla",
+  "summary": "Tromssaan matkalla ollut Norwegianin matkustajakone joutui keskeyttämään lentoonlähdön Oslon Gardermoenin lentoasemalla torstai-iltana toisesta moottorista kuuluneen kovan pamauksen vuoksi. Koneessa oli yli 180 matkustajaa, ja nousu keskeytettiin voimakkaalla jarrutuksella kiitotiellä. Pelastuslaitos ja viranomaiset hälytettiin paikalle täydessä valmiustilassa, ja matkustajat evakuoitiin turvallisesti bussikuljetuksilla takaisin terminaaliin. Tapauksessa ei raportoitu henkilövahingoista, ja viranomaiset sekä lentoyhtiön tekninen henkilöstö selvittävät parhaillaan moottorihäiriön tarkkaa syytä.",
+  "created_at": "2026-12-23T21:05:08Z",
+  "date": "2026-12-23",
+  "time": "22:07",
+  "published_at": "2026-12-23T22:07:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-23_7bc5b0af.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-23",
+      "time": "22:07",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3290179070&src=rss",
+      "text": "Koneen nousu keskeytyi moottorihäiriön vuoksi – matkustajat evakuoitiin turvallisesti Oslossa\nJulkaistu:\nNorwegianin Tromssaan matkalla ollut matkustajakone joutui keskeyttämään lentoonlähdön Oslon Gardermoenin lentoasemalla torstai-iltana. Koneessa oli yli 180 matkustajaa, kun se teki voimakkaan jarrutuksen kiitotiellä nousukiidon aikana.\nItäisen poliisipiirin mukaan syy nousun keskeyttämiseen oli toisesta moottorista kuulunut kova pamaus. Ääni herätti välittömästi huolta matkustajissa, ja kone pysäytettiin nopeasti. Lennonjohtajat ja lentoaseman operaatiokeskus julistivat täyden valmiustilan, ja pelastuslaitos sekä muut viranomaisyksiköt hälytettiin paikalle.\nPelastusyksiköt pääsivät nopeasti koneen luo, ja tilannetta kuvailtiin pian hyvin hallinnassa olevaksi. Kone siirrettiin kiitotieltä sivummalle paikkaan, jossa matkustajat voitiin evakuoida turvallisesti. Heille järjestettiin bussikuljetus takaisin terminaaliin.\nPoliisin ja lentoaseman mukaan kenellekään koneessa olleista ei ole toistaiseksi todettu vammoja, eikä henkilövahingoista ole ilmoitettu. Nousun keskeyttämisen tarkkaa syytä ja moottorihäiriön taustaa selvitetään edelleen viranomaisten ja yhtiön teknisen henkilöstön toimesta.\n- Fly måtte avbryte takeoff NRK\n- Fly måtte avbryte takeoff, nødetater rykket ut på Gardermoen VG\n- Fly måtte avbryte takeoff på Oslo lufthavn NRK\n- Fly med 180 passasjerer måtte avbryte takeoff på Gardermoen. Aftenposten\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "Koneen nousu keskeytyi moottorihäiriön vuoksi – matkustajat evakuoitiin turvallisesti Oslossa (Uutiskooste)",
+      "file": "highfiulkomaat_2026-12-23_7bc5b0af.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu viranomaistietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu viranomaistietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Norwegian",
+        "url": "https://en.wikipedia.org/wiki/Norwegian"
+      },
+      {
+        "title": "Oslo Airport, Gardermoen",
+        "url": "https://en.wikipedia.org/wiki/Oslo_Airport,_Gardermoen"
+      },
+      {
+        "title": "Oslo",
+        "url": "https://en.wikipedia.org/wiki/Oslo"
+      },
+      {
+        "title": "Troms",
+        "url": "https://en.wikipedia.org/wiki/Troms"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Norwegianin Tromssaan matkalla ollut matkustajakone keskeytti lentoonlähdön Oslon Gardermoenin lentoasemalla torstai-iltana.",
+        "Koneessa oli yli 180 matkustajaa.",
+        "Nousun keskeyttämisen syynä oli toisesta moottorista kuulunut kova pamaus.",
+        "Matkustajat evakuoitiin koneesta ja kuljetettiin bussilla takaisin terminaaliin.",
+        "Kenellekään koneessa olleista ei ole todettu vammoja."
+      ],
+      "queries": [
+        "Norwegian flight aborted takeoff Oslo Gardermoen",
+        "Norwegian aircraft engine bang Oslo Gardermoen",
+        "Norwegian flight evacuation Oslo Gardermoen Thursday"
+      ],
+      "results": [
+        {
+          "title": "Flytrafikk, Oslo lufthavn Gardermoen | Fly med 180 ...",
+          "url": "https://www.sa.no/fly-med-180-passasjerer-matte-avbryte-takeoff-det-er-satt-full-beredskap/s/80-46-65764",
+          "snippet": "21 hours ago · Det ble satt full beredskap da et Norwegian-fly på vei til Tromsø måtte avbryte takeoff på Gardermoen onsdag kveld. Ingen personer skal være skadet."
+        },
+        {
+          "title": "Norwegian-fly avbrøt takeoff etter motorsvikt på Gardermoen",
+          "url": "https://www.adressa.no/nyheter/innenriks/i/Ebw9MP/politiet-fly-med-180-passasjerer-avbroet-avgang-og-foretok-kraftig-oppbremsing-paa-oslo-lufthavn",
+          "snippet": "21 hours ago · Det er ikke meldt om personskader etter at et Tromsø-fly med over 180 passasjerer bremset kraftig opp og avbrøt avgangen fra Oslo lufthavn."
+        },
+        {
+          "title": "Fly måtte avbryte take off på Gardermoen - VG",
+          "url": "https://www.vg.no/nyheter/i/4EzJeq/fly-maatte-avbryte-takeoff-noedetater-rykket-til-gardermoen",
+          "snippet": "21 hours ago · Et Norwegian-fly med over 180 passasjerer måtte onsdag kveld avbryte take off og foreta en kraftig oppbremsing."
+        },
+        {
+          "title": "Fly med over 180 passasjerer måtte avbryte takeoff på Gardermoen.",
+          "url": "https://www.aftenposten.no/norge/i/7P5wOB/fly-med-over-180-passasjerer-maatte-avbryte-takeoff-paa-gardermoen",
+          "snippet": "21 hours ago · Et fly med over 180 passasjerer har avbrutt takeoff fra Oslo lufthavn Gardermoen og foretatt en kraftig oppbremsing, melder politiet ved Øst politidistrikt. Takeoff ble avbrutt grunnet høyt smell fra den ene motoren. Det er ikke meldt om personskader og det er nå normal beredskap igjen, opplyser operasjonsleder Ronny Mangseth til pressen."
+        },
+        {
+          "title": "Tromsø-fly måtte avbryte take-off på Gardermoen - itromso.no",
+          "url": "https://www.itromso.no/nyheter/n/Oy3JO1/fly-maatte-avbryte-takeoff-noedetater-rykket-til-gardermoen",
+          "snippet": "21 hours ago · Et Norwegian-fly med over 180 passasjerer måtte onsdag kveld avbryte take off og foreta en kraftig oppbremsing."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet tukevat väitteitä Norwegianin koneesta, kohteesta (Tromssa), matkustajamäärästä (yli 180), paikasta (Gardermoen), voimakkaasta jarrutuksesta, moottorista kuuluneesta pamahduksesta, täydestä valmiustilasta sekä siitä, ettei henkilövahinkoja raportoitu.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää tapahtuman sattuneen **torstai-iltana**, kun taas kaikki viisi lähdettä ilmoittavat tapahtuman sattuneen **keskiviikko-iltana** (*onsdag kveld*).\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee matkustajien evakuoinnin ja bussikuljetukset terminaaliin, mutta näitä yksityiskohtia ei mainita toimitetuissa lyhyissä lähdekatkelmissa. Toisaalta lähteet mainitsevat nimeltä poliisin operaatiojohtaja Ronny Mangsethin, jota artikkeli ei mainitse.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään täysin yhteneväisiä keskeisten faktojen (aika, paikka, syy, matkustajamäärä) suhteen.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava ja tarkka, mutta siinä on merkittävä virhe tapahtumapäivän suhteen. Koska kyseessä on automaattisesti luotu uutiskooste, päivämäärävirhe on todennäköisesti tekninen tai käännöksellinen kömmähdys."
+    }
+  }
+}
