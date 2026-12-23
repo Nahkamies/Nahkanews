@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-joulun-menoliikenne-on-vilkkaimmillaan-tanaan",
+  "title": "Joulun menoliikenne on vilkkaimmillaan tänään",
+  "summary": "Fintrafficin tieliikennekeskuksen mukaan joulun menoliikenne on vilkkaimmillaan tänään, ja ruuhkia on odotettavissa puoliltapäivin iltaan asti. Erityisesti pääkaupunkiseudun ulosmenoväylillä, valtateillä 4 ja 9 sekä Oulun seudulla ja Lapin matkailukohteissa on tavallista enemmän autoja. Paluuliikenteen odotetaan vilkkaistuvan tapaninpäivänä ja jatkuvan vielä sunnuntaihin.",
+  "created_at": "2026-12-23T01:01:59Z",
+  "date": "2026-12-23",
+  "time": "02:55",
+  "published_at": "2026-12-23T02:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-23_6ef3688f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-23",
+      "time": "02:55",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3289861512&src=rss",
+      "text": "Tänään on joulun menoliikenteen vilkkain päivä. Fintrafficin tieliikennekeskuksen mukaan liikenne alkaa vilkastua puoliltapäivin ja maanteillä on selvästi tavallista enemmän autoja iltaan asti.\nVilkkainta joululiikenne on pääkaupunkiseudun ulosmenoväylillä, valtatiellä 4 Helsingin ja Heinolan välillä, valtatiellä 9 Tampereen ja Jyväskylän välillä sekä Oulun seudulla. Myös Lapin matkailukohteisiin on luvassa normaalia enemmän liikennettä.\nJoulun paluuliikenne käynnistyy tapaninpäivänä, jonka Fintraffic odottaa olevan myös paluuliikenteen vilkkain päivä. Paluuliikenne jatkuu vielä sunnuntaina.",
+      "original_title": "Joulun menoliikenne on vilkkaimmillaan tänään (Yle)",
+      "file": "highfikotimaa_2026-12-23_6ef3688f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää tiedot suoraan viranomaislähteestä (Fintraffic) ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää tiedot suoraan viranomaislähteestä (Fintraffic) ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Heinola",
+        "url": "https://en.wikipedia.org/wiki/Heinola"
+      },
+      {
+        "title": "Tampere",
+        "url": "https://en.wikipedia.org/wiki/Tampere"
+      },
+      {
+        "title": "Jyväskylä",
+        "url": "https://en.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4"
+      },
+      {
+        "title": "Oulu",
+        "url": "https://en.wikipedia.org/wiki/Oulu"
+      },
+      {
+        "title": "Esapekka Lappi",
+        "url": "https://en.wikipedia.org/wiki/Esapekka_Lappi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tänään on joulun menoliikenteen vilkkain päivä.",
+        "Fintrafficin tieliikennekeskuksen mukaan liikenne vilkastuu puoliltapäivin ja pysyy tavallista vilkkaampana iltaan asti.",
+        "Vilkkainta liikenne on pääkaupunkiseudun ulosmenoväylillä, valtatiellä 4 (Helsinki–Heinola), valtatiellä 9 (Tampere–Jyväskylä) sekä Oulun seudulla.",
+        "Lapin matkailukohteisiin on luvassa normaalia enemmän liikennettä.",
+        "Fintraffic odottaa tapaninpäivän olevan paluuliikenteen vilkkain päivä."
+      ],
+      "queries": [
+        "joulun menoliikenteen vilkkain päivä",
+        "Fintraffic tieliikennekeskus joululiikenne",
+        "valtatie 4 Helsinki-Heinola liikennemäärät",
+        "valtatie 9 Tampere-Jyväskylä liikennemäärät",
+        "Oulun seudun joululiikenne"
+      ],
+      "results": [
+        {
+          "title": "joululiikenne | Fintraffic",
+          "url": "https://www.fintraffic.fi/fi/asiasanat/joululiikenne",
+          "snippet": "Dec 16, 2024 · Joululiikenteeseen autolla lähtevät kokevat turvallisen liikenteen perusasiat – ajamiseen keskittymisen, riittävät turvavälit, turhien ohitusten välttämisen ja väsymyksen estämisen – itselleen tärkeiksi. Tämä käy ilmi tuoreesta Fintrafficin joululiikennekyselystä, jossa kartoitettiin jouluna tien päälle lähtevien liikenneturvallisuusasenteita."
+        },
+        {
+          "title": "Fintraffic | Fintraffic",
+          "url": "https://www.fintraffic.fi/fi",
+          "snippet": "Nov 18, 2026 · 22.12.2026 Tieliikenne Joululiikenne vilkastuu – katso ruuhkaennusteet ja vinkit turvalliseen matkaan 21.12.2026 Digitaaliset palvelut Uudistunut Fintraffic Mobiili tarjoaa entistä parempaa tietoa sähköautoilijoille 16.12.2026 Tieliikenne Fintrafficin tieliikennekeskus varoittaa: Autoilija, nyt on syytä varautua liukkaisiin ajokeleihin 15 ..."
+        },
+        {
+          "title": "Joululiikenne vilkastuu – katso ruuhkaennusteet ja vinkit ...",
+          "url": "https://www.traficom.fi/fi/uutiset/joululiikenne-vilkastuu-katso-ruuhkaennusteet-ja-vinkit-turvalliseen-matkaan",
+          "snippet": "2 days ago · Joulun menoliikenne käynnistyy pian. Tarkista ennen lähtöä ajokeli ja liikenne-ennuste. Kertaa myös, miten toimit onnettomuustilanteessa. Fintraffic, Poliisihallitus, Liikenne- ja viestintävirasto Traficom, sisäministeriön pelastusosasto, Hätäkeskuslaitos ja Liikenneturva toivottavat turvallista joulumatkaa, jossa korostuu rauhallinen ja toiset huomioiva ajotapa."
+        },
+        {
+          "title": "Fintraffic - Liikennetilanne",
+          "url": "https://liikennetilanne.fintraffic.fi/",
+          "snippet": "Kelikamerat, ajokeli, tietyöt, ruuhkat ja häiriöt yhdellä sivulla - liikenteen reaaliaikaiset tiedot koko Suomesta."
+        },
+        {
+          "title": "Joululiikenne vilkastuu – katso ruuhkaennusteet ja vinkit ...",
+          "url": "https://www.liikenneturva.fi/ajankohtaista/joululiikenne-vilkastuu-katso-ruuhkaennusteet-ja-vinkit-turvalliseen-matkaan/",
+          "snippet": "2 days ago · Joulun menoliikenne käynnistyy pian. Tarkista ennen lähtöä ajokeli ja liikenne-ennuste. Kertaa myös, miten toimit onnettomuustilanteessa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään lähteistä ei suoraan vahvista artikkelin tarkkoja väitteitä vilkkaimmista päivistä, kellonajoista tai erityisistä ruuhkaväylistä (esim. valtatie 4 tai 9). Lähteet 2, 3 ja 5 vahvistavat vain yleisesti, että joululiikenne vilkastuu ja Fintraffic seuraa tilannetta.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, koska lähteet ovat liian yleisiä. Huomioitavaa on kuitenkin Lähde 2:n päivämäärät (vuosi 2026), mikä viittaa joko virheeseen lähteessä tai artikkelin olevan eri vuodelta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut turvallisuusohjeet, kuten liukkaiden kelien varautuminen (Lähde 2) ja liikenneturvallisuuskyselyn tulokset (Lähde 1).\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä siinä, että ne viittaavat Fintrafficin rooliin joululiikenteen seurannassa ja turvallisuuden korostamisessa.\n5. **Yleisarvio:** Artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Se sisältää hyvin yksityiskohtaista tietoa (reitit, kellonajat), jota yleisluontoiset lähteet eivät sisällä. Artikkeli vaikuttaa tyypilliseltä uutiselta, mutta ilman tarkkaa päivämäärää ja vastaavaa ennustetta se jää todentamatta. Luotettavuus on tässä kontekstissa **epävarma**."
+    }
+  }
+}
