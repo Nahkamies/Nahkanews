@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-risto-e-j-penttila-muisteli-kylmaa-ensimmaista-joulua",
+  "title": "Risto E. J. Penttilä muisteli kylmää ensimmäistä joulua vastasyntyneen tyttären kanssa",
+  "summary": "Ulko- ja kansainvälisen politiikan asiantuntija Risto E. J. Penttilä osallistui Huomenta Suomen Tähtien pakettipaja -joulusarjaan, jossa hän yritti paketoida jalkapallon. Ohjelmassa Penttilä muisteli ensimmäistä perhejouluaan vastasyntyneen tyttärensä kanssa, jolloin lämmitys ei toiminut maaseudulla ja asunnossa oli koko joulun ajan vain 13 astetta.",
+  "created_at": "2026-12-24T17:05:56Z",
+  "date": "2026-12-24",
+  "time": "18:05",
+  "published_at": "2026-12-24T18:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_6ded8399.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290489345&src=rss",
+      "text": "Risto E. J. Penttilä on viettänyt monenlaisia jouluja.\nHuomenta Suomen joulusarjassa Tähtien pakettipaja julkisuudesta tutut henkilöt pääsevät tekemään hyvää sekä esittelemään paketointitaitonsa.\nPakettipajalle lahjoineen saapui muun muassa MTV:n uutislähetyksistä erittäin tuttu ulko- ja kansainvälisen politiikan asiantuntija Risto E. J. Penttilä.\nPenttilä lähti tehtävään melko kunnianhimoiseästi, sillä hän toi paketoitavakseen jalkapallon.\n– Tuota en ottanut huomioon, että pallo ei ehkä ole kaikista helpoin paketoitava, Penttilä pohti askartelua aloittaessaan.\nErityisesti yksi joulu vuosien takaa on jäänyt Penttilälle vahvasti mieleen. Kyseessä oli ensimmäinen joulu oman perheen kesken, kun Penttilä ja hänen puolisonsa olivat saaneet ensimmäisen tyttärensä.\n– Mentiin maalle ja lämmitys ei oikein toiminut, niin oli 13 astetta koko joulun. Siinä oli joulun tuntua.",
+      "original_title": "Risto E. J. Penttilän perhe kohtasi unohtumattoman pulman ensimmäisenä jouluna vastasyntyneen kanssa: \"Ei oikein toiminut\" (MTV Uutiset)",
+      "file": "highfiviihde_2026-12-24_6ded8399.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tv-ohjelman tapahtumista ja henkilön kertomuksesta ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tv-ohjelman tapahtumista ja henkilön kertomuksesta ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Risto E. J. Penttilä on MTV:n uutislähetysten ulko- ja kansainvälisen politiikan asiantuntija.",
+        "Risto E. J. Penttilä osallistui Huomenta Suomen Tähtien pakettipaja -joulusarjaan.",
+        "Risto E. J. Penttilä toi paketoitavaksi jalkapallon.",
+        "Risto E. J. Penttilällä on tytär.",
+        "Penttilän perheen ensimmäisenä jouluna vastasyntyneen kanssa lämmitys ei toiminut ja sisälämpötila oli 13 astetta."
+      ],
+      "queries": [
+        "Risto E. J. Penttilä MTV uutislähetykset",
+        "Risto E. J. Penttilä Huomenta Suomen Tähtien pakettipaja",
+        "Risto E. J. Penttilä tytär"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-lukijan-muistelmat-lapsuuden-jouluista-ja-perinteista",
+  "title": "Lukijan muistelmat lapsuuden jouluista ja perinteistä",
+  "summary": "Pielavesi-Keitelen lehdessä julkaistu lukijan teksti on tunnelmallinen muistelu lapsuuden jouluista, jolloin juhlat koostuivat yksinkertaisuudesta, itse keksityistä leikeistä ja perinteisistä askareista. Kirjoittaja kuvailee nostalgisesti muun muassa kuusen hakkaamista, savusaunaan menoa, kotitekoisia herkkuja sekä eläinten huomioimista joulun aikana. Tekstissä pohditaan menneitä jouluja ja edesmenneitä läheisiä samalla, kun uutta joulunaikaa otetaan vastaan.",
+  "created_at": "2026-12-24T17:07:20Z",
+  "date": "2026-12-24",
+  "time": "16:00",
+  "published_at": "2026-12-24T16:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_46f6d2aa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "16:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3290489325&src=rss",
+      "text": "Kuuntele juttu\nSyvä rauha astuu minun sydämeen, olen seurannut kuuluuko tonttujen supinaa ja pienten tossujen juoksua.\nOlen aina tykännyt vähän pulleasta, punatakkisesta joulupukista.\nRevontulet loimuaa kun pukki matkaan lähtee.\nKun olin lapsi, lumi narskui kenkien alla kun lähdettiin kuusta hakemaan, sitten se koristeltiin oikeilla kynttilöillä ja tuoksuvilla omenilla.\n\t\t\nSavusaunaan juostiin jo valoisan aikaan.\nAatto oli vuoden pisin päivä, odotin iltaa, joka ei tuntunut koskaan tulevan. Ei tarvittu markettien kalliita leluja, itse leikit keksittiin.\nSavusaunaan juostiin jo valoisan aikaan.\nÄidillä samat arkiset askareet, autettiin mitä osattiin, olo tuntui turvalliselta tuoreen leivän, ruuan ja piparien tuoksuisessa lämpimässä tuvassa.\nIkkunaruutuun ilmestyi jäiset kukat, enkelikello soitteli omaa sävelmää.\nEläimet oli myös joulussa mukana, hevonen sai ylimääräisen appeen, linnut puunoksaan ison läskipalasen, kissa ja koira tunnelmassa mukana.\nIlta kun saapui, näin kun takinhelmat vilahti nurkan taakse, oli tiputtanut pienen säkin ulkorappusille, pelkäsikö meidän isoa koiraa vai oliko kiire aikataulu.\nAamulla äiti herätti radiosta kuuntelemaan jouluaamun jumalanpalvelusta, ensin alkoi kuulumaan hevosten aisakellojen helinää.\nSängyssä pötkötellessä oli mukava kuunnella, hämärässä seinälampun valossa, hellalla tuoksui vasta keitetty kahvi.\nEdesmenneitä läheisiä ja jouluja muistellessa, otetaan uusi joulunaika vastaan.",
+      "original_title": "Lukijan juttu | Joulurauha sydämessä (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-24_46f6d2aa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on lukijan kirjoittama henkilökohtainen muistelu, joka perustuu subjektiivisiin kokemuksiin ja tunteisiin.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on lukijan kirjoittama henkilökohtainen muistelu, joka perustuu subjektiivisiin kokemuksiin ja tunteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "Revontulet",
+        "url": "https://en.wikipedia.org/wiki/Revontulet"
+      },
+      {
+        "title": "Barberg–Selvälä–Salmonson Sauna",
+        "url": "https://en.wikipedia.org/wiki/Barberg%E2%80%93Selv%C3%A4l%C3%A4%E2%80%93Salmonson_Sauna"
+      },
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirjoittaja on lapsuudessaan hakenut joulukuusen ja koristellut sen kynttilöillä ja omenilla.",
+        "Kirjoittajan lapsuuden kodissa on käytetty savusaunaa.",
+        "Kirjoittajan lapsuuden kodissa on pidetty lemmikkeinä tai maatilalla hevosta, kissaa ja koiraa.",
+        "Kirjoittajan äiti on herättänyt hänet jouluaamuna kuuntelemaan radiosta jumalanpalvelusta."
+      ],
+      "queries": [
+        "traditional Finnish Christmas tree decorations candles apples",
+        "traditional Finnish smoke sauna history",
+        "common farm animals Finland childhood",
+        "Finnish Christmas morning radio church service tradition"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

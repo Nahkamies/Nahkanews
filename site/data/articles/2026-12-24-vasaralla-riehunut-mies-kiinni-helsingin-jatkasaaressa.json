@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-vasaralla-riehunut-mies-kiinni-helsingin-jatkasaaressa",
+  "title": "Vasaralla riehunut mies kiinni Helsingin Jätkäsaaressa jouluaattona",
+  "summary": "Helsingin poliisi otti torstaina kello 14.43 Jätkäsaaressa kiinni keski-ikäisen miehen, joka oli riehunut Länsisatamankadulla hakkaamalla vasaralla seiniä ja metallitolppia. Poliisi pysäytti miehen myöhemmin raitiovaunulinja 9:n kyydistä ja takavarikoi häneltä vasaran. Miehestä tehtiin rikosilmoitus toisen vakavaan vahingoittamiseen soveltuvan esineen hallussapidosta, mutta poliisin mukaan hän ei uhkaillut tai hyökännyt muiden ihmisten kimppuun.",
+  "created_at": "2026-12-24T17:03:01Z",
+  "date": "2026-12-24",
+  "time": "18:40",
+  "published_at": "2026-12-24T18:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_54198267.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "18:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290497401&src=rss",
+      "text": "Joulurauha pilalla – Pelottava tilanne Helsingissä\nKello 12 julistettu joulurauha rikkoutui alle kolmessa tunnissa.\nVasaran kanssa riehunut keski-ikäinen mies otettiin kiinni Helsingin Jätkäsaaressa torstaina. Asian vahvistaa Iltalehdelle Helsingin poliisilaitoksen viestintäasiantuntija Lotta Laaksonen.\nPoliisi sai ilmoituksen aggressiivisesti käyttäytyvästä miehestä Jätkäsaaren Länsisatamankadulla kello 14.43.\n– Mies hakkasi vasaralla seiniä ja metallitolppia, Laaksonen kertoo.\n– Se aiheuttaa ihmisissä ymmärrettävästi pelkoa.\nRiehumisen jälkeen mies nousi Ilmalan suuntaan menevän raitiovaunulinja 9:n kyytiin. Tehtävään osallistuneet poliisipartiot saivat pysäytettyä raitiovaunun Jätkäsaaressa ja ottivat miehen kiinni.\n– Häneltä löytyi vasara, joka otettiin takavarikkoon.\nTapauksesta kirjatussa rikosilmoituksessa rikosnimikkeenä on toisen vakavaan vahingoittamiseen soveltuvan esineen hallussapito. Poliisin tietojen mukaan mies ei uhkaillut muita ihmisiä vasaralla eikä käynyt kenenkään kimppuun.\nLaaksonen kertoo, ettei poliisin kirjauksissa ollut mainintaa siitä, mitä raitiovaunun sisällä on tapahtunut.\n– Oletettavasti ei mitään ihmeellistä.\nMuuten jouluaatto on sujunut Helsingissä rauhallisesti, Laaksonen sanoo.\nAsiasta uutisoi aiemmin Ilta-Sanomat.",
+      "original_title": "Joulurauha pilalla – Pelottava tilanne Helsingissä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_54198267.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti poliisin vahvistamista tosiasioista ja tapahtumien kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti poliisin vahvistamista tosiasioista ja tapahtumien kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Winter War",
+        "url": "https://en.wikipedia.org/wiki/Winter_War"
+      },
+      {
+        "title": "ATLAS Network",
+        "url": "https://en.wikipedia.org/wiki/ATLAS_Network"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Keski-ikäinen mies otettiin kiinni Helsingin Jätkäsaaressa torstaina.",
+        "Poliisi sai ilmoituksen aggressiivisesti käyttäytyvästä miehestä Länsisatamankadulla kello 14.43.",
+        "Mies hakkasi vasaralla seiniä ja metallitolppia.",
+        "Mies otettiin kiinni raitiovaunulinja 9:n kyydistä Jätkäsaaressa, ja häneltä takavarikoitiin vasara.",
+        "Tapauksesta on tehty rikosilmoitus toisen vakavaan vahingoittamiseen soveltuvan esineen hallussapidosta."
+      ],
+      "queries": [
+        "mies kiinni Jätkäsaari vasara torstai",
+        "Länsisatamankatu aggressiivinen mies 14.43",
+        "raitiovaunu 9 Jätkäsaari vasara kiinni",
+        "rikosilmoitus toisen vakavaan vahingoittamiseen soveltuva esine Jätkäsaari"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

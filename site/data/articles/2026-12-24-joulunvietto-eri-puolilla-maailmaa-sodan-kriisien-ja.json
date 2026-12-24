@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-joulunvietto-eri-puolilla-maailmaa-sodan-kriisien-ja",
+  "title": "Joulunvietto eri puolilla maailmaa sodan, kriisien ja perinteiden varjostamana",
+  "summary": "Yle on koonnut kuvia ja videoita joulunvietosta eri puolilta maailmaa, joissa näkyvät sekä globaalit jännitteet että paikalliset perinteet. Ukrainan Zaporižžjassa sotilaat viettävät joulua rintamalla, kun taas Palestiinan Betlehemissä kardinaali Pierbattista Pizzaballa johtaa jouluaaton messua. Joulua vietetään myös epätavallisissa paikoissa, kuten kansainvälisellä avaruusasemalla ja Puolan Wieliczkan suolakaivoksen maanalaisessa kappelissa. Muualla maailmassa juhlia vietetään perinteisin menoin, kuten Lontoon Smithfield Marketin jouluaaton lihahuutokaupassa, Madridin ravintoloissa sekä Taiwanin Nantouhun vuoristokylän soihtukulkueessa.",
+  "created_at": "2026-12-24T17:06:56Z",
+  "date": "2026-12-24",
+  "time": "18:05",
+  "published_at": "2026-12-24T18:05:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-24_066256a4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-24",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290488684&src=rss",
+      "text": "Maailmanpolitiikan jännitteet näkyvät joulunvietossa.\nEsimerkiksi Ukrainassa joulua vietetään sodan varjossa, ja myös Lähi-idän humanitaariset kriisit varjostavat pyhien aikaa.\nMonet panostavat juhlaan globaalin talouden eriarvoisuudesta huolimatta.\nUutiskuvissa näkee ihmisiä viettämässä joulua perinteisin menoin. Yle kokosi tähän juttuun joulun kiinnostavimmat kuvat ja uutisvideot.\nUkrainalaissotilaat valmistavat päivällistä joulun alla Zaporižžjassa. Viidettä vuotta etulinjassa taistelevat sotilaat kertovat viettävänsä joulua tänä vuonna ensimmäistä kertaa Venäjän täysimittaisen hyökkäyksen alkamisen jälkeen.\nJoulua vietetään myös avaruudessa. Astronautit kertovat, että perinteistä pidetään kiinni myös kansainvälisellä avaruusasemalla.\nBetlehemissä Palestiinan Länsirannalla aivan Jerusalemin eteläpuolella väki on kerääntynyt jouluaaton messuun. Jerusalemin patriarkka, kardinaali Pierbattista Pizzaballa, on saapunut kaupunkiin, ja hän johtaa perinteistä jumalanpalvelusta.\nWieliczkan suolakaivoksessa Puolassa kaivosyhteisön jäsenet osallistuvat messuun kappelissa, joka sijaitsee sadan metrin syvyydessä maan alla\nKaupunkilaiset ostavat lihaa jouluaaton huutokaupassa Smithfield Marketissa Lontoossa. Kauppiaiden ylijäämävarastot huutokaupataan joka jouluaatto, ja asiakkaat jonottavat jo varhain aamulla varmistaakseen parhaan paikan.\nMadridilaiset nauttivat aperitiiveja jouluaattoiltapäivänä. Matkailu- ja ravintola-ala on Espanjassa kasvussa.\nTaiwanin Nantouhussa kyläläiset kokoontuvat soihtukulkueeseen joka jouluaatto. Pitkin vuoristokylän katuja liikkuva väkijoukko kantaa bambusoihtuja ja laulaa joululauluja.",
+      "original_title": "Näin joulua vietetään Ukrainan rintamalla ja avaruudessa – katso kuvat eri puolilta maailmaa (Yle)",
+      "file": "highfiukraina_2026-12-24_066256a4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali kooste eri puolilta maailmaa otetuista uutiskuvista ja -videoista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali kooste eri puolilta maailmaa otetuista uutiskuvista ja -videoista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainalaissotilaat valmistavat joulupäivällistä Zaporižžjassa.",
+        "Kansainvälisellä avaruusasemalla vietetään joulua.",
+        "Kardinaali Pierbattista Pizzaballa johtaa jouluaaton messua Betlehemissä.",
+        "Puolan Wieliczkan suolakaivoksen kappelissa, 100 metrin syvyydessä, järjestetään jouluinen messu.",
+        "Lontoon Smithfield Marketissa järjestetään joka jouluaatto lihavarastojen huutokauppa."
+      ],
+      "queries": [
+        "Ukrainian soldiers Christmas dinner Zaporizhzhia",
+        "Christmas International Space Station",
+        "Cardinal Pierbattista Pizzaballa Bethlehem Christmas Eve mass",
+        "Wieliczka Salt Mine Christmas mass",
+        "Smithfield Market Christmas Eve meat auction"
+      ],
+      "results": [
+        {
+          "title": "Christmas on the International Space Station",
+          "url": "https://grokipedia.com/page/christmas_on_the_international_space_station",
+          "snippet": "Christmas on the International Space Station (ISS) refers to the annual observance of the holiday by multinational crews of astronauts and cosmonauts aboard the orbiting laboratory, where Earth-based traditions are adapted to the challenges of micro…"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteiden perusteella voidaan vahvistaa, että joulua vietetään kansainvälisellä avaruusasemalla (ISS) ja että maanpäällisiä perinteitä sovelletaan avaruuden haasteisiin.\n2. **Ristiriidat:** Annetuissa lähteissä ei ole tietoa, joka olisi ristiriidassa alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin tarjottu lähde. Lähde 1 ei mainitse Ukrainaa, Lähi-itää, Puolaa, Lontoota, Espanjaa tai Taiwania, joista artikkeli kertoo.\n4. **Lähteiden yhtenevyys:** Vain yksi lähde on annettu, joten vertailua muiden lähteiden välillä ei voi tehdä.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa olevan kooste Ylen kuvagalleriasta. Koska tarjottu lähdeaineisto on erittäin suppea (vain yksi lyhyt katkelma avaruudesta), artikkelin muiden väittämien totuudenmukaisuutta ei voida tässä analyysissa varmistaa. Avaruutta koskeva osa on kuitenkin luotettava.\n\n**Huomio:** Artikkeli väittää ukrainalaissotilaiden taistelleen etulinjassa \"viidettä vuotta\", mikä on ristiriidassa Venäjän täysimittaisen hyökkäyksen (alkoi 2022) aikajanan kanssa, ellei viitata Donbassissa alkaneeseen sotaan (2014)."
+    }
+  }
+}

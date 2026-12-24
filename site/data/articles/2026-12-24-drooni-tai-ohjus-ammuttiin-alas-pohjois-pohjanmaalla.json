@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-drooni-tai-ohjus-ammuttiin-alas-pohjois-pohjanmaalla",
+  "title": "Drooni tai ohjus ammuttiin alas Pohjois-Pohjanmaalla lähellä Puolustusvoimien varikkoa",
+  "summary": "Ilmavoimat torjui Hornet-hävittäjällä keskiviikkona kello 11.55 Suomen ilmatilaan tunkeutuneen kohteen, joka putosi Pyhäjärven Havukkamäelle noin 20 kilometriä Pihtiputaasta koilliseen. Putoamispaikka sijaitsee alle 30 kilometrin päässä Haapajärvellä olevasta Puolustusvoimien Räjähdekeskuksen varikosta, mikä on herättänyt kysymyksiä kohteen mahdollisesta kohteesta, vaikka entinen komentaja Jarmo Lindberg pitääkin tätä spekulatiivisena. Poliisi vahvisti kohteen löytyneen jouluaattoaamuna, mutta Puolustusvoimilla ei ole vielä varmuutta siitä, oliko kyseessä drooni vai ohjus, eikä kohteen lähtöpaikkaa tai alkuperämaata ole vahvistettu.",
+  "created_at": "2026-12-24T17:04:50Z",
+  "date": "2026-12-24",
+  "time": "18:20",
+  "published_at": "2026-12-24T18:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_6a83dfbf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "18:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290493121&src=rss",
+      "text": "Keskiviikkona Suomen ilmatilaan saapunut kohde ammuttiin alas Pohjois-Pohjanmaalla suhteellisen lähellä Puolustusvoimien varikkoa.\nDrooni tai ohjus torjuttiin keskiviikkona aamupäivällä Pyhäjärven Havukkamäellä noin 20 kilometriä Pihtiputaasta koilliseen kello 11.55.\nHaapajärvellä sijaitsee Puolustusvoimien Räjähdekeskuksen varikko. Sinne on matkaa kohteen arvioidusta putoamispaikasta arviolta alle 30 kilometriä linnuntietä ja noin 40 kilometriä maantietä pitkin.\nIlta-Sanomien paikalla olevan toimittajan Netta Palokallion mukaan varikon tienoo oli jouluaattona rauhallinen. Sen varrella ei vaikuttanut olevan juuri muuta toimintaa.\nVarikon läheisyys nousi esiin myös Puolustusvoimien keskiviikkoisessa tiedotustilaisuudessa, jossa kysyttiin, olisiko Haapajärven varikko voinut olla droonin tai ohjuksen mahdollinen kohde. Ilmavoimien komentaja Timo Herrala ei ottanut asiaan kantaa.\nPuolustusvoimien entinen komentaja, kansanedustaja Jarmo Lindberg (kok) ei pitänyt ajatusta MTV Uutisten haastattelussa uskottavana.\n– Se on erittäin voimakkaasti spekulatiivista, Linberg kommentoi MTV Uutisille.\nHaapajärven varikko on Puolustusvoimien logistiikkalaitokseen kuuluvan Räjähdekeskuksen alainen toimipiste. Varikolla myös tuotetaan puolustusmateriaalia.\nIlmavoimat seurasi droonia Hornetilla Suomen ilmatilassa ja käytti torjuntatulta alueella, jossa tapauksesta kohdistui väestölle mahdollisimman vähän vaaraa.\nAlas ammutun kohteen löytämiseksi käynnistettiin keskiviikkona torjunnan jälkeen etsinnät. Jouluaattoaamuna poliisi vahvisti, että kohde on löytynyt.\nPuolustusvoimilla ei ole vielä varmuutta siitä, onko alas ammuttu kohde drooni vai ohjus. Myöskään kohteen lähtöpaikkaa tai edes maata ei ole vahvistettu.",
+      "original_title": "Drooni tai ohjus tippui alle 30 km päähän Puolustusvoimien varikosta (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_6a83dfbf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta faktapohjaisesti, perustuen viranomaistietoihin ja havaintoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta faktapohjaisesti, perustuen viranomaistietoihin ja havaintoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Drooni tai ohjus ammuttiin alas keskiviikkona kello 11.55 Pyhäjärven Havukkamäellä, noin 20 kilometriä Pihtiputaasta koilliseen.",
+        "Kohteen arvioidusta putoamispaikasta on linnuntietä alle 30 kilometriä Haapajärvellä sijaitsevaan Puolustusvoimien Räjähdekeskuksen varikkoon.",
+        "Ilmavoimat seurasi kohdetta Hornet-hävittäjällä ja käytti torjuntatulta.",
+        "Poliisi vahvisti jouluaattoaamuna, että alas ammuttu kohde on löytynyt.",
+        "Puolustusvoimilla ei ole vielä varmuutta siitä, oliko kohde drooni vai ohjus, eikä sen lähtöpaikkaa tai maata ole vahvistettu."
+      ],
+      "queries": [
+        "drooni tai ohjus Pyhäjärvi Havukkamäki",
+        "Puolustusvoimien Räjähdekeskus Haapajärvi varikko",
+        "Ilmavoimat Hornet torjuntatuli Pyhäjärvi",
+        "poliisi alas ammuttu kohde Pyhäjärvi",
+        "Finnish Air Force drone missile shoot down Pyhäjärvi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

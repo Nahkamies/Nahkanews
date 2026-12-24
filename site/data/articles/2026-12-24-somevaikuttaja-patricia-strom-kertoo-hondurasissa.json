@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-somevaikuttaja-patricia-strom-kertoo-hondurasissa",
+  "title": "Somevaikuttaja Patricia Ström kertoo Hondurasissa alkaneesta teiniraskaudestaan",
+  "summary": "Nykyinen somevaikuttaja Patricia Ström on paljastanut kokemuksiaan 15-vuotiaana Hondurasissa alkaneesta teiniraskaudestaan. Pastorin tyttärenä kasvaneen Strömin raskaus alkoi ensimmäisestä seksikerrasta, ja hän kuvailee tilannetta dramaattiseksi. Artikkeli käsittelee Strömin kokemuksia raskaudesta, hänen paluutaan Suomeen sekä synnytyksen jälkeistä elämänmuutosta.",
+  "created_at": "2026-12-24T17:05:35Z",
+  "date": "2026-12-24",
+  "time": "18:05",
+  "published_at": "2026-12-24T18:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_ec308838.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3290489650&src=rss",
+      "text": "Pastorin tyttären raskaus alkoi juuri niin kuin aina varoitellaan – ensimmäisestä kerrasta. Nykyään somevaikuttajana tunnettu Patricia Ström kertoo kaiken Hondurasissa alkaneesta teiniraskaudesta, yllättävästä paluusta Suomeen sekä merkittävästä käänteestä synnytyksen jälkeen.\n15-vuotias Patricia istui tv:n ääressä ja tuijotti espanjalaista telenovelaa. Hondurasissa asuva suomalaistyttö oli oppinut ohjelmasta, miten dramaattinen asia teiniraskaus saattoi olla.\nKoulumatkalla hän tunsi etovan olon hiipivän sisuskaluihinsa. Saippuasarjan käänteet saivat Patrician epäilemään, että tuttu juonikuvio oli muuttumassa hänen kohdallaan todeksi.",
+      "original_title": "Somevaikuttaja Patricia Ström oli vain 15-vuotias, kun tuli Hondurasissa raskaaksi – paljastaa nyt yllättäviä asioita itsestään (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-24_ec308838.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on henkilökuvamaiseen tyyliin kirjoitettu raportti somevaikuttajan kertomuksista, eikä se sisällä kirjoittajan omia mielipiteitä tai analyyttistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on henkilökuvamaiseen tyyliin kirjoitettu raportti somevaikuttajan kertomuksista, eikä se sisällä kirjoittajan omia mielipiteitä tai analyyttistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Patty Murray",
+        "url": "https://en.wikipedia.org/wiki/Patty_Murray"
+      },
+      {
+        "title": "Honduras",
+        "url": "https://en.wikipedia.org/wiki/Honduras"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Patricia Ström tuli raskaaksi 15-vuotiaana.",
+        "Raskaus alkoi Hondurasissa.",
+        "Patricia Ström on nykyään somevaikuttaja.",
+        "Patricia Ström on pastorin tytär."
+      ],
+      "queries": [
+        "Patricia Ström raskaana 15-vuotiaana",
+        "Patricia Ström Honduras raskaus",
+        "Patricia Ström somevaikuttaja",
+        "Patricia Ström pastorin tytär"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
