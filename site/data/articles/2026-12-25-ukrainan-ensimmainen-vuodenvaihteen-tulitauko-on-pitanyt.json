@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-ukrainan-ensimmainen-vuodenvaihteen-tulitauko-on-pitanyt",
+  "title": "Ukrainan ensimmäinen vuodenvaihteen tulitauko on pitänyt pitkälti rikkomuksista huolimatta",
+  "summary": "Keskiviikkona alkanut kaksipäiväinen tulitauko on pysynyt suurimmassa osassa Ukrainan rintamalinjaa voimassa, vaikka molemmat osapuolet ovat raportoineet rikkomuksista. Presidentti Volodymyr Zelenskyi kertoi Venäjän rikkomusten aiheuttaneen kuolemia asutuskeskuksissa, mutta totesi laajamittaisten pommitusten ja drooni-iskujen puuttuvan. Venäjän presidentti Vladimir Putin puolestaan piti mahdollisia rikkomuksia vähäisinä ja merkityksettöminä. Ukraina on ehdottanut tulitauon pidentämistä joulunpyhien yli, mutta Venäjän tiedottaja Dmitri Peskov ilmoitti, ettei asiasta ole keskusteltu. Vuodenvaihteen aikana on tarkoitus toteuttaa yhteensä kolme tulitaukoa länsimaisen joulun, uudenvuoden ja venäläisen joulun yhteydessä.",
+  "created_at": "2026-12-24T23:02:07Z",
+  "date": "2026-12-25",
+  "time": "01:00",
+  "published_at": "2026-12-25T01:00:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-25_7cd29d50.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-25",
+      "time": "01:00",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290586134&src=rss",
+      "text": "Ukrainassa ensimmäinen vuodenvaihteen tulitauko vaikuttaa pitkälti pitäneen. Kaksipäiväinen tulitauko alkoi myöhään keskiviikkona.\nUkrainan presidentti Volodymyr Zelenskyi kertoi torstaina iltapäivällä, että ihmisiä on kuollut etulinjan asutuskeskuksissa Venäjän tulitaukorikkomusten takia.\nZelenskyin mukaan Venäjä ei ole kuitenkaan tehnyt drooni-iskuja, pommituksia tai laajamittaisia droonihyökkäyksiä.\n– Tilanne on edelleen rauhallinen suurimmassa osassa rintamalinjaa, Zelenskyi sanoi.\nUkraina tekee tulitauon suhteen yhteistyötä Yhdysvaltojen johtaman tarkkailuelimen kanssa jakamalla todistusaineistoa rikkomuksista, Zelenskyi sanoi.\nVenäjä: Rikkomukset eivät merkittäviä\nZelenskyi sanoi keskiviikkona, että Ukraina oli ehdottanut tulitauon pidentämistä joulunpyhien yli. Venäjän presidentinhallinnon tiedottajan Dmitri Peskovin mukaan maan hallinto ei ole keskustellut tulitauon laajentamisesta.\nMyös Venäjän mukaan tulitauko on pitkälti pitänyt. Venäjän presidentti Vladimir Putinin mukaan tulitaukoa on rikottu vähäisin määrin, mutta rikkomukset eivät ole olleet merkittäviä.\n– Jos joitakin pieniä rikkomuksia on, ne eivät ole kovin merkittäviä, joten katsotaan, mitä seuraavaksi tapahtuu, Putin sanoi.\nTulitaukoja on määrä olla vuodenvaihteen paikkeilla yhteensä kolme: länsimaisen joulun, uudenvuoden ja venäläisen joulun aikana. Jokainen tulitauoista alkaa kello 23 aikoihin Suomen aikaa.\nLähde: Reuters",
+      "original_title": "Tulitauko vaikuttaa pitkälti pitäneen Ukrainassa – molemmat osapuolet kertoneet myös rikkomuksista (Yle)",
+      "file": "highfiukraina_2026-12-25_7cd29d50.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka välittää tiedot suoraan lähteiltä (Zelenskyi, Peskov, Putin) ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka välittää tiedot suoraan lähteiltä (Zelenskyi, Peskov, Putin) ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Dmitry Peskov",
+        "url": "https://en.wikipedia.org/wiki/Dmitry_Peskov"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainassa alkoi keskiviikkona kaksipäiväinen tulitauko.",
+        "Presidentti Volodymyr Zelenskyi ilmoitti Venäjän tulitaukorikkomusten aiheuttaneen kuolemia etulinjan asutuskeskuksissa.",
+        "Ukraina jakaa todistusaineistoa tulitaukorikkomuksista Yhdysvaltojen johtaman tarkkailuelimen kanssa.",
+        "Dmitri Peskovin mukaan Venäjän hallinto ei ole keskustellut tulitauon laajentamisesta joulunpyhien yli.",
+        "Vladimir Putinin mukaan tulitaukoa on rikottu vähäisin määrin eikä rikkomukset ole olleet merkittäviä."
+      ],
+      "queries": [
+        "Ukraine two-day ceasefire Wednesday",
+        "Zelenskyi Russia ceasefire violations deaths",
+        "Ukraine US monitoring body ceasefire evidence",
+        "Dmitri Peskov ceasefire extension Christmas",
+        "Vladimir Putin ceasefire violations claims"
+      ],
+      "results": [
+        {
+          "title": "Ukrainians mark Christmas Eve as a 48-hour ceasefire with ...",
+          "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-trump-e3b92129ffc2db9cc4e56f2ef914c482",
+          "snippet": "12 hours ago · Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. Ukrainian President Volodymyr Zelenskyy says people have been killed and wounded, mostly near the front line, but that Russia has not launched long-range strikes."
+        },
+        {
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in ...",
+          "url": "https://www.bbc.com/news/articles/c9m228j70d4go",
+          "snippet": "23 hours ago · A two-day Christmas ceasefire between Ukraine and Russia appears to be holding after a preceding barrage of Russian strikes killed at least 16 people and injured many more, according to authorities."
+        },
+        {
+          "title": "Christmas ceasefire takes hold in Ukraine after deadly ... - CNN",
+          "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl",
+          "snippet": "1 day ago · A temporary Christmas truce between Russia and Ukraine that began hours after Moscow unleashed one of the heaviest attacks of the war was broadly holding on Thursday, despite accusations of some ..."
+        },
+        {
+          "title": "Fragile Christmas truce begins in Ukraine after a day of ...",
+          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+          "snippet": "1 day ago · A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both ..."
+        },
+        {
+          "title": "Russia has violated Christmas ceasefire but most parts are ...",
+          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "snippet": "13 hours ago · Closing summary Here is a recap of the day’s developments: Ukraine and Russia accused each other of violating the two-day Christmas ceasefire, which came into effect on Wednesday night."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitteitä kaksipäiväisestä tulitauosta, sen alkamisajankohdasta (keskiviikko), siitä, että se on pitkälti pitänyt, sekä Zelenskyin maininnasta kuolonuhreista etulinjassa ilman laajamittaisia iskuja.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei löydy. Lähteet vahvistavat molempien osapuolten syytökset rikkomuksista.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tulitaukoa edeltäneitä massiivisia venäläisiä ohjus- ja drooni-iskuja, jotka aiheuttivat useita kuolonuhreja (lähteet 2, 3 ja 4). Myöskään Putinin tai Peskovin tarkkoja sitaatteja ei ole kaikissa lyhyissä katkelmissa, mutta ne eivät ole ristiriidassa yleiskuvan kanssa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään hyvin yhteneviä: kaikki vahvistavat tulitauon keston, sen haurauden ja molemminpuoliset rikkomussyytökset.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava ja vastaa lähteiden antamaa tietoa. Se on kuitenkin hieman yksipuolinen, sillä se jättää mainitsematta tulitaukoa edeltäneen verisen hyökkäysaalton, mikä antaa tilanteesta hieman liian rauhallisen kuvan."
+    }
+  }
+}
