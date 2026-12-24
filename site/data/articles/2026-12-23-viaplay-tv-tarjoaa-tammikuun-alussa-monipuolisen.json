@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-viaplay-tv-tarjoaa-tammikuun-alussa-monipuolisen",
+  "title": "Viaplay TV tarjoaa tammikuun alussa monipuolisen urheilukattauksen vapaasti katsottavana",
+  "summary": "Vapaasti katsottava Viaplay TV aloittaa vuoden 2027 monipuolisella urheilutarjonnalla, joka sisältää jalkapalloa, hiihtolajeja ja snookeria. Ohjelmistoon kuuluu muun muassa Valioliigan Brighton–Manchester United (2.1.), Ligue 1:n Lens–PSG (3.1.) sekä Bundesliigan Dortmund–Mainz (8.1.). Talviurheilusta näytetään alppihiihtoa Kranjska Gorassa, mäkihyppyä Innsbruckissa ja yhdistettyä Klingenthalissa. Lisäksi kanavalla nähdään hiihdon maailmancupin sprinttikarsintoja Les Roussesissa (1.1.) ja Val di Fiemmessa (9.1.), sekä Championship League Snookeria 6.–8. tammikuuta. Tour de Ski nähdään yksinoikeudella Viaplay-suoratoistopalvelussa, mutta Viaplay TV tarjoaa siitä näytteitä.",
+  "created_at": "2026-12-24T01:04:01Z",
+  "date": "2026-12-23",
+  "time": "23:40",
+  "published_at": "2026-12-23T23:40:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_7e309155.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "23:40",
+      "url": "https://high.fi/rd.cfm?rid=1866&sid=3290247551&src=rss",
+      "text": "Vapaasti katsottavalla Viaplay TV:llä vuosi alkaa monipuolisella kattauksella, kun vastaanottimiin vyörytetään vastustamaton kattaus huippu-urheilua.\nJalkapalloa, alppihiihtoa, mäkihyppyä …ja maastohiihtokauden kohokohtiin kuuluva Tour de Ski. Kanavapaikalla 21 päästään mukaan kiertueen tunnelmaan heti uudenvuodenpäivänä Les Roussesissa sprinttikarsinnan muodossa.\nTour de Ski nähdään yksinoikeudella Viaplayn ohjelmistossa, mutta Viaplay TV antaa tunnelmista pienen näytteen.\nPoimintoja Viaplay TV:n vuoden ensimmäisten päivien urheilutarjonnasta:\npe 1.1.2027 12.15 Hiihdon MC: Sprintti (p), karsinta, Les Rousses (Viaplay Talvi -studio)\npe 1.1.2027 14.25 EFL Championship: Millwall – Wolverhampton\nla 2.1.2027 14.00 Valioliiga: Brighton – Manchester United (Valioliiga-studio)\nla 2.1.2027 10.55 Alppihiihdon MC: M suurpujottelu, Kranjska Gora 1. kierros\nla 2.1.2027 16.30 Mäkihypyn MC: N HS128, Innsbruck\nsu 3.1.2027 21.35 Ligue 1: Lens – PSG\nsu 3.1.2027 10.55 Alppihiihdon MC: M pujottelu, Kranjska Gora 1. kierros\nke 6.1.2027 13.00 Snooker: Championship League Snooker 2027 7. pelipäivä, päiväsessio\nto 7.1.2027 18.30 Snooker: Championship League Snooker 2027 8. pelipäivä, iltasessio\npe 8.1.2027 13.00 Snooker: Championship League Snooker 2027 9. pelipäivä, päiväsessio\npe 8.1.2027 21.20 Bundesliiga: Dortmund – Mainz\nla 9.1.2027 10.25 Yhdistetyn MC: M HS140, Klingenthal\nla 9.1.2027 11.30 Yhdistetyn MC: N HS140, Klingenthal\nla 9.1.2027 13.00 Hiihdon MC: Sprintti (v), karsinta, Val di Fiemme (Viaplay Talvi -studio)\n(Viaplay Group)",
+      "original_title": "Vapaasti katsottavalla Viaplay TV:llä vuosi alkaa monipuolisella kattauksella – poimintoja vuoden ensimmäisten päivien urheilutarjonnasta (Mesta)",
+      "file": "highfiviihde_2026-12-23_7e309155.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote, joka listaa faktapohjaisesti tulevia urheilulähetyksiä ja niiden aikatauluja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote, joka listaa faktapohjaisesti tulevia urheilulähetyksiä ja niiden aikatauluja."
+    },
+    "wikipedia": [
+      {
+        "title": "Tour de Ski",
+        "url": "https://en.wikipedia.org/wiki/Tour_de_Ski"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Viaplay TV lähettää urheilutapahtumia kanavapaikalla 21.",
+        "Tour de Ski nähdään yksinoikeudella Viaplayn ohjelmistossa.",
+        "Viaplay TV lähettää 1.1.2027 hiihdon maailmancupin sprinttikarsinnan Les Roussesista.",
+        "Viaplay TV lähettää 2.1.2027 Valioliigan ottelun Brighton – Manchester United.",
+        "Viaplay TV lähettää 3.1.2027 Ligue 1 -ottelun Lens – PSG."
+      ],
+      "queries": [
+        "Viaplay TV kanavapaikka 21",
+        "Tour de Ski Viaplay yksinoikeus",
+        "hiihdon maailmancup sprinttikarsinta Les Rousses 1.1.2027",
+        "Brighton Manchester United Valioliiga 2.1.2027",
+        "Lens PSG Ligue 1 3.1.2027"
+      ],
+      "results": [
+        {
+          "title": "Viaplay TV – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Viaplay_TV",
+          "snippet": "Antenniverkossa Viaplay TV näkyy C-kanavanipun lähetysalueella kanavapaikalla 21, [3] kaapelitelevisioverkoissa sekä Allenten digitaalisessa satelliittipalvelussa se on saatavilla lähes koko maassa."
+        },
+        {
+          "title": "Viaplay TV | se uusi urheilukanava",
+          "url": "https://viaplaytv.fi/",
+          "snippet": "Viaplay TV on uusi, maksuton urheilukanava kanavapaikalla 21, joka tuo suomalaisille katsojille valikoituja urheilun huippuhetkiä suoraan kotisohvalle."
+        },
+        {
+          "title": "Tietoa - Viaplay TV",
+          "url": "https://viaplaytv.fi/tietoa/",
+          "snippet": "Viaplay TV on uusi, maksuton urheilukanava kanavapaikalla 21, joka tuo suomalaisille katsojille valikoituja urheilun huippuhetkiä suoraan kotisohvalle."
+        },
+        {
+          "title": "Uusi Viaplay TV -urheilukanava nähtävissä kanavapaikalla 21",
+          "url": "https://maxivision.fi/uusi-viaplay-tv-urheilukanava/",
+          "snippet": "Nov 6, 2025 · Maxivisionin kanavavalikoima laajentui uudella maksuttomalla Viaplay TV -urheilukanavalla. Kanava on avattu kaikille asiakkaille käyttöön marras- ja joulukuun ajaksi kuukauden kanavana tutustumista varten. Kanava näkyy kanavapaikalla 21."
+        },
+        {
+          "title": "Viaplay TV - uusi vapaa urheilukanava - Asiakaspalvelu",
+          "url": "https://help.viaplay.com/fi/viaplay-tv-uusi-vapaa-urheilukanava-avautuu-marraskuussa/",
+          "snippet": "Viaplay Group avasi marraskuussa Suomeen uuden vapaan lineaarikanavan, Viaplay TV:n. Kyseessä on urheilukanava, joka tarjoaa katsojille valikoituja urheilun huippuhetkiä jalkapallosta moottoriurheiluun sekä talviurheilusta dartsiin. Viaplay TV löytyy kanavapaikalla 21."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä, että Viaplay TV on vapaasti katsottava urheilukanava, joka löytyy kanavapaikalla 21. Myös mainitut urheilulajit (jalkapallo, talviurheilu) vastaavat lähteiden kuvausta kanavan sisällöstä.\n2. **Ristiriidat:** Artikkelin päivämäärät ovat ristiriidassa nykyhetken kanssa; se listaa tapahtumia vuodelle **2027**, mikä on epätodennäköistä urheiluohjelmistolle. Lisäksi Lähde 4 mainitsee kanavan olleen \"kuukauden kanavana\" loppuvuodesta 2025, mikä viittaa kokeiluun, kun taas artikkeli esittää sen vakiintuneena palveluna.\n3. **Puutteet:** Artikkeli ei mainitse kanavan saatavuutta eri verkoissa (kaapeli, satelliitti), joista Wikipedia ja muut lähteet kertovat.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä kanavan nimen, maksuttomuuden ja kanavapaikan (21) suhteen.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Vaikka kanavan perustiedot täsmäävät, ohjelmiston vuosiluku (2027) on joko kirjoitusvirhe tai merkki generoidusta/virheellisestä sisällöstä. Urheilutapahtumien tarkat aikataulut vuosia etukäteen ovat mahdottomia."
+    }
+  }
+}
