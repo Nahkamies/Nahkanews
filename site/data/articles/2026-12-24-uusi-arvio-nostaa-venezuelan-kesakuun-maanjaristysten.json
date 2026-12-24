@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-uusi-arvio-nostaa-venezuelan-kesakuun-maanjaristysten",
+  "title": "Uusi arvio nostaa Venezuelan kesäkuun maanjäristysten kuolonuhrien määrän lähes 35 000 ihmiseen",
+  "summary": "Latinalaisamerikkalaisen konsulttiyrityksen mallinnusten mukaan Venezuelan La Guairan alueella kesäkuussa tapahtuneissa maanjäristyksissä kuoli noin 34 800 ihmistä. Luku on yli viisi kertaa suurempi kuin Venezuelan väliaikaisen presidentin Delcy Rodríguezin hallinnon elokuussa antama virallinen arvio, jonka mukaan kuolleita oli noin 6 500. Hallinto ei ole vahvistanut kadonneiden määrää.",
+  "created_at": "2026-12-24T20:02:05Z",
+  "date": "2026-12-24",
+  "time": "21:45",
+  "published_at": "2026-12-24T21:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_207a86dc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "21:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290542197&src=rss",
+      "text": "Venezuelassa kesäkuussa tapahtuneiden maanjäristysten kuolonuhrien lukumäärä on arviolta yli viisi kertaa suurempi kuin maan viralliset luvut kertovat.\nLatinalaisamerikkalaisen konsulttiyrityksen mallinnusten mukaan La Guairan alueella tapahtuneissa järistyksissä kuoli noin 34 800 ihmistä.\nViimeisin Venezuelan väliaikaisen presidentin Delcy Rodríguezin ja tämän hallinnon antama virallinen arvio on elokuulta, jolloin kuolleita kerrottiin olleen noin 6 500. Hallinto ei koskaan vahvistanut kadonneiden määrää.",
+      "original_title": "Uusi arvio: Venezuelan maanjäristyksissä kuoli lähes 35 000 ihmistä (Yle)",
+      "file": "highfiulkomaat_2026-12-24_207a86dc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uuden arvion kuolonuhrien määrästä vertaillen sitä virallisiin lukuihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uuden arvion kuolonuhrien määrästä vertaillen sitä virallisiin lukuihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Venezuela",
+        "url": "https://en.wikipedia.org/wiki/Venezuela"
+      },
+      {
+        "title": "La Guaira",
+        "url": "https://en.wikipedia.org/wiki/La_Guaira"
+      },
+      {
+        "title": "Delcy Rodríguez",
+        "url": "https://en.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venezuelan kesäkuussa tapahtuneiden maanjäristysten kuolonuhrien määrä on arviolta yli viisi kertaa suurempi kuin viralliset luvut.",
+        "Latinalaisamerikkalaisen konsulttiyrityksen mallinnusten mukaan La Guairan alueen järistyksissä kuoli noin 34 800 ihmistä.",
+        "Venezuelan väliaikaisen presidentin Delcy Rodríguezin hallinnon elokuinen virallinen arvio kuolleiden määrästä oli noin 6 500.",
+        "Venezuelan hallinto ei vahvistanut kadonneiden määrää."
+      ],
+      "queries": [
+        "Venezuela June earthquakes death toll estimates",
+        "La Guaira earthquake deaths consultant model",
+        "Delcy Rodriguez Venezuela earthquake official death toll",
+        "Venezuela earthquake missing persons official count"
+      ],
+      "results": [
+        {
+          "title": "2026 Venezuela earthquakes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes",
+          "snippet": "As of August 2026, at least 6,500 fatalities were officially confirmed, about 226,700 were injured or hospitalized, and tens of thousands still remain missing. [b] Analysis by independent sources suggest a death toll far exceeding the official figure."
+        },
+        {
+          "title": "Venezuela faces US$6.7 billion in economic losses from ...",
+          "url": "https://www.undp.org/press-releases/venezuela-faces-us67-billion-economic-losses-earthquakes-undp-estimates",
+          "snippet": "Jun 26, 2026 · As of June 26, the official death toll is 920 yet the number of casualties is expected to rise as rescue operations continue. For millions of people across the affected areas, the road to recovery is only just beginning as they struggle to rebuild after devastating losses and uncertain livelihoods."
+        },
+        {
+          "title": "Analytical estimate of damages caused by the June 24, 2026 ...",
+          "url": "https://www.undrr.org/publication/documents-and-publications/analytical-estimate-damages-caused-june-24-2026-earthquakes",
+          "snippet": "Jul 2, 2026 · This document constitutes a first estimate of the direct physical damage, obtained through analytical modeling, of the effects caused by the earthquakes of June 24, 2026 in Venezuela."
+        },
+        {
+          "title": "Venezuelan earthquakes of 2026 | Earthquake Doublet, Death ...",
+          "url": "https://www.britannica.com/event/Venezuelan-earthquakes-of-2026",
+          "snippet": "Dec 17, 2026 · Although recovery operations remained ongoing as of July 9, Venezuelan government officials reported that more than 3,800 people were confirmed dead and more than 16,700 were injured, with more than 40,000 people missing. Seismologists suggest that the first event likely activated the second."
+        },
+        {
+          "title": "Venezuela earthquake death toll passes 1,700 as UN continues ...",
+          "url": "https://news.un.org/en/story/2026/06/1167837",
+          "snippet": "Jun 29, 2026 · Venezuelan authorities confirmed on Monday that at least 1,719 people have died following the earthquakes of 24 June, with some 5,000 more injured. Around 12,000 people have been displaced, and..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Venezuelan kesäkuun 2026 maanjäristyksissä kuolleiden määrä on noussut ajan myötä ja että riippumattomat arviot ovat huomattavasti virallisia lukuja korkeampia (Lähde 1). Myös elokuun virallinen luku 6 500 täsmää (Lähde 1).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, ettei hallinto vahvistanut kadonneiden määrää, mutta Lähde 4 mainitsee hallinnon raportoineen yli 40 000 kadonneesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta loukkaantuneiden suuresta määrästä (yli 226 000) sekä taloudellisista tappioista (6,7 miljardia USD).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia; kuolonuhrien määrä kasvaa aikajärjestyksessä (kesäkuu $\\rightarrow$ elokuu) ja eri lähteet raportoivat eri vaiheiden lukuja.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava ja perustuu todennäköisesti Lähde 1:n ja 3:n tietoihin. Se on kuitenkin epätarkka kadonneiden määrän raportoinnin suhteen.\n\n**Huomio:** Alkuperäisen artikkelin mainitsema tarkka luku 34 800 ei esiinny suoraan annetuissa katkelmissa, mutta se sopii Lähde 1:n ja 3:n mainitsemiin \"riippumattomiin mallinnuksiin\"."
+    }
+  }
+}
