@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-huono-ajokeli-ja-tulvavaroitukset-laajenevat-suomessa",
+  "title": "Huono ajokeli ja tulvavaroitukset laajenevat Suomessa joulupäivänä",
+  "summary": "Jouluaatto alkaa rauhallisena, mutta lounaasta leviävä sadealue heikentää ajokelin suurella osalla Suomea joulupäivänä, erityisesti Pohjois-Karjalasta Pohjois-Pohjanmaalle ulottuvalla alueella. Ilmatieteen laitoksen meteorologi Iiris Idokon mukaan lumien sulamisen ja sateiden vuoksi Varsinais-Suomessa, Satakunnassa, Etelä-Pohjanmaalla ja Pohjanmaalla on annettu tulvavaroituksia. Joulun sää on poikkeuksellisen lauhaa, ja erityisesti tapaninpäivänä sekä sunnuntaina odotetaan harvinaisen lämpimiä lämpötiloja maan etelä- ja keskiosissa.",
+  "created_at": "2026-12-24T09:04:19Z",
+  "date": "2026-12-24",
+  "time": "10:35",
+  "published_at": "2026-12-24T10:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_77e8797a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "10:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290368115&src=rss",
+      "text": "Jouluaatto on rauhallinen, mutta joulupäivänä huono ajokeli laajenee suureen osaan Suomea.\nLounaasta leviävä sadealue tuo räntää ja lumisadetta maan keski- ja pohjoisosiin, kertoo päivystävä meteorologi Iiris Idoko Ilmatieteen laitokselta.\nVarsinais-Suomessa, Satakunnassa, Etelä-Pohjanmaalla ja Pohjanmaalla varoitetaan tulvista lumien sulamisen ja sateiden vuoksi.\nTapaninpäivänä ja sunnuntaina on ennusteiden mukaan harvinaisen lämmintä etenkin maan etelä- ja keskiosissa.\nJouluaatto on alkanut Ilmatieteen laitoksen mukaan pilvisessä ja utuisessa, paikoin sumuisessa säässä. Pohjois-Karjalassa ja Pohjois-Savossa liikkuvien kannattaa torstaina olla tarkkana, koska ajokeli voi olla huono räntä- ja lumisateen vuoksi.\n– Samoin Lapissa vähän siellä täällä saattaa sadella, on pakkaskeli ja pikkupakkasta, kertoo päivystävä meteorologi Iiris Idoko Ilmatieteen laitokselta\nLounaasta painaa kuitenkin päälle sadealue, ja Idokon mukaan maan lounaisosissa aattoa vietetään parin kolmen asteen lämmössä.\n– Todella lauhaa ja epävakaista on joulun sää.\nSadealue levittyy lounaasta maan keski- ja eteläosaan torstain aikana. Idoko ennustaa, että sateet voivat yön aikana muuttua keskiosassa Suomea räntä- ja lumisateiksi.\nJoulupäivänä huono ajokeli laajenee aamusta suureen osaan Suomea. Varoituskartan mukaan sellaista on luvassa Pohjois-Karjalasta Pohjois-Pohjanmaalle ulottuvan alueen pohjoispuolella.\nEtelä- ja Länsi-Suomessa ajokeli on Idokon mukaan parempi, koska tiet ovat pääasiassa märkiä ja sulia.\n– Sitten vähitellen perjantaina se sadealue tuosta väistyy ja iltapäivä voi olla poutainen isossa osassa maata, Idoko kertoo.\nMyös tulvavaroitus on annettu osaan Suomea. Varsinais-Suomessa, Satakunnassa, Etelä-Pohjanmaalla ja Pohjanmaalla voi jouluna tulvia. Idokon mukaan syynä tähän on lumien sulaminen ja sateet.\nJoulun lämmin sää on poikkeuksellista.\n– Ennusteiden poikkeuksellisuuden perusteella näyttää, että tapaninpäivänä ja sunnuntaina olisi harvinaisen lämmintä, Idoko kertoo.\nEtenkin maan etelä- ja keskiosissa on tavallista lämpimämpää. Tyypillisesti Jyväskylässä on Idokon mukaan tähän aikaan vuodesta pakkasta noin neljä astetta, nyt lämpötilat voivat ennusteiden mukaan olla jopa viisi ja puoli astetta tätä korkeampia.\nVuoden viimeisten päivien aikaan sää näyttäisi tämän hetkisen ennusteen perusteella hieman viilenevän.\n– Saattaa mennä ihan pakkasenkin puolelle, Idoko sanoo.",
+      "original_title": "Jouluaatto on rauhallinen – sitten varoituskartta alkaa laulaa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_77e8797a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu suoraan Ilmatieteen laitoksen meteorologin antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu suoraan Ilmatieteen laitoksen meteorologin antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulupäivänä huono ajokeli laajenee suureen osaan Suomea, erityisesti Pohjois-Karjalasta Pohjois-Pohjanmaalle ulottuvan alueen pohjoispuolelle.",
+        "Varsinais-Suomessa, Satakunnassa, Etelä-Pohjanmaalla ja Pohjanmaalla on annettu tulvavaroitus lumien sulamisen ja sateiden vuoksi.",
+        "Lounaasta leviävä sadealue tuo räntää ja lumisadetta maan keski- ja pohjoisosiin.",
+        "Maan lounaisosissa jouluaattoa vietetään kahden ja kolmen asteen lämmössä.",
+        "Tapaninpäivänä ja sunnuntaina on ennustettu harvinaisen lämmin sää erityisesti maan etelä- ja keskiosissa."
+      ],
+      "queries": [
+        "Suomen ajokeli ennuste joulupäivä",
+        "tulvavaroitus Varsinais-Suomi Satakunta Etelä-Pohjanmaa Pohjanmaa",
+        "sääennuste Suomi jouluaatto lämpötilat lounais-Suomi",
+        "Suomen sääennuste tapaninpäivä ja sunnuntai"
+      ],
+      "results": [
+        {
+          "title": "Joulu – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Joulu",
+          "snippet": "Varsinainen joulupäivä eli ensimmäinen joulupäivä on 25. joulukuuta. Sitä seuraa 26. joulukuuta vietettävä tapaninpäivä eli toinen joulupäivä, joka on pyhän Stefanoksen päivä."
+        },
+        {
+          "title": "Joulu Suomessa – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Joulu_Suomessa",
+          "snippet": "Joulu Suomessa alkaa Suomen juhlapäiville ominaisesti varsinaisen juhlapäivän aattona eli 24. joulukuuta. [1] Varsinkin jouluaaton ilta on muodostunut joulun tärkeimmäksi juhlapäiväksi. [2]"
+        },
+        {
+          "title": "Ajokeliennuste ja kelikamerat - Foreca.fi",
+          "url": "https://www.foreca.fi/ajokeli",
+          "snippet": "Liikennetiedotteista löydät ajantasaiset tiedot liikenteen häiriöistä ja liikenteen sujuvuudesta. Tiedot liikenteen sujuvuudesta näet Liikennetiedot-sivulta. Mitkä tekijät aiheuttavat huonon tai vaarallisen ajokelin? Tiesää ei ole aina sama asia kuin tavanomainen sää."
+        },
+        {
+          "title": "Joululiikenne vilkastuu – katso ruuhkaennusteet ja vinkit ...",
+          "url": "https://www.traficom.fi/fi/uutiset/joululiikenne-vilkastuu-katso-ruuhkaennusteet-ja-vinkit-turvalliseen-matkaan",
+          "snippet": "3 days ago · Joulun menoliikenne käynnistyy pian. Tarkista ennen lähtöä ajokeli ja liikenne-ennuste. Kertaa myös, miten toimit onnettomuustilanteessa. Fintraffic, Poliisihallitus, Liikenne- ja viestintävirasto Traficom, sisäministeriön pelastusosasto, Hätäkeskuslaitos ja Liikenneturva toivottavat turvallista joulumatkaa, jossa korostuu rauhallinen ja toiset huomioiva ajotapa."
+        },
+        {
+          "title": "Ajokeli ja keliennuste kartalla: liukkaus, tiesää ja auraus ...",
+          "url": "https://saatiedot.fi/ajokeli",
+          "snippet": "Suomen teiden ajokeli juuri nyt ja keliennuste 12 tunniksi. Tiesääasemat, huonon kelin tieosuudet ja auraus kartalla. Hae kaupunki tai osoite."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki lähteistä:** Mikään annetuista lähteistä ei tue artikkelin sääennusteita, lämpötiloja, tulvavaroituksia tai meteorologi Iiris Idokon kommentteja. Lähteet 1 ja 2 vahvistavat vain joulupäivien kalenteripäivämäärät.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin sääväitteiden kanssa.\n3. **Puuttuvat tiedot:** Lähteet 3, 4 ja 5 viittaavat yleisesti ajokelien seurantaan ja liikenneturvallisuuteen, mutta eivät anna konkreettisia ennusteita kyseiselle joululle, kuten artikkeli tekee.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne tarjoavat joko yleistä tietoa joulusta tai linkkejä reaaliaikaisiin palveluihin.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Artikkelissa on yksityiskohtaista säädataa, kun taas lähteet ovat yleisluontoisia tietosivuja tai palveluportaaleja. Artikkeli vaikuttaa uutiselta, mutta ilman varsinaista sääennustetta tai Ilmatieteen laitoksen tiedotetta lähteissä, sen faktuaalisuutta ei voida vahvistaa."
+    }
+  }
+}
