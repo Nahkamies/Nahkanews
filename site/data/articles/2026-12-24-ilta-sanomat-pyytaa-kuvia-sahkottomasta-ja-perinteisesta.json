@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilta-sanomat-pyytaa-kuvia-sahkottomasta-ja-perinteisesta",
+  "title": "Ilta-Sanomat pyytää kuvia sähköttömästä ja perinteisestä joulunvietosta",
+  "summary": "Ilta-Sanomat hakee lukijoiltaan kuvia ja kertomuksia joulunvietosta, joka tapahtuu ilman nykyajan mukavuuksia. Lehti on kiinnostunut erityisesti sähköttömistä mökeistä, puuhellalla valmistetusta ruoasta sekä kynttilänvalossa ja kantovedessä vietetystä juhlasta.",
+  "created_at": "2026-12-24T08:04:34Z",
+  "date": "2026-12-24",
+  "time": "09:35",
+  "published_at": "2026-12-24T09:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_8d126e09.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "09:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290352020&src=rss",
+      "text": "Vietätkö joulua ilman nykyajan mukavuuksia? Lähetä kuva!\nOnko joulusi tänä vuonna sähköttömyyttä, kynttilänvaloa ja kantovettä? Kerro meille!\nMarika Jegoroff\nVietätkö joulua sähköttömällä mökillä, kynttilöiden valossa tai kenties ilman juoksevaa vettä? Lämmitätkö tupaa puilla ja valmistatko jouluherkut puuhellalla?\nKerro meille joulunvietostasi ja lähetä kuva!\nSeuraa ja lue artikkeliin liittyviä aiheita",
+      "original_title": "Vietätkö joulua ilman nykyajan mukavuuksia? Lähetä kuva! (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_8d126e09.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali lukijoiden osallistamiseen pyrkivä pyyntö ja tiedote, jossa ei esitetä mielipiteitä tai analyyttisiä tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali lukijoiden osallistamiseen pyrkivä pyyntö ja tiedote, jossa ei esitetä mielipiteitä tai analyyttisiä tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Virpi Butt",
+        "url": "https://en.wikipedia.org/wiki/Virpi_Butt"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tässä artikkelissa ei esitetä todennettavissa olevia väitteitä, vaan se koostuu lukijalle suunnatuista kysymyksistä ja pyynnöstä lähettää kuvia."
+      ],
+      "queries": [
+        "No verifiable claims were found in the text to convert into search queries."
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

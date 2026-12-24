@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilmavoimat-ampui-alas-miehittamattoman-ilma-aluksen",
+  "title": "Ilmavoimat ampui alas miehittämättömän ilma-aluksen Pyhäjärven Havukkamäellä",
+  "summary": "Ilmavoimien Hornet-hävittäjät torjuivat keskiviikkona kello 11.55 torjuntatulella Suomen ilmatilaan tunkeutuneen, todennäköisesti miehittämättömän ilma-aluksen. Kohde putosi maahan Havukkamäen alueelle, noin 20 kilometriä Pihtiputaalta pohjoiseen, ja Oulun poliisilaitos löysi sen torstaina. Paikalliset asukkaat kuvasivat tapahtumaa voimakkaaksi räjähdykseksi, ja alueella oli tiedotuksen jälkeen sotilaspoliisin läsnäoloa sekä tiesulkuja. Rajavartiolaitos on aloittanut esitutkinnan epäillystä alueloukkauksesta.",
+  "created_at": "2026-12-24T08:07:08Z",
+  "date": "2026-12-24",
+  "time": "09:05",
+  "published_at": "2026-12-24T09:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_81d3c91b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "09:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290343425&src=rss",
+      "text": "Kaleva: Pekka kävi hakemassa joulukuusen ja sitten jysähti – ”No niin, nyt syttyy sota”\nPyhäjärven Havukkamäellä oli keskiviikkoiltana rauhallista, kertoi paikalla ollut Iltalehden kuvaaja Elina Paavola. Oulun poliisilaitos etsi tuolloin maahan pudonnutta ilma-alusta Havukkamäeltä. Torstaiaamuna poliisi tiedotti, että se oli löytänyt kohteen.\nPaavolan mukaan viranomaisten läsnäolosta alueella kertoi sotilaspoliisin ajoneuvo.\nPaikalla oli myös muiden medioiden edustajia ja muita kulkijoita. Kaleva haastatteli paikallisia putoamisalueen läheisyydessä. Muun muassa postiauto joutui muuttamaan reittiään tiesulkujen vuoksi.\n– Minkäs tälle voi. Posti joutuu nyt odottamaan. En lähde kiertämään monen kymmenen kilometrin päästä, Kärkkäinen kertoo Kalevalle.\nKaleva tapasi myös Pekka Hyvösen, jonka maalle alus on mahdollisesti tippunut. Hyvönen oli poikansa kanssa keskiviikkona puolen päivän aikaan pihalla, kun alkoi tapahtua. Ilmassa kuului lentävien hävittäjien ääniä, mutta taivaalla ei näkynyt mitään.\n– Käytiin joulukuusi hakemassa ja kannettiin polttopuita pihalla. Sitten jysähti. Se ei ollut ihan normaali ääni, vaan räjähdykseltä kuulosti, Hyvönen kuvailee.\n– Hän (poika) keljuili minulle, että no niin, nyt syttyy sota.\nIlmavoimat ampui keskiviikkona alas Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen. Tiedotteen mukaan Ilmavoimat käytti ”torjuntatulta”.\nIlmavoimat havaitsi ilma-aluksen keskiviikkona. Tiedotteen mukaan Hornet-hävittäjät seurasivat kohdetta pitkään rajalta asti. Lopulta kohde torjuttiin ”alueella, jossa väestölle kohdistuisi mahdollisimman vähän vaaraa”.\nLaite putosi maahan Havukkamäen alueella, joka sijaitsee noin 20 kilometriä Pihtiputaalta pohjoiseen. Pudotus tehtiin kello 11.55.\nPoliisin torstaiaamuna lähettämän tiedotteen mukaan kohde on samalla alueella, mistä poliisi etsi sitä eilisestä alkaen.\nKäynnissä on Rajavartiolaitoksen esitutkinta epäillystä alueloukkauksesta.",
+      "original_title": "Kaleva: Pekka kävi hakemassa joulukuusen ja sitten jysähti – ”No niin, nyt syttyy sota” (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_81d3c91b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta faktapohjaisesti, perustuen poliisin ja Ilmavoimien tiedotteisiin sekä paikallisten silminnäkijöiden haastatteluihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta faktapohjaisesti, perustuen poliisin ja Ilmavoimien tiedotteisiin sekä paikallisten silminnäkijöiden haastatteluihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat ampui keskiviikkona alas Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen.",
+        "Ilma-alus putosi maahan Havukkamäen alueella, noin 20 kilometriä Pihtiputaalta pohjoiseen.",
+        "Pudotus tapahtui keskiviikkona kello 11.55.",
+        "Ilmavoimat käytti kohteen torjumiseen Hornet-hävittäjiä ja torjuntatulta.",
+        "Oulun poliisilaitos löysi pudonneen kohteen torstaina."
+      ],
+      "queries": [
+        "Ilmavoimat miehittämätön ilma-alus Havukkamäki",
+        "drone shot down Pihtiputaa Finland",
+        "Ilmavoimat Hornet torjuntatuli miehittämätön ilma-alus",
+        "Oulun poliisilaitos pudonnut ilma-alus Havukkamäki"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

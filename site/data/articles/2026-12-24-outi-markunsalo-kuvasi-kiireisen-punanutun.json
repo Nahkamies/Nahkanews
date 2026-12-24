@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-outi-markunsalo-kuvasi-kiireisen-punanutun",
+  "title": "Outi Markunsalo kuvasi kiireisen punanutun",
+  "summary": "HighFi Pohjois-Savo on julkaissut lukija Outi Markunsalon ottaman valokuvan, jonka kohteena on kiireinen punanuttu. Uutinen on julkaistu paikallisuutisten osastolla 24. joulukuuta.",
+  "created_at": "2026-12-24T08:07:42Z",
+  "date": "2026-12-24",
+  "time": "07:30",
+  "published_at": "2026-12-24T07:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_12bc5a38.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "07:30",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3290351668&src=rss",
+      "text": "Lukijan kuva | Outi Markunsalo kuvasi näinä päivinä kiireisen punanutun | Paikalliset | Uutis-Jousi\nEtusivulle\nTilaa\nFacebook\nX\nWhatsApp\nLinkedIn\nKopioi linkki\nLukijan kuva |\nOuti Markunsalo kuvasi näinä päivinä kiireisen punanutun\nOuti Markunsalo\nTänään 9:30\nKuuntele juttu\nKuuntelu epäonnistui. Päivitä sivu ja yritä uudelleen.\nKommentoi\nJaa\nFacebook\nX\nWhatsApp\nLinkedIn\nKopioi linkki\nLue lisää aiheesta\nElämäntapa ja vapaa-aika\nKeskustelu\nEtusivulla nyt\nLukijan kuva |\nOuti Markunsalo kuvasi näinä päivinä kiireisen punanutun\nTänään 9:30\nJoulukalenteri |\nLuukku 24\nTänään 6:00\nSivulauseet |\nKunpa jokainen lapsi saisi viettää joulun ilman pelkoa aikuisten riidoista\nEilen 18:00\nLukijan runo |\nJoulun odotus\nEilen 14:05\nSiiPeltä sittenkin joukkueet miesten Suomensarjaan ja B-poikien Ykköseen\nEilen 8:45\nLuetuimmat\nSiiPeltä sittenkin joukkueet miesten Suomensarjaan ja B-poikien Ykköseen\nJoulukalenteri |\nLuukku 23\nSiilinjärvelle tulevalle palvelutalolle myönnettiin lisätilaa\nLukijan kirjoitus |\n\"Järven peittää lumi ja jää, ollaanhan lähellä joulua\" – tunnelmia vuodelta 1964\nUusia ammattilaisia valmistui Savon ammattiopistosta Toivalasta – katso lista\nPalvelut",
+      "original_title": "Lukijan kuva | Outi Markunsalo kuvasi näinä päivinä kiireisen punanutun",
+      "file": "highfipohjoissavo_2026-12-24_12bc5a38.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on lyhyt, neutraali ja faktapohjainen kuva-uutinen, joka raportoi havainnosta ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on lyhyt, neutraali ja faktapohjainen kuva-uutinen, joka raportoi havainnosta ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Cristiano Ronaldo",
+        "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Outi Markunsalo on kuvannut punanutun."
+      ],
+      "queries": [
+        "Outi Markunsalo punanutun kuva"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

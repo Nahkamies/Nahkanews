@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-runsas-joulun-syominen-voi-aiheuttaa-vakavia",
+  "title": "Runsas joulun syöminen voi aiheuttaa vakavia terveysongelmia erityisesti perussairauksista kärsiville",
+  "summary": "Gastroenterologian ja sisätautien erikoislääkäri Samuli Nissinen varoittaa, että vaikka jouluähky aiheuttaa useimmille vain vatsan turvotusta, ilmavaivoja ja ummetusta, se voi olla vaarallista vanhemmille ja perussairauksista kärsiville. Erityisesti sydänvikaa tai sydämen vajaatoimintaa sairastavilla runsas syöminen voi pahentaa terveydentilaa merkittävästi, ja joulunpyhien aikana sairaaloissa nähdään usein potilaita, joiden tila on heikentynyt ylensyönnin seurauksena.",
+  "created_at": "2026-12-24T08:02:41Z",
+  "date": "2026-12-24",
+  "time": "09:50",
+  "published_at": "2026-12-24T09:50:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-24_9d53e538.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-24",
+      "time": "09:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290355782&src=rss",
+      "text": "Liiallinen herkuttelu voi aiheuttaa vatsan turvotusta, ilmavaivoja ja ummetusta. Osalle ihmisistä joulun runsas syöminen voi kuitenkin aiheuttaa vakavampiakin ongelmia.\nJoulupöydän ääressä tulee helposti syötyä enemmän kuin olisi tarpeen.\nGastroenterologian ja sisätautien erikoislääkäri Samuli Nissinen kertoo Huomenta Suomessa, että jouluähkyyn liittyvä epämukava olo voi johtua esimerkiksi mahalaukun liiallisesta täyttymisestä ja kaasun muodostumisesta.\nTavallisesta poikkeava ruokavalio ja runsas syöminen voivat aiheuttaa myös ummetusta.\nLue myös: Mikke on syönyt joulukuussa yli 30 kiloa vihreitä kuulia – \"Ne alkoivat maistua uudelleen hyvältä\"\nVaikka ähky on monelle lähinnä epämukava kokemus, kaikille runsas syöminen ei ole harmitonta.\n– Vanhemmille ihmisille ja varsinkin, jos on jotain perussairauksia, sydänvikaa, niin kyllä se ylensyöminen voi sairastuttaa pahasti, Nissinen kertoo.\nNissisen mukaan sairaaloiden osastoilla nähdään joulunpyhien aikaan potilaita, joille on kehittynyt vaikea ummetus ja joiden sydämen vajaatoiminta on pahentunut.",
+      "original_title": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen (MTV Uutiset / Hyvinvointi)",
+      "file": "highfilifestyle_2026-12-24_9d53e538.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka välittää asiantuntijan antamia tietoja ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka välittää asiantuntijan antamia tietoja ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Hyvinkää shooting",
+        "url": "https://en.wikipedia.org/wiki/Hyvink%C3%A4%C3%A4_shooting"
+      },
+      {
+        "title": "Huomenta Suomi",
+        "url": "https://en.wikipedia.org/wiki/Huomenta_Suomi"
+      },
+      {
+        "title": "Gastroenterology",
+        "url": "https://en.wikipedia.org/wiki/Gastroenterology"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liiallinen herkuttelu voi aiheuttaa vatsan turvotusta, ilmavaivoja ja ummetusta.",
+        "Mahalaukun liiallinen täyttyminen ja kaasun muodostuminen voivat aiheuttaa jouluähkyyn liittyvää epämukavuutta.",
+        "Ylensyöminen voi aiheuttaa vakavia terveysongelmia erityisesti vanhemmille ihmisille ja henkilöille, joilla on perussairauksia tai sydänvika.",
+        "Sairaaloiden osastoilla nähdään joulunpyhien aikaan potilaita, joille on kehittynyt vaikea ummetus.",
+        "Sairaaloiden osastoilla nähdään joulunpyhien aikaan potilaita, joiden sydämen vajaatoiminta on pahentunut."
+      ],
+      "queries": [
+        "herkuttelun vaikutus vatsan turvotukseen ja ummetukseen",
+        "jouluähky syyt ja oireet",
+        "ylensyönnin terveysriskit sydänvika ja perussairaudet",
+        "joulunpyhien ummetuspotilaat sairaaloissa",
+        "ylensyönnin vaikutus sydämen vajaatoimintaan jouluna"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

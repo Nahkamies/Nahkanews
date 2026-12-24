@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-joulurauhan-julistuksen-kulisseissa-toimii-nakymaton",
+  "title": "Joulurauhan julistuksen kulisseissa toimii näkymätön ovien avaaja",
+  "summary": "Turun Brinkkalan talon ovien avaaminen joulurauhan julistuksessa tapahtuu manuaalisesti, sillä rakennuksessa ei ole kauko-ohjausta. Tämän vuoksi tilaisuuden kulisseissa työskentelee niin kutsuttu konttaaja, joka avaa ovet näkymättömissä. Joulurauhan julistuksen lukee tänään jouluaattona kello 12 Turun kaupungin protokollapäällikkö Mika Akkanen. Vaikka huomio kiinnittyy lukijaan ja musiikkiin, taltioitavan tilaisuuden taustalla työskentelee jopa 250 henkilöä, mukaan lukien Ylen tuotantotiimi ja Turun kaupungin työntekijät. Perinteistä tilaisuutta seuraa Vanhalla suurtorilla noin 20 000 ihmistä ja kotona arviolta kaksi miljoonaa katsojaa.",
+  "created_at": "2026-12-24T08:03:58Z",
+  "date": "2026-12-24",
+  "time": "09:40",
+  "published_at": "2026-12-24T09:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_86300da2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "09:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290352670&src=rss",
+      "text": "Yle: Yllättävä tieto joulurauhan julistuksesta\nYle paljastaa, että joulurauhan julistuksen kulisseissa sattuu ja tapahtuu paljon sellaista, jota tavallinen julistuksen seuraaja ei huomaa.\nJuhlallisuudet henkilöityvät paljon joulurauhan julistuksen lukijaan, Laivaston soittokuntaan ja kuoroon. Joulurauhanjulistuksen lukee 14. kertaa Turun kaupungin protokollapäällikkö Mika Akkanen.\nYlen mukaan taltioitavan tilaisuuden kulisseissa työskentelee Akkasen lisäksi jopa 250 työntekijää. Joukoissa ovat muun muassa Ylen tuotantotiimi ja Turun kaupungin työntekijöitä eri toimialoilta.\nKun protokollapäällikkö Akkanen saapuu Brinkkalan talon parvelle, ovet avautuvat hänen edessään. Kyseessä ei ole kuitenkaan ovien kauko-ohjaus, sillä 1700-luvulla rakennettuun taloon ei ole saatu sellaista.\nOvet avaa konttaaja.\n– Todellisuudessa huoneen lattialla konttaa virallinen ovien avaaja. Hän pitää huolen, että ovet aukeavat, vaikka avaajaa ei näy, suhdetoimintakoordinaattori Eevi Heinoja Turun kaupungilta Ylelle.\nJuttu jatkuu kuvien jälkeen.\nTehtävää hoiti vuosia Turun kaupunginmuseon vuokraussihteeri Jukka Ranta. Tämän joulun konttaaja on toistaiseksi julkisuudessa tuntematon. Hän on kuitenkin joku Taiteen talon kiinteistöhuollosta.\nJoulurauha julistetaan tänään jouluaattona tavalliseen tapaan Turussa kello 12 pintaan. Kaupungin keskustassa Vanhalla suurtorilla toimitusta seuraa perinteisesti 20 000 henkilöä ja kotivastaanottimien äärellä arviolta kaksi miljoonaa henkeä.",
+      "original_title": "Yle: Joku aina konttaa joulurauhan julistuksessa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_86300da2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti Ylen julkaisemasta tiedosta joulurauhan julistuksen kulisseista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti Ylen julkaisemasta tiedosta joulurauhan julistuksen kulisseista."
+    },
+    "wikipedia": [
+      {
+        "title": "Christmas Peace",
+        "url": "https://en.wikipedia.org/wiki/Christmas_Peace"
+      },
+      {
+        "title": "Mikkelin Jukurit",
+        "url": "https://en.wikipedia.org/wiki/Mikkelin_Jukurit"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Music of Finland",
+        "url": "https://en.wikipedia.org/wiki/Music_of_Finland"
+      },
+      {
+        "title": "Turku",
+        "url": "https://en.wikipedia.org/wiki/Turku"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Turun kaupungin protokollapäällikkö Mika Akkanen lukee joulurauhan julistuksen 14. kertaa.",
+        "Tilaisuuden kulisseissa työskentelee jopa 250 työntekijää.",
+        "Brinkkalan talon ovet avaa tilaisuudessa henkilö, joka konttaa lattialla.",
+        "Tämän vuoden ovien avaaja on Taiteen talon kiinteistöhuollon työntekijä.",
+        "Joulurauhan julistusta seuraa Vanhalla suurtorilla perinteisesti 20 000 henkilöä ja kotivastaanottimien äärellä arviolta kaksi miljoonaa henkeä."
+      ],
+      "queries": [
+        "Mika Akkanen joulurauhan julistus",
+        "joulurauhan julistus työntekijöiden määrä",
+        "Brinkkalan talo joulurauhan julistus ovien avaaja",
+        "Taiteen talon kiinteistöhuolto joulurauhan julistus",
+        "joulurauhan julistus katsojamäärät Vanha suurtori"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

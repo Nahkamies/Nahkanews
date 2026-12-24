@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-10-vuotias-emil-kertoi-kummeli-vitsin-ylen-joulupukin",
+  "title": "10-vuotias Emil kertoi Kummeli-vitsin Ylen Joulupukin kuuma linja -lähetyksessä",
+  "summary": "Jouluaattona Ylellä esitettävässä Joulupukin kuuma linja -ohjelmassa 10-vuotias iisalmelainen Emil viihdytti joulupukkia laulamalla Kummeli-vitsin, jossa Urpo laski väärin ja joulu meni jo. Tilanne herätti huomiota ja huvittuneita reaktioita sosiaalisessa mediassa. Somessa keskusteltiin myös joulupukin nuorisokielen käytöstä sekä hänen kysymysten tyylistään, jota jotkut käyttäjät vertasivat terapeuttiseen lähestymistapaan.",
+  "created_at": "2026-12-24T08:05:21Z",
+  "date": "2026-12-24",
+  "time": "09:25",
+  "published_at": "2026-12-24T09:25:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_8c69f672.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "09:25",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3290349793&src=rss",
+      "text": "PerinteiSTÄ Joulupukin kuuma linja -ohjelmaa esitetään jouluaattona Ylellä. Aamukahdeksasta lähtien joulupukki on vastaillut lasten puheluihin ja jutellut heidän kanssaan joulunvietosta.\nJoulupukin touhuja on seurattu somessa tiiviisti heti aamusta alkaen. Keskustelijat anonyymissä Jodel-sovelluksessa ovat kiinnittäneet tänä vuonna huomiota joulupukin kysymyksiin.\n– Nyt alkaa tuntumaan siltä, että joulupukki toimii tänä vuonna lasten terapeuttina, yksi kirjoittaa nauravan emojin kera.\n– Hallituksen toteuttamat leikkaukset alkaa pikku hiljaa näkymään, toinen vastaa.\n– Kohta pukki ottaa parran pois ja paljastuu terapeutti-Villeksi.\n– Terapeutti-Pukki. ”Miltä se sinusta tuntuu?”\n– ”Minkälainen teillä on yhteys?”, ”Mitä sinä ajattelet joulusta?”. Psykologi-pukki.\n– Minkälainen teillä on yhteys. Mitä ihmettä, pukki?\n– Lapsiraukka ei varmaan tiedä, mitä tuo tarkoittaa.\nSomekommentoijat ovat kiinnittäneet huomiota myös nuorisokieleen, jota pukki on viljellyt lähetyksessä.\n– Legit!\n– Miksi joulupukki sanoi legit?\n– Se puhuu nuorisokieltä, jotta digitonttukin ymmärtää!\n– Sanoiko se just legit?\n– Pelkäänpä, että joo...\nSomessa kiinnitettiin myös huomiota Kummeli-vitsiin, jonka eräs lapsi lauloi. Sen mukaan Urpo laski väärin ja joulu meni jo. Useampaa kirjoittajaa vitsi ja tilanne huvittivat.\nVitsin kertoi 10-vuotias iisalmelainen Emil, joka viettää joulua Tallinnassa mummin ja ukin luona. Pukki pyöritteli silmiään ja naureskeli, että laskut menivät nyt väärin.\n– Kummeli mainittu.\n– Kummeli-lapsi.\n– Joku katsonut Kummelia.\n– Hieno laulu, eräs kirjoitti nauruemojin kera.",
+      "original_title": "Emil, 10, kertoi Kummeli-vitsin joulupukille suorassa tv-lähetyksessä – somessa välitön reaktio (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-24_8c69f672.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tv-lähetyksen tapahtumista ja sosiaalisen median reaktioista ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tv-lähetyksen tapahtumista ja sosiaalisen median reaktioista ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Jodel",
+        "url": "https://en.wikipedia.org/wiki/Jodel"
+      },
+      {
+        "title": "Kummeli",
+        "url": "https://en.wikipedia.org/wiki/Kummeli"
+      },
+      {
+        "title": "Emil",
+        "url": "https://en.wikipedia.org/wiki/Emil"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yle esittää jouluaattona Joulupukin kuuma linja -ohjelmaa.",
+        "Joulupukki on vastannut lasten puheluihin lähetyksessä aamukahdeksasta alkaen.",
+        "Jodel-sovelluksen käyttäjät ovat kommentoineet joulupukin kysymysten terapeuttista tyyliä ja nuorisokielen käyttöä.",
+        "10-vuotias iisalmelainen Emil kertoi lähetyksessä Kummeli-vitsin.",
+        "Emil viettää joulua Tallinnassa."
+      ],
+      "queries": [
+        "Yle Joulupukin kuuma linja jouluaatto",
+        "Joulupukin kuuma linja lähetysaika",
+        "Jodel Joulupukin kuuma linja kommentit",
+        "Emil Iisalmi Kummeli-vitsi Joulupukin kuuma linja"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

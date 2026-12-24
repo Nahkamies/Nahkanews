@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-nuorisokieli-hammenti-joulupukkia-ylen-kuumassa-linjassa",
+  "title": "Nuorisokieli hämmenti Joulupukkia Ylen kuumassa linjassa",
+  "summary": "Ylen Joulupukin kuumassa linjassa nähtiin jouluaattona hupaisa tilanne, kun apulaisdigitonttu Aapeli käytti nuorisokieltä ja puhui ”kommaamisesta” eli kommentoinnista. Termi hämmenti aluksi Joulupukkia, mutta pukki vastasi lopulta käyttämällä itsekin slangia ja kuittasi tilanteen sanalla ”legit” ennen lasten lähettämien kuvien katselua.",
+  "created_at": "2026-12-24T08:02:13Z",
+  "date": "2026-12-24",
+  "time": "09:50",
+  "published_at": "2026-12-24T09:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_54900510.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "09:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290355252&src=rss",
+      "text": "Viihdeuutiset\nTontun puheet hämmensivät pukkia: ”Mitä?”\nJoulupukki joutui jännän tilanteen eteen Joulupukin kuumassa linjassa.\nYlen Joulupukin kuumassa linjassa nähtiin jouluaattona hupaisa tilanne, kun joulupukki kutsuttiin katsomaan lasten lähettämiä kuvia. Tonttu alkoi puhumaan kummia niin että pukkikin vallan hämmentyi.\n– Tähän on valmistauduttu apulaisdigitonttu Aapelin kanssa. Aapeli saa toimia kuvaoperaattorina, niin me voidaan pukin kanssa kommata, tonttu hääräsi innolla.\nPukki höristeli heti korvaansa.\n– Mitä? Kommata? Pukki äimisteli.\n– No kommentoida. Katsos, mä puhun tällaista nuorisokieltä, että Aapelikin ymmärtää, tonttu selitti.\n– Ahaa, legit, kuittasi pukki, itsekin rentoa slangia käyttäen.\nSitten alettiin katsella ihania lasten lähettämiä kuvia näytöltä.",
+      "original_title": "Tontun puheet hämmensivät pukkia: ”Mitä?” (Iltalehti)",
+      "file": "highfiviihde_2026-12-24_54900510.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietyssä ohjelmassa tapahtuneesta tilanteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietyssä ohjelmassa tapahtuneesta tilanteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Aapeli Alanen",
+        "url": "https://en.wikipedia.org/wiki/Aapeli_Alanen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ylen Joulupukin kuumassa linjassa nähtiin jouluaattona tilanne, jossa joulupukki katsoi lasten lähettämiä kuvia.",
+        "Tonttu mainitsi valmistautuneensa tilanteeseen apulaisdigitonttu Aapelin kanssa.",
+        "Tonttu toimi kuvaoperaattorina.",
+        "Tonttu käytti puheessaan sanaa \"kommata\" tarkoittaen sillä kommentointia.",
+        "Joulupukki käytti puheessaan sanaa \"legit\"."
+      ],
+      "queries": [
+        "Ylen Joulupukin kuuma linja jouluaatto kuvat",
+        "Aapeli apulaisdigitonttu",
+        "Yle Joulupukki kuvaoperaattori tonttu",
+        "Joulupukki legit sana käyttö",
+        "Ylen Joulupukin kuuma linja kommata termi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
