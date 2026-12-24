@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-jatkosodan-konekivaarimiehen-paivakirjat-avaavat-sotilaan",
+  "title": "Jatkosodan konekiväärimiehen päiväkirjat avaavat sotilaan kokemuksia Tali-Ihantalassa",
+  "summary": "Konekiväärimies Antti Niemisen sotapäiväkirjat tarjoavat henkilökohtaisen näkökulman kesän 1944 Tali-Ihantalan taisteluihin, joissa Suomen armeija pysäytti Neuvostoliiton suurhyökkäyksen. Kirjoitukset paljastavat sankaritarinoiden takana olleen arkisen väsymyksen, pelon ja ikävän sekä pohtivat vaikeita kysymyksiä antautumisen ja taistelun välillä.",
+  "created_at": "2026-12-24T05:07:23Z",
+  "date": "2026-12-24",
+  "time": "06:05",
+  "published_at": "2026-12-24T06:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_7c4a953b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290297222&src=rss",
+      "text": "Kotimaa\n”Hyvä jumala, auta meitä kestämään”\nSuomen armeija pysäytti Neuvostoliiton suurhyökkäyksen Tali-Ihantalassa kesällä 1944. Konekiväärimies Antti Niemisen ainutlaatuiset sotapäiväkirjat paljastavat kuitenkin väsymyksen, ikävän ja pelon sankaritarinoiden takana.",
+      "original_title": "”Olisiko parasta antautua vai tapella viimeiseen asti?” – Nuori Antti kirjoitti jatkosodassa päiväkirjaa, joka on nyt traagista luettavaa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_7c4a953b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote tai esittely uudesta julkaisusta/lähteestä, joka perustuu faktapohjaiseen historialliseen materiaaliin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote tai esittely uudesta julkaisusta/lähteestä, joka perustuu faktapohjaiseen historialliseen materiaaliin."
+    },
+    "wikipedia": [
+      {
+        "title": "Antti Nieminen",
+        "url": "https://en.wikipedia.org/wiki/Antti_Nieminen"
+      },
+      {
+        "title": "Swedish Mauser",
+        "url": "https://en.wikipedia.org/wiki/Swedish_Mauser"
+      },
+      {
+        "title": "Soviet Union",
+        "url": "https://en.wikipedia.org/wiki/Soviet_Union"
+      },
+      {
+        "title": "Battle of Tali–Ihantala",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tali%E2%80%93Ihantala"
+      },
+      {
+        "title": "Continuation War",
+        "url": "https://en.wikipedia.org/wiki/Continuation_War"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomen armeija pysäytti Neuvostoliiton suurhyökkäyksen Tali-Ihantalassa kesällä 1944.",
+        "Antti Nieminen toimi konekiväärimiehenä.",
+        "Antti Nieminen kirjoitti sotapäiväkirjaa jatkosodassa."
+      ],
+      "queries": [
+        "Tali-Ihantala taistelu kesä 1944",
+        "Antti Nieminen konekiväärimies",
+        "Antti Nieminen sotapäiväkirja jatkosota"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

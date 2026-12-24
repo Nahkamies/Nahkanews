@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-selkanojan-laskeminen-johti-vakivaltaisuuksiin-lennolla",
+  "title": "Selkänojan laskeminen johti väkivaltaisuuksiin lennolla ja vankeustuomioon Singaporessa",
+  "summary": "Syyskuussa Singaporesta Intian Tiruchirappalliin matkannut mies tuomittiin yli kahden kuukauden vankeuteen Scoot-lentoyhtiön lennolla tapahtuneesta väkivallasta. Kiista alkoi, kun edessä istunut matkustaja laski selkänojansa, mikä johti tuomitun lyömiseen matkustajaa silmään ja päähän sekä toisen matkustajan läpsäisyyn. Välikohtauksen vuoksi kapteeni käänsi koneen takaisin Changin lentoasemalle, missä tekijä pahoinpiteli myös hänet pidättämään tulleen poliisin. Syyllisyytensä myöntänyt mies selitti käytöstään vihanhallintaongelmilla, univajeella ja akuutilla stressireaktiolla.",
+  "created_at": "2026-12-24T05:05:11Z",
+  "date": "2026-12-24",
+  "time": "06:25",
+  "published_at": "2026-12-24T06:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_fd7785f5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "06:25",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290302549&src=rss",
+      "text": "Selkänojaraivo lennolla johti vankeustuomioon Singaporessa.\nVäkivaltaisesti lennolla käyttäytynyt mies on tuomittu yli kahden kuukauden vankeuteen Singaporessa, kertoo muun muassa BBC.\nVälikohtaus tapahtui Scoot-lentoyhtiön lennolla Singaporesta Intian Tiruchirappalliin viime syyskuussa. Tuomion saanut mies oli lyönyt edessään istunutta matkustajaa, koska tämä oli laskenut selkänojaansa alemmas.\nTapahtumat saivat Hindustan Timesin mukaan alkunsa hetki nousun jälkeen, kun tuomitun edellä istunut mies laski selkänojaansa eikä nostanut sitä takaisin ylös takana istuneen matkustajan pyynnöistä huolimatta.\nTakana istunut mies alkoi ravistella istuinta ja tarttui kanssamatkustajansa käteen istuinten välissä olevasta raosta. Tällöin edellä istunut nousi seisomaan ja hänen takanaan istunut, sittemmin tuomion saanut mies löi häntä silmään ja päähän.\nPoliisikin joutui raivon kohteeksi\nLentokoneen kapteeni päätti kääntää koneen takaisin välikohtauksen takia. Väkivaltaisesti käyttäytynyt mies ehti kuitenkin läpsäistä kasvoihin toistakin matkustajaa ennen kuin kone laskeutui takaisin Changin kansainväliselle lentoasemalle noin tunti lähdön jälkeen.\nPaikallismedioiden mukaan tekijä pahoinpiteli myös häntä pidättämään tullutta poliisia.\nTuomittu myönsi myöhemmin syyllisyytensä ja kertoi kärsivänsä vihanhallintaongelmista ja univajeesta. Hänellä todettiin myöhemmin myös jonkinlainen akuutti stressireaktio.\nTekijä oli ilmeisesti matkustanut Yhdysvaltain Seattlesta Singaporeen vain muutamaa tuntia ennen kuin nousi Intiaan lähteneeseen koneeseen, jossa pahoinpitelyt tapahtuivat.",
+      "original_title": "Selkänojaraivo repesi väkivallaksi lennolla – miehelle vankeustuomio (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-24_fd7785f5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta ja sen seurauksista viitaten ulkomaisiin lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta ja sen seurauksista viitaten ulkomaisiin lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Scoot",
+        "url": "https://en.wikipedia.org/wiki/Scoot"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "Hindustan Times",
+        "url": "https://en.wikipedia.org/wiki/Hindustan_Times"
+      },
+      {
+        "title": "Singapore",
+        "url": "https://en.wikipedia.org/wiki/Singapore"
+      },
+      {
+        "title": "Tiruchirappalli",
+        "url": "https://en.wikipedia.org/wiki/Tiruchirappalli"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mies on tuomittu yli kahden kuukauden vankeuteen Singaporessa väkivaltaisesta käytöksestä lennolla.",
+        "Välikohtaus tapahtui Scoot-lentoyhtiön lennolla Singaporesta Intian Tiruchirappalliin viime syyskuussa.",
+        "Mies löi edessään istunutta matkustajaa silmään ja päähän selkänojan laskemisen vuoksi.",
+        "Lentokoneen kapteeni käänsi koneen takaisin Changin kansainväliselle lentoasemalle välikohtauksen vuoksi.",
+        "Tekijä pahoinpiteli häntä pidättämään tullutta poliisia."
+      ],
+      "queries": [
+        "man jailed Singapore violent behavior flight",
+        "Scoot flight Singapore Tiruchirappalli incident September",
+        "Scoot flight passenger assault seat recline",
+        "Scoot flight return Changi Airport incident",
+        "man assaults police Singapore airport flight"
+      ],
+      "results": [
+        {
+          "title": "Man punched passenger over reclined seat on Scoot flight ...",
+          "url": "https://www.channelnewsasia.com/singapore/scoot-flight-passenger-reclined-seat-assault-jail-6731426",
+          "snippet": "2 days ago · SINGAPORE: A man who switched seats on a Scoot flight got into a fight with another passenger over a reclined seat, prompting the plane to turn back to Singapore. The man later slapped another ..."
+        },
+        {
+          "title": "Man jailed for punching passenger who reclined seat on flight",
+          "url": "https://www.independent.co.uk/travel/news-and-advice/singapore-jails-man-assault-scoot-flight-b3107403.html",
+          "snippet": "20 hours ago · A Singaporean court has jailed a man who punched a fellow passenger for reclining their seat on a Scoot flight. Amirtharaj David Inbaraj, 29, was sentenced to more than two months in prison after ..."
+        },
+        {
+          "title": "Scoot passenger jailed for punching man over reclined seat ...",
+          "url": "https://mothership.sg/2026/12/scoot-assault-reclined-seat/",
+          "snippet": "1 day ago · A Scoot passenger attacked the man seated in front of him after the man reclined his seat, and subsequently assaulted another passenger and a policeman when the plane landed."
+        },
+        {
+          "title": "Scoot: Singapore jails man who punched passenger for ... - BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
+          "snippet": "2 days ago · A man who punched a fellow passenger because they reclined their seat on a flight has been sentenced to more than two months jail in Singapore, local media reported."
+        },
+        {
+          "title": "Man jailed in Singapore over Scoot seat recline assault",
+          "url": "https://tickernews.co/seat-recline-row-ends-with-man-jailed-in-singapore/",
+          "snippet": "2 days ago · A passenger who punched a man over a reclined seat on a Scoot flight has been jailed for more than two months in Singapore."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia väittämiä: vankeustuomiota (yli kaksi kuukautta), lentoyhtiötä (Scoot), syytä (selkänojan laskeminen), toisen matkustajan läpsäisyä, koneen kääntymistä takaisin Singaporeen sekä poliisin pahoinpitelyä.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitaan yksityiskohtia (kuten tekijän nimi Amirtharaj David Inbaraj, ikä 29, matka Seattlesta sekä stressireaktio), joita ei ole kaikissa lyhyissä katkelmissa, mutta ne eivät ole ristiriidassa lähteiden kanssa. Lähde 1 mainitsee istumapaikan vaihdon, jota alkuperäinen artikkeli ei mainitse.\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä keskeisten faktojen (tuomio, syy, tapahtumien kulku) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtainen ja sen tiedot täsmäävät kansainvälisiin uutislähteisiin, kuten BBC:hen."
+    }
+  }
+}

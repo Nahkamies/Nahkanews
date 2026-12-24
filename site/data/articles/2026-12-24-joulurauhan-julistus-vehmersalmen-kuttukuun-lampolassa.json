@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-joulurauhan-julistus-vehmersalmen-kuttukuun-lampolassa",
+  "title": "Joulurauhan julistus Vehmersalmen Kuttukuun lampolassa",
+  "summary": "Vehmersalmella Riistakoskentien varrella sijaitsevalla Kuttukuun vuohi- ja lammastilalla sekä paimennuskeskuksessa vietettiin joulurauhan julistusta. Sinikka Kumpusalmen pitämä tila toimii paimennusleirien, kokeiden ja paimennustaipumustestien keskuksena, ja Kumpusalmi toimii näissä tapahtumissa kouluttajana sekä tuomarina. Kumpusalmi on julkaisemassa pian aiheesta toista kirjaansa.",
+  "created_at": "2026-12-24T05:10:27Z",
+  "date": "2026-12-24",
+  "time": "04:00",
+  "published_at": "2026-12-24T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_d3cacd34.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3290297262&src=rss",
+      "text": "Joulurauha laskeutui Kuttukuun lampolaan\nNiin eläimet kuin ihmisetkin hiljentyivät kuuntelemaan joulurauhan julistusta.\nKuttukuu on Sinikka Kumpusalmen pitämä vuohi- ja lammastila sekä paimennuskeskus Riistakoskentien varrella Vehmersalmella. Tilalla järjestetään paimennusleirejä ja kokeita sekä paimennustaipumustestejä (PAIM-T) eri koiraroduille. Piakkoin aiheesta toisen kirjansa julkaiseva Sinikka Kumpusalmi toimii näissä tapahtumissa kouluttajana ja tuomarina.\nVain tilaajille",
+      "original_title": "Joulurauha laskeutui Kuttukuun lampolaan (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-24_d3cacd34.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen kuvaus tapahtumasta ja tilan toiminnasta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen kuvaus tapahtumasta ja tilan toiminnasta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Paulo Paim",
+        "url": "https://en.wikipedia.org/wiki/Paulo_Paim"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuttukuu on Sinikka Kumpusalmen pitämä vuohi- ja lammastila sekä paimennuskeskus Vehmersalmella.",
+        "Kuttukuu sijaitsee Riistakoskentien varrella.",
+        "Tilalla järjestetään paimennusleirejä ja kokeita.",
+        "Tilalla järjestetään paimennustaipumustestejä (PAIM-T) eri koiraroduille.",
+        "Sinikka Kumpusalmi toimii paimennustapahtumien kouluttajana ja tuomarina."
+      ],
+      "queries": [
+        "Kuttukuu vuohi- ja lammastila Vehmersalmi",
+        "Kuttukuu paimennuskeskus Riistakoskentie",
+        "Kuttukuu paimennusleirit ja kokeet",
+        "PAIM-T paimennustaipumustestit koirille",
+        "Sinikka Kumpusalmi paimennuskouluttaja tuomari"
+      ],
+      "results": [
+        {
+          "title": "Paimennusleiri Kuttukuussa 2026 - Suomen Schapendoes ry",
+          "url": "https://www.schapendoes.fi/tapahtumat/paimennusleiri-2026/",
+          "snippet": "Jun 28, 2026 · Kuopion Vehmersalmella Kuttukuussa 27.-28.6.2026. Ensisijainen ilmoittautuminen schapendoeseille mutta mukaan otetaan myös muunkin rotuisia koiria jos paikkoja jää. Leirille sopii mukaan 10 koiraa.…"
+        },
+        {
+          "title": "Paimennusleiri Kuttukuussa 2025 - Suomen Schapendoes ry",
+          "url": "https://www.schapendoes.fi/tapahtumat/paimennusleiri-kuttukuussa-2025/",
+          "snippet": "Jul 20, 2025 · Schapendoesyhdistys järjestää paimennusleirin Kuopion Vehmersalmella Kuttukuussa 19.-20.7.2025. Tiedustelut vapaana olevista paikoista Marille 044-258 3764 tai mari.janisniemi@lumikuono.com Hinta 320…"
+        },
+        {
+          "title": "Paimennusleiri Kuttukuussa 2025 - Facebook",
+          "url": "https://www.facebook.com/events/vehmersalmi-kuttukuu/paimennusleiri-kuttukuussa-2025/1002151731657968/",
+          "snippet": "Copy link More Public · Hosted by Suomen Schapendoes ry Jul 19, 2025 at 9:00AM – Jul 20, 2025 at 3:00PM EEST about 5 months ago Vehmersalmi Kuttukuu About Discussion 4 went 14 interested 5 shares"
+        },
+        {
+          "title": "Paimennuskokeet - Kennelliitto",
+          "url": "https://www.kennelliitto.fi/harrastaminen/lajiesittelyt/paimennuskokeet/",
+          "snippet": "Kokeiden järjestämisestä vastaa rotujärjestö Suomen Bordercolliet ja Australiankelpiet ry (SBCAK) yhteistyöyhdistyksineen. Koeluokat: Kokeet aloitetaan I-luokasta, josta edetään tulosten perusteella vaativampaan II-luokkaan ja edelleen ylimpään III-luokkaan."
+        },
+        {
+          "title": "Paimennusleiri Kuttukuussa 2025, Vehmersalmi Kuttukuu, Kuopio ...",
+          "url": "https://allevents.in/kuopio/paimennusleiri-kuttukuussa-2025/200027433212510",
+          "snippet": "Find tickets & information for Paimennusleiri Kuttukuussa 2025. happening at Vehmersalmi Kuttukuu, Kuopio, IS on Sat, 19 Jul, 2025 at 09:00 am EEST. Register or Buy Tickets, Price information."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Kuttukuu sijaitsee Vehmersalmella (Kuopion kunnassa) ja että siellä järjestetään paimennusleirejä.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista Sinikka Kumpusalmen roolia, kirjan julkaisua tai PAIM-T-testien järjestämistä.\n3. **Puuttuvat tiedot:** Muut lähteet keskittyvät erityisesti Suomen Schapendoes ry:n järjestämiin leireihin ja niiden aikatauluihin (2025–2026), joita alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 3 ja 5 ovat täysin yhteneviä ja viittaavat samoihin tapahtumiin Kuttukuussa. Lähde 4 on yleisluontoinen Kennelliiton teksti paimennuskokeista, eikä se liity suoraan Kuttukuuhun.\n5. **Yleisarvio:** Alkuperäinen artikkeli on todennäköisesti luotettava paikallisuutisena. Vaikka lähteet eivät vahvista kaikkia yksityiskohtia (kuten henkilönnimeä), ne vahvistavat tilan olemassaolon, sijainnin ja sen toiminnan paimennuskeskuksena. Artikkeli on luonteeltaan tunnelmapala, kun taas lähteet ovat käytännön ilmoituksia."
+    }
+  }
+}
