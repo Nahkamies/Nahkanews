@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-laaja-talvimyrsky-aiheuttaa-liikennekaaosta-ja-tuhoja",
+  "title": "Laaja talvimyrsky aiheuttaa liikennekaaosta ja tuhoja Yhdysvalloissa juhlapyhien kynnyksellä",
+  "summary": "Yhdysvaltojen yli pyyhkivä rannikolta rannikolle ulottuva talvimyrsky on sotkenut pahoin vuoden vilkkaimman juhlapyhäliikenteen, aiheuttaen tuhansia lentojen peruutuksia ja viivästyksiä. Sääilmiöt vaihtelevat alueittain: keskilännessä vallitsevat lumimyrskyt, etelässä rajut vesisateet ja tulvariskit, ja Texasissa on raportoitu tuhoisia tornadoja. Myrsky on kaatanut puita, vaurioittanut rakennuksia ja vaikeuttanut tieliikennettä, ja meteorologit varoittavat sääolosuhteiden jatkuvan sekä mahdollisesti laajenevan uusille alueille.",
+  "created_at": "2026-12-24T02:03:04Z",
+  "date": "2026-12-24",
+  "time": "03:08",
+  "published_at": "2026-12-24T03:08:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_119d7654.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "03:08",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3290255055&src=rss",
+      "text": "\"Talvimyrsky aiheuttaa kaaosta Yhdysvaltojen liikenteessä: Sääilmiöiden vaikutukset laajenevat\"\nJulkaistu:\nYhdysvaltojen yli pyyhkii laaja talvimyrsky juuri vuoden vilkkaimpaan juhlapyhäliikenteeseen. Myrskyjärjestelmä ulottuu rannikolta rannikolle ja tuo mukanaan hyvin erilaisia, mutta yhtä lailla vaarallisia sääilmiöitä eri puolille maata. Keskilännessä olosuhteet ovat muuttuneet lumimyrskyiksi, jotka vaikeuttavat liikkumista teillä ja aiheuttavat onnettomuuksia.\nEtelämpänä myrsky näyttäytyy rajuna vesisateena ja tulvariskeinä, ja erityisesti Texasissa on koettu tuhoja aiheuttaneita tornadoja. Voimakkaat tuulet ja äkilliset säämuutokset ovat kaataneet puita ja vaurioittaneet rakennuksia useilla alueilla.\nSääolosuhteet ovat sotkeneet pahoin myös lentoliikennettä, kun tuhansia lentoja on viivästynyt tai peruttu. Tämä on aiheuttanut kaaosta lentokentillä juuri silloin, kun miljoonat amerikkalaiset yrittävät matkustaa perheidensä luo. Meteorologit varoittavat, että myrsky jatkuu ja sen vaikutukset voivat laajentua vielä uusiin osavaltioihin, minkä vuoksi viranomaiset kehottavat seuraamaan tarkasti säävaroituksia ja muuttamaan matkasuunnitelmia tarvittaessa.\n- Deadly holiday storm brings blizzard conditions across the U.S. NBC News\n- Winter storm barrels across U.S. ahead of the holidays: Damage, travel impact and forecast CBS News\n- Major winter storm disrupts peak U.S. holiday travel NBC News\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "\"Talvimyrsky aiheuttaa kaaosta Yhdysvaltojen liikenteessä: Sääilmiöiden vaikutukset laajenevat\" (Uutiskooste)",
+      "file": "highfiulkomaat_2026-12-24_119d7654.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen kooste ajankohtaisesta sääilmiöstä ja sen seurauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen kooste ajankohtaisesta sääilmiöstä ja sen seurauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Texas",
+        "url": "https://en.wikipedia.org/wiki/Texas"
+      },
+      {
+        "title": "NBC News",
+        "url": "https://en.wikipedia.org/wiki/NBC_News"
+      },
+      {
+        "title": "CBS News",
+        "url": "https://en.wikipedia.org/wiki/CBS_News"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltojen yli pyyhkii laaja talvimyrsky, joka ulottuu rannikolta rannikolle.",
+        "Keskilännessä on esiintynyt lumimyrskyjä, jotka ovat vaikeuttaneet liikkumista ja aiheuttaneet onnettomuuksia.",
+        "Texasissa on koettu tuhoja aiheuttaneita tornadoja.",
+        "Lentoliikenne on häiriintynyt ja tuhansia lentoja on viivästynyt tai peruttu.",
+        "Voimakkaat tuulet ovat kaataneet puita ja vaurioittaneet rakennuksia useilla alueilla."
+      ],
+      "queries": [
+        "US winter storm coast to coast",
+        "Midwest blizzard travel accidents",
+        "Texas tornadoes damage",
+        "US flight delays cancellations winter storm",
+        "winter storm wind damage fallen trees buildings"
+      ],
+      "results": [
+        {
+          "title": "Blizzard conditions snarl Midwest holiday travel while a ...",
+          "url": "https://apnews.com/article/snow-rain-tornado-texas-weather-christmas-travel-b6f5cac849e1807df84455ea1d38fcf4",
+          "snippet": "12 hours ago · Blizzard conditions have hit parts of the Midwest, disrupting Christmas holiday travel. Heavy snow has created whiteout conditions in Iowa and Minnesota and caused hundreds of crashes."
+        },
+        {
+          "title": "Blizzard conditions snarl Midwest holiday travel while a ...",
+          "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056",
+          "snippet": "1 day ago · Blizzard conditions snarl Midwest holiday travel while a Texas tornado leaves 1 person dead Blizzard conditions have hit parts of the Midwest, disrupting Christmas holiday travel"
+        },
+        {
+          "title": "Blizzard conditions disrupt holiday travel in Midwest, while ...",
+          "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-disrupt-holiday-travel-in-midwest-while-a-tornado-leaves-1-person-dead-in-texas",
+          "snippet": "9 hours ago · Holiday travelers across much of the Midwest and along the East Coast should brace for rainy, slippery and windy conditions over the next two days leading into Christmas Day."
+        },
+        {
+          "title": "Blizzard conditions snarl Midwest holiday travel while a ...",
+          "url": "https://www.yahoo.com/news/weather-news/articles/blizzard-conditions-snarl-midwest-holiday-141457196.html?fr=sycsrp_catchall",
+          "snippet": "11 hours ago · This article originally published at Blizzard conditions snarl Midwest holiday travel while a Texas tornado leaves 1 person dead."
+        },
+        {
+          "title": "Storm snarls Christmas travel with blizzard, tornadoes",
+          "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates",
+          "snippet": "1 hour ago · Blizzard conditions shuttered interstates in the Midwest and prompted wind warnings in New York, as a tornado in Texas killed one person and severe weather left more than 100,000 homes and ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä lumimyrskyistä Keskilännessä (Lähde 1, 2, 5), tornadoista Texasissa (Lähde 2, 5), liikenteen kaaoksesta juhlapyhien alla (Lähde 1, 3) sekä sääilmiöiden laajasta alueellisuudesta (Lähde 3, 5).\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei löydy.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita tarkkoja uhreja (Texasissa yksi kuollut, Lähde 2) tai sähkökatkojen laajuutta (yli 100 000 kotia ilman sähköä, Lähde 5). Myöskään tarkkoja osavaltioita, kuten Iowaa, Minnesotaa tai New Yorkia, ei nimetty.\n4. **Lähteiden yhtenevyys:** Lähteet ovat erittäin yhteneviä ja vahvistavat toisensa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin luotettava**. Se on tiivistelmä, joka välttää yksityiskohtia, mutta toistaa oikein lähteiden keskeisen sisällön. Kyseessä on tyypillinen automaattinen uutiskooste, joka on onnistunut välittämään tilanteen yleiskuvan tarkasti."
+    }
+  }
+}
