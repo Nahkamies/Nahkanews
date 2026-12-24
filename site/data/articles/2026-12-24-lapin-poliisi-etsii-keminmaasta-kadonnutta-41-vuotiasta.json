@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-lapin-poliisi-etsii-keminmaasta-kadonnutta-41-vuotiasta",
+  "title": "Lapin poliisi etsii Keminmaasta kadonnutta 41-vuotiasta miestä",
+  "summary": "Lapin poliisi etsii Keminmaasta kadonnutta 41-vuotiasta miestä, jota lähisukulaiset eivät ole tavoittaneet 21. joulukuuta lähtien. Miehen oletetaan liikkuvan Lapin alueella harmaalla Ford S-MAX -farmariautolla. Noin 170 cm pitkällä miehellä on mustat, harmaantuneet hiukset, ruskeat silmät ja lyhyt parta. Hänen on viimeksi nähty käyttävän beigeä fleecetakkia, mustia housuja, varrellisia turvakengkiä sekä mustaa lippalakkia. Poliisi ei epäile katoamiseen liittyvän rikosta, ja havaintoja pyydetään toimittamaan hätäkeskukseen (112), sähköpostitse tai WhatsAppilla.",
+  "created_at": "2026-12-24T12:03:18Z",
+  "date": "2026-12-24",
+  "time": "13:30",
+  "published_at": "2026-12-24T13:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_9e7157c6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "13:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290419705&src=rss",
+      "text": "Lapin poliisi etsii Keminmaasta kadonnutta 41-vuotiasta miestä, jota lähisukulaiset eivät ole tavoittaneet 21. joulukuuta jälkeen. Häneen ei ole myöskään saatu yhteyttä. Miehen oletetaan liikkuvan Lapin alueella.\n41-vuotias kadonnut liikkuu tiettävästi harmaalla farmarimallisella Ford S-MAX henkilöautolla.\nMies on noin 170 cm pitkä, normaali vartaloinen ja keskivartaloltaan tanakka.\nViimeisimpien havaintojen mukaan miehellä on ollut ennen katoamistaan yllään beige fleecetakki, mustat housut, varrelliset turvakengät sekä musta lippalakki. Poliisin tiedotteen mukaan miehen parta on hieman lyhyempi tällä hetkellä kuin kuvassa.\n41-vuotiaalla miehellä on mustat hiukset, joissa on harmaata, sekä ruskeat silmät. Katoamiseen ei epäillä liittyvän rikosta.\nLähtiessä hänellä on ollut yllään beige fleecetakki, mustat housut, varrelliset turvakengät ja musta lippis, jota hän pitää yleensä väärin päin. Miehellä on kuvasta poiketen hieman lyhyempi parta. Miehellä on mustat hiukset harmaalla twistillä ja ruskeat silmät.\nPoliisi ei epäile, että katoamiseen liittyisi rikosta.\nHavainnot miehestä tai hänen käyttämästään ajoneuvosta pyydetään ilmoittamaan hätäkeskukseen numeroon 112 tai sähköpostilla vihjeet.lappi@poliisi.fi tai viestitse whatsappissa numeroon 0504155803.",
+      "original_title": "Oletko nähnyt tätä miestä? Soita 112 (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_9e7157c6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen poliisin tiedote, joka välittää tietoa kadonneesta henkilöstä ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen poliisin tiedote, joka välittää tietoa kadonneesta henkilöstä ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Lapland (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Lapland_(Finland)"
+      },
+      {
+        "title": "Keminmaa",
+        "url": "https://en.wikipedia.org/wiki/Keminmaa"
+      },
+      {
+        "title": "Ford S-Max",
+        "url": "https://en.wikipedia.org/wiki/Ford_S-Max"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lapin poliisi etsii Keminmaasta kadonnutta 41-vuotiasta miestä, jota ei ole tavoitettu 21. joulukuuta jälkeen.",
+        "Miehen oletetaan liikkuvan Lapin alueella harmaalla farmarimallisella Ford S-MAX -henkilöautolla.",
+        "Mies on noin 170 cm pitkä, hänellä on mustat harmahtavat hiukset ja ruskeat silmät.",
+        "Miehellä on ollut yllään beige fleecetakki, mustat housut, varrelliset turvakengät ja musta lippalakki.",
+        "Poliisi ei epäile, että katoamiseen liittyisi rikosta."
+      ],
+      "queries": [
+        "kadonnut mies Keminmaa joulukuu 2023",
+        "harmaa Ford S-MAX Lapin poliisi etsintä",
+        "Lapin poliisi kadonnut 41-vuotias mies"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

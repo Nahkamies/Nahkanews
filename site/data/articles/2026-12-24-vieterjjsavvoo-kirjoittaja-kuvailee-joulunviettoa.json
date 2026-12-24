@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-vieterjjsavvoo-kirjoittaja-kuvailee-joulunviettoa",
+  "title": "Vieterjjsavvoo-kirjoittaja kuvailee joulunviettoa savolaisella murteella kirjoitetussa runossa",
+  "summary": "Uutis-Jousi on julkaissut Vieterjjsavvoo-kirjoittajan runon, jossa kuvataan perinteistä ja rentoa joulunviettoa savolaisella murteella. Runossa korostuvat joulun herkuttelu, kiireettömyys, kirkkoon käynti sekä perinteiset juhlaruoat, kuten riisipuuro, kinkku ja rosolli. Tekstissä pohditaan joulun rauhaa, lahjojen odotusta ja juhlan jälkeistä aikaa.",
+  "created_at": "2026-12-24T12:07:32Z",
+  "date": "2026-12-24",
+  "time": "11:30",
+  "published_at": "2026-12-24T11:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_2671543f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "11:30",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3290420817&src=rss",
+      "text": "Kuuntele juttu\nJoolu, juhlista jaloen\nJooluna ei kyllä saevarrella,\nkiva on kunnolla herkutella!\nArkipyhillä nyt hyvä maene,\nlähti vappaapäevistä paene.\nYölläkii syyvvään, mikä ettei,\nkun eelusviikko voemija vei!\nJooluva ei tarvihe suorittoo\neikä väsätä yhtää ohjelmoo.\nKukkaa ei käske, ei miäree,\njoku lie jooten, monj hiäree.\n(Stati se talavijuhliin tyytyy,\njoolu Jeesukseen jo hyytyy.)\nJuhla, jalompj muita juhlija, vietetään, niinku on tapana.\nAjellaan kirkkoon aekanaan\nEnkelj taevasta veisoomaan.\nKottiin haatuumuan kaatta,\nihan vuosiin ruttiinin taatta.\nSatsit riissipuuroo ja soppoo\nkitataan jahka maha toppoo.\nTorttukaffeeta pijan perrään,\nettei jiä kiksit yhteen errään.\nPakko eijjoo jootuva lenkille,\nsama jos oekaesoo penkille.\nOn hirvipaesti ja kinkkuva,\nluatikoeta, lohta ja luumuja,\nrosollija, sienijä, perunoeta,\nkotjkaljoo, lökit ja limppuva.\nSuoraan suuhun hiukopalat,\nomput, pähkinät, savukalat.\nJos iltapuhteet tuopj töetä,\nmukava poltella kynttilöetä.\nMyös uattoo ootella passoo,\nvaekkei laeteta lahjakassoo.\nViikko aekoo ja eessä jännä,\nruahtiiko ies muata männä!\nViätäenen",
+      "original_title": "Näin Vieterjjsavvoo-kirjoittaja runoilee joulusta (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-24_2671543f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on runomuotoinen, subjektiivinen ja luova kirjoitus, joka ei pyri neutraaliin tiedonvälitykseen.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on runomuotoinen, subjektiivinen ja luova kirjoitus, joka ei pyri neutraaliin tiedonvälitykseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Jesus",
+        "url": "https://en.wikipedia.org/wiki/Jesus"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tässä artikkelissa ei esitetä konkreettisia, todennettavissa olevia uutisväittämiköitä, vaan se koostuu runomuotoisesta tekstistä, joka kuvailee joulunvieton perinteitä ja tuntemuksia."
+      ],
+      "queries": [
+        "No claims found to convert into search queries."
+      ],
+      "results": [
+        {
+          "title": "What \"No Claim Found\" Means in Medical Billing and How to Fix It",
+          "url": "https://clausea.us/blog/no-claim-found-medical-billing",
+          "snippet": "Jun 17, 2026 · Learn what 'no claim found' means in medical billing, the common causes, and a step-by-step workflow to fix claim status no match errors before timely filing limits hit."
+        },
+        {
+          "title": "No mapping found for field in order to sort on in ElasticSearchCode sample",
+          "url": "https://stackoverflow.com/questions/17051709/no-mapping-found-for-field-in-order-to-sort-on-in-elasticsearch",
+          "snippet": "Elasticsearch throws a SearchParseException while parsing query if there are some documents found not containing field used in sort criteria. SearchParseException: Parse Failure [No mapping found for [price] in order to sort on] How can I successfully search these documents, even if some are missing the price field? See more on stackoverflow"
+        },
+        {
+          "title": "ClaimsTransformations - Azure Active Directory B2C ...Spring Data JPA – How to Return DTOs from Native QueriesCreate a search for a case in eDiscovery | Microsoft LearnGuidelines for Achieving a Compliant Query PracticeJPA Query Methods :: Spring Data JPA",
+          "url": "https://learn.microsoft.com/en-us/azure/active-directory-b2c/claimstransformations",
+          "snippet": "In Azure Active Directory B2C, are designed primarily to address complex scenarios. For most scenarios, we recommend that you use built-in If you've not done so, learn about custom policy starter pack in Get started with custom policies in Active Directory B2C element contains a list of claims transformation functions that can be used in user journeys as part of a A claims transformation converts a given claim into another one. In the claims transformation, you specify the transform method, for "
+        },
+        {
+          "title": "Spring Data JPA – How to Return DTOs from Native Queries",
+          "url": "https://thorben-janssen.com/spring-data-jpa-dto-native-queries/",
+          "snippet": "When using Spring Data JPA, you are used to derived and custom queries that return the result in your preferred format. A typical example is a DTO projection, which is the most efficient one for read-only operations. To use it in a derived or custom JPQL query, you only need to change the return type of your repository method to your DTO class or interface. But when using a native query, some ..."
+        },
+        {
+          "title": "Create a search for a case in eDiscovery | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/purview/edisc-search-query",
+          "snippet": "Sep 19, 2026 · Learn how to create and run a search for a Microsoft Purview eDiscovery case, select data sources, build queries, and review search results."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus annetuista materiaaleista:\n\n1. **Tuki lähteistä:** Yksikään alkuperäisen artikkelin väittämä ei saa tukea lähteistä.\n2. **Ristiriidat:** Artikkelin ja lähteiden välillä ei ole suoria sisällöllisiä ristiriitoja, sillä ne käsittelevät täysin eri aiheita.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on runomuotoinen teksti joulusta savolaisella murteella. Muut lähteet käsittelevät lääketieteellistä laskutusta, Elasticsearch-hakukoneen teknisiä virheitä, Azure Active Directorya, Spring Data JPA -ohjelmointia ja Microsoft Purview eDiscoverya. Lähteistä puuttuu kaikki artikkeliin liittyvä konteksti.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä; ne ovat irrallisia teknisiä ohjeita ja artikkeleita eri ohjelmistoista ja hallintoprosesseista.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella, koska lähteet ovat täysin epäolennaisia suhteessa tekstiin. Itse artikkeli vaikuttaa olevan luova runo, ei faktapohjainen uutinen, jota voisi verrata teknisiin ohjeisiin.\n\n**Johtopäätös:** Lähteet eivät sovellu tämän tekstin faktantarkistukseen."
+    }
+  }
+}
