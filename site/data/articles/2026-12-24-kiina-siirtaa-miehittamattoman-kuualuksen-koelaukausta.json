@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-kiina-siirtaa-miehittamattoman-kuualuksen-koelaukausta",
+  "title": "Kiina siirtää miehittämättömän kuualuksen koelaukausta ensi vuoteen",
+  "summary": "Kiinan avaruusvirasto aikoo koelaukaista miehittämättömän kuualuksen ensi vuoden aikana, kun alkuperäinen elokuun aikataulu peruuntui olosuhteiden vuoksi. Tarkempaa ajankohtaa ei ole vielä ilmoitettu. Presidentti Xi Jinpingin johtaman avaruusohjelman laajempana tavoitteena on toteuttaa miehitetty lento Kuuhun ja tutkia muun muassa veden esiintymistä kuun pinnalla.",
+  "created_at": "2026-12-24T13:04:31Z",
+  "date": "2026-12-24",
+  "time": "14:20",
+  "published_at": "2026-12-24T14:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_22dec0df.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "14:20",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290433214&src=rss",
+      "text": "Kiina yrittää ensi vuonna koelaukaista miehittämättömän kuualuksen. Asiasta kertoo maan avaruusvirasto. Alun perin alus oli tarkoitus koelaukaista viime elokuussa.\nAvaruusviraston mukaan alusta ei voitu testilaukaista elokuussa olosuhteiden takia. Uusi yritys on määrä tehdä ensi vuoden aikana, mutta virasto ei toistaiseksi kerro tarkempaa ajankohtaa.\nKiinan presidentti Xi Jinping on kutsunut maan avaruusohjelmaa avaruusunelmaksi. Maan tavoitteena on tehdä miehitetty lento Kuuhun ja etsiä sieltä muun muassa vettä.",
+      "original_title": "Kiina yrittää koelaukaista miehittämättömän kuualuksen (Yle)",
+      "file": "highfiulkomaat_2026-12-24_22dec0df.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti Kiinan avaruusviraston tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti Kiinan avaruusviraston tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Xi Jinping",
+        "url": "https://en.wikipedia.org/wiki/Xi_Jinping"
+      },
+      {
+        "title": "Kuu",
+        "url": "https://en.wikipedia.org/wiki/Kuu"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kiina aikoo koelaukaista miehittämättömän kuualuksen ensi vuoden aikana.",
+        "Aluksen koelaukaisu oli alun perin tarkoitus tehdä viime elokuussa.",
+        "Kiinan avaruusvirasto ilmoitti, ettei elokuun testilaukaista voitu toteuttaa olosuhteiden vuoksi.",
+        "Kiinan tavoitteena on toteuttaa miehitetty lento Kuuhun.",
+        "Kiina pyrkii etsimään Kuusta muun muassa vettä."
+      ],
+      "queries": [
+        "China unmanned lunar probe test launch 2025",
+        "China lunar probe launch August delay",
+        "China National Space Administration lunar test launch",
+        "China manned moon mission goals",
+        "China lunar water exploration mission"
+      ],
+      "results": [
+        {
+          "title": "Chang'e 7 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chang'e_7",
+          "snippet": "Chang'e 7 (Chinese: 嫦娥七号; pinyin: Cháng'é qīhào) is an upcoming CNSA robotic lunar exploration mission expected to be launched in 2027 to target the lunar south pole. [3] Like its predecessors, the spacecraft is named after the Chinese moon goddess Chang'e. The mission will include an orbiter, a lander, a mini-hopping probe, and a rover, and will launch on a Long March 5 rocket. [5]"
+        },
+        {
+          "title": "Chinese Lunar Exploration Program - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Lunar_Exploration_Program",
+          "snippet": "China plans Chang'e 7 (2027) and Chang'e 8 (2028), which will explore the lunar south pole for ice, using multi-landing flying probes; the latter will test in situ resource utilization. China plans a crewed lunar landing in 2029 or 2030, using the Mengzhou orbiter and Lanyue lander, each launched by a super heavy-lift Long March 10 rocket."
+        },
+        {
+          "title": "China tests spacecraft it hopes will put first Chinese on the ...",
+          "url": "https://www.reuters.com/science/china-tests-spacecraft-it-hopes-will-put-first-chinese-moon-2025-08-07/",
+          "snippet": "Aug 7, 2025 · China conducted its first test on Wednesday of a lunar lander that it hopes will put the first Chinese on the moon before 2030, the country's manned space program said."
+        },
+        {
+          "title": "China completes first landing, takeoff test of manned lunar ...",
+          "url": "https://english.www.gov.cn/news/202508/07/content_WS68949af4c6d0868f4e8f4b21.html",
+          "snippet": "Aug 7, 2025 · The test completed on Wednesday represents a key step in the development of China's manned lunar exploration program, and it also marks the first time that China has carried out a test for extraterrestrial landing and takeoff of a manned spacecraft, said the China Manned Space Agency."
+        },
+        {
+          "title": "China Is Going to the Moon by 2030. Here's What's Known About ...",
+          "url": "https://www.rand.org/pubs/commentary/2025/11/china-is-going-to-the-moon-by-2030-heres-whats-known.html",
+          "snippet": "Nov 13, 2025 · More than 50 years after the last time humans walked on the Moon, China is working steadily towards landing its astronauts on the lunar surface. On October 30, 2025, a spokesman for China's crewed space programme said the country was “on track” to launch its lunar mission by 2030. So how does ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä miehitetyn kuulennon tavoitteesta (vuoteen 2030 mennessä) ja veden/jään etsimisestä Kuun etelänavalta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää koelaukaisun tapahtuvan \"ensi vuonna\" ja viittaa elokuun epäonnistumiseen. Lähteet 3 ja 4 kertovat kuitenkin, että onnistunut testi suoritettiin elokuussa 2025. Artikkelin aikajana on siis epätarkka tai vanhentunut suhteessa lähteisiin.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkat missioiden nimet (Chang'e 7 ja 8), käytettävät raketit (Long March 5 ja 10) sekä tarkempi tavoitevuosi 2030 miehitetylle lennolle.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneväisiä. Ne täydentävät toisiaan robottimissioiden (2027–2028) ja miehitetyn lennon (2029–2030) osalta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain epäluotettava tai vanhentunut**. Se antaa epämääräisen kuvan aikataulusta ja väittää testin epäonnistuneen/siirtyneen, kun taas tuoreemmat lähteet vahvistavat testien toteutuneen elokuussa 2025. Artikkeli on liian yleisluontoinen verrattuna saatavilla olevaan faktatietoon."
+    }
+  }
+}

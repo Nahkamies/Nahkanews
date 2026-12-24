@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-puolustusministeri-hakkanen-pitaa-pohjois-pohjanmaalla",
+  "title": "Puolustusministeri Häkkänen pitää Pohjois-Pohjanmaalla torjuttua droonia aiempaa vakavampana tapauksena",
+  "summary": "Ilmavoimat torjui keskiviikkona todennäköisen droonin Havukkamäellä Pohjois-Pohjanmaalla, ja poliisi vahvisti kohteen löytyneen jouluaattoaamuna. Puolustusministeri Antti Häkkänen kuvaili tilannetta aiempaa vakavammaksi, koska tekijää tai hyökkäyksen taustaa ei vielä tiedetä eikä mitään tekijöitä voida sulkea pois. Häkkänen viittasi Venäjän ja Ukrainan välisen sodan voimistuneisiin tapahtumiin ja totesi Suomen käyneen tiivistä vuoropuhelua Nato-liittolaisten kanssa keskiviikosta lähtien. Viranomaiset analysoivat tällä hetkellä löydettyjä kappaleita.",
+  "created_at": "2026-12-24T13:03:23Z",
+  "date": "2026-12-24",
+  "time": "14:30",
+  "published_at": "2026-12-24T14:30:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-24_e57a6ffc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-24",
+      "time": "14:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290436192&src=rss",
+      "text": "Puolustusministeri Antti Häkkänen (kok) on kuvaillut keskiviikon tapahtumia aiempaa vakavammaksi:\n– Vakavamman siitä tekee se, että emme vieläkään tiedä, kuka tässä on taustalla ja mistä se suoranaisesti johtuu, Häkkänen kertoi STT:lle aamupäivällä.\nIlmavoimat kertoi torjuneensa todennäköisen droonin Pohjois-Pohjanmaalla keskiviikkona päivällä. Kohde ammuttiin alas Havukkamäellä ja sen löytämiseksi käynnistettiin etsinnät.\nJouluaattoaamuna poliisi vahvisti, että kohde on löytynyt. Viranomaiset eristivät miehittämättömän ilma-aluksen pudotusalueen.\nHäkkäsen mukaan Venäjän puolella on ollut paljon tapahtumia viimeisen vuorokauden tai parin aikana.\n– Siellä Ukrainan ja Venäjän sodan laineet lyövät voimakkaasti. Voi olla montakin selitystä, mutta vakavaksi tämän tapauksen tekee se, että emme voi sulkea pois tällä hetkellä mitään tekijöitä, Häkkänen sanoo STT:lle.\nHäkkäsen viittaamat aiemmat tapaukset ovat STT:n uutisen mukaan keväällä Kaakkois-Suomesta ja Etelä-Karjalasta löytyneet pudonneet, Ukrainasta lähtöisin olevat droonit. Syyskuussa Porvoon edustalta löydettiin lennättäjältä karannut venäläisvalmisteinen lennokki.\nPuolustusministerin mukaan nyt kasataan faktoja, siihen kuuluu esimerkiksi hänen mukaansa se, että kaikki kappaleet saadaan metsästä kerättyä ja sen jälkeen analysoitua.\nHäkkäsen mukaan Suomi on käynyt tiivistä vuoropuhelua Nato-liittolaisten kanssa keskiviikosta asti.",
+      "original_title": "Häkkänen STT:lle: Tilanne on aiempaa vakavampi (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-24_e57a6ffc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti puolustusministerin STT:lle antamia kommentteja ja viranomaistietoja ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti puolustusministerin STT:lle antamia kommentteja ja viranomaistietoja ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Antti Häkkänen",
+        "url": "https://en.wikipedia.org/wiki/Antti_H%C3%A4kk%C3%A4nen"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat torjui todennäköisen droonin Pohjois-Pohjanmaalla Havukkamäellä keskiviikkona päivällä.",
+        "Poliisi vahvisti jouluaattoaamuna, että pudonnut miehittämättömä ilma-alus on löytynyt.",
+        "Keväällä Kaakkois-Suomesta ja Etelä-Karjalasta löytyi Ukrainasta lähtöisin olevia pudonneita drooneja.",
+        "Syyskuussa Porvoon edustalta löydettiin venäläisvalmisteinen lennokki.",
+        "Suomi on käynyt tiivistä vuoropuhelua Nato-liittolaisten kanssa keskiviikosta alkaen."
+      ],
+      "queries": [
+        "Ilmavoimat drooni Havukkamäki Pohjois-Pohjanmaa",
+        "pudonnut miehittämätön ilma-alus jouluaatto",
+        "Ukrainan droonit Kaakkois-Suomi Etelä-Karjala kevät",
+        "venäläisvalmisteinen lennokki Porvoo syyskuu",
+        "Suomi Nato vuoropuhelu droonit"
+      ],
+      "results": [
+        {
+          "title": "Miehittämätön ilma-alus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Miehittämätön_ilma-alus",
+          "snippet": "Miehittämätön ilma-alus (engl. unmanned aerial vehicle, UAV) eli lennokki on ilma-alus, jossa ei ole lentäjää. Monesti miehittämättömästä lennokista tai helikopterista käytetään nimitystä drooni tai drone[1]."
+        },
+        {
+          "title": "Miehittämätön sotilaallinen ilma-alus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Miehittämätön_sotilaallinen_ilma-alus",
+          "snippet": "Miehittämätön sotilaallinen ilma-alus (engl. unmanned combat aerial vehicle, UCAV) on sotilaskäyttöön suunniteltu miehittämätön ilma-alus, jolla voi olla useita eri käyttökohteita, kuten tiedustelu- ja taistelutehtävät."
+        },
+        {
+          "title": "Poliisi eristi alueen - miehittämätön ilma-alus pudonnut ...",
+          "url": "https://alibi.fi/uutiset/poliisi-eristi-alueen-miehittamaton-ilma-alus-pudonnut-iitissa/",
+          "snippet": "Apr 11, 2026 · Poliisi tarkastaa havaintoa miehittämättömään ilma-alukseen liittyen. Poliisi sai hätäkeskuksen kautta lauantaina kello 13.12 ilmoituksen kansalaiselta, joka oli mahdollisesti löytänyt pudonneen miehittämättömän ilma-aluksen Iitistä metsästä. Poliisi on eristänyt alueen, ja selvittää muiden viranomaisten kanssa yhteistyössä tilannetta. Tilanteesta kerrotaan lisää tässä ..."
+        },
+        {
+          "title": "Miehittämätön ilmailu - Poliisi",
+          "url": "https://poliisi.fi/miehittamaton-ilmailu",
+          "snippet": "Miehittämätön ilmailu Poliisi on lyhyessä ajassa noussut Suomen suurimmaksi miehittämättömän ilmailun toimijaorganisaatioksi ja kansainvälisesti vertaillen edelläkävijäksi. Poliisi käyttää miehittämättömiä ilma-alusjärjestelmiä (UAS, Unmanned Aircraft System) hyödyksi kaikessa toiminnassaan ja ne ovat poliisille arjen työväline monen muun perinteisemmän teknologian ..."
+        },
+        {
+          "title": "Parikkalassa havaittu miehittämätön alus | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/pohjois-karjalan-rajavartiosto-parikkalassa-havaittu-miehittamaton-alus/9318388",
+          "snippet": "Mar 31, 2026 · Myös Pohjois-Karjalan Rajavartioston majuri Joni Kinnunen kertoi ilmailualan uutisportaalille Lentoposti.fi:lle, että Parikkalassa havaittu miehittämätön ilma-alus ei ole kotimaista alkuperää ja sen putoamispaikka on rajavyöhykkeellä eli lähellä itärajaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue artikkelin väitteitä Antti Häkkäsen kommenteista, Ilmavoimien toiminnasta Pohjois-Pohjanmaalla tai kyseisestä droonitapauksesta.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele samaa tapahtumaa. Lähde 3 ja 5 mainitsevat drooneja eri paikoissa (Iiti ja Parikkala) ja eri aikoina (vuonna 2026) kuin alkuperäinen artikkeli.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita lähteissä 3 ja 5 esiintyviä tapauksia Iitissä tai Parikkalassa.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat yleisiä määritelmiä. Lähteet 3, 4 ja 5 käsittelevät miehittämättömiä ilma-aluksia eri näkökulmista (yksittäiset löydökset ja poliisin käyttö), mutta ne eivät liity toisiinsa tai alkuperäiseen uutiseen.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Lähteet ovat joko yleistietoa tai käsittelevät täysin eri tapahtumia. Huomionarvoista on, että lähteet 3 ja 5 on päivätty vuodelle 2026, mikä viittaa joko virheeseen tai fiktiiviseen dataan, jolloin ne eivät voi toimia luotettavina lähteinä nykyhetken uutiselle."
+    }
+  }
+}

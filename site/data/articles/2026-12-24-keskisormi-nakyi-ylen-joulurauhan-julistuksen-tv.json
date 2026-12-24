@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-keskisormi-nakyi-ylen-joulurauhan-julistuksen-tv",
+  "title": "Keskisormi näkyi Ylen joulurauhan julistuksen tv-lähetyksessä Turussa",
+  "summary": "Turun Vanhalla Suurtorilla jouluaattona puolen päivän aikaan järjestetyssä joulurauhan julistuksessa nähtiin Ylen tv-lähetyksessä epäasiallinen käsimerkki. Lähetyksen loppupuolella väkijoukossa ollut mustiin pukeutunut mies nosti keskisormen pystyyn hymyillen. Ennen tätä sama henkilö oli iskenyt nyrkit yhteen toisen miehen kanssa. Lähetykseen liittyi myös tekninen häiriö, kun äänet katosivat hetkeksi ohjelman alkupuolella.",
+  "created_at": "2026-12-24T13:02:11Z",
+  "date": "2026-12-24",
+  "time": "14:50",
+  "published_at": "2026-12-24T14:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_4522dcfa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "14:50",
+      "url": "https://high.fi/rd.cfm?rid=980&sid=3290441161&src=rss",
+      "text": "Viihdeuutiset\nKeskisormi heilahti Turussa heti joulurauhan alettua\nSuomeen julistettiin joulurauha, ja yleisössä nousi sen jälkeen keskisormi pystyyn.\nYlen joulurauhan julistuksen tv-lähetyksessä nähtiin jouluaattona kansainvälisiä käsimerkkejä. Joulurauha julistettiin Turun Vanhalla Suurtorilla puolen päivän aikaan.\nLähetyksen loppupuolella juontajat pitivät loppupuheenvuoroaan ja toivottivat katsojille hyvää joulua. Joulurauhan julistus sai sen jälkeen viimeisen voitelun. Väkijoukossa oleva mustiin pukeutunut mies nosti ponnekkaasti keskisormen pystyyn, hymynkare kasvoillaan.\nEnnen keskisormen näyttämistä sama henkilö iski nyrkit yhteen toisen yleisössä seisovan miehen kanssa.\nLähetyksen alkupuolellakin koettiin erikoinen hetki, kun tv-lähetyksen äänet katosivat kesken kaiken.",
+      "original_title": "Keskisormi heilahti Turussa heti joulurauhan alettua (Iltalehti)",
+      "file": "highfiviihde_2026-12-24_4522dcfa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Christmas Peace",
+        "url": "https://en.wikipedia.org/wiki/Christmas_Peace"
+      },
+      {
+        "title": "Old Great Square (Turku)",
+        "url": "https://en.wikipedia.org/wiki/Old_Great_Square_(Turku)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulurauha julistettiin Turun Vanhalla Suurtorilla jouluaattona puolen päivän aikaan.",
+        "Ylen joulurauhan julistuksen tv-lähetyksessä näkyi mies, joka nosti keskisormen pystyyn.",
+        "Sama mies iski nyrkit yhteen toisen yleisössä seisovan miehen kanssa ennen keskisormen näyttämistä.",
+        "Tv-lähetyksen äänet katosivat hetkeksi lähetyksen alkupuolella."
+      ],
+      "queries": [
+        "joulurauhan julistus Turun Vanha Suurtori jouluaatto",
+        "Yle joulurauhan julistus mies keskisormi",
+        "joulurauhan julistus tappelutapahtuma yleisössä",
+        "Yle joulurauhan julistus äänet katosivat lähetyksessä"
+      ],
+      "results": [
+        {
+          "title": "Joulurauhan julistuksessa on elintärkeä tehtävä, josta moni ...",
+          "url": "https://yle.fi/a/74-20261290",
+          "snippet": "13 hours ago · Joulurauhan julistuksen perinne on jatkunut Turussa lähes katkeamattomana 700 vuotta. Kulisseissa tapahtuu paljon sellaista, josta ei huudella sivullisille. Paitsi nyt."
+        },
+        {
+          "title": "Keskisormi heilahti Turussa heti joulurauhan alettua - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/61ba9737-1ff2-4052-b6e1-df2ddfe1a23b",
+          "snippet": "13 hours ago · Joulurauhan julistus sai sen jälkeen viimeisen voitelun. Väkijoukossa oleva mustiin pukeutunut mies nosti ponnekkaasti keskisormen pystyyn, hymynkare kasvoillaan. Ennen keskisormen näyttämistä sama henkilö iski nyrkit yhteen toisen yleisössä seisovan miehen kanssa."
+        },
+        {
+          "title": "Perinteinen joulurauhan julistus luetaan keskipäivällä ...",
+          "url": "https://yle.fi/a/74-20133377",
+          "snippet": "Dec 24, 2024 · Perinteinen joulurauhan julistus kaikuu tänäkin vuonna Turussa Vanhalla Suurtorilla Brinkkalan talon parvekkeelta keskipäivällä. Yleisö on tervetullut seuraamaan julistusta paikan päälle."
+        },
+        {
+          "title": "Joulurauhan julistus viittomakielelle tulkattuna - Yle Areena",
+          "url": "https://areena.yle.fi/1-78915474",
+          "snippet": "13 hours ago · Joulurauhan julistus viittomakielelle tulkattuna 16 min · hartausohjelma · ajankohtaisohjelma · syvällinen · tunteikas X julkaistu to 24.12.2026 poistuu 24.12.2027 käynnistyskerrat 5 641"
+        },
+        {
+          "title": "Joulurauhan julistus 2026: aika, lähetys ja mitä se sanoo",
+          "url": "https://joulunaika.fi/joulurauhan-julistus/",
+          "snippet": "Nov 30, 2026 · Joulurauhan julistus 2026 Turussa jouluaattona 24.12.: mistä katsoa ja kuunnella, mitä julistuksessa sanotaan, miten tilaisuus etenee ja mistä perinne alkoi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat väitteitä tapahtumapaikasta (Turun Vanha Suurtori), ajankohdasta (puolenpäivän aikaan) sekä mustiin pukeutuneen miehen keskisormen näyttämisestä ja nyrkkien iskemisestä.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin väitteiden kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta viittomakielisestä tulkkauksesta (Lähde 4) sekä perinteiden historiasta (Lähde 1).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne käsittelevät eri näkökulmia (uutisointi, perinteet, saavutettavuus) samaan tapahtumaan liittyen.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Sen keskeiset väitteet on vahvistettu suoraan Iltalehden lähteestä (Lähde 2), ja faktat sijainnista ja ajasta täsmäävät muiden lähteiden kanssa. Huomio äänten katoamisesta ei esiinny muissa lähteissä, mutta se on tyypillinen tekninen havainto, joka ei välttämättä nouse muiden lähteiden pääaiheeksi."
+    }
+  }
+}
