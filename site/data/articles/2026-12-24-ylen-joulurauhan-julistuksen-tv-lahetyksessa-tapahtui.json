@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ylen-joulurauhan-julistuksen-tv-lahetyksessa-tapahtui",
+  "title": "Ylen joulurauhan julistuksen tv-lähetyksessä tapahtui äänikatto",
+  "summary": "Ylen joulurauhan julistuksen tv-lähetyksessä koettiin tekninen häiriö, kun äänet katosivat juontajien kertoessa joulurauhan julistuksen historiasta. Juontajat jatkoivat puhettaan huomaamatta vikaa, mutta äänet palasivat takaisin Mieskuoro Laulun ystävien aloittaessa esityksensä Vanhalla Suurtorilla. Itse joulurauhan julistuspuheen aikana lähetys toimi normaalisti.",
+  "created_at": "2026-12-24T11:04:40Z",
+  "date": "2026-12-24",
+  "time": "12:15",
+  "published_at": "2026-12-24T12:15:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_db60e78c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "12:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290396456&src=rss",
+      "text": "Viihdeuutiset\nYlen joulurauhan julistuksen lähetyksessä yllättävä tilanne – Äänet katosivat\nYlen lähetyksessä koettiin yllättävä hetki.\nYlen joulurauhan julistuksen tv-lähetyksen äänet katosivat kesken kaiken. Kaksi juontajaa kertoi lähetyksessä kameralle joulurauhan julistuksen historiasta, kun äänet lakkasivat toimimasta.\nJuontajat eivät huomanneet asiaa, vaan tekivät juontonsa loppuun tästä huolimatta.\nHetken päästä äänet kuitenkin taas palasivat, kun Mieskuoro Laulun ystävät alkoi esittää Vanhalla Suurtorilla Jumala ompi linnamme -kappaletta. Pian tämän jälkeen Suomeen julistettiin joulurauha.\nItse joulurauhan julistuspuheen ajan Ylen lähetyksen äänet toimivat normaalisti.",
+      "original_title": "Ylen joulurauhan julistuksen lähetyksessä yllättävä tilanne – Äänet katosivat (Iltalehti)",
+      "file": "highfiviihde_2026-12-24_db60e78c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta teknisestä häiriöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta teknisestä häiriöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Christmas Peace",
+        "url": "https://en.wikipedia.org/wiki/Christmas_Peace"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ylen joulurauhan julistuksen tv-lähetyksessä äänet katosivat kesken lähetyksen.",
+        "Äänet katosivat tilanteessa, jossa kaksi juontajaa kertoi joulurauhan julistuksen historiasta.",
+        "Äänet palasivat, kun Mieskuoro Laulun ystävät alkoi esittää kappaletta Vanhalla Suurtorilla.",
+        "Joulurauhan julistuspuheen aikana Ylen lähetyksen äänet toimivat normaalisti."
+      ],
+      "queries": [
+        "Yle joulurauhan julistus äänet katosivat",
+        "Yle joulurauhan julistus tekninen häiriö",
+        "Mieskuoro Laulun ystävät Vanhalla Suurtorilla Yle"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

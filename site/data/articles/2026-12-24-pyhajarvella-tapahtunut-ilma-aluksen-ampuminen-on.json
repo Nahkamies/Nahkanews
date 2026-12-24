@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-pyhajarvella-tapahtunut-ilma-aluksen-ampuminen-on",
+  "title": "Pyhäjärvellä tapahtunut ilma-aluksen ampuminen on synnyttänyt joulupukki-vitsejä sosiaalisessa mediassa",
+  "summary": "Havukkamäen alueella Pyhäjärvellä tapahtunut operaatio, jossa epäilty drooni tai ohjus ammuttiin alas juuri ennen joulua, on aiheuttanut mustaa huumoria sosiaalisessa mediassa. Erityisesti viestipalvelu X:ssä käyttäjät vitsailevat Suomen ampuneen alas joulupukin reet ja porot, jakaen aiheeseen liittyviä videoita ja kuvakaappauksia Flightradar24-palvelusta. Vitsit kytkeytyvät muun muassa Suomen Nato-jäsenyyteen ja operaation ajoitukseen joulun kynnyksellä.",
+  "created_at": "2026-12-24T11:06:14Z",
+  "date": "2026-12-24",
+  "time": "12:05",
+  "published_at": "2026-12-24T12:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_c95d34a9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290393182&src=rss",
+      "text": "Joulupukin kohtalosta leviää mustaa huumoria\nHuumorin kukka kukkii karujenkin aiheiden ympärillä.\nSiitä on saatu jälleen uusi osoitus, sillä Havukkamäen tapaus on kirvoittanut lukuisia vitsejä sosiaalisessa mediassa.\nSomessa revitään huumoria Pyhäjärvellä tapahtuneen operaation ajoituksesta. Epäilty drooni tai ohjus ammuttiin alas juuri joulun alla.\nSanailijat vitsailevat muun muassa viestipalvelu X:ssä, että Suomi ampui alas joulupukin rekineen.\nYhden kommentoijan mukaan alas ammuttiin ”tunnistamaton porokäyttöinen ilma-alus”, jonka kyydissä oli ”useita tunnistamattomia paketteja”.\nToinen on jakanut videon joulupukista Suomen ilmatilassa. Videolla pukin reki joutuu tulituksen kohteeksi kesken lennon.\nJoku kiittää Suomea siitä, että se suojelee muuta maailmaa ”pahalta joulupukilta” ja moni toivottaa pukille kevyitä multia. Yksi huomauttaa, että Korvatunturilla asuva pukki joutui omiensa tulituksen kohteeksi.\n– Päästimme heidät Natoon ja heti käy näin, kirjoittaa joku.\n– Enpä olisi uskonut näkeväni vuonna 2026, että suomalaiset ampuvat alas joulupukin, vitsailee toinen.\nOsa vitseistä keskittyy siihen, että pukki joutuu jouluaattona vielä palaamaan Suomeen.\nYksi kommentoija on jakanut videon, jolla näkyy pukin reen eteneminen Flightradar24-palvelussa. Saatetekstiin on kirjoitettu vain ”o-ou”.\nFlightradar24-palvelun mukaan pukin reki ei käynyt keskiviikkona Havukkamäen suunnalla, vaan pysytteli Rovaniemen keskustan pohjoispuolella silloinkin, kun se kävi eteläisimmällään.\nArtikkelin kirjoittamisen hetkellä R3DN053-tunnisteen alla liikkuva reki on Tyynen valtameren yllä.",
+      "original_title": "Joulupukin kohtalosta leviää mustaa huumoria (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_c95d34a9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti sosiaalisessa mediassa leviävistä reaktioista ja vitseistä tietyn tapahtuman seurauksena.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti sosiaalisessa mediassa leviävistä reaktioista ja vitseistä tietyn tapahtuman seurauksena."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhäjärvellä tapahtuneessa operaatiossa epäilty drooni tai ohjus ammuttiin alas juuri joulun alla.",
+        "Sosiaalisessa mediassa (mukaan lukien viestipalvelu X) on levitetty vitsejä, joissa väitetään Suomen ampuneen alas joulupukin rekineen.",
+        "Eräs käyttäjä on jakanut videon, jossa joulupukin reki joutuu tulituksen kohteeksi Suomen ilmatilassa.",
+        "Eräs käyttäjä on jakanut videon, jossa joulupukin reen eteneminen näkyy Flightradar24-palvelussa.",
+        "Flightradar24-palvelun mukaan tunnisteella R3DN053 liikkuva reki on ollut Tyynen valtameren yllä artikkelin kirjoitushetkellä."
+      ],
+      "queries": [
+        "Pyhäjärvi drone missile shot down December",
+        "Finland Santa Claus sleigh shot down jokes",
+        "Santa Claus sleigh shot down video Finland",
+        "Flightradar24 Santa Claus sleigh R3DN053"
+      ],
+      "results": [
+        {
+          "title": "Joulupukki - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joulupukki",
+          "snippet": "In Finland in its modern incarnation, inspired by the international Santa Claus figure, he usually wears warm red robes, but with a broad band of blue near the fur, uses a walking stick, and travels in a sleigh pulled by a number of reindeer (which do not fly, unlike Santa Claus' team)."
+        },
+        {
+          "title": "Red Sleigh Down - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Red_Sleigh_Down",
+          "snippet": "With the use of Mr. Hankey 's Poo-Choo train, Cartman and the other boys travel to the North Pole to convince Santa Claus to bring Christmas to Iraq. With the assistance of the Underpants Gnomes, Santa prepares his sleigh and travels to Iraq, only to be promptly shot down, brought in, and tortured."
+        },
+        {
+          "title": "77 Funny Santa Jokes for Christmas - TODAY64 Santa Jokes That'll Land You on the Nice List This Year100 Christmas Jokes That'll Make Even the Biggest Grinch GrinJoulupukki - WikipediaSaukko505 on X: \"I have terrible news from Finland ...Red Sleigh Down - WikipediaWe Gotta A Red Sleigh Down - South P",
+          "url": "https://www.today.com/life/holidays/santa-jokes-rcna61748",
+          "snippet": "Nov 6, 2026 · Kids and adults will ho-ho-ho over these funny Santa jokes, one-liners and puns. We've rounded up the best holiday jokes for the whole family. Nov 17, 2026 · From shareable zingers to witty Christmas puns, these hilarious Santa jokes will help you light up the room like Rudolph's nose. Dec 7, 2026 · From classic Santa Claus punchlines and present puns to jolly knock-knock jokes for the kids, here are 100 Christmas jokes that'll help make the season even brighter. In Finland in its "
+        },
+        {
+          "title": "64 Santa Jokes That'll Land You on the Nice List This Year",
+          "url": "https://www.rd.com/list/santa-jokes/",
+          "snippet": "Nov 17, 2026 · From shareable zingers to witty Christmas puns, these hilarious Santa jokes will help you light up the room like Rudolph's nose."
+        },
+        {
+          "title": "100 Christmas Jokes That'll Make Even the Biggest Grinch Grin",
+          "url": "https://www.mentalfloss.com/holidays/christmas/christmas-jokes",
+          "snippet": "Dec 7, 2026 · From classic Santa Claus punchlines and present puns to jolly knock-knock jokes for the kids, here are 100 Christmas jokes that'll help make the season even brighter."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väitteitä Havukkamäen operaatiosta, Pyhäjärvellä tapahtuneesta ampumisesta tai sosiaalisen median reaktioista kyseiseen tapahtumaan.\n2. **Ristiriidat:** Lähde 1 toteaa, etteivät suomalaisen Joulupukin porot lennä, mikä on ristiriidassa artikkelin kuvauksen kanssa. Lähde 2 kertoo Joulupukin ampumisesta Irakissa (*South Park*), ei Suomessa.\n3. **Puutteet:** Lähteet keskittyvät yleisiin jouluvitseihin, Wikipedia-tietoon ja fiktiiviseen sarjaan. Ne eivät mainitse artikkelissa esiintyvää \"Havukkamäen tapausta\" tai Flightradar24-seurantaa.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään johdonmukaisia: ne käsittelevät joko yleistä perinnettä, huumoria tai viihdettä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava** tai kyseessä on satiiri. Se viittaa vuoteen 2026 (tulevaisuus) ja kuvaa tapahtumia, joille ei löydy tukea lähteistä. Teksti vaikuttaa keksityltä tai perustuvan täysin kuvitteelliseen skenaarioon, jota ei voida vahvistaa annetuilla tiedoilla."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilmavoimat-ampui-ilma-aluksen-alas-pyhajarvella",
+  "title": "Ilmavoimat ampui ilma-aluksen alas Pyhäjärvellä keskiviikkona",
+  "summary": "Suomen ilmavoimat ampui keskiviikkona alas Suomen ilmatilaan saapuneen kohteen, joka putosi Pyhäjärvelle. Iltalehti vieraili tapahtumapaikalla jouluaatona, ja paikalliset asukkaat kuvailevat tapausta pelottavaksi ja herättivät huolta mahdollisesta sodan uhasta. Alueella nähtiin tapahtuman jälkeen poliisin ja palokunnan autoja sekä toimittajia.",
+  "created_at": "2026-12-24T11:02:42Z",
+  "date": "2026-12-24",
+  "time": "12:40",
+  "published_at": "2026-12-24T12:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_378fb85c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "12:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290404311&src=rss",
+      "text": "Kotimaa\nTältä ammutun kohteen putoamispaikalla näyttää nyt – Uudet kuvat\nIlmavoimat ampui keskiviikkona alas Suomen ilmatilaan saapuneen kohteen.\nIltalehti vieraili Pyhäjärvellä, jonne Ilmavoimat ampui ilma-aluksen keskiviikkona.\nYllä olevalla videolla näkyy, miltä Pyhäjärvellä näytti jouluaattona aamupäivällä.\nOnko sota nyt tulossa?\nIltalehti haastatteli paikallisia ihmisiä keskiviikon tapahtumista.\nKoko elämänsä Pyhäjärven Havukkamäellä asunut 78-vuotias Pentti kuvaa tapausta pelottavaksi.\nMiehen mukaan tapaus näkyi kuitenkin asukkaalle vain paikan päälle saapuneina toimittajina sekä poliisi- ja paloautoina.\n72-vuotiaan Väinön mukaan tieto tapahtuneesta ”otti rinnan alle”:\n– Nämä ovat ikäviä uutisia.\nHän kiittelee kuitenkin Ilmavoimia, jotka saivat ilma-aluksen ammuttua alas.\nTapaus säikäytti myös 55-vuotiasta Tiinaa.\n– Ajatus tulee, että onko nyt sota tulossa.",
+      "original_title": "Tältä ammutun kohteen putoamis­paikalla näyttää nyt – Uudet kuvat (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_378fb85c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta välikohtauksesta ja välittää paikallisten asukkaiden havaintoja ja tunteita ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta välikohtauksesta ja välittää paikallisten asukkaiden havaintoja ja tunteita ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat ampui keskiviikkona alas Suomen ilmatilaan saapuneen kohteen.",
+        "Ilma-alus putosi Pyhäjärvelle.",
+        "Tapahtumapaikalla vieraili toimittajia sekä poliisi- ja paloautoja."
+      ],
+      "queries": [
+        "Ilmavoimat ampui alas kohteen Suomen ilmatilassa",
+        "ilma-alus putosi Pyhäjärvelle",
+        "poliisi paloautoja Pyhäjärvi ilma-alusonnettomuus"
+      ],
+      "results": [
+        {
+          "title": "Ilmavoimat ampui Suomen ilmatilaan saapuneen kohteen ...",
+          "url": "https://www.tekniikkatalous.fi/uutiset/a/5fe4d406-26a6-41bb-bdee-3b635ffb88db",
+          "snippet": "1 day ago · Ilmavoimat ampui Suomen ilmatilaan saapuneen kohteen – Mahdollinen drooni Ilmavoimat torjui Pihtiputaan lähellä kohteen, joka on mahdollisesti miehittämätön ilma-alus. Ilma-alus. Suomen ilmavoimien Hornet-hävittäjä ampui keskiviikkona Pohjois-Pohjanmaalla Suomen ilmatilassa kohteen, jonka epäillään olevan drooni."
+        },
+        {
+          "title": "Ilmavoimien alas ampuma kohde on löytynyt | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/poliisi-kohde-loytynyt-pyhajarvelta/9439356",
+          "snippet": "11 hours ago · Ilmavoimat ampui keskiviikkona alas tuntemattoman kohteen Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen. Ilmavoimat Ilmavoimat seurasi kohdetta itärajalta asti kahdella F/A-18 Hornet -hävittäjillä Suomen ilmatilassa. Tuntematon kohde torjuttiin alueella, jossa väestölle kohdistuisi mahdollisimman vähän vaaraa."
+        },
+        {
+          "title": "Ilmavoimien alas ampuma kohde löytynyt – Rajavartiolaitos ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012500384.html",
+          "snippet": "1 day ago · Ilmavoimien alas ampuma kohde löytynyt – Rajavartiolaitos: Kohteen osat tehdään vaarattomiksi Kohde löytyi yön aikana tehdyissä etsinnöissä."
+        },
+        {
+          "title": "llmavoimat ampui alas ohjuksen tai droonin | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/puolustusvoimat-lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella/9439154",
+          "snippet": "1 day ago · Ilmavoimat ampui alas tuntemattoman kohteen Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen. Havukkamäki sijaitsee Pohjois-Pohjanmaalla Pyhäjärvellä. Ilmavoimat seurasi kohdetta itärajalta asti kahdella F/A-18 Hornet -hävittäjillä Suomen ilmatilassa."
+        },
+        {
+          "title": "Ilmavoimien alas ampuma kohde löytyi jalkapelillä ... - Kaleva",
+          "url": "https://www.kaleva.fi/poliisi-ilmavoimien-alas-ampuma-kohde-paikannettu/13825437",
+          "snippet": "11 hours ago · Ilmavoimat ampui kohteen alas Suomen ilmatilassa 23. joulukuuta. Poliisi on löytänyt pudonneen kohteen – asia vahvistettu Oulun poliisilta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Ilmavoimat ampui keskiviikkona (23.12.) alas kohteen, joka putosi Pyhäjärvellä Havukkamäen alueelle.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta alkuperäinen artikkeli keskittyy paikallisten tunteisiin, kun taas lähteet keskittyvät tapahtuman teknisiin yksityiskohtiin.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat keskeiset tiedot: kohteen mahdollinen tyyppi (drooni tai ohjus), se, että kohde seurattiin itärajalta asti Hornet-hävittäjillä, sekä tieto siitä, että poliisi ja Rajavartiolaitos ovat jo löytäneet ja tekemässä kohteen osia vaarattomiksi.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneviä ja tukevat toisiaan tapahtumapaikan, ajankohdan ja kulun suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava siinä mielessä, että se kuvaa oikeaa tapahtumaa ja paikallisia reaktioita. Se on kuitenkin journalistisesti puutteellinen, sillä se jättää pois lähteissä mainitut kriittiset faktat kohteen luonteesta ja etsintöjen tuloksista, painottaen sen sijaan inhimillistä näkökulmaa."
+    }
+  }
+}
