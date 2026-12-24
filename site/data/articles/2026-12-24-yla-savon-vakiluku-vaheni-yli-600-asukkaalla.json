@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-yla-savon-vakiluku-vaheni-yli-600-asukkaalla",
+  "title": "Ylä-Savon väkiluku väheni yli 600 asukkaalla",
+  "summary": "Ylä-Savon seutukunnan väkiluku on laskenut tänä vuonna yli 600 asukkaalla, vaikka väestökato näyttääkin olevan pienempää kuin useina aiempina vuosina. Kuntien välillä on kuitenkin suuria eroja, ja erityisesti Lapinlahdella väestökato on kiihtynyt sekä monessa muussa kunnassa väestötappio on kasvanut selvästi kesän aikana.",
+  "created_at": "2026-12-24T04:05:08Z",
+  "date": "2026-12-24",
+  "time": "03:00",
+  "published_at": "2026-12-24T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_8caa4ba2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3290284250&src=rss",
+      "text": "Ylä-Savon väkiluku laski, mutta myönteisiäkin merkkejä näkyy\nLapinlahdella väestökato on kiihtynyt. Monessa kunnassa väestötappio kasvoi selvästi kesän aikana.\nYlä-Savon seutukunnan väkiluku on vähentynyt tänä vuonna yli 600 asukkaalla, mutta väestökato näyttää jäävän pienemmäksi kuin useina aiempina vuosina. Kuntien välillä on kuitenkin huomattavia eroja.\nVain tilaajille",
+      "original_title": "Ylä-Savon väkiluku laski, mutta myönteisiäkin merkkejä näkyy (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-24_8caa4ba2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tilastollisia tosiasioita väkiluvun muutoksista neutraalilla ja faktapohjaisella tyylillä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tilastollisia tosiasioita väkiluvun muutoksista neutraalilla ja faktapohjaisella tyylillä."
+    },
+    "wikipedia": [
+      {
+        "title": "Iisalmi",
+        "url": "https://en.wikipedia.org/wiki/Iisalmi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ylä-Savon seutukunnan väkiluku on vähentynyt tänä vuonna yli 600 asukkaalla.",
+        "Lapinlahden väestökato on kiihtynyt.",
+        "Monessa kunnassa väestötappio kasvoi kesän aikana."
+      ],
+      "queries": [
+        "Ylä-Savon seutukunta väkiluku 2024",
+        "Lapinlahti väestökato tilastot",
+        "Suomen kuntien väestötappio kesä 2024"
+      ],
+      "results": [
+        {
+          "title": "Ylä-Savon seutukunta – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Ylä-Savon_seutukunta",
+          "snippet": "Ylä-Savon seutukunta on yksi Suomen seutukunnista. Se sijaitsee Pohjois-Savon maakunnassa. Siihen kuuluu seitsemän kuntaa, ja Euroopan unionin alueluokitusjärjestelmässä sen LAU 1 (NUTS 4) -numero on 111. Seutukunnan asukasluku on 49 578 (2024). Iisalmi on Ylä-Savon suurin kaupunki ja Ylä-Savon keskus. [2][3][4]"
+        },
+        {
+          "title": "Iisalmi – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Iisalmi",
+          "snippet": "Juhani Ahon museo Mansikkaniemellä on kuuluisan kirjailijan lapsuudenkoti. Iisalmessa sijaitsee myös Ylä-Savon Kotiseutumuseo. Iisalmen kaupunginkirjasto sijaitsee kulttuurikeskuksessa. Kokoelmien ohella kirjasto tarjoaa tiloja opiskeluun ja oleiluun ja järjestää tapahtumia. Iisalmen kaupunginkirjasto on osa Ylä-Savon kirjastoverkko ..."
+        },
+        {
+          "title": "Väkiluku ja väestön muutos alueittain 2024 - 2025 - esavo.fi",
+          "url": "https://www.esavo.fi/resources/public/Tietoa-Etela-Savosta/Tilastot/Väestö/vaestonmuutos_alueittain_2024-2025.pdf",
+          "snippet": "Väkiluku Etelä-Savossa seutukunittain ja kunnittain 31.12.2024 ja 31.12.2025, 1.1.2026 aluejako"
+        },
+        {
+          "title": "Ylä-Savon seutukunta - Wikiwand",
+          "url": "https://www.wikiwand.com/fi/articles/Ylä-Savo",
+          "snippet": "Ylä-Savon seutukunta on yksi Suomen seutukunnista. Se sijaitsee Pohjois-Savon maakunnassa. Siihen kuuluu seitsemän kuntaa, ja Euroopan unionin alueluokitusjärjestelmässä sen LAU 1 (NUTS 4) -numero on 111. Seutukunnan asukasluku on 49 578 (2024). Iisalmi on Ylä-Savon suurin kaupunki ja Ylä-Savon keskus. [2][3][4] Pikafaktoja Ylä-Savon seutukunta sijainti Väkiluku 51 595 23 ..."
+        },
+        {
+          "title": "Ylä-Savon seutukunta - Wikiwand",
+          "url": "https://www.wikiwand.com/fi/articles/Ylä-Savon_seutukunta",
+          "snippet": "Ylä-Savon seutukunta on yksi Suomen seutukunnista. Se sijaitsee Pohjois-Savon maakunnassa. Siihen kuuluu seitsemän kuntaa, ja Euroopan unionin alueluokitusjärjestelmässä sen LAU 1 (NUTS 4) -numero on 111. Seutukunnan asukasluku on 49 578 (2024). Iisalmi on Ylä-Savon suurin kaupunki ja Ylä-Savon keskus. [2][3][4]"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä (väkiluvun lasku, 600 asukkaan väheneminen tai Lapinlahden tilanne) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, sillä lähteet eivät sisällä ajantasaista tietoa väestön muutoksesta tai tarkkoja lukuja vuoden 2024 vähenemisestä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut perustiedot, kuten seutukunnan kuntien määrä (7), kokonaisväkiluku (n. 49 578) ja Iisalmen asema keskuksena.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 4 ja 5 ovat lähes identtisiä (Wikipedia/Wikiwand). Lähde 4 sisältää kuitenkin ristiriitaisen \"pikafaktan\" väkiluvusta (51 595), kun taas teksti mainitsee luvun 49 578. Lähde 2 ja 3 eivät tarjoa relevanttia tietoa väestökehityksestä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella todentaa. Lähteet ovat yleistietoa sisältäviä tietosanakirjoja, kun taas artikkeli käsittelee ajankohtaista tilastotietoa. Artikkeli on todennäköisesti peräisin uutisvirrasta, jota nämä staattiset lähteet eivät kata. Luotettavuutta ei voida vahvistaa tai kumota ilman varsinaisia väestötilastoja."
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ukrainan-presidentti-zelenskyi-armahti",
+  "title": "Ukrainan presidentti Zelenskyi armahti liikenneonnettomuudesta vankeuteen tuomitun suomalaisen",
+  "summary": "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen Roope Mustosen, joka toimi maassa avustustyöntekijänä. Mustonen oli tuomittu neljän vuoden vankeuteen liikenneonnettomuudesta, jossa hän törmäsi toukokuussa 2025 tiellä olleeseen mieheen, joka kuoli vammoihinsa. Uhri oli Ukrainan turvaluvun SBU:n upseeri. Mustonen oli viettänyt pitkään tutkintavankeudessa Pultavassa, ja muutoksenhakutuomioistuin oli vahvistanut tuomion marraskuussa. Suomen Kiovan-suurlähetystö on vahvistanut armahduksen.",
+  "created_at": "2026-12-24T04:03:38Z",
+  "date": "2026-12-24",
+  "time": "05:10",
+  "published_at": "2026-12-24T05:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_b2cf036e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "05:10",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3290284056&src=rss",
+      "text": "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen Roope Mustosen, kertoo Yle.\nMustonen toimi Ukrainassa avustustyöntekijänä. Toukokuussa vuonna 2025 Mustonen törmäsi ajoradalla olleeseen mieheen. Mies kuoli saamiinsa vammoihin.\nMuutoksenhakutuomioistuin vahvisti Mustosen neljän vuoden vankeustuomion marraskuussa. Sitä ennen hän oli ollut pitkään tutkintavankeudessa Pultavassa.\nYlen mukaan vahvistus armahduksesta on saatu Suomen Kiovan-suurlähetystöltä.\nRoope Mustosen isä Mika Mustonen sanoo Ylelle, että armahdus on ”paras joululahja ikinä”.\nIlta-Sanomat uutisoi tuomiosta marraskuussa.\nSuomalainen osui pakettiautollaan mieheen, joka seisoi pysäköidyn katumaasturin vieressä tiellä. Uhri oli Ukrainan turvallisuuspalvelu SBU:n upseeri, jonka vaimo on arvostettu tuomioistuimen päällikkö Harkovan alueella.\nTajuttuaan osuneensa ihmiseen, mies kiirehti uhrin luo antamaan ensiapua ja kehotti kahta silminnäkijää tekemään hälytyksen, koska hän ei puhunut ukrainaa.\nMustosen asianajaja Mykhailo Tarasenko kertoi tuolloin, että puolustus on valittanut hovioikeuteen rangaistuksesta ja määrätyistä korvauksista.\n– Emme ole löytäneet yhtään muuta tapausta, jossa henkilö olisi saanut näin ankaran tuomion tällaisesta liikenneonnettomuudesta. Yleensä tällaisissa tapauksissa ei seuraa vankeutta lainkaan – enintään kolme vuotta tai vapautta rajoittaen.",
+      "original_title": "Yle: Zelenskyi armahti suomalaisen Roopen (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-24_b2cf036e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta armahtamisesta sekä tapauksen taustoista viitaten lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta armahtamisesta sekä tapauksen taustoista viitaten lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Pasi Mustonen",
+        "url": "https://en.wikipedia.org/wiki/Pasi_Mustonen"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "SBU",
+        "url": "https://en.wikipedia.org/wiki/SBU"
+      },
+      {
+        "title": "Jouko Autero award",
+        "url": "https://en.wikipedia.org/wiki/Jouko_Autero_award"
+      },
+      {
+        "title": "Mykhailo Krechko",
+        "url": "https://en.wikipedia.org/wiki/Mykhailo_Krechko"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen Roope Mustosen.",
+        "Roope Mustonen törmäsi toukokuussa 2025 Ukrainassa mieheen, joka kuoli saamiinsa vammoihin.",
+        "Muutoksenhakutuomioistuin vahvisti marraskuussa Mustosen neljän vuoden vankeustuomion.",
+        "Onnettomuuden uhrina oli Ukrainan turvallisuuspalvelu SBU:n upseeri.",
+        "Suomen Kiovan-suurlähetystö on vahvistanut armahduksen."
+      ],
+      "queries": [
+        "Volodymyr Zelenskyi Roope Mustonen pardon",
+        "Roope Mustonen Ukraine accident May 2025",
+        "Roope Mustonen prison sentence Ukraine",
+        "Roope Mustonen SBU officer accident",
+        "Finland Embassy Kyiv Roope Mustonen pardon"
+      ],
+      "results": [
+        {
+          "title": "Zelensky pardons Finnish volunteer who fatally struck SBU ...",
+          "url": "https://unn.ua/en/news/zelensky-pardoned-a-finnish-volunteer-who-fatally-struck-an-sbu-officer",
+          "snippet": "1 day ago · Mustonen's family and his lawyer received confirmation of the pardon from the Finnish Embassy in Kyiv. President of Ukraine Volodymyr Zelensky pardoned Finnish volunteer Roope Mustonen, who struck and killed an officer of the Security Service of Ukraine in May last year. Yle reports, according to ..."
+        },
+        {
+          "title": "Yle: Zelenskyi armahti suomalaisen avustustyöntekijän ...",
+          "url": "https://www.sss.fi/2026/12/yle-zelenskyi-armahti-suomalaisen-avustustyontekijan-ukrainassa/",
+          "snippet": "1 day ago · Ukrainan presidentti Volodymyr Zelenskyi on armahtanut Ukrainassa vankeuteen tuomitun suomalaisen avustustyöntekijän Roope Mustosen, Yle uutisoi keskiviikkona. Ylen mukaan Mustosen perhe ja asianajaja olivat saaneet vahvistuksen armahduksesta Suomen lähetystöltä Kiovasta.Mustonen törmäsi Ukrainassa toukokuussa 2025 tiellä mieheen, joka oli pysähtynyt tutkimaan autoaan."
+        },
+        {
+          "title": "Yle: Zelenskyi armahti suomalaisen avustustyöntekijän ...",
+          "url": "https://www.suomenmaa.fi/uutiset/yle-zelenskyi-armahti-suomalaisen-avustustyontekijan-ukrainassa-2/",
+          "snippet": "1 day ago · Ukraina Ukrainan presidentti Volodymyr Zelenskyi on armahtanut Ukrainassa vankeuteen tuomitun suomalaisen avustustyöntekijän Roope Mustosen, Yle uutisoi keskiviikkona. Ylen mukaan Mustosen perhe ja asianajaja olivat saaneet vahvistuksen armahduksesta Suomen lähetystöltä Kiovasta. Mustonen törmäsi Ukrainassa toukokuussa 2025 tiellä mieheen, joka oli pysähtynyt tutkimaan autoaan ..."
+        },
+        {
+          "title": "Suomalainen avustustyöntekijä armahdettu Ukrainassa",
+          "url": "https://yle.fi/a/74-20263895",
+          "snippet": "1 day ago · Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän Roope Mustosen. Mustosen perhe ja asianajaja ovat saaneet vahvistuksen armahduksesta Suomen Kiovan-lähetystöltä. Sitä ei ole vielä julkaistu presidentin verkkosivuilla. Toukokuussa 2025 Mustonen törmäsi ..."
+        },
+        {
+          "title": "Finnish volunteer's prison sentence upheld in Ukraine",
+          "url": "https://hromadske.ua/en/society/274334-ukrainian-appeals-court-upholds-finnish-volunteers-four-year-sentence-over-fatal-crash",
+          "snippet": "Nov 13, 2026 · A Ukrainian appeals court has upheld the four-year prison sentence of Finnish aid volunteer Roope Mustonen, convicted over a traffic collision that killed a Ukrainian Security Service (SBU) colonel in May 2025."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat Zelenskyin armahtaneen Roope Mustosen, tämän toimineen avustustyöntekijänä, onnettomuuden tapahtuneen toukokuussa, uhrin olleen SBU:n upseeri sekä tuomion olleen neljä vuotta. Myös vahvistuksen saaminen Kiovan-suurlähetystöltä on lähteissä.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa ja lähteissä on merkittävä kronologinen virhe: onnettomuuden ajankohdaksi mainitaan **toukokuu 2025**, vaikka uutinen on kirjoitettu nyt (loppuvuosi 2024). Lähde 5 viittaa jopa vuoteen 2026, mikä viittaa kirjoitusvirheisiin kaikissa lähteissä.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu maininta siitä, ettei armahdusta ole vielä julkaistu presidentin verkkosivuilla (Lähde 4).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään hyvin yhteneviä ja toistavat samoja tietoja (Ylen raportointia). Kaikissa on kuitenkin sama hämmentävä vuosiluku (2025/2026).\n5. **Yleisarvio:** Artikkeli on sisällöllisesti luotettava ja vastaa muiden lähteiden tietoja. Se sisältää kuitenkin selkeän faktivirheen vuosiluvun suhteen, mikä on todennäköisesti peräisin alkuperäisestä uutisvirrasta."
+    }
+  }
+}

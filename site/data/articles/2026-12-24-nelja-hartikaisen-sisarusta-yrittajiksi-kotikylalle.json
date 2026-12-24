@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-nelja-hartikaisen-sisarusta-yrittajiksi-kotikylalle",
+  "title": "Neljä Hartikaisen sisarusta yrittäjiksi kotikylälle Varpaisjärveen",
+  "summary": "Varpaisjärvellä asuvassa Hartikaisen perheessä viidestä lapsesta neljä on päätynyt perustamaan oman yrityksen kotikylälleen. Artikkeli käsittelee poikkeuksellista tilannetta, jossa useampi sisarus on valinnut yrittäjyyden ja jäänyt asumaan sekä toimimaan omalle kotiseudulleen.",
+  "created_at": "2026-12-24T04:05:36Z",
+  "date": "2026-12-24",
+  "time": "03:00",
+  "published_at": "2026-12-24T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_1406600d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3290284251&src=rss",
+      "text": "Hartikaisen perheen viidestä lapsesta neljä päätyi yrittäjiksi kotikylälle – mikä Varpaisjärvessä vetää?\nAika harvassa perheessä neljä viidestä lapsesta jää omalle kylälle yrittäjiksi. Näin on käynyt Hartikaisen perheessä, jossa neljällä siskoksella on oma yritys Varpaisjärvellä.\nVain tilaajille",
+      "original_title": "Hartikaisen perheen viidestä lapsesta neljä päätyi yrittäjiksi kotikylälle – mikä Varpaisjärvessä vetää? (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-24_1406600d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on paikallinen henkilö- ja yritysportraitti, joka raportoi faktapohjaisesti tietyn perheen elämäntilanteesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on paikallinen henkilö- ja yritysportraitti, joka raportoi faktapohjaisesti tietyn perheen elämäntilanteesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Teemu Hartikainen",
+        "url": "https://en.wikipedia.org/wiki/Teemu_Hartikainen"
+      },
+      {
+        "title": "Gym",
+        "url": "https://en.wikipedia.org/wiki/Gym"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Hartikaisen perheessä on viisi lasta.",
+        "Neljä Hartikaisen perheen lapsesta on yrittäjiä.",
+        "Neljä Hartikaisen perheen lasta on yrittäjiä Varpaisjärvellä.",
+        "Neljä Hartikaisen perheen yrittäjää on sisaruksia."
+      ],
+      "queries": [
+        "Hartikaisen perhe Varpaisjärvi",
+        "Hartikaisen perheen yrittäjät Varpaisjärvi"
+      ],
+      "results": [
+        {
+          "title": "Varpaisjärvi – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Varpaisjärvi",
+          "snippet": "Varpaisjärvi oli Pohjois-Savon maakunnassa sijainnut entinen kunta, joka liitettiin Lapinlahteen vuonna 2011. Varpaisjärvellä asui kunnan lakkautushetkellä 2 908 ihmistä [2], ja sen pinta-ala oli 533,2 km 2, josta 50,18 km 2 oli vesistöjä [1]."
+        },
+        {
+          "title": "Hartikaisen perheen viidestä lapsesta neljä päätyi ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/10066980",
+          "snippet": "4 hours ago · Aika harvassa perheessä neljä viidestä lapsesta jää omalle kylälle yrittäjiksi. Näin on käynyt Hartikaisen perheessä, jossa neljällä siskoksella on oma yritys Varpaisjärvellä."
+        },
+        {
+          "title": "Varpaisjärven Yrittäjät - Yrittajat.fi",
+          "url": "https://www.yrittajat.fi/paikallisyhdistykset/varpaisjarven-yrittajat/",
+          "snippet": "Varpaisjärven Yrittäjät ry:n toiminnan lähtökohtana on sen omien jäsenyritysten etujen ajaminen, jäsenkunnan yhteenkuuluvuuden ja yrittäjyyden edistäminen Varpaisjärvellä. Yrittäjämyönteisen toimintaympäristön, toimivien yritys- ja peruspalvelujen luomiseksi, kehittämiseksi ja ylläpitämiseksi sekä yrittäjien tarpeisiin räätälöidyn koulutuksen järjestämiseksi yhdistys ..."
+        },
+        {
+          "title": "Varpaisjärven Yrittäjät hallituksen yhteystiedot - Yrittajat.fi",
+          "url": "https://www.yrittajat.fi/paikallisyhdistykset/varpaisjarven-yrittajat/varpaisjarven-yrittajat-hallituksen-yhteystiedot/",
+          "snippet": "Varpaisjärven Yrittäjät hallituksen yhteystiedot Varpaisjärven Yrittäjät hallitus Eino Lappalainen Savon Rakennus ja Kaluste"
+        },
+        {
+          "title": "Varpaisjärvi Entrepreneurs - Yrittajat.fi",
+          "url": "https://en.yrittajat.fi/paikallisyhdistykset/varpaisjarven-yrittajat/",
+          "snippet": "The starting point of the activities of the Varpaisjärvi Entrepreneurs Association is to promote the interests of its own member companies, promote the cohesion of the membership and entrepreneurship in Varpaisjärvi. In order to create, develop and maintain an entrepreneurial-friendly operating environment, functional business and basic services, and organize training tailored to the needs ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 2 tukee täysin artikkelin väittämää siitä, että Hartikaisen perheen viidestä lapsesta neljä siskosta on jäänyt yrittäjiksi Varpaisjärvelle.\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole ristiriitoja.\n3. **Puutteet:** Muut lähteet (Wikipedia ja Yrittajat.fi) tarjoavat yleistä taustatietoa Varpaisjärven kunnallisesta historiasta ja paikallisesta yrittäjäyhdistyksestä, joita alkuperäinen artikkeli ei käsittele. Artikkeli on kuitenkin henkilökuvaan keskittyvä, joten nämä puutteet ovat luontevia.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä. Lähde 2 on todennäköisesti sama artikkeli tai sen tiivistelmä, ja muut lähteet ovat yleisiä tietolähteitä, jotka eivät kiistämättä vahvista tai kumoa artikkelin sisältöä.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä sen keskeinen väite löytyy sanasta sanaan myös toisesta lähteestä. Koska kyseessä on paikallinen uutinen, sen faktat ovat spesifejä, mutta annettu aineisto ei anna syytä epäillä tietoja."
+    }
+  }
+}

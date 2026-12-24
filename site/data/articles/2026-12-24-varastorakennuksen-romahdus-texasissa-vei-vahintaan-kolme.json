@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-varastorakennuksen-romahdus-texasissa-vei-vahintaan-kolme",
+  "title": "Varastorakennuksen romahdus Texasissa vei vähintään kolme henkeä",
+  "summary": "Keskiviikkona aamupäivällä lähellä Laredon kaupunkia Meksikon rajalla tapahtuneessa onnettomuudessa rakenteilla ollut varastorakennus romahti. Tapaturmassa kuoli vähintään kolme ihmistä ja kolme loukkaantui, joista yksi kuljetettiin helikopterilla San Antonioon ja kaksi paikallisiin sairaaloihin. Romahduksen syytä ei vielä tiedetä.",
+  "created_at": "2026-12-24T04:03:08Z",
+  "date": "2026-12-24",
+  "time": "05:15",
+  "published_at": "2026-12-24T05:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_bfe0b0b3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "05:15",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290284786&src=rss",
+      "text": "Yhdysvalloissa ainakin kolme ihmistä on kuollut rakenteilla olleen varastorakennuksen romahdettua Texasissa, kertoivat viranomaiset keskiviikkona.\nLisäksi onnettomuudessa loukkaantui kolme ihmistä. Yksi loukkaantuneista kuljetettiin helikopterilla San Antonioon ja kaksi vietiin ambulanssilla paikallisiin sairaaloihin.\nOnnettomuus tapahtui lähellä Laredon kaupunkia Meksikon rajalla keskiviikkona aamupäivällä paikallista aikaa.\nRomahduksen syy ei ole toistaiseksi tiedossa.\nLähde: AP",
+      "original_title": "Ainakin kolme kuoli Texasissa varastorakennuksen romahdettua kesken rakennustöiden (Yle)",
+      "file": "highfiulkomaat_2026-12-24_bfe0b0b3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti onnettomuudesta, eikä se sisällä tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti onnettomuudesta, eikä se sisällä tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Texas",
+        "url": "https://en.wikipedia.org/wiki/Texas"
+      },
+      {
+        "title": "Laredo, Texas",
+        "url": "https://en.wikipedia.org/wiki/Laredo,_Texas"
+      },
+      {
+        "title": "San Antonio",
+        "url": "https://en.wikipedia.org/wiki/San_Antonio"
+      },
+      {
+        "title": "AP",
+        "url": "https://en.wikipedia.org/wiki/AP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Texasissa rakenteilla olleen varastorakennuksen romahduksessa kuoli ainakin kolme ihmistä.",
+        "Onnettomuudessa loukkaantui kolme ihmistä.",
+        "Yksi loukkaantuneista kuljetettiin helikopterilla San Antonioon ja kaksi ambulanssilla paikallisiin sairaaloihin.",
+        "Onnettomuus tapahtui keskiviikkona aamupäivällä paikallista aikaa lähellä Laredon kaupunkia Meksikon rajalla."
+      ],
+      "queries": [
+        "Texas warehouse collapse deaths",
+        "Laredo Texas warehouse collapse injuries",
+        "Laredo Texas warehouse collapse Wednesday"
+      ],
+      "results": [
+        {
+          "title": "Warehouse collapse in Laredo kills 3 construction workers ...",
+          "url": "https://apnews.com/article/texas-warehouse-collapse-fc23618ec76fcc1f5434bfdd69f8f8a7",
+          "snippet": "2 hours ago · Authorities say a warehouse under construction in Texas has collapsed, killing three people and injuring three others."
+        },
+        {
+          "title": "Three people killed after warehouse under construction in ...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+          "snippet": "4 hours ago · A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said."
+        },
+        {
+          "title": "Warehouse near Laredo, Texas collapses with 3 killed, at ...",
+          "url": "https://www.cnn.com/2026/12/23/us/casualties-injuries-texas-warehouse-collapse",
+          "snippet": "1 day ago · A warehouse near Laredo, Texas, collapsed into rubble Wednesday morning, killing three people, the Webb County Sheriff's Office said. At least three other people were injured in the collapse at a ..."
+        },
+        {
+          "title": "3 dead, 3 injured after warehouse collapses near Laredo, city ...",
+          "url": "https://www.ksat.com/news/local/2026/12/23/report-3-dead-2-injured-after-warehouse-collapses-near-laredo/",
+          "snippet": "1 day ago · Three people are dead and at least three others are injured after a warehouse collapsed Wednesday morning outside Laredo, according to the city."
+        },
+        {
+          "title": "Three dead, three injured in Texas warehouse collapse",
+          "url": "https://www.nbcnews.com/news/us-news/three-dead-two-injured-texas-warehouse-collapse-rcna616203",
+          "snippet": "6 hours ago · Three people died and three were injured in a South Texas warehouse collapse, officials said Wednesday."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat kaikki artikkelin pääkohdat: Texasissa (Laredon lähellä) rakenteilla ollut varastorakennus romahti keskiviikkona aamupäivällä. Onnettomuudessa kuoli kolme ihmistä ja loukkaantui kolme.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin annetut katkelmat; se mainitsee tarkemmin loukkaantuneiden kuljetustavat (helikopteri ja ambulanssi) sekä kohteen (San Antonio). Lähteet 1 ja 3 mainitsevat tarkemmin kyseessä olleen rakennustyöntekijöiden kuolemat ja Webb County Sheriff's Officen tiedotteen.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat täysin yhteneväisiä keskenään keskeisten faktojen (kuolleiden ja loukkaantuneiden määrä, sijainti ja ajankohta) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti muiden lähteiden vahvistamat tiedot ja sisältää lisäksi tarkempia yksityiskohtia, jotka eivät ole ristiriidassa kokonaiskuvan kanssa."
+    }
+  }
+}
