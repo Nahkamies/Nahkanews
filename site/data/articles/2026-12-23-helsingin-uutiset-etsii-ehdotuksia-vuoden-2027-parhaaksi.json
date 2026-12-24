@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-helsingin-uutiset-etsii-ehdotuksia-vuoden-2027-parhaaksi",
+  "title": "Helsingin Uutiset etsii ehdotuksia vuoden 2027 parhaaksi olutravintolaksi",
+  "summary": "Helsingin Uutiset järjestää tammikuussa lukijaäänestyksen, jolla valitaan kaupungin paras olutravintola vuodelle 2027. Lehti pyytää tällä hetkellä lukijoilta ehdotuksia ravintoloista, jotka halutaan mukaan äänestykseen, sillä vain ehdotetut paikat voivat kilpailla voittamisesta.",
+  "created_at": "2026-12-24T00:03:49Z",
+  "date": "2026-12-23",
+  "time": "20:50",
+  "published_at": "2026-12-23T20:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-23_ee42bbfd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "20:50",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3290154043&src=rss",
+      "text": "Ehdota baaria, jonka pitäisi päästä mukaan Helsingin paras olutravintola 2027 -äänestykseen. Vielä ennätät!\nKuuntele juttu\nHelsingin Uutiset järjestää tammikuussa lukijaäänestyksen, jossa etsitään kaupungin parasta olutravintolaa.\nPyydämme jo nyt ehdotuksia parhaista ravintoloista.\nVain ehdotetut olutravintolat voivat päästä mukaan äänestykseen.\nLue juttu juttu viime vuoden voittajasta tästä.\nTästä pääset kaikkiin Helsingin Uutisten ravintolaäänestysten voittajiin.",
+      "original_title": "Helsingin Uutisten ravintolaäänestys | Mikä on Helsingin paras olutravintola? Kerro siitä heti meille! (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-23_ee42bbfd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote, joka kertoo faktat tulevasta äänestyksestä ja pyytää lukijoilta ehdotuksia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote, joka kertoo faktat tulevasta äänestyksestä ja pyytää lukijoilta ehdotuksia."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsingin Uutiset",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Uutiset"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Uutiset järjestää tammikuussa lukijaäänestyksen Helsingin parhaasta olutravintolasta.",
+        "Äänestykseen voi tehdä ehdotuksia ravintoloista.",
+        "Vain ehdotetut olutravintolat voivat päästä mukaan äänestykseen."
+      ],
+      "queries": [
+        "Helsingin Uutiset paras olutravintola äänestys tammikuu",
+        "Helsingin Uutiset olutravintola ehdotukset"
+      ],
+      "results": [
+        {
+          "title": "Helsingin Uutisten ravintolaäänestys | Mikä on Helsingin ...",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/10068678",
+          "snippet": "1 day ago · Ehdota baaria, jonka pitäisi päästä mukaan Helsingin paras olutravintola 2027 -äänestykseen. Vielä ennätät!"
+        },
+        {
+          "title": "Nyt kuohuu! Tiedätkö, mikä on Helsingin paras olutravintola?",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/8970067",
+          "snippet": "Nov 3, 2025 · Helsingin Uutiset järjestää marraskuussa lukijaäänestyksen, jossa etsitään kaupungin parasta olutravintolaa."
+        },
+        {
+          "title": "Olutravintolat arkistot - Avec",
+          "url": "https://avecmedia.fi/teemat/olutravintolat/",
+          "snippet": "Mar 20, 2026 · Helsingin paras olutravintola 2025 on Juova – tässä äänestyksen top 30 3.12.2025 3.12.2025 Uusi ravintola"
+        },
+        {
+          "title": "Mistä löytyy Helsingin paras olutravintola? – ehdota ...",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/8937279",
+          "snippet": "Oct 23, 2025 · Helsingin Uutiset järjestää marraskuussa lukijaäänestyksen, jossa etsitään kaupungin parasta olutravintolaa."
+        },
+        {
+          "title": "10 parasta olutravintolaa Helsingissä - Mistä löytyy ...",
+          "url": "https://fi.hotels.com/go/suomi/parhaat-olutravintolat-helsingissa",
+          "snippet": "Helsinki on täynnä baareja, mutta mitkä niistä ovat kokeilun arvoisia? Alla esittelemme kymmenen todellista huippupaikkaa, joihin kannattaa matkata vaikka kauempaa. Mukana on jokaiselle jotain: historiallisia panimoravintoloita, muutama trendikäs oluthuone sekä pari rentoa budjettipaikkaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee väitettä ehdotuksista vuoden 2027 äänestystä varten.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää äänestyksen järjestettävän **tammikuussa**, mutta lähteet 2 ja 4 toteavat sen olevan **marraskuussa**.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita vuoden 2025 voittajaa (Juova), joka mainitaan lähteessä 3.\n4. **Lähteiden yhtenevyys:** Lähteet ovat osittain ristiriitaisia aikataulujen suhteen (marraskuu vs. tammikuu) ja käsittelevät eri vuosia (2025, 2026, 2027), mikä viittaa toistuviin vuosittaisiin äänestyksiin. Lähde 5 on yleisluontoinen lista eikä liity äänestykseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **kohtalaisen luotettava** ehdotusvaiheen tiedon osalta (tuki lähteestä 1), mutta epätarkka äänestysajankohdan suhteen. Teksti vaikuttaa olevan markkinointi- tai kutsuviesti, joka perustuu Helsingin Uutisten säännölliseen kampanjaan.\n\nHuomio: Lähteiden päivämäärät (2025–2027) viittaavat tulevaisuuteen tai kuvitteelliseen skenaarioon, mikä tekee faktantarkistuksesta teoreettisen."
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-joulun-sahkonkulutuksen-kustannukset-ja-joulutietovisa",
+  "title": "Joulun sähkönkulutuksen kustannukset ja joulutietovisa",
+  "summary": "Helen Oy on julkaissut arvioita joulun sähkönkulutuksesta, joiden mukaan yksi 1,5 tunnin saunomiskerta kuluttaa 7–8 kWh sähköä. Kolmen saunomiskerran kustannus on 20 sentin kilowattituntihinnalla noin 4,20–4,80 euroa. Vertailuna kinkun paistaminen maksaa 0,80–1,60 euroa, joululaatikot noin 30 senttiä ja led-valosarjan kuukauden käyttö noin 40 senttiä. Helenin kuluttaja-asiakkuuksista vastaava johtaja Eliisa Puska suosittelee saunomista sähkön halvimpaan aikaan. Lisäksi Iltamakasiini on julkaissut 20 kysymyksen visan, jolla voi testata tietonsa joulun perinteistä ja historiasta.",
+  "created_at": "2026-12-24T00:04:26Z",
+  "date": "2026-12-23",
+  "time": "20:35",
+  "published_at": "2026-12-23T20:35:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiviihde_2026-12-23_6693e276.txt",
+    "highfiviihde_2026-12-23_ff852f60.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "20:35",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3290150274&src=rss",
+      "text": "Kuuntele juttu\nLuuletko tietäväsi joulusta kaiken? Saatat yllättyä!\nJouluun liittyy paljon muutakin kuin kinkkua, lahjoja ja joulupukki. Jouluvisamme haastaa tietosi joulun erikoisista perinteistä, historiasta ja yllättävistä yksityiskohdista.\nVastaa 20 kysymykseen ja selvitä, oletko todellinen joulutietäjä vai onko tonttukoulussa vielä opittavaa.",
+      "original_title": "Visa | Millenniaali, tunnetko joulun? Testaa tietosi visassa (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-23_6693e276.txt"
+    },
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-23",
+      "time": "19:05",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3290123972&src=rss",
+      "text": "Yksi puolentoista tunnin saunomiskerta jouluna kuluttaa arviolta 7–8 kilowattituntia sähköä, kertoo Helen Oy tiedotteessaan.\nKuuntele juttu\nYksi puolentoista tunnin saunomiskerta jouluna kuluttaa arviolta 7–8 kilowattituntia sähköä, kertoo Helen Oy tiedotteessaan.\nJos sauna lämmitetään kolmena joulupyhänä, kulutusta kertyy yhteensä noin 21–24 kilowattituntia. Sähkön 20 sentin kilowattituntihinnalla kolmen saunomiskerran kustannus olisi Helenin mukaan noin 4,20–4,80 euroa.\n– Joulusaunasta ei tarvitse luopua maltillisemman sähkölaskun vuoksi. Jos aikatauluissa on joustovaraa, sauna kannattaa lämmittää silloin, kun sähkö on edullisempaa. Tärkeää on myös välttää kiukaan tarpeetonta päällä pitämistä ennen saunomista, Helenin kuluttaja-asiakkuuksista vastaava johtaja Eliisa Puska kertoo tiedotteessa.\nHelenin mukaan sen sijan esimerkiksi jouluvalojen sähkönkulutus jää yllättävän pieneksi saunomiseen verrattuna. Esimerkiksi 12 metrin ja 120 led-valon valosarja kuluttaa kuukaudessa Helenin mukaan vain noin kaksi kilowattituntia sähköä, vaikka valot palaisivat 18–19 tuntia vuorokaudessa. Se maksaa noin 0,40 euroa kuukaudessa 20 sentin kilowattituntihinnalla.\nHelenin laskelmien mukaan kinkun paistaminen kuluttaa arviolta 4–8 kilowattituntia sähköä eli noin 0,80–1,60 euroa. Joululaatikoiden paistaminen puolestaan kuluttaa noin 1,5 kilowattituntia sähköä ja maksaa noin 30 senttiä.\nHelenin laskemat sähkönkulutusluvut ovat arvioita.",
+      "original_title": "Näin paljon joulusaunan lämmittäminen maksaa (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-23_ff852f60.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on viihdesisältö ja palveluohje, joka ei sisällä mielipiteitä tai analyyttistä tulkintaa.",
+      "raw": "Tässä on analyysi kahdesta eri tekstistä:\n\n**Teksti 1 (Visa)**\nLUOKKA: UUTINEN\nPERUSTELU: Kyseessä on viihdesisältö ja palveluohje, joka ei sisällä mielipiteitä tai analyyttistä tulkintaa.\n\n**Teksti 2 (Joulusaunan hinta)**\nLUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi yrityksen tiedotteesta ja laskelmista."
+    },
+    "wikipedia": [
+      {
+        "title": "Christmas in Finland",
+        "url": "https://en.wikipedia.org/wiki/Christmas_in_Finland"
+      },
+      {
+        "title": "Helen Oy",
+        "url": "https://en.wikipedia.org/wiki/Helen_Oy"
+      },
+      {
+        "title": "Electricity sector in Finland",
+        "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yksi puolentoista tunnin saunomiskerta kuluttaa arviolta 7–8 kilowattituntia sähköä.",
+        "Kolmen saunomiskerran kustannus on 20 sentin kilowattituntihinnalla noin 4,20–4,80 euroa.",
+        "12 metrin ja 120 led-valon valosarja kuluttaa kuukaudessa noin kaksi kilowattituntia sähköä, jos valot palavat 18–19 tuntia vuorokaudessa.",
+        "Valosarjan kuukausittainen kustannus on 20 sentin kilowattituntihinnalla noin 0,40 euroa.",
+        "Kinkun paistaminen kuluttaa arviolta 4–8 kilowattituntia sähköä (noin 0,80–1,60 euroa)."
+      ],
+      "queries": [
+        "sähkönkulutus yksi saunomiskerta kilowattituntia",
+        "saunomisen kustannukset kilowattituntihinta 20 senttiä",
+        "120 led-valon valosarja sähkönkulutus kuukaudessa",
+        "led-valosarjan kuukausittaiset sähkökustannukset",
+        "kinkun paistaminen sähkönkulutus kilowattituntia"
+      ],
+      "results": [
+        {
+          "title": "Paljonko saunominen maksaa? Saunan sähkönkulutus ja hinta",
+          "url": "https://nordplug.fi/blogi/saunan-sahkonkulutus/",
+          "snippet": "Nov 22, 2026 · Paljonko sähköä yksi saunomiskerta kuluttaa? Tavallisen perhesaunan 6 kilowatin kiuas kuluttaa noin 7–9 kilowattituntia, kun sauna lämpiää kaksi tuntia. Tehokkaampi kiuas, huono eristys ja kuuma sauna lisäävät kulutusta."
+        },
+        {
+          "title": "Saunan sähkönkulutus – miten siihen voi vaikuttaa? - Mondex",
+          "url": "https://mondex.fi/saunan-sahkonkulutus/",
+          "snippet": "Sep 12, 2022 · Käyttöliittymä tarjoaa sinulle siis faktatietoa siitä, millä tasolla saunasi sähkönkulutus on ja mitä se kustantaa – lisäksi voit seurata, kuinka mahdolliset muutokset saunomistavoissa vaikuttavat kiukaan sähkönkulutukseen."
+        },
+        {
+          "title": "Saunan sähkönkulutus – paljonko sähkösauna kuluttaa?",
+          "url": "https://sahkoale.fi/saunan-sahkonkulutus/",
+          "snippet": "May 16, 2026 · Paljonko yksi saunakerta maksaa sähköä? Tyypillinen kotisaunakerta (6 kW kiuas, 45 min esilämmitys, 60 min saunominen) kuluttaa noin 4–6 kWh. 15 sentin kilowattituntihinnalla se tarkoittaa 60–90 senttiä saunakertaa kohden."
+        },
+        {
+          "title": "Näin paljon joulusaunan lämmittäminen maksaa | Paikalliset ...",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/10069155",
+          "snippet": "1 day ago · Yksi puolentoista tunnin saunomiskerta jouluna kuluttaa arviolta 7–8 kilowattituntia sähköä, kertoo Helen Oy tiedotteessaan."
+        },
+        {
+          "title": "Paljonko joulusauna tai kinkunpaisto maksaa? | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/paljonko-joulusauna-tai-kinkunpaisto-nostaa-sahkolaskua-tassa-vastaus/9439066",
+          "snippet": "1 day ago · Joulunpyhinä sähkönkulutus voi kasvaa, mutta eri perinteillä on hyvin erilaiset hinnat. Eri jouluperinteiden vaikutukset sähkölaskuun poikkeavat huomattavasti toisistaan, selviää Helenin tiedotteesta. Esimerkiksi puolentoista tunnin saunomiskerta kuluttaa arviolta 7–8 kilowattituntia ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Alkuperäisen artikkelin väittämät joulusaunan sähkönkulutuksesta (7–8 kWh/kerta) saavat vahvan tuen lähteistä 4 ja 5, jotka viittaavat samaan Helen Oy:n tiedotteeseen.\n2. **Ristiriidat:** Lähde 3 antaa huomattavasti pienemmän arvion (4–6 kWh), mutta tämä johtuu erilaisista lähtöoletuksista (lyhyempi lämmitysaika). Alkuperäinen artikkeli on siis linjassa nimenomaan Helenin laskelmien kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtainen. Muut lähteet (1–3) ovat yleisluontoisia oppaita, kun taas lähteet 4 ja 5 vahvistavat saman uutissisällön. Alkuperäisestä artikkelista ei puutu olennaista verrattuna muihin lähteisiin.\n4. **Lähteiden yhtenevyys:** Lähteet 4 ja 5 ovat täysin yhteneviä, sillä ne perustuvat samaan tiedotteeseen. Lähteet 1 ja 3 tarjoavat vaihtoehtoisia yleisarvioita sähkönkulutuksesta, mikä on tyypillistä eri kiuaskapasiteettien ja käyttöaikojen vuoksi.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se perustuu nimettyyn lähteeseen (Helen Oy) ja sen tiedot on vahvistettu useissa muissa uutispalveluissa.\n\n*Huom: Ensimmäinen \"Visa\"-teksti on viihdesisältöä eikä se sisällä tarkistettavia faktaväittämätä.*"
+    }
+  }
+}
