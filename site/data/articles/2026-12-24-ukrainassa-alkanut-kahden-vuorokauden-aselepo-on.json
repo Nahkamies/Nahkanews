@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ukrainassa-alkanut-kahden-vuorokauden-aselepo-on",
+  "title": "Ukrainassa alkanut kahden vuorokauden aselepo on vähentänyt ilmahälytyksiä",
+  "summary": "Keskiviikkona alkanut kahden vuorokauden pituinen aselepo Venäjän ja Ukrainan välillä on johtanut rauhallisempaan yöhön, jolloin ilmahälytyksiä oli vain vähän poikkeuksellisia tapauksia lukuun ottamatta. Yhdysvaltain presidentti Donald Trump totesi Truth Social -palvelussa aselevon olevan merkittävä askel kohti sodan päättämistä ja rauhanprosessia. Trump odottaa sopimuksen noudattamista ja toivoo vastaavien aselevojen toteutuvan myös uudenvuoden ja ortodoksijoulun aikana.",
+  "created_at": "2026-12-24T18:06:06Z",
+  "date": "2026-12-24",
+  "time": "07:10",
+  "published_at": "2026-12-24T07:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_700de399.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "07:10",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290314410&src=rss",
+      "text": "Ukrainassa yö on sujunut pääosin rauhallisesti sen jälkeen, kun kahden vuorokauden pituiseksi tarkoitettu aselepo Venäjän kanssa alkoi myöhään keskiviikkona.\nUkrainan ilmahälytyskartan mukaan maan yllä ei ole tänä yönä nähty juuri muita hälytyksiä kuin pitkäaikaiset, jatkuvasti voimassa olevat hälytykset esimerkiksi Luhanskin alueella ja miehitetyn Krimin yllä.\nPoikkeuksina olivat lyhyt ilmahälytys Tshuhujivin alueella aamuyhden aikoihin sekä Donetskin ylle annettu ilmahälytys aamukolmen jälkeen.\nTrump: Odotan aselepoa noudatettavan\nYhdysvaltain presidentti Donald Trump omistamassaan viestipalvelu Truth Socialissa, että Ukrainassa alkanut aselepo on merkittävä askel kohti rauhaa ja sodan päättämistä.\nTrump sanoo odottavansa molemmilta osapuolilta aselevon noudattamista. Hän toivoo sitä, että myös uudenvuoden ja ortodoksijoulun aselevot onnistuvat, ja että niiden pohjalta rauhanprosessia voidaan jatkaa kohti sodan lopettamista.\nTrumpin mukaan kyseessä on ensimmäinen jouluaselepo, joka onnistuessaan olisi pisin pyhäpäivien aselepo Ukrainassa laajan sodan alettua lähes viisi vuotta sitten.",
+      "original_title": "Ukrainan yllä ei juuri ilmahälytyksiä aselevon alettua – Trump: Merkittävä askel kohti rauhaa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-24_700de399.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ajankohtaisista tapahtumista ja lainaa henkilöiden sanomisia ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ajankohtaisista tapahtumista ja lainaa henkilöiden sanomisia ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Ukrainassa on alkanut kahden vuorokauden pituiseksi tarkoitettu aselepo Venäjän kanssa.",
+        "Ukrainan ilmahälytyskartan mukaan yö sujui pääosin rauhallisesti, lukuun ottamatta jatkuvia hälytyksiä Luhanskin alueella ja Krimillä sekä lyhyitä hälytyksiä Tshuhujivin ja Donetskin alueilla.",
+        "Donald Trump on kirjoittanut Truth Socialissa, että aselepo on merkittävä askel kohti rauhaa ja sodan päättämistä.",
+        "Donald Trump odottaa molempien osapuolten noudattavan aselepoa.",
+        "Trumpin mukaan kyseessä on ensimmäinen jouluaselepo, joka olisi onnistuessaan pisin pyhäpäivien aselepo sodan alettua lähes viisi vuotta sitten."
+      ],
+      "queries": [
+        "Ukraine Russia ceasefire December 2024",
+        "Ukraine air raid alerts Luhansk Crimea Donetsk",
+        "Donald Trump Truth Social Ukraine ceasefire",
+        "Trump Ukraine Russia peace process",
+        "longest Christmas ceasefire Ukraine Russia war"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

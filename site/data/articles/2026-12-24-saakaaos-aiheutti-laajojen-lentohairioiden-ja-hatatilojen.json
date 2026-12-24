@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-saakaaos-aiheutti-laajojen-lentohairioiden-ja-hatatilojen",
+  "title": "Sääkaaos aiheutti laajojen lentohäiriöiden ja hätätilojen jouluna Pohjois-Amerikassa",
+  "summary": "Lumimyräkät ja tulvavaroitukset ovat aiheuttaneet merkittäviä lentoperuutuksia ja -myöhästymisiä Yhdysvaltojen pohjoisosissa sekä Kanadassa, ja New Jersey on julistanut hätätilan. Sääilmiöt vaikuttavat lähes 40 Yhdysvaltojen osavaltioon, ja etelässä on annettu tornadovaroituksia, joista yksi Texasissa johtui kuolemaan tiistai-iltana. Torstaina Flightawaren mukaan noin 1 600 lentoa myöhästyi ja yli 300 peruttiin. Meteorologien mukaan tilanne johtuu kylmien ja lämpimien ilmamassojen törmäämisestä, ja ilmastonmuutoksen katsotaan lisäävän tällaisten äärimmäisten sääilmiöiden yleisyyttä.",
+  "created_at": "2026-12-24T18:03:23Z",
+  "date": "2026-12-24",
+  "time": "19:30",
+  "published_at": "2026-12-24T19:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_021f78f6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290509917&src=rss",
+      "text": "Joulu ajautui kaaokseen USA:ssa ja Kanadassa\nVaikeat sääolosuhteet ovat aiheuttaneet lukuisten lentojen myöhästymisen tai peruuntumisen Pohjois-Amerikassa, BBC kertoo.\nMuun muassa lumimyräkät ovat vaikuttaneet joululiikenteeseen Yhdysvaltojen pohjoisosissa ja Kanadassa. New Yorkin, New Jerseyn ja Connecticutin osavaltioissa on tulvavaroitus. New Jerseyn osavaltio on julistanut hätätilan.\nYhdysvalloissa on torstaina myöhästynyt noin 1 600 lentoa ja lentoja on peruutettu yli 300, Flightaware-sivusto kertoo.\nYhdysvaltojen eteläisiin osavaltioihin taas on julistettu tornadovaroituksia. Tiistai-iltana tornado tappoi yhden naisen Texasin osavaltiossa.\nIlmamassat törmäävät\nSääkaaos vaikuttaa melkein 40 Yhdysvaltojen osavaltioon. BBC:n haastatteleman meteorologin mukaan rajut sääilmiöt ovat seurausta toisiinsa törmäävistä kylmistä ja lämpimistä ilmamassoista.\nBBC muistuttaa, että ilmastonmuutos tekee äärimmäisistä sääilmiöistä entistä tavallisempia.\nAtlantin toisella puolella Euroopassa sää on vuodenaikaan nähden lauha. Esimerkiksi eteläisessä Suomessa on plusasteita läpi joulun. Pohjois-Suomessa on pientä pakkasta.",
+      "original_title": "Joulu ajautui kaaokseen USA:ssa ja Kanadassa (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-24_021f78f6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti sääilmiöiden aiheuttamista häiriöistä viitaten ulkopuolisiin lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti sääilmiöiden aiheuttamista häiriöistä viitaten ulkopuolisiin lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "United States",
+        "url": "https://en.wikipedia.org/wiki/United_States"
+      },
+      {
+        "title": "Kanada",
+        "url": "https://en.wikipedia.org/wiki/Kanada"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "FlightAware",
+        "url": "https://en.wikipedia.org/wiki/FlightAware"
+      },
+      {
+        "title": "Energy in Monaco",
+        "url": "https://en.wikipedia.org/wiki/Energy_in_Monaco"
+      },
+      {
+        "title": "New York City",
+        "url": "https://en.wikipedia.org/wiki/New_York_City"
+      },
+      {
+        "title": "New Jersey",
+        "url": "https://en.wikipedia.org/wiki/New_Jersey"
+      },
+      {
+        "title": "Texas",
+        "url": "https://en.wikipedia.org/wiki/Texas"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lumimyräkät ovat aiheuttaneet lentojen myöhästymisiä ja peruutuksia Yhdysvaltojen pohjoisosissa ja Kanadassa.",
+        "New Yorkin, New Jerseyn ja Connecticutin osavaltioissa on tulvavaroitus ja New Jersey on julistanut hätätilan.",
+        "Yhdysvalloissa myöhästyi torstaina noin 1 600 lentoa ja yli 300 lentoa peruutettiin.",
+        "Texasin osavaltiossa kuoli tiistai-iltana yksi nainen tornadon seurauksena.",
+        "Sääkaaos vaikuttaa lähes 40 Yhdysvaltojen osavaltioon."
+      ],
+      "queries": [
+        "snowstorms flight delays cancellations US Canada",
+        "flood warning New York New Jersey Connecticut",
+        "New Jersey state of emergency flood",
+        "US flight delays cancellations Thursday",
+        "Texas tornado death Tuesday"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-anna-perho-kritisoi-hallinnon-kasvua-kuntalehden",
+  "title": "Anna Perho kritisoi hallinnon kasvua Kuntalehden artikkelissa",
+  "summary": "Kuntalehden 15. maaliskuuta 2026 julkaistussa jutussa esitellään suorapuheinen puhuja ja kolumnisti Anna Perho, joka ammentaa näkemyksiään ympäri Suomen järjestämillään puhujankeikoilla. Perho kritisoi artikkelissa hallinnon nykytilaa ja toteaa sen tuntuvan välillä \"itseään ruokkivalta hirviöltä\".",
+  "created_at": "2026-12-24T18:05:42Z",
+  "date": "2026-12-24",
+  "time": "17:00",
+  "published_at": "2026-12-24T17:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_83bda7a8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "17:00",
+      "url": "https://high.fi/rd.cfm?rid=1725&sid=3290504549&src=rss",
+      "text": "Uutiset\n”Välillä tuntuu, että hallinnosta on tullut itseään ruokkiva hirviö” – Anna Perho ei aina silittele Suomen muutoksia\nKuntalehden kolumnisti ammentaa kohtaamisista, joita syntyy puhujankeikoilla ympäri Suomea.\nTämä juttu julkaistiin alun perin 15.3.2026.\nAnna Perhon kerrotaan olevan suorapuheinen, hauska ja inspiroiva puhuja. Tämä on helppo uskoa. Helsingin ytimessä sijaitsevan kodin värikkäät tapetit ja rento sisustus istuvat kuvaan ihmisestä, joka ei pyri neutraaliin ulostuloon tai viileän etäiseen persoonaan.\nVälittömyys on ensimmäinen mielikuva, joka Perhosta tulee mieleen.",
+      "original_title": "”Välillä tuntuu, että hallinnosta on tullut itseään ruokkiva hirviö” – Anna Perho ei aina silittele Suomen muutoksia (Kuntalehti)",
+      "file": "highfikotimaa_2026-12-24_83bda7a8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on Kuntalehden kolumnistin kirjoitus, joka perustuu henkilökohtaisiin havaintoihin ja subjektiiviseen tulkintaan.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on Kuntalehden kolumnistin kirjoitus, joka perustuu henkilökohtaisiin havaintoihin ja subjektiiviseen tulkintaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Tarja Halonen",
+        "url": "https://en.wikipedia.org/wiki/Tarja_Halonen"
+      },
+      {
+        "title": "Eemeli Peltonen",
+        "url": "https://en.wikipedia.org/wiki/Eemeli_Peltonen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Anna Perho on Kuntalehden kolumnisti.",
+        "Anna Perho pitää puhujankeikkoja ympäri Suomea.",
+        "Artikkeli on julkaistu alun perin 15.3.2026.",
+        "Anna Perhon koti sijaitsee Helsingin ytimessä."
+      ],
+      "queries": [
+        "Anna Perho Kuntalehti kolumnisti",
+        "Anna Perho puhujankeikat Suomi",
+        "Anna Perho artikkeli 15.3.2026",
+        "Anna Perho asuinpaikka Helsinki"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

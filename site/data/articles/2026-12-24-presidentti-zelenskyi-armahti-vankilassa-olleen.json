@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-presidentti-zelenskyi-armahti-vankilassa-olleen",
+  "title": "Presidentti Zelenskyi armahti vankilassa olleen suomalaisen avustustyöntekijän",
+  "summary": "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän Roope Mustosen, joka vapautuu vankilasta jouluaattona. Mustonen oli tuomittu neljäksi vuodeksi vankeuteen toukokuussa 2025 tapahtuneesta liikenneonnettomuudesta Harkovan ja Pultavan välisellä tiellä, jossa kuoli Ukrainan turvallisuuspalvelun työntekijä. Armahdusta puolsivat useat suomalaiset ja ukrainalaiset poliitikot sekä Ukrainan asevoimien sotilas. Mustosen odotetaan palaavan Suomeen lähipäivinä.",
+  "created_at": "2026-12-24T18:04:10Z",
+  "date": "2026-12-24",
+  "time": "19:20",
+  "published_at": "2026-12-24T19:20:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-24_aaea652e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-24",
+      "time": "19:20",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290507356&src=rss",
+      "text": "Ukrainan presidentin Volodymyr Zelenskyin armahtama suomalainen avustustyöntekijä Roope Mustonen on päässyt pois vankilasta.\nYle kertoi keskiviikkona, että Mustosen asianajaja Myhailo Tarasenko hakee Mustosen pois vankilasta nyt jouluaattona.\nMustonen tuomittiin neljäksi vuodeksi vankilaan hänen törmättyään toukokuussa 2025 Harkovan ja Pultavan läheisellä tiellä autoaan ajoradalla tutkineeseen mieheen, joka kuoli saamiinsa vammoihin myöhemmin sairaalassa.\nMies oli töissä Ukrainan turvallisuuspalvelussa, ja leski on päällikkötuomari harkovalaisessa tuomioistuimessa.\nEilen keskiviikkona Yle kertoi, että Zelenskyi on armahtanut Mustosen.\nArmahdusta puolsivat useat suomalaiset ja ukrainalaiset poliitikot sekä Ukrainan asevoimien sotilas.\nSuomeen Mustonen saattaa päästä jo lähipäivinä.\nMustosen vapautumisesta vankilasta ovat kertoneet useat tiedotusvälineet, myös muun muassa Helsingin Sanomat.",
+      "original_title": "HS: Zelenskyin armahtama suomalainen avustustyöntekijä pääsi pois vankilasta (Yle)",
+      "file": "highfiukraina_2026-12-24_aaea652e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tapahtumista, joka perustuu muiden tiedotusvälineiden lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tapahtumista, joka perustuu muiden tiedotusvälineiden lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän Roope Mustosen.",
+        "Roope Mustonen on päässyt pois vankilasta.",
+        "Roope Mustonen tuomittiin neljäksi vuodeksi vankilaan törmättyään autollaan mieheen, joka kuoli vammoihinsa.",
+        "Onnettomuudessa kuollut mies työskenteli Ukrainan turvallisuuspalvelussa.",
+        "Kuolleen miehen leski on päällikkötuomari harkovalaisessa tuomioistuimessa."
+      ],
+      "queries": [
+        "Volodymyr Zelenskyi Roope Mustonen pardon",
+        "Roope Mustonen released from prison Ukraine",
+        "Roope Mustonen car accident sentence Ukraine",
+        "Roope Mustonen Ukraine security service accident",
+        "Kharkiv court chief judge Roope Mustonen case"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
