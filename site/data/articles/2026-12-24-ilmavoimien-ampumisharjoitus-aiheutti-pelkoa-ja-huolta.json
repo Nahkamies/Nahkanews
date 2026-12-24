@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilmavoimien-ampumisharjoitus-aiheutti-pelkoa-ja-huolta",
+  "title": "Ilmavoimien ampumisharjoitus aiheutti pelkoa ja huolta Pyhäjärvellä ja Havukkamäellä",
+  "summary": "Ilmavoimien keskiviikkona toteuttama ilma-aluksen alas ampumiseen liittyvä operaatio on aiheuttanut paikallisten asukkaiden keskuudessa Pyhäjärvellä ja Havukkamäellä voimakasta ahdistusta ja pelkoa. Alueen asukkaat ovat ilmaisseet huolensa sodan uhasta operaation seurauksena.",
+  "created_at": "2026-12-24T10:06:07Z",
+  "date": "2026-12-24",
+  "time": "11:25",
+  "published_at": "2026-12-24T11:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_2974fb1a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "11:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290382026&src=rss",
+      "text": "Kotimaa Ilmavoimien ampumisoperaatio säikäytti paikalliset – ”Ahdistaa ja pelottaa” Pyhäjärvellä paikalliset ovat huolissaan sodan uhasta Ilmavoimien keskiviikkoisen operaation jälkeen. Iltalehti kysyi Pyhäjärvellä ja Havukkamäen paikallisten ajatuksia ilma-aluksen alas ampumisesta. Kaisa Vehkalahti Anniina Nikander Kaisa Vehkalahti Tänään klo 11:22 Siirry keskusteluun",
+      "original_title": "Ilmavoimien ampumis­operaatio säikäytti paikalliset – ”Ahdistaa ja pelottaa” (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_2974fb1a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta operaatiosta ja välittää paikallisten ihmisten kokemuksia ja tunteita neutraalisti ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta operaatiosta ja välittää paikallisten ihmisten kokemuksia ja tunteita neutraalisti ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat toteuttivat ampumisoperaation keskiviikkona.",
+        "Operaatiossa ammuttiin ilma-alus alas.",
+        "Operaatio tapahtui Pyhäjärven ja Havukkamäen alueella.",
+        "Paikalliset asukkaat ovat huolissaan sodan uhasta operaation jälkeen."
+      ],
+      "queries": [
+        "Ilmavoimat ampumisoperaatio keskiviikko",
+        "Ilmavoimat ilma-alus alas",
+        "ampumisoperaatio Pyhäjärvi Havukkamäki",
+        "Pyhäjärvi Havukkamäki sodan uhka asukkaat"
+      ],
+      "results": [
+        {
+          "title": "Ilmavoimien ampumisoperaatio säikäytti paikalliset ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/af53c672-7f66-4c35-ad64-ebfcc72670f5",
+          "snippet": "10 hours ago · Ilmavoimien ampumisoperaatio säikäytti paikalliset – ”Ahdistaa ja pelottaa” Pyhäjärvellä paikalliset ovat huolissaan sodan uhasta Ilmavoimien keskiviikkoisen operaation jälkeen."
+        },
+        {
+          "title": "Ilmavoimat ampui keskiviikkona alas todennäköisen droonin tai ...",
+          "url": "https://www.facebook.com/iltasanomat/videos/ilmavoimat-ampui-keskiviikkona-alas-todennäköisen-droonin-tai-ohjuksen-havukkamä/1740439637716251/",
+          "snippet": "1 day ago · Ilmavoimat ampui keskiviikkona alas todennäköisen droonin tai ohjuksen Havukkamäellä Pohjois-Pohjanmaalla. Puolustusvoimat ei kommentoinut tiedotustilaisuudessa sitä, mistä Suomen itärajan ylittänyt..."
+        },
+        {
+          "title": "Uutiskatsaus – keskiviikko 23.12.2026 – Ilmavoimat ampui alas ...",
+          "url": "https://ohotv.fi/2026/12/23/uutiskatsaus-keskiviikko-23-12-2026-ilmavoimat-ampui-alas-epaillyn-droonin-nuorten-tyottomyys-ennatyskorkealla/",
+          "snippet": "1 day ago · Uutiskatsaus – keskiviikko 23.12.2026 Max Thompson Kotimaa: Ilmavoimat ampui alas epäillyn droonin Suomen ilmavoimien F/A-18 Hornet ampui alas todennäköisen miehittämättömän ilma-aluksen (droonin tai ohjuksen) tänään noin kello 11.55 Havukkamäen alueella, noin 20 km Pihtiputaalta koilliseen."
+        },
+        {
+          "title": "Ilmavoimien harjoitustoiminta - Ilmavoimat",
+          "url": "https://ilmavoimat.fi/harjoitukset",
+          "snippet": "Nov 11, 2026 · Tältä sivulta löydät ajantasaisen tiedon ilmavoimien harjoituksista Suomessa ja kansainvälisessä toimintaympäristössä."
+        },
+        {
+          "title": "Ilmavoimien tapahtumat - Ilmavoimat",
+          "url": "https://ilmavoimat.fi/fi/ajankohtaista/tapahtumat",
+          "snippet": "Ilmavoimien tapahtumasivulla kerrotaan ajankohtaisista tapahtumista, kuten lentonäytöksistä, vala- ja vakuutustilaisuuksista sekä yleisötilaisuuksista."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 tukevat väittämää ilmavoimien keskiviikkisesta ampumisoperaatiosta Havukkamäen alueella sekä paikallisten kokemasta pelosta ja huolesta.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin lyhyt ja jättää pois keskeiset yksityiskohdat, jotka löytyvät lähteistä 2 ja 3: kohteen oli todennäköisesti drooni tai ohjus, se ylitti itärajan, ampujana oli F/A-18 Hornet ja tapahtuma-aika oli noin klo 11.55.\n4. **Lähteiden yhtenevyys:** Lähteet 1–3 ovat keskenään yhteneviä ja kuvaavat samaa tapahtumaa. Lähteet 4 ja 5 ovat yleisiä tiedotussivuja, jotka eivät liity suoraan tähän tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta se on vain lyhyt tiivistelmä tai uutisvirran katkelma. Se ei tarjoa kattavaa tietoa tapahtumasta, vaan keskittyy paikallisten tunteisiin. Kaikki sen sisältämät väittämät on vahvistettu muista lähteistä."
+    }
+  }
+}

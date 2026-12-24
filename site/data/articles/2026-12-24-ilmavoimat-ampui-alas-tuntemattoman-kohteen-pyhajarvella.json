@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilmavoimat-ampui-alas-tuntemattoman-kohteen-pyhajarvella",
+  "title": "Ilmavoimat ampui alas tuntemattoman kohteen Pyhäjärvellä",
+  "summary": "Ilmavoimien Hornet-hävittäjä ampui keskiviikkona kello 11.53 alas Venäjän rajan yli kaakon suunnasta tulleen kohteen Pyhäjärven Havukkamäellä. Kohde oli saapunut Suomen ilmatilaan kello 11.18, ja se tuhottiin AIM-120 AMRAAM -tutkaohjuksella. Puolustusvoimat ja poliisi tutkivat parhaillaan, oliko kyseessä drooni vai ohjus, mutta kohteen alkuperää tai tarkoitusta ei vielä tiedetä. Asiantuntija Henri Vanhanen arvioi kohteen olevan mahdollisesti Ukrainasta harhautunut drooni. Rajavartiolaitos tutkii tapausta alueloukkauksena, eikä tilanteesta annettu vaaratiedotetta, koska se ei uhannut ihmisten henkeä tai terveyttä.",
+  "created_at": "2026-12-24T10:07:12Z",
+  "date": "2026-12-24",
+  "time": "11:20",
+  "published_at": "2026-12-24T11:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_f66f0e42.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "11:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290381337&src=rss",
+      "text": "Puolustusvoimilla ei ole vielä varmuutta siitä, onko Pyhäjärvelle Havukkamäkeen keskiviikkona alas ammuttu kohde drooni vai ohjus.\nNäin kertoo Pääesikunnan viestintäasiantuntija Henrik Gahmberg. Poliisi kertoi aiemmin jouluaattoaamuna löytäneensä alas ammutun kohteen, jota se parhaillaan tutkii.\nGahmbergilla ei myöskään ole tietoa siitä, kuinka pahoin kohde on vaurioitunut.\n– Kun se on tutkittu, kerromme sitten, mitä siitä on kerrottavaa.\nTurvallisuuspolitiikan asiantuntija Henri Vanhanen arvioi keskiviikkona IS:lle, että Havukkamäellä keskiviikkona alas ammuttu kohde olisi drooni, ei ohjus.\n– Kun otetaan huomioon matka, jonka se on edennyt rajalta putoamispaikkaan, on syytä epäillä, että se on drooni, ei ohjus eikä varsinkaan ballistinen ohjus, hän sanoi.\n– En ole itse sitä mieltä, että drooni olisi tullut välttämättä Venäjältä. Tiedämme, että se on tullut sieltä suunnalta, näin Rajavartiolaitos ilmoitti.\nHän muistuttaa, että se ei vielä tarkoita automaattisesti, että kysymys olisi venäläisestä droonista.\n– Todennäköisempi selitys mielestäni on, että se on Ukrainasta harhautunut drooni.\nDrooni tai ohjus saapui Suomen ilmatilaan kaakon suunnasta keskiviikkona kello 11.18. Ilmavoimien komentaja Timo Herranen vahvisti keskiviikon tiedotustilaisuudessa, että kohde tuli Venäjän rajan yli Suomeen.\nHän ei ottanut kantaa siihen, minkä valtion esine alas ammuttu kohde oli ja oliko se eksynyt reitiltään vai lentänyt tarkoituksella Suomeen.\nIlmavoimat seurasi kohdetta Hornet-hävittäjillä ja ampui sen alas kello 11.53 Pyhäjärven Havukkamäellä. Hävittäjä ampui kohteen alas AIM-120 AMRAAM -tutkaohjuksella.\nYlen verifiointitiimin tekemän arvion mukaan drooni tai ohjus olisi lentänyt arviolta 380–630 kilometrin tuntinopeudella. Laskelma sisältää useita epävarmuuksia, koska avoimia kysymyksiä on paljon.\nPuolustusvoimien mukaan kohde tuhottiin alueella, jossa siitä aiheutui mahdollisimman vähän vaaraa. Rajavartiolaitos tutkii asiaa tällä hetkellä alueloukkauksena.\nSisäministeriön mukaan vaaratiedotetta ei annettu, koska tilanne ei Puolustusvoimien arvion mukaan uhannut ihmisten henkeä tai terveyttä. Viranomaiset ovat toistuvasti korostaneet, ettei Suomeen tai suomalaisiin kohdistu välitöntä sotilaallista uhkaa.",
+      "original_title": "Alas ammuttu kohde on yhä mysteeri – tämä siitä tiedetään (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_f66f0e42.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tapahtumien kulusta ja lainaa viranomaisten sekä asiantuntijan näkemyksiä ilman toimittajan omaa tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tapahtumien kulusta ja lainaa viranomaisten sekä asiantuntijan näkemyksiä ilman toimittajan omaa tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Helsinki Pride",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Pride"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kohde ammuttiin alas Pyhäjärven Havukkamäellä keskiviikkona kello 11.53.",
+        "Kohde saapui Suomen ilmatilaan kaakon suunnasta Venäjän rajan yli kello 11.18.",
+        "Ilmavoimat ampui kohteen alas Hornet-hävittäjällä käytäen AIM-120 AMRAAM -tutkaohjusta.",
+        "Poliisi on löytänyt alas ammutun kohteen ja tutkii sitä.",
+        "Ylen verifiointitiimin arvion mukaan kohteen tuntinopeus oli noin 380–630 kilometriä."
+      ],
+      "queries": [
+        "Pyhäjärvi Havukkamäki ammuttiin alas keskiviikko",
+        "kohde Suomen ilmatilaan Venäjän rajalta 11.18",
+        "Ilmavoimat Hornet AIM-120 AMRAAM ammuttiin alas",
+        "poliisi tutkii alas ammutun kohteen Pyhäjärvi",
+        "Yle verifiointitiimi kohteen nopeus 380-630 km/h"
+      ],
+      "results": [
+        {
+          "title": "Itärajan yli lensi tunnistamaton kohde – Ilmavoimat ampui ...",
+          "url": "https://www.paivanlehti.fi/itarajan-yli-lensi-tunnistamaton-kohde-ilmavoimat-ampui-ilma-aluksen-alas-tutkaohjuksella/",
+          "snippet": "1 day ago · ALUELOUKKAUS Ilmavoimat havaitsi ja otti seurantaan Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen ja käytti torjuntatulta kohteeseen. Kohde tuli Suomen ilmatilaan itärajan yli klo 11.18. Ilmavoimien hävittäjät olivat paikalla, ja kohde otettiin välittömästi seurantaan."
+        },
+        {
+          "title": "Alas ammuttu kohde oli drooni tai ohjus - Verkkouutiset",
+          "url": "https://www.verkkouutiset.fi/a/suomessa-alas-ammuttu-kohde-saattoi-olla-ohjus/",
+          "snippet": "1 day ago · Herrasen mukaan kohde saapui Suomen ilmatilaan Venäjän suunnasta itärajan yli. Ilmavoimat ei toistaiseksi ota kantaa siihen, minkä maan kohteesta oli kyse tai oliko se saapunut Suomen ilmatilaan tarkoituksellisesti. Ilmavoimat ei myöskään ota tässä vaiheessa kantaa siihen, sisälsikö kohde räjähteitä."
+        },
+        {
+          "title": "Kohde tuli Suomen ilmatilaan itärajan yli klo 11.18 ...",
+          "url": "https://x.com/PenttiPerttula/status/2135757074252321040",
+          "snippet": "PenttiPerttula (Pentti Perttula). 1 likes 1 replies. Kohde tuli Suomen ilmatilaan itärajan yli klo 11.18. Ilmavoimien hävittäjät olivat paikalla, ja kohde ..."
+        },
+        {
+          "title": "Pyhäjärven drooni: kohde tuli Venäjän suunnasta - Suomenmaa.fi",
+          "url": "https://www.suomenmaa.fi/uutiset/pyhajarven-drooni-venajan-suunnast/",
+          "snippet": "1 day ago · Kotimaa Suomen Ilmavoimien keskiviikkona alas ampuma tunnistamaton lentävä kohde saapui Suomen ilmatilaan Venäjän suunnasta. Asiasta kertoi Ilmavoimien komentaja, kenraalimajuri Timo Herranen Puolustusvoimien tiedotustilaisuudessa Tikkakoskella. Puolustusvoimilla ei ole vielä varmuutta siitä, millainen kohde oli kyseessä."
+        },
+        {
+          "title": "Kello 11.18 itärajan yli lensi tuntematon esine – 35 ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012501376.html",
+          "snippet": "1 day ago · Kello 11.18 Kohde tulee Suomen ilmatilaan itärajan yli kaakon suunnasta. Valvontalennolla olleet Ilmavoimien F/A-18 Hornet -hävittäjät ottavat kohteen välittömästi seurantaan. Samalla minuutilla Venäjällä Suomen itärajan vastaisen Leningradin alueen kuvernööri Aleksandr Drozdenko kertoo, että alueella vallinnut ohjusuhka on ohi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n**1. Tukea saavat väittämät:**\nLähteet vahvistavat kohteen saapuneen Suomeen itärajan yli (Venäjän suunnasta/kaakosta) klo 11.18. Myös tieto siitä, että Ilmavoimien Hornet-hävittäjät seurasivat kohdetta ja että Puolustusvoimilla ei ole vielä varmuutta kohteen tyypistä, saa tukea lähteistä.\n\n**2. Ristiriidat:**\nLöydetyissä lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista kaikkia yksityiskohtia (kuten tarkkaa putoamispaikkaa Havukkamäellä, käytettyä ohjustyyppiä tai Ylen nopeusarviota).\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu Lähde 5:ssä mainittu tieto Leningradin alueen kuvernöörin ilmoituksesta, jonka mukaan alueen ohjusuhka päättyi samanaikaisesti kohteen saapumisen kanssa.\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat keskenään hyvin yhteneviä ja tukevat toisiaan tapahtumien kulun ja aikataulun osalta.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on erittäin luotettava. Se perustuu viranomaistietoihin ja asiantuntija-arvioihin, ja sen keskeiset faktat (aika, suunta, toimijat) täsmäävät muiden lähteiden kanssa. Artikkeli on yksityiskohtaisempi kuin lyhyet uutiskatkelmat."
+    }
+  }
+}

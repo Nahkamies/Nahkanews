@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-salatut-elamat-nayttelijoiden-tuloissa-on-suuria-eroja",
+  "title": "Salatut elämät -näyttelijöiden tuloissa on suuria eroja",
+  "summary": "Ilta-Sanomien selvityksen mukaan Salatut elämät -sarjan näyttelijöiden verotettavissa ansiotuloissa on huomattavia eroja. Tulokärjessä on näyttelijä, joka tienasi yli 130 000 euroa, kun taas osan näyttelijöistä tuloiksi jäi vain muutamia tuhansia euroja tai vähemmän. Artikkelissa nostetaan esiin myös tapauksia, joissa näyttelijän tulot ovat kasvaneet moninkertaisesti tai ylittäneet sarjan konkareiden tienestit.",
+  "created_at": "2026-12-24T10:10:10Z",
+  "date": "2026-12-24",
+  "time": "11:05",
+  "published_at": "2026-12-24T11:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_284f5c91.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3290377541&src=rss",
+      "text": "IS:n selvityksessä paljastuu yllätyksiä niin sarjan konkareiden kuin uudempien kasvojenkin tuloista. Yksi näyttelijä jätti taakseen jopa sarjan pitkäaikaiset tähdet, toinen yli kymmenkertaisti tienestinsä.\nSalatut elämät -näyttelijöiden tienesteissä on huomattavia eroja. Suosikkisarjan tulokärjessä komeilee yli 130 000 euroa tienannut tähti, kun taas joidenkin näyttelijöiden verotettavat ansiotulot jäivät vain muutamaan tuhanteen euroon tai sen alle.\nJutussa oleva taulukko näyttää, miten suosikkisi tienasi.",
+      "original_title": "Salkkarit-tähtien tuloissa valtavat erot – yksi tienasi yli 130 000 euroa, toisella hurja tuloloikka (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-24_284f5c91.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti verotietojen perusteella tehdyn selvityksen tuloksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti verotietojen perusteella tehdyn selvityksen tuloksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Salatut elämät",
+        "url": "https://en.wikipedia.org/wiki/Salatut_el%C3%A4m%C3%A4t"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Salatut elämät -näyttelijöiden tienesteissä on huomattavia eroja.",
+        "Yksi sarjan näyttelijöistä on tienannut yli 130 000 euroa.",
+        "Joidenkin näyttelijöiden verotettavat ansiotulot ovat jääneet muutamaan tuhanteen euroon tai sen alle.",
+        "Yksi näyttelijöistä on yli kymmenkertaistanut tienestinsä."
+      ],
+      "queries": [
+        "Salatut elämät näyttelijöiden tulot",
+        "Salatut elämät näyttelijä 130 000 euroa",
+        "Salatut elämät näyttelijöiden verotettavat ansiotulot"
+      ],
+      "results": [
+        {
+          "title": "Luettelo televisiosarjan Salatut elämät henkilöistä – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Luettelo_televisiosarjan_Salatut_elämät_henkilöistä",
+          "snippet": "Tämä on luettelo suomalaisen televisiosarjan Salatut elämät nykyisistä henkilöistä. Sarjasta poistuneet henkilöt on lueteltu artikkelissa Luettelo televisiosarjan Salatut elämät poistuneista henkilöistä."
+        },
+        {
+          "title": "Salatut elämät näyttelijät 2026 ja joulutauko - kulissit.fi",
+          "url": "https://kulissit.fi/salatut-elamat-uudet-nayttelijat-2026/",
+          "snippet": "Nov 26, 2026 · Emma Nopanen palasi Nella Tammisen rooliin Salatut elämät -sarjassa marraskuussa 2026 oltuaan poissa Pihlajakadulta kesästä 2025 lähtien. Kuva: MTV. Pihlajakadulle palasi marraskuussa kaksi katsojille tuttua hahmoa: Emma Nopasen esittämä Nella Tamminen ja Rantabaarista siirtynyt Eemeli."
+        },
+        {
+          "title": "Salatut elämät -näyttelijöiden tulot julki - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/edff5905-614d-4b50-b7b6-f81ac9aba816",
+          "snippet": "Nov 9, 2022 · Iltalehti kokosi yhteen Salatut elämät -sarjan näyttelijöiden tulotiedot viime vuodelta."
+        },
+        {
+          "title": "Näin tienaavat Salatut elämät -näyttelijät | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/nain-tienaavat-salatut-elamat-nayttelijat/2976366",
+          "snippet": "Nov 1, 2011 · Kovimmat tulot ansaitsi Salkkari-Seppoa näyttelevä Jarmo Koski, joka ylsi 104 744 euron ansiotuloihin. Toinen legendaarinen Salkkaritähti Esko Koveron palkkapussiin ropisi 96 729 euroa."
+        },
+        {
+          "title": "Salatut elämät uudet näyttelijät 2026 – kauden muutokset",
+          "url": "https://rooleissalistat.com/salatut-elamat-uudet-nayttelijat-2026/",
+          "snippet": "Jul 13, 2026 · Ketkä ovat Salatut elämät uudet näyttelijät vuonna 2026? Tammikuussa 2026 sarjaan tulivat Jenna Haarla (Eveline Tainio), Elias Önlen (Aslan Nummi) ja Lumo Levy (Kaspian Nummi)."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään lähteistä ei suoraan tue artikkelin väitettä yli 130 000 euron tuloista. Lähde 3 vahvistaa kuitenkin, että näyttelijöiden tulotiedot on julkaistu ja koottu mediassa.\n2. **Ristiriidat:** Lähde 4 (vuodelta 2011) mainitsee korkeimmaksi tuloksi noin 105 000 euroa, mikä on vähemmän kuin artikkelin väittämä 130 000 euroa. On kuitenkin huomioitava, että lähteet ovat eri vuosilta.\n3. **Puutteet:** Alkuperäinen artikkeli on tiivistelmä, josta puuttuvat konkreettiset nimet ja tarkka vuosi, jolta tulot ovat peräisin. Muut lähteet keskittyvät näyttelijäluetteloihin ja roolimuutoksiin (2026).\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne käsittelevät eri asioita (tulot vs. näyttelijälistat) ja eri aikakausia (2011, 2022, 2026).\n5. **Yleisarvio:** Artikkelia on vaikea todentaa annettujen lähteiden perusteella. Se viittaa Ilta-Sanomisen selvitykseen, jota ei ole mukana lähteissä. Koska lähteiden aikajänne on ristiriitainen (sisältää tulevaisuuden päivämääriä kuten 2026), aineiston luotettavuus on kyseenalainen. Artikkeli vaikuttaa tyypilliseltä viihdeuutisen klikkiotsikolta."
+    }
+  }
+}

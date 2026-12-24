@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-kuusivuotias-varpu-kysyi-ylen-joulupukin-kuumassa",
+  "title": "Kuusivuotias Varpu kysyi Ylen Joulupukin kuumassa linjassa joulupukin samankaltaisuudesta eri maissa",
+  "summary": "Englannin Oxfordissa asuva 6-vuotias Varpu soitti Ylen Joulupukin kuuma linja -lähetykseen ja kysyi, onko joulupukki sama Englannissa ja Suomessa. Joulupukki vastasi, että kyseessä on loppujen lopuksi sama hahmo, vaikka hän voi näyttää tilanteesta riippuen erilaiselta. Pukki selitti asian kuuluvan joulun taikaan ja salaperäisyyteen sekä kertoi tarvitsevansa apulaisia liikkumiseen eri puolilla maailmaa.",
+  "created_at": "2026-12-24T10:04:08Z",
+  "date": "2026-12-24",
+  "time": "11:40",
+  "published_at": "2026-12-24T11:40:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_633200cd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "11:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290386220&src=rss",
+      "text": "Viihdeuutiset\nVarpu, 6, esitti joulupukille tiukan kysymyksen\nJoulupukin kuumassa linjassa Varpu esitti pukille tärkeän kysymyksen.\nYlen Joulupukin kuuma linja -lähetykseen soitti Englannissa Oxfordissa asuva Varpu, 6, jolla oli esittää pukille tiukka kysymys.\n– Onko se sama joulupukki Englannissa ja Suomessa? Hän kysyi lähetyksessä.\nJoulupukki antoi viisaan vastauksen.\n– Kyllä se on sama, pukki kertoi.\n– Se voi olla vähän erilainen, se riippuu vähän tilanteesta. Mutta kyllä se on loppujen lopuksi ihan sama.\nPukin mukaan tämä on osa joulun taikaa, ja mukana on myös ripaus salaperäisyyttä.\n– Joulupukilla on myös monia apulaisia. Niitä tarvitaan, kun täytyy liikkua niin monessa paikassa, hän selitti.",
+      "original_title": "Varpu, 6, esitti joulupukille tiukan kysymyksen (Iltalehti)",
+      "file": "highfiviihde_2026-12-24_633200cd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Varpu Lindström",
+        "url": "https://en.wikipedia.org/wiki/Varpu_Lindstr%C3%B6m"
+      },
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "6-vuotias Varpu soitti Ylen Joulupukin kuuma linja -lähetykseen.",
+        "Varpu asuu Englannissa Oxfordissa.",
+        "Varpu kysyi lähetyksessä, onko Englannin ja Suomen joulupukki sama henkilö.",
+        "Joulupukki vastasi lähetyksessä, että kyseessä on sama joulupukki.",
+        "Joulupukki kertoi lähetyksessä, että hänellä on apulaisia."
+      ],
+      "queries": [
+        "Yle Joulupukin kuuma linja Varpu",
+        "Varpu Oxford Englanti Joulupukki",
+        "Englannin ja Suomen joulupukki sama henkilö"
+      ],
+      "results": [
+        {
+          "title": "Joulupukki - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joulupukki",
+          "snippet": "The name joulupukki literally means 'Christmas goat' or ' Yule goat ' in Finnish; the word pukki comes from the Old Swedish word bukker, a cognate of English \"buck\", meaning 'billy-goat'."
+        },
+        {
+          "title": "Joulupukki – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Joulupukki",
+          "snippet": "Joulupukki (nimi voidaan kirjoittaa pienellä tai isolla alkukirjaimella [1]) on myyttinen hyvä ja kiltti mieshahmo, joka tuo jouluna lahjoja. [2] Sanalla viitataan myös hahmoa toimenaan esittäviin henkilöihin."
+        },
+        {
+          "title": "Varpu, 6, esitti joulupukille tiukan kysymyksen - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/a0a90418-9800-4f01-af4b-c41024ab5362",
+          "snippet": "10 hours ago · Ylen Joulupukin kuuma linja -lähetykseen soitti Englannissa Oxfordissa asuva Varpu, 6, jolla oli esittää pukille tiukka kysymys. – Onko se sama joulupukki Englannissa ja Suomessa? Hän kysyi lähetyksessä. Joulupukki antoi viisaan vastauksen. – Kyllä se on sama, pukki kertoi. – Se voi ..."
+        },
+        {
+          "title": "Englantilainen joulu – Merry Christmas! | Oppiminen | YleVarpunen jouluaamuna - YouTubejoulupukki englanniksi - Sanakirja.org käännösjoulupukki - English translation – LingueeJoulupukki – Wikipedia",
+          "url": "https://yle.fi/a/20-152731",
+          "snippet": "Dec 5, 2014 · Englantilaisille tärkeintä joulussa on kiireetön yhdessä vietetty aika. Aattona pistäydytään markkinoilla tai pubissa joulusiiderillä ja joulupäivänä syödään tuhti kalkkuna-ateria. Englannissa joulua on juhlittu vuoden vaihteen tienoilla jo noin tuhat vuotta. Säv. Otto Kotilainen (1913)San. Zacharias TopeliusSuom. K. A. HougbergLaulu ja urut: Pasi Mustonen.Orkesterisäestys perustuu Joulupukki-lehden vuoden 1913 nu... joulupukki englanniksi ... Määritelmät Substantiivi joulun perint"
+        },
+        {
+          "title": "Varpunen jouluaamuna - YouTubejoulupukki englanniksi - Sanakirja.org käännösjoulupukki - English translation – LingueeJoulupukki – Wikipedia",
+          "url": "https://www.youtube.com/watch?v=-xDs4PAm5MA",
+          "snippet": "Säv. Otto Kotilainen (1913)San. Zacharias TopeliusSuom. K. A. HougbergLaulu ja urut: Pasi Mustonen.Orkesterisäestys perustuu Joulupukki-lehden vuoden 1913 nu... joulupukki englanniksi ... Määritelmät Substantiivi joulun perinteisiin kuuluva hahmo, joka tuo kilteille lapsille lahjoja Many translated example sentences containing \"joulupukki\" – English-Finnish dictionary and search engine for English translations. Joulupukki (nimi voidaan kirjoittaa pienellä tai isolla alkukirjaimella [1]) on myytt"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 3 (Iltalehti) tukee lähes sanasta sanaan kaikkia artikkelin väittämät: Varpu (6 v, Oxford) soitti Ylen ”Joulupukin kuuma linja” -lähetykseen, kysyi pukin samasta henkilöstä Englannissa ja Suomessa, ja sai vastaukseksi, että kyseessä on sama pukki, jolla on apulaisia.\n2. **Ristiriidat:** Artikkelin ja lähteiden välillä ei ole ristiriitoja.\n3. **Puutteet:** Alkuperäinen artikkeli on tiivistelmä. Muut lähteet (1, 2, 4, 5) tarjoavat yleistä taustatietoa joulupukin etymologiasta ja englantilaisista jouluperinteistä, mutta nämä eivät liity itse uutisjutun tapahtumiin.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä. Lähde 3 on uutisartikkeli samasta tapahtumasta, kun taas muut ovat yleistietolähteitä (Wikipedia, sanakirjat), jotka eivät ristiriidaksi joudu uutisen kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä se on suoraan kopioitu tai tiivistetty tunnetun uutislähteen (Iltalehti) raportoinnista."
+    }
+  }
+}

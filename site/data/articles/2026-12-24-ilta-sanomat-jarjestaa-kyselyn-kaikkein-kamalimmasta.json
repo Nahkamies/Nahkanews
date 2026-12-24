@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilta-sanomat-jarjestaa-kyselyn-kaikkein-kamalimmasta",
+  "title": "Ilta-Sanomat järjestää kyselyn kaikkein kamalimmasta joululaulusta",
+  "summary": "Ilta-Sanomat on julkaissut lukijakyselyn, jossa pyydetään nimeämään ja äänestämään kaikkein inhokkeimmaksi koettua joululaulua. Kyselyssä on valmiina lista tunnetuista joulukappaleista, mutta lukijat voivat myös ehdottaa omia vaihtoehtojaan lomakkeen kautta.",
+  "created_at": "2026-12-24T10:09:13Z",
+  "date": "2026-12-24",
+  "time": "11:05",
+  "published_at": "2026-12-24T11:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_94d20a33.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3290377540&src=rss",
+      "text": "Kaikille joulun aika ei ole silkkaa juhlaa.\nSyitä on tietenkin monia. Yksi sellainen voisi olla musiikki.\nOn monia klassikoita, jotka saavat toisten joulumielen pakkasen puolelle jo ensikuulemalta. Ja hartaimmatkin virret alkavat jurppia, kun niille saa adventtisohjossa riittämiin altistua.\nPientä lievitystä tuskaan tuo tämä IS:n kysely.\nNyt saat luvan kanssa kertoa, mikä joululaulu on kaikkein kauhein – mikä saa juuri sinut tuhahtamaan, että humpuukia koko touhu!\nKeräsimme alle tunnettuja ja kenties mielipiteitä jakavia jouluralleja, joista voit äänestää.\nJos jokin ilmiselvä inhokki mielestäsi puuttuu, täydennä kernaasti listaa jutun lopussa olevan lomakkeen avulla.",
+      "original_title": "Mikä on kaikkein kamalin joululaulu? Äänestä! (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-24_94d20a33.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kirjoitettu subjektiivisella ja provosoivalla tyylillä, ja se perustuu lukijoiden mielipiteiden kysymiseen ja henkilökohtaisiin mieltymyksiin.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kirjoitettu subjektiivisella ja provosoivalla tyylillä, ja se perustuu lukijoiden mielipiteiden kysymiseen ja henkilökohtaisiin mieltymyksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      },
+      {
+        "title": "Sylvias hälsning från Sicilien",
+        "url": "https://en.wikipedia.org/wiki/Sylvias_h%C3%A4lsning_fr%C3%A5n_Sicilien"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilta-Sanomat on järjestänyt kyselyn kaikkein kamalimmasta joululaulusta.",
+        "Kyselyssä on valmiina lista tunnetuista joululauluista, joista voi äänestää.",
+        "Artikkelin lopussa on lomake, jolla listaan voi lisätä puuttuvia joululauluja."
+      ],
+      "queries": [
+        "Ilta-Sanomat kamalin joululaulu kysely"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

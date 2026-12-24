@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-helsingin-kaupunki-hylkasi-baanan-rampilla-kaatuneen",
+  "title": "Helsingin kaupunki hylkäsi baanan rampilla kaatuneen jalankulkijan korvausvaatimuksen",
+  "summary": "Helsingin kaupunki on hylännyt jalankulkijan 5 000 euron vahingonkorvausvaatimuksen, joka liittyi viime kesäkuussa tapahtuneeseen kompastumiseen baanan kävelytiellä Eduskuntatalon ja Pikkuparlamentin välissä. Vaatija väitti tiessä olleen kuoppa puuttuvien koristekivien vuoksi, mutta kaupunki totesi, ettei se ollut laiminlyönyt kunnossapitovelvollisuuttaan. Päätöksen mukaan vahinko tapahtui jalkakäytävän ja pyörätien välisellä erotuskaistalla, jota ei ole tarkoitettu jalankulkuun, ja viereinen jalkakäytävä oli tyydyttävässä kunnossa. Kaupunki katsoi tapahtuman olevan tapaturma, josta se ei ole vastuussa.",
+  "created_at": "2026-12-24T10:09:42Z",
+  "date": "2026-12-24",
+  "time": "11:05",
+  "published_at": "2026-12-24T11:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_8ab15fb8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3290376463&src=rss",
+      "text": "Kaupunki ei maksa korvausta baanan rampilla sattuneesta kompastumisesta.\nKuuntele juttu\nHelsingin kaupunki on hylännyt baanalla kaatuneen jalankulkijan vahingonkorvausvaatimuksen. Asia selviää lakipalvelut-yksikön päällikön tekemästä viranhaltijapäätöksestä.\nJalankulkija kompastui viime kesäkuussa baanan kävelytiellä Eduskuntatalon ja Pikkuparlamentin välissä paikassa, jossa kävelytieltä nousee ramppi Mannerheimintielle. Jalankulkija vaati kaupungilta 5000 euron vahingonkorvauksia.\nVahingonkorvausvaatimuksen mukaan paikalta oli poistettu noin kahdeksan koristekiveä niin, että tiessä oli kuoppa.\nKaupunki päätti kuitenkin hylätä vaatimuksen.\nKaupungin mukaan se ei ollut laiminlyönyt kadun kunnossapitovelvollisuuttaan eikä siten ollut korvausvelvollinen.\nKunnossapidolta saadun selvityksen mukaan vahinkopaikaksi määriteltiin jalkakäytävän ja pyörätien välinen noppakivetetty erotuskaista. Paikalta puuttui kuusi noppakiveä, ja valokuvien perusteella korkeusero oli arviolta 3–4 senttimetriä.\nRatkaisun perusteluissa korostettiin, ettei erotuskaistaa ollut tarkoitettu jalankulkuun ja että sen vieressä oleva jalkakäytävä oli kunnossapitolain edellyttämässä tyydyttävässä kunnossa. Paikalla ei myöskään ollut kiinteitä näköesteitä, ja erotuskaistan kunto oli valaistuksen puolesta havaittavissa.\nNäin ollen kaupunki katsoi kompastumisen tapaturmaksi, josta se ei ole vastuussa.",
+      "original_title": "Jalankulkija kompastui baanalla ja vaati 5 000 euroa – kaupunki tyrmäsi (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-24_8ab15fb8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti viranhaltijapäätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti viranhaltijapäätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Baana Kaathadi",
+        "url": "https://en.wikipedia.org/wiki/Baana_Kaathadi"
+      },
+      {
+        "title": "Parliament House, Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Parliament_House,_Helsinki"
+      },
+      {
+        "title": "Finnish Parliament Annex",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Parliament_Annex"
+      },
+      {
+        "title": "Mannerheimintie",
+        "url": "https://en.wikipedia.org/wiki/Mannerheimintie"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin kaupunki on hylännyt jalankulkijan vahingonkorvausvaatimuksen.",
+        "Jalankulkija vaati kaupungilta 5 000 euron korvauksia viime kesäkuussa baanalla sattuneesta kompastumisesta.",
+        "Tapaturma tapahtui Eduskuntatalon ja Pikkuparlamentin välissä olevalla rampilla Mannerheimintielle.",
+        "Kunnossapidon selvityksen mukaan vahinkopaikalta puuttui kuusi noppakiveä ja korkeusero oli arviolta 3–4 senttimetriä.",
+        "Kaupunki katsoi, ettei erotuskaista ollut tarkoitettu jalankulkuun ja että viereinen jalkakäytävä oli tyydyttävässä kunnossa."
+      ],
+      "queries": [
+        "Helsingin kaupunki jalankulkija vahingonkorvaus hylätty",
+        "Baana kompastuminen korvausvaatimus kesäkuu",
+        "Mannerheimintie ramppi Eduskuntatalo Pikkuparlamentti tapaturma",
+        "Baana kunnossapito noppakivet puuttuvat Mannerheimintie"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
