@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T16:14:52Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T16:09:20Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Suomen ilmavoimat ampui alas tunnistamettoman lentolaitteen Keski-Suomessa, ja samana päivänä maailmalla koettiin merkittäviä uutisia kulttuurista ja politiikasta. Hollywood-legenda Clint Eastwood sekä muusikko Sami Pitkämö ovat menehtyneet. Lisäksi poliittisella kentällä Uudenmaan gallupasetelma kääntyi uuslukemiin ja Yhdysvalloissa väitellään tekoälysirujen viennistä.",
+  "intro": "Suomen Ilmavoimien hävittäjät ampuivat keskiviikkona alas vieraan valtion lennokin Pohjois-Pohjanmaan Pyhäjärvellä. Samaan aikaan kansainvälisesti SpaceX on joutunut rajoittamaan Starlink-yhteyksiään Ukrainassa, ja Romania syyttää Venäjää iskuista aluevesilleen Mustallamerellä.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-23-venaja-piilottaa-sotilastukikohtia-yandex",
-      "article_title": "Venäjä piilottaa sotilastukikohtia Yandex-karttapalvelusta digitaalisilla valemetsillä",
-      "category": "Ulkomaat",
-      "question": "Millä tavalla Venäjä on Telegraphin mukaan peittänyt arkaluonteisia sotilastukikohtia Yandex-karttapalvelussa?",
+      "article_id": "2026-12-24-suomen-ilmavoimat-ampui-alas-vieraan-valtion-kohteen",
+      "article_title": "Suomen Ilmavoimat ampui alas vieraan valtion kohteen Pyhäjärvellä",
+      "category": "Kotimaa",
+      "question": "Millä aseella Suomen Ilmavoimat tuhosi Pyhäjärvelle lähestyneen kohteen?",
       "options": [
-        "Korvaamalla alueet vanhoilla satelliittikuvilla",
-        "Käyttämällä digitaalisia valemetsiä",
-        "Poistamalla koko maastonäkymän mustalla ruudulla",
-        "Sumuttamalla kuva-aluetta sumuefektillä"
+        "Laiva-ilmatorjuntaohjuksella",
+        "Tykkitulella",
+        "AIM-120 AMRAAM -tutkaohjuksella",
+        "Rynnäkkökiväärillä"
       ],
-      "answer_index": 1,
-      "explanation": "Artikkelin mukaan Venäjä on peittänyt tukikohtia Yandexissa karkeilla valemetsä-muokkauksilla."
+      "answer_index": 2,
+      "explanation": "Koska paksu pilvipeite esti kohteen visuaalisen tunnistamisen, sen tuhoamiseen käytettiin AIM-120 AMRAAM -tutkaohjusta."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-23-japanilainen-tutkimus-vihjaa-mustan-etikkajuoman",
-      "article_title": "Japanilainen tutkimus vihjaa mustan etikkajuoman vähentävän alkoholinkulutusta",
-      "category": "Tiede",
-      "question": "Minkä nimisessä tiedelehdessä Tsukuban yliopiston tutkijoiden pilottitutkimus mustasta etikkajuomasta julkaistiin?",
+      "article_id": "2026-12-24-neal-smith-ja-useita-metalliyhtyeita-vahvistettu-the-rome",
+      "article_title": "Neal Smith ja useita metalliyhtyeitä vahvistettu The Rome – The Rise of Metal Expoon",
+      "category": "Viihde",
+      "question": "Mikä on Alice Cooper Groupin rumpali Neal Smithin rooli tulevassa The Rome – The Rise of Metal Expossa?",
       "options": [
-        "Appetite Science",
-        "Food & Function",
-        "Nature Medicine",
-        "Journal of Nutrition"
+        "Hän esiintyy tapahtuman pääkonsertissa pääesiintyjänä",
+        "Hän osallistuu tapahtuman Expo-osuuteen haastattelulla ja fanitapaamisella",
+        "Hän soittaa rumpuja yhdysvaltalaisen A.R.G.-yhtyeen keikalla",
+        "Hän toimii tapahtuman taiteellisena johtajana"
       ],
       "answer_index": 1,
-      "explanation": "Tutkimus julkaistiin Food & Function -tiedelehdessä."
+      "explanation": "Neal Smith saapuu tapahtumaan kansainväliseksi erikoisvieraaksi ja osallistuu Expo-osuuteen haastattelulla ja fanitapaamisella, eikä hän esiinny konsertissa."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-23-hollywood-legenda-clint-eastwood-on-kuollut",
-      "article_title": "Hollywood-legenda Clint Eastwood on kuollut",
-      "category": "Viihde",
-      "question": "Mikä oli Clint Eastwoodin uran viimeiseksi jäänyt ohjaustyö vuonna 2024?",
+      "article_id": "2026-12-24-suomen-ilmavoimat-ampui-itarajan-ylittaneen",
+      "article_title": "Suomen ilmavoimat ampui itärajan ylittäneen miehittämättömän ilma-aluksen alas Pohjois-Pohjanmaalla",
+      "category": "Kotimaa",
+      "question": "Mihin Pohjois-Pohjanmaan kuntaan itärajan ylittänyt miehittämätön ilma-alus putosi?",
       "options": [
-        "Richard Jewell",
-        "Cry Macho",
-        "The Mule",
-        "Juror #2"
+        "Kuusamoon",
+        "Pyhäjärvelle",
+        "Kajaaniin",
+        "Oulaisiin"
       ],
-      "answer_index": 3,
-      "explanation": "Eastwoodin viimeiseksi ohjausteokseksi jäi vuonna 2024 ilmestynyt trilleri Juror #2."
+      "answer_index": 1,
+      "explanation": "Miehittämätön ilma-alus putosi harvaan asutulle metsätalousalueelle Pyhäjärvelle."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-23-lapinlahden-kunta-siirtyy-talouden-tasapainottamisen",
-      "article_title": "Lapinlahden kunta siirtyy talouden tasapainottamisen jälkeen uuden kuntastrategian toimeenpanoon vuonna 2027",
-      "category": "Pohjois-Savo",
-      "question": "Paljonko Lapinlahden kunnan arvioidaan tekevän ylijäämää yhteensä vuosina 2027–2029?",
+      "article_id": "2026-12-24-romania-syyttaa-venajaa-iskujen-tekemisesta-naton",
+      "article_title": "Romania syyttää Venäjää iskujen tekemisestä Naton aluevesille Mustallamerellä",
+      "category": "Ulkomaat",
+      "question": "Mitä kansainvälistä järjestöä tai sen aluetta Romania syyttää Venäjän iskujen kohteeksi joutumisesta Mustallamerellä?",
       "options": [
-        "Noin 1,2 miljoonaa euroa",
-        "Noin 180 000 euroa",
-        "Noin 3,0 miljoonaa euroa",
-        "Noin 570 000 euroa"
+        "YK:ta",
+        "Etyviä",
+        "Natoa",
+        "Euroopan unionia"
       ],
-      "answer_index": 3,
-      "explanation": "Vuosien 2027–2029 aikana kunnalle arvioidaan kertyvän yhteensä noin 570 000 euron ylijäämä."
+      "answer_index": 2,
+      "explanation": "Romania syyttää Venäjää Krimiltä laukaistujen droonien iskuista kauppa-aluksiin Naton aluevesillä Mustallamerellä."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-23-donald-trump-vastustaa-tekoalysirujen-laajempia",
-      "article_title": "Donald Trump vastustaa tekoälysirujen laajempia vientirajoituksia Kiinaan",
-      "category": "Ulkomaat",
-      "question": "Minkä Nvidian sirujen osalta Donald Trump katsoo vientirajoitusten olevan perusteltuja?",
+      "article_id": "2026-12-24-spacex-rajoitti-starlink-palvelun-kayttoa-ukrainassa",
+      "article_title": "SpaceX rajoitti Starlink-palvelun käyttöä Ukrainassa droonien ohjaamisen vuoksi",
+      "category": "Ukraina",
+      "question": "Mistä syystä SpaceX on rajoittanut Starlink-palvelun käyttöä Ukrainassa lokakuusta alkaen?",
       "options": [
-        "Kokeellisten prototyyppisirujen",
-        "Blackwell-huippusirujen",
-        "Kaikkien markkinoilla olevien sirujen",
-        "Vanhojen sukupolvien perussirujen"
+        "Koska Ukraina käytti järjestelmää droonisodankäyntiin sopimusehtojen vastaisesti",
+        "Ukrainan maksamattomien laskujen takia",
+        "Satelliittien teknisten vikojen vuoksi",
+        "Yhdysvaltain presidentin suorasta määräyksestä"
       ],
-      "answer_index": 1,
-      "explanation": "Trumpin mukaan rajoitusten tulisi koskea vain Nvidian Blackwell-huippusiruja ja tulevia vastaavia tuotteita."
+      "answer_index": 0,
+      "explanation": "SpaceX on rajoittanut Starlink-yhteyksien käyttöä, koska Ukraina käytti järjestelmää droonisodankäyntiin vastoin sovittuja sopimusehtoja."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-23-suomen-ilmavoimat-ampui-venajalta-tulleen",
-      "article_title": "Suomen ilmavoimat ampui Venäjältä tulleen miehittämättömän lentolaitteen alas Pihtiputaalla",
-      "category": "Kotimaa",
-      "question": "Millä alueella Suomen ilmavoimien hävittäjät ampuivat alas Venäjältä tulleen miehittämättömän lentolaitteen?",
+      "article_id": "2026-12-24-nhl-maalivahti-antti-niemen-kuolema-heratti-laajaa-surua",
+      "article_title": "NHL-maalivahti Antti Niemen kuolema herätti laajaa surua ja kunnioitusta Pohjois-Amerikassa",
+      "category": "Viihde",
+      "question": "Minkä joukkueen maalivahtina Antti Niemi voitti Stanley Cupin vuonna 2010?",
       "options": [
-        "Helsingin ilmatilassa",
-        "Pihtiputaan luona",
-        "Kaakkois-Suomen rajalla",
-        "Pyhäjärven seudulla"
+        "Helsingin Jokereiden",
+        "San Jose Sharksin",
+        "Chicago Blackhawksin",
+        "Ottawa Senatorsin"
       ],
-      "answer_index": 1,
-      "explanation": "Hornet-hävittäjät ampuivat lentolaitteen alas Pihtiputaan luona harvaanasutulla alueella."
+      "answer_index": 2,
+      "explanation": "Antti Niemi muistetaan erityisesti ratkaisevasta roolistaan Chicago Blackhawksin vuoden 2010 mestaruudessa."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-23-moskovan-shuhovin-radiotornin-purku-ja",
-      "article_title": "Moskovan Shuhovin radiotornin purku ja uudelleenrakentaminen herättää kiivasta vastustusta Venäjällä",
-      "category": "Ulkomaat",
-      "question": "Mikä yhtiö omistaa Moskovan Shuhovin radiotornin, jonka purkamisesta ja uudelleenrakentamisesta on päätetty?",
+      "article_id": "2026-12-24-joulurauhan-julistuksen-kulisseissa-toimii-nakymaton",
+      "article_title": "Joulurauhan julistuksen kulisseissa toimii näkymätön ovien avaaja",
+      "category": "Kotimaa",
+      "question": "Kuinka monta katsojaa Turun joulurauhan julistus tavoittaa arviolta kotona television välityksellä?",
       "options": [
-        "Venäjän rautatiet RZD",
-        "Venäjän valtiollinen radio- ja televisiolähetysverkkoyhtiö RTRN",
-        "Valtiollinen kulttuuriperintövirasto Roskulttur",
-        "Moskovan kaupungin rakennusvirasto"
+        "Noin viisisataa tuhatta katsojaa",
+        "Noin kaksi miljoonaa katsojaa",
+        "Noin miljoona katsojaa",
+        "Noin kolme miljoonaa katsojaa"
       ],
       "answer_index": 1,
-      "explanation": "Tornin omistaa Venäjän valtiollinen radio- ja televisiolähetysverkkoyhtiö RTRN."
+      "explanation": "Perinteistä tilaisuutta seuraa Vanhalla suurtorilla noin 20 000 ihmistä ja kotona arviolta kaksi miljoonaa katsojaa."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-23-muusikko-sami-pitkamo-on-kuollut-akilliseen",
-      "article_title": "Muusikko Sami Pitkämö on kuollut äkilliseen sairauskohtaukseen",
-      "category": "Viihde",
-      "question": "Kuinka pitkään Sami Pitkämö toimi Tanssii tähtien kanssa -ohjelman orkesterin kapellimestarina?",
+      "article_id": "2026-12-24-spacex-myonsi-rajoittaneensa-ukrainan-starlink-yhteyksia",
+      "article_title": "SpaceX myönsi rajoittaneensa Ukrainan Starlink-yhteyksiä lokakuussa",
+      "category": "Ulkomaat",
+      "question": "Minkä maan asevoimien sopimuksen puitteissa toimitettuja Starlink-yhteyksiä SpaceX väitti käytetyn droonisodankäyntiin vastoin sopimusta?",
       "options": [
-        "Vuodesta 2010 alkaen",
-        "Vuodesta 2006 kevääseen 2026 asti",
-        "Vain yhden tuotantokauden ajan",
-        "Vuodesta 2015 alkaen"
+        "Ukrainan maavoimien",
+        "Ranskan ilmavoimien",
+        "Yhdysvaltain ilmavoimien",
+        "Ison-Britannian merivoimien"
       ],
-      "answer_index": 1,
-      "explanation": "Pitkämö toimi kyseisen ohjelman kapellimestarina vuodesta 2006 kevääseen 2026 asti."
+      "answer_index": 2,
+      "explanation": "SpaceX totesi, että Yhdysvaltain ilmavoimien sopimuksen puitteissa toimitettuja yhteyksiä käytettiin droonisodankäyntiin vastoin sopimusta."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-23-ilmavoimat-ampui-alas-tunnistamattoman-kohteen-pyhajarven",
-      "article_title": "Ilmavoimat ampui alas tunnistamattoman kohteen Pyhäjärven alueella",
-      "category": "Kotimaa",
-      "question": "Kuka teki torjuntapäätöksen ja antoi tulikäskyn tunnistamattoman kohteen ampumiseksi alas Pyhäjärven alueella?",
+      "article_id": "2026-12-24-bbc-listasi-vuoden-merkittavimmat-tieteelliset-loydot-ja",
+      "article_title": "BBC listasi vuoden merkittävimmät tieteelliset löydöt ja läpimurrot",
+      "category": "Tiede",
+      "question": "Miltä maantieteelliseltä alueelta BBC:n uutisoima maailman vanhin hylky löydettiin?",
       "options": [
-        "Kenraalimajuri Timo Herranen",
-        "Kenraali Janne Jaakkola",
-        "Presidentti Alexander Stubb",
-        "Pääministeri Petteri Orpo"
+        "Italiasta",
+        "Turkista",
+        "Egyptistä",
+        "Kreikasta"
       ],
-      "answer_index": 0,
-      "explanation": "Ilmavoimien komentaja kenraalimajuri Timo Herranen teki torjuntapäätöksen ja antoi tulikäskyn."
+      "answer_index": 1,
+      "explanation": "Maailman vanhin hylky löydettiin Turkista Kekovan saaren rannikon läheltä ja se on ajoitettu 4 400–4 700 vuoden taakse."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-23-sdp-nousi-karkeen-uudenmaan-vaalipiirissa-ja-kokoomuksen",
-      "article_title": "SDP nousi kärkeen Uudenmaan vaalipiirissä ja kokoomuksen kannatus romahti HS-gallupissa",
-      "category": "Politiikka",
-      "question": "Mikä oli SDP:n kannatus Uudellamaalla Helsingin Sanomien tuoreen kannatusmittauksen mukaan?",
+      "article_id": "2026-12-24-pyhajarvelle-lentanyt-kohde-oli-asiantuntijan-mukaan",
+      "article_title": "Pyhäjärvelle lentänyt kohde oli asiantuntijan mukaan todennäköisesti drooni",
+      "category": "Kotimaa",
+      "question": "Millä nopeudella Pyhäjärvelle lentänyt kohde liikkui Ylen verifiointitiimin arvion mukaan?",
       "options": [
-        "15,2 prosenttia",
-        "26,0 prosenttia",
-        "19,5 prosenttia",
-        "22,8 prosenttia"
+        "800–950 km/h",
+        "380–630 km/h",
+        "1000–1200 km/h",
+        "120–250 km/h"
       ],
-      "answer_index": 3,
-      "explanation": "SDP nousi mittauksen mukaan suosituimmaksi puolueeksi Uudellamaalla 22,8 prosentin kannatuksella."
+      "answer_index": 1,
+      "explanation": "Ylen verifiointitiimin arvioima kohteen lentonopeus oli 380–630 km/h, mikä on hitaampi kuin useimmilla risteilyohjuksilla."
     }
   ]
 }

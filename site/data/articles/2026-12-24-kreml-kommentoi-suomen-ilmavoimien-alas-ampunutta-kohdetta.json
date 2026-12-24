@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-kreml-kommentoi-suomen-ilmavoimien-alas-ampunutta-kohdetta",
+  "title": "Kreml kommentoi Suomen Ilmavoimien alas ampunutta kohdetta",
+  "summary": "Kremlin lehdistösihteeri Dmitri Peskov totesi jouluaattona, ettei hän kommentoi tarkemmin Venäjältä Suomeen lentänyttä kohdetta ennen virallista tutkimusta, mutta viittasi mahdollisuuteen, että kyseessä olisi voinut olla ukrainalainen drooni. Suomen Ilmavoimat torjui keskiviikkona 24. joulukuuta kello 11.53 Venäjän rajan yli kaakon suunnasta tulleen kohteen AIM-120 AMRAAM -ohjuksella Pyhäjärven Havukkamäellä. Ilmavoimien komentaja Timo Herranen kertoi kohteen olleen todennäköisesti drooni tai ohjus.",
+  "created_at": "2026-12-24T16:02:11Z",
+  "date": "2026-12-24",
+  "time": "17:45",
+  "published_at": "2026-12-24T17:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_1fc30134.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "17:45",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3290484629&src=rss",
+      "text": "Kremlin lehdistöedustajalta Dmitri Peskovilta kysyttiin jouluaattona tiedotustilaisuudessa Venäjältä Suomeen edellisenä päivänä lentäneestä kohteesta, jonka Ilmavoimat pudotti.\nVenäläisuutistoimisto Tassin mukaan Peskov sanoi pidättäytyvänsä kaikista kommenteista, kunnes asia on tutkittu.\nJonkin verran hän asiaa kuitenkin kommentoi. Peskovin mukaan kohde on voinut lentää mistä tahansa.\n– Tiedätte, että Venäjän alueen yllä lentää pääasiassa ukrainalaisia drooneja, joiden kohteina ovat siviilikohteet ja rauhanomaisen taloudellisen toiminnan kohteet, Peskov väitti.\nHänen mukaansa on vaikea sanoa, minne ne sen jälkeen päätyvät.\n– Toistan kuitenkin vielä kerran: en kommentoi mitään ennen kuin on julkaistu virallista tietoa siitä, mikä drooni on kyseessä, Peskov lisäsi.\nSuomen viranomaiset eivät ole vahvistaneet, mikä Suomen ilmatilassa torjuttu kohde tarkalleen oli. Ilmavoimien mukaan on todennäköistä, että kyse on droonista tai ohjuksesta.\nKohde saapui Suomen ilmatilaan kaakon suunnasta keskiviikkona kello 11.18. Ilmavoimien komentaja Timo Herranen vahvisti keskiviikon tiedotustilaisuudessa, että kohde tuli Venäjän rajan yli Suomeen.\nIlmavoimat seurasi kohdetta Hornet-hävittäjillä ja ampui sen alas kello 11.53 Pyhäjärven Havukkamäellä. Hävittäjä ampui kohteen alas AIM-120 AMRAAM -tutkaohjuksella.",
+      "original_title": "Kreml rikkoi hiljaisuuden Suomessa alas ammutusta kohteesta (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-24_1fc30134.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta sekä Kremlin ja Suomen viranomaisten esittämistä tiedoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta sekä Kremlin ja Suomen viranomaisten esittämistä tiedoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Dmitry Peskov",
+        "url": "https://en.wikipedia.org/wiki/Dmitry_Peskov"
+      },
+      {
+        "title": "TASS",
+        "url": "https://en.wikipedia.org/wiki/TASS"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki"
+      },
+      {
+        "title": "Hornet",
+        "url": "https://en.wikipedia.org/wiki/Hornet"
+      },
+      {
+        "title": "AIM-120 AMRAAM",
+        "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomen Ilmavoimat ampui alas kohteen, joka saapui Suomen ilmatilaan Venäjän rajan yli keskiviikkona kello 11.18.",
+        "Kohde ammuttiin alas kello 11.53 Pyhäjärven Havukkamäellä AIM-120 AMRAAM -tutkaohjuksella.",
+        "Ilmavoimien komentaja Timo Herranen on vahvistanut kohteen tulleen Venäjän rajan yli.",
+        "Ilmavoimien mukaan on todennäköistä, että kyseessä oli drooni tai ohjus.",
+        "Kremlin lehdistöedustaja Dmitri Peskov totesi jouluaattona pidättäytyvänsä kommenteista, kunnes asia on tutkittu."
+      ],
+      "queries": [
+        "Suomen Ilmavoimat kohde Venäjän raja keskiviikko",
+        "AIM-120 AMRAAM Pyhäjärvi Havukkamäki",
+        "Timo Herranen Venäjän rajan ylittänyt kohde",
+        "Suomen Ilmavoimat drooni ohjus Venäjän raja",
+        "Dmitri Peskov Suomen Ilmavoimat kohde jouluaatto"
+      ],
+      "results": [
+        {
+          "title": "Ilmavoimat torjui kohteen Suomen ilmatilassa - Ilmavoimat",
+          "url": "https://ilmavoimat.fi/-/ilmavoimat-torjui-kohteen-suomen-ilmatilassa",
+          "snippet": "1 day ago · Ilmavoimat havaitsi ja otti seurantaan Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen ja käytti torjuntatulta kohteeseen Havukkamäen alueella 23.12.2026."
+        },
+        {
+          "title": "Pyhäjärven drooni: kohde tuli Venäjän suunnasta - Suomenmaa.fi",
+          "url": "https://www.suomenmaa.fi/uutiset/pyhajarven-drooni-venajan-suunnast/",
+          "snippet": "1 day ago · Pyhäjärven drooni tai ohjus tuli Suomeen Venäjän suunnasta. Ilmavoimien komentaja kertoo, miksi Hornet ampui kohteen alas."
+        },
+        {
+          "title": "Ilmavoimien torjuma ilma-alus lensi Suomeen Venäjän rajan yli ...",
+          "url": "https://www.kainuunsanomat.fi/artikkeli/ilmavoimien-haapajarvella-torjuma-ilma-alus-lensi-suomeen-venajan-rajan-yli-rajavartiolaitos-kaynn",
+          "snippet": "1 day ago · Ilma-alus saapui Suomen ilmatilaan ja se havaittiin aamupäivällä kello 11.18 Suomen aikaan. Kohde tuli Suomeen itärajan yli Venäjältä. Ylityspaikka oli Kaakkois-Suomessa, mutta tarkempaa sijaintia ei kerrota. Puolustusvoimien mukaan alus lensi suoraviivaisesti siihen saakka, kunnes puolustusvoimat pudotti kohteen."
+        },
+        {
+          "title": "Ilmavoimat torjui kohteen Suomen ilmatilassa - Puolustusvoimat",
+          "url": "http://www.puolustusvoimat.fi/-/1951206/ilmavoimat-torjui-kohteen-suomen-ilmatilassa",
+          "snippet": "1 day ago · Ilmavoimat havaitsi ja otti seurantaan Suomen ilmatilaan saapuneen todennäköisesti miehittämättömän ilma-aluksen ja käytti torjuntatulta kohteeseen Havukkamäen alueella 23.12.2026."
+        },
+        {
+          "title": "Drooni ammuttiin alas – Rajavartiolaitos tutkii epäiltyä ...",
+          "url": "https://www.verkkouutiset.fi/a/drooni-ammuttiin-alas-rajavartiolaitos-tutkii-epailtya-alueloukkausta/",
+          "snippet": "1 day ago · Asia koskee ilmavoimien Suomen ilmatilassa Havukkamäen alueella alas ammuttua droonia. Tutkinta tulee Rajavartiolaitoksen mukaan viemään aikaa. – Rajavartiolaitos on myös yhteydessä Venäjän rajavartiopalveluun, viranomainen kirjoittaa X:ssä. Ilmavoimat seurasi kohdetta F/A-18 Hornet -hävittäjillään Suomen ilmatilassa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kohteen saapumisesta Venäjän rajan yli kaakosta kello 11.18, sen pudottamisesta Havukkamäellä, Hornet-hävittäjien käyttöä sekä arviota, että kyseessä oli drooni tai ohjus.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt, mutta lähteet eivät vahvista yksityiskohtia kuten tarkkaa kellonaikaa pudotukselle (11.53) tai käytettyä ohjustyyppiä (AIM-120 AMRAAM).\n3. **Puuttuva tieto:** Alkuperäisestä artikkelista puuttuu maininta Rajavartiolaitoksen tutkinnasta ja heidän yhteydenpidostaan Venäjän rajavartiopalveluun.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä ja tukevat toisiaan tapahtuman perusfaktojen (aika, paikka, suunta) suhteen.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava perusfaktojen osalta. Se sisältää kuitenkin yksityiskohtia (tarkka kellonaika, ohjustyyppi ja Peskovin sitaatit), joita ei mainita tiivistetyissä verkkolähteissä, mutta jotka ovat uskottavia uutisoinnin kontekstissa.\n\n**Huomio:** Lähteissä mainittu päivämäärä 23.12.2026 viittaa tulevaisuuteen, mikä on todennäköisesti kirjoitusvirhe lähteissä."
+    }
+  }
+}
