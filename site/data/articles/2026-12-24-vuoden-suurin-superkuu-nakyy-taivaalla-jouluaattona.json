@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-vuoden-suurin-superkuu-nakyy-taivaalla-jouluaattona",
+  "title": "Vuoden suurin superkuu näkyy taivaalla jouluaattona",
+  "summary": "Torstai-illan jouluaattona taivaalla näkyy vuoden 2026 suurin superkuu, jota kutsutaan myös kylmäkuuksi. Ilmiö johtuu siitä, että Kuu on elliptisen ratansa vuoksi tavallista lähempänä Maata, noin 357 000 kilometrin etäisyydellä. Tämän seurauksena täysikuu näyttää jopa 14 prosenttia suuremmalta ja 30 prosenttia kirkkaammalta kuin normaalisti. Seuraavat superkuut ovat nähtävissä tammi- ja helmikuun lopussa.",
+  "created_at": "2026-12-24T19:06:36Z",
+  "date": "2026-12-24",
+  "time": "20:35",
+  "published_at": "2026-12-24T20:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_6c5e2f1a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "20:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290525523&src=rss",
+      "text": "Tänä yönä taivaalle ilmestyy uskomaton näky\nJouluaaton kruunaa vuoden viimeinen superkuu. Ilmiöstä kirjoittavat muun muassa Tieteen Kuvalehti ja BBC.\nJoulukuun täysikuu tunnetaan myös nimellä kylmäkuu. Torstaina yötaivaalla näkyvä superkuu on myös kuluneen vuoden suurin.\nSuperkuun aikaan Kuu on tavallista lähempänä maata. Tällöin se myös näyttää isommalta ja kirkkaammalta. Torstaina Kuu tulee olemaan lähempänä maata kuin mikään muu täysikuu vuoden 2026 aikana.\nJoulukuun täysikuu on noin 357 000 kilometrin päässä Maasta. Superkuuksi kutsutaan täysikuuta, joka on niin lähellä Maata kuin mahdollista.\nKuun sijainti vaihtelee, sillä se kiertää Maata elliptisellä, eli soikeanmallisella, radalla.\nSuperkuu voi näyttäytyä Maahan jopa 14 prosenttia suuremmalta ja 30 prosenttia kirkkaammalta kuin tavallinen täysikuu.\nSeuraavan kerran superkuun voi nähdä sekä tammi- että helmikuun lopussa.",
+      "original_title": "Tänä yönä taivaalle ilmestyy uskomaton näky (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_6c5e2f1a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote tähtitieteellisestä ilmiöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote tähtitieteellisestä ilmiöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Science Illustrated",
+        "url": "https://en.wikipedia.org/wiki/Science_Illustrated"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "Kuu",
+        "url": "https://en.wikipedia.org/wiki/Kuu"
+      },
+      {
+        "title": "Maa",
+        "url": "https://en.wikipedia.org/wiki/Maa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulukuun täysikuu on vuoden 2026 suurin superkuu.",
+        "Joulukuun täysikuu on noin 357 000 kilometrin päässä Maasta.",
+        "Superkuu voi näyttäytyä jopa 14 prosenttia suuremmalta ja 30 prosenttia kirkkaammalta kuin tavallinen täysikuu.",
+        "Kuu kiertää Maata elliptisellä radalla.",
+        "Seuraavia superkuita on nähtävissä tammi- ja helmikuun lopussa."
+      ],
+      "queries": [
+        "suurin superkuu joulukuu 2026",
+        "joulukuun täysikuu etäisyys Maasta 2026",
+        "superkuu koko ja kirkkaus vertailu",
+        "Kuun elliptinen rata Maan ympäri",
+        "superkuut tammikuu helmikuu 2027"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

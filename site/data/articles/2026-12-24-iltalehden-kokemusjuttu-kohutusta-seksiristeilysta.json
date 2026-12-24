@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-iltalehden-kokemusjuttu-kohutusta-seksiristeilysta",
+  "title": "Iltalehden kokemusjuttu kohutusta seksiristeilystä",
+  "summary": "Iltalehden toimittaja Siiri Siikarla on kirjoittanut kokemusjutun, jossa hän kuvailee osallistumisensa jälkeen \"estotonta\" seksiristeilyä. Artikkelissa kerrotaan risteilyn tapahtumista ja osallistujien kokemuksista, joissa korostuvat avoimuus ja seksuaalinen vapaus.",
+  "created_at": "2026-12-24T19:08:04Z",
+  "date": "2026-12-24",
+  "time": "20:05",
+  "published_at": "2026-12-24T20:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_e7812e14.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "20:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290518165&src=rss",
+      "text": "Kotimaa Risteily vailla estoja Menimme kohutulle seksiristeilylle. Tämä kokemus paljastaa kaiken. Paljonpuhuvat kommentit eivät jätä mitään arvailujen varaan. ”Tulin seitsemän kertaa.” Siiri Siikarla Tänään klo 20:00 Lue myös Menimme katsomaan, mitä \"estottomissa\" bileissä todella tapahtuu – \"Dark roomissa\" näimme kaiken Kotimaa7.11. 19:00 Suomalainen pornotähti kertoo bisneksen hämmentävästä haarasta Viihdeuutiset3.10. 20:01 Yle: Helsinkiläisellä seksiklubilla tutkittiin raiskauksia – Nyt tuli päätös Kotimaa28.8. 12:01 Vietimme kaksi yötä Silja Symphonylla – Näin käy, jos pikkulapsen vanhempi läträä liikaa alkoholin kanssa Kotimaa16.8. 19:17 Seksiakti lävähti kaiken kansan silmien eteen Viihdeuutiset15.8. 19:56",
+      "original_title": "Menimme seksi­risteilylle – Ruokapöydässä vaalea­hiuksinen nainen teki asiansa täysin selväksi (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_e7812e14.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kirjoittajan henkilökohtaiseen kokemukseen perustuva kerronnallinen raportti, jossa käytetään subjektiivista ja provosoivaa kieltä.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kirjoittajan henkilökohtaiseen kokemukseen perustuva kerronnallinen raportti, jossa käytetään subjektiivista ja provosoivaa kieltä."
+    },
+    "wikipedia": [
+      {
+        "title": "Jenni Väänänen",
+        "url": "https://en.wikipedia.org/wiki/Jenni_V%C3%A4%C3%A4n%C3%A4nen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirjoittaja on osallistunut seksiristeilylle.",
+        "Risteilyllä yksi osallistuja on väittänyt saaneensa orgasmin seitsemän kertaa."
+      ],
+      "queries": [
+        "sex cruise experiences",
+        "multiple orgasms claims sex cruise"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

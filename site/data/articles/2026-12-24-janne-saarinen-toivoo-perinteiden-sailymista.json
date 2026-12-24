@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-janne-saarinen-toivoo-perinteiden-sailymista",
+  "title": "Janne Saarinen toivoo perinteiden säilymistä joulunvietossa",
+  "summary": "Juontaja-näyttelijä Janne Saarinen kertoi Huomenta Suomen Tähtien pakettipaja -sarjassa jouluperinteistään ja toiveistaan perheen yhteisestä joulunvietosta. Saarinen, jolla on viisi sisarusta, arvostaa toistuvia perinteitä, kuten joulukirkkoon käymistä ja yhteisiä kokemuksia lahjoina, mutta hän ilmaisi hämmennyksensä siitä, että perheenjäsenet saattavat alkaa vaihtaa joulunviettopaikkojaan perinteisen kaavan sijaan.",
+  "created_at": "2026-12-24T19:07:28Z",
+  "date": "2026-12-24",
+  "time": "20:10",
+  "published_at": "2026-12-24T20:10:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_ce72caba.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "20:10",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290520260&src=rss",
+      "text": "Janne Saarinen pitää arvossaan tiettyjä toistuvia jouluperinteitä.\nHuomenta Suomen joulusarjassa Tähtien pakettipaja julkisuudesta tutut henkilöt pääsevät tekemään hyvää sekä esittelemään paketointitaitonsa.\nYksi pakettipajalle päässeistä oli juontaja-näyttelijä Janne Saarinen, joka kisasi tänä syksynä Tanssii Tähtien Kanssa.\nSaarinen tulee isosta perheestä: hänellä on viisi sisarusta. Tämän vuoden joulu tulee hänen mukaansa näyttämään melko samalta, kuin kaikki hänen elämänsä joulut tähän mennessä, sillä se vietetään yhdessä perheen kanssa.\n– Sitten kun aika monilla on noita kumppaneita, niin siitä tulee ihan kohtalaisen iso jengi. Mutta tässähän alkaa nyt käymään pikkuhiljaa sillä tavalla, että kun sisarukseni ja heidän kumppanit ovat olleet vaikka viime joulun meidän luona porukoilla, niin yhtäkkiä he voivatkin olla niin, etteivät ehkä tänä vuonna tulekaan. Ja minä olen siitä, että hei hei mikä tämä juttu oikein on, eikö me vedetä ihan samalla kaavalla kuin aina, Saarinen kertoi pakettia tehdessään.\nLue myös: Veronica Verho sai lapsena joululahjan, joka oli monen vanhemman painajainen: \"Jännä, että jossain kohtaa loppui paristot\"\nJoululahjojen puitteissa Saarisen perheessä on tavattu antaa monesti sellaisia lahjoja, mitä kaikki voivat tavalla tai toisella tehdä yhdessä. Viime vuonna perhe sai lahjan, josta tuli varsin ikimuistoinen kokemus kesällä, sillä vanhemmat veivät sisaruskatraan alpakkatilalle.\n– Käytiin tekemässä tämmöinen kävelyreissu alpakoiden kanssa, tosi terapeuttisia.\nVideolla Janne Saarinen kertoo, miksi esimerkiksi joulukirkossa käyminen on hänelle yksi tärkeimmistä jouluperinteistä.",
+      "original_title": "Yksi muutos Janne Saarisen joulunvietossa aiheuttaa vastarintaa: \"Mikä juttu tämä oikein on\" (MTV Uutiset)",
+      "file": "highfiviihde_2026-12-24_ce72caba.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti julkisuuden henkilön kertomuksista ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti julkisuuden henkilön kertomuksista ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Janne Saarinen",
+        "url": "https://en.wikipedia.org/wiki/Janne_Saarinen"
+      },
+      {
+        "title": "Huomenta Suomi",
+        "url": "https://en.wikipedia.org/wiki/Huomenta_Suomi"
+      },
+      {
+        "title": "Tanssii tähtien kanssa",
+        "url": "https://en.wikipedia.org/wiki/Tanssii_t%C3%A4htien_kanssa"
+      },
+      {
+        "title": "Love Island (franchise)",
+        "url": "https://en.wikipedia.org/wiki/Love_Island_(franchise)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Janne Saarinen osallistui Huomenta Suomen Tähtien pakettipaja -joulusarjaan.",
+        "Janne Saarinen kisasi syksyllä Tanssii Tähtien Kanssa -ohjelmassa.",
+        "Janne Saarisen on viisi sisarusta.",
+        "Janne Saarisen perhe vieraili viime kesänä alpakkatilalla.",
+        "Joulukirkossa käyminen on yksi Janne Saarisen tärkeimmistä jouluperinteistä."
+      ],
+      "queries": [
+        "Janne Saarinen Huomenta Suomen Tähtien pakettipaja",
+        "Janne Saarinen Tanssii Tähtien Kanssa",
+        "Janne Saarinen sisarukset",
+        "Janne Saarinen perhe alpakkatila",
+        "Janne Saarinen jouluperinteet joulukirkko"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

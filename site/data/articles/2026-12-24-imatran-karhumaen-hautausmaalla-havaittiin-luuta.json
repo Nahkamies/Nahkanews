@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-imatran-karhumaen-hautausmaalla-havaittiin-luuta",
+  "title": "Imatran Karhumäen hautausmaalla havaittiin luuta muistuttava esine jouluaattona",
+  "summary": "Ilta-Sanomien lukija ja hänen perheensä huomasivat jouluaattona kynttilöitä viedessään Karhumäen hautausmaalla Imatralla maassa olevan luuta muistuttavan esineen. Havainto tehtiin hiekalla peitetyn haudan vierestä, ja lukijan mukaan kyseessä oli mahdollisesti vasta avattu hauta, johon oli laskettu uusi vainaja. Imatran seurakunnan kirkkoherra Susanna Hallalla ei ollut tietoa tapauksesta.",
+  "created_at": "2026-12-24T19:02:09Z",
+  "date": "2026-12-24",
+  "time": "20:45",
+  "published_at": "2026-12-24T20:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_d3b9d479.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "20:45",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290528541&src=rss",
+      "text": "Ilta-Sanomien lukija perheineen oli perinteiseen tapaan viemässä kynttilöitä sukulaisten haudoille jouluaattona.\nYhden käytävän alussa hautausmaalla näkyi jotain erikoista. Lukijan mukaan maassa oli luuta muistuttava esine.\n– Hiekalla peitetyn haudan vierellä törötti luu, lukija sanoo.\nPerhe vei kynttilöitä Karhumäen hautausmaalle Imatralle.\nLukijan mukaan vaikutti siltä, että kyseinen hauta oli vasta avattu ja samaan hautaan oli laskettu toinen henkilö.\nNäky oli lukijan mukaan ”inhottava”. Hän arvelee luulta näyttäneen esineen olleen hyvin vanha.\nImatran seurakunnan kirkkoherra Susanna Hallalla ei ollut tietoa tapauksesta.",
+      "original_title": "Kynttilöiden vienti haudoille sai inhottavan käänteen Imatralla (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_d3b9d479.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti lukijan kokemuksesta ja seurakunnan vastauksesta ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti lukijan kokemuksesta ja seurakunnan vastauksesta ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Erkki Junkkarinen",
+        "url": "https://en.wikipedia.org/wiki/Erkki_Junkkarinen"
+      },
+      {
+        "title": "Bhavani Sre",
+        "url": "https://en.wikipedia.org/wiki/Bhavani_Sre"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lukija ja hänen perheensä veivät kynttilöitä Karhumäen hautausmaalle Imatralle jouluaattona.",
+        "Lukijan mukaan hiekalla peitetyn haudan vieressä oli luuta muistuttava esine.",
+        "Lukijan mukaan kyseinen hauta vaikutti olevan vasta avattu ja siihen oli laskettu toinen henkilö.",
+        "Imatran seurakunnan kirkkoherra Susanna Hallalla ei ollut tietoa tapauksesta."
+      ],
+      "queries": [
+        "Karhumäen hautausmaa Imatra jouluaatto tapahtuma",
+        "Karhumäen hautausmaa luuta muistuttava esine",
+        "Karhumäen hautausmaa avattu hauta tapaus",
+        "Susanna Halla Imatran seurakunta Karhumäen hautausmaa"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

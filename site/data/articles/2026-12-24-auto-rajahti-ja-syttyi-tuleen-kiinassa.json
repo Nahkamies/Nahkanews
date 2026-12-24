@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-auto-rajahti-ja-syttyi-tuleen-kiinassa",
+  "title": "Auto räjähti ja syttyi tuleen Kiinassa",
+  "summary": "Kiinassa paikallaan ollut auto räjähti voimakkaasti, minkä seurauksena ajoneuvon katto sinkoutui korkealle ilmaan ja auto syttyi nopeasti tuleen. Tapahtumat tallentuivat kojelautakameran kuvaukseen.",
+  "created_at": "2026-12-24T19:01:49Z",
+  "date": "2026-12-24",
+  "time": "20:45",
+  "published_at": "2026-12-24T20:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_38400c59.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "20:45",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3290528596&src=rss",
+      "text": "IS ExtraSomevaikuttaja Patricia Ström oli vain 15-vuotias, kun tuli Hondurasissa raskaaksi – paljastaa nyt yllättäviä asioita itsestään\nUlkomaat Auto räjähti risteyksen edessä – katto lensi korkealle ilmaan Paikallaan ollut auto räjähti voimakkaasti ja syttyi tuleen. Kojelautakameraan tallentui, kun auton katto sinkoutuu korkealle ilmaan ja liekit valtaavat ajoneuvon. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Auto syttyi nopeasti tuleen räjähdyksen jälkeen. Veera Aitto-oja 20:44 Lue lisää kirjoittajalta Veera Aitto-oja Seuraa ja lue artikkeliin liittyviä aiheita LiikenneAutotKiinaOnnettomuudetTulipalotVideojuttu Jaa Facebook X Sähköposti Kopioi linkki Tallenna",
+      "original_title": "Auto räjähti risteyksen edessä – katto lensi korkealle ilmaan (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-24_38400c59.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti onnettomuustapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti onnettomuustapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Patty Murray",
+        "url": "https://en.wikipedia.org/wiki/Patty_Murray"
+      },
+      {
+        "title": "Honduras",
+        "url": "https://en.wikipedia.org/wiki/Honduras"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Paikallaan ollut auto räjähti ja syttyi tuleen.",
+        "Räjähdyksen seurauksena auton katto sinkoutui korkealle ilmaan.",
+        "Tapahtuma tallentui kojelautakameraan."
+      ],
+      "queries": [
+        "auto räjähti ja syttyi tuleen",
+        "auton katto sinkoutui ilmaan räjähdyksessä",
+        "kojelautakameran video auton räjähdys"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
