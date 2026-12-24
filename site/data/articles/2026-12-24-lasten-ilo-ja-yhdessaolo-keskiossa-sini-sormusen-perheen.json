@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-lasten-ilo-ja-yhdessaolo-keskiossa-sini-sormusen-perheen",
+  "title": "Lasten ilo ja yhdessäolo keskiössä Sini Sormusen perheen joulunvietossa",
+  "summary": "Sini Sormusen perheessä joulu korostuu aisteilla, yhdessäololla ja lasten riemulla. Artikkelissa kuvataan neljävuotias Elvi Paanasen innostusta tuoda päiväkodissa tehdyt jouluaskartelut kotiin perheen iloksi.",
+  "created_at": "2026-12-24T06:08:49Z",
+  "date": "2026-12-24",
+  "time": "05:00",
+  "published_at": "2026-12-24T05:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_722129b9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "05:00",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3290313073&src=rss",
+      "text": "Lapset tuovat jouluun ripauksen lisää taikaa – \"Lasten riemua ja jännitystä on ilo seurata\"\nSini Sormusen perheessä joulu saa näkyä, kuulua ja maistua. Kaikkein tärkeintä on lasten ilo ja yhdessäolo.\nNeljävuotias Elvi Paananen pölähtää kotiin päiväkodista ja esittelee ylpeänä tekemiään jouluaiheisia askarteluja. Äiti Sini Sormunen ihastelee persoonallista tonttua ja ripustaa sen seinälle muidenkin perheenjäsenten iloksi.\nVain tilaajille",
+      "original_title": "Lapset tuovat jouluun ripauksen lisää taikaa – \"Lasten riemua ja jännitystä on ilo seurata\" (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-24_722129b9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, kuvaileva ja faktapohjainen ihmisreportaasi, joka keskittyy yksittäisen perheen jouluvalmisteluihin ilman toimittajan omaa mielipidettä tai analyysia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, kuvaileva ja faktapohjainen ihmisreportaasi, joka keskittyy yksittäisen perheen jouluvalmisteluihin ilman toimittajan omaa mielipidettä tai analyysia."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Sini Sormusen perheessä vietetään joulua.",
+        "Sini Sormusella on neljävuotias tytär nimeltä Elvi Paananen.",
+        "Elvi Paananen käy päiväkodissa.",
+        "Elvi Paananen on tehnyt jouluaiheisia askarteluja."
+      ],
+      "queries": [
+        "Sini Sormus joulu",
+        "Sini Sormus Elvi Paananen",
+        "Elvi Paananen päiväkoti"
+      ],
+      "results": [
+        {
+          "title": "Hintan päiväkoti - Oulun kaupunki",
+          "url": "https://www.ouka.fi/hintan-paivakoti",
+          "snippet": "Avara, valoisa ja viihtyisä päiväkotimme sijaitsee historiallisella Hintan alueella, kävelyetäisyydellä Oulujoesta. Lähiympäristömme mahdollistaa metsäretket ja luontoon tutustumisen. Lisäksi päiväkodilla on oma metsäpiha ja puutarha, lähellä sijaitsee myös monipuolinen Hovisuon urheilupuisto."
+        },
+        {
+          "title": "Pateniemen päiväkoti - Oulun kaupunki",
+          "url": "https://www.ouka.fi/pateniemen-paivakoti",
+          "snippet": "Pateniemen päiväkoti on aloittanut toimintansa elokuussa 2026, ja se toimii monitoimitalossa alakoulun ja nuorisotoimen kanssa. Pateniemen päiväkodissa on viisi ryhmää."
+        },
+        {
+          "title": "Ilvespuiston päiväkoti | Vantaa",
+          "url": "https://www.vantaa.fi/fi/palveluhakemisto/toimipiste/ilvespuiston-paivakoti",
+          "snippet": "Ilvespuiston päiväkoti sijaitsee keskellä Leppäkorven asuinaluetta, kävelymatkan päässä Korson keskustasta. Ilvespuiston päiväkoti on rinnakkain johdettu ja kuuluu Leppäkorven toimintayksikköön. Päiväkotimme tarjoaa varhaiskasvatusta ja esiopetusta."
+        },
+        {
+          "title": "Veisun päiväkoti [Tampereen kaupunki - Varhaiskasvatus ja ...",
+          "url": "https://www.tampere.fi/varhaiskasvatus-ja-esiopetus/varhaiskasvatus/paivakodit/veisun-paivakoti",
+          "snippet": "Apr 30, 2026 · Veisun päiväkodissa on kuusi ryhmää, jotka tarjoavat varhaiskasvatusta 0-6-vuotiaille lapsille ja yksi integroitu ryhmä 3-6-vuotiaille lapsille. Veisun päiväkoti sijaitsee rauhallisella rivitaloalueella lähellä Veisun puistoa ja Ahlmannin ammattiopistoa. Päiväkodin ruokalistan ja keittiön yhteystiedot löydät Pirkanmaan Voimian verkkopalvelusta."
+        },
+        {
+          "title": "Gammelbackan päiväkoti - Porvoo",
+          "url": "https://www.porvoo.fi/kasvatus-ja-opetus/varhaiskasvatuspalvelut/paivakodit/kunnalliset-paivakodit/gammelbackan-paivakoti/",
+          "snippet": "Gammelbackan päiväkodissa järjestetään suomenkielistä varhaiskasvatusta neljässä lapsiryhmässä ja esiopetusta yhdessä ryhmässä. Kulttuuri ja liikunta ovat keskeisiä teemoja toiminnassamme. Päiväkodin sivutoimipaikka toimii osoitteessa Opintie 1, 06400 Porvoo. Tiloissa on neljä ryhmää."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele artikkelin aihetta.\n3. **Puutteet:** Alkuperäinen artikkeli on henkilökohtainen kertomus perheen joulusta, kun taas lähteet ovat eri kaupunkien (Oulu, Vantaa, Tampere, Porvoo) päiväkotien esittelytekstejä. Lähteissä ei mainita Sini Sormusta, Elvi Paanasta tai joulunviettoa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki ovat päiväkotien kuvaustekstejä, mutta ne koskevat eri toimipisteitä ja kaupunkeja.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat täysin epäolennaisia artikkelin sisällön suhteen, joten ne eivät auta arvioimaan artikkelin luotettavuutta. Artikkeli vaikuttaa paikalliselta ihmistarinalta, kun taas lähteet ovat virallisia palvelukuvauksia."
+    }
+  }
+}
