@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-pyhajarvella-alas-ammuttu-kohde-on-loytynyt",
+  "title": "Pyhäjärvellä alas ammuttu kohde on löytynyt",
+  "summary": "Oulun poliisi kertoi torstaina, että keskiviikkona hieman ennen puoltapäivää Pyhäjärvellä Pohjois-Pohjanmaalla alas ammuttu kohde on löytynyt. Ilmavoimien hävittäjän ampuma kohde oli joko drooni tai ohjus, mutta poliisi ei täsmentänyt kumpaa oli kyse. Kohde löytyi samalta alueelta, jota poliisi ja Puolustusvoimat olivat eristäneet ja etsineet edellispäivästä lähtien.",
+  "created_at": "2026-12-24T07:07:36Z",
+  "date": "2026-12-24",
+  "time": "08:05",
+  "published_at": "2026-12-24T08:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_ea879d04.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "08:05",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290329166&src=rss",
+      "text": "Pyhäjärvellä alas ammuttu kohde on löytynyt, Oulun poliisi kertoo Ylelle torstaina.\nPoliisin mukaan kohde on samalla alueella mistä poliisi on sitä eilisestä alkaen etsinyt.\nPoliisi on eristänyt alueen yhteistyössä Puolustusvoimien kanssa. Kyseessä on suurinpiirtein sama alue kuin mikä eilen oli, poliisi sanoo.\nlmavoimien hävittäjä ampui alas droonin tai ohjuksen Pyhäjärvellä Pohjois-Pohjanmaalla keskiviikkona hieman ennen puoltapäivää. Poliisi ei täsmennä, mistä kohteesta on kyse.\nUutinen päivittyy.",
+      "original_title": "Poliisi: Pyhäjärvellä alas ammuttu kohde on löytynyt (Yle)",
+      "file": "highfikotimaa_2026-12-24_ea879d04.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää suoraan poliisin antamaa tietoa tapahtumista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää suoraan poliisin antamaa tietoa tapahtumista."
+    },
+    "wikipedia": [
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "AIM-120 AMRAAM",
+        "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhäjärvellä alas ammuttu kohde on löytynyt.",
+        "Kohde löytyi samalta alueelta, jota poliisi oli etsinyt edellisestä päivästä alkaen.",
+        "Poliisi on eristänyt alueen yhteistyössä Puolustusvoimien kanssa.",
+        "Ilmavoimien hävittäjä ampui alas droonin tai ohjuksen Pyhäjärvellä Pohjois-Pohjanmaalla keskiviikkona hieman ennen puoltapäivää."
+      ],
+      "queries": [
+        "Pyhäjärvi alas ammuttu kohde löytynyt",
+        "Pyhäjärvi poliisi Puolustusvoimat alue eristetty",
+        "Ilmavoimat ampui alas drooni ohjus Pyhäjärvi"
+      ],
+      "results": [
+        {
+          "title": "Poliisi: Pyhäjärvellä alas ammuttu kohde on löytynyt",
+          "url": "https://yle.fi/a/74-20263911",
+          "snippet": "1 day ago · Pyhäjärvellä alas ammuttu kohde on löytynyt, Oulun poliisi kertoo Ylelle torstaina. Poliisin mukaan kohde on samalla alueella, mistä poliisi on sitä eilisestä alkaen etsinyt. Poliisi on eristänyt alueen yhteistyössä puolustusvoimien kanssa. Kyseessä on suurinpiirtein sama alue kuin mikä eilen oli, poliisi sanoo."
+        },
+        {
+          "title": "Poliisi etsii puolustusvoimien alas ampumaa kohdetta ...",
+          "url": "https://poliisi.fi/-/poliisi-etsii-puolustusvoimien-alas-ampumaa-kohdetta-pyhajarvella",
+          "snippet": "1 day ago · Oulun poliisilaitos johtaa Pyhäjärven Havukkamäen alueella etsintöjä alas ammutun miehittämättömän ilma-aluksen löytämiseksi."
+        },
+        {
+          "title": "Ilmavoimien alas ampuma kohde on löytynyt - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/9d5aa8c2-67dc-491d-bcd1-b3796d8db58f",
+          "snippet": "7 hours ago · Oulun poliisi kertoo tiedotteessaan, että Pyhäjärvellä alas ammuttu kohde on löytynyt. – Alueella ei ole asutusta, joten poliisi on eristänyt alueen turvallisuuden ja tutkinnan varmistamiseksi, kerrotaan Iltalehdelle Oulun poliisilaitokselta. Poliisin torstaiaamuna lähettämän tiedotteen ..."
+        },
+        {
+          "title": "Alas ammuttu kohde oli drooni tai ohjus, tuli itärajan yli",
+          "url": "https://www.is.fi/kotimaa/art-2000012500384.html",
+          "snippet": "1 day ago · Kohde löytynyt, alue eristetty Ilmavoimien alas ampuna drooni tai ohjus on löytynyt yön aikana etsinnöissä, Oulun poliisista vahvistetaan Ilta-Sanomille. – Kohde on paikannettu. Alue on eristetty Puolustusvoimien kanssa. Rajavartiolaitoksella on esitutkintavastuu, Oulun poliisista kerrotaan. Kohde löytyi yön aikana."
+        },
+        {
+          "title": "Pyhäjärvellä alas ammutun epäillyn droonin tai ohjuksen osia ...",
+          "url": "https://www.aamulehti.fi/kotimaa/art-2000012501721.html",
+          "snippet": "7 hours ago · Pyhäjärvellä alas ammutun epäillyn droonin tai ohjuksen osia on löydetty. Kohde lensi itärajan yli ja oli Suomen ilmatilassa 35 minuuttia ennen alasampumista. Kohteen alkuperä on yhä epäselvä, ja Rajavartiolaitos tutkii epäiltyä alueloukkausta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kohteen löytymisestä Pyhäjärvellä, alueen eristämisestä Puolustusvoimien kanssa sekä siitä, että kyseessä oli Ilmavoimien alas ampuma drooni tai ohjus.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu useita olennaisia yksityiskohtia:\n    * Kohde lensi itärajan yli ja oli Suomen ilmatilassa 35 minuuttia (Lähde 4 ja 5).\n    * Rajavartiolaitoksella on esitutkintavastuu alueloukkauksesta (Lähde 4 ja 5).\n    * Alueella ei ole asutusta (Lähde 3).\n    * Etsinnät kohdistuivat tarkemmin Havukkamäen alueelle (Lähde 2).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä ja täydentävät toisiaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta se on hyvin pelkistetty ja keskittyy vain uutisen alkuvaiheen perustietoihin. Se jättää pois tärkeän kontekstin kohteen alkuperästä (itäraja) ja tutkinnan vastuunjaosta."
+    }
+  }
+}

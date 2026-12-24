@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-riistakamera-tallensi-elaimen-vierailun-akaassa-asuvan",
+  "title": "Riistakamera tallensi eläimen vierailun Akaassa asuvan Einon pihalla",
+  "summary": "Akaassa asuvan Einon pihalle asennettu riistakamera tallensi helmikuussa 2026 videolle eläimen, joka ei hätkähtänyt ympäristön ääniä. Videon julkaisija toteaa eläimen olevan tottunut ihmisiin, eikä se vaikuttanut olevan kiireinen vierailunsa aikana.",
+  "created_at": "2026-12-24T07:04:47Z",
+  "date": "2026-12-24",
+  "time": "08:20",
+  "published_at": "2026-12-24T08:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_cbc1e835.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "08:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290332439&src=rss",
+      "text": "Kotimaa Einon puhelin kilahti, ja riistakameraan tallentui ylväs näky: ”Kaupunkien keskustoista turha huudella” Eino ei näystä hätkähtänyt. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Sulje ”Ei sillä mitään kiirettä ollut, kyllä se on ihmisiin tottunut”, sanoo Akaassa asuva Eino. Videolle tallentui näky hänen pihassaan. Suosittu video on julkaistu ensimmäisen kerran helmikuussa 2026. Video: Eino Korhonen/Lukijan video Mari Kononen 8:17 Lue lisää kirjoittajalta Mari Kononen Aiheeseen liittyvää Reino näki mökkirannassaan, kun jokin juoksi ”vetten päällä” Aira, 70, halusi päästä kotipihalta hiihtämään – sitten Raimolla välähti Sisukas orava ei luovuta millään – Rasmus ja hänen mummonsa kyllä yrittivät Teuvon naisystävä aikoi lähteä lenkille, mutta keittikin ensin kahvit – hyvä päätös Seuraa ja lue artikkeliin liittyviä aiheita EläimetKoiratLukijan videoTampereen seutuVideojuttu Jaa Facebook X Sähköposti Kopioi linkki Tallenna",
+      "original_title": "Einon puhelin kilahti, ja riistakameraan tallentui ylväs näky: ”Kaupunkien keskustoista turha huudella” (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_cbc1e835.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli on lyhyt, kuvaileva ja faktapohjainen raportti lukijan lähettämästä videosta ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli on lyhyt, kuvaileva ja faktapohjainen raportti lukijan lähettämästä videosta ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Eino Kaila",
+        "url": "https://en.wikipedia.org/wiki/Eino_Kaila"
+      },
+      {
+        "title": "Golden Age of Finnish Art",
+        "url": "https://en.wikipedia.org/wiki/Golden_Age_of_Finnish_Art"
+      },
+      {
+        "title": "Aga Khan Award for Architecture",
+        "url": "https://en.wikipedia.org/wiki/Aga_Khan_Award_for_Architecture"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Videolle tallentui näky Eino-nimisen henkilön pihassa.",
+        "Eino asuu Akaassa.",
+        "Video on julkaistu ensimmäisen kerran helmikuussa 2026.",
+        "Videon on toimittanut Eino Korhonen.",
+        "Artikkelin on kirjoittanut Mari Kononen."
+      ],
+      "queries": [
+        "Eino Korhonen Akaa video",
+        "Eino Korhonen video helmikuu 2026",
+        "Mari Kononen artikkeli Eino Korhonen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
