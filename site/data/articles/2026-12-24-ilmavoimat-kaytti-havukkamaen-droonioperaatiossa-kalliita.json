@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilmavoimat-kaytti-havukkamaen-droonioperaatiossa-kalliita",
+  "title": "Ilmavoimat käytti Havukkamäen droonioperaatiossa kalliita AIM-120 AMRAAM -ilmataisteluohjuksia",
+  "summary": "Suomen ilmavoimat ampui epäillyn droonin tai ohjuksen alas Pyhäjärven Havukkamäellä Hornet-hävittäjällä käyttäen yhdysvaltalaisvalmisteista, tutkahakuista AIM-120 AMRAAM -ohjusta. Kyseessä on itsenäisesti maaliinsa hakeutuva \"ammu ja unohda\" -ohjus, jonka paino on yli 150 kilogrammaa ja pituus noin 3,5 metriä. Vaikka Puolustusvoimat ei ole vahvistanut tarkkaa mallia, asiantuntija Fabian Hoffmann arvioi Hornet-koneissa käytettävän C-7-mallin hinnan olevan noin 1,3 miljoonaa euroa. Uudemmat D-3-mallit on varattu puolustusministeriön mukaan F-35-kaluston käyttöön.",
+  "created_at": "2026-12-24T03:03:14Z",
+  "date": "2026-12-24",
+  "time": "04:05",
+  "published_at": "2026-12-24T04:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_eb3bbe8f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "04:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290267270&src=rss",
+      "text": "\"Ammu ja unohda\" – Tällainen on ohjus, jota ilmavoimat käytti Havukkamäellä\nIlmavoimat ampui epäillyn droonin tai ohjuksen alas järeällä ilmataisteluohjuksella Pyhäjärven Havukkamäellä.\nAIM-120 AMRAAM on yhdysvaltalaisvalmisteinen tutkahakuinen ohjus, joka painaa reilut 150 kilogrammaa.\nKyseessä ei ole halpa ammus. Koska kohde ammuttiin alas Hornetilla, operaatiossa saatettiin käyttää C-7-mallia.\nSellainen maksaa noin 1,3 miljoonaa euroa, arvioi Oslon yliopiston ohjusteknologian tutkija Fabian Hoffmann viime vuonna.\nHintalappu olisi vieläkin kalliimpi, jos operaatiossa olisi käytetty uudempaa D-3-mallia. Ne on kuitenkin varattu puolustusministeriön mukaan vain F-35-kaluston käyttöön.\nAIM-120 AMRAAM on reilut 3,5 metriä pitkä ja sen halkaisija on noin 17,8 senttimetriä. Siinä on sirpale- ja painevaikutteinen räjähdekärki.\nAmmus tunnetaan niin sanottuna ammu ja unohda -ohjuksena, kertoo Reserviläinen. Ohjus kykenee hakeutumaan maaliinsa itsenäisesti.\nPuolustusvoimat ei ole vahvistanut keskiviikkoisessa operaatiossa käytetyn ohjuksen tarkkaa mallia.\nSuomen ilmavoimien lisäksi AMRAAM-perheen ohjuksia käytetään muun muassa Yhdysvaltain ilmavoimissa.",
+      "original_title": "\"Ammu ja unohda\" – Tällainen on ohjus, jota ilmavoimat käytti Havukkamäellä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_eb3bbe8f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi tapahtumasta, vaan taustoittaa käytettyä kalustoa ja sisältää asiantuntijan arvioita kustannuksista sekä tulkintoja mahdollisista ohjusmalleista.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi tapahtumasta, vaan taustoittaa käytettyä kalustoa ja sisältää asiantuntijan arvioita kustannuksista sekä tulkintoja mahdollisista ohjusmalleista."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "AIM-120 AMRAAM",
+        "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat ampui epäillyn droonin tai ohjuksen alas Pyhäjärven Havukkamäellä.",
+        "Operaatiossa käytettiin AIM-120 AMRAAM -ilmataisteluohjusta.",
+        "Kohde ammuttiin alas Hornet-hävittäjällä.",
+        "AIM-120 AMRAAM C-7-mallin hinta on arviolta noin 1,3 miljoonaa euroa.",
+        "Puolustusministeriön mukaan AIM-120 AMRAAM D-3-mallit on varattu vain F-35-kaluston käyttöön."
+      ],
+      "queries": [
+        "Ilmavoimat Pyhäjärvi Havukkamäki drooni ohjus",
+        "AIM-120 AMRAAM Finnish Air Force operation",
+        "Hornet fighter jet shoot down Pyhäjärvi",
+        "AIM-120 AMRAAM C-7 price",
+        "AIM-120 AMRAAM D-3 F-35 Finnish Ministry of Defence"
+      ],
+      "results": [
+        {
+          "title": "Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ...",
+          "url": "https://yle.fi/a/74-20263933",
+          "snippet": "1 day ago · Ilmavoimien hävittäjä ampui alas droonin tai ohjuksen Pyhäjärvellä Pohjois-Pohjanmaalla keskiviikkona hieman ennen puoltapäivää."
+        },
+        {
+          "title": "llmavoimat ampui alas ohjuksen tai droonin | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/puolustusvoimat-lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella/9439154",
+          "snippet": "1 day ago · Ilmavoimat ampui alas erittäin todennnäköisesti droonin Havukkamäen alueella."
+        },
+        {
+          "title": "Viranomaislähde: Lähtökohta on, että drooni tai ohjus oli ...",
+          "url": "https://www.hs.fi/suomi/art-2000012500406.html",
+          "snippet": "1 day ago · Viranomaislähde: Lähtökohta on, että drooni tai ohjus oli ukrainalainen Ilmavoimat ampui alas epäillyn droonin tai ohjuksen Pohjois-Pohjanmaalla keskiviikkona. Kohde ammuttiin alas Havukkamäen alueella, ja sitä seurattiin Horneteilla rajalta asti. Ilmavoimien mukaan kohde saapui Suomeen itärajan yli."
+        },
+        {
+          "title": "Pyhäjärven drooni: kohde tuli Venäjän suunnasta - Suomenmaa.fi",
+          "url": "https://www.suomenmaa.fi/uutiset/pyhajarven-drooni-venajan-suunnast/",
+          "snippet": "1 day ago · Pyhäjärven drooni tai ohjus tuli Suomeen Venäjän suunnasta. Ilmavoimien komentaja kertoo, miksi Hornet ampui kohteen alas."
+        },
+        {
+          "title": "Ilmavoimat ampui alas droonin Pyhäjärven ja Pihtiputaan ...",
+          "url": "https://pyhajarvensanomat.fi/2026/12/23/ilmavoimat-ampui-alas-droonin-pyhajarven-ja-pihtiputaan-rajalla/",
+          "snippet": "1 day ago · Ilmavoimat seurasi droonia rajalta Havukkamäen alueelle, jossa se ammuttiin alas. Haluaisitko lukea koko jutun? Tämä juttu on vain tilaajille. Jatka lukemaan tilaamalla Pyhäjärven Sanomat. Kirjaudu Tilausvaihtoehdot Lisää Pyhäjärven Sanomat suosikkilähteeksi Googlessa Mikä tämä on ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuettu tiedot:** Lähteet vahvistavat, että ilmavoimat ampui alas epäillyn droonin tai ohjuksen Pyhäjärven Havukkamäellä keskiviikkona ja että operaatiossa käytettiin Hornet-hävittäjiä.\n\n**2. Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista artikkelin teknisiä yksityiskohtia (ohjusmalli AIM-120, hinta, paino tai mitat), sillä ne keskittyvät tapahtuman kulkuun.\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu keskeisiä tietoja, joita muut lähteet mainitsevat: kohde saapui Suomeen itärajan yli Venäjän suunnasta ja viranomaislähteen mukaan kohteen epäillään olevan ukrainalainen.\n\n**4. Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä perusfaktojen (aika, paikka, kohde, kalusto) suhteen.\n\n**5. Yleisarvio:** Artikkeli on osittain luotettava, mutta se on luonteeltaan spekulatiivinen. Se keskittyy teknisiin arvioihin ja mahdollisiin ohjusmalleihin, kun taas uutislähteet keskittyvät operaation strategisiin yksityiskohtiin. Artikkeli ei mainitse kohteen alkuperää, mikä on uutisoinnin kannalta olennainen tieto. Teknisten tietojen osalta artikkeli nojaa asiantuntija-arvioihin, ei virallisiin vahvistuksiin."
+    }
+  }
+}

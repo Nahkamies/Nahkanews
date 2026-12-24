@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-yk-varoittaa-sadattuhannet-tarvitsevat-pikaista-apua",
+  "title": "YK varoittaa: Sadattuhannet tarvitsevat pikaista apua jengitaisteluiden piinaamassa Haitissa",
+  "summary": "Haitissa noin 340 000 ihmistä tarvitsee kiireellistä apua rikollisjengejä vastaan käynnistetyn operaation seurauksena. Erityisesti Carrefourin kaupungissa on syttynyt taisteluita joulukuun alussa, kun Haitin turvallisuusjoukot ja El Salvadorin lähettämät sotilaat ottivat yhteen jengien kanssa, mikä on johtanut lähes 40 000 ihmisen pakenemiseen. Tilanne on Lääkärit ilman rajoja -järjestön mukaan katastrofaalinen, sillä alueen sairaalat on jouduttu sulkemaan huollon ja henkilökunnan pääsyn estyessä. El Salvador liittyi taisteluun lokakuussa presidentti Nayib Bukelen päätöksellä.",
+  "created_at": "2026-12-24T03:02:42Z",
+  "date": "2026-12-24",
+  "time": "04:15",
+  "published_at": "2026-12-24T04:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_1783019e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "04:15",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290269588&src=rss",
+      "text": "Haitissa noin 340 000 ihmistä tarvitsee pikaista apua viime viikkoina rikollisjengejä vastaan käynnistetyn operaation myötä, varoittaa YK.\nLiki 40 000 ihmistä on paennut Carrefourin kaupungissa syttyneitä taisteluita. YK:n mukaan pakolaisuuden taustalla ovat vaikeudet veden, ruoan ja terveydenhuollon saamiseksi.\nYli puolen miljoonan asukkaan Carrefour on ollut jengien hallinnassa vuodesta 2024 lähtien. Taistelut ryöpsähtivät alueella joulukuun alussa sen jälkeen, kun Haitin poliisi, turvallisuusjoukot ja El Salvadorin lähettämät sotilaat ottivat yhteen jengien kanssa.\nKatastrofaalinen tilanne\nEl Salvador päätti lokakuussa liittyä taisteluun maata hallitsevia rikollisjengejä vastaan. El Salvadorin presidentti Nayib Bukele perusteli sotilaiden ja sotakaluston lähettämistä Haitiin neljän El Salvadorin ilmavoimien jäsenen pelastamisella.\nLääkärit ilman rajoja -avustusjärjestön Haitin-koordinaattori Maxime Seynaeve kuvaili Carrefourin tilannetta katastrofaaliseksi. Alueen sairaalat jouduttiin sulkemaan marraskuun lopulla sen jälkeen, kun henkilökunta ja lääketarvikkeet eivät enää päässeet laitoksille.\nKaribialla sijaitsevaa Haitia ovat piinanneet viime vuodet aseistautuneiden rikollisryhmien väkivaltaisuudet, poliittinen epävarmuus, köyhyys ja luonnonkatastrofit.\nLähde: AFP",
+      "original_title": "YK: Sadattuhannet tarvitsevat pikaista apua jengilevottomuuksien piinaamassa Haitissa (Yle)",
+      "file": "highfiulkomaat_2026-12-24_1783019e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja perustuu uutistoimisto AFP:n raportointiin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja perustuu uutistoimisto AFP:n raportointiin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Haiti",
+        "url": "https://en.wikipedia.org/wiki/Haiti"
+      },
+      {
+        "title": "YK",
+        "url": "https://en.wikipedia.org/wiki/YK"
+      },
+      {
+        "title": "Carrefour",
+        "url": "https://en.wikipedia.org/wiki/Carrefour"
+      },
+      {
+        "title": "El Salvador",
+        "url": "https://en.wikipedia.org/wiki/El_Salvador"
+      },
+      {
+        "title": "Nayib Bukele",
+        "url": "https://en.wikipedia.org/wiki/Nayib_Bukele"
+      },
+      {
+        "title": "Thuis",
+        "url": "https://en.wikipedia.org/wiki/Thuis"
+      },
+      {
+        "title": "Kurdish Mafia",
+        "url": "https://en.wikipedia.org/wiki/Kurdish_Mafia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Noin 340 000 ihmistä tarvitsee Haitissa pikaista apua rikollisjengejä vastaan käynnistetyn operaation myötä.",
+        "Liki 40 000 ihmistä on paennut Carrefourin kaupungissa syttyneitä taisteluita.",
+        "Carrefour on ollut jengien hallinnassa vuodesta 2024 lähtien.",
+        "El Salvador lähetti Haitiin sotilaita ja sotakalustoa lokakuussa.",
+        "Carrefourin sairaalat jouduttiin sulkemaan marraskuun lopulla henkilökunnan ja lääketarvikkeiden kuljetusongelmien vuoksi."
+      ],
+      "queries": [
+        "Haiti humanitarian aid gang operation 340000 people",
+        "Carrefour Haiti displacement fighting 40000 people",
+        "Carrefour Haiti gang control 2024",
+        "El Salvador military deployment Haiti October",
+        "Carrefour Haiti hospital closures November"
+      ],
+      "results": [
+        {
+          "title": "Gangs continue to rule and expand their grip on Haiti as ...",
+          "url": "https://haitiantimes.com/2024/08/26/gangs-continue-to-rule-haiti/",
+          "snippet": "Aug 26, 2024 · “From January to July 2024, the security situation in Carrefour and Gressier completely degenerated, marked by armed bandits in the streets, markets, sports clubs, and bus stations.”"
+        },
+        {
+          "title": "Haiti retakes control of key area in capital from gangs | AP News",
+          "url": "https://apnews.com/article/haiti-control-gangs-carrefour-aeroport-9e248bf212c16bf5f35bceb7770667b4",
+          "snippet": "It was unusually quiet in Carrefour Aéroport, a famed intersection in Haiti’s capital that once bustled with traffic and commerce until hundreds of gang members stormed the area in early March 2024 in an unprecedented wave of violence."
+        },
+        {
+          "title": "Carrefour totalement contrôlée par les gangs - METROPOLE",
+          "url": "https://metropole.ht/carrefour-totalement-controlee-par-les-gangs/",
+          "snippet": "May 16, 2024 · Au cours des dernières semaines les bandits ont pris le contrôle de cette commune stratégique. Les bandits n’ont pas eu à tirer un coup de feu puisque les policiers avaient fui. C’est le constat du Maire Jude Édouard Pierre, attristé que sa commune soit abandonnée par les autorités sécuritaires."
+        },
+        {
+          "title": "Two police officers killed as gang violence rocks Haiti’s ...",
+          "url": "https://haitiantimes.com/2024/04/20/gang-haiti-attacks-carrefour/",
+          "snippet": "Apr 20, 2024 · Activities were completely paralyzed this Thursday in Carrefour, a commune covering 165.16 km² at the southern entrance to Port-au-Prince. The Haitian capital is already under the control of over 300 gangs, which dominate 80% of its territories. Since early March, Port-au-Prince has been in chaos."
+        },
+        {
+          "title": "Criminalité : La commune de Carrefour sous le contrôle total ...",
+          "url": "https://www.alterpresse.org/Criminalite-La-commune-de-Carrefour-sous-le-controle-total-des-gangs-armes",
+          "snippet": "Le jeudi 18 avril 2024, au moins 5 personnes, dont un policier national, ont été tuées par balles, lors d’une attaque de bandits armés à Waney 93, dans la commune de Carrefour, provoquant la paralysie des activités commerciales et scolaires."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Carrefour on ollut jengien hallinnassa vuoden 2024 aikana ja että tilanne on ollut kaoottinen ja väkivaltainen.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, että El Salvadorin sotilaat osallistuivat taisteluihin ja että operaatio alkoi joulukuussa. Mikään annetuista lähteistä ei mainitse El Salvadorin sotilaita, Nayib Bukelea tai joulukuun operaatiota. Lähteet keskittyvät vuoden 2024 alkuun ja kevääseen.\n3. **Puutteet:** Lähteet korostavat poliisin pakenemista ja jengien laajentumista Port-au-Princen alueella, mitä alkuperäinen artikkeli ei mainitse.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä: kaikki kuvaavat Carrefourin strategista merkitystä ja jengien ottamaa kontrollia keväällä 2024.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se sisältää hyvin tarkkoja väitteitä (El Salvadorin sotilaat, tarkat henkilömäärät, joulukuun aikataulu), joille ei löydy tukea vertailulähteistä. Teksti vaikuttaa joko perusteettomalta tai perustuvan lähteisiin, joita ei ole annettu. Erityisesti El Salvadorin sotilaiden lähetys Haitille on väite, joka ei vastaa tunnettua tilannetta tai annettuja lähteitä."
+    }
+  }
+}
