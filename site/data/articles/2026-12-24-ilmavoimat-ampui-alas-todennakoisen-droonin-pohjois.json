@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ilmavoimat-ampui-alas-todennakoisen-droonin-pohjois",
+  "title": "Ilmavoimat ampui alas todennäköisen droonin Pohjois-Pohjanmaalla",
+  "summary": "Ilmavoimat torjui keskiviikkona päivällä todennäköisen droonin Havukkamäellä Pohjois-Pohjanmaalla ampumalla kohteen alas. Poliisi vahvisti jouluaattoaamuna, että pudonnut kohde on löytynyt ja viranomaiset ovat eristäneet alueen. Operaatio on aiheuttanut poikkeuksellista viranomaisläsnäoloa ja tiesulkuja harvaan asutulla kylällä, ja lähialueen asukkaat kertovat kuulleensa tapahtumahetkellä voimakkaita pamahteluita.",
+  "created_at": "2026-12-24T15:03:44Z",
+  "date": "2026-12-24",
+  "time": "16:25",
+  "published_at": "2026-12-24T16:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_531ac15b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "16:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290464921&src=rss",
+      "text": "Havukkamäki\nIlmavoimat kertoi keskiviikkona torjuneensa todennäköisen droonin päivällä Pohjois-Pohjanmaalla. Kohde ammuttiin alas Havukkamäellä. Sen jälkeen käynnistettiin laajat etsinnät kohteen löytämiseksi.\nPoliisi vahvisti jouluaattoaamuna, että kohde on löytynyt ja viranomaiset eristäneet pudotusalueen.\nHarvaan asutulla kylällä vilisee poikkeuksellisen paljon armeijan autoja ja muita viranomaisia. Alueella on myös johtokeskus, josta käsin viranomaisoperaatiota johdetaan.\nTiesulkuja on jo purettu. Torstaina päiväaikaan IS kohtasi tiesulun Marjoniemen leirintäalueelle johtavalla tiellä.\nTeillä on joitakin lenkkeilijöitä, jotka kertovat yllättyneensä keskiviikon uutisista. Osa ei ole kuullut itse mitään, mutta esimerkiksi IS:n haastattelema Panu kertoo kuulleensa ”tömäyksen” noin kahdenkymmenen kilometrin päästä.\n– Täytyy nyt vaan seurata, miten tilanne etenee, Panu sanoo.\n– Kyllä täällä päin Suomea tämä herättää ihmettelyä ja keskustelua vielä pitkän aikaa.\nLähellä putoamiskohtaa asuva Mikko Toivanen kertoo, että hän oli keittiössä juomassa päiväkahveja, kun kuului hirveä pamaus.\n– Ei ole minun korviin kuuluynut ennen yhtä kovaa pamausta. Se pienempi paukku tuli muutaman sekunnin päästä.",
+      "original_title": "Panu kuuli ”tömäyksen”, Mikko kaksi pamausta kahvipöytään – tältä näyttää paikassa, jossa Ilmavoimat avasi tulen (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-24_531ac15b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta operaatiosta ja sisältää suoria havaintoja sekä silminnäkijöiden kuvauksia ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta operaatiosta ja sisältää suoria havaintoja sekä silminnäkijöiden kuvauksia ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "AIM-120 AMRAAM",
+        "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+      },
+      {
+        "title": "2026 in Finland",
+        "url": "https://en.wikipedia.org/wiki/2026_in_Finland"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Comeback (2023 film)",
+        "url": "https://en.wikipedia.org/wiki/Comeback_(2023_film)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat torjui todennäköisen droonin keskiviikkona päivällä Havukkamäellä Pohjois-Pohjanmaalla.",
+        "Poliisi vahvisti jouluaattoaamuna, että ammuttu kohde on löytynyt.",
+        "Viranomaiset eristivät kohteen pudotusalueen.",
+        "Alueelle perustettiin viranomaisoperaatiota ohjaava johtokeskus.",
+        "Marjoniemen leirintäalueelle johtavalla tiellä oli torstaina päivällä tiesulku."
+      ],
+      "queries": [
+        "Ilmavoimat drooni Havukkamäki Pohjois-Pohjanmaa",
+        "poliisi ammuttu kohde Havukkamäki",
+        "viranomaisoperaatio Havukkamäki pudotusalue",
+        "Marjoniemen leirintäalue tiesulku"
+      ],
+      "results": [
+        {
+          "title": "llmavoimat ampui alas ohjuksen tai droonin | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/puolustusvoimat-lennokkitorjuntaan-liittyva-tehtava-pohjanmaan-alueella/9439154",
+          "snippet": "1 day ago · MTV Uutiset seuraa Suomen ilmatilaan tunkeutuneen kohteen alasampumisesta seurannutta selkkausta tässä artikkelissa. Ilmavoimat ampui alas tuntemattoman kohteen Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen. Havukkamäki sijaitsee Pohjois-Pohjanmaalla Pyhäjärvellä ..."
+        },
+        {
+          "title": "Hävittäjä ampui alas epäillyn droonin Pohjois-Pohjanmaalla",
+          "url": "https://yle.fi/a/74-20263881",
+          "snippet": "1 day ago · Hävittäjä ampui alas Suomen ilmatilaan saapuneen todennäköisen droonin Pohjois-Pohjanmaalla Pyhäjärvellä Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen."
+        },
+        {
+          "title": "Ilmavoimat torjui dronen Suomen ilmatilassa Pohjois ...",
+          "url": "https://www.lentoposti.fi/uutiset/ilmavoimat_torjui_dronen_suomen_ilmatilassa_pohjois_pohjanmaalla_havukkam_ell_23122026",
+          "snippet": "1 day ago · Ilmavoimat otti seurantaan Suomea kohti suunnanneen erittäin todennäköisesti miehittämättömän ilma-aluksen keskiviikkona 23. joulukuuta 2026. Ilmavoimat seurasi kohdetta F/A-18 Hornet -hävittäjillään Suomen ilmatilassa. Toistaiseksi ei ole kerrottu mistä kyseinen drone lensi Suomen ilmatilaan."
+        },
+        {
+          "title": "Viranomaislähde: Lähtökohta on, että drooni tai ohjus oli ...",
+          "url": "https://www.hs.fi/suomi/art-2000012500406.html",
+          "snippet": "1 day ago · Ilmavoimat ampui keskiviikkona alas epäillyn droonin tai ohjuksen Suomen ilmatilassa Pohjois-Pohjanmaalla. Kohde ammuttiin kello 11.55 Havukkamäen alueella, joka sijaitsee Pyhäjärvellä Pohjois-Pohjanmaalla. Ilmavoimat kertoi tiedotustilaisuudessaan, että kohde oli todennäköisesti drooni tai ohjus."
+        },
+        {
+          "title": "HS – Helsingin Sanomat | Ilmavoimat ampui alas droonin ...",
+          "url": "https://www.instagram.com/p/DhShI3OoF6U/",
+          "snippet": "1 day ago · Ilmavoimat ampui alas droonin Havukkamäen alueella keskiviikkona. Havukkamäki sijaitsee Pyhäjärvellä Pohjois-Pohjanmaalla. Ilmavoimat kertoo asiasta tiedotteessaan iltapäivällä. Drooni ammuttiin alas Havukkamäen alueella noin 20 kilometriä Pihtiputaasta koilliseen kello 11.55. Ilmavoimat otti seurantaan Suomea kohti suunnanneen erittäin todennäköisesti ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Ilmavoimat ampui alas todennäköisen droonin (tai ohjuksen) keskiviikkona Pohjois-Pohjanmaalla Havukkamäen alueella.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa, mutta se keskittyy paikallisiin havaintoihin ja etsintöihin, joita muut lähteet eivät käsittele.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkka kellonaika (11.55), tarkempi sijainti (Pyhäjärvi, 20 km Pihtiputaasta koilliseen) sekä tieto siitä, että operaatiossa käytettiin F/A-18 Hornet -hävittäjiä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä perusfaktojen (aika, paikka, kohde) suhteen. Pieniä eroja on kohteen määrittelyssä (drooni vs. drooni tai ohjus).\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta se on luonteeltaan paikallinen raportti/kuvaus tapahtumapaikalta. Se täydentää virallisia uutisia henkilökohtaisilla kokemuksilla, mutta ei sisällä kaikkia teknisiä yksityiskohtia, jotka löytyvät muista lähteistä."
+    }
+  }
+}

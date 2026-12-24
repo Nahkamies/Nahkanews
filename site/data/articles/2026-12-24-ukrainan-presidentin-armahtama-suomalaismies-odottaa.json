@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-ukrainan-presidentin-armahtama-suomalaismies-odottaa",
+  "title": "Ukrainan presidentin armahtama suomalaismies odottaa vapautumistaan",
+  "summary": "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän, joka tuomittiin neljäksi vuodeksi vankeuteen Ukrainan turvallisuuspalvelun upseerin yliajosta toukokuussa 2023. Miehen odotetaan vapautuvan Pultavan lähellä sijaitsevasta vankilasta torstaina, kunhan asianajaja Mykhailo Tarasenko saa tarvittavat asiakirjat Kiovasta. Vapautumisen tarkka ajankohta riippuu matkaolosuhteista ja pommituksista, mutta miehen on arvioitu voivan palata Suomeen jo lähipäivinä.",
+  "created_at": "2026-12-24T15:02:43Z",
+  "date": "2026-12-24",
+  "time": "16:30",
+  "published_at": "2026-12-24T16:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-24_d57f3745.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-24",
+      "time": "16:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290465670&src=rss",
+      "text": "HS: Armahdetun suomalaismiehen vapautuminen kiinni yhdestä asiasta – Pommitukset uhkaavat\nUkrainan presidentin Volodymyr Zelenskyin armahtaman suomalaisen avustustyöntekijän odotetaan vapautuvan torstaina, uutisoi Helsingin Sanomat.\nAsian vahvisti HS:lle miehen asianajaja Mykhailo Tarasenko.\nSuomalaismies oli vielä torstai-iltapäivänä vankilassa Pultavan lähellä. Tarasenko kertoi olevansa myös itse Pultavassa ja odottavansa Kiovasta tulevia asiakirjoja, jotta hän pääsee hakemaan miehen vankilasta.\n– Uskon, että ne saapuvat tänään, mutta tarkkaa ajankohtaa on mahdotonta sanoa. Se riippuu matkan olosuhteista: siltoja on suljettu, ja pommituksia saattaa olla, Tarasenko sanoo HS:lle.\nVangittu suomalaismies saattaa päästä Suomeen jo lähipäivinä. Tarkasta aikataulusta perheellä ei ole vielä tietoa.\nVangittu mies sekä hänen isänsä saivat tietää armahduksesta keskiviikkona. Isä kertoo HS:lle puhuneensa poikansa kanssa pari kertaa puhelimessa tämän jälkeen.\nIsän mukaan suomalaismies on iloinen ja helpottunut. Hän kertoo, että kuluneet puolitoista vuotta ovat olleet pojalle henkisesti ja fyysisesti erittäin raskaita.\nSuomalaismies tuomittiin neljän vuoden vankeustuomioon Ukrainan turvallisuuspalvelun upseerin yliajosta. Tapaus sattui toukokuussa 2025.",
+      "original_title": "HS: Zelenskyin armahtama suomalaismies saattaa vapautua jo tänään (Iltalehti)",
+      "file": "highfikotimaa_2026-12-24_d57f3745.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi ajankohtaisesta tapahtumasta, joka perustuu suoriin lähteisiin ja lainauksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi ajankohtaisesta tapahtumasta, joka perustuu suoriin lähteisiin ja lainauksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Mykhailo Krechko",
+        "url": "https://en.wikipedia.org/wiki/Mykhailo_Krechko"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Poltava",
+        "url": "https://en.wikipedia.org/wiki/Poltava"
+      },
+      {
+        "title": "Meryans",
+        "url": "https://en.wikipedia.org/wiki/Meryans"
+      },
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainan presidentti Volodymyr Zelenskyi on armahtanut suomalaisen avustustyöntekijän.",
+        "Suomalaismies on ollut vankilassa Pultavan lähellä.",
+        "Suomalaismies tuomittiin neljän vuoden vankeuteen Ukrainan turvallisuuspalvelun upseerin yliajosta.",
+        "Tapaus, josta mies tuomittiin, sattui toukokuussa 2025.",
+        "Asianajaja Mykhailo Tarasenko odottaa Kiovasta tulevia asiakirjoja miehen vapauttamiseksi."
+      ],
+      "queries": [
+        "Volodymyr Zelenskyi pardons Finnish aid worker",
+        "Finnish man imprisoned near Poltava Ukraine",
+        "Finnish man sentenced Ukrainian security officer traffic accident",
+        "Finnish aid worker Ukraine traffic accident May 2025",
+        "lawyer Mykhailo Tarasenko Finnish man release documents"
+      ],
+      "results": [
+        {
+          "title": "Volodymyr Zelenskyy - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+          "snippet": "Volodymyr Oleksandrovych Zelenskyy[b] (born 25 January 1978) is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019."
+        },
+        {
+          "title": "Zelenskyy pardons Finnish volunteer Roope Mustonen after ...",
+          "url": "https://english.nv.ua/life/zelenskyy-pardons-finnish-volunteer-roope-mustonen-after-fatal-sbu-officer-crash-50670688.html",
+          "snippet": "15 hours ago · Ukrainian President Volodymyr Zelenskyy has pardoned Finnish volunteer Roope Mustonen, who had been in custody since May 2025 over a traffic accident that killed a Security Service of Ukraine (SBU) officer, Finnish public broadcaster Yle reported on Dec. 23."
+        },
+        {
+          "title": "Zelensky pardons Finnish volunteer who fatally struck SBU officer",
+          "url": "https://my.ua/en/news/cluster/2026-12-23-zelensky-pardons-finnish-volunteer-who-fatally-struck-sbu-officer",
+          "snippet": "1 day ago · President of Ukraine Volodymyr Zelensky pardoned Finnish volunteer Roope Mustonen, who struck and killed an officer of the Security Service of Ukraine in May last year. Yle reports, according to UNN. President of Ukraine Volodymyr Zelensky pardoned Finnish humanitarian worker Roope Mustonen ..."
+        },
+        {
+          "title": "NEXTA on X: \"Zelensky pardons Finnish volunteer convicted in ...",
+          "url": "https://x.com/nexta_tv/status/2136032886793085096",
+          "snippet": "Zelensky pardons Finnish volunteer convicted in fatal car accident. Roope Mustonen had been bringing military and humanitarian aid to Ukraine since 2022. In May 2025, he fatally struck an SBU colonel and was sentenced to six years in prison."
+        },
+        {
+          "title": "Zelenskyy pays tribute at Hietaniemi Cemetery with Stubb ...",
+          "url": "https://censor.net/en/news/4037704/zelenskyy-in-finland-honours-memory-of-fallen-finnish-servicemen-together-with-stubb",
+          "snippet": "Dec 8, 2026 · Ukrainian President Volodymyr Zelenskyy, his wife Olena, Finnish President Alexander Stubb and First Lady Suzanne Innes-Stubb honoured the memory of fallen Finnish servicemen. The ceremony took place at Hietaniemi Heroes’ Memorial Cemetery. Zelenskyy wrote about this on Facebook, Censor.NET reports. More news on the Censor.NET Telegram channel."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että presidentti Zelenskyi on armahtanut suomalaisen avustustyöntekijän (Roope Mustonen), joka oli vangittuna Ukrainan turvallisuuspalvelun (SBU) upseerin yliajon vuoksi.\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee neljän vuoden vankeustuomion, kun taas Lähde 4 puhuu kuuden vuoden tuomiosta. Merkittävin ristiriita on päivämäärissä: artikkeli ja lähteet 2 ja 4 mainitsevat tapahtuman ajankohdaksi toukokuun 2025, mutta Lähde 3 puhuu \"viime vuodesta\". Lisäksi Lähde 5 on päivätty joulukuulle 2026, mikä viittaa siihen, että teksteissä on aikavirheitä tai kyseessä on tulevaisuuteen sijoittuva skenaario.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu miehen nimi (Roope Mustonen) ja tarkempi tieto siitä, että kyseessä oli kuolemaan johtanut onnettomuus (lähteet 2, 3 ja 4).\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä armahduksen ja syyn suhteen, mutta ristiriitaisia tuomion pituudesta ja aikajanoista.\n5. **Yleisarvio:** Artikkeli on kohtalaisen luotettava tapahtumien kulun suhteen, mutta sisältää kriittisiä aikavirheitä (vuosi 2025/2026), jotka tekevät siitä epäuskottavan nykyhetken uutisena. Se on todennäköisesti kooste muista uutisista, mutta vuosiluvut ovat sekaisin."
+    }
+  }
+}
