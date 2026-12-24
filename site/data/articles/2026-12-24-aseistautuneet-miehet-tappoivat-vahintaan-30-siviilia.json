@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-aseistautuneet-miehet-tappoivat-vahintaan-30-siviilia",
+  "title": "Aseistautuneet miehet tappoivat vähintään 30 siviiliä Burkina Fasossa",
+  "summary": "Tuntemattomat aseistautuneet miehet hyökkäsivät torstaina kylään itäisessä Burkina Fasossa, ja iskussa sai surmansa vähintään 30 siviiliä, mukaan lukien lapsia. Joidenkin lähteiden mukaan kuolleita voi olla yli 50, ja osa kyläläisistä on paennut läheiseen Fada N’Gourman kaupunkiin. Hyökkääjien henkilöllisyys on epäselvä; syytökset iskusta on kohdistettu sekä maan armeijaan että univormuihin pukeutuneisiin terroristeihin. Sekä Burkina Fason armeijaa että jihadistiryhmiä on aiemminkin syytetty siviileihin kohdistuvista väärinkäytöksistä.",
+  "created_at": "2026-12-24T14:03:52Z",
+  "date": "2026-12-24",
+  "time": "15:45",
+  "published_at": "2026-12-24T15:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_77bb6840.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "15:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290454838&src=rss",
+      "text": "Ainakin 30 ihmistä sai surmansa, kun tuntemattomat, aseistautuneet miehet hyökkäsivät kylään itäisessä Burkina Fasossa torstaina. Kuolleiden joukossa oli lapsia.\n– Jotkut eloonjääneet puhuvat yli 50 kuolleesta, sanoi läheisen Fada N’Gourman kaupungin asukas.\nKaupunkiin on paennut kylän asukkaita.\nHyökkääjien henkilöllisyys ei ole selvillä. Toiset syyttävät iskusta maan armeijaa, kun toiset taas sanovat hyökkääjien olleen univormuihin pukeutuneita terroristeja.\nSekä Burkina Fason armeijaa että maan jihadistiryhmiä on aiemminkin syytetty siviileihin kohdistuvista väärinkäytöksistä.\nLähde: AFP",
+      "original_title": "Asejoukko tappoi 30 siviiliä Burkina Fasossa (Yle)",
+      "file": "highfiulkomaat_2026-12-24_77bb6840.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta välikohtauksesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta välikohtauksesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Burkina Faso",
+        "url": "https://en.wikipedia.org/wiki/Burkina_Faso"
+      },
+      {
+        "title": "Fada N'gourma",
+        "url": "https://en.wikipedia.org/wiki/Fada_N%27gourma"
+      },
+      {
+        "title": "Anarchism in Finland",
+        "url": "https://en.wikipedia.org/wiki/Anarchism_in_Finland"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ainakin 30 ihmistä kuoli hyökkäyksessä kylään itäisessä Burkina Fasossa torstaina.",
+        "Kuolleiden joukossa oli lapsia.",
+        "Kylän asukkaita on paennut Fada N’Gourman kaupunkiin.",
+        "Hyökkääjien henkilöllisyys ei ole selvillä.",
+        "Hyökkääjistä on esitetty väitteitä, joiden mukaan he olivat joko maan armeijan sotilaita tai univormuihin pukeutuneita terroristeja."
+      ],
+      "queries": [
+        "attack eastern Burkina Faso village Thursday",
+        "Burkina Faso village attack casualties children",
+        "displaced persons Fada N’Gourma Burkina Faso",
+        "Burkina Faso village attack perpetrators identity",
+        "Burkina Faso army vs terrorists village attack"
+      ],
+      "results": [
+        {
+          "title": "Kodyel attack - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kodyel_attack",
+          "snippet": "At least 30 civilians were killed and at least 20 more wounded. Children were among the casualties. The village was empty in the immediate aftermath of the attack, as the residents who survived had fled to nearby towns. The attack is one of the deadliest in Burkina Faso's modern history."
+        },
+        {
+          "title": "Nondin and Soro massacres - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nondin_and_Soro_massacres",
+          "snippet": "On 25 February 2024, soldiers of the Burkina Faso Armed Forces summarily executed around 223 civilians, including 56 children, in Yatenga Province, northern Burkina Faso."
+        },
+        {
+          "title": "Burkina Faso says most of attackers in village massacre were ...",
+          "url": "https://www.theguardian.com/world/2021/jun/24/burkina-faso-says-most-of-attackers-in-village-massacre-were-children",
+          "snippet": "Jun 24, 2021 · More than 130 people were killed in attack carried out by mostly by children as young as 12. A massacre in north-east Burkina Faso in which more than 130 people were killed this month was carried..."
+        },
+        {
+          "title": "Burkina Faso authorities say 70 people, mostly children and ...Nondin and Soro massacres - WikipediaAt least 150 civilians may have died in attack on Burkina ...Burkina Faso authorities say 70 people, mostly children and ...Burkina Faso: Army Massacres 223 Villagers - Human Rights Watch",
+          "url": "https://apnews.com/article/burkina-faso-jihadis-massacre-civilians-2c2d5a2a31a92cc956aefec2388755a6",
+          "snippet": "Nov 13, 2023 · OUAGADOUGOU, Burkina Faso (AP) — Assailants in northern Burkina Faso killed about 70 people, most of them children and the elderly, in a village massacre earlier this month that remains under investigation, authorities said Monday. On 25 February 2024, soldiers of the Burkina Faso Armed Forces summarily executed around 223 civilians, including 56 children, in Yatenga Province, northern Burkina Faso. Apr 25, 2023 · At least 150 civilians may have been killed and many more injured i"
+        },
+        {
+          "title": "At least 150 civilians may have died in attack on Burkina ...",
+          "url": "https://www.theguardian.com/world/2023/apr/25/at-least-150-civilians-may-have-died-in-attack-on-burkina-faso-village-says-un",
+          "snippet": "Apr 25, 2023 · At least 150 civilians may have been killed and many more injured in an attack allegedly perpetrated by Burkina Faso’s security forces, the UN high commissioner for human rights has said."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee väitteitä vähintään 30 siviilin kuolemasta, lasten joutumisesta uhreiksi sekä selviytyjien pakenemisesta lähikaupunkeihin.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta alkuperäinen artikkeli on epämääräisempi hyökkääjien henkilöllisyydestä kuin jotkut muut lähteet (esim. Lähde 5 viittaa turvallisuusjoukkoihin).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto loukkaantuneiden määrästä (Lähde 1: vähintään 20) sekä konteksti hyökkäyksen vakavuudesta suhteessa maan historiaan.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, koska ne käsittelevät eri hyökkäyksiä eri aikoina ja eri puolilla Burkina Fasoa (esim. Lähde 2 ja 4 käsittelevät vuoden 2024 tapahtumia, Lähde 3 vuotta 2021). Lähde 1 kuitenkin vastaa alkuperäisen artikkelin kuvaamaa tapahtumaa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava ja vastaa Lähde 1:n tietoja. Se on varovainen hyökkääjien nimeämisessä, mikä on perusteltua, koska eri lähteet raportoivat eri syyllisistä eri tapauksissa.\n\n**Huomio:** On tärkeää erottaa Kodyelin hyökkäys (Lähde 1) muista mainituista verilöylyistä."
+    }
+  }
+}

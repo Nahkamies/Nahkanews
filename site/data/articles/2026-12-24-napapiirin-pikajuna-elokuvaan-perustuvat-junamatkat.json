@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-napapiirin-pikajuna-elokuvaan-perustuvat-junamatkat",
+  "title": "Napapiirin pikajuna -elokuvaan perustuvat junamatkat toteutuvat Pohjois-Englannissa",
+  "summary": "Pohjois-Englannin Wensleydalessa järjestetään Napapiirin pikajuna-elokuvan teeman mukaisia junamatkoja, joihin brittitoimittaja Lucy Leeson vei poikansa yllätysretkellä. Kokemus alkoi asemalta ja jatkui junassa, jossa matkustajia vastassa olivat laulavat kokit sekä konduktööri, joka tarkasti kultaiset pääsyliput. Matkan aikana tarjoiltiin kaakaota ja keksejä, ja Joulupukki vieraili vaunuissa jakaen matkustajille hopeisia kulkuksia. Liput maksoivat alkaen noin 45 puntaa henkilöltä.",
+  "created_at": "2026-12-24T14:02:13Z",
+  "date": "2026-12-24",
+  "time": "15:45",
+  "published_at": "2026-12-24T15:45:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-24_d8c4fcf2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-24",
+      "time": "15:45",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3290456790&src=rss",
+      "text": "Jouluelokuvan junamatka heräsi henkiin – oikeaan junaan noustaan kultaisella lipulla\nKun brittitoimittaja Lucy Leeson pyysi poikiaan vaihtamaan pyjamat päälle neljältä torstai-iltapäivänä, kuusi- ja kymmenvuotiaalla oli monta kysymystä. Äiti kertoi vain, että he olivat lähdössä yllätysretkelle.\nPojat olivat katsoneet pari viikkoa aiemmin yhdessä Napapiirin pikajuna -elokuvan. Kun Leeson huomasi, että Pohjois-Englannin Wensleydalessa järjestetään elokuvaan perustuvia junamatkoja, hän päätti pitää kohteen salassa lähtöön saakka.\nKonduktöörillä oli tarkastettavana kultaiset liput\nPerhe jätti auton Leeming Barin liityntäpysäköintialueelle. Sieltä matkustajat vietiin bussilla asemalle, jossa jouluinen ohjelma oli jo alkanut. Kun juna saapui laituriin, taustalla soi elokuvasta tuttu musiikki.\nVaunussa vastassa olivat laulavat kokit ja konduktööri, joka tarkasti kultaiset pääsyliput. Matkan aikana tarjoiltiin kaakaota ja keksejä. Leesonin mukaan juuri nämä elokuvasta tutut yksityiskohdat saivat lapset innostumaan siitä, mitä seuraavaksi tapahtuisi.\nJoulupukki tiesi kuusivuotiaan nimen\nJoulupukki vieraili vaunussa ja jakoi matkustajille hopeanväriset kulkuset, samanlaiset kuin elokuvan tarinassa. Leesonille mieleen jäi ennen kaikkea pojan ilme, kun joulupukki puhutteli tätä nimeltä. Kuusivuotias yllättyi siitä, että pukki tiesi, kuka hän oli.\nLiput maksoivat Leesonin jutun mukaan alkaen noin 45 puntaa henkilöltä. Kyse oli hinnoitellusta junakokemuksesta, jonka ohjelma alkoi jo asemalta ja jatkui vaunussa. Perheen tapauksessa yllätys alkoi silti jo kotona, kun pojat yrittivät päätellä, mihin pyjamassa voisi iltapäivällä olla matkalla.\nLähde: The Independent",
+      "original_title": "Jouluelokuvan junamatka heräsi henkiin – oikeaan junaan noustaan kultaisella lipulla (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-24_d8c4fcf2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti The Independent -lehden jutusta, eikä se sisällä kirjoittajan omia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti The Independent -lehden jutusta, eikä se sisällä kirjoittajan omia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "£830,000,000 – Nick Leeson and the Fall of the House of Barings",
+        "url": "https://en.wikipedia.org/wiki/%C2%A3830,000,000_%E2%80%93_Nick_Leeson_and_the_Fall_of_the_House_of_Barings"
+      },
+      {
+        "title": "Jussi Award for Best Director",
+        "url": "https://en.wikipedia.org/wiki/Jussi_Award_for_Best_Director"
+      },
+      {
+        "title": "Wensleydale Railway",
+        "url": "https://en.wikipedia.org/wiki/Wensleydale_Railway"
+      },
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "The Independent",
+        "url": "https://en.wikipedia.org/wiki/The_Independent"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Englannin Wensleydalessa järjestetään Napapiirin pikajuna -elokuvaan perustuvia junamatkoja.",
+        "Junamatkan ohjelmaan kuuluu kultaisten pääsylippujen tarkastus, laulavat kokit sekä kaakaon ja keksien tarjoilu.",
+        "Matkan aikana Joulupukki jakaa matkustajille hopeanvärisiä kulkuksia.",
+        "Junakokemuksen liput maksavat alkaen noin 45 puntaa henkilöltä.",
+        "Matkustajat siirtyvät Leeming Barin liityntäpysäköintialueelta bussilla asemalle."
+      ],
+      "queries": [
+        "Polar Express train rides Wensleydale North England",
+        "Polar Express train ride activities and menu",
+        "Polar Express train ride Santa silver bells",
+        "Polar Express train ride ticket prices",
+        "Leeming Bar park and ride Polar Express"
+      ],
+      "results": [
+        {
+          "title": "Polar Express - Wensleydale Railway",
+          "url": "https://wensleydale-railway.co.uk/polar-express/",
+          "snippet": "THE POLAR EXPRESS™ Train Ride at Wensleydale is licensed by Railevents International and is operated and managed by PNP Events Ltd, Registered in England and Wales. Company Number 11056091. VAT Number 320329051, on behalf of Wensleydale Railway PLC, Company Number 04093919"
+        },
+        {
+          "title": "THE POLAR EXPRESS Train Ride Wensleydale, Yorkshire - Book ...",
+          "url": "https://yorkshiredalesthepolarexpressride.com/",
+          "snippet": "Book your THE POLAR EXPRESS™ Train Ride 2027 tickets today. This year sees the 8th year for the hugely successful THE POLAR EXPRESS™ Train Ride at Wensleydale Railway."
+        },
+        {
+          "title": "FAQs - THE POLAR EXPRESS Train Ride Wensleydale Yorkshire",
+          "url": "https://yorkshiredalesthepolarexpressride.com/faqs/",
+          "snippet": "Yes, we schedule a steam engine to pull THE POLAR EXPRESS™ Train Ride. The only time we won’t is due to circumstances beyond our control, where we reserve the right to use a substitute engine as required to ensure the event continues."
+        },
+        {
+          "title": "THE POLAR EXPRESS™ Train Ride 2026 - Wensleydale Railway",
+          "url": "https://wensleydale-railway.co.uk/the-polar-express-train-ride-2026/",
+          "snippet": "THE POLAR EXPRESS™ Train Ride at Wensleydale Railway is now on sale, giving families the chance to plan ahead and look forward to something truly special this festive season. From the moment you arrive to the final farewell, it’s an experience made for creating unforgettable family memories."
+        },
+        {
+          "title": "THE POLAR EXPRESS™ Train Ride — Wensleydale Railway",
+          "url": "https://www.spotatrain.com/events/wensleydale-railway-polar-express/",
+          "snippet": "Nov 13, 2026 · About this event The Wensleydale Railway runs THE POLAR EXPRESS™ Train Ride from Leeming Bar station in North Yorkshire. As in the film, the train picks passengers up at the station for a Christmas journey, and passengers meet characters from the film including the conductor, the singing chefs, the hobo and Father Christmas."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\nLähteet vahvistavat, että Wensleydale Railwaylla (Pohjois-Yorkshire) järjestetään *Napapiirin pikajuna* -elokuvaan perustuvia junamatkoja, jotka alkavat Leeming Barin asemalta. Lähteet vahvistavat myös elokuvan hahmojen läsnäolon, kuten konduktöörin, laulavat kokit ja Joulupukin.\n\n**2. Ristiriidat:**\nLähteissä ei ole ristiriitoja artikkelin kanssa, mutta ne eivät myöskään vahvista yksityiskohtia, kuten lippujen hintaa (45 puntaa), kultaisia lippuja, kaakaota tai Lucy Leesonin henkilökohtaista kokemusta.\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu maininta siitä, että matkaa vetää yleensä höyryveturi (Lähde 3) ja että kyseessä on jo kahdeksatta vuotta järjestettävä tapahtuma (Lähde 2).\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat keskenään täysin yhteneviä; ne ovat virallisia tiedotteita ja ohjeistuksia samasta tapahtumasta.\n\n**5. Yleisarvio:**\nArtikkeli on luotettava. Se on kirjoitettu The Independentin jutun pohjalta, ja sen kuvaama tapahtuma on todellinen ja yksityiskohdat (hahmot, sijainti) täsmäävät virallisiin lähteisiin. Henkilökohtaiset kokemukset eivät ole tarkistettavissa yleisistä lähteistä, mutta ne sopivat tapahtuman kuvaukseen."
+    }
+  }
+}

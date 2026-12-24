@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-asiantuntija-suomen-ilmatilaan-tunkeutuneen-kohteen-syyna",
+  "title": "Asiantuntija: Suomen ilmatilaan tunkeutuneen kohteen syynä todennäköisesti toimintahäiriö",
+  "summary": "Ilmavoimat ampui alas Pohjois-Pohjanmaan Havukkamäellä eilen kello 11 kohteen, joka oli tunkeutunut Suomen ilmatilaan kaakkoisrajalta ja lentänyt satoja kilometrejä suoraa reittiä noin 35 minuutin ajan. Drooniasiantuntija ja Sensofusionin tutkimusjohtaja Mikko Hyppönen arvioi, että kohteen lentorataan on vaikuttanut todennäköisesti mekaaninen toimintahäiriö tai mahdollisesti GPS-häirintä. Hyppösen mukaan kohde ei sovi suoraan tunnettuihin Ukrainan sapluunoihin, ja Rajavartiolaitos tutkii parhaillaan Pyhäjärvellä löytyneitä osia selvittääkseen, oliko kyseessä drooni vai ohjus sekä mistä se oli lähtenyt.",
+  "created_at": "2026-12-24T14:05:58Z",
+  "date": "2026-12-24",
+  "time": "15:30",
+  "published_at": "2026-12-24T15:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-24_a3b05d13.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-24",
+      "time": "15:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290451836&src=rss",
+      "text": "Drooniasiantuntija uskoo Suomen ilmatilaan eilen tunkeutuneen kohteen saaneen todennäköisesti toimintahäiriön.\nDroonintorjuntayhtiö Sensofusionin tutkimusjohtaja Mikko Hyppönen sanoo, että toistaiseksi olemassa olevilla tiedoilla on mahdotonta arvioida, oliko eilen Suomen ilmatilaan lentänyt kohde drooni vai ohjus.\nHyppösen mukaan kohteen lentorataan saatettiin vaikuttaa esimerkiksi GPS-häirinnällä, mutta todennäköisemmin syynä oli muu toimintahäiriö, kuten mekaaninen häiriö.\nIlmavoimat seurasi kohdetta Suomen kaakkoisrajalta alkaen ja ampui sen alas Pohjois-Pohjanmaalla eilen kello 11. Epäilty alueloukkaus kesti kokonaisuudessaan noin 35 minuuttia.\nIlmavoimien mukaan kohde lensi rajalta alkaen suorahkoa lentorataa.\nDrooni tai ohjus ehti lentää Suomen ilmatilassa satoja kilometrejä ennen kuin se ammuttiin alas Havukkamäellä.MTV, Mapcreator.io\nRajavartiolaitos tutkii parhaillaan miehittämättömän ilma-aluksen tai ohjuksen osia Pyhäjärvellä. \nHyppösen mukaan tapauksessa on vielä paljon muuttujia, mutta olemassa olevien tietojen pohjalta kohde ei sovi mihinkään tunnettuun Ukrainan sapluunaan ainakaan kovin suoraan.\nViranomaiset eivät ole vahvistaneet, mistä kohde Suomeen alun perin saapui. Käytännössä vaihtoehdot ovat Ukraina ja Venäjä.",
+      "original_title": "Mikko Hyppönen: Suomeen tunkeutujalla oli todennäköisesti toimintahäiriö (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-24_a3b05d13.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tapahtuneesta välikohtauksesta ja välittää asiantuntijan arvioita ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tapahtuneesta välikohtauksesta ja välittää asiantuntijan arvioita ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Mikko Hyppönen",
+        "url": "https://en.wikipedia.org/wiki/Mikko_Hypp%C3%B6nen"
+      },
+      {
+        "title": "Sensofusion",
+        "url": "https://en.wikipedia.org/wiki/Sensofusion"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kohde tunkeutui Suomen ilmatilaan kaakkoisrajalta ja se ammuttiin alas Pohjois-Pohjanmaalla Havukkamäellä eilen kello 11.",
+        "Epäilty alueloukkaus kesti noin 35 minuuttia, ja kohde lensi rajalta alkaen suorahkoa lentorataa satoja kilometrejä.",
+        "Rajavartiolaitos tutkii tällä hetkellä kohteen osia Pyhäjärvellä.",
+        "Mikko Hyppösen mukaan olemassa olevien tietojen perusteella kohde ei sovi suoraan mihinkään tunnettuun Ukrainan sapluunaan.",
+        "Viranomaiset eivät ole vahvistaneet, mistä kohde alun perin saapui Suomeen."
+      ],
+      "queries": [
+        "kohde ammuttiin alas Havukkamäki Pohjois-Pohjanmaa",
+        "Suomen ilmatila alueloukkaus kaakkoisraja",
+        "Rajavartiolaitos Pyhäjärvi kohteen osat tutkimus",
+        "Mikko Hyppönen Ukraina sapluuna kohde",
+        "Suomen ilmatilaan tunkeutunut kohde alkuperä"
+      ],
+      "results": [
+        {
+          "title": "Suomen ilmatilan loukkaukset – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomen_ilmatilan_loukkaukset",
+          "snippet": "Suomen ja Viron määriteltyä omat alueensa laajoiksi kapeni valtioiden ilmatilojen välissä Suomenlahdella sijaitseva kansainvälinen ilmatila. Se on leveimmillään vain 30 kilometrin ja kapeimmillaan Kotkan kohdalla kymmenen kilometrin levyinen."
+        },
+        {
+          "title": "Ilmatilaloukkaukset | Traficom",
+          "url": "https://tieto.traficom.fi/fi/tilastot/ilmatilaloukkaukset",
+          "snippet": "Jun 14, 2022 · Kieltoalueet ovat aina aktiivisia, kun taas muut ilmatilat, kuten valvottu ilmatila ja rajoitusalueet, aktivoidaan tarpeen mukaan. Esimerkiksi valvottu ilmatila on aktiivinen silloin, kun lentoasemalla on lentotoimintaa, ja rajoitusalue aktivoidaan, kun ilmailulle vaarallinen toiminta alkaa."
+        },
+        {
+          "title": "Epäilty alueloukkaus, jonka Puolustusvoimat on torjunut ...",
+          "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-jonka-puolustusvoimat-on-torjunut-suomen-ilmatilassa",
+          "snippet": "1 day ago · Ilmavoimat havaitsi keskiviikkona 23.12. Suomen ilmatilaa lähestyvän, todennäköisesti miehittämättömän ilma-aluksen."
+        },
+        {
+          "title": "Epäily: Suomen ilmatilaa loukattu – Tutkinta alkoi ...",
+          "url": "https://www.uusisuomi.fi/uutiset/a/2053b9da-43f8-4079-aa30-02e7104d0b68",
+          "snippet": "Aug 21, 2026 · Venäläistä ilma-alusta epäillään alueloukkauksesta läntisellä Suomenlahdella. Loukkaus tapahtui torstaina 20. elokuuta iltapäivällä. ”Jokaiseen epäiltyyn alueloukkaukseen suhtaudutaan vakavasti. Tutkinta on käynnissä”, puolustusministeri Antti Häkkänen (kok) sanoo tiedotteessa. ”Tutkinta on aloitettu välittömästi”, hän sanoo viestipalvelu X:ssä."
+        },
+        {
+          "title": "Suomen ilmatilaa loukkasi 20.8. venäläinen Il-20M ...",
+          "url": "https://www.lentoposti.fi/uutiset/suomen_ilmatilaa_loukkasi_208_ven_l_inen_il_20m_tiedustelukone_alueloukkaus_kesti_kolme_minuuttia",
+          "snippet": "Aug 21, 2026 · Epäillyn alueloukkauksen kesto oli noin kolme minuuttia ja ilma-alus oli syvimmillään noin 4,7 merimailia eli noin 8,7 kilometriä Suomen alueella. Rajavartiolaitos on aloittanut epäillyn alueloukkauksen esitutkinnan ja tiedottaa tutkinnan tuloksista tutkinnan valmistuttua."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Vain lähde 3 tukee yleisesti väitettä, että Puolustusvoimat torjuivat epäillyn alueloukkauksen (miehittämätön ilma-alus) 23.12.\n2. **Ristiriidat:** Lähteet 4 ja 5 käsittelevät eri tapausta (elokuu 2026, venäläinen Il-20M), joten ne eivät ole ristiriidassa, vaan kuvaavat eri tapahtumia. Mikään lähde ei kuitenkaan vahvista artikkelin yksityiskohtia, kuten Mikko Hyppösen kommentteja, ammuntaa Havukkamäellä tai 35 minuutin kestoa.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin yksityiskohtainen, kun taas lähteet ovat joko yleisiä ohjeita (Traficom, Wikipedia) tai lyhyitä tiedotteita. Lähteistä puuttuu kokonaan maininta Mikko Hyppösestä, Sensofusionista tai kohteen tarkasta lentoreitistä.\n4. **Lähteiden yhtenevyys:** Lähteet 4 ja 5 ovat yhteneviä ja käsittelevät samaa elokuun tapahtumaa. Lähteet 1, 2 ja 3 ovat täysin eri aiheisia tai eri ajankohtia koskevia.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella. Lähteet eivät vahvista artikkelin keskeisimpiä väitteitä tai asiantuntijalausuntoja. Artikkeli vaikuttaa sisältävän tietoa, jota ei ole dokumentoitu toimitetuissa verkkolähteissä."
+    }
+  }
+}

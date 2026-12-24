@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-joulupukki-vieraili-pielaveden-pappilantien-yksityisessa",
+  "title": "Joulupukki vieraili Pielaveden Pappilantien yksityisessä varhaiskasvatusyksikössä",
+  "summary": "Pielaveden ainoassa yksityisessä varhaiskasvatusyksikössä, Pappilantiellä, vietettiin viime viikolla joulutunnelmallinen päivä, jonka kunnostuotteena oli joulupukin vierailu lasten luona.",
+  "created_at": "2026-12-24T14:10:06Z",
+  "date": "2026-12-24",
+  "time": "13:00",
+  "published_at": "2026-12-24T13:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-24_0176538a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-24",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3290445594&src=rss",
+      "text": "Joulupukkia odotti Pappilantiellä kysymysten tulva – Katso kuvat ja videot vierailusta\nPielaveden ainoassa yksityisessä varhaiskasvatusyksikössä vietettiin päivä joulutunnelmissa.\nPappilantien yksityisessä varhaiskasvatusyksikössä vieraili joulupukki viime viikolla.\nVain tilaajille",
+      "original_title": "Joulupukkia odotti Pappilantiellä kysymysten tulva – Katso kuvat ja videot vierailusta (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-24_0176538a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupukki",
+        "url": "https://en.wikipedia.org/wiki/Joulupukki"
+      },
+      {
+        "title": "Espoo Funeral Chapel",
+        "url": "https://en.wikipedia.org/wiki/Espoo_Funeral_Chapel"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pielavedessä on yksi yksityinen varhaiskasvatusyksikkö.",
+        "Pappilantiellä sijaitsevassa yksityisessä varhaiskasvatusyksikössä vieraili joulupukki viime viikolla."
+      ],
+      "queries": [
+        "yksityinen varhaiskasvatus Pielavesi",
+        "Pielavesi Pappilantie varhaiskasvatus joulupukki"
+      ],
+      "results": [
+        {
+          "title": "Varhaiskasvatus - Pielaveden kunta",
+          "url": "https://pielavesi.fi/sujuva-arki/varhaiskasvatus/",
+          "snippet": "Pielavedellä varhaiskasvatusta järjestetään kunnan toimintana kahdessa eri varhaiskasvatusyksikössä. Lisäksi kunnassa kaksi yksityistä perhepäivähoitajaa, jotka yhdessä toimiessaan muodostavat ryhmäperhepäivähoidon. Varhaiskasvatusta voi saada lapsi, joka ei ole vielä oppivelvollinen."
+        },
+        {
+          "title": "Varhaiskasvatus - Pielaveden kunta - Suomi.fi",
+          "url": "https://www.suomi.fi/palvelut/varhaiskasvatus-pielaveden-kunta/0297964c-4b53-4545-b499-a25b59309aa0",
+          "snippet": "Voit hakea varhaiskasvatuspaikkaa ympäri vuoden hoidon tarpeen mukaan. eDaisy-palvelussa voit hakea varhaiskasvatuspaikkaa myös yksityiseen varhaiskasvatukseen. Varhaiskasvatuspaikka järjestetään aina palvelun tarpeen mukaan, tarve kartoitetaan varhaiskasvatushaun yhteydessä."
+        },
+        {
+          "title": "eDaisy varhaiskasvatushakemukset ja -ilmoitukset",
+          "url": "https://www.suomi.fi/palvelut/verkkoasiointi/edaisy-varhaiskasvatushakemukset-ja-ilmoitukset-pielaveden-kunta/db69cc6f-549e-409c-b2ff-0a7d5d16eed2",
+          "snippet": "Varhaiskasvatus tukee huoltajia kasvatustyössä sekä mahdollistaa heidän osallistumisensa työelämään ja opiskeluun. eDaisyssä voit hoitaa varhaiskasvatuspalveluihin liittyvät hakemukset ja ilmoitukset."
+        },
+        {
+          "title": "Yksityinen varhaiskasvatusala - Sivista",
+          "url": "https://sivista.fi/tyomarkkinat/tyoehtosopimukset-ja-palkkataulukot/varhaiskasvatusala/",
+          "snippet": "Jan 1, 2026 · Täältä löydät tietoa yksityisen varhaiskasvatusalan työehtosopimuksesta, sen viimeisimmän version sekä palkkataulukot. Sivistalla on jäsenenä noin 140 yksityisen varhaiskasvatusalan toimijaa. Henkilöstöä varhaiskasvatuksen jäsenissä on noin 7 500."
+        },
+        {
+          "title": "Yksityinen varhaiskasvatus - Ulvila",
+          "url": "https://ulvila.fi/kasvatus-ja-koulutus/varhaiskasvatus/yksityinen-varhaiskasvatus/",
+          "snippet": "Huoltajat voivat halutessaan valita lapselleen yksityisen varhaiskasvatuksen. Yksityistä varhaiskasvatusta voidaan järjestää yksityisessä päiväkodissa, yksityisessä perhepäivähoidossa, ryhmäperhepäivähoidossa tai siten, että perhe palkkaa lapselle hoitajan kotiin."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet 1 ja 2 vahvistavat, että Pielavedellä on mahdollista saada yksityistä varhaiskasvatusta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Pappilantien yksikön olevan Pielaveden *ainoa* yksityinen varhaiskasvatusyksikkö. Lähde 1 kuitenkin mainitsee kaksi yksityistä perhepäivähoitajaa, jotka muodostavat ryhmäperhepäivähoidon. Tämä viittaa siihen, että yksityisiä toimijoita on useampia kuin yksi.\n3. **Puutteet:** Muut lähteet ovat yleisluontoisia hallinnollisia tekstejä, eivätkä ne mainitse Joulupukin vierailua tai Pappilantien yksikköä nimeltä.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään johdonmukaisia; ne käsittelevät varhaiskasvatuksen järjestämistä ja hallintoa yleisellä tasolla.\n5. **Yleisarvio:** Artikkelia voidaan pitää paikallisena uutisena, mutta sen väite \"ainoasta\" yksityisestä yksiköstä on kyseenalainen kunnan omien tietojen (Lähde 1) valossa. Koska artikkeli on tilaajasisältöä ja lähteet ovat yleisiä ohjeistuksia, tarkka vertailu yksittäisestä tapahtumasta ei ole mahdollista. Luotettavuus on kohtalainen, mutta yksityiskohtainen väite yksiköiden määrästä on ristiriidassa lähteiden kanssa."
+    }
+  }
+}
