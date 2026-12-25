@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-lentoyhtiot-ohjeistavat-matkustajia-koneesta-poistumiseen",
+  "title": "Lentoyhtiöt ohjeistavat matkustajia koneesta poistumiseen ja häiriökäyttäytymisen seurauksista",
+  "summary": "Lentoyhtiöt ovat julkaisseet ohjeistuksen siitä, miten lentokoneesta poistutaan nopeimmin ja millaiset matkustajien toimintatavat aiheuttavat ärsytystä muille. Samalla yhtiöt muistuttavat, että vakavissa häiriötilanteissa tai sääntöjen rikkomisissa poliisi saatetaan kutsua paikalle toimien kurinpidollisenä keinona.",
+  "created_at": "2026-12-25T14:06:34Z",
+  "date": "2026-12-25",
+  "time": "15:20",
+  "published_at": "2026-12-25T15:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_eca8e11f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "15:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290773758&src=rss",
+      "text": "Kotimaa Tämä tapa koneessa ärsyttää – lentoyhtiö kertoo, millaisissa tilanteissa poliisi saatetaan kutsua paikalle Lentoyhtiöt kertovat, mikä on nopein tapa poistua lentokoneesta ja mikä aiheuttaa yleensä jopa ärsytystä lentomatkustajissa. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi Sulje Katso videolta, miten toimia oikein lentokoneessa. Video: Katri Pulkkinen Katri Pulkkinen 15:17 Lue lisää kirjoittajalta Katri Pulkkinen Aiheeseen liittyvää Kuumailmapallot törmäsivät Ryanairin koneeseen lentokentällä Juoni kuin elokuvasta: Kanadalaismies, 34, pukeutui lentäjäksi ja matkusti ilmaiseksi 245 kertaa Lennonjohtajille potkut – lähtivät töistä juuri ennen tuhoisaa törmäystä Seuraa ja lue artikkeliin liittyviä aiheita LentäminenFinnairIlmailuKotimaaLiikenneMatkaParisuhdeSuomiTekniikkaTeknologiaTurvallisuusVideojuttu Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi",
+      "original_title": "Tämä tapa koneessa ärsyttää – lentoyhtiö kertoo, millaisissa tilanteissa poliisi saatetaan kutsua paikalle (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_eca8e11f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli on neutraali ja faktapohjainen raportti lentoyhtiöiden ohjeistuksista ja käytännöistä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli on neutraali ja faktapohjainen raportti lentoyhtiöiden ohjeistuksista ja käytännöistä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnair",
+        "url": "https://en.wikipedia.org/wiki/Finnair"
+      },
+      {
+        "title": "Ryanair",
+        "url": "https://en.wikipedia.org/wiki/Ryanair"
+      },
+      {
+        "title": "Sexmane",
+        "url": "https://en.wikipedia.org/wiki/Sexmane"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lentoyhtiöt kertovat nopeimmasta tavasta poistua lentokoneesta.",
+        "Lentoyhtiöt kertovat tilanteista, joissa poliisi saatetaan kutsua paikalle.",
+        "Kuumailmapallot törmäsivät Ryanairin koneeseen lentokentällä.",
+        "34-vuotias kanadalaismies pukeutui lentäjäksi ja matkusti ilmaiseksi 245 kertaa.",
+        "Lennonjohtajille annettiin potkut juuri ennen törmäystä."
+      ],
+      "queries": [
+        "fastest way to exit airplane airline tips",
+        "reasons airlines call police on passengers",
+        "hot air balloons collide Ryanair plane airport",
+        "Canadian man dressed as pilot 245 free flights",
+        "air traffic controllers fired before crash"
+      ],
+      "results": [
+        {
+          "title": "Cigarette-smuggling balloons strike parked Ryanair jet in ...",
+          "url": "https://www.reuters.com/world/cigarette-smuggling-balloons-strike-parked-ryanair-jet-lithuania-2026-12-19/",
+          "snippet": "6 days ago · Balloons carrying 3,000 packs of contraband cigarettes over the border from Belarus struck the tail of a parked Ryanair airliner at Lithuania's Kaunas airport and forced another plane to delay ..."
+        },
+        {
+          "title": "Ryanair plane hit by smuggling balloons at Lithuania airport",
+          "url": "https://www.independent.co.uk/travel/news-and-advice/ryanair-lithuania-belarus-balloons-hit-aircraft-b3106199.html",
+          "snippet": "4 days ago · A Ryanair plane was struck by smuggling balloons carrying 3,000 packs of contraband cigarettes from Belarus as it sat parked at Lithuania 's Kaunas airport, officials said on Saturday."
+        },
+        {
+          "title": "Smuggling balloons reportedly strike Ryanair plane, forcing ...",
+          "url": "https://www.yahoo.com/news/world/articles/smuggling-balloons-reportedly-strike-ryanair-170100556.html?fr=sycsrp_catchall",
+          "snippet": "3 days ago · Balloons carrying 3,000 packs of smuggled cigarettes reportedly struck a Ryanair jet in Lithuania, prompting safety checks and a flight delay."
+        },
+        {
+          "title": "Ryanair plane hit by giant balloons carrying smuggled cigarettes",
+          "url": "https://www.dailystar.co.uk/news/world-news/ryanair-plane-hit-giant-balloons-38004627",
+          "snippet": "3 days ago · Thousands of packets of dodgy fags were uncovered after a Ryanair plane was struck by two cigarette-smuggling balloons. The plane was full of passengers when the incident happened. Around 3,000 packets of contraband cigarettes landed near the plane as it arrived at Lithuania’s Kaunas Airport in ..."
+        },
+        {
+          "title": "Smuggler balloons linked to Russia crash into parked Ryanair ...",
+          "url": "https://www.yahoo.com/news/world/articles/smuggler-balloons-linked-russia-crash-152012794.html?fr=sycsrp_catchall",
+          "snippet": "5 days ago · Smuggler balloons linked to Russia have crashed into a parked Ryanair plane in Lithuania. The balloons, carrying 3,000 packs of contraband cigarettes over the border from Belarus, came down at ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Alkuperäisen artikkelin \"Aiheeseen liittyvää\" -osiossa mainittu väite kuumailmapallojen törmäämisestä Ryanairin koneeseen saa vahvistusta kaikista viidestä lähteestä.\n2. **Ristiriidat:** Ei suoria ristiriitoja, sillä alkuperäinen artikkeli on hyvin niukka ja toimii lähinnä linkkilistana.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat kaikki yksityiskohdat törmäyksestä: tapahtumapaikka (Kaunasin lentokenttä, Liettua), syy (salakuljetetut savukkeet Valko-Venäjältä) ja seuraukset (turvatarkastukset ja viivästykset). Myöskään varsinaista tekstiä lentoyhtiön ohjeista tai poliisin kutsumisesta ei ole annettu.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat erittäin yhteneviä. Ne kaikki raportoivat 3 000 savukepaketin kuljettaneista palloista, jotka osuivat Ryanairin koneeseen Liettuassa.\n5. **Yleisarvio:** Alkuperäinen teksti ei ole varsinainen artikkeli, vaan uutisvirran esikatselu tai kooste. Se on luotettava vain siinä mielessä, että se viittaa todelliseen tapahtumaan, mutta se ei tarjoa lukijalle mitään varsinaista informaatiota tai faktoja aiheesta."
+    }
+  }
+}

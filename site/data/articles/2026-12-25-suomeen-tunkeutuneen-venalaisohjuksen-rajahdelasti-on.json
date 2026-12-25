@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-suomeen-tunkeutuneen-venalaisohjuksen-rajahdelasti-on",
+  "title": "Suomeen tunkeutuneen venäläisohjuksen räjähdelasti on merkittävä ja kohde raivataan perjantaina",
+  "summary": "Keskiviikkona Suomeen tunkeutunut ja Ilmavoimien Hornet-hävittäjän ampuma H-101-venäläisohjus sisältää satoja kiloja räjähteitä, tyypillisesti jopa 400 kiloa. Ilmavoimien komentaja Timo Herranen ja Rajavartiolaitoksen päällikkö Markku Hassinen kertoivat tiedotustilaisuudessa perjantaina, että ohjus on pysynyt suurelta osin yhtenä kappaleena, mikä tekee siitä edelleen vaarallisen. Ohjuksen aiheuttama mahdollinen tuho on huomattavasti suurempi kuin keväällä Suomeen harhautuneiden droonien, minkä vuoksi kohde aiotaan raivata perjantain aikana.",
+  "created_at": "2026-12-25T14:03:40Z",
+  "date": "2026-12-25",
+  "time": "15:55",
+  "published_at": "2026-12-25T15:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_69fc8d34.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "15:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290780869&src=rss",
+      "text": "Suomeen keskiviikkona kantautuneessa H-101-venäläisohjuksessa on räjähteitä. Tarkka määrä ei ole tiedossa.\nIlmavoimien komentaja Timo Herranen kertoo, että tyypillisesti H-101-tyypin ohjus voi kantaa satojen kilojen, jopa neljänsadan kilon räjähdekuormaa.\n– Tutkinta on siellä (alueella) vielä käynnissä. Tästä syystä en pysty arvioimaan ohjuksen aselastia. Tyypillisesti H-101-tyypin ohjuksessa on satoja kiloja räjähteitä aina 400 kiloon asti, Herranen sanoi tiedotustilaisuudessa.\nTämä on selkeästi enemmän kuin keväällä Suomeen harhautuneissa drooneissa, joissa lastia oli noin kilo.\n– Eli hyvin toisentyyppinen asevaikutus. Merkittävää tuhoa aiheuttaa. Tämän vuoksi toimitiin kuin toimittiin, Herranen sanoi.\nTämänhetkisten tietojen mukaan ohjus on pysynyt suurelta osin yhtenä kappaleena. Näin siitä huolimatta, vaikka Ilmavoimien Hornet ampui sen alas.\n– Merkittävä osa siitä ohjuksesta on edelleenkin yhdessä kasassa. Joten voidaan todeta, että se on edelleenkin vaarallinen, minkä vuoksi sen siirtäminen ei ole mahdollista ilman raivaamistyötä, Rajavartiolaitoksen päällikkö Markku Hassinen sanoi tiedotustilaisuudessa perjantaina.\nKohde aiotaan raivata tämän päivän aikana.",
+      "original_title": "Tämä tiedetään Suomeen tunkeutuneen ohjuksen räjähdelastista (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_69fc8d34.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tiedotustilaisuuden faktoja ja suoria lainauksia viranomaisten tiedoista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tiedotustilaisuuden faktoja ja suoria lainauksia viranomaisten tiedoista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "ZIS-101",
+        "url": "https://en.wikipedia.org/wiki/ZIS-101"
+      },
+      {
+        "title": "History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Hornet",
+        "url": "https://en.wikipedia.org/wiki/Hornet"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Turva",
+        "url": "https://en.wikipedia.org/wiki/Turva"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomeen on tunkeutunut venäläinen H-101-ohjus.",
+        "H-101-tyypin ohjus voi kantaa tyypillisesti satojen kilojen, jopa 400 kilon räjähdekuorman.",
+        "Ilmavoimien Hornet-hävittäjä ampui ohjuksen alas.",
+        "Ohjus on pysynyt suurelta osin yhtenä kappaleena.",
+        "Ohjuksen siirtäminen vaatii raivaamistyötä, koska se on edelleen vaarallinen."
+      ],
+      "queries": [
+        "venäläinen H-101 ohjus Suomi",
+        "H-101 ohjus räjähdekuorma kapasiteetti",
+        "Hornet-hävittäjä ampui alas H-101 ohjuksen",
+        "H-101 ohjus raivaustyöt Suomi"
+      ],
+      "results": [
+        {
+          "title": "H-101 – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/H-101",
+          "snippet": "H-101:lla on litteän kulmikas poikittaisprofiili, joka saattaisi hyvin tehtynä pienentää tutkaheijastavuutta. [21] Mutta ohjuksen materiaalit eivät ole tutkaheijastusta pienentäviä, eikä pintaa ei ole häivekäsitely, joten ohjusta ei sitä tarkastelleiden ukrainalaistutkijoiden mukaan voida pitää häiveohjuksena."
+        },
+        {
+          "title": "Kh-101 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-101",
+          "snippet": "Kh-101 (NATO AS-23A \"Kodiak\") – conventional variant. Since January 2023, 11 months after the beginning of the Russian invasion of Ukraine, Russia has made use of a Kh-101 air-launched version that releases decoy flares in flight."
+        },
+        {
+          "title": "H–101 – Wikipédia",
+          "url": "https://hu.wikipedia.org/wiki/H–101",
+          "snippet": "A H–101 (cirill betűkkel: Х-101, NATO-kódja: AS-23 Kodiak) orosz, földi célok elleni, légi indítású nagy hatótávolságú szubszonikus robotrepülőgép, amelyet 1995–2013 között fejlesztett ki a Raduga tervezőiroda. 2013-ban rendszeresítették az Orosz Fegyveres Erőknél."
+        },
+        {
+          "title": "Suomeen tunkeutui venäläinen risteilyohjus, Venäjä antoi ...",
+          "url": "https://www.hs.fi/suomi/art-2000012502429.html",
+          "snippet": "14 hours ago · Suomeen tunkeutui venäläinen risteilyohjus, Venäjä antoi varoituksen ennakkoon Toistaiseksi ei ole perusteita olettaa, että kyseessä oli tahallinen teko."
+        },
+        {
+          "title": "Tällainen Suomessa alas ammuttu ohjus KH-101 on",
+          "url": "https://www.mtvuutiset.fi/artikkeli/tallainen-suomessa-alas-ammuttu-ohjus-kh-101-on/9439470",
+          "snippet": "14 hours ago · Dmitry Terekhov KH-101-ohjuksen kantomatka on jopa 3 500 kilometriä. Sen pituus on 7,45 metriä ja paino 2 400 kiloa. Ohjuksen huippunopeus on 970 km/h, mikä on noin 0,79 kertaa äänen nopeus. Ohjus on suunniteltu 90-luvulla, ja sitä käytettiin ensimmäistä kertaa taistelussa Syyrian sisällissodassa 2010-luvulla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että kyseessä on venäläinen H-101 (Kh-101) -risteilyohjus (Lähteet 2, 3, 5) ja että tällainen ohjus on tunkeutunut Suomeen (Lähde 4).\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa, sillä lähteet keskittyvät ohjuksen teknisiin perustietoihin, kun taas artikkeli käsittelee yksittäisen tapauksen kulkua ja raivaustyötä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat ohjuksen tekniset yksityiskohdat, kuten kantama (3 500 km), pituus (7,45 m), paino (2 400 kg) ja nopeus (970 km/h), jotka mainitaan lähteessä 5. Lisäksi lähteissä mainitaan Venäjän antama ennakkovaroitus (Lähde 4).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä. Wikipedia-lähteet ja uutisartikkelit täydentävät toisiaan kuvaamalla ohjustyypin ominaisuuksia ja tapahtuman kontekstia.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta. Se perustuu viranomaisten (Ilmavoimat, Rajavartiolaitos) tiedotuksiin, ja sen mainitsemat perustiedot ohjustyypistä ovat linjassa teknisten lähteiden kanssa. Artikkeli keskittyy operatiiviseen tilanteeseen, kun taas lähteet tarjoavat taustatietoa."
+    }
+  }
+}
