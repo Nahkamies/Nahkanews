@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-venalaisohjuksesta-ei-annettu-vaaratiedotetta",
+  "title": "Venäläisohjuksesta ei annettu vaaratiedotetta välittömästi tiedonpuutteen vuoksi",
+  "summary": "Suomen ilmatilaan keskiviikkona tunkeutuneesta venäläisohjuksesta ei annettu vaaratiedotetta heti, koska pelastusviranomaisilla ei ollut tietoa kohteen sisältämästä räjähdysaineesta tai välittömästä vaarasta väestölle. Sisäministeriön varautumisjohtaja Jussi Korhonen kertoi perjantaina, että Puolustusvoimien ilmoituksen jälkeen kohde ammuttiin alas ennen kuin vaaratiedotetta pidettiin tarpeellisena. Perjantaina klo 15.48 annettiin lopulta vaaratiedote, jossa tiedotettiin ohjuksen räjäyttämisestä ja alueen eristämisestä.",
+  "created_at": "2026-12-25T16:06:54Z",
+  "date": "2026-12-25",
+  "time": "17:15",
+  "published_at": "2026-12-25T17:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_4cb4d46b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "17:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290797773&src=rss",
+      "text": "Suomen ilmatilaan keskiviikkona tunkeutuneesta venäläisohjuksesta ei annettu vaaratiedotetta, koska pelastusviranomaisilla ei ollut tietoa väestöön kohdistuvasta välittömästä vaarasta.\nNäin kertoi sisäministeriön pelastusosaston siviilivalmiusyksikön päällikkö, varautumisjohtaja Jussi Korhonen perjantain tiedotustilaisuudessa.\nPuolustusvoimat oli ilmoittanut pelastustoimelle Suomen ilmatilassa lentävästä kohteesta. Pelastusviranomaiset eivät kuitenkaan tuolloin tienneet, että kyseessä oli räjähdysainetta sisältävä ohjus.\nSaamiensa tietojen perusteella pelastusviranomaiset arvioivat, ettei väestöä ollut tarpeen varoittaa.\n– Sellaista välitöntä henkeen ja terveyteen liittyvää tietoa meillä ei ollut, Korhonen sanoi.\nPian Puolustusvoimilta tuli uusi ilmoitus: kohde oli jo ammuttu alas.\nKorhonen painotti, että viranomaiset pyrkivät varoittamaan väestöä viipymättä, jos tilanne sitä vaatii.\n– Jos tilannearvio on sellainen, ilman muuta väestöä pyritään varoittamaan mahdollisimman oikea-aikaisesti.\nAlas ammuttu venäläisohjus sisältää räjähdysainetta, jonka tarkka määrä ei ole tiedossa.\nPerjantaina kello 15.48 pelastusviranomaiset antoivat vaaratiedotteen, jossa kerrottiin, että ohjus aiotaan räjäyttää. Alue on eristetty, eikä sinne saa mennä.",
+      "original_title": "Miksi venäläisohjuksesta ei annettu vaaratiedotetta? (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_4cb4d46b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti viranomaistiedotustilaisuuden sisältöä ja perustelee tapahtumien kulkua ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti viranomaistiedotustilaisuuden sisältöä ja perustelee tapahtumien kulkua ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Jussi Jääskeläinen",
+        "url": "https://en.wikipedia.org/wiki/Jussi_J%C3%A4%C3%A4skel%C3%A4inen"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Ministry of the Interior (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Ministry_of_the_Interior_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäläisohjus tunkeutui keskiviikkona Suomen ilmatilaan.",
+        "Pelastusviranomaiset eivät antaneet vaaratiedotetta ohjuksen tunkeutumisen yhteydessä, koska heillä ei ollut tietoa välittömästä vaarasta.",
+        "Puolustusvoimat ilmoitti pelastustoimelle ilmatilassa lentävästä kohteesta ja myöhemmin siitä, että kohde oli ammuttu alas.",
+        "Alas ammuttu ohjus sisältää räjähdysainetta.",
+        "Pelastusviranomaiset antoivat perjantaina kello 15.48 vaaratiedotteen ohjuksen suunnitellusta räjäyttämisestä ja alueen eristämisestä."
+      ],
+      "queries": [
+        "Venäläisohjus Suomen ilmatilassa keskiviikkona",
+        "Pelastusviranomaiset vaaratiedote Venäläisohjus Suomi",
+        "Puolustusvoimat ammuttu alas Venäläisohjus",
+        "Venäläisohjus räjähdysaine Suomi",
+        "vaaratiedote ohjuksen räjäyttäminen perjantai 15.48"
+      ],
+      "results": [
+        {
+          "title": "Tässä on alas ammuttu venäläisohjus | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/erikoislahetys-kello-14-55-uutta-tietoa-suomeen-tunkeutuneesta-venalaisohjuksesta/9439480",
+          "snippet": "16 hours ago · Tässä on alas ammuttu venäläisohjus – Pietarin lennonjohto varoitti Suomea 12:11 Tämä alas ammutusta venäläisohjuksesta nyt tiedetään."
+        },
+        {
+          "title": "Tällainen on alas ammuttu venäläinen KH-101 -risteilyohjus",
+          "url": "https://www.stara.fi/2026/12/25/tallainen-on-alas-ammuttu-venalainen-kh-101-risteilyohjus/",
+          "snippet": "16 hours ago · Tasavallan presidentti Alexander Stubb ja pääministeri Petteri Orpo vahvistivat tänään joulupäivänä, että 23. joulukuuta kello 11.55 Suomessa alas ammuttu ilma-alus oli erittäin todennäköisesti venäläinen KH-101 -risteilyohjus. Presidentti Stubbin mukaan lentokoneesta laukaistava KH-101 -risteilyohjus oli räjähdelastissa."
+        },
+        {
+          "title": "Suomessa ammuttiin alas venäläinen risteilyohjus, Venäjä ...",
+          "url": "https://yle.fi/a/74-20263911",
+          "snippet": "16 hours ago · Suomessa ammuttiin alas venäläinen risteilyohjus, Venäjä varoitti ennakkoon – kuva putoamispaikasta julki Puolustusvoimien alas ampuma kohde oli venäläinen risteilyohjus. Suomeen ei kohdistu presidentin mukaan sotilaallista uhkaa."
+        },
+        {
+          "title": "Tässä on alas ammuttu venäläisohjus – Kuva julki",
+          "url": "https://www.iltalehti.fi/kotimaa/a/6431f536-643a-4488-8030-1bb5dc5bd613",
+          "snippet": "16 hours ago · Kotimaa Tässä on alas ammuttu venäläisohjus – Kuva julki Rajavartiolaitos kuvasi ohjuksen putoamispaikan jouluaattona osana tutkintaa."
+        },
+        {
+          "title": "Suomessa alas ammuttu kohde on tunnistettu venäläiseksi Kh ...",
+          "url": "https://www.lentoposti.fi/uutiset/suomessa_alas_ammuttu_kohde_on_tunnistettu_ven_l_iseksi_kh_101_kodiak_risteilyohjukseksi",
+          "snippet": "16 hours ago · Pääministeri Orpon mukaan lopullinen tyyppi ja räjähdysainemäärä tarkentuvat tutkinnassa. Havukkamäen alueella alas ammuttu tunnistamaton ilmamaali on siis todennäköisesti varmistunut venäläiseksi lentokoneesta laukaistavaksi H-101 (Kh-101) AS-23 (Natokoodi: Kodiak) -risteilyohjukseksi. Kohteessa oli räjähdysainetta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Suomessa ammuttiin alas venäläinen risteilyohjus (todennäköisesti KH-101), joka sisälsi räjähdysainetta.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa, sillä lähteet keskittyvät ohjuksen tunnistamiseen ja tapahtumaan, kun taas artikkeli keskittyy vaaratiedotteen puuttumiseen ja viranomaisten viestintään.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut yksityiskohdat: ohjuksen tyyppi (KH-101), presidentin ja pääministerin vahvistukset, Pietarin lennonjohdon ennakkovaroitus sekä putoamispaikka (Havukkamäen alue).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat kaikki kohteen olevan venäläinen risteilyohjus, joka sisälsi räjähdysainetta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava siinä osin, että se raportoi viranomaistiedotustilaisuuden kulusta ja perusteluista. Se on kuitenkin kapeampi katsaus tapahtumaan kuin muut lähteet, sillä se jättää pois tekniset tiedot ohjuksesta ja poliittisen johdon kommentit. Se täydentää muita lähteitä selittämällä väestöviestinnän kulun."
+    }
+  }
+}

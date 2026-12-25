@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T16:09:20Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T16:11:12Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Suomen Ilmavoimien hävittäjät ampuivat keskiviikkona alas vieraan valtion lennokin Pohjois-Pohjanmaan Pyhäjärvellä. Samaan aikaan kansainvälisesti SpaceX on joutunut rajoittamaan Starlink-yhteyksiään Ukrainassa, ja Romania syyttää Venäjää iskuista aluevesilleen Mustallamerellä.",
+  "intro": "Suomessa on ammuttu alas venäläinen risteilyohjus, mikä on herättänyt laajaa kansainvälistä huomiota ja johtanut pääministerin sekä presidentin tiedotustilaisuuksiin. Samaan aikaan kansainvälisellä kentällä Amsterdam valmistautuu korottamaan turistiveroaan, ja Thaimaan Pattayalla on tapahtunut vakava henkirikos.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-24-suomen-ilmavoimat-ampui-alas-vieraan-valtion-kohteen",
-      "article_title": "Suomen Ilmavoimat ampui alas vieraan valtion kohteen Pyhäjärvellä",
-      "category": "Kotimaa",
-      "question": "Millä aseella Suomen Ilmavoimat tuhosi Pyhäjärvelle lähestyneen kohteen?",
+      "article_id": "2026-12-25-shakin-stevensin-merry-christmas-everyone-hitin",
+      "article_title": "Shakin' Stevensin Merry Christmas Everyone -hitin syntyhistoria ja videokuvausten kulissit",
+      "category": "Lifestyle",
+      "question": "Missä Shakin' Stevensin Merry Christmas Everyone -kappaleen musiikkivideon lumiset kohtaukset kuvattiin?",
       "options": [
-        "Laiva-ilmatorjuntaohjuksella",
-        "Tykkitulella",
-        "AIM-120 AMRAAM -tutkaohjuksella",
-        "Rynnäkkökiväärillä"
+        "Ruotsin Santaworldissa",
+        "Suomen Lapissa",
+        "Norjan lumikylässä",
+        "Sveitsin Alpeilla"
       ],
-      "answer_index": 2,
-      "explanation": "Koska paksu pilvipeite esti kohteen visuaalisen tunnistamisen, sen tuhoamiseen käytettiin AIM-120 AMRAAM -tutkaohjusta."
+      "answer_index": 0,
+      "explanation": "Artikkelin mukaan musiikkivideo kuvattiin Ruotsin Santaworldissa, missä lumisia kohtauksia jouduttiin toteuttamaan lumikoneilla."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-24-neal-smith-ja-useita-metalliyhtyeita-vahvistettu-the-rome",
-      "article_title": "Neal Smith ja useita metalliyhtyeitä vahvistettu The Rome – The Rise of Metal Expoon",
-      "category": "Viihde",
-      "question": "Mikä on Alice Cooper Groupin rumpali Neal Smithin rooli tulevassa The Rome – The Rise of Metal Expossa?",
+      "article_id": "2026-12-25-suomessa-alas-ammuttu-venalainen-ohjus-heratti-laajaa",
+      "article_title": "Suomessa alas ammuttu venäläinen ohjus herätti laajaa kansainvälistä huomiota",
+      "category": "Ulkomaat",
+      "question": "Mikä oli presidentti Alexander Stubbin arvio Pyhäjärvellä alas ammutusta venäläisestä ohjuksesta?",
       "options": [
-        "Hän esiintyy tapahtuman pääkonsertissa pääesiintyjänä",
-        "Hän osallistuu tapahtuman Expo-osuuteen haastattelulla ja fanitapaamisella",
-        "Hän soittaa rumpuja yhdysvaltalaisen A.R.G.-yhtyeen keikalla",
-        "Hän toimii tapahtuman taiteellisena johtajana"
+        "Epäilyjen mukaan ohjus oli peräisin harjoitusalueelta Baltiasta.",
+        "Ohjuksen lähettäjää ei saada koskaan varmuudella selville.",
+        "Kyseessä oli täysin suunniteltu ja tahallinen sotatoimi.",
+        "Ei ole syytä uskoa teon olleen tahallinen hyökkäys Suomea vastaan."
       ],
-      "answer_index": 1,
-      "explanation": "Neal Smith saapuu tapahtumaan kansainväliseksi erikoisvieraaksi ja osallistuu Expo-osuuteen haastattelulla ja fanitapaamisella, eikä hän esiinny konsertissa."
+      "answer_index": 3,
+      "explanation": "Stubb totesi tiedotustilaisuudessa, ettei ole syytä uskoa teon olleen tahallinen hyökkäys Suomea vastaan."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-24-suomen-ilmavoimat-ampui-itarajan-ylittaneen",
-      "article_title": "Suomen ilmavoimat ampui itärajan ylittäneen miehittämättömän ilma-aluksen alas Pohjois-Pohjanmaalla",
-      "category": "Kotimaa",
-      "question": "Mihin Pohjois-Pohjanmaan kuntaan itärajan ylittänyt miehittämätön ilma-alus putosi?",
+      "article_id": "2026-12-25-amsterdam-korottaa-turistiveroa-matkailijavirtojen",
+      "article_title": "Amsterdam korottaa turistiveroa matkailijavirtojen hillitsemiseksi",
+      "category": "Viihde",
+      "question": "Mihin prosenttiin Amsterdamin turistivero nousee vuonna 2027?",
       "options": [
-        "Kuusamoon",
-        "Pyhäjärvelle",
-        "Kajaaniin",
-        "Oulaisiin"
+        "16 prosenttiin",
+        "18,5 prosenttiin",
+        "20 prosenttiin",
+        "14,5 prosenttiin"
       ],
-      "answer_index": 1,
-      "explanation": "Miehittämätön ilma-alus putosi harvaan asutulle metsätalousalueelle Pyhäjärvelle."
+      "answer_index": 0,
+      "explanation": "Amsterdam korottaa turistiveroaan 12,5 prosentista 16 prosenttiin vuonna 2027 matkailijavirtojen hillitsemiseksi."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-24-romania-syyttaa-venajaa-iskujen-tekemisesta-naton",
-      "article_title": "Romania syyttää Venäjää iskujen tekemisestä Naton aluevesille Mustallamerellä",
+      "article_id": "2026-12-25-naton-paasihteeri-mark-rutte-ja-eu-tukevat-suomea",
+      "article_title": "Naton pääsihteeri Mark Rutte ja EU tukevat Suomea venäläisen ohjuksen jälkeen",
       "category": "Ulkomaat",
-      "question": "Mitä kansainvälistä järjestöä tai sen aluetta Romania syyttää Venäjän iskujen kohteeksi joutumisesta Mustallamerellä?",
+      "question": "Kuka EU:n edustaja ilmoitti X-palvelussa, että Suomi voi luottaa EU:n tukeen ohjusepisodin jälkeen?",
       "options": [
-        "YK:ta",
-        "Etyviä",
-        "Natoa",
-        "Euroopan unionia"
+        "Charles Michel",
+        "Roberta Metsola",
+        "Ursula von der Leyen",
+        "Kaja Kallas"
       ],
-      "answer_index": 2,
-      "explanation": "Romania syyttää Venäjää Krimiltä laukaistujen droonien iskuista kauppa-aluksiin Naton aluevesillä Mustallamerellä."
+      "answer_index": 3,
+      "explanation": "EU:n ulkoasioiden ja turvallisuuspolitiikan korkea edustaja Kaja Kallas osoitti tukeaan Suomelle sosiaalisessa mediassa."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-24-spacex-rajoitti-starlink-palvelun-kayttoa-ukrainassa",
-      "article_title": "SpaceX rajoitti Starlink-palvelun käyttöä Ukrainassa droonien ohjaamisen vuoksi",
-      "category": "Ukraina",
-      "question": "Mistä syystä SpaceX on rajoittanut Starlink-palvelun käyttöä Ukrainassa lokakuusta alkaen?",
+      "article_id": "2026-12-25-paaministeri-orpo-pyhajarvelle-pudotettu-ilma-alus-on",
+      "article_title": "Pääministeri Orpo: Pyhäjärvelle pudotettu ilma-alus on todennäköisesti venäläinen KH-101-risteilyohjus",
+      "category": "Kotimaa",
+      "question": "Mikä viranomaistaho on pyytänyt Venäjältä lisätietoja Pyhäjärvelle pudonneesta ilma-aluksesta?",
       "options": [
-        "Koska Ukraina käytti järjestelmää droonisodankäyntiin sopimusehtojen vastaisesti",
-        "Ukrainan maksamattomien laskujen takia",
-        "Satelliittien teknisten vikojen vuoksi",
-        "Yhdysvaltain presidentin suorasta määräyksestä"
+        "Keskusrikospoliisi",
+        "Ulkoasiainministeriö",
+        "Rajavartiolaitos",
+        "Puolustusministeriö"
       ],
-      "answer_index": 0,
-      "explanation": "SpaceX on rajoittanut Starlink-yhteyksien käyttöä, koska Ukraina käytti järjestelmää droonisodankäyntiin vastoin sovittuja sopimusehtoja."
+      "answer_index": 2,
+      "explanation": "Rajavartiolaitos on pyytänyt Venäjältä lisätietoja tapahtuneesta, mutta vastausta ei ole toistaiseksi saatu."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-24-nhl-maalivahti-antti-niemen-kuolema-heratti-laajaa-surua",
-      "article_title": "NHL-maalivahti Antti Niemen kuolema herätti laajaa surua ja kunnioitusta Pohjois-Amerikassa",
-      "category": "Viihde",
-      "question": "Minkä joukkueen maalivahtina Antti Niemi voitti Stanley Cupin vuonna 2010?",
+      "article_id": "2026-12-25-suomalaismies-ammuttiin-kuoliaaksi-thaimaan-pattayalla",
+      "article_title": "Suomalaismies ammuttiin kuoliaaksi Thaimaan Pattayalla",
+      "category": "Ulkomaat",
+      "question": "Minkä ikäinen Thaimaan Pattayalla ampumisesta epäilty mies on?",
       "options": [
-        "Helsingin Jokereiden",
-        "San Jose Sharksin",
-        "Chicago Blackhawksin",
-        "Ottawa Senatorsin"
+        "35-vuotias",
+        "50-vuotias",
+        "28-vuotias",
+        "42-vuotias"
       ],
-      "answer_index": 2,
-      "explanation": "Antti Niemi muistetaan erityisesti ratkaisevasta roolistaan Chicago Blackhawksin vuoden 2010 mestaruudessa."
+      "answer_index": 0,
+      "explanation": "Poliisi epäilee ampumisesta 35-vuotiasta thaimaalaismiestä, joka on uhrin seurustelukumppanin sukulainen."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-24-joulurauhan-julistuksen-kulisseissa-toimii-nakymaton",
-      "article_title": "Joulurauhan julistuksen kulisseissa toimii näkymätön ovien avaaja",
-      "category": "Kotimaa",
-      "question": "Kuinka monta katsojaa Turun joulurauhan julistus tavoittaa arviolta kotona television välityksellä?",
+      "article_id": "2026-12-25-suomessa-pyhajarvella-ammuttiin-alas-venalainen-kh-101",
+      "article_title": "Suomessa Pyhäjärvellä ammuttiin alas venäläinen KH-101-risteilyohjus",
+      "category": "Ulkomaat",
+      "question": "Minkä maan johtajalle presidentti Alexander Stubb lähetti viestin tapahtuneesta?",
       "options": [
-        "Noin viisisataa tuhatta katsojaa",
-        "Noin kaksi miljoonaa katsojaa",
-        "Noin miljoona katsojaa",
-        "Noin kolme miljoonaa katsojaa"
+        "Iso-Britannian",
+        "Ranskan",
+        "Yhdysvaltojen",
+        "Saksan"
       ],
-      "answer_index": 1,
-      "explanation": "Perinteistä tilaisuutta seuraa Vanhalla suurtorilla noin 20 000 ihmistä ja kotona arviolta kaksi miljoonaa katsojaa."
+      "answer_index": 2,
+      "explanation": "Presidentti Stubb tiedotti asiasta Nato-maiden lisäksi Yhdysvaltojen presidentti Donald Trumpille."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-24-spacex-myonsi-rajoittaneensa-ukrainan-starlink-yhteyksia",
-      "article_title": "SpaceX myönsi rajoittaneensa Ukrainan Starlink-yhteyksiä lokakuussa",
-      "category": "Ulkomaat",
-      "question": "Minkä maan asevoimien sopimuksen puitteissa toimitettuja Starlink-yhteyksiä SpaceX väitti käytetyn droonisodankäyntiin vastoin sopimusta?",
+      "article_id": "2026-12-25-rajavartiolaitos-julkaisi-kuvia-pihtipudalta-loytyneesta",
+      "article_title": "Rajavartiolaitos julkaisi kuvia Pihtipudalta löytyneestä venäläisestä risteilyohjuksesta",
+      "category": "Politiikka",
+      "question": "Mikä on Pihtipudalta löytyneen venäläisen H-101-ohjuksen pituus?",
       "options": [
-        "Ukrainan maavoimien",
-        "Ranskan ilmavoimien",
-        "Yhdysvaltain ilmavoimien",
-        "Ison-Britannian merivoimien"
+        "Noin 6,10 metriä",
+        "Noin 7,45 metriä",
+        "Noin 9,00 metriä",
+        "Noin 5,20 metriä"
       ],
-      "answer_index": 2,
-      "explanation": "SpaceX totesi, että Yhdysvaltain ilmavoimien sopimuksen puitteissa toimitettuja yhteyksiä käytettiin droonisodankäyntiin vastoin sopimusta."
+      "answer_index": 1,
+      "explanation": "Artikkelin mukaan ohjus on noin 7,45 metriä pitkä ja painaa laukaisuhetkellä 2 300–2 400 kilogrammaa."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-24-bbc-listasi-vuoden-merkittavimmat-tieteelliset-loydot-ja",
-      "article_title": "BBC listasi vuoden merkittävimmät tieteelliset löydöt ja läpimurrot",
-      "category": "Tiede",
-      "question": "Miltä maantieteelliseltä alueelta BBC:n uutisoima maailman vanhin hylky löydettiin?",
+      "article_id": "2026-12-25-ilmavoimien-alas-ampuman-lentavan-kohteen-alkupera-on",
+      "article_title": "Ilmavoimien alas ampuman lentävän kohteen alkuperä on edelleen mysteeri",
+      "category": "Kotimaa",
+      "question": "Kuinka kaukana Haapajärven puolustusvoimien varikosta kohteen löytöpaikka Pyhäjärvellä sijaitsee?",
       "options": [
-        "Italiasta",
-        "Turkista",
-        "Egyptistä",
-        "Kreikasta"
+        "Noin 100 kilometrin päässä",
+        "Noin 10 kilometrin päässä",
+        "Noin 60 kilometrin päässä",
+        "Noin 30 kilometrin päässä"
       ],
-      "answer_index": 1,
-      "explanation": "Maailman vanhin hylky löydettiin Turkista Kekovan saaren rannikon läheltä ja se on ajoitettu 4 400–4 700 vuoden taakse."
+      "answer_index": 3,
+      "explanation": "Kohteen löytöpaikka sijaitsee noin 30 kilometrin päässä Puolustusvoimien varikosta Haapajärvellä."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-24-pyhajarvelle-lentanyt-kohde-oli-asiantuntijan-mukaan",
-      "article_title": "Pyhäjärvelle lentänyt kohde oli asiantuntijan mukaan todennäköisesti drooni",
+      "article_id": "2026-12-25-antti-lindtman-kritisoi-venajaa-pihtiputaan",
+      "article_title": "Antti Lindtman kritisoi Venäjää Pihtiputaan ohjusjupakasta ja tutkijat arvioivat Suomen kristillisyyttä",
       "category": "Kotimaa",
-      "question": "Millä nopeudella Pyhäjärvelle lentänyt kohde liikkui Ylen verifiointitiimin arvion mukaan?",
+      "question": "Mitä SDP:n puheenjohtaja Antti Lindtman vaatii Venäjältä Pihtiputaan ohjusjupakan johdosta?",
       "options": [
-        "800–950 km/h",
-        "380–630 km/h",
-        "1000–1200 km/h",
-        "120–250 km/h"
+        "Julkista anteeksipyyntöä YK:n turvallisuusneuvostossa",
+        "Selvitystä siitä, miten ohjus päätyi Suomen alueelle",
+        "Kaikkien rajajoukkojen vetämistä lähialueilta",
+        "Virallista korvausta aiheutuneista vahingoista"
       ],
       "answer_index": 1,
-      "explanation": "Ylen verifiointitiimin arvioima kohteen lentonopeus oli 380–630 km/h, mikä on hitaampi kuin useimmilla risteilyohjuksilla."
+      "explanation": "Antti Lindtman tuomitsi toiminnan vaarallisena ja vaati Venäjältä selvitystä siitä, miten ohjus päätyi Suomen alueelle."
     }
   ]
 }

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-iltalehti-julkaisi-nopeusreaktiota-testaavan-viiden",
+  "title": "Iltalehti julkaisi nopeusreaktiota testaavan viiden kysymyksen tietovisan",
+  "summary": "Iltalehti on julkaissut testin, jossa koetellaan käyttäjän kykyä tehdä nopeita päätöksiä aikapaineessa. Testissä on viisi kysymystä, ja jokaiseen vastaamiseen on aikaa vain viisi sekuntia. Yksikin väärä vastaus päättää testin välittömästi.",
+  "created_at": "2026-12-25T16:05:20Z",
+  "date": "2026-12-25",
+  "time": "17:25",
+  "published_at": "2026-12-25T17:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_13f6c70c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "17:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290799312&src=rss",
+      "text": "Kotimaa\nVain 5 sekuntia aikaa vastata: Saatko 5/5 ilman virheitä?\nTämä testi koettelee toden teolla toimintaa aikapaineessa.\nOsaatko tehdä ratkaisuja nopeasti? Tämä testi on siis juuri sinulle.\nTehtävänäsi on vastata vain viiteen kysymykseen. Aikaa on kuitenkin vain viisi sekuntia kutakin kysymystä kohden, ja väärästä vastauksesta testi päättyy välittömästi.\nKysymykset eivät ole maailman vaikeimmasta päästä, mutta hutiloiden niitä ei kannata käydä läpi. Muuten käy köpelösti heti alussa.\nOnnea yritykseen!",
+      "original_title": "Vain 5 sekuntia aikaa vastata: Saatko 5/5 ilman virheitä? (Iltalehti)",
+      "file": "highfikotimaa_2026-12-25_13f6c70c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali, palveluun ohjaava tiedote/artikkeli, joka esittelee interaktiivisen testin säännöt ilman mielipiteitä tai syvällistä analyysia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali, palveluun ohjaava tiedote/artikkeli, joka esittelee interaktiivisen testin säännöt ilman mielipiteitä tai syvällistä analyysia."
+    },
+    "wikipedia": [
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Testissä on viisi kysymystä.",
+        "Vastaamiseen on aikaa viisi sekuntia per kysymys.",
+        "Väärästä vastauksesta testi päättyy välittömästi."
+      ],
+      "queries": [
+        "test five questions five seconds per answer",
+        "test ends immediately after wrong answer"
+      ],
+      "results": [
+        {
+          "title": "Don't you just HATE when you're taking a quiz, test ... - Reddit",
+          "url": "https://www.reddit.com/r/college/comments/n2khn8/dont_you_just_hate_when_youre_taking_a_quiz_test/",
+          "snippet": "Once I complete a problem I never check my answers at the end of a test. The amount of times I changed stuff that was right to something that was wrong far exceeds me actually catching any real mistakes I made."
+        },
+        {
+          "title": "Wrong Answer Key After an Online Test? How to Fix It",
+          "url": "https://megaexams.com/guides/fix-wrong-answer-key-after-exam",
+          "snippet": "Nov 30, 2026 · Fix a wrong answer key after students have taken an online test: correct the question, preview the change, regrade every attempt, or give full marks."
+        },
+        {
+          "title": "Frequently Asked Questions During the Test",
+          "url": "https://candidatesupport.hackerrank.com/articles/2859650598-frequently-asked-questions-during-the-test",
+          "snippet": "Oct 12, 2026 · The timer continues to run while you are offline, and the test ends at the scheduled time even if you are disconnected. You can log back in and continue the test if your allotted time has not expired."
+        },
+        {
+          "title": "After the Test | Effective U",
+          "url": "https://effectiveu.umn.edu/test/after",
+          "snippet": "When you get your test back, review any mistakes and find the correct answer. Understand why your answer was wrong. The content of the question might show up again, or be relevant to future class content. If the instructor reviews the test in class, take notes on what they expected from the questions/problems that you got wrong."
+        },
+        {
+          "title": "Test Grade Calculator",
+          "url": "https://www.omnicalculator.com/other/test-grade",
+          "snippet": "Also known as test score calculator or teacher grader, this tool quickly finds the grade and percentage based on the number of points and wrong (or correct) answers."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään lähteistä ei tue alkuperäisen artikkelin väittämiä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet käsittelevät eri aiheita.\n3. **Puutteet:** Alkuperäinen artikkeli on viihdetesti, kun taas lähteet käsittelevät akateemisia testejä, arviointia ja teknisiä ongelmia. Lähteistä puuttuu kokonaan maininta kyseisestä 5 sekunnin testistä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki liittyvät yleisesti testaamiseen ja arviointiin, mutta ne ovat peräisin täysin eri konteksteista (foorumit, ohjeet, laskurit).\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. On kuitenkin huomattava, että lähteet eivät ole vertailukelpoisia: artikkeli on kevyt viihdesisältö (klikkiotsikko), kun taas lähteet ovat yleisiä ohjeita tai keskusteluja kokeista. Lähteet eivät siis ole tarkoitettu tämän nimenomaisen testin faktantarkistukseen.\n\n**Johtopäätös:** Lähteet ovat epäolennaisia alkuperäisen tekstin suhteen."
+    }
+  }
+}

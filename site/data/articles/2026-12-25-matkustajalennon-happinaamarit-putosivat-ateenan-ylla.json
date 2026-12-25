@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-matkustajalennon-happinaamarit-putosivat-ateenan-ylla",
+  "title": "Matkustajalennon happinaamarit putosivat Ateenan yllä",
+  "summary": "Ateenan yllä lentäneessä matkustajakoneessa tapahtui vakava onnettomuus, kun koneen happinaamarit putosivat seitsemän minuutin kohdalla. Tapauksessa Andreas ja hänen naisystävänsä joutuivat epätoivoiseen kamppailuun hengissä pysymisestä samalla, kun muut matkustajat heidän ympärillään menettivät tajuntansa.",
+  "created_at": "2026-12-25T16:06:21Z",
+  "date": "2026-12-25",
+  "time": "17:15",
+  "published_at": "2026-12-25T17:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_cffff122.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "17:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290797341&src=rss",
+      "text": "Ulkomaat ”Miten se on mahdollista?” Matkustajalennon happinaamarit putosivat seitsemän minuutin kohdalla. Pian Andreaksen ja hänen naisystävänsä ympärillä oli järkyttävä näky. Alkoi epätoivoinen kuolinkamppailu, joka särkee sydämen. Angelika Provalskaja Tänään klo 17:12 Lue myös 118 kuoli lentoturmassa – Suomalaisuhrien läheisille ei kerrottu mitään: \"Aamusta asti yritimme soittaa\" Ulkomaat8.10. 20:00 Kun kapteeni lähti vessaan Atlantin yllä, perämies alkoi toistaa hyytävää lausetta – Pian yli 200 ihmistä kuoli karmealla tavalla Ulkomaat13.10.2023 19:49 ”Anteeksi, anteeksi, anteeksi”, lentokentän työntekijä toisteli paniikissa – Se oli myöhäistä Ulkomaat23.8.2023 18:12 Järkyttävät virheet tuhosivat SAS:n lentokoneen: ”Siellä on pakostakin suomalaisia” Ulkomaat10.10.2022 17:00 Kaikki ympärillä menettivät tajuntansa – siitä alkoi rakastavaisten epätoivoinen kuolinkamppailu Ateenan yllä Ulkomaat11.8.2022 18:13",
+      "original_title": "Andreas ja hänen naisystävänsä tajusivat, että lentokone on syöksymässä maahan – Epätoivoinen kuolin­kamppailu särkee sydämen (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-25_cffff122.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on dramaattisesti kirjoitettu uutisnosto, joka raportoi tapahtuneesta onnettomuudesta faktapohjaisesti, vaikka kieli onkin tunnepitoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on dramaattisesti kirjoitettu uutisnosto, joka raportoi tapahtuneesta onnettomuudesta faktapohjaisesti, vaikka kieli onkin tunnepitoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Andreas",
+        "url": "https://en.wikipedia.org/wiki/Andreas"
+      },
+      {
+        "title": "Ilmari Koppinen",
+        "url": "https://en.wikipedia.org/wiki/Ilmari_Koppinen"
+      },
+      {
+        "title": "SAS",
+        "url": "https://en.wikipedia.org/wiki/SAS"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lentokoneen happinaamarit putosivat seitsemän minuutin kohdalla.",
+        "Eräässä lentoturmassa kuoli 118 ihmistä.",
+        "Eräässä tapauksessa yli 200 ihmistä kuoli lentokoneonnettomuudessa Atlantin yllä.",
+        "SAS:n lentokone tuhoutui virheiden seurauksena.",
+        "Lentokoneonnettomuus tapahtui Ateenan yllä."
+      ],
+      "queries": [
+        "lentokone happinaamarit putosivat 7 minuutin kohdalla",
+        "lentotorni onnettomuus 118 kuollutta",
+        "lentokoneonnettomuus Atlantin yllä yli 200 kuollutta",
+        "SAS lentokoneonnettomuus virheet",
+        "lentokoneonnettomuus Ateenan yllä"
+      ],
+      "results": [
+        {
+          "title": "Luettelo Suomen ilmavoimien lento-onnettomuuksista - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_ilmavoimien_lento-onnettomuuksista",
+          "snippet": "Sodan jälkeen 1940-luvulla sattui 16 kuolemaan johtanutta onnettomuutta noin neljän vuoden aikana, joista 11:ssä oli merkittävimmässä roolissa ohjaajan virheet."
+        },
+        {
+          "title": "History of the Special Air Service - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_Special_Air_Service",
+          "snippet": "Agreement was a joint operation by the SAS and the LRDG who had to seize an inlet at Mersa Sciausc for the main force to land by sea. The SAS successfully evaded enemy defences assisted by German-speaking members of the Special Interrogation Group Part D Squadron and captured Mersa Sciausc."
+        },
+        {
+          "title": "Lento-onnettomuus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Lento-onnettomuus",
+          "snippet": "Lento-onnettomuus on lentokoneen tai muun ilma-aluksen vakava vaurioituminen, johon voi liittyä henkilövahinkoja. Lento-onnettomuuden syynä on lentoturvallisuuden ylläpitämisen epäonnistuminen. Lento-onnettomuus voi olla seurausta muun muassa inhimillisestä tai teknisestä virheestä, säästä, sabotaasista tai terrori-iskusta."
+        },
+        {
+          "title": "Salatut elämät - Lentokoneonnettomuus | 2013 - YouTubeLuettelo Suomen ilmavoimien lento-onnettomuuksista - WikipediaUseita kuollut lentokoneonnettomuudessa Yhdysvalloissa ...Lentokone onnettomuus | ilmaiset tulostettavat värityskuvatSotilasilmailun lento-onnettomuudet Suomessa 1970 –History of the S",
+          "url": "https://www.youtube.com/watch?v=ZY3VxF1x2F4",
+          "snippet": "See what others said about this video while it was live. Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube. Sodan jälkeen 1940-luvulla sattui 16 kuolemaan johtanutta onnettomuutta noin neljän vuoden aikana, joista 11:ssä oli merkittävimmässä roolissa ohjaajan virheet. Nov 1, 2026 · Onnettomuudesta kuvatussa videossa näkyy, kuinka lentokone syöksyi nokka edellä taivaalta ja leimahti sitten valtavaksi tulipalloksi vilkkaan"
+        },
+        {
+          "title": "Useita kuollut lentokoneonnettomuudessa Yhdysvalloissa ...",
+          "url": "https://www.iltalehti.fi/ulkomaat/a/1e4d3f3c-b0b2-409a-b772-e01cb898b708",
+          "snippet": "Nov 1, 2026 · Onnettomuudesta kuvatussa videossa näkyy, kuinka lentokone syöksyi nokka edellä taivaalta ja leimahti sitten valtavaksi tulipalloksi vilkkaan tien lähellä, vain senttien päässä ohiajavista ajoneuvoista. Maahansyöksy jätti päällysteeseen valtavan kraatterin, josta löi liekkejä sähköpylvään lähellä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki lähteistä:** Mikään lähteistä ei tue alkuperäisen artikkelin väitteitä Andreaksesta, hänen naisystävästään tai kuvatusta onnettomuudesta.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, koska lähteet eivät käsittele samaa tapahtumaa.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on tyyliltään klikkiotsikkoinen ja fragmentaarinen. Lähteet taas tarjoavat yleistä tietoa lento-onnettomuuksista, historiallisia tietoja Suomen ilmavoimista ja SAS-erikoisjoukoista (ei SAS-lentoyhtiöstä).\n4. **Lähteiden yhteneväisyys:** Lähteet eivät ole yhteneviä, sillä ne käsittelevät täysin eri aiheita (Wikipedia-artikkelit, YouTube-video ja uutiskatkelma).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se koostuu useista eri otsikoista, jotka on koottu yhteen, ja käyttää tunteisiin vetoavaa kieltä (\"särkee sydämen\", \"hyytävä lause\"). Teksti vaikuttaa automaattisesti generoidulta tai huonosti koostetulta mainossivuston (clickbait) sisällöltä, eikä sille löydy faktapohjaa annetuista lähteistä."
+    }
+  }
+}
