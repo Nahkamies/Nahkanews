@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-nainen-kiristi-aviomieheltaan-rahaa-ja-yritti-sytyttaa",
+  "title": "Nainen kiristi aviomieheltään rahaa ja yritti sytyttää yhteisen asunnon palamaan Mäntsälässä",
+  "summary": "Itä-Uudenmaan poliisi tutkii törkeää kiristystä ja tuhotyön yritystä, jossa yli viisikymppinen nainen kiristi aviopuolisoltaan kymmeniä tuhansia euroja uhkaamalla polttaa heidän yhteisen kotinsa. Kiristys alkoi noin vuosi sitten ja eskaloitui perjantaina 18.12., jolloin epäilty sytytti keittiön lieden palamaan, mutta aviopuoliso sai tulipalon sammutettua. Nainen on poliisin kuulusteluissa myöntänyt syyllisyytensä molempiin rikoksiin.",
+  "created_at": "2026-12-25T09:05:20Z",
+  "date": "2026-12-25",
+  "time": "10:40",
+  "published_at": "2026-12-25T10:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_de770422.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "10:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290711416&src=rss",
+      "text": "Itä-Uudenmaan poliisi tutkii tapausta, jossa yli viisikymppisen naisen epäillään kiristäneen aviopuolisoltaan kymmeniä tuhansia euroja.\nNaisen epäillään myös yrittäneet sytyttää pariskunnan yhteisen asunnon Mäntsälässä palamaan.\nTapahtumat ovat poliisin tietojen mukaan alkaneet jo noin vuosi sitten. Tilanne kuitenkin ”eskaloitui” perjantai-iltana 18.12., kun kiristäminen alkoi taas.\n– Tilanne oli johtanut lopulta siihen, että epäilty oli sytyttänyt asunnon keittiön lieden päälle pienen tulipalon, jonka aviopuoliso oli kuitenkin itse saanut sammutettua, kertoo tutkinnanjohtaja, rikosylikomisario Anssi Murto tiedotteessa.\nPoliisi otti naisen kiinni kuulusteltavaksi.\nNainen myönsi lauantaina kiristäneensä mieheltään rahaa usean kuukauden ajan uhkaamalla esimerkiksi yhteisen asunnon polttamisella.\nPoliisi tutkii asiaa törkeänä kiristyksenä ja tuhotyön yrityksenä. Nainen tunnusti poliisin mukaan syyllisyytensä molempiin.",
+      "original_title": "Nainen kiristi aviomieheltään rahaa – uhkasi polttaa kodin (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_de770422.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "COVID-19 pandemic in Finland",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Finland"
+      },
+      {
+        "title": "007 First Light",
+        "url": "https://en.wikipedia.org/wiki/007_First_Light"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Itä-Uudenmaan poliisi tutkii yli viisikymppisen naisen tekemää kymmenien tuhansien eurojen kiristystä aviopuolisoltaan.",
+        "Nainen on epäilty yhteisen asunnon sytyttämisestä palamaan Mäntsälässä.",
+        "Epäilty sytytti asunnon keittiön lieden päälle pienen tulipalon perjantaina 18.12.",
+        "Nainen myönsi poliisille kiristäneensä rahaa usean kuukauden ajan uhkaamalla polttaa yhteisen asunnon.",
+        "Poliisi tutkii tapausta törkeänä kiristyksenä ja tuhotyön yrityksenä."
+      ],
+      "queries": [
+        "Itä-Uudenmaan poliisi kiristys Mäntsälä",
+        "Mäntsälä asunnon sytyttäminen palamaan 18.12.",
+        "törkeä kiristys ja tuhotyön yritys Mäntsälä"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

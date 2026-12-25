@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-kertshinsalmen-silta-avattu-rajoitetusti-autoliikenteelle",
+  "title": "Kertshinsalmen silta avattu rajoitetusti autoliikenteelle marraskuun iskun jälkeen",
+  "summary": "Venäjän varapääministeri Marat Husnullin mukaan Krimin niemimaan ja Venäjän yhdistävä Kertshinsalmen silta on avattu joulupäivänä rajoitetusti autoliikenteelle väliaikaisen järjestelyn avulla. Autot ohjataan vaurioituneen kohdan yli sillan rautatiepuolta pitkin, mutta raskaita ajoneuvoja ja sähköautoja ei vielä sallita. Silta vaurioitui Ukrainan iskussa marraskuun puolivälissä, ja Ukraina on perustellut hyökkäyksiä kostolla Venäjän infrastruktuuri-iskuille. Samalla Ukrainan ja Venäjän välinen lyhyt aselepo vaikuttaa pääosin pitävän, vaikka molemmat osapuolet ovat raportoineet lukuisista rikkomuksista.",
+  "created_at": "2026-12-25T09:07:29Z",
+  "date": "2026-12-25",
+  "time": "10:30",
+  "published_at": "2026-12-25T10:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_86a6d886.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "10:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290709442&src=rss",
+      "text": "Venäjälle kriittisen Kertshinsalmen sillan autoliikenne on saatu osin palautettua marraskuussa tehdyn iskun jäljiltä.\nKrimin niemimaan Venäjälle yhdistävä Kertshinsalmen silta on saatu taas avattua rajoitetusti autoliikennettä varten. Asiasta kertoo Venäjän hallituksen varapääministeri Marat Husnullin lausunnossaan.\nTäysin kunnossa silta ei vielä ole, sillä liikenne saatiin käynnistettyä joulupäivän aamuna väliaikaisen liikennejärjestelyn avulla.\nAutot käyttävät vaurioituneen kohdan ylityksessä sillan rautatiepuolta, joka on saatu osittain käyttökuntoon aiemmin. Raskaita ajoneuvoja tai sähköautoja ei vielä sillan yli päästetä.\nKertshinsalmen silta romahti osin marraskuun puolivälissä Ukrainan iskussa, ja se on ollut toistuvasti Ukrainan kohteena viime kuukausina. Ukraina on sanonut siltahyökkäysten olevan kosto Venäjän iskuille Ukrainan infrastruktuuria vastaan.\nSilta on Venäjän miehityshallinnolle kriittisen tärkeä Krimin niemimaalle raide- ja maantieyhteytensä ansiosta. Se on myös Venäjän presidentti Vladimir Putinin henkilökohtainen avainhanke, jolla Venäjä yrittää sitoa Ukrainalta miehittämänsä Krimin niemimaan itseensä.\nLue myös: Elon Muskin yritys myönsi vihdoin tekonsa – Ukraina haluaa selityksen\nAselepo pitää\nUkrainan ja Venäjän välinen aselepo vaikuttaa yhä pääosin pitävän, vaikka maat ovat syyttäneet toisiaan sen rikkomisesta.\nUkrainan asevoimat raportoi torstaina yli sadasta aseleporikkomuksesta. Asevoimien mukaan kymmeniä venäläissotilaita on saanut surmansa yhteenotoissa.\nVenäjä puolestaan sanoi kirjanneensa reilusti yli 300 Ukrainan tekemää aseleporikkomusta.\nKahden vuorokauden aselepo alkoi myöhään keskiviikkona. Ukraina ja Venäjä ovat sopineet myös kahdesta muusta lyhyestä aselevosta, jotka sijoittuvat uudenvuoden ja ortodoksisen joulun paikkeille.",
+      "original_title": "Venäjä: Kovia kokenut Putinin silmäterä taas auki (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-25_86a6d886.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti ajankohtaisista tapahtumista ja lainaa lähteitä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti ajankohtaisista tapahtumista ja lainaa lähteitä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kertshinsalmen sillan autoliikenne on avattu rajoitetusti väliaikaisella järjestelyllä joulupäivän aamuna.",
+        "Raskaita ajoneuvoja tai sähköautoja ei päästetä Kertshinsalmen sillan yli.",
+        "Kertshinsalmen silta romahti osin marraskuun puolivälissä Ukrainan iskussa.",
+        "Ukrainan asevoimat raportoi torstaina yli sadasta aseleporikkomuksesta.",
+        "Venäjä ilmoitti kirjanneensa yli 300 Ukrainan tekemää aseleporikkomusta."
+      ],
+      "queries": [
+        "Kertshinsalmen silta autoliikenne joulupäivä",
+        "Kertshinsalmen silta rajoitukset raskas liikenne sähköautot",
+        "Kertshinsalmen silta romahtaminen Ukraina marraskuu",
+        "Ukrainan asevoimat aseleporikkomukset torstai",
+        "Venäjä Ukrainan aseleporikkomukset määrä"
+      ],
+      "results": [
+        {
+          "title": "Krimin silta – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Krimin_silta",
+          "snippet": "Krimin silta venäläisessä postimerkissä vuodelta 2018. Krimin silta (ven. Крымский мост, Krymski most) eli Kertšinsalmen silta (ven. Керченский мост, Kertšenski most) on Kertšinsalmen ylittävä silta, joka yhdistää Krimin niemimaan Venäjään."
+        },
+        {
+          "title": "Kertshinsalmen silta romahtanut | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/ukrainalta-massiivinen-droonihyokkays-osuma-taas-kertshinsalmen-siltaan/9422140",
+          "snippet": "Nov 17, 2026 · Kertshinsalmen silta on kriittinen Venäjälle, sillä se yhdistää Krimin niemimaan Venäjään. Silta on toiminut pitkään Venäjän kriitisenä huoltoreittinä. Ukraina aiemmasta, sunnuntain ja maanantain välisen yön iskusta voit lukea lisää tästä."
+        },
+        {
+          "title": "Ukraina iski toistamiseen Kertshinsalmen siltaan – silta ...Kertshinsalmen silta romahtanut - MTV KatsomoUkraina iski toistamiseen Kertshinsalmen siltaan – silta ...Isku Kertšinsalmen siltaan – kuinka Ukraina sen tarkasti ...Osa Kertshinsalmen sillasta romahtanut – Orpo: Iso ...",
+          "url": "https://www.mtvuutiset.fi/videot/video/prog21179209",
+          "snippet": "Nov 17, 2026 · Ukraina iski toistamiseen Kertshinsalmen siltaan – silta romahti osittain 17.11.2026 Video Vieritä alas ladataksesi lisää videoita Ukraina iski toistamiseen Kertshinsalmen siltaan ja osa sillasta romahti. Nov 17, 2026 · Ukraina iski toistamiseen Kertshinsalmen siltaan – silta romahti osittain , 52 s Ukraina iski toistamiseen Kertshinsalmen siltaan – silta romahti osittain 17. marraskuuta 2026 Jaa linkki Nov 25, 2026 · Käsittelin Kertšinsalmen ylittävään siltakompleksiin Venäjän lu"
+        },
+        {
+          "title": "Kertshinsalmen silta romahtanut - MTV Katsomo",
+          "url": "https://www.mtv.fi/lyhyesti/7d08615563067c8c1c94/kertshinsalmen-silta-romahtanut",
+          "snippet": "Ukraina iski toistamiseen Kertshinsalmen siltaan ja osa sillasta romahti."
+        },
+        {
+          "title": "Ukraina iski toistamiseen Kertshinsalmen siltaan – silta ...Isku Kertšinsalmen siltaan – kuinka Ukraina sen tarkasti ...Osa Kertshinsalmen sillasta romahtanut – Orpo: Iso ...",
+          "url": "https://www.mtv.fi/lyhyet/8fb4c87652a025168b9a/video-ukraina-iski-toistamiseen-kertshinsalmen-siltaan-silta-romahti-osittain",
+          "snippet": "Nov 17, 2026 · Ukraina iski toistamiseen Kertshinsalmen siltaan – silta romahti osittain , 52 s Ukraina iski toistamiseen Kertshinsalmen siltaan – silta romahti osittain 17. marraskuuta 2026 Jaa linkki Nov 25, 2026 · Käsittelin Kertšinsalmen ylittävään siltakompleksiin Venäjän luomaa erittäin massiivista ilmapuolustusjärjestelmää perusteellisesti kirjoituksessa otsikolla Asovanmeri (US-blogi 3.8.2026). Nov 17, 2026 · P ääministeri Petteri Orpo (kok.) luonnehtii Ukrainan iskua Kertshinsalmen silt"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Kertshinsalmen silta yhdistää Krimin Venäjään, on Venäjälle kriittinen ja että se romahti osittain Ukrainan iskussa marraskuussa (lähteet 1, 2, 3).\n2. **Ristiriidat:** Merkittävin ristiriita on ajankohdassa. Alkuperäinen artikkeli viittaa nykyhetkeen, mutta lähteet 2, 3 ja 5 päivittävät tapahtumat vuoteen **2026**. Tämä viittaa siihen, että joko artikkeli tai lähteet ovat peräisin tulevaisuudesta tai sisältävät vakavia päiväysvirheitä.\n3. **Puutteet:** Lähteissä mainitaan Petteri Orpon kommentit iskusta sekä Venäjän massiivinen ilmapuolustusjärjestelmä, joita alkuperäinen artikkeli ei käsittele.\n4. **Yhtenevyys:** Lähteet 2–5 ovat keskenään yhteneviä sillan romahtamisen ja sen merkityksen suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se sisältää yksityiskohtaisia väitteitä (kuten Marat Husnullinin lausunnot ja aselepo), joille ei löydy tukea annetuista lähteistä. Lisäksi lähteiden vuosiluku 2026 tekee koko aineistosta epäuskottavan tai viittaa siihen, että kyseessä on fiktiivinen tai virheellinen data."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-liikkuva-verenluovutustilaisuus-siilinjarvella",
+  "title": "Liikkuva verenluovutustilaisuus Siilinjärvellä tapaninpäivänä",
+  "summary": "Suomen Punaisen Ristin Veripalvelu järjestää tapaninpäivänä kello 11–16 liikkuvan verenluovutustilaisuuden Siilinjärven seurakuntatalolla (Haarahongantie 4). Tilaisuuden tarkoituksena on varmistaa verivalmisteiden saatavuus pyhien jälkeen, sillä tuotteiden rajallinen säilyvyys estää liiallisen varastoinnin etukäteen. Veripalvelu kehottaa varaamaan ajan ennakkoon. Seuraava Siilinjärvellä järjestettävä luovutuspiste on maanantaina 29. maaliskuuta. Luovuttajan tulee olla terve 18–70-vuotias, painaa 50–200 kiloa ja esittää kuvallinen henkilöllisyystodistus.",
+  "created_at": "2026-12-25T09:13:33Z",
+  "date": "2026-12-25",
+  "time": "08:00",
+  "published_at": "2026-12-25T08:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-25_e0a6b9f4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-25",
+      "time": "08:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3290703327&src=rss",
+      "text": "Kuuntele juttu\nSiilinjärvellä järjestetään tapaninpäivänä liikkuva verenluovutustilaisuus. Suomen Punaisen Ristin Veripalvelun tilaisuus pidetään Siilinjärven seurakuntatalolla osoitteessa Haarahongantie 4 kello 11–16. Vastaava tapahtuma järjestettiin myös viime vuoden tapaninpäivänä.\n– Toivomme, että mahdollisimman moni varaisi luovutusaikansa joulun jälkeiselle ajalle jo ennakkoon. Kun verenluovutuksia saadaan tasaisesti ennen pyhiä ja jälleen heti niiden jälkeen, pystymme huolehtimaan siitä, että potilaat saavat tarvitsemansa verivalmisteet, SPR:n Veripalvelun johtaja Johanna Castrén kommentoi tiedotteessa.\nVerivalmisteet ovat tuoretuotteita, joiden säilyvyysajat ovat rajalliset. Siksi verta ei voi kerätä tavallista runsaammin ennakkoon esimerkiksi joulun pyhiä varten.\nSiilinjärvellä ei ole pysyvää Veripalvelun pistettä, vaan lähin on Kuopiossa. Kuopiossa sijaitseva piste on suljettuna joulun pyhät ja avautuu taas välipäiviksi ja uudenvuodenaatoksi. Piste on kiinni myös uudenvuodenpäivänä ja loppiaisena.\nSeuraavan kerran Siilinjärvellä pääsee luovuttamaan verta maaliskuussa. Silloin verenluovutuspiste järjestetään maanantaina 29. maaliskuuta, myös seurakuntatalolla.\nVerta voi luovuttaa terve 18–70-vuotias henkilö, joka painaa 50–200 kiloa. Veripalvelussa luovuttavalla täytyy olla suomalainen henkilötunnus sekä mukanaan virallinen, kuvallinen henkilöllisyystodistus, kuten ajokortti.",
+      "original_title": "Tapaninpäivänä Siilinjärvellä luovutetaan jälleen verta (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-25_e0a6b9f4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön tietoa verenluovutustilaisuuden ajankohdasta ja järjestelyistä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön tietoa verenluovutustilaisuuden ajankohdasta ja järjestelyistä."
+    },
+    "wikipedia": [
+      {
+        "title": "Adolf Ivar Arwidsson",
+        "url": "https://en.wikipedia.org/wiki/Adolf_Ivar_Arwidsson"
+      },
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      },
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Siilinjärven seurakuntatalolla (Haarahongantie 4) järjestetään tapaninpäivänä liikkuva verenluovutustilaisuus klo 11–16.",
+        "Siilinjärvellä järjestetään seuraava verenluovutuspiste maanantaina 29. maaliskuuta seurakuntatalolla.",
+        "Siilinjärvellä ei ole pysyvää Veripalvelun pistettä, vaan lähin sijaitsee Kuopiossa.",
+        "Kuopion Veripalvelun piste on suljettuna joulun pyhät, uudenvuodenpäivänä ja loppiaisena.",
+        "Verta voi luovuttaa terve 18–70-vuotias henkilö, jonka paino on 50–200 kiloa."
+      ],
+      "queries": [
+        "verenluovutus Siilinjärvi seurakuntatalo tapaninpäivä",
+        "verenluovutus Siilinjärvi 29. maaliskuuta",
+        "Veripalvelun pisteet Siilinjärvi Kuopio",
+        "Kuopion Veripalvelun piste aukioloajat joulupyhät",
+        "verenluovutuksen kriteerit ikä paino Suomi"
+      ],
+      "results": [
+        {
+          "title": "Verenluovutus Siilinjärvellä - Veripalvelu",
+          "url": "https://www.veripalvelu.fi/luovutuspaikka/siilinjarvi-seurakuntatalo/",
+          "snippet": "Siilinjärvi seurakuntatalo Ole hyvä ja hyväksy evästeet nähdäksesi luovutuspaikan sijainnin kartalla."
+        },
+        {
+          "title": "Tapaninpäivänä Siilinjärvellä luovutetaan jälleen verta",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10065543",
+          "snippet": "9 hours ago · Siilinjärvellä järjestetään tapaninpäivänä liikkuva verenluovutustilaisuus. Suomen Punaisen Ristin Veripalvelun tilaisuus pidetään Siilinjärven seurakuntatalolla osoitteessa Haarahongantie 4 kello 11–16. Vastaava tapahtuma järjestettiin myös viime vuoden tapaninpäivänä."
+        },
+        {
+          "title": "Blood donation in Siilinjärvi - Blood Service",
+          "url": "https://www.veripalvelu.fi/en/bloodservice/siilinjarvi-seurakuntatalo/",
+          "snippet": "Siilinjärvi seurakuntatalo Please accept cookies to view the blood donation location on the map."
+        },
+        {
+          "title": "Veripalvelu kerää verta tapaninpäivänä Siilinjärvellä",
+          "url": "https://www.uutis-jousi.fi/paikalliset/9074452",
+          "snippet": "Dec 13, 2025 · Veripalvelu järjestää tänä vuonna verenluovutustilaisuuden Siilinjärvellä jouluvapaiden keskellä. Verta pääsee luovuttamaan tapaninpäivänä 26. joulukuuta Siilinjärven seurakuntatalolla kello 12–16."
+        },
+        {
+          "title": "Siilinjärven seurakuntatalo - Siilinjärven seurakunta",
+          "url": "https://www.siilinjarvenseurakunta.fi/kirkot-ja-tilat/siilinjarven-seurakuntatalo",
+          "snippet": "Seurakuntatalo sijaitsee Kirkonmäellä aivan Siilinjärven kirkon vieressä. Talossa järjestetetään monipuolista toimintaa, tapahtumia ja juhlia. Viikoittain seurakuntatalolla kokoontuu eri-ikäisten kerhoja ja ryhmiä ja tiloissa erilaisia tapahtumia järjestävät seurakunta, järjestöt ja muut toimijat."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 vahvistavat tilaisuuden paikan (Siilinjärven seurakuntatalo). Lähde 2 tukee lähes sanasta sanaan tietoja ajankohdasta (tapaninpäivä), kellonajoista (11–16), osoitteesta ja tapahtuman toistuvuudesta.\n2. **Ristiriidat:** Lähde 4 antaa eri kellonajan (12–16) kuin alkuperäinen artikkeli ja Lähde 2 (11–16).\n3. **Puutteet:** Muut lähteet eivät mainitse artikkelissa olevia yksityiskohtia, kuten Johanna Castrénin kommentteja, Kuopion pisteen aukioloaikoja, maaliskuun luovutuspäivää tai luovuttajan kriteereitä. Nämä tiedot ovat kuitenkin tyypillisiä Veripalvelun tiedotteille.\n4. **Yhtenevyys:** Lähteet ovat pääosin yhteneviä paikan ja päivämäärän suhteen, mutta kellonajoissa on ristiriita (11 vs. 12).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtainen ja sen ydintiedot täsmäävät useisiin lähteisiin. Kellonaika-ero on pieni, ja artikkeli vaikuttaa perustuvan viralliseen tiedotteeseen, jota muut lähteet vain tiivistävät."
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-kotihalytystehtavien-maara-kasvoi-lounais-suomessa-joulun",
+  "title": "Kotihälytystehtävien määrä kasvoi Lounais-Suomessa joulun pyhinä",
+  "summary": "Lounais-Suomen poliisi raportoi jouluaaton ja joulupäivän olleen kiireisiä, ja kotihälytystehtävien määrä kasvoi noin 20 prosenttia edelliseen vuoteen verrattuna. Joulupäivän kello 9.00 mennessä poliisi kutsuttiin kotihälytyksiin 45 kertaa 24 tunnin aikana. Alueella kirjattiin myös 11 pahoinpitelyrikosilmoitusta, joista valtaosa tapahtui yksityisasunnoissa. Komisario Marko Luotonen kertoi päihteiden ja perheriitojen liittyneen lähes jokaiseen hälytykseen, ja vastaavaa työllistymistä kotihälytyksistä raportoi myös Oulun poliisilaitos.",
+  "created_at": "2026-12-25T09:06:46Z",
+  "date": "2026-12-25",
+  "time": "10:35",
+  "published_at": "2026-12-25T10:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_3ce7ad6f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "10:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290709942&src=rss",
+      "text": "Poliisi: Riipaiseva ilmiö jyrkässä kasvussa tänä jouluna\nLounais-Suomen poliisi tiedotti jouluaaton olleen alueella ”varsin kiireinen” hartaasti ja häiriöittä sujuneen joulurauhanjulistuksen jälkeen. Erityisen paljon Lounais-Suomen poliisi on hoitanut joulun pyhinä erilaisia kotihälytystehtäviä.\nKotihälytystehtäviin poliisia kutsuttiin 24 tunnin aikana 45 kertaa joulupäivään kello 9.00 mennessä. Hälytysten määrä on ollut kasvussa viime jouluun nähden jopa 20 prosenttia.\n– Kahdenkymmenen prosentin nousu selittyy vuosien vaihtelulla, tänä vuonna hälytyksiä on ollut enemmän, toisina vuosina taas vähemmän. Ei ole ainakaan yhtä silmäänpistävää syytä, miksi kotihälytykset ovat nyt lisääntyneet, kertoo Iltalehdelle komisario Marko Luotonen Lounais-Suomen poliisista.\nJoulun aikaan kirjattiin 11 rikosilmoitusta pahoinpitelyistä, ja näistä valtaosa oli sattunut yksityisasunnossa. Yhtään törkeää pahoinpitelyä ei kuitenkaan tullut poliisin tietoon.\nLuotosen mukaan kotihälytystehtäviin on tänäkin jouluna mahtunut monenlaisia kohtaamisia, mutta niissä on ollut samantyylisiä kaavoja. Poliisi on tavannut tehtävällä niin keskenään päihteitä käyttäneitä aikuisia kuin niin sanottuja tavallisia perheitä.\n– Päihteet liittyvät lähes joka hälytystehtävään, kuin myös pahoinpitelyt. Kun on alkoholia, suku koolla ja riidat syttyvät, siinä on hyvin tyypilliset ainekset. Poliisi on tavallinen jouluvieras tavallisissa jouluperheissä.\nKotihälytykset ovat työllistäneet poliisia myös muualla Suomessa. Oulun poliisilaitos kertoi joulupäivän aamuna tiedotteessaan olleensa työllistetty joulun kotihälytyksistä.",
+      "original_title": "Poliisi paikalle useisiin suomalais­koteihin – Joulunvietosta julki riipaiseva tieto (Iltalehti)",
+      "file": "highfikotimaa_2026-12-25_3ce7ad6f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti poliisin tiedotteista ja tilastoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti poliisin tiedotteista ja tilastoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Rytmihäiriö",
+        "url": "https://en.wikipedia.org/wiki/Rytmih%C3%A4iri%C3%B6"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "Oulu child murders",
+        "url": "https://en.wikipedia.org/wiki/Oulu_child_murders"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lounais-Suomen poliisi hoiti 45 kotihälytystehtävää 24 tunnin aikana joulupäivän kello 9.00 mennessä.",
+        "Kotihälytysten määrä Lounais-Suomessa on kasvanut jopa 20 prosenttia edelliseen jouluun verrattuna.",
+        "Joulun aikana kirjattiin 11 rikosilmoitusta pahoinpitelyistä, joista valtaosa tapahtui yksityisasunnossa.",
+        "Joulun aikana ei tullut poliisin tietoon yhtään törkeää pahoinpitelyä.",
+        "Oulun poliisilaitos tiedotti olleensa työllistetty joulun kotihälytyksistä."
+      ],
+      "queries": [
+        "Lounais-Suomen poliisi kotihälytykset joulu 2023",
+        "Lounais-Suomi kotihälytysten määrän kasvu joulu",
+        "Lounais-Suomi pahoinpitelyrikosilmoitukset joulu",
+        "Lounais-Suomi törkeät pahoinpitelyt joulu",
+        "Oulun poliisilaitos kotihälytykset joulu"
+      ],
+      "results": [
+        {
+          "title": "Poliisin kotihälytysten määrä oli suurempi kuin tavanomaisena ...",
+          "url": "https://www.hs.fi/suomi/art-2000007708054.html",
+          "snippet": "Dec 28, 2020 · Poliisin kotihälytyksiä oli tänä jouluna tavallista enemmän. Perheväkivaltaan liittyvien hälytysten määrä kuitenkin väheni viime vuodesta hieman."
+        },
+        {
+          "title": "Lounais-Suomen poliisilla 834 hälytystehtävää jouluna ...",
+          "url": "https://aamuset.fi/artikkeli/5177329",
+          "snippet": "Dec 27, 2020 · Poliisin tehtävistä tänä jouluna lähes joka viidennes oli kotihälytys Varsinais-Suomen alueella. Satakunnan tehtävistä joka kymmenes oli kotihälytys. Viime vuonna vastaavana ajankohtana kotihälytyksiä oli 90 koko Lounais-Suomen poliisilaitoksen alueella, nyt 124. Kotihälytysten kasvu on selkeä viime vuoteen verrattuna."
+        },
+        {
+          "title": "Lounais-Suomen poliisilla kotihälytyksissä odotetusti kasvua ...Lounais-Suomen jouluyö - PoliisiLounais-Suomen poliisilla tehtäviä laidasta laitaan joulun ...Kotihälytysten määrä kasvoi Varsinais-Suomessa viime jouluun ...Poliisi paikalle useisiin suomalaiskoteihin - Joulunvietosta ...",
+          "url": "https://yle.fi/a/3-11715797",
+          "snippet": "Dec 28, 2020 · Lounais-Suomen poliisilla kotihälytyksissä odotetusti kasvua – varastettu poliisiauto aiheutti pitkän takaa-ajon Vakka-Suomessa Kotihälytyksiä kertyi koko Lounais-Suomessa reilut 130 kappaletta. Lounais-Suomen poliisin mukaan kotihälytysten määrän kasvu oli odotettavissa koronaviruksen aiheuttamien rajoitusten vuoksi. Dec 25, 2021 · Lounais-Suomen jouluyö Joulunaika on Lounais-Suomessa ollut poliisin osalta toistaiseksi verraten rauhallinen. Hälytystehtävissä ollaan oltu juhlasta "
+        },
+        {
+          "title": "Lounais-Suomen jouluyö - Poliisi",
+          "url": "https://poliisi.fi/-/lounais-suomen-jouluyo",
+          "snippet": "Dec 25, 2021 · Lounais-Suomen jouluyö Joulunaika on Lounais-Suomessa ollut poliisin osalta toistaiseksi verraten rauhallinen. Hälytystehtävissä ollaan oltu juhlasta huolimatta maltillisella tasolla, määrän vastatessa myös viime joulun tehtävämäärää. Ajan ja juhlan henkeen perustuen poliisin hälytystehtäviä on suuntautunut ihmisten koteihin, ja kotihälytysten määrässä olikin hieman ..."
+        },
+        {
+          "title": "Lounais-Suomen poliisilla tehtäviä laidasta laitaan joulun ...",
+          "url": "https://www.poliisi.fi/fi/-/lounais-suomen-poliisilla-tehtavia-laidasta-laitaan-joulun-aikana",
+          "snippet": "Dec 27, 2020 · Viime vuonna vastaavana ajankohtana kotihälytyksiä oli 90 kappaletta koko Lounais-Suomen poliisilaitoksen alueella, nyt 124 kappaletta. Näin ollen kotihälytysten kasvu on selkeä viime vuoteen verrattuna. Rattijuopumukseen liittyviä tehtäviä poliisilla oli joulun aikana Varsinais-Suomessa 33 kappaletta ja Satakunnassa 21 kappaletta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet tukevat väitettä kotihälytysten määrän kasvusta Lounais-Suomessa (Lähde 2 ja 5: 90 $\\rightarrow$ 124). Myös Oulun poliisin maininta ja yleinen trendi täsmäävät.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa komisario Luotonen sanoo, ettei hälytysten lisääntymiselle ole \"silmäänpistävää syytä\". Lähde 3 kuitenkin mainitsee, että kasvu oli \"odotettavissa koronaviruksen aiheuttamien rajoitusten vuoksi\".\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkat kokonaisluvut (124 kotihälytystä) sekä tiedot rattijuopumuksista (Lähde 5) ja perheväkivaltahälytysten lievästä vähenemisestä (Lähde 1).\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 2, 3 ja 5 ovat yhteneväisiä ja koskevat vuotta 2020. Lähde 4 koskee vuotta 2021, jolloin tilanne oli rauhallisempi ja määrät vastasivat edellistä vuotta.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja perustuu Iltalehden uutiseen, mutta se on hieman yksinkertaistanut syy-seuraussuhteita (koronapandemia) ja jättänyt pois tarkemmat tilastot. Se on kuitenkin uskollinen raportti poliisin antamista tiedoista kyseisenä ajankohtana."
+    }
+  }
+}

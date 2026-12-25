@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-liesipalo-aiheutti-evakuoinnin-helsingin-suursuon",
+  "title": "Liesipalo aiheutti evakuoinnin Helsingin Suursuon sairaalassa jouluaattona",
+  "summary": "Helsingin Maunulassa sijaitsevassa Suursuon sairaalassa syttyi jouluaatona kello 22 jälkeen tulipalo välinehuoltotilassa, kun lieden päälle jätetyt tavarat syttyivät palamaan. Palo ei levinnyt tilan ulkopuolelle, mutta savu täytti osan rakennuksesta, minkä seurauksena 16 potilasta ja henkilökunnan jäsentä evakuoitiin viereisille osastoille. Osa potilaista altistui savulle, ja ensihoito tarkisti heidän terveydentilansa. Poliisi tutkii tapauksen syttymissyytä.",
+  "created_at": "2026-12-25T09:08:01Z",
+  "date": "2026-12-25",
+  "time": "10:30",
+  "published_at": "2026-12-25T10:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_2b7677db.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "10:30",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290709826&src=rss",
+      "text": "Liedestä lähtenyt tulipalo levitti savua Suursuon sairaalassa Helsingin Maunulassa myöhään aattoiltana.\n16 henkilöä evakuoitiin palon takia viereisille osastoille. Palo syttyi sairaalan katutasossa.\nEvakuoinnin kohteeksi joutui sekä potilaita että henkilökunnan jäseniä.\nPelastuslaitos sai hälytyksen palosta illalla kymmenen jälkeen.\nPalo sai alkunsa, kun lieden päälle jätetyt tavarat syttyivät välinehuoltotilassa.\nPalo ei levinnyt pidemmälle tilasta, mutta savua pääsi laajemmalle rakennukseen.\nOsa potilaista altistui savulle. Ensihoito tarkisti heidän tilansa.\nPoliisi tutkii syttymissyytä.",
+      "original_title": "Liesi sytytti tulipalon jouluaattona sairaalassa Helsingissä – 16 henkilöä evakuoitiin viereisille osastoille (Yle)",
+      "file": "highfikotimaa_2026-12-25_2b7677db.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Sisu Nasu",
+        "url": "https://en.wikipedia.org/wiki/Sisu_Nasu"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suursuon sairaalassa Helsingin Maunulassa syttyi tulipalo jouluaattoillan kello 22 jälkeen.",
+        "Palo syttyi sairaalan katutasossa sijaitsevassa välinehuoltotilassa lieden päälle jätetyistä tavaroista.",
+        "16 henkilöä, potilaita ja henkilökuntaa, evakuoitiin viereisille osastoille.",
+        "Osa potilaista altistui savulle, ja ensihoito tarkisti heidän tilansa.",
+        "Poliisi tutkii palon syttymissyytä."
+      ],
+      "queries": [
+        "Suursuon sairaala tulipalo Maunula jouluaatto",
+        "Suursuon sairaala välinehuoltotila palo",
+        "Suursuon sairaala evakuointi jouluaatto",
+        "Suursuon sairaala palo poliisin tutkinta"
+      ],
+      "results": [
+        {
+          "title": "Liesi sytytti tulipalon jouluaattona sairaalassa Helsingissä ...",
+          "url": "https://yle.fi/a/74-20263989",
+          "snippet": "9 hours ago · Liedestä lähtenyt tulipalo levitti savua Suursuon sairaalassa Helsingin Maunulassa myöhään aattoiltana. 16 henkilöä evakuoitiin palon takia viereisille osastoille. Palo syttyi sairaalan katutasossa. Evakuoinnin kohteeksi joutui sekä potilaita että henkilökunnan jäseniä. Pelastuslaitos sai hälytyksen palosta illalla kymmenen jälkeen."
+        },
+        {
+          "title": "Suursuon sairaalan tulipalo sammutettu, 16 henkilöä ...",
+          "url": "https://www.hs.fi/suomi/art-2000012465850.html",
+          "snippet": "1 day ago · Suursuon sairaalan tulipalo sammutettu, 16 henkilöä evakuoitiin Pelastuslaitoksen mukaan osa potilaista altistui savulle."
+        },
+        {
+          "title": "Helsingissä Suursuon sairaalassa tulipalo, toistakymmentä ...",
+          "url": "https://www.kaleva.fi/helsingissa-suursuon-sairaalassa-tulipalo-toistaky/13825810",
+          "snippet": "9 hours ago · Helsingissä Suursuon sairaalassa syttyi tulipalo myöhään jouluaattoiltana, kertoo Helsingin pelastuslaitos. Sairaalan katutasossa ollut palo oli ennen puoltayötä sammutettu ja tiloja tuuletettiin. Pelastuslaitoksen mukaan 16 ihmistä siirrettiin palon alta viereisiin osastoihin, joihin savu ei levinnyt."
+        },
+        {
+          "title": "Suursuon sairaalassa syttyi tulipalo aattoiltana – 16 ...",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/10072795",
+          "snippet": "9 hours ago · Suursuon sairaalassa Helsingin Maunulassa syttyi tulipalo jouluaaton iltana. Pelastuslaitos sai ilmoituksen rakennuspalosta kello 22 jälkeen. Palo oli syttynyt sairaalan ensimmäisessä kerroksessa. 16 henkilöä evakuoitiin viereisille osastoille, joihin savu ei ollut levinnyt. Osa potilaista altistui savulle. Ensihoito tarkisti altistuneiden tilan."
+        },
+        {
+          "title": "Suursuon sairaala | Helsingin kaupunki",
+          "url": "https://www.hel.fi/fi/sosiaali-ja-terveyspalvelut/terveydenhoito/sairaalat-ja-poliklinikat/suursuon-sairaala",
+          "snippet": "Nov 3, 2026 · Suursuon sairaalassa on akuuttigeriatrisia ja psykogeriatrisia osastoja sekä kirurginen jatkokuntoutusosasto, päihdepotilaiden akuuttikuntoutusosasto, palliatiivisen hoidon ja saattohoidon osastot sekä osasto, jossa tuemme sisätaudeista toipuvia."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä palon sijainnista (Suursuon sairaala, katutaso/1. kerros), ajankohdasta (jouluaatto klo 22 jälkeen), evakuoitujen määrästä (16 hlö), savualtistuksesta ja ensihoidon tarkastuksista.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee yksityiskohtaisesti, että palo syttyi lieden päälle jätetyistä tavaroista välinehuoltotilassa ja että poliisi tutkii syytä. Muut lähteet (katkelmat) eivät mainitse näitä yksityiskohtia, mutta eivät myöskään kiistä niitä. Lähde 3 mainitsee palon sammuttamisajankohdan (ennen puoltayötä).\n4. **Yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä keskeisissä tiedoissa. Lähde 5 on yleiskuvaus sairaalasta eikä liity paloon.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se toistaa muiden lähteiden faktat tarkasti ja tarjoaa lisäksi yksityiskohtaisempaa tietoa syttymissyystä, mikä on tyypillistä uutisen tarkentumiselle."
+    }
+  }
+}
