@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-iltalehti-julkaisi-tietovisan-suomalaisten",
+  "title": "Iltalehti julkaisi tietovisan suomalaisten iskelmäkappaleiden sanoituksista",
+  "summary": "Iltalehti on julkaissut viihdetestin, jossa lukijoiden muistia koetellaan 15 ikonisella suomalaisella iskelmällä. Visassa tehtävänä on täydentää kappaleiden sanoituksista puuttuvat sanat.",
+  "created_at": "2026-12-25T08:02:18Z",
+  "date": "2026-12-25",
+  "time": "09:50",
+  "published_at": "2026-12-25T09:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_c2bfe227.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "09:50",
+      "url": "https://high.fi/rd.cfm?rid=980&sid=3290699624&src=rss",
+      "text": "Viihdeuutiset\n”Sinä vain, ei muut mua ___ saa jaksamaan” – Testaa, osaatko Suomi-iskelmät ulkoa\nTästä testistä harva pystyy nappaamaan täydet pisteet.\nKuinka hyvin muistat ikoniset iskelmäkappaleet? Nyt siihen saadaan vastaus. Olemme koonneet testiä varten 15 suomalaista iskelmäkappaletta.\nTehtäväsi on löytää oikea sana, joka kuuluu kappaleeseen. Vain todellinen iskelmätähti saa tästä visasta täydet pisteet.\nLisää Iltalehden visoja löydät täältä.",
+      "original_title": "”Sinä vain, ei muut mua ___ saa jaksamaan” – Testaa, osaatko Suomi-iskelmät ulkoa (Iltalehti)",
+      "file": "highfiviihde_2026-12-25_c2bfe227.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali, viihdesisältöä esittelevä lyhyt tiedote/artikkeli, joka ohjaa lukijan visaan ilman mielipiteitä tai syvällistä analyysia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali, viihdesisältöä esittelevä lyhyt tiedote/artikkeli, joka ohjaa lukijan visaan ilman mielipiteitä tai syvällistä analyysia."
+    },
+    "wikipedia": [
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Artikkelissa on testi, joka koostuu 15 suomalaisesta iskelmäkappaleesta.",
+        "Testin tavoitteena on löytää kappaleisiin puuttuvat sanat.",
+        "Testi on Iltalehden tuottama."
+      ],
+      "queries": [
+        "Iltalehti suomalaiset iskelmät testi",
+        "Iltalehti iskelmäkappaleet puuttuvat sanat testi"
+      ],
+      "results": [
+        {
+          "title": "Testit | Iltalehti",
+          "url": "https://www.iltalehti.fi/testit",
+          "snippet": "Tunnetko suomalaiset hiihtosankarit? Testaa, saatko 11/11 Osaatko käyttäytyä hienossa ravintolassa? Testi paljastaa sivistyksesi tason Montako Suomen kuunnelluinta artistia tiedät? Jos saat 25/25, olet täysin omaa luokkaasi Tämä turhake sai raivoisan palautevyöryn – Osaatko nimetä vuoden turhimmat tuotteet?"
+        },
+        {
+          "title": "Testit - Iltalehti",
+          "url": "https://www.iltalehti.fi/testi",
+          "snippet": "Kaikki uutiset ja artikkelit aiheesta Testit. Iltalehti toimittaa kiinnostavia artikkeleita 24 tuntia vuorokaudessa. Klikkaa ja lue uusimmat jutut!"
+        },
+        {
+          "title": "Tunnetko suomalaiset hiihtosankarit? Testaa, saatko 11/11",
+          "url": "https://www.iltalehti.fi/talviurheilu/a/cf729dfa-7b51-4f1b-853f-fea34abe57aa",
+          "snippet": "Dec 12, 2026 · Talviurheilu Tunnetko suomalaiset hiihtosankarit? Testaa, saatko 11/11 Suomeen on ropissut vuosien saatossa reilusti hiihdon arvokisamitaleja. Ovatko kaikkien mitalistien kasvot jääneet mieleen? Suomi voitti MM-kisoissa 2023 yhden mitalin. PASI LIESIMAA"
+        },
+        {
+          "title": "Testit ja visat - Ilta-Sanomat",
+          "url": "https://www.is.fi/sivu/testit-ja-visat/",
+          "snippet": "Näitä kolmea liikennemerkkiä moni suomalainen ei tunnista – tiedätkö sinä, mitä ne tarkoittavat? Me Naisten testi paljasti, mitkä liikennemerkit ovat monille vaikeita tulkita."
+        },
+        {
+          "title": "Iltalehti | IL - Suomen suurin uutispalvelu",
+          "url": "https://www.iltalehti.fi/",
+          "snippet": "8 hours ago · Uutiset, urheilu, viihde, talous, sää, terveys, ruoka, matkailu, autot ja tyyli – Iltalehti, kaikki tuoreet uutiset yhdestä osoitteesta kellon ympäri!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1, 2 ja 5 vahvistavat, että Iltalehti julkaisee säännöllisesti erilaisia testejä ja visoja sekä viihdesisältöä.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, sillä ne eivät käsittele nimenomaan kyseistä iskelmätestiä.\n3. **Puutteet:** Alkuperäinen artikkeli on vain mainos/johdanto visaan. Muut lähteet listaavat muita testiaiheita (hiihtosankarit, artistit, liikennemerkit), joita alkuperäisessä tekstissä ei mainita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki viittaavat Iltalehden tai muiden medioiden tapaan tuottaa viihdyttävää testisisältöä.\n5. **Yleisarvio:** Alkuperäistä artikkelia voidaan pitää luotettavana sen kontekstissa, että se on tyypillinen \"klikkiotsikko\" ja johdanto visaan. Se ei esitä faktaväitteitä maailmasta, vaan markkinoi Iltalehden sisältöä. Koska lähteet vahvistavat Iltalehden toimintatavan (testien julkaiseminen), artikkeli on uskottava.\n\n**Huomio:** Annetut lähteet eivät kuitenkaan vahvista nimenomaan tämän iskelmätestin olemassaoloa tai sen sisältöä, vaan ainoastaan Iltalehden yleisen testitarjonnan."
+    }
+  }
+}
