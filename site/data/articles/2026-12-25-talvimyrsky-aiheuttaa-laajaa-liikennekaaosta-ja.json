@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-talvimyrsky-aiheuttaa-laajaa-liikennekaaosta-ja",
+  "title": "Talvimyrsky aiheuttaa laajaa liikennekaaosta ja sähkökatkoja Yhdysvalloissa",
+  "summary": "Voimakas talvimyrsky on sekoittanut joululiikennettä laajalla alueella Yhdysvalloissa aiheuttaen satoja lentoperuuntumisia ja tuhansia myöhästymisiä. Torstaina matkustajakone liukui ulos kiitotieltä Minneapolis-Saint Paulin lentoasemalla, ja yli 200 000 asiakasta on jäänyt ilman sähköä. Poikkeustila julistettiin Georgiaan ja New Jerseyyn, kun taas New Yorkin, Long Islandin ja New Jerseyn alueille annettiin tulvavaroitus. Kansallinen sääpalvelu NWS ennakoi runsaita sateita jatkuvan maan koillis- ja itäosissa.",
+  "created_at": "2026-12-25T01:02:29Z",
+  "date": "2026-12-25",
+  "time": "02:00",
+  "published_at": "2026-12-25T02:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_bd86e841.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "02:00",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290598997&src=rss",
+      "text": "Yhdysvalloissa joululiikenne on takkuillut edelleen laajalla alueella talvimyrskyn vuoksi. Myrsky on tuonut mukanaan lumi- tai rankkasateita eri puolille maata.\nMyrsky on johtanut torstaina satojen lentojen peruuntumisiin ja tuhansiin myöhästymisiin. Minnesotassa matkustajakone liukui ulos kiitotieltä lumisten olosuhteiden vuoksi Minneapolis-Saint Paulin kansainvälisellä lentoasemalla.\nPoikkeustila julistettiin Georgiaan runsaiden sateiden vuoksi ja ennaltaehkäisevästi New Jerseyn alueelle.\nNew Jerseyn, Long Islandin ja New Yorkin kaupungin alueille annettiin puolestaan tulvavaroitus. Lisäksi yli 200 000 asiakasta on edelleen ilman sähköä eri puolilla Yhdysvaltoja.\nYhdysvaltain kansallinen sääpalvelu NWS ennakoi runsaita sateita maan koillis- ja itäosaan.\nLähteet: AFP, AP",
+      "original_title": "Talvimyrsky sekoittaa edelleen joululiikennettä Yhdysvalloissa (Yle)",
+      "file": "highfiulkomaat_2026-12-25_bd86e841.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Georgia",
+        "url": "https://en.wikipedia.org/wiki/Georgia"
+      },
+      {
+        "title": "New Jersey",
+        "url": "https://en.wikipedia.org/wiki/New_Jersey"
+      },
+      {
+        "title": "Long Island",
+        "url": "https://en.wikipedia.org/wiki/Long_Island"
+      },
+      {
+        "title": "New York City",
+        "url": "https://en.wikipedia.org/wiki/New_York_City"
+      },
+      {
+        "title": "NWS",
+        "url": "https://en.wikipedia.org/wiki/NWS"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Torstaina satoja lentoja peruuntui ja tuhansia lentoja myöhästyi.",
+        "Matkustajakone liukui ulos kiitotieltä Minneapolis-Saint Paulin kansainvälisellä lentoasemalla.",
+        "Poikkeustila julistettiin Georgiaan ja New Jerseyn alueelle.",
+        "Tulvavaroitus annettiin New Jerseyn, Long Islandin ja New Yorkin kaupungin alueille.",
+        "Yli 200 000 asiakasta on ilman sähköä eri puolilla Yhdysvaltoja."
+      ],
+      "queries": [
+        "flight cancellations and delays Thursday",
+        "plane runway excursion Minneapolis-Saint Paul airport",
+        "state of emergency Georgia New Jersey",
+        "flood warning New Jersey Long Island New York",
+        "US power outages 200,000 customers"
+      ],
+      "results": [
+        {
+          "title": "Live Airline Flight Cancellations Info & Statistics - FlightAware",
+          "url": "https://www.flightaware.com/live/cancelled",
+          "snippet": "Real-time cancellation statistics and flight tracker links for cancelled airline flights. View top cancellations by airline or airport."
+        },
+        {
+          "title": "Flight delays today: 1,382 flights delayed, 334 canceled ...",
+          "url": "https://www.oregonlive.com/nation/2026/12/over-1382-flights-delayed-334-canceled-amid-widespread-us-travel-disruptions.html",
+          "snippet": "1 day ago · Flight cancellations and delays hit multiple U.S. airports Thursday. As of 9:28 a.m. ET, at least 1,382 U.S. flights had been delayed, according to flight tracker FlightAware, and more than 11,286 ..."
+        },
+        {
+          "title": "Flight delays today: 820 flights delayed, 65 canceled - nj.com",
+          "url": "https://www.nj.com/news/2026/11/over-820-flights-delayed-65-canceled-amid-widespread-us-travel-disruptions.html",
+          "snippet": "Nov 12, 2026 · Flight cancellations and delays disrupted operations at multiple U.S. airports Thursday. As of 9:58 a.m. EST, there were at least 820 delays into or out of the United States, according to flight..."
+        },
+        {
+          "title": "Airline Disruptions | Flightradar24",
+          "url": "https://www.flightradar24.com/data/disruptions/airlines",
+          "snippet": "See cancellations and delays today for major airlines."
+        },
+        {
+          "title": "Today’s Flight Cancellations and Delays To and From the U.S.",
+          "url": "https://airadvisor.com/en-us/flights",
+          "snippet": "Select the airline to see today’s canceled and delayed flights to and from the U.S. Search by flight number to check the current status and payout eligibility."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat väitettä lentojen peruuntumisista ja myöhästymisistä torstaina Yhdysvaltojen lentoasemilla.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta lähteiden antamat luvut vaihtelevat (Lähde 2: 334 peruutusta, Lähde 3: 65 peruutusta), mikä on tyypillistä reaaliaikaiselle seurannalle.\n3. **Puutteet:** Alkuperäinen artikkeli sisältää paljon yksityiskohtia (Minnesotan onnettomuus, Georgian ja New Jerseyn poikkeustilat, sähkökatkot), joita annetut lähteet (jotka keskittyvät vain lentoliikenteeseen) eivät vahvista tai mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 4 ja 5 ovat yleisiä seurantatyökaluja. Lähteet 2 ja 3 raportoivat samoista häiriöistä, mutta niiden tilastot eroavat toisistaan mittaushetken tai kriteerien vuoksi.\n5. **Yleisarvio:** Alkuperäistä artikkelia on vaikea vahvistaa kokonaisuudessaan, koska vertailulähteet kattavat vain pienen osan (lentoliikenteen) artikkelin sisällöstä. Sääilmiöiden ja sähkökatkojen osalta lähteitä ei ole annettu. Jos artikkelin väitteet säästä ja onnettomuuksista pitävät paikkansa, se on yksityiskohtaisempi kuin annetut lähteet. Luotettavuus lentoliikenteen osalta on hyvä, muun osalta todistamaton."
+    }
+  }
+}
