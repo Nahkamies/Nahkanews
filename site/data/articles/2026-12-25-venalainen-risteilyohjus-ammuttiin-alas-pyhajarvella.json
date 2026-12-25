@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-venalainen-risteilyohjus-ammuttiin-alas-pyhajarvella",
+  "title": "Venäläinen risteilyohjus ammuttiin alas Pyhäjärvellä Pohjois-Pohjanmaalla",
+  "summary": "Keskiviikkona Pyhäjärvellä Pohjois-Pohjanmaalla ammuttiin alas räjähdysainetta sisältänyt kohde, joka oli presidentti Alexander Stubbin mukaan erittäin todennäköisesti venäläinen risteilyohjus. Kyseessä oli ensimmäinen kerta rauhan aikana, kun Suomi on tuhonnut ohjuksen tai droonin omalla maaperällään. Stubb kuvaili tapahtumaa äärimmäisen vakavaksi ja poikkeukselliseksi, mutta totesi, ettei ole perusteita olettaa ohjuksen olleen suunnattu tahallaan Suomeen. Asiasta on keskusteltu Naton pääsihteeri Mark Rutteen ja liittolaisten kanssa, ja Venäjältä on pyydetty lisätietoja, joita ei ole vielä saatu.",
+  "created_at": "2026-12-25T11:02:42Z",
+  "date": "2026-12-25",
+  "time": "12:55",
+  "published_at": "2026-12-25T12:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_e9ddf201.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "12:55",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290743199&src=rss",
+      "text": "Pyhäjärvellä Pohjois-Pohjanmaalla alas ammuttu kohde oli erittäin todennäköisesti venäläinen risteilyohjus. Siinä oli räjähdysainetta.\nAsiasta kertoi tasavallan presidentti Alexander Stubb tiedotustilaisuudessa perjantaina.\nStubbin mukaan ei ole perusteita olettaa, että ohjus olisi laukaistu tahallaan Suomeen. Tapahtuma oli kuitenkin äärimmäisen vakava ja poikkeuksellinen, hän sanoo.\nStubb on ollut yhteydessä Suomen liittolaisiin ja Naton pääsihteeriin Mark Rutteen. Venäjän viranomaisilta on pyydetty lisätietoja, mutta vastauksia ei ole toistaiseksi saatu.\nYle seuraa tilanteen kehittymistä tässä artikkelissa.\nOhjus ammuttiin alas keskiviikkona. Kyseessä oli ensimmäinen kerta rauhan aikana, kun Suomi on tuhonnut ohjuksen tai droonin maaperällään.",
+      "original_title": "Pyhäjärvellä ammuttiin alas venäläinen risteilyohjus (Yle)",
+      "file": "highfikotimaa_2026-12-25_e9ddf201.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti presidentin tiedotustilaisuuden sisällöstä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti presidentin tiedotustilaisuuden sisällöstä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Mark Rutte",
+        "url": "https://en.wikipedia.org/wiki/Mark_Rutte"
+      },
+      {
+        "title": "NATO",
+        "url": "https://en.wikipedia.org/wiki/NATO"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhäjärvellä Pohjois-Pohjanmaalla ammuttiin alas kohde, joka oli erittäin todennäköisesti venäläinen risteilyohjus.",
+        "Kohteessa oli räjähdysainetta.",
+        "Ohjus ammuttiin alas keskiviikkona.",
+        "Presidentti Stubb on ollut yhteydessä Suomen liittolaisiin ja Naton pääsihteeri Mark Rutteen.",
+        "Venäjän viranomaisilta on pyydetty lisätietoja tapahtumasta."
+      ],
+      "queries": [
+        "Russian cruise missile shot down Pyhäjärvi",
+        "Russian missile explosion Pyhäjärvi North Ostrobothnia",
+        "President Stubb NATO Secretary General Mark Rutte",
+        "Finland request information Russia cruise missile"
+      ],
+      "results": [
+        {
+          "title": "Finnish F/A-18 Hornet Shot Down Unidentified Craft In First ...",
+          "url": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
+          "snippet": "1 day ago · A Finnish Air Force F/A-18 shot down a still-unidentified object, likely a drone or missile, inside the country’s airspace earlier today. It had crossed over the border from Russia, but its point of origin is unknown. Though much about this incident remains to be learned, it comes amid a new surge in warnings from European leaders about potential Russian aggression, including possible false ..."
+        },
+        {
+          "title": "25 Minutes to Fire: Inside Finland's Historic Shootdown of an ...",
+          "url": "https://www.latintimes.com/finland-f18-shoots-down-object-russia-603381",
+          "snippet": "19 hours ago · Finland's Air Force destroyed an unidentified object that crossed from Russia, but officials have not determined whether it was a drone or missile or who launched it."
+        },
+        {
+          "title": "Finnish Air Force Shot Down Object Crossing From Russia: Who ...",
+          "url": "https://www.diplomacyandlaw.com/post/finnish-air-force-shot-down",
+          "snippet": "1 day ago · The Finnish Air Force shot down an unidentified aerial object entering Finland from Russian airspace. With its origin still uncertain, the incident raises questions about Russian and Ukrainian responsibility, the legality of Finland's military response, and NATO's collective-defense obligations."
+        },
+        {
+          "title": "Finnish F/A-18 Hornet Shoots Down Object From Russia | AeroCorner",
+          "url": "https://aerocorner.com/news/finland-fa-18-hornet-shoots-down-object-pihtipudas/",
+          "snippet": "2 days ago · A Finnish F/A-18 Hornet shot down a drone or missile that crossed the Russian border, near Pihtipudas. Here is the timeline and what is still unknown."
+        },
+        {
+          "title": "Finnish authorities begin investigation into downed device",
+          "url": "https://yle.fi/a/74-20263965",
+          "snippet": "1 day ago · The Finnish Air Force shot down an object over Central Finland on Wednesday, but authorities are yet to confirm exactly what it is or where it originated. The scene at Pyhäjärvi on Thursday. The Finnish Border Guard has located the object shot down by the Air Force on Wednesday, and started an ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuki lähteistä:** Lähteet vahvistavat, että Suomen ilmavoimat ampuivat alas Venäjältä tulleen kohteen keskiviikkona ja että tapahtumapaikka oli Pyhäjärvellä.\n\n**2. Ristiriidat:** Alkuperäinen artikkeli väittää kohteen olleen \"erittäin todennäköisesti venäläinen risteilyohjus\", jolla oli räjähdysainetta. Muut lähteet (1–5) kuvaavat kohdetta johdonmukaisesti \"tunnistamattomaksi\" (unidentified) ja toteavat, ettei viranomaiset ole vielä vahvistaneet, oliko kyseessä drooni vai ohjus.\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu maininta siitä, että alasampumiseen käytettiin F/A-18 Hornet -hävittäjää (lähteet 1, 4).\n\n**4. Lähteiden yhteneväisyys:** Muut lähteet ovat keskenään hyvin yhteneviä: kaikki korostavat kohteen tunnistamattomuutta ja alkuperän epävarmuutta.\n\n**5. Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava tai harhaanjohtava**. Se esittää faktana (presidentin nimissä) yksityiskohtia kohteen tyypistä ja sisällöstä, joita muut lähteet nimenomaan kieltävät vahvistetuksi. Artikkeli vaikuttaa joko perustuvan virheelliseen tulkintaan tai se on keksitty, sillä se ristii muiden raporttien kanssa kohteen tunnistamisen osalta."
+    }
+  }
+}

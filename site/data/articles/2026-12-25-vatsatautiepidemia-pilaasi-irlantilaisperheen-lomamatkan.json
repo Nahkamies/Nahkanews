@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-vatsatautiepidemia-pilaasi-irlantilaisperheen-lomamatkan",
+  "title": "Vatsatautiepidemia pilaasi irlantilaisperheen lomamatkan Kemijärven Suomulla",
+  "summary": "Irlantilaisen Emer Kinsellan viishenkinen perhe sairastui rajuun vatsatautiin joulukuun 13. päivän jälkeen alkaneella lomamatkalla Kemijärven Suomulla. Sairastuminen alkoi 13-vuotiaan pojan oksentelulla, ja pian myös äiti sekä 7-vuotias poika sairastuivat, mikä johti suunniteltujen aktiviteettien peruuntumiseen. Matkailijoiden mukaan kyseessä oli norovirusepidemia, ja Kinsella kritisoi matkanjärjestäjän sekä majoituksen puutteellisia toimia, sillä hotellin aamupalabuffet pysyi käytössä taudin riehuessa. Perhe palasi Irlantiin 16. joulukuuta, minkä jälkeen myös loput perheenjäsenet sairastuivat.",
+  "created_at": "2026-12-25T11:07:00Z",
+  "date": "2026-12-25",
+  "time": "12:05",
+  "published_at": "2026-12-25T12:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_7e1064cb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290731094&src=rss",
+      "text": "Irlantilaisen Emer Kinsellan perheen lomareissu Lappiin ei sujunut lainkaan toivotusti, sillä loma kului rajussa vatsataudissa.\nKinsellan viisihenkinen perhe saapui Kemijärven Suomulle sunnuntaina 13. joulukuuta. Maanantaina he ehtivät käydä huskyajelulla, mutta yöllä perheen 13-vuotias poika alkoi oksentaa.\n– Poika oksensi kahdeksan tunnin ajan ja meni heikkoon kuntoon, Kinsella kuvaa.\nMyös hän sekä perheen 7-vuotias poika sairastuivat samana yönä. Seuraava päivä kului sängyn pohjalla.\n– Se oli kamalaa, Kinsella jatkaa.\nLapin Kansa kertoi aiemmin, että Kemijärven Suomulla riehuu vatsatautiepidemia turistien keskuudessa. Matkailijoiden mukaan kyse oli noroviruksesta.\nKalliin ja pitkään suunnitellun loman suunnitelmat jouduttiin pitkälti perumaan, Kinsella harmittelee.\nPerhe oli Kinsellan mukaan matkayhtiön järjestämällä matkalla. He majoittuivat Suomulla mökissä, josta heille oli järjestetty bussikuljetus hotellin aamupalalle.\nLähtöpäivän aamuna Kinsella näki, kun hotellilla jotkut ihmiset oksensivat julkisissa vessoissa. Tautia vastaan ei silti ollut nähtävillä erityisiä toimenpiteitä.\n– Ei ollut mitään kasvomaskeja. Aamupalan buffet oli käytössä normaalisti. Se oli katastrofi, Kinsella kertoo.\nPerhe matkusti takaisin Irlantiin keskiviikkona 16. joulukuuta. Tämän jälkeen myös puoliso ja kolmas lapsi saivat taudin.\nKinsella olisi toivonut, että perhe olisi saanut matkanjärjestäjän tai majoituksen puolesta tukea ollessaan taudin kourissa vieraassa maassa.",
+      "original_title": "Emerin 13-vuotias poika alkoi oksentaa perheen Lapin-lomalla – ja se oli vasta alkua (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_7e1064cb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti yksittäisestä tapauksesta ja vatsatautiepidemiasta tukeutuen henkilön kuvauksiin ja aiempaan uutisointiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti yksittäisestä tapauksesta ja vatsatautiepidemiasta tukeutuen henkilön kuvauksiin ja aiempaan uutisointiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Cú Chulainn",
+        "url": "https://en.wikipedia.org/wiki/C%C3%BA_Chulainn"
+      },
+      {
+        "title": "Esapekka Lappi",
+        "url": "https://en.wikipedia.org/wiki/Esapekka_Lappi"
+      },
+      {
+        "title": "Norovirus",
+        "url": "https://en.wikipedia.org/wiki/Norovirus"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Emer Kinsellan viishenkinen perhe saapui Kemijärven Suomulle sunnuntaina 13. joulukuuta.",
+        "Perheen 13-vuotias poika, 7-vuotias poika ja Emer Kinsella sairastuivat vatsatautiin maanantain ja tiistain välisenä aikana.",
+        "Lapin Kansa on raportoinut vatsatautiepidemiasta turistien keskuudessa Kemijärven Suomulla.",
+        "Matkailijoiden mukaan kyseessä oli norovirus.",
+        "Perhe matkusti takaisin Irlantiin keskiviikkona 16. joulukuuta."
+      ],
+      "queries": [
+        "Emer Kinsellan perhe Kemijärven Suomulla 13. joulukuuta",
+        "vatsatautiepidemia Kemijärven Suomulla turistit",
+        "Lapin Kansa Kemijärven Suomulla vatsatauti",
+        "norovirus Kemijärven Suomulla matkailijat"
+      ],
+      "results": [
+        {
+          "title": "Mäntyvaaran taistelu – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Mäntyvaaran_taistelu",
+          "snippet": "Mäntyvaaran taistelu oli talvisodassa 20. joulukuuta 1939 Kemijärvellä käyty taistelu Suomen ja Neuvostoliiton joukkojen välillä. [3][5]"
+        },
+        {
+          "title": "Raju vatsatauti pilasi irlantilaisen Emerin perheen Lapin ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012502040.html",
+          "snippet": "11 hours ago · Irlantilaisen Emer Kinsellan perheen lomareissu Lappiin ei sujunut lainkaan toivotusti, sillä loma kului rajussa vatsataudissa. Kinsellan viisihenkinen perhe saapui Kemijärven Suomulle sunnuntaina 13. joulukuuta. Maanantaina he ehtivät käydä huskyajelulla, mutta yöllä perheen 13-vuotias poika alkoi oksentaa."
+        },
+        {
+          "title": "Moderni perhe – STAR Channel sunnuntai 13. joulukuuta klo 08: ...",
+          "url": "https://www.hemmakanalen.se/fi/lahetys/moderni-perhe/187840311/",
+          "snippet": "Katso, milloin Moderni perhe esitetään kanavalla STAR Channel sunnuntai 13. joulukuuta klo 08:35. Lue lisää ohjelmasta ja sen lähetyksestä."
+        },
+        {
+          "title": "Kemijärven historiaa – aikajana",
+          "url": "https://kemijarvi.fi/wp-content/uploads/2024/03/aikajana.pdf",
+          "snippet": "Kemijärvi mainitaan ensimmäisen kerran omana kylänään Kemin pitäjän maakirjassa; kylään on merkitty kolmetoista taloa. Kemijärvelle tulee ensimmäinen pappi Jaakko Lapodius ja rakennetaan ensimmäinen kirkko Kuumaniemelle. Ensimmäästä kirkkoa on kuvailtu pieneksi, hirsiseksi saarnatuvaksi."
+        },
+        {
+          "title": "J.K. Kyyhkysen... - Kemijärven kaupunki - City of Kemijärvi ...",
+          "url": "https://www.facebook.com/kemijarvenkaupunki/posts/jk-kyyhkysen-150-vuotisjuhla-kokosi-yhteen-taiteen-ja-muistojen-ystävätsunnuntai/711799598488691/",
+          "snippet": "Jul 14, 2025 · J.K. Kyyhkysen 150-vuotisjuhla kokosi yhteen taiteen ja muistojen ystävät Sunnuntaina 13.7.2025 juhlistettiin taidemaalari Juho Kustaa Kyyhkysen..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähde 2 tukee artikkelin alkuosaa lähes sanasta sanaan: Emer Kinsellan perheen Lapin-loma pilaantui vatsatautiin, he saapuivat Kemijärven Suomulle sunnuntaina 13. joulukuuta, kävivät huskyajelulla ja 13-vuotias poika alkoi oksentaa yöllä.\n2. **Ristiriidassa olevat väittämät:** Lähteissä ei ole tietoa, joka olisi ristiriidassa artikkelin kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet eivät mainitse artikkelin yksityiskohtia, kuten hotellin vessoissa oksentaneita, aamupalabuffetin toimintaa, paluupäivää tai perheen muiden jäsenten sairastumista.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä vain Lähde 2 käsittelee samaa aihetta. Muut lähteet (1, 3, 4, 5) ovat täysin epäolennaisia ja käsittelevät historiaa, tv-ohjelmia tai taidemaalaria.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta suhteessa ainoaan relevanttiin lähteeseen (Lähde 2). Koska Lähde 2 on kuitenkin vain katkelma samasta uutisesta, artikkelin yksityiskohtaisempia väitteitä ei voida täysin varmistaa annettujen lähteiden perusteella, mutta ne eivät myöskään saa vastustusta."
+    }
+  }
+}

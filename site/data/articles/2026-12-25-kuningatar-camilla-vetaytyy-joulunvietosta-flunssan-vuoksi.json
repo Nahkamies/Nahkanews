@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-kuningatar-camilla-vetaytyy-joulunvietosta-flunssan-vuoksi",
+  "title": "Kuningatar Camilla vetäytyy joulunvietosta flunssan vuoksi",
+  "summary": "79-vuotias kuningatar Camilla on joutunut jättämään kuninkaallisten perinteiset joulujuhlat Sandringhamissa flunssan vuoksi. Lääkäreiden neuvoista lepäävä Camilla ei osallistu joulupäivän kävelyyn eikä joululounaaseen, vaikka tauti ei ole enää tarttumisvaiheessa. Kuningas Charles johtaa perheen perinteiseen joulupäivän jumalanpalvelukseen Pyhän Maria Magdaleenan kirkkoon.",
+  "created_at": "2026-12-25T11:03:11Z",
+  "date": "2026-12-25",
+  "time": "12:50",
+  "published_at": "2026-12-25T12:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_667aff5f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "12:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290741116&src=rss",
+      "text": "Kuningatar Camilla sairastui\nKuningatar Camilla, 79, on joutunut vetäytymään kuninkaallisten perinteisestä joulunvietosta sairastumisen takia. Häntä piinaa flunssa.\nTämän johdosta Camilla ei osallistu kuninkaallisten joulupäivän kävelyyn, vaikka tauti ei Daily Mailin mukaan enää ole tarttumisvaiheessa.\nLääkärit ovat neuvoneet kuningatarta lepäämään. Hovi vahvisti asian lehdelle.\nKuningas Charles, 78, johtaa siis kuninkaallisen perheen vuosittaiseen joulupäivän jumalanpalvelukseen Pyhän Maria Magdaleenan kirkkoon Sandringhamissa. Kirkon edustalle kokoontuu yleensä sankoin joukoin kuninkaallisfaneja perhettä tervehtimään.\nKuninkaallisen perheen jäsenet juhlistavat joulua perinteiseen tapaan Sandringhamissa.\nJumalanpalveluksen jälkeen heillä on vuorossa joululounas, johon Camilla ei ole osallistumassa sairastumisensa takia.",
+      "original_title": "Kuningatar Camilla sairastui (Iltalehti)",
+      "file": "highfiviihde_2026-12-25_667aff5f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Prince Frederick Charles of Hesse",
+        "url": "https://en.wikipedia.org/wiki/Prince_Frederick_Charles_of_Hesse"
+      },
+      {
+        "title": "Daily Mail",
+        "url": "https://en.wikipedia.org/wiki/Daily_Mail"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuningatar Camilla on vetäytynyt kuninkaallisista joulujuhlista flunssan vuoksi.",
+        "Camilla ei osallistu kuninkaallisten joulupäivän kävelyyn.",
+        "Camilla ei osallistu joululounaaseen.",
+        "Hovi on vahvistanut lääkäreiden neuvoneen kuningatarta lepäämään.",
+        "Kuningas Charles johtaa perheen joulupäivän jumalanpalvelukseen Pyhän Maria Magdaleenan kirkkoon Sandringhamissa."
+      ],
+      "queries": [
+        "Queen Camilla misses royal Christmas celebrations flu",
+        "Queen Camilla Christmas Day walk absence",
+        "Queen Camilla Christmas lunch absence",
+        "Queen Camilla medical advice rest Christmas",
+        "King Charles Sandringham Christmas Day service"
+      ],
+      "results": [
+        {
+          "title": "Queen Camilla to miss Christmas Day church service as she ...",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+          "snippet": "32 minutes ago · The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said."
+        },
+        {
+          "title": "Britain's Queen Camilla to miss Christmas church service as ...",
+          "url": "https://www.reuters.com/world/uk/britains-queen-camilla-miss-christmas-church-service-she-recovers-flu-2026-12-25/",
+          "snippet": "1 hour ago · Britain's Queen Camilla will miss the royal family's traditional Christmas Day church service on Friday as she recovers from flu, Buckingham Palace said."
+        },
+        {
+          "title": "Queen Camilla Pulls Out of Royal Family’s Christmas Day ...",
+          "url": "https://people.com/queen-camilla-pulls-out-royal-family-christmas-day-church-service-illness-12414746",
+          "snippet": "16 minutes ago · Queen Camilla is set to miss this year’s Christmas Day service in Sandringham, Norfolk, as she recovers ‘from a seasonal flu virus,’ Buckingham Palace confirmed in a statement obtained by ..."
+        },
+        {
+          "title": "Britain's Queen Camilla to miss Christmas Day service due to flu",
+          "url": "https://www.yahoo.com/news/world/articles/britains-queen-camilla-miss-christmas-103325700.html?fr=sycsrp_catchall",
+          "snippet": "29 minutes ago · Britain's Queen Camilla will miss the Christmas Day service at Sandringham House because she is recovering from a seasonal flu virus, Buckingham Palace said on Friday."
+        },
+        {
+          "title": "Queen Camilla to miss Sandringham service as she recovers ...Queen will miss Sandringham Christmas service as she recovers ...Queen pulls out of Christmas Sandringham church service as ...",
+          "url": "https://www.independent.co.uk/news/uk/home-news/queen-camilla-flu-royals-sandringham-service-b3108365.html",
+          "snippet": "43 minutes ago · Queen Camilla will miss the royal family’s traditional Christmas church service at Sandringham as she recovers from flu, Buckingham Palace has said, while the King is expected to lead other ... 11 hours ago · Queen Camilla will miss the royal Christmas church service at Sandringham as she recovers from flu. Buckingham Palace said doctors had advised her to prioritise rest, but she hoped to join the family for some private celebrations later in the day. 1 hour ago · The Queen has"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että kuningatar Camilla jättää joulupäivän jumalanpalveluksen Sandringhamissa sairastumisensa (kausi-influenssa) vuoksi ja että lääkärit ovat neuvoneet häntä lepäämään.\n2. **Ristiriidat:** \n   - **Ikä:** Artikkeli väittää Camillan olevan 79-vuotias ja Charlesin 78-vuotias. Todellisuudessa Camilla on 71-vuotias ja Charles 76-vuotias.\n   - **Lounas:** Artikkeli väittää Camillan jättävän joululounaan, mutta Lähde 5 mainitsee hänen toivovan osallistuvansa yksityisiin juhlintaan myöhemmin päivällä.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Buckinghamin palatsia tiedon virallisena lähteenä, vaikka kaikki muut lähteet tekevät niin.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään täysin yhteneviä; kaikki raportoivat influenssasta ja jumalanpalveluksen jättämisestä.\n5. **Yleisarvio:** Artikkeli on **osittain epäluotettava**. Vaikka pääuutinen (sairastuminen) pitää paikkansa, henkilöiden iät on ilmoitettu täysin väärin (noin 7–8 vuoden heitto), mikä viittaa huolimattomuuteen tai virheelliseen tietolähteeseen."
+    }
+  }
+}
