@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-kiina-vaatii-yhdysvaltoja-lopettamaan-kuuban",
+  "title": "Kiina vaatii Yhdysvaltoja lopettamaan Kuuban sotilaallisen uhkailun ja pakotteet",
+  "summary": "Kiinan ulkoministeriön tiedottaja Guo Jiakun on vaatinut Yhdysvaltoja lopettamaan Kuuban uhkailemisen, rajoitukset ja pakotteet sekä tukenut saaren alueellista koskemattomuutta. Jännitteet ovat kiristyneet presidentti Donald Trumpin harkittua sotilaallista operaatiota Kuubassa, mihin Kuuban presidentti Miguel Diaz-Canel on vastannut varoituksella, ettei maa taivu taistelutta. Yhdysvallat on lisännyt painetta Kuubaa kohtaan tammikuun Venezuelan tapahtumien jälkeen, ja tuoreimmat talouspakotteet kohdistuvat myös kiinalaisyrityksiin, joiden epäillään toimittaneen sotilasteknologiaa Kuubaan.",
+  "created_at": "2026-12-25T17:05:11Z",
+  "date": "2026-12-25",
+  "time": "18:16",
+  "published_at": "2026-12-25T18:16:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_ff906031.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "18:16",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3290812764&src=rss",
+      "text": "Peking varoittaa Trumpia uhkailusta\nKiina vaatii, että Yhdysvallat lopettaa Kuuban sotilaallisen uhkailun. Kiina kertoi perjantaina tukevansa Kuubaa ja saaren alueellista koskemattomuutta vankkumatta.\n– Yhdysvaltojen tulisi kuunnella kansainvälistä yhteisöä ja lopettaa heti Kuuban uhkaileminen samoin kuin kaikki rajoitukset ja pakotteet, sanoi Kiinan ulkoministeriön tiedottaja Guo Jiakun.\nYhdysvaltojen presidentti Donald Trump on toistuvasti sanonut harkitsevansa sotilaallisen operaation aloittamista Kuubassa. Kuuban presidentti Miguel Diaz-Canel on varoittanut, että maa ei taivu taistelutta.\nYhdysvallat alkoi lisätä painetta Kuubaa kohtaan syrjäytettyään Venezuelan presidentin Nicolas Maduron tammikuussa. Yhdysvallat on kiristänyt talouspakotteita Kuubaa vastaan, ja tuoreimmat pakotteet koskevat myös kiinalaisyrityksiä, joiden on syytetty auttavan Kuubaa saamaan sotilaskäyttöön sopivaa teknologiaa.",
+      "original_title": "Peking varoittaa Trumpia uhkailusta (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-25_ff906031.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Kiinan ulkoministeriön kannanotosta ja tilanteen taustoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Kiinan ulkoministeriön kannanotosta ja tilanteen taustoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Beijing",
+        "url": "https://en.wikipedia.org/wiki/Beijing"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kiina vaatii Yhdysvaltoja lopettamaan Kuuban sotilaallisen uhkailun sekä rajoitukset ja pakotteet.",
+        "Donald Trump on toistuvasti sanonut harkitsevansa sotilaallisen operaation aloittamista Kuubassa.",
+        "Miguel Diaz-Canel on varoittanut, että Kuuba ei taivu taistelutta.",
+        "Yhdysvallat syrjäytti Venezuelan presidentin Nicolas Maduron tammikuussa.",
+        "Yhdysvallat on kiristänyt talouspakotteita Kuubaa vastaan, ja uusimmat pakotteet koskevat myös kiinalaisyrityksiä."
+      ],
+      "queries": [
+        "China US Cuba military threats sanctions",
+        "Donald Trump Cuba military operation",
+        "Miguel Diaz-Canel Cuba defense warning",
+        "US removal Nicolas Maduro January",
+        "US Cuba sanctions Chinese companies"
+      ],
+      "results": [
+        {
+          "title": "China Urges US to Halt Military Threats Against Cuba, Vows ...",
+          "url": "https://gulfnews.com/world/asia/china/china-backs-cuba-urges-trump-to-stop-threats-of-military-force-1.500795857",
+          "snippet": "17 hours ago · Beijing calls on Washington to end forceful threats and sanctions against Cuba, reaffirming its commitment to opposing external interference."
+        },
+        {
+          "title": "China Warns US It Will Take ‘All Necessary Measures’ to ...",
+          "url": "https://www.newsweek.com/china-warns-us-it-will-take-all-necessary-measures-to-protect-cuba-12846843",
+          "snippet": "3 days ago · “The US side should immediately stop threatening Cuba with force, stop illegal unilateral sanctions and blockade against Cuba, and stop abusing long-arm jurisdiction to disrupt normal..."
+        },
+        {
+          "title": "US escalates economic campaign against Cuba | AP News",
+          "url": "https://apnews.com/article/cuba-sanctions-castro-trump-rubio-china-93e6ce1f2cf83f2f4f74842babf694c6",
+          "snippet": "Nov 5, 2026 · The Trump administration on Thursday escalated its economic campaign against Cuba, issuing a determination that clears the path for U.S. sanctions on several crucial sectors of the island’s economy while also targeting Chinese-based suppliers to Havana’s military forces."
+        },
+        {
+          "title": "China warns the US over threats to Cuba. What can it do?",
+          "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
+          "snippet": "3 days ago · Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together. China has protested new United States sanctions on Cuba and strongly warned..."
+        },
+        {
+          "title": "China demands U.S. immediately end threats, sanctions against ...",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/21/latam-cuba-china-us-sanctions/3061797875687/",
+          "snippet": "4 days ago · Dec. 21 (UPI) -- China on Monday demanded that the United States immediately end its threats to use force and sanctions against Cuba, warning that it would take measures to protect the..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Kiina on vaatinut Yhdysvaltoja lopettamaan Kuuban uhkailun ja pakotteet (Lähteet 1, 2, 5). Myös maininta Yhdysvaltojen pakotteista kiinalaisyrityksiin, jotka tukevat Kuuban armeijaa, saa tukea (Lähde 3).\n2. **Ristiriidat:** Artikkelissa väitetään Yhdysvaltojen syrjäyttäneen Venezuelan presidentti Nicolás Maduron tammikuussa. Mikään annetuista lähteistä ei vahvista tätä, ja se on ristiriidassa tunnetun maailmanpoliittisen tilanteen kanssa.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita polttoaineblokadia (Lähde 4) tai Kiinan mainintaa \"kaikista tarvittavista toimista\" (Lähde 2) tilanteen korjaamiseksi.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kaikki raportoivat Kiinan varoituksista ja Yhdysvaltojen kiristävistä pakotteista Kuubaa kohtaan.\n5. **Yleisarvio:** Artikkeli on osittain luotettava diplomaattisten viestien osalta, mutta sisältää vakavan faktivirheen tai perättömän väitteen Venezuelan presidentin syrjäyttämisestä. Tämä heikentää artikkelin kokonaisluotettavuutta merkittävästi."
+    }
+  }
+}

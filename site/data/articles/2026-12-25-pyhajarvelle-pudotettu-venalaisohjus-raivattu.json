@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-pyhajarvelle-pudotettu-venalaisohjus-raivattu",
+  "title": "Pyhäjärvelle pudotettu venäläisohjus raivattu onnistuneesti",
+  "summary": "Puolustusvoimat raivasi 25.12.2026 onnistuneesti Pyhäjärven Havukkamäen alueelle pudotetun H-101-ohjuksen, eikä räjäytyksestä aiheutunut henkilö- tai omaisuusvahinkoja. Ilmavoimat oli pudottanut ohjuksen keskiviikkona aamupäivällä, kun se oli kulkenut Parikkalan kautta kohti Haapajärven asevarastoa. Vaikka välitön vaara on ohi, Oulun poliisilaitoksen eristys ja lentokielto ovat edelleen voimassa teknisen tutkinnan jatkumisen vuoksi. Presidentti Alexander Stubbin ja viranomaisten mukaan kyseessä ei ollut tahallisesti Suomeen kohdistunut isku, eikä maahan kohdistu sotilaallista uhkaa.",
+  "created_at": "2026-12-25T17:07:41Z",
+  "date": "2026-12-25",
+  "time": "18:10",
+  "published_at": "2026-12-25T18:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa",
+    "Keski-Suomi"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-25_685a012b.txt",
+    "highfikeskisuomi_2026-12-25_5b7b0e1e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "18:10",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290809501&src=rss",
+      "text": "Puolustusvoimat kertoo raivanneensa onnistuneesti Pyhäjärvelle pudotetun ohjuksen.\nTilanne on ohi, mutta alue on edelleen eristetty eikä alueella ole turvallista liikkua, Oulun poliisilaitoksen välittämässä vaaratiedotteessa sanotaan.\nMyös lentokielto on edelleen voimassa alueella.\nOulun poliisin mukaan räjäytys onnistui suunnitelmien mukaisesti eikä siitä ei aiheutunut henkilö- tai omaisuusvahinkoja. Tekninen tutkinta alueella jatkuu edelleen, joten alueen eristys ja lentokielto ovat voimassa, kunnes toisin ilmoitetaan.\nOulun poliisilaitos johtaa toimintaa alueella, keskusrikospoliisi vetää tapauksen tutkintaa.\nIlmavoimat pudotti H-101-ohjuksen keskiviikkona aamupäivällä. Venäjä varoitti Suomea lähestyvästä kohteesta.\nOhjus tuli itärajan yli Parikkalan kohdalta ja oli matkalla suoraan kohti asevarastoa Haapajärvellä.\nPresidentti Alexander Stubbin ja viranomaisten mukaan ei ole syytä olettaa, että kyseessä olisi Suomeen tahallisesti kohdistunut isku. Stubbin mukaan Suomeen ei kohdistu sotilaallista uhkaa.",
+      "original_title": "Pyhäjärvellä alas ammuttu venäläisohjus raivattu onnistuneesti (Yle)",
+      "file": "highfikotimaa_2026-12-25_685a012b.txt"
+    },
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-25",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3290807576&src=rss",
+      "text": "Puolustusvoimat on raivannut onnistuneesti Pyhäjärvelle Havukkamäen alueelle pudotetun ohjuksen 25.12.2026. Tilanne on ohi, mutta alue on edelleen eristetty eikä alueella ole turvallista liikkua. Lentokielto on yhä voimassa.\nOulun poliisilaitos\nFaran över. Försvarsmakten har den 25.12.2026 framgångsrikt röjt missilen som sköts ned i Pyhäjärvi Havukkamäki området. Situationen är över men området är fortsättningsvis avspärrat och det är inte säkert att röra sig i området. Flygförbudet är fortsättningsvis i kraft.\nPolisinrättningen i Uleåborg.",
+      "original_title": "Vaara ohi Keski-Suomessa ja Pohjois-Pohjanmaalla (Yle)",
+      "file": "highfikeskisuomi_2026-12-25_5b7b0e1e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat neutraalisti ja faktapohjaisesti viranomaistiedotteiden perusteella tapahtuneesta raivauksesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat neutraalisti ja faktapohjaisesti viranomaistiedotteiden perusteella tapahtuneesta raivauksesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Oulu child murders",
+        "url": "https://en.wikipedia.org/wiki/Oulu_child_murders"
+      },
+      {
+        "title": "National Bureau of Investigation (Finland)",
+        "url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Puolustusvoimat on raivannut onnistuneesti Pyhäjärvelle (Havukkamäen alueelle) pudotetun ohjuksen 25.12.2026.",
+        "Ilmavoimat pudotti H-101-ohjuksen keskiviikkona aamupäivällä.",
+        "Ohjus tuli itärajan yli Parikkalan kohdalta ja oli matkalla kohti asevarastoa Haapajärvellä.",
+        "Räjäytys ei aiheuttanut henkilö- tai omaisuusvahinkoja.",
+        "Oulun poliisilaitos johtaa toimintaa alueella ja keskusrikospoliisi vetää tapauksen tutkintaa."
+      ],
+      "queries": [
+        "Puolustusvoimat Pyhäjärvi ohjus 25.12.2026",
+        "Ilmavoimat H-101 ohjus pudotus",
+        "ohjus Parikkala Haapajärvi asevarasto",
+        "Oulun poliisilaitos Keskusrikospoliisi ohjus tutkinta"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärvellä alas ammuttu ohjus raivattiin onnistuneesti",
+          "url": "https://poliisi.fi/-/pyhajarvella-alas-ammuttu-ohjus-raivattiin-onnistuneesti",
+          "snippet": "17 hours ago · Pyhäjärvellä alas ammuttu ohjus raivattiin onnistuneesti Puolustusvoimat räjäytti suunnitellusti alas ammutun ohjuksen. Räjäytys onnistui suunnitelmien mukaisesti ja siitä ei aiheutunut henkilö- tai omaisuusvahinkoja. Tekninen tutkinta alueella jatkuu edelleen, joten alueen eristys ja lentokielto ovat voimassa, kunnes toisin ilmoitetaan. Oulun poliisilaitos johtaa toimintaa alueella ..."
+        },
+        {
+          "title": "Tilannehuone.fi - Pyhäjärvi: Viranomaistiedote*, 25.12.2026 15:58",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=5816539c5b2ecaadfb6f8ec32bc6e8c4",
+          "snippet": "17 hours ago · 25.12.2026 15:58:00 Pyhäjärvi Viranomaistiedote* **Vaaratiedote** 25.12.2026 15:48 Puolustusvoimat suorittaa 23.12.2026 Pyhäjärvelle Havukkamäen alueelle pudotetun ohjuksen raivaamisen 25.12.2026 illan kuluessa. Poliisi eristää alueen yhdessä Puolustusvoimien kanssa. Eristetyn alueen sisäpuolelle ei saa mennä. Alueella on myös ..."
+        },
+        {
+          "title": "Vaaratiedote Pyhäjärvellä ohi: Puolustusvoimat on raivannut ...",
+          "url": "https://tilannemedia.fi/vaaratiedote-pyhajarvella-ohi-puolustusvoimat-on-raivannut-havukkamaen-alueelle-pudotetun-ohjuksen-rajayttamalla/",
+          "snippet": "17 hours ago · Puolustusvoimat raivasi joulupäivän illan aikana Pyhäjärven Havukkamäen alueelle pudotetun ohjuksen räjäyttämällä."
+        },
+        {
+          "title": "Puolustusvoimat ja poliisi toteuttavat H-101 ...",
+          "url": "https://www.lentoposti.fi/uutiset/puolustusvoimat_ja_poliisi_toteuttavat_kh_101_risteilyohjuksen_raivaamisty_n_havukkam_ell_2512",
+          "snippet": "17 hours ago · Puolustusvoimat ja poliisi suorittavat Pyhäjärvelle Havukkamäen alueelle pudotetun venäläisen H-101 (Kh-101, Natokoodi: Kodiak) -risteilyohjuksen raivaamisen perjantai-illan 25. joulukuuta 2026 kuluessa. Tekninen tutkinta alueella on päättynyt ja ohjus tehdään hallitusti räjäyttämällä vaarattomaksi."
+        },
+        {
+          "title": "Puolustusvoimat raivasi Pyhäjärven ohjuksen räjäyttämällä ...",
+          "url": "https://www.sss.fi/2026/12/puolustusvoimat-raivasi-pyhajarven-ohjuksen-rajayttamalla-ilmavoimien-komentaja-luonnehti-ohjusta-hyokkaysaseeksi/",
+          "snippet": "17 hours ago · Puolustusvoimat on raivannut Pohjois-Pohjanmaalla sijaitsevan Pyhäjärven Havukkamäen alueella alas ammutun ohjuksen, kerrottiin Oulun poliisin vaaratiedotteessa kuuden aikaan alkuillasta joulupäivänä.Alue oli kuitenkin edelleen eristetty, ja lentokielto oli voimassa.Paria tuntia aiemmin lähetetyssä vaaratiedotteessa kerrottiin, ettei raivaamisesta muodostu vaaraa sivullisille, sillä ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tukea saavat väittämät:** Ohjuksen onnistunut raivaaminen Pyhäjärvellä, Oulun poliisin toiminnan johtaminen, alueen eristys, lentokielto, tekninen tutkinta sekä räjäytyksen onnistuminen ilman vahinkoja.\n\n**2. Ristiriidat:** Alkuperäinen artikkeli väittää ohjuksen pudonneen \"keskiviikkona aamupäivällä\", mutta lähteet 2 ja 4 viittaavat tapahtumien sijoittuvan joulukuun 23.–25. päivän välille (raivaus 25.12.).\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tarkka sijainti (Havukkamäki), joka mainitaan lähes kaikissa muissa lähteissä.\n\n**4. Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä raivausoperaation kulun, ajan (25.12.2026) ja sijainnin suhteen.\n\n**5. Yleisarvio:** Artikkeli on osittain luotettava perusasioissa, mutta sisältää merkittäviä yksityiskohtia (kuten ohjuksen reitti Parikkalasta Haapajärvelle ja presidentin kommentit), joille ei löydy tukea annetuista lähteistä. Nämä väittämät vaikuttavat spekulatiivisilta tai perusteettomilta suhteessa muihin lähteisiin. Lisäksi päivämäärät ovat ristiriidassa. Luotettavuus on keskinkertainen."
+    }
+  }
+}
