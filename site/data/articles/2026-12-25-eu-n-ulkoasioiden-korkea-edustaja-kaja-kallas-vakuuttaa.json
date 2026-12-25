@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-eu-n-ulkoasioiden-korkea-edustaja-kaja-kallas-vakuuttaa",
+  "title": "EU:n ulkoasioiden korkea edustaja Kaja Kallas vakuuttaa EU:n tuen Suomelle",
+  "summary": "EU:n ulkoasioiden ja turvallisuuspolitiikan korkea edustaja Kaja Kallas on viestipalvelu X:ssä todennut, että mikä tahansa Suomeen kohdistuva uhka koskee koko Euroopan unionia ja Suomi voi luottaa EU:n tukeen. Kallas kuvaili Suomessa alas ammuttua ohjusta osaksi Venäjän harkitsemattomien provokaatioiden sarjaa ja korosti, että itäisen puolustuksen vahvistaminen on edelleen ensisijainen prioriteetti.",
+  "created_at": "2026-12-25T13:06:35Z",
+  "date": "2026-12-25",
+  "time": "14:07",
+  "published_at": "2026-12-25T14:07:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_64445494.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "14:07",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3290761351&src=rss",
+      "text": "EU:n Kallas: Mikä tahansa Suomeen kohdistuva uhka koskee koko unionia\n\t\t\t\t\t\t\t\t\tPolitiikka\n\t\t\t\t\t\nEU:n ulkoasioiden ja turvallisuuspolitiikan korkea edustaja Kaja Kallas sanoo, että mikä tahansa Suomeen kohdistuva uhka koskee koko unionia. Asiaa viestipalvelu X:ssä kommentoinut Kallas kirjoittaa, että Suomi voi luottaa EU:n tukeen.\nItäisen puolustuksen vahvistaminen on Kallaksen mukaan edelleen ensisijainen prioriteetti.\nKallaksen mukaan Suomessa alas ammuttu ohjus on tuorein tapaus Venäjän harkitsemattomien provokaatioiden sarjassa.",
+      "original_title": "EU:n Kallas: Mikä tahansa Suomeen kohdistuva uhka koskee koko unionia (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-25_64445494.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Kaja Kallaksen julkisesta viestistä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Kaja Kallaksen julkisesta viestistä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kaja Kallas",
+        "url": "https://en.wikipedia.org/wiki/Kaja_Kallas"
+      },
+      {
+        "title": "European Union",
+        "url": "https://en.wikipedia.org/wiki/European_Union"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaja Kallas on todennut, että mikä tahansa Suomeen kohdistuva uhka koskee koko Euroopan unionia.",
+        "Kaja Kallas on kirjoittanut viestipalvelu X:ssä, että Suomi voi luottaa EU:n tukeen.",
+        "Kaja Kallas on ilmoittanut, että itäisen puolustuksen vahvistaminen on ensisijainen prioriteetti.",
+        "Kaja Kallas on väittänyt, että Suomessa alas ammuttu ohjus on osa Venäjän harkitsemattomien provokaatioiden sarjaa."
+      ],
+      "queries": [
+        "Kaja Kallas Finland threat European Union",
+        "Kaja Kallas EU support Finland X",
+        "Kaja Kallas eastern defense priority",
+        "Kaja Kallas Russia missile Finland provocation"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

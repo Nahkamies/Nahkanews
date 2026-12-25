@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-suomen-viranomaiset-tiedottavat-pyhajarvella-alas",
+  "title": "Suomen viranomaiset tiedottavat Pyhäjärvellä alas ammuttua venäläisohjusta",
+  "summary": "Tasavallan presidentti Alexander Stubb on kertonut, että Pyhäjärvellä toissapäivänä alas ammuttu kohde oli erittäin todennäköisesti venäläinen risteilyohjus. Suomen viranomaiset pitävät aiheesta tiedotustilaisuuden tänään kello 15.00, jossa Rajavartiolaitoksen päällikkö Markku Hassinen, Ilmavoimien komentaja Timo Herranen, poliisiylijohtaja Ilkka Koskimäki ja Keskusrikospoliisin päällikkö Robin Lardot kertovat tutkinnan etenemisestä ja viranomaistoiminnasta.",
+  "created_at": "2026-12-25T13:05:27Z",
+  "date": "2026-12-25",
+  "time": "14:30",
+  "published_at": "2026-12-25T14:30:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-25_7ca8ab1f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-25",
+      "time": "14:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290763545&src=rss",
+      "text": "Suomen viranomaiset pitävät tiedotustilaisuuden tänään kello 15.00 ilmatilaloukkauksen tutkinnan etenemisestä.\nTasavallan presidentti Alexander Stubb kertoi tänään päivällä, että Suomen ilmatilaan tunkeutunut, Pyhäjärvellä toissapäivänä alas ammuttu kohde oli erittäin todennäköisesti venäläinen risteilyohjus.\nLue myös: Tällainen Suomessa alas ammuttu ohjus KH-101 on\nTänään iltapäivällä kuullaan myös Suomen viranomaisten viimeisimmät tiedot tutkinnasta.\nKello 15.00 alkavassa tiedotustilaisuudessa Rajavartiolaitoksen päällikkö, vara-amiraali Markku Hassinen, Ilmavoimien komentaja, kenraalimajuri Timo Herranen, poliisiylijohtaja Ilkka Koskimäki sekä Keskusrikospoliisin päällikkö, poliisineuvos Robin Lardot kertovat Pyhäjärven tapahtumien jälkeisestä viranomaistoiminnasta.\nMTV Uutiset lähettää tilaisuuden suorana MTV Katsomossa kello 14.55 alkaen. Päivän uutisia on studiossa arvioimassa ulkomaantoimittaja Janne Hopsu. Lähetystä ankkuroi Shahin Doagu.\nTuoreet viranomaistiedot ohjuksesta päivitetään tähän artikkeliin.",
+      "original_title": "Erikoislähetys käynnissä: Uutta tietoa Suomeen tunkeutuneesta venäläisohjuksesta (MTV Uutiset)",
+      "file": "highfiukraina_2026-12-25_7ca8ab1f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote tulevasta tiedotustilaisuudesta sekä presidentin esiin tuomasta tiedosta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote tulevasta tiedotustilaisuudesta sekä presidentin esiin tuomasta tiedosta."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki"
+      },
+      {
+        "title": "2024 Estlink 2 incident",
+        "url": "https://en.wikipedia.org/wiki/2024_Estlink_2_incident"
+      },
+      {
+        "title": "National Bureau of Investigation (Finland)",
+        "url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+      },
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      },
+      {
+        "title": "Turva",
+        "url": "https://en.wikipedia.org/wiki/Turva"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomen viranomaiset pitävät tiedotustilaisuuden kello 15.00 ilmatilaloukkauksen tutkinnan etenemisestä.",
+        "Pyhäjärvellä toissapäivänä alas ammuttu kohde oli presidentti Alexander Stubbin mukaan erittäin todennäköisesti venäläinen risteilyohjus.",
+        "Rajavartiolaitoksen päällikkö Markku Hassinen kertoo tiedotustilaisuudessa Pyhäjärven tapahtumien jälkeisestä viranomaistoiminnasta.",
+        "Ilmavoimien komentaja Timo Herranen kertoo tiedotustilaisuudessa Pyhäjärven tapahtumien jälkeisestä viranomaistoiminnasta.",
+        "Poliisiylijohtaja Ilkka Koskimäki ja Keskusrikospoliisin päällikkö Robin Lardot kertovat tiedotustilaisuudessa Pyhäjärven tapahtumien jälkeisestä viranomaistoiminnasta."
+      ],
+      "queries": [
+        "Suomen viranomaiset ilmatilaloukkaus tiedotustilaisuus",
+        "Pyhäjärvi venäläinen risteilyohjus Alexander Stubb",
+        "Markku Hassinen Pyhäjärvi viranomaistoiminta",
+        "Timo Herranen Pyhäjärvi viranomaistoiminta",
+        "Ilkka Koskimäki Robin Lardot Pyhäjärvi viranomaistoiminta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
