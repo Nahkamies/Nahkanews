@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-hotellimajoituksen-hintaan-voi-sisaltya-useita",
+  "title": "Hotellimajoituksen hintaan voi sisältyä useita maksuttomia lisäpalveluita",
+  "summary": "Matkailijoita kehotetaan tutustumaan hotellin tarjoamiin palveluihin ennen lisämaksujen maksamista ulkopuolisista palveluista. Majoituksen hintaan voi sisältyä hotellikohtaisesti esimerkiksi maksuttomia kuljetuksia, polkupyörien lainausta, matkatavarasäilytystä sekä liikunta- ja hyvinvointipalveluita, kuten joogamattojen lainaamista Hyatt-ketjun hotelleissa. Myös aamiainen tai lomakeskusmaksun kattamat aktiviteetit voivat olla osa varausta, joten palveluiden tarkistaminen hotellin verkkosivuilta tai vastaanotosta voi säästää matkailijalta rahaa.",
+  "created_at": "2026-12-25T07:09:13Z",
+  "date": "2026-12-25",
+  "time": "08:09",
+  "published_at": "2026-12-25T08:09:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_4fc8d877.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "08:09",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3290679104&src=rss",
+      "text": "Hotellimajoituksen hintaan voi sisältyä palveluita, joista moni maksaa turhaan muualla\nKun saavut lomakohteeseen, kannattaa tutustua oman hotellin tarjoamiin palveluihin ennen kuin alat tehdä sen tarkempia lomasuunnitelmia.\nHotellihuoneen hintaan voi nimittäin sisältyä palveluita, joista saattaisit muuten päätyä maksamaan erikseen muualla.\nTarjolla olevat palvelut vaihtelevat hotellikohtaisesti, mutta kyse ei suinkaan ole pelkästään luksushotellien tarjoamista eduista.\nKuljetukset ja polkupyörien lainaaminen\nEnnen kuin varaat maksullisen kuljetuksen tai vuokraat polkupyörän lomakohteessa, kannattaa selvittää, mitä palveluita hotellisi tarjoaa.\nJoillakin hotelleilla on omia maksuttomia kuljetuspalveluita, joita asiakkaat voivat hyödyntää lomansa aikana.\nHotellilta voi myös löytyä asiakkaiden käyttöön tarkoitettuja polkupyöriä, joita saa lainata ilman lisämaksua.\nMatkatavaroiden säilytys\nJos saavut lomakohteeseen useita tunteja ennen hotellihuoneen luovutusta, ei matkatavaroita välttämättä tarvitse kuljettaa mukana tai viedä maksulliseen matkatavarasäilytykseen.\nMonet hotellit tarjoavat asiakkailleen maksuttoman matkatavarasäilytyksen, jonka ansiosta lomakohteeseen voi lähteä tutustumaan heti hotellille saavuttuaan.\nLiikunta- ja hyvinvointipalvelut\nEtenkin tasokkaammissa hotelleissa majoituksen hintaan voi sisältyä erilaisia aktiviteetteja, liikuntavälineiden lainaamista tai hyvinvointitilojen käyttöä.\nEsimerkiksi joissakin Hyatt-ketjun hotelleissa asiakkaat voivat lainata maksutta joogamattoja.\nKannattaa siis tutustua hotellin tarjoamiin liikunta- ja hyvinvointipalveluihin ennen kuin varaat vastaavia palveluita muualta.\nTarkista myös, mitä huonevaraukseesi sisältyy\nEsimerkiksi aamiainen saattaa kuulua huonevarauksen hintaan, vaikka et olisi erikseen kiinnittänyt asiaan huomiota varausta tehdessäsi.\nJoissakin lomahotelleissa asiakkailta peritään myös erillinen lomakeskusmaksu, johon voi sisältyä erilaisia palveluita ja aktiviteetteja.\nHotellin verkkosivuihin kannattaa tutustua jo ennen lomamatkaa. Vastaanotosta voi puolestaan tiedustella tarkemmin, mitä kaikkea asiakkaat voivat hyödyntää ilman lisämaksua.\nLähde: AOL",
+      "original_title": "Hotellimajoituksen hintaan voi sisältyä palveluita, joista moni maksaa turhaan muualla (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-25_4fc8d877.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on ohjeistava ja neuvoa antava vinkkilista, joka ei raportoi uutisesta vaan antaa kuluttajavinkkejä.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on ohjeistava ja neuvoa antava vinkkilista, joka ei raportoi uutisesta vaan antaa kuluttajavinkkejä."
+    },
+    "wikipedia": [
+      {
+        "title": "Hyatt",
+        "url": "https://en.wikipedia.org/wiki/Hyatt"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joillakin hotelleilla on omia maksuttomia kuljetuspalveluita asiakkaiden käyttöön.",
+        "Joillakin hotelleilla on asiakkaiden käyttöön tarkoitettuja polkupyöriä, jotka saa lainata ilman lisämaksua.",
+        "Monet hotellit tarjoavat asiakkailleen maksuttoman matkatavarasäilytyksen.",
+        "Joissakin Hyatt-ketjun hotelleissa asiakkaat voivat lainata maksutta joogamattoja.",
+        "Hotellimajoituksen hintaan voi sisältyä aamiainen."
+      ],
+      "queries": [
+        "hotellien maksuttomat kuljetuspalvelut",
+        "hotellien ilmaiset lainapolkupyörät",
+        "hotellien maksuton matkatavarasäilytys",
+        "Hyatt hotels free yoga mat loan",
+        "hotellimajoitus sisältää aamiaisen"
+      ],
+      "results": [
+        {
+          "title": "Hyatt - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hyatt",
+          "snippet": "Hyatt Hotels Corporation, commonly known as Hyatt Hotels & Resorts, is an American multinational hospitality company headquartered in the Riverside Plaza area of Chicago that manages and franchises luxury and business hotels, resorts, and vacation properties."
+        },
+        {
+          "title": "Hotel Items Guests Can Borrow | Hyatt Has It Program",
+          "url": "https://www.hyatt.com/info/hyatt-has-it-program",
+          "snippet": "To request an item during your stay, call the front desk, or use the World of Hyatt app, available at participating Hyatt hotels—just select the My Stay feature and click into My Requests."
+        },
+        {
+          "title": "Hyatt Find | Yoga 4 All",
+          "url": "https://experiences.hyatt.com/experiences/07ad4543-780c-48d4-b6d6-ade14d63f15d/yoga-4-all-4b3e8366",
+          "snippet": "1 day ago · Stretch, strengthen, and awaken with a session of movement designed just for you, or go deeper with a session of Yin Yoga or Guided Meditation. Private single, and group options are available. Book for a single session, or have your own personal wellness coach for your entire stay."
+        },
+        {
+          "title": "Free Things You Can Get From Hotels - MoneyLion",
+          "url": "https://www.moneylion.com/trending/money/things-you-can-get-from-hotels-for-free",
+          "snippet": "Dec 10, 2026 · Even budget-friendly hotels offer freebies to encourage return trips and referrals, from baked goods to yoga mats. At elite hotels, some of the no-charge extras are downright luxurious."
+        },
+        {
+          "title": "15 Free Hotel Perks You Didn’t Know About - sisters.aarp.org",
+          "url": "https://sisters.aarp.org/travel/15-hotel-freebies-you-didnt-know-about/",
+          "snippet": "Jul 9, 2024 · Many hotels offer a free night when you stay for two or more days. These promotions can save you hundreds of dollars, so browse your hotel's current offers before booking your next stay."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitettä, että hotellit (myös budjettihotellit) voivat tarjota maksuttomia etuja, kuten joogamattoja (Lähde 4). Hyatt-ketjun tarjoamat lainattavat esineet tukevat yleistä väitettä palveluista, vaikka tarkka lista puuttuu (Lähde 2).\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta artikkelin väite Hyattin maksuttomista joogamatoista ei saa suoraa vahvistusta lähteistä; Lähde 3 mainitsee joogan, mutta se vaikuttaa maksulliselta palvelulta (yksityisvalmentajat, varaukset).\n3. **Puutteet:** Muissa lähteissä mainitaan mahdollisuus saada ilmaisia öitä (Lähde 5) sekä muiden pienten herkkujen (baked goods) tarjoaminen (Lähde 4), joita alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteensopivia; ne täydentävät toisiaan hotellialan yleisistä käytännöistä ja Hyatt-ketjun toiminnasta.\n5. **Yleisarvio:** Artikkeli on **luotettava yleisohjeena**. Se antaa järkeviä kuluttajavinkkejä, jotka ovat linjassa alan käytäntöjen kanssa. Se on luonteeltaan enemmän neuvoa-antava kuin uutismainen, ja sen väittämät ovat todennäköisiä, vaikka kaikkia yksityiskohtia ei voida varmistaa annetuista katkelmista."
+    }
+  }
+}

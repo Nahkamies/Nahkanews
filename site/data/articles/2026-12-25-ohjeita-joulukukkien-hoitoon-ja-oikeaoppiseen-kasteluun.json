@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-ohjeita-joulukukkien-hoitoon-ja-oikeaoppiseen-kasteluun",
+  "title": "Ohjeita joulukukkien hoitoon ja oikeaoppiseen kasteluun",
+  "summary": "Kauppapuutarhaliitto muistuttaa, että joulukukkien, kuten joulutähtien, hyasinttien ja amaryllisten, yleisin hoitovirhe on ylikastelu. Kasvit viihtyvät mieluummin hieman kuivana, ja esimerkiksi ritarinkukalle voi riittää vain shottilasillinen vettä viikossa. Oikealla hoidolla kukat säilyvät kauniina viikkoja tai jopa ensi vuoteen, ja amarylliksen voi saada kukkimaan uudelleen tulevina jouluina.",
+  "created_at": "2026-12-25T07:13:32Z",
+  "date": "2026-12-25",
+  "time": "06:00",
+  "published_at": "2026-12-25T06:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-25_2892e498.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-25",
+      "time": "06:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3290677883&src=rss",
+      "text": "Vain shottilasillinen vettä viikossa! Näin pidät joulukukat kauniina\nJoulukukkien hoidossa on omat niksinsä. Amarylliksen voi saada kukkimaan myös tulevina jouluina.\nMoneen kotiin hankitaan, tai saadaan, joulukukka joulua ilahduttamaan. Niistä perinteikkäimpiä ovat joulutähdet, hyasintit ja amaryllikset eli ritarinkukat. Kauppapuutarhaliiton verkkosivuilla kerrotaan, että joulukukkien suurin hoitovirhe on ylikastelu. Esimerkiksi ritarinkukalle riittää usein vain shottilasillinen vettä viikossa. Myös joulutähti viihtyy paremmin hieman kuivana kuin jatkuvasti märässä mullassa. Oikeanlaisella hoidolla joulukukat saa säilymään kauniina viikkoja tai jopa pitkälle ensi vuoteen.",
+      "original_title": "Vain shottilasillinen vettä viikossa! Näin pidät joulukukat kauniina (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-25_2892e498.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen opas, joka välittää käytännön ohjeita ja viittaa ulkopuoliseen asiantuntijalähteeseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen opas, joka välittää käytännön ohjeita ja viittaa ulkopuoliseen asiantuntijalähteeseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Amaryllis",
+        "url": "https://en.wikipedia.org/wiki/Amaryllis"
+      },
+      {
+        "title": "Masked Singer Suomi",
+        "url": "https://en.wikipedia.org/wiki/Masked_Singer_Suomi"
+      },
+      {
+        "title": "International Association of Horticultural Producers",
+        "url": "https://en.wikipedia.org/wiki/International_Association_of_Horticultural_Producers"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Perinteisimpiä joulukukkia ovat joulutähdet, hyasintit ja amaryllikset.",
+        "Kauppapuutarhaliiton mukaan joulukukkien suurin hoitovirhe on ylikastelu.",
+        "Ritarinkukalle riittää usein vain shottilasillinen vettä viikossa.",
+        "Joulutähti viihtyy paremmin hieman kuivana kuin jatkuvasti märässä mullassa.",
+        "Oikealla hoidolla joulukukat voivat säilyä kauniina viikkoja tai pitkälle ensi vuoteen."
+      ],
+      "queries": [
+        "perinteiset joulukukat",
+        "Kauppapuutarhaliitto joulukukkien hoitovirheet ylikastelu",
+        "ritarinkukka kasteluohjeet",
+        "joulutähti kastelu ja hoito",
+        "joulukukkien kesto ja hoito-ohjeet"
+      ],
+      "results": [
+        {
+          "title": "Ritarinkukat – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Ritarinkukat",
+          "snippet": "Ritarinkukat (Hippeastrum) on narsissikasveihin kuuluva kasvisuku. Suvun lajeja kutsutaan usein amarylliksiksi, vaikka Amaryllis on eri suku samassa heimossa. Ritarinkukkiin kuuluu 111 lajia sipulikasveja, joita kasvaa alkuperäisenä Etelä- ja Keski-Amerikassa. [1]"
+        },
+        {
+          "title": "ritarinkukka",
+          "url": "https://gardenino.com/fi/t/ritarinkukka",
+          "snippet": "Hands-on guides to growing fruit, vegetables and houseplants in the garden, on the balcony and indoors at home — with plant care, harvests and animal-keeping for every season."
+        },
+        {
+          "title": "Ritarinkukka - Martat",
+          "url": "https://www.martat.fi/puutarha/huonekasvit/joulukukat/ritarinkukka/",
+          "snippet": "Kastele kukkaa noin kerran viikossa. Kaada ruokalusikallinen-0,5 dl vettä mullan pinnalle, älä kastele sipulia. Liika kastelu venyttää kasvin varren hyvin pitkäksi. Lannoitusta amaryllis ei tarvitse ollenkaan, sillä sen mehevä sipuli on täynnä ravintoa. Laita kukka yöksi viileään, jolloin se kestää pidempään. Kukka kasvaa valoa kohti."
+        },
+        {
+          "title": "Amaryllis – hoito: valo, kastelu ja lannoitus | Kasvimaailma",
+          "url": "https://kasvimaailma.fi/kasvit/amaryllis/",
+          "snippet": "Jul 21, 2026 · Amaryllis eli ritarinkukka kukkii talvella. Sipulin istutus, kastelu, hoito kukinnan jälkeen ja uudelleen kukittaminen lähteineen."
+        },
+        {
+          "title": "Näin saat ritarinkukan eli amarylliksen menestymään - Biolan",
+          "url": "https://www.biolan.fi/artikkelit/ritarinkukan-hoito",
+          "snippet": "Ritarinkukka viihtyy valoisassa, mutta ei ole arka vedolle tai lämpötilanavaihteluille. Kastelu saa olla hyvin niukkaa, koska liika kastelu venyttää kukkavartta. Pitkän kukkavarren voi tukea kepillä tai sen voi leikata maljakkoon. Kuminauhan kietominen maljakkoon leikatun varren tyveen estää onttoa vartta kihartumasta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitettä, että ritarinkukka (amaryllis) kukkii talvella (Lähde 4) ja että ylikastelu on haitallista, sillä se venyttää vartta (Lähde 3 ja 5). Myös vähäinen kastelu kerran viikossa on linjassa lähteiden kanssa (Lähde 3).\n2. **Ristiriidat:** Merkittävää ristiriitaa ei ole, mutta Biolan (Lähde 5) maininta, ettei kasvi ole \"arka vedolle\", on lievässä ristiriidassa artikkelin ja Marttojen (Lähde 3) korostaman ylikastelun välttämisen kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut tarkemmat hojovinkit, kuten sipulin kastelun välttäminen, lannoituksen tarpeettomuus, viileän yön merkitys kestävyydelle sekä varren tukeminen.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä. Ne vahvistavat ritarinkukan ja amarylliksen synonyymiyden (vaikkakin Wikipedia tarkentaa taksonomista eroa) ja vähäisen kastelun tarpeen.\n5. **Yleisarvio:** Artikkeli on luotettava. Sen antama \"shottilasillinen\" (n. 0,5 dl) vastaa Marttojen antamaa tarkkaa kastelumäärää. Artikkeli on tiivistetty versio yleisistä hojohjeista ja antaa perusturvalliset ohjeet joulukukkien hoitoon."
+    }
+  }
+}
