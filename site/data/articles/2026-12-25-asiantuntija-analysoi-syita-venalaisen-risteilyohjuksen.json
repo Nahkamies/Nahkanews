@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-asiantuntija-analysoi-syita-venalaisen-risteilyohjuksen",
+  "title": "Asiantuntija analysoi syitä venäläisen risteilyohjuksen harhautumiseen Suomen alueelle",
+  "summary": "Suomen ilmavoimat ampui keskiviikkona alas venäläisen risteilyohjuksen, jonka päätyminen Suomeen on nyt tutkinnan kohteena. Ilmatorjuntamuseon johtaja evp-everstiluutnantti Esa Kelloniemen mukaan ohjus on voinut harhautua teknisen vian, kuten satelliittiyhteyden katkeamisen, tai väärin ohjelmoitujen maalikoordinaattien vuoksi. Kolmantena vaihtoehtona on tarkoituksellinen hybridisodankäynti, vaikka Pietarin ilmavalvonta lähetti Suomeen varoituksen ohjuksen suunnasta. Ohjus oli lähetetty Laatokan läheltä ja se lensi usean sadan metrin korkeudessa. Viranomaiset selvittävät nyt, voidaanko ohjuksen elektroniikasta saada tietoa sen alkuperäisestä maalikoordinaatista.",
+  "created_at": "2026-12-25T18:04:38Z",
+  "date": "2026-12-25",
+  "time": "19:20",
+  "published_at": "2026-12-25T19:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_22ec56c1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "19:20",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290823710&src=rss",
+      "text": "Suomen ilmavoimat ampui keskiviikkona alas venäläisen risteilyohjuksen. Suomen valtiojohdossa selvitetään nyt, onko ohjus harhautunut Suomen alueelle, vai mistä on kysymys.\nRisteilyohjus voi lähteä väärään kahdesta syystä, arvioi Ilmatorjuntamuseon johtaja, evp-everstiluutnantti Esa Kelloniemi.\nEnsinnäkin ohjuksen ohjausjärjestelmässä voi olla tekninen vika. Toinen vaihtoehto on, että sen maalikoordinaatit on ohjelmoitu väärin, hän kertoo.\nH-101-risteilyohjus käyttää ainakin kahdenlaista ohjausjärjestelmää. Lennon aikana se on yhteydessä venäläiseen Clonass-satelliittijärjestelmään. Lennon lopussa se hakeutuu maaliin optisen sensorin avulla, Kelloniemi kuvaa.\nOn vaikea kuvitella, millainen tekninen vika voisi olla, Kallioniemi pohtii. Yksi vaihtoehto hänen mukaansa on se, että ohjus menettää yhteyden satelliittiin, jolloin se lentää vain ”tyhmänä” niin pitkään kuin polttoainetta riittää.\nKolmas vaihtoehto on tarkoituksellinen hybridisodankäynti, Kelloniemi toteaa. Samaan aikaan, kun Venäjä teki voimakasta ohjushyökkäystä Ukrainaan, yhteen ohjukseen olisikin asetettu Suomeen johtavat maalikoordinaatit. Tästä ei ole toistaiseksi tietoa.\nLentoon Laatokan läheltä\nKelloniemen mukaan Venäjä laukaisee risteilyohjuksiaan Ukrainaan siten, että pommikoneet lentävät Kuolan niemimaalla sijaitsevasta tukikohdastaan Laatokan kaakkoispuolelle. Täällä risteilyohjukset päästetään ilmaan.\nKelloniemi uskoo, että venäläiset ovat heti huomanneet, että yksi ohjus lähti kohti Suomea.\nSuomen viranomaisia ei haluttu yllättää, joten Pietarin ilmavalvonta lähetti Suomeen varoituksen.\nTätä tukee myös tieto, että ohjus lensi usean sadan metrin korkeudessa. Jos ohjus yrittää välttää havaitsemisen, se lentää paljon matalammalla.\nTämä ei silti pois mahdollisuutta, että ohjus olisi lähetetty Suomeen tarkoituksella, Kelloniemi muistuttaa.\nMaalitiedot ehkä mahdollista saada esiin\nKelloniemeä kiinnostaa, millaista tietoa ohjuksen elektroniikkaa tutkimalla voidaan saada esiin.\nOhjuksessa ollut polttoaine syttyi putoamisen jälkeen palamaan. Illansuussa viranomaiset kertoivat raivanneensa ohjuksen onnistuneesti.\nJos ohjuksen elektroniikka onnistutaan kuitenkin pelastamaan, siitä voidaan ehkä saada tietoa, mikä maali ohjukselle oli todellisuudessa ohjelmoitu.\n– Toki venäläiset voivat sen itsekin kertoa, mutta voi olla, etteivät he ole siihen halukkaita, Kelloniemi uumoilee.",
+      "original_title": "Ilmatorjunta-asiantuntija antaa kaksi syytä sille, miten ohjus voi harhautua (Yle)",
+      "file": "highfikotimaa_2026-12-25_22ec56c1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi tapahtumasta, vaan käyttää asiantuntijan arvioita ja tulkintoja selittääkseen tapahtumien taustoja ja mahdollisia syitä.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi tapahtumasta, vaan käyttää asiantuntijan arvioita ja tulkintoja selittääkseen tapahtumien taustoja ja mahdollisia syitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomen ilmavoimat ampui keskiviikkona alas venäläisen risteilyohjuksen.",
+        "H-101-risteilyohjus käyttää ohjaukseensa venäläistä Clonass-satelliittijärjestelmää ja lopussa optista sensoria.",
+        "Venäjä laukaisee Ukrainaan suuntautuvat risteilyohjukset pommikoneista Laatokan kaakkoispuolella.",
+        "Pietarin ilmavalvonta lähetti Suomeen varoituksen ohjuksesta.",
+        "Kyseinen ohjus lensi usean sadan metrin korkeudessa."
+      ],
+      "queries": [
+        "Suomen ilmavoimat venäläinen risteilyohjus alas",
+        "H-101 risteilyohjus Clonass satelliittijärjestelmä optinen sensori",
+        "Venäjän risteilyohjukset pommikoneet Laatokan kaakkoispuolella",
+        "Pietarin ilmavalvonta ohjusvaroitus Suomeen",
+        "H-101 risteilyohjus lentokorkeus"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärvellä alas ammuttu venäläinen risteilyohjus on ...",
+          "url": "https://yle.fi/a/74-20263911",
+          "snippet": "18 hours ago · Ukrainalaisministeri kiittelee julkaisussaan Suomen Ilmavoimien nopeaa ja päättäväistä toimintaa. Ilmavoimat ampui keskiviikkona alas Pohjois-Pohjanmaalla Pyhäjärvellä kohteen, joka oli presidentti Alexander Stubbin mukaan erittäin todennäköisesti venäläinen Kh-101-risteilyohjus."
+        },
+        {
+          "title": "Juuri nyt: Alas ammuttiin venäläinen KH-101 -risteilyohjus",
+          "url": "https://www.stara.fi/2026/12/25/juuri-nyt-alas-ammuttiin-venajainen-kh101-risteilyohjus/",
+          "snippet": "18 hours ago · Tapauksen taustaa Suomen Ilmavoimat joutui keskiviikkona 23. joulukuuta erittäin harvinaiseen tilanteeseen, jossa F/A-18 Hornet ampui ohjuksella kello 11.55 alas tuntemattoman ilma-aluksen Pyhäjärven Havukkamäen alueella vain noin 30 kilometrin päässä puolustusvoimien Räjähdekeskuksen Haapajärven asevarikosta."
+        },
+        {
+          "title": "Stubb: Kohde erittäin todennäköisesti venäläinen risteilyohjus",
+          "url": "https://www.mtvuutiset.fi/artikkeli/stubbilla-ja-orpolla-tiedotustilaisuus/9439448",
+          "snippet": "18 hours ago · Presidentti Alexander Stubbin mukaan Pyhäjärvellä alas ammuttu kohde on erittäin todennäköisesti venäläinen risteilyohjus."
+        },
+        {
+          "title": "Stubb: Pyhäjärvellä alas ammuttu kohde oli venäläinen ohjus ...",
+          "url": "https://www.kauppalehti.fi/uutiset/a/03fddf9b-b0b8-4073-8f6e-543e1f09b2c0",
+          "snippet": "18 hours ago · Stubb: Pyhäjärvellä alas ammuttu kohde oli venäläinen ohjus – Suomeen ei kohdistu sotilaallista uhkaa Ilmavoimien Pyhäjärvellä alas ampuma kohde oli todennäköisesti venäläinen ohjus. Valtionjohto kommentoi tilannetta poikkeuksellisessa joulupäivän tiedotustilaisuudessa."
+        },
+        {
+          "title": "Suomeen lensi todennäköisesti venäläinen risteilyohjus ...",
+          "url": "https://www.kainuunsanomat.fi/artikkeli/presidentti-alexander-stubb-alas-ammuttu-ilma-alus-todennakoisesti-venalainen-ohjus",
+          "snippet": "18 hours ago · MAINOS - mainos päättyy Suomen Ilmavoimien keskiviikkona alas ampuma ilma-alus oli todennäköisesti venäläinen ohjus, joka sisälsi räjähteitä. Asiasta kertoi tasavallan presidentti Alexander Stubb presidentin ja pääministerin infossa perjantaina hieman ennen kello 13."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että Suomen ilmavoimat ampui keskiviikkona alas kohteen, joka oli presidentti Stubbin mukaan erittäin todennäköisesti venäläinen Kh-101-risteilyohjus.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja, mutta ne eivät myöskään vahvista artikkelin yksityiskohtaisia väitteitä (kuten Esa Kelloniemen analyyseja, Pietarin varoitusta tai lentokorkeutta), koska lähteet keskittyvät vain tapahtuman tosiasioihin.\n3. **Puuttuva tieto:** Alkuperäisestä artikkelista puuttuvat tarkka sijainti (Pyhäjärvi/Havukkamäki), kellonaika (11.55), käytetty kone (F/A-18 Hornet) sekä maininta kohteen läheisyydestä Haapajärven asevarikolle.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä: kaikki vahvistavat ohjuksen ampumisen Pyhäjärvellä ja presidentti Stubbin arvion ohjuksen alkuperästä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on todennäköisesti luotettava perusfaktojen osalta, mutta se on luonteeltaan asiantuntijaan perustuva analyysi, ei uutissähke. Se sisältää paljon spekulatiivista tietoa (ohjausjärjestelmät, hybridisodankäynti), jota ei voida vahvistaa annetuista lyhyistä uutislähteistä. Artikkeli on täydentävä analyysi, ei pelkkä uutisraportti."
+    }
+  }
+}

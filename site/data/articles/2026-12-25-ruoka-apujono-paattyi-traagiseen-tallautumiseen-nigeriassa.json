@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-ruoka-apujono-paattyi-traagiseen-tallautumiseen-nigeriassa",
+  "title": "Ruoka-apujono päättyi traagiseen tallautumiseen Nigeriassa",
+  "summary": "Nigeriassa ainakin 19 ihmistä tallautui kuoliaaksi ja useat loukkaantuivat joulupäivänä perjantaina, kun väkijoukko kerääntyi jonottamaan ruoka-apua Calabarin kaupungissa maan kaakkoisosassa. Paikallinen poliisi ei ole kommentoinut tapahtumien kulkua, mutta onnettomuus korostaa maan vaikeaa taloudellista tilannetta; IMF:n mukaan jopa yli 60 prosenttia Nigeriassa asuvista yli 240 miljoonasta ihmisestä elää köyhyysrajan alapuolella.",
+  "created_at": "2026-12-25T18:07:31Z",
+  "date": "2026-12-25",
+  "time": "19:00",
+  "published_at": "2026-12-25T19:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_ceff7134.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "19:00",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290819465&src=rss",
+      "text": "Nigeriassa ainakin 19 ihmistä tallautui kuoliaaksi joulupäivänä, kertoi paikallinen tiedotusväline. Tallautuminen tapahtui, kun väkijoukko oli kerääntynyt jonottamaan ruoka-apua maan kaakkois-osassa sijaitsevassa Calabarin kaupungissa perjantaina.\nPaikallinen poliisi ei kommentoinut tapahtumien kulkua uutistoimisto AFP:lle, mutta paikallinen lehti raportoi lisäksi useiden loukkaantuneen.\nKansainvälinen valuuttarahasto IMF arvioi, että jopa yli 60 prosenttia Afrikan väkirikkaimman maan yli 240 miljoonasta asukkaasta elää köyhyysrajan alapuolella.",
+      "original_title": "Nigeriassa lähes 20 ihmistä tallautui kuoliaaksi jonottaessaan ruoka-apua (Yle)",
+      "file": "highfiulkomaat_2026-12-25_ceff7134.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta onnettomuudesta viitaten lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta onnettomuudesta viitaten lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Nigeria",
+        "url": "https://en.wikipedia.org/wiki/Nigeria"
+      },
+      {
+        "title": "Calabar",
+        "url": "https://en.wikipedia.org/wiki/Calabar"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      },
+      {
+        "title": "International Monetary Fund",
+        "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
+      },
+      {
+        "title": "Ilmari Koppinen",
+        "url": "https://en.wikipedia.org/wiki/Ilmari_Koppinen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nigeriassa ainakin 19 ihmistä tallautui kuoliaaksi joulupäivänä.",
+        "Tallautuminen tapahtui ruoka-apujonossa Calabarin kaupungissa Nigeriassa.",
+        "Tapahtumassa loukkaantui useita ihmisiä.",
+        "Nigeriassa on yli 240 miljoonaa asukasta.",
+        "IMF arvioi, että yli 60 prosenttia Nigerian väestöstä elää köyhyysrajan alapuolella."
+      ],
+      "queries": [
+        "Nigeria Christmas Day stampede Calabar",
+        "Calabar food aid queue stampede deaths",
+        "Nigeria population 2024",
+        "IMF Nigeria poverty rate percentage"
+      ],
+      "results": [
+        {
+          "title": "19 dead, 12 injured during scramble for Christmas rice in Calabar",
+          "url": "https://www.vanguardngr.com/2026/12/christmas-day-tragedy-19-dead-12-injured-during-scramble-for-rice-in-calabar/",
+          "snippet": "18 hours ago · 19 persons died and 12 others were injured on Christmas Day in a stampede during a rice distribution exercise along Marian Road, Calabar"
+        },
+        {
+          "title": "Nigeria food handout stampede kills 19 on Christmas day",
+          "url": "https://www.straitstimes.com/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
+          "snippet": "18 hours ago · At least 19 people died in a food handout stampede in Calabar, Cross River state, on Christmas Day. Police said 15 were women, three were men and one was a minor, with 12 more injured."
+        },
+        {
+          "title": "Christmas Horror in Calabar as 19 die, 12 injured in rice ...",
+          "url": "https://guardian.ng/breakingnews/christmas-horror-in-calabar-as-19-die-12-injured-in-rice-distribution-stampede/",
+          "snippet": "18 hours ago · Tragedy struck in Calabar, Cross River State after a stampede during a rice distribution exercise claimed 19 lives and left 12 others injured"
+        },
+        {
+          "title": "Calabar Christmas Rice: Police Take Action After Deadly ...",
+          "url": "https://www.legit.ng/nigeria/1748688-calabar-christmas-rice-police-action-deadly-stampede/",
+          "snippet": "18 hours ago · Cross River police questioned people linked to Calabar’s Christmas rice stampede, which killed 19. The spokesman details the injured victims and crowd response."
+        },
+        {
+          "title": "Christmas: 19 killed in Calabar rice stampede – Daily Trust",
+          "url": "https://dailytrust.com/christmas-19-killed-in-calabar-rice-stampede/",
+          "snippet": "18 hours ago · At least 19 people have died, while 12 others sustained injuries following a stampede at a Christmas Day outreach organised for the distribution of rice and other relief items in Calabar, Cross River State. The incident occurred on Friday at a building along Marian Road in the state capital, where a ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kuolleiden määrästä (19), tapahtumapaikasta (Calabar), ajankohdasta (joulupäivä/perjantai), syystä (ruoka-apu/riisin jako) sekä loukkaantuneiden määrästä.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, ettei poliisi kommentoinut tapahtumia AFP:lle. Lähde 4 kuitenkin mainitsee poliisin puhemiehen antaneen yksityiskohtia uhreista ja tilanteesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi tieto loukkaantuneiden määrästä (12 henkilöä), kuolleiden sukupuolijakauma (15 naista, 3 miestä, 1 alaikäinen) sekä tarkempi sijainti (Marian Road).\n4. **Lähteiden yhteneväisyys:** Lähteet 1–5 ovat erittäin yhteneväisiä keskenään; ne vahvistavat samat uhriluvut ja tapahtumien kulun.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava perusfaktojen osalta. Se on tiivistelmä, joka jättää pois joitakin yksityiskohtia, mutta ei vääristele pääasiaa. IMF:n köyhyystilasto on yleistieto, jota muut lähteet eivät käsittele, mutta se ei ole ristiriidassa niiden kanssa."
+    }
+  }
+}
