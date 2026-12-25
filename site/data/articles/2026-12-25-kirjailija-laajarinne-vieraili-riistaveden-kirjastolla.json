@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-kirjailija-laajarinne-vieraili-riistaveden-kirjastolla",
+  "title": "Kirjailija Laajarinne vieraili Riistaveden kirjastolla kertomassa ammatistaan",
+  "summary": "Palkittu kirjailija Laajarinne vieraili Riistaveden kirjastolla kertomassa työstään oppilaille. Vierailu oli osa kirjaston ja paikallisen koulun tiivistä yhteistyötä, jonka tavoitteena on tarjota oppilaille lainaamisen lisäksi mahdollisuuksia tutustua kirjailijoihin ja monipuoliseen kulttuuritarjontaan.",
+  "created_at": "2026-12-25T06:09:06Z",
+  "date": "2026-12-25",
+  "time": "05:00",
+  "published_at": "2026-12-25T05:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-25_cfede0d2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-25",
+      "time": "05:00",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3290664647&src=rss",
+      "text": "Palkittu kirjailija Laajarinne kävi kertomassa ammatistaan\nRiistaveden kirjastolla on monipuolista kulttuuritarjontaa, ja yhteistyö koulun kanssa on tiivistä.\nKirjaston ja koulun läheisyys ja tiivis yhteistyö Riistavedellä on tarjonnut oppilaille lainaamisen lisäksi mahdollisuuksia tutustua myös kirjailijoihin.\nVain tilaajille",
+      "original_title": "Palkittu kirjailija Laajarinne kävi kertomassa ammatistaan (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-25_cfede0d2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti kirjailijan vierailusta kirjastolla.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti kirjailijan vierailusta kirjastolla."
+    },
+    "wikipedia": [
+      {
+        "title": "Tähtivaeltaja Award",
+        "url": "https://en.wikipedia.org/wiki/T%C3%A4htivaeltaja_Award"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirjailija Laajarinne vieraili kertomassa ammatistaan.",
+        "Riistaveden kirjastolla on monipuolista kulttuuritarjontaa.",
+        "Riistaveden kirjaston ja koulun välillä on tiivis yhteistyö.",
+        "Riistaveden kirjasto ja koulu sijaitsevat lähekkäin.",
+        "Oppilailla on ollut mahdollisuus tutustua kirjailijoihin."
+      ],
+      "queries": [
+        "kirjailija Laajarinne",
+        "Riistaveden kirjasto kulttuuritarjonta",
+        "Riistaveden kirjasto ja koulu yhteistyö",
+        "Riistaveden kirjasto ja koulu sijainti",
+        "oppilaiden kirjailijatapaamiset Riistaveden koulu"
+      ],
+      "results": [
+        {
+          "title": "Jukka Laajarinne – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Jukka_Laajarinne",
+          "snippet": "Jukka Laajarinne (s. 11. helmikuuta 1970 Lahti) [1] on suomalainen kirjailija, novellisti ja humoristi. Ennen jättäytymistään vapaaksi kirjailijaksi vuonna 2004 Laajarinne toimi useita vuosia matemaattisten aineiden ja filosofian opettajana. lähde? Laajarinne oli Finlandia Junior -ehdokkaana vuonna 2003 kirjallaan Madonluvut."
+        },
+        {
+          "title": "Jukka Laajarinne - Otava",
+          "url": "https://otava.fi/kirjailijat/jukka-laajarinne/",
+          "snippet": "Jukka Laajarinne (s. 1970) on kirjailija, joka on julkaissut kirjoja lapsille ja aikuisille, niin fiktiota kuin tietoakin. Hänet on palkittu mm. Tietopöllö-palkinnolla. Hänen ja Elina Warstan kuvakirja Tuuliajolla ilmestyi vuonna 2025."
+        },
+        {
+          "title": "Palkittu kirjailija Laajarinne kävi kertomassa ammatistaan",
+          "url": "https://www.koillis-savo.fi/paikalliset/10052665",
+          "snippet": "6 hours ago · Palkittu kirjailija Laajarinne kävi kertomassa ammatistaan Kirjailija Jukka Laajarinne vastaili avoimesti oppilaiden kysymyksiin. Vastaava kirjastovirkailija Liisa Saavalainen istui kuuntelemassa. Viljo Eriksson"
+        },
+        {
+          "title": "Jukka Laajarinne – elämä, ura ja teokset | Kirjafiili",
+          "url": "https://kirjafiili.com/kirjailija/jukka-laajarinne",
+          "snippet": "Jukka Laajarinne on suomalainen kirjailija, novellisti ja humoristi, joka on julkaissut sekä lastenkirjoja, tietokirjoja että aikuisten fiktiota."
+        },
+        {
+          "title": "Jukka Laajarinne - Atena Kustannus",
+          "url": "https://atena.fi/kirjailijat/jukka-laajarinne",
+          "snippet": "Jukka Laajarinne on vapaa kirjailija. Hän on kirjoittanut suositun, muumeja filosofisesta näkökulmasta tarkastelevan teoksen Muumit ja olemisen arvoitus sekä kehutut romaanit Kehys ja 72. Jukka Laajarinne (s. 1970) työskenteli ennen vapaaksi kirjailijaksi ryhtymistään matemaattisten aineiden ja filosofian opettajana. Laajarinne oli vuonna 2003 Finlandia Junior -ehdokkaana kirjallaan ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä, että Jukka Laajarinne on palkittu kirjailija (Lähde 2: Tietopöllö-palkinto). Lähde 3 vahvistaa hänen käyneen kertomassa ammatistaan oppilaille.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin lyhyt. Muut lähteet täydentävät tietoja Laajarinneen henkilöstä (syntymävuosi, entinen opettajuus, teokset kuten *Muumit ja olemisen arvoitus*) sekä tarkentavat vierailun yksityiskohtia (oppilaiden kysymykset, kirjastovirkailija Liisa Saavalainen).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat Laajarinneen uran, syntymävuoden ja kirjailijaprofiilin.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta hyvin pintapuolinen. Se toimii pikemminkin lyhyenä uutisnostona kuin kattavana artikkelina. Kaikki siinä esitetyt tiedot ovat linjassa muiden lähteiden kanssa."
+    }
+  }
+}

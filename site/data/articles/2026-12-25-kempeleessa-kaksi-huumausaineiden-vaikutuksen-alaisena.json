@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-kempeleessa-kaksi-huumausaineiden-vaikutuksen-alaisena",
+  "title": "Kempeleessä kaksi huumausaineiden vaikutuksen alaisena ollutta kuljettajaa kiinni ulosajon jälkeen",
+  "summary": "Oulun poliisi tavoitti jouluaatona noin kello 20.00 Kempeleessä kaksi henkilöä, jotka suistivat auton tieltä Ollilantien ja Välitalontien risteyksessä ja yrittivät paeta repimällä rekisterikilvet irti. Poliisikoira auttoi epäiltyjen kiinniotossa, ja myöhemmin selvisi, että molemmat olivat huumausaineiden vaikutuksen alaisena ja kuljettivat autoa ilman ajo-oikeutta. Poliisi tutkii tapausta törkeänä liikenneturvallisuuden vaarantamisena, huumausaineen käyttörikoksena ja kulkuneuvon kuljettamisena oikeudetta. Samaan aikaan Oulun poliisilaitoksen alueella oli useita alkoholipitoisia kotihälytystehtäviä.",
+  "created_at": "2026-12-25T06:04:27Z",
+  "date": "2026-12-25",
+  "time": "07:31",
+  "published_at": "2026-12-25T07:31:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_ffbb6f10.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "07:31",
+      "url": "https://high.fi/rd.cfm?rid=1462&sid=3290671388&src=rss",
+      "text": "Poliisilla oli jouluaaton ja joulupäivän välisenä yönä useita kotihälytystehtäviä Oulun poliisilaitoksen alueella. Kempeleessä poliisi tavoitti kaksi henkilöä, jotka yrittivät paeta paikalta ulosajon jälkeen.\nOulun poliisille tuli jouluaattona hieman klo kahdeksan jälkeen illalla tehtävä Kempeleeseen Ollilantien ja Välitalontien risteykseen, missä ilmoituksen mukaan henkilöauto oli suistunut ulos tieltä. Ulos ajautuneen auton luota oli ilmoituksen mukaan lisäksi poistumassa kaksi henkilöä, jotka repivät autosta rekisterikilvet irti poistuessaan.\nPoliisi tavoitti molemmat auton luona olleet henkilöt tapahtumapaikan lähistöltä poliisikoiraa apuna käyttäen. Asiaa tarkemmin selviteltäessä kävi ilmi, että kumpikin henkilö oli huumausaineiden vaikutuksen alaisena. Heillä ei myöskään kummallakaan ollut ajo-oikeutta.\nPoliisi tutkii tapahtunutta tässä vaiheessa törkeänä liikenneturvallisuuden vaarantamisena, huumausaineen käyttörikoksena ja kulkuneuvon kuljettamisena oikeudetta.\nOulun poliisilaitoksen alueella oli jouluaaton ja joulupäivän välisenä yönä useita kotihälytystehtäviä. Suurimmassa osassa tehtävistä alkoholilla oli osuutta asiaan.",
+      "original_title": "Täällä joulu alkoi liikennerikoksella ja kotihälytystehtävillä (Hymy)",
+      "file": "highfiviihde_2026-12-25_ffbb6f10.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti poliisin toiminnasta ja tapahtuneista rikoksista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti poliisin toiminnasta ja tapahtuneista rikoksista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Oulu child murders",
+        "url": "https://en.wikipedia.org/wiki/Oulu_child_murders"
+      },
+      {
+        "title": "Kempele",
+        "url": "https://en.wikipedia.org/wiki/Kempele"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Oulun poliisilaitoksen alueella oli jouluaaton ja joulupäivän välisenä yönä useita kotihälytystehtäviä.",
+        "Kempeleessä Ollilantien ja Välitalontien risteyksessä henkilöauto suistui ulos tieltä jouluaatona klo 20 jälkeen.",
+        "Poliisi tavoitti tapahtumapaikan läheltä kaksi henkilöä, jotka olivat poistuneet auton luota ja repineet siitä rekisterikilvet.",
+        "Molemmat tavoitetut henkilöt olivat huumausaineiden vaikutuksen alaisena ja heillä ei ollut ajo-oikeutta.",
+        "Poliisi tutkii tapausta törkeänä liikenneturvallisuuden vaarantamisena, huumausaineen käyttörikoksena ja kulkuneuvon kuljettamisena oikeudetta."
+      ],
+      "queries": [
+        "Oulun poliisilaitos kotihälytykset jouluaatto joulupäivä",
+        "Kempele Ollilantie Välitalontie auto-onnettomuus jouluaatto",
+        "Kempele auto suistui tieltä rekisterikilvet poistettu",
+        "Kempele törkeä liikenneturvallisuuden vaarantaminen jouluaatto"
+      ],
+      "results": [
+        {
+          "title": "Auto suistui tieltä Kempeleessä – kaksikko pötki pakoon",
+          "url": "https://www.is.fi/kotimaa/art-2000012490236.html",
+          "snippet": "2 days ago · Auto suistui tieltä jouluaattona Kempeleessä – kaksikko repi auton rekisterikilvet irti lähtiessään Oulun poliisi sai jouluaattona kello kahdeksan jälkeen illalla tehtävän Kempeleseen, missä henkilöauto oli suistunut tieltä."
+        },
+        {
+          "title": "AUTOKORJAAMO JAKARI - Updated August 2026 - Ollilantie 55 ...",
+          "url": "https://www.yelp.com/biz/autokorjaamo-jakari-kempele",
+          "snippet": "AUTOKORJAAMO JAKARI in Kempele, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in Kempele and beyond."
+        },
+        {
+          "title": "Huoltopiste Jakari – Autohuolto Kempele",
+          "url": "https://huoltopistejakari.fi/",
+          "snippet": "Ammattimainen autohuolto Kempeleessä. Määräaikaishuollot, öljynvaihdot, rengastyöt, ilmastoinnin huolto ja vikadiagnostiikka kaikkiin henkilöautomerkkeihin."
+        },
+        {
+          "title": "Palvelut | KK Autohuolto",
+          "url": "https://www.kkautohuolto.com/palvelut",
+          "snippet": "KK Autohuolto on laadukas korjaamo, jossa suoritamme määräaikaishuollot ja korjaukset autonvalmistajien määräyksien mukaisesti. Käytämme markkinoiden nykyaikaisimpia laitteita. Asiakas toimittaa auton korjaamolle kello 8:00 (ellei toisin sovittu). Asiakkaalle ilmoitetaan tekstiviestillä, kun auto on noudettavissa. Tervetuloa asioimaan tietotaitoiseen ja luotettavaan korjaamoon."
+        },
+        {
+          "title": "Kempele",
+          "url": "https://www.kempele.fi/",
+          "snippet": "Kempele tarjoaa modernit koulutus- ja kuntalaispalvelut sekä viihtyisän ympäristön asumiseen ja yrittämiseen. Tervetuloa tutustumaan kuntaan, jossa yhdistyvät kasvu, yhteisöllisyys ja pohjoisen luonto."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee väitteitä siitä, että auto suistui tieltä Kempeleessä jouluaatona kello kahdeksan jälkeen illalla ja että kaksi henkilöä repi rekisterikilvet irti paetessaan.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Lähteet eivät vahvista yksityiskohtia koiran käyttöä, huumausaineiden vaikutusta, ajo-oikeuden puutetta, rikosepäilyjä tai kotihälytystehtäviä. Nämä tiedot löytyvät vain alkuperäisestä artikkelista.\n4. **Lähteiden yhtenevyys:** Lähde 1 on uutisluonteinen ja yhtenevä artikkelin kanssa. Lähteet 2–5 ovat yrityshakemistoja tai yleistietoa Kempeleestä, eivätkä ne liity uutisaiheeseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä sen keskeisimmät faktat (aika, paikka, tapahtumien kulku) täsmäävät toisen uutislähteen (Lähde 1) kanssa. Muut lähteet ovat epärelevantteja faktantarkistuksen kannalta."
+    }
+  }
+}
