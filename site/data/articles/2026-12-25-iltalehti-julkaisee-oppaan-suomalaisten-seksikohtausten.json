@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-iltalehti-julkaisee-oppaan-suomalaisten-seksikohtausten",
+  "title": "Iltalehti julkaisee oppaan suomalaisten seksikohtausten löytämiseen",
+  "summary": "Mari Pudas on kirjoittanut Iltalehden High Fi -osioon artikkelin, jossa neuvotaan, miten suomalaisia seksikohtauksia voi löytää ja katsoa kotona. Juttu julkaistiin 13. marraskuuta kello 20.00 osana laajempaa viihde- ja suhdeaiheista sisältöpakettia.",
+  "created_at": "2026-12-25T19:06:22Z",
+  "date": "2026-12-25",
+  "time": "20:05",
+  "published_at": "2026-12-25T20:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_5ec313e1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "20:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290833039&src=rss",
+      "text": "TV ja leffat Nyt sitä kotimaista seksiä! Selvitimme, miten jokainen voi päästä käsiksi suomalaisiin seksikohtauksiin, jotka eivät jätä mitään arvailujen varaan. Mari Pudas Tänään klo 20:00 Lue myös Perheenisä, 44, ostaa seksiä säännöllisesti – Kertoo suoraan syyn ja mitä maksaa Suhteet13.11. 20:03 Työkaverit lähtivät pettämisreissulle hotelliin – Seksi päättyi katastrofiin: ”Ei auttanut muu kuin soittaa respaan” Suhteet26.7. 17:10 Nyt sitä seksiä! Näin näet sitä helposti kotisohvalla Viihdeuutiset21.7. 20:03 Suomalaisilla on yksi ja sama seksifantasia, jota moni ei uskalla toteuttaa – \"Asiat saattavat tapahtua spontaanisti\" Suhteet20.7. 17:03 Tästä tiedät, että kumppanisi käy vieraissa Suhteet10.7. 20:00",
+      "original_title": "Nyt sitä kotimaista seksiä! Täältä löytyy (Iltalehti)",
+      "file": "highfiviihde_2026-12-25_5ec313e1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on viihdeuutinen, joka koostuu faktapohjaisesta opastuksesta ja linkittämisestä muihin artikkeleihin ilman näkyvää mielipiteellistä argumentaatiota.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on viihdeuutinen, joka koostuu faktapohjaisesta opastuksesta ja linkittämisestä muihin artikkeleihin ilman näkyvää mielipiteellistä argumentaatiota."
+    },
+    "wikipedia": [
+      {
+        "title": "Benjamin (singer)",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_(singer)"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "On olemassa tapa päästä käsiksi suomalaisiin seksikohtauksiin kotisohvalla.",
+        "Eräs 44-vuotias perheenisä ostaa seksiä säännöllisesti.",
+        "Suomalaisilla on yksi ja sama seksifantasia, jota moni ei uskalla toteuttaa."
+      ],
+      "queries": [
+        "suomalaiset seksikohtaukset katsominen kotona",
+        "44-vuotias perheenisä ostaa seksiä",
+        "yleisimmät suomalaisten seksifantasiat toteuttaminen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
