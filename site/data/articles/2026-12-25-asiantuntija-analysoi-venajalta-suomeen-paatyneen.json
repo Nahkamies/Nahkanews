@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-asiantuntija-analysoi-venajalta-suomeen-paatyneen",
+  "title": "Asiantuntija analysoi Venäjältä Suomeen päätyneen risteilyohjuksen syitä",
+  "summary": "Ilmavoimat ampui keskiviikkona alas Suomen ilmatilaan Pyhäjärven Havukkamäelle Pohjois-Pohjanmaalle päätyneen venäläisen H-101-risteilyohjuksen, joka räjäytettiin joulupäivänä. Kyseessä oli ensimmäinen rauhan aikana tapahtunut ohjuksen alasampuminen Suomen alueella. Ilmatorjuntamuseon johtaja evp-everstiluutnantti Esa Kelloniemi arvioi, että ohjus on voinut päätyä Suomeen teknisen vian, satelliittiyhteyden katkeamisen tai väärin ohjelmoitujen maalikoordinaattien vuoksi. Presidentti Alexander Stubb totesi, ettei syytä ole olettaa teon olleen tarkoituksellinen. Ohjuksen elektroniikan tutkimisella saatetaan saada lisätietoa sen alkuperäisestä kohteesta.",
+  "created_at": "2026-12-25T20:04:39Z",
+  "date": "2026-12-25",
+  "time": "21:40",
+  "published_at": "2026-12-25T21:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_93f5b099.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "21:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290853403&src=rss",
+      "text": "Risteilyohjus voi lähteä väärään suuntaan joko teknisen vian tai väärin ohjelmoitujen maalikoordinaattien vuoksi, sanoo Ilmatorjuntamuseon johtaja, evp-everstiluutnantti Esa Kelloniemi Ylelle.\nHänen mukaansa ohjus saattaa menettää yhteyden satelliittiin, jolloin se lentää ”tyhmänä” niin pitkään kuin polttoainetta riittää. Voi olla myös mahdollista, että yhteen ohjuksista olisi asetettu vahingossa Suomeen johtavat maalikoordinaatit Ukrainan sijasta.\nOhjuksessa ollut polttoaine syttyi putoamisen jälkeen palamaan. Jos ohjuksen elektroniikka onnistutaan kuitenkin pelastamaan, siitä voidaan mahdollisesti saada tietoa siitä, mikä maali ohjukselle oli ohjelmoitu, Kelloniemi sanoo.\nIlmavoimat ampui keskiviikkona alas Suomen ilmatilaan Venäjältä saapuneen ohjuksen Pyhäjärven Havukkamäellä Pohjois-Pohjanmaalla. Kyseessä on ensimmäinen kerta rauhan aikana, kun Suomi on joutunut ampumaan ohjuksen alas alueellaan.\nJoulupäivänä viranomaiset vahvistivat, että kyseessä oli mitä räjähteillä varustettu venäläinen H-101-risteilyohjus.\nPuolustusvoimat räjäytti ohjuksen onnistuneesti joulupäivän aikana.\nVielä ei ole selvillä, miksi ohjus päätyi Suomen ilmatilaan. Tasavallan presidentti Alexander Stubbin mukaan toistaiseksi ei ole syytä olettaa, että kyseessä olisi ollut tarkoituksellisesti Suomeen kohdistettu teko.",
+      "original_title": "Yle: Asian­tuntija kertoo, miten venäläis­ohjus saattoi päätyä Suomeen (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_93f5b099.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta välikohtauksesta ja välittää asiantuntijan sekä viranomaisten näkemyksiä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta välikohtauksesta ja välittää asiantuntijan sekä viranomaisten näkemyksiä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "QF 2-pounder naval gun",
+        "url": "https://en.wikipedia.org/wiki/QF_2-pounder_naval_gun"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      },
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat ampui alas Venäjältä saapuneen ohjuksen Pyhäjärven Havukkamäellä Pohjois-Pohjanmaalla keskiviikkona.",
+        "Kyseessä oli räjähteillä varustettu venäläinen H-101-risteilyohjus.",
+        "Puolustusvoimat räjäytti ohjuksen joulupäivän aikana.",
+        "Kyseessä oli ensimmäinen kerta rauhan aikana, kun Suomi ampui ohjuksen alas alueellaan.",
+        "Presidentti Alexander Stubbin mukaan ei ole syytä olettaa, että kyseessä olisi ollut tarkoituksellisesti Suomeen kohdistettu teko."
+      ],
+      "queries": [
+        "Ilmavoimat ohjus Pyhäjärvi Havukkamäki Pohjois-Pohjanmaa",
+        "Venäjä H-101 risteilyohjus",
+        "Puolustusvoimat ohjuksen räjäyttäminen joulupäivä",
+        "Suomi ohjuksen ampuminen alas rauhan aikana",
+        "Alexander Stubb Venäjä ohjus Suomi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

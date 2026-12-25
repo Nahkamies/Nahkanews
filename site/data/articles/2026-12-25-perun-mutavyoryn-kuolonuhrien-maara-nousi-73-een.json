@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-perun-mutavyoryn-kuolonuhrien-maara-nousi-73-een",
+  "title": "Perun mutavyöryn kuolonuhrien määrä nousi 73:een",
+  "summary": "Kaakkois-Perussa San Gabanin kaupungin lähellä tapahtunut muta- ja kivivyöry on vaatinut 73 ihmishengen, ja noin 60 henkilöä on edelleen kateissa. Maanantai-iltana Punon alueella Andien juurella tapahtunut vyöry murskasi ja hautasi alleen useita ajoneuvoja. Viranomaisten mukaan onnettomuuden aiheuttivat El Niño -sääilmiöön liittyvät sateet.",
+  "created_at": "2026-12-25T20:08:54Z",
+  "date": "2026-12-25",
+  "time": "21:00",
+  "published_at": "2026-12-25T21:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_cad5fc4f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290844275&src=rss",
+      "text": "Perun muta- ja kivivyöryssä kuolleiden määrä on noussut 73:een. Noin 60 henkeä on edelleen kateissa.\nViranomaisten mukaan vyöryn aiheuttivat El Niño -sääilmiöön liittyvät sateet.\nMutaa ja kiviä vyöryi tielle maanantai-iltana Kaakkois-Perussa. Vyöry murskasi, kaatoi ja hautasi ajoneuvoja alleen.\nOnnettomuus sattui San Gabanin kaupungin lähellä. Se sijaitsee viidakkoalueella Andien juurella Punon alueella noin 1 400 kilometriä Limasta kaakkoon.\nLähde: AFP",
+      "original_title": "Perun mutavyöryn kuolonuhrien määrä noussut 73:een (Yle)",
+      "file": "highfiulkomaat_2026-12-25_cad5fc4f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Peru",
+        "url": "https://en.wikipedia.org/wiki/Peru"
+      },
+      {
+        "title": "El Niño–Southern Oscillation",
+        "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+      },
+      {
+        "title": "San Gaban District",
+        "url": "https://en.wikipedia.org/wiki/San_Gaban_District"
+      },
+      {
+        "title": "Ethiopian Patriotic Association",
+        "url": "https://en.wikipedia.org/wiki/Ethiopian_Patriotic_Association"
+      },
+      {
+        "title": "Puno",
+        "url": "https://en.wikipedia.org/wiki/Puno"
+      },
+      {
+        "title": "Lima",
+        "url": "https://en.wikipedia.org/wiki/Lima"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Perun muta- ja kivivyöryssä kuolleiden määrä on noussut 73:een.",
+        "Noin 60 henkeä on edelleen kateissa.",
+        "Vyöryn aiheuttivat El Niño -sääilmiöön liittyvät sateet.",
+        "Vyöry tapahtui maanantai-iltana San Gabanin kaupungin lähellä Punon alueella Kaakkois-Perussa.",
+        "Vyöry murskasi, kaatoi ja hautasi ajoneuvoja."
+      ],
+      "queries": [
+        "Peru mudslide landslide death toll 73",
+        "Peru mudslide missing persons count",
+        "El Niño rains Peru landslides",
+        "San Gaban Puno Peru landslide",
+        "San Gaban Puno Peru landslide vehicle damage"
+      ],
+      "results": [
+        {
+          "title": "Peru Mudslide Death Toll Rises to 64 | The Rio Times",
+          "url": "https://www.riotimesonline.com/peru-san-gaban-mudslide-toll-54-missing-2026/",
+          "snippet": "2 days ago · Peru's prosecutors count 64 dead, six thought to be minors, after the San Gabán mudslide on the Interoceanic Highway; 61 are injured and the road is shut."
+        },
+        {
+          "title": "At least 21 killed by mudslide in Peruvian Andes - BBC",
+          "url": "https://www.bbc.com/news/articles/cmz6qq8qlj59o",
+          "snippet": "Dec 18, 2026 · At least 21 people are now known to have been killed by a mudslide that engulfed a group of houses in Peru's mountainous Andes region, officials have said."
+        },
+        {
+          "title": "How deadly was Peru's Huancavelica mudslide, and how many are ...",
+          "url": "https://pollar.news/en/explainers/how-deadly-was-perus-huancavelica-mudslide-and-how-many-are-still-missing",
+          "snippet": "Dec 18, 2026 · Health officials count 19 people dead so far. The regional health director puts about 15 still missing, while the deputy defence minister gives 13. 19 People confirmed dead so far Source: RTE.ie · 18.12.2026 Early Indeci counts listed 23 homes destroyed and 54 more affected. Homes hit by the Ascensión mudslide Homes destroyed 23 count Homes affected 54 count The mayor, Toribio Castro, put it ..."
+        },
+        {
+          "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+          "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+          "snippet": "1 day ago · There are now 61 confirmed deaths and 60 people missing from Monday’s mudslide, civil defence officials said in a report. The previous toll put the number of dead at 54."
+        },
+        {
+          "title": "Peru Mudslide Death Toll Rises to 21 in Huancavelica; 11 ...",
+          "url": "https://www.latintimes.com/peru-huancavelica-mudslide-death-toll-rescue-search-603010",
+          "snippet": "6 days ago · A mudslide in Peru's Huancavelica region killed 19 people and left 10 to 15 missing, while police, military and Navy rescue teams continued searching unstable debris."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 4 tukevat tapahtumapaikkaa (San Gabán), ajankohtaa (maanantai) ja sitä, että kymmeniä ihmisiä on kuollut ja noin 60 on kateissa.\n2. **Ristiriidat:** Kuolonuhrien määrä on ristiriitainen. Alkuperäinen artikkeli väittää määräksi 73, kun taas tuoreimmat lähteet (1 ja 4) ilmoittavat luvuiksi 64 ja 61.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto loukkaantuneiden määrästä (61 hlö, Lähde 1) sekä tieto siitä, että tie on suljettu.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yksimielisiä, koska ne raportoivat eri tapahtumista. Lähteet 2, 3 ja 5 käsittelevät Huancavelican alueen vyöryä (kuolleita n. 19–21), kun taas lähteet 1 ja 4 käsittelevät San Gabánin vyöryä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain epäluotettava**. Se perustuu oikeaan tapahtumaan, mutta kuolonuhrien määrä (73) on korkeampi kuin yhdessäkään vertailulähteessä. Lisäksi artikkelin lähde (\"highfiulkomaat\") vaikuttaa epäviralliselta uutisaggregaatilta, mikä voi selittää tietojen epätarkkuuden."
+    }
+  }
+}
