@@ -1,8 +1,68 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T21:04:46Z",
-  "count": 2418,
+  "generated_at": "2026-12-25T22:04:21Z",
+  "count": 2423,
   "articles": [
+    {
+      "id": "2026-12-25-lavrov-toteaa-venajan-ja-yhdysvaltojen-suhteiden-pysyneen",
+      "title": "Lavrov toteaa Venäjän ja Yhdysvaltojen suhteiden pysyneen ennallaan Trumpin paluun jälkeen",
+      "summary": "Venäjän ulkoministeri Sergei Lavrov totesi Pervyi kanal -kanavalle, ettei presidentti Donald Trumpin paluu ole tuonut merkittäviä muutoksia maiden välisiin suhteisiin, lukuun ottamatta Washingtonin apua sotavankien vaihdoissa. Samaan aikaan Yhdysvaltain Euroopan joukkojen esikunta (USEUCOM) raportoi Venäjän ja Ukrainan välisen joulun tulitauon pitäneen viimeiset 24 tuntia ilman merkittäviä pitkän kantaman iskuja. Venäjän puolustusministeriö kuitenkin väittää Ukrainan rikkoneen tulitaukoa 3 210 kertaa, kun taas Ukraina ja Venäjä syyttävät toisiaan rikkomuksista. Lisäksi presidentti Trump kyseenalaisti Venäjän osallisuuden Serbian jättiräjähdyksessä.",
+      "date": "2026-12-25",
+      "time": "23:50",
+      "published_at": "2026-12-25T23:50:00",
+      "created_at": "2026-12-25T22:02:07Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-25-venalaiskone-epaillaan-loukanneen-suomen-ilmatilaa",
+      "title": "Venäläiskone epäillään loukanneen Suomen ilmatilaa Suomenlahdella joulupäivänä",
+      "summary": "Venäjän asevoimien lentokone epäillään loukanneen Suomen ilmatilaa joulupäivän iltana noin kello 21.00 Porvoon edustalla Suomenlahdella. Puolustusministeriön ja Pääesikunnan mukaan Ilmavoimien hävittäjä lähti tunnistamaan venäläiskoneen. Kemiönsaaren asukkaat raportoivat kuulleensa voimakkaita pamauksia, jotka saattoivat johtua äänivallin ylittämisestä, ja kertovat talojen tärinneen sekä ikkunoiden helisseen tapahtuman seurauksena.",
+      "date": "2026-12-25",
+      "time": "23:25",
+      "published_at": "2026-12-25T23:25:00",
+      "created_at": "2026-12-25T22:02:42Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-25-nasan-johtaja-varoittaa-avaruuden-turvallisuustilanteen",
+      "title": "Nasan johtaja varoittaa avaruuden turvallisuustilanteen heikentymisestä ja vaatii armeijan suojaa",
+      "summary": "Nasan johtaja Jared Isaacman totesi maanantaina Houstonissa, ettei matkustaminen Maan kiertoradalle tai Kuuhun ole enää turvallista ilman Yhdysvaltain avaruusvoimien suojaa. Turvallisuustilanteen heikentymisen taustalla ovat Yhdysvaltojen, Venäjän ja Kiinan kiihtynyt sotilaallinen toiminta avaruudessa. Huolestuttavia tekijöitä ovat muun muassa Yhdysvaltojen ensimmäinen kiertoradalle viety ase, Kiinan satelliitista laukaisema ohjus sekä tiedot Venäjän mahdollisista valmisteluista viedä ydinkäyttöinen ase avaruuteen.",
+      "date": "2026-12-25",
+      "time": "23:20",
+      "published_at": "2026-12-25T23:20:00",
+      "created_at": "2026-12-25T22:03:14Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-25-venalainen-h-101-risteilyohjus-rajaytettiin-hallitusti",
+      "title": "Venäläinen H-101-risteilyohjus räjäytettiin hallitusti Pyhäjärven Havukkamäen maastossa",
+      "summary": "Puolustusvoimat räjäytti perjantaina kello 18 ennen kuutta Venäjältä rajan yli tulleen, räjähdeainetta kantaneen H-101-risteilyohjuksen Pyhäjärven Havukkamäellä. Ohjus ylitti rajan Parikkalan kohdalla keskiviikkona kello 11.18 ja suuntasi kohti Haapajärven asevarikkoa, minkä jälkeen Ilmavoimien Hornet-lentäjä sai tulenavauskäskyn. Suomi on pyytänyt Venäjältä vastauksia ohjuksen taustasta ja teknisistä yksityiskohdista, mutta vastauksia ei ole vielä saatu. On epäselvää, liittyykö ohjus Vologdan alueelta Ukrainaan tehtyyn iskuun. Alueella jatkuvat edelleen tekninen tutkinta, eristys ja lentokielto.",
+      "date": "2026-12-25",
+      "time": "23:05",
+      "published_at": "2026-12-25T23:05:00",
+      "created_at": "2026-12-25T22:03:53Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-25-apua-ja-tukea-peliriippuvaisuuden-hoitoon",
       "title": "Apua ja tukea peliriippuvaisuuden hoitoon",
@@ -239,6 +299,21 @@
       "category": "Kotimaa",
       "source_names": [
         "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-25-mountain-monster-tosi-tv-tahti-jeff-headlee-on-kuollut",
+      "title": "Mountain Monster -tosi-tv-tähti Jeff Headlee on kuollut",
+      "summary": "Amerikkalainen tosi-tv-tähti Jeff Headlee on menehtynyt keskiviikkona kotonaan Beverlyssä, Ohiossa. Headleen poika Cody kertoi TMZ:lle isänsä kuolleen luonnollisiin syihin terveysongelmien seurauksena. Headlee tunnettiin erityisesti Mountain Monster -sarjasta, jossa hän toimi pääasiallisena tutkijana A.I.M.S.-ryhmässä etsien selittämättömiä olentoja Appalakkien alueella. Sarja päättyi syyskuussa 2024 kahdeksan kauden ja 79 jakson jälkeen.",
+      "date": "2026-12-25",
+      "time": "21:11",
+      "published_at": "2026-12-25T21:11:00",
+      "created_at": "2026-12-25T22:04:21Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-nasan-johtaja-varoittaa-avaruuden-turvallisuustilanteen",
+  "title": "Nasan johtaja varoittaa avaruuden turvallisuustilanteen heikentymisestä ja vaatii armeijan suojaa",
+  "summary": "Nasan johtaja Jared Isaacman totesi maanantaina Houstonissa, ettei matkustaminen Maan kiertoradalle tai Kuuhun ole enää turvallista ilman Yhdysvaltain avaruusvoimien suojaa. Turvallisuustilanteen heikentymisen taustalla ovat Yhdysvaltojen, Venäjän ja Kiinan kiihtynyt sotilaallinen toiminta avaruudessa. Huolestuttavia tekijöitä ovat muun muassa Yhdysvaltojen ensimmäinen kiertoradalle viety ase, Kiinan satelliitista laukaisema ohjus sekä tiedot Venäjän mahdollisista valmisteluista viedä ydinkäyttöinen ase avaruuteen.",
+  "created_at": "2026-12-25T22:03:14Z",
+  "date": "2026-12-25",
+  "time": "23:20",
+  "published_at": "2026-12-25T23:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_196c39c8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "23:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290875479&src=rss",
+      "text": "Nasa: Kuuhun matkustaminen ei ole enää turvallista\n– Avaruus ei ole enää se sama rauhanomainen alue kuin ennen, varoittaa Yhdysvaltain ilmailu- ja avaruusviraston (Nasa) johtaja Jared Isaacman.\nNasan johtajan mukaan astronauttien on ”mahdotonta” matkustaa Maan kiertoradalle tai Kuuhun ilman Yhdysvaltain armeijan avaruusvoimien suojelua.\n– Vaikka kuinka paljon haluaisimmekin ympäristön pysyvän rauhallisena tieteen ja tutkimuksen tähden, se ei enää pidä paikkaansa, Isaacman sanoi toimittajille maanantaina Johnson Space Centerissä, Houstonissa.\nNasan johtaja kehottaa hyväksymään tilanteen muuttuneen.\n– Meillä on astronautteja avaruudessa, jossa on nyt uhkaavia tekijöitä. Odotamme avaruusvoimien kollegoidemme pitävän meistä huolta ja suojelevan meitä.\nTaustalla on Yhdysvaltojen, Venäjän ja Kiinan sotilaallinen toiminta avaruudessa. Syyskuussa Yhdysvaltain ilmavoimaministeri Troy Meink ilmoitti maan vieneen ensimmäistä kertaa aseen maata kiertävälle radalle.\n– Ministeri on tullut julkisuuteen ja ollut hyvin avoin joistakin niistä huolestuttavista asioista, joita olemme havainneet kyseisessä ympäristössä, Isaacman sanoi.\nEtenkin Kiinan ja Yhdysvaltain välinen avaruuskilpailu on kiihtynyt. Lokakuussa Kiina laukaisi ensimmäisenä valtiona maailmassa ohjuksen satelliitista kiertoradalla.\nSaksan liittokansleri Friedrich Merz kommentoi marraskuussa huolestuneesti tietoja, joiden mukaan Venäjä valmistelisi ydinkäyttöisen aseen laukaisua avaruuteen.\nNasan johtajan lausunnoista uutisoivat esimerkiksi The Telegraph, Daily Mail ja Al Jazeera.",
+      "original_title": "Nasa: Kuuhun matkustaminen ei ole enää turvallista (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-25_196c39c8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Nasan johtajan julkisista lausunnoista ja taustoittaa niitä muiden maiden toiminnalla ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Nasan johtajan julkisista lausunnoista ja taustoittaa niitä muiden maiden toiminnalla ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "NASA",
+        "url": "https://en.wikipedia.org/wiki/NASA"
+      },
+      {
+        "title": "Jared Isaacman",
+        "url": "https://en.wikipedia.org/wiki/Jared_Isaacman"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nasan johtaja Jared Isaacman on todennut, että matkustaminen Maan kiertoradalle tai Kuuhun on mahdotonta ilman Yhdysvaltain avaruusvoimien suojelua.",
+        "Yhdysvaltain ilmavoimaministeri Troy Meink ilmoitti syyskuussa Yhdysvaltojen vieneen ensimmäistä kertaa aseen Maan kiertoradalle.",
+        "Kiina laukaisi lokakuussa ohjuksen satelliitista kiertoradalla.",
+        "Saksan liittokansleri Friedrich Merz kommentoi marraskuussa tietoja, joiden mukaan Venäjä valmistelisi ydinkäyttöisen aseen laukaisua avaruuteen.",
+        "The Telegraph, Daily Mail ja Al Jazeera ovat uutisoineet Nasan johtajan lausunnoista."
+      ],
+      "queries": [
+        "Jared Isaacman NASA space force protection",
+        "Troy Meink US Air Force weapon orbit",
+        "China satellite missile launch October",
+        "Friedrich Merz Russia nuclear space weapon",
+        "NASA leader space protection Telegraph Daily Mail Al Jazeera"
+      ],
+      "results": [
+        {
+          "title": "Jared Isaacman - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jared_Isaacman",
+          "snippet": "Jared Taylor Isaacman (born February 11, 1983) is an American billionaire entrepreneur, pilot, and commercial astronaut who has served as the 15th administrator of NASA since December 2025."
+        },
+        {
+          "title": "US base on the moon will need Space Force protection, NASA ...",
+          "url": "https://www.stripes.com/branches/space_force/2026-12-21/nasa-lunar-missions-space-force-23826570.html",
+          "snippet": "4 days ago · The U.S. Space Force will be needed to provide security for any future permanent U.S. base on the moon, NASA’s administrator said Monday."
+        },
+        {
+          "title": "NASA chief urges Space Force protection amid ‘threatening ...",
+          "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets",
+          "snippet": "3 days ago · Jared Isaacman calls for the US Space Force to protect moon missions amid observations of ‘unsettling things’ in space. NASA Administrator Jared Isaacman has said missions to the..."
+        },
+        {
+          "title": "NASA's Jared Isaacman says Space Force must protect moon base ...",
+          "url": "https://www.foxnews.com/us/nasa-chief-says-space-force-guard-lunar-base-space-grows-less-peaceful",
+          "snippet": "1 day ago · The Space Force will need to protect the U.S. presence and lunar activity on the moon as NASA makes plans for a permanent base there, agency Administrator Jared Isaacman said Monday."
+        },
+        {
+          "title": "NASA Moon base: Jared Isaacman calls for Space Force protection",
+          "url": "https://www.newsnationnow.com/space/nasa-moon-base-jared-isaacman-space-force/",
+          "snippet": "2 days ago · NASA administrator Jared Isaacman said Monday that lunar missions and a planned U.S. Moon base will need Space Force backing against adversaries. Russia and China are pursuing their own Moon missions."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tukea saavat väittämät:** Lähteet tukevat väitettä, että Nasan johtaja Jared Isaacman on vaatinut Yhdysvaltain avaruusvoimien (Space Force) suojaa Kuun missioille ja tulevalle tukikohdalle turvallisuusuhkien vuoksi.\n\n**2. Ristiriidat:** Alkuperäinen artikkeli väittää, että matkustaminen Maan kiertoradalle tai Kuuhun on ”mahdotonta” ilman suojaa. Lähteet puhuvat pikemminkin suojelun *tarpeesta* ja *tukemisesta* (backing/protection), eivät absoluuttisesta mahdottomuudesta.\n\n**3. Puuttuvat tiedot:** Lähteet painottavat erityisesti suunniteltua *pysyvää tukikohtaa* Kuussa, kun taas alkuperäinen artikkeli keskittyy yleisemmin matkustamiseen.\n\n**4. Lähteiden yhteneväisyys:** Lähteet ovat keskenään hyvin yhteneviä: kaikki vahvistavat Isaacmanin roolin Nasan johtajana ja hänen vaatimuksensa avaruusvoimien suojelusta.\n\n**5. Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja perustuu todellisiin uutisiin. Se kuitenkin dramatisoi sanavalintojaan (esim. ”ei ole enää turvallista” ja ”mahdotonta”), kun taas alkuperäiset lähteet kuvaavat tilannetta strategisena turvallisuustarpeena. Lisäksi artikkelissa mainitut yksityiskohdat aseista ja poliitikkojen kommenteista eivät käy ilmi annetuista lyhyistä katkelmista, mutta ne eivät myöskään ole ristiriidassa niiden kanssa."
+    }
+  }
+}
