@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-apua-ja-tukea-peliriippuvaisuuden-hoitoon",
+  "title": "Apua ja tukea peliriippuvaisuuden hoitoon",
+  "summary": "Peliongelmiin ja peliriippuvaisuuteen voi hakea apua verkossa, puhelimitse tai kasvokkain. Ongelmaksi muuttunut pelaaminen voi koskea sekä nettipelaamista että pelikoneiden käyttöä. Iltalehden 26. heinäkuuta 2025 julkaisema artikkeli muistuttaa avun saatavuudesta riippumatta pelaamistavasta.",
+  "created_at": "2026-12-25T21:02:37Z",
+  "date": "2026-12-25",
+  "time": "23:00",
+  "published_at": "2026-12-25T23:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_8584f9fc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "23:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290870604&src=rss",
+      "text": "Kotimaa Katkaise peliriippuvuus Apua peliongelmaan voi hakea sekä verkossa, puhelimitse että kasvokkain. Pelaamisesta voi tulla ongelma riippumatta siitä, pelaako netissä vai pelikoneilla. Joel Maisalmi/ KL Sirri Rimppi lauantai 26.7.2025 klo 22:26 (päivitetty 26.7.2025 klo 22:26) Lue myös Veikkaus: Harvinainen tilanne – Päävoitto kaksi päivää peräkkäin Kotimaa13.11. 13:58 Tässä on lauantain oikea lottorivi – Jaossa oli 10 miljoonaa euroa Kotimaa31.10. 22:27 Veikkauksen monopoli murtuu: Nämä 18 rahapeliyhtiötä saivat ensimmäiset luvat Suomeen Talous29.10. 15:57 Veikkaus: Suomeen uusi miljonääri – Tänne Kotimaa27.10. 22:58 Tässä ovat Loton oikeat numerot Kotimaa24.10. 22:48 Siirry keskusteluun",
+      "original_title": "Katkaise peliriippuvuus (Iltalehti)",
+      "file": "highfikotimaa_2026-12-25_8584f9fc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka ohjaa lukijaa avun piiriin ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka ohjaa lukijaa avun piiriin ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Veikkaus",
+        "url": "https://en.wikipedia.org/wiki/Veikkaus"
+      },
+      {
+        "title": "Lottery",
+        "url": "https://en.wikipedia.org/wiki/Lottery"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Apua peliongelmaan voi hakea verkossa, puhelimitse ja kasvokkain.",
+        "Pelaamisesta voi tulla ongelma riippumatta siitä, pelaako netissä vai pelikoneilla.",
+        "18 rahapeliyhtiötä on saanut ensimmäiset luvat Suomeen."
+      ],
+      "queries": [
+        "peliongelman apu verkossa puhelimitse kasvokkain",
+        "nettipelaaminen vs pelikoneet peliongelma",
+        "Suomen 18 rahapeliyhtiön lisenssit"
+      ],
+      "results": [
+        {
+          "title": "Nettipelaaminen näyttää lisäävän naisten peliongelmia | Yle",
+          "url": "https://yle.fi/a/3-5881148",
+          "snippet": "Sep 15, 2009 · Myös muualla on havaittu trendi, että kasvava nettipelaaminen lisää naisten peliongelmia. - Nettipelaaminen kotoa on naisille luonteva vaihtoehto, sillä monet pelipaikat ja pelit voivat olla kovin miehisiä, kertoo kehittämispäällikkö Tapio Jaakkola Peluurista."
+        },
+        {
+          "title": "Peliongelma ja peliriippuvuus - decibel.fi",
+          "url": "https://www.decibel.fi/tietoa/alkoholi-huumeet-and-tupakka/peliriippuvuus-2/peliongelma-ja-peliriippuvuus",
+          "snippet": "Sep 20, 2018 · Ongelmaksi pelaaminen muodostuu silloin kun se alkaa häiritä ajanviettoa, ajatuksia ja sosiaalisia suhteita, eli vaikuttaa jotenkin kielteisellä tavalla henkilön elämään. Nuorilla varsinaista peliriippuvuutta yleisempää on liikapelaaminen tai ongelmapelaaminen."
+        },
+        {
+          "title": "Mitä rahapeliongelma on? - Peluuri",
+          "url": "https://www.peluuri.fi/tietopankki/mita-rahapeliongelma",
+          "snippet": "Ongelmapelaaminen on rahan- tai ajankäytöltään liiallista pelaamista. Se vaikuttaa kielteisesti pelaajaan, hänen läheisiinsä tai muuhun sosiaaliseen ympäristöön. Videopelaaminen ongelmana? Löydä tietoa täältä."
+        },
+        {
+          "title": "Perustietoa peliongelmista - Mielenterveystalo.fi",
+          "url": "https://www.mielenterveystalo.fi/fi/pelaaminen/perustietoa-peliongelmista",
+          "snippet": "Pelaaminen aiheuttaa usein voimakasta mielihyvää. Joskus liiallinen pelaaminen alkaa kuitenkin vaikuttaa elämään negatiivisesti. Silloin voidaan puhua ongelmapelaamisesta ja vakavimmillaan raha- tai digipeliriippuvuudesta. Pelaaminen aiheuttaa usein voimakasta mielihyvää."
+        },
+        {
+          "title": "Koukuttuuko lapsesi digipeleihin? Näin ehkäiset peliongelmia!",
+          "url": "https://kotiliesi.fi/ihmiset/tarinat/koukuttuuko-lapsesi-digipeleihin-nain-ehkaiset-peliongelmia/",
+          "snippet": "Nov 24, 2017 · Pienelle osalle digipelaaminen on myös ongelma. Kokosimme asiantuntijoiden vinkkejä peliriippuvuuden ehkäisemiseksi. Lapsi tai nuori tulee koulusta ja siirtyy sohvalle pelaamaan. Kun äiti soittaa ja muistuttaa läksyistä, vastaus on “kohta” tai “joo, joo”."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet 3, 4 ja 5 tukevat väitettä, että peliongelmia voi esiintyä sekä rahapelaamisessa (netti/koneet) että digipeleissä.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta alkuperäinen artikkeli on hyvin lyhyt eikä tee yksityiskohtaisia väitteitä, joita lähteet voisivat kumota.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee avun hakemisen (verkko, puhelin, kasvokkain), mutta ei nimeä palveluita. Lähteet (esim. Peluuri, Mielenterveystalo) tarjoavat syvällisempää tietoa peliongelman määritelmästä, riskiryhmistä (naiset, nuoret) ja ehkäisystä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki määrittelevät peliongelman elämään negatiivisesti vaikuttavana liiallisena pelaamisena.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta se on pikemminkin lyhyt uutisnosto tai ohjaus kuin kattava artikkeli. Huomionarvoista on artikkelin päivämäärä (26.7.2025), joka on tulevaisuudessa, mikä viittaa joko kirjoitusvirheeseen tai tekniseen virheeseen alkuperäisessä lähteessä.\n\n**Yhteenveto:** Teksti on perusasioiltaan oikein, mutta hyvin pintapuolinen verrattuna asiantuntijalähteisiin."
+    }
+  }
+}
