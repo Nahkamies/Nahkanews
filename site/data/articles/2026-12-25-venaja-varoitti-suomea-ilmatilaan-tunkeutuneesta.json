@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-venaja-varoitti-suomea-ilmatilaan-tunkeutuneesta",
+  "title": "Venäjä varoitti Suomea ilmatilaan tunkeutuneesta ohjuksesta ja vastasi viranomaisten tiedusteluihin",
+  "summary": "Pietarin aluelennonjohto varoitti Suomen viranomaisia tunnistamattomasta kohteesta, joka osoittautui Venäjältä Laatokan suunnasta tulleeksi H-101-ohjukseksi. Ohjus ylitti rajan Parikkalan lähistöllä ja se ammuttiin alas Pyhäjärvellä. Ilmavoimien komentaja kenraalimajuri Timo Herranen ja Rajavartiolaitoksen päällikkö vara-amiraali Markku Hassinen kertoivat perjantaina, että Suomi on saanut Venäjältä ensimmäiset vastaukset tapauksen tutkintaan liittyen. Osapuolet ovat pitäneet yhteyttä viimeisimpänä perjantaina.",
+  "created_at": "2026-12-25T15:06:46Z",
+  "date": "2026-12-25",
+  "time": "16:10",
+  "published_at": "2026-12-25T16:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_ebddf69f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "16:10",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290784518&src=rss",
+      "text": "Pietarin aluelennonjohto varoitti Suomea siitä, että Venäjän puolelta on tulossa tunnistamaton kohde Suomean ilmatilaan, Ilmavoimien komentaja, kenraalimajuri Timo Herranen kertoi viranomaisten yhteisessä tiedotustilaisuudessa perjantaina.\nHerrasen mukaan Pyhäjärvellä alas ammuttu H-101-ohjus tuli Venäjältä Laatoka suunnalta ja ylitti rajan Parikkalan lähistöllä.\nViranomaiset ovat jatkaneet tapauksen tutkintaa koko joulun, ja Rajavartiolaitoksen päällikön, vara-amiraali Markku Hassisen mukaan ensimmäiset vastaukset Venäjältä on saatu. Tarkempia yksityiskohtia viestienvaihdosta ei kerrota.\nVenäjä ja Suomi ovat pitäneet yhteyttä viimeksi tänään perjantaina.",
+      "original_title": "Venäjä varoitti Suomen viranomaisia ohjuksesta, ensimmäiset vastaukset Venäjältä saatu (Yle)",
+      "file": "highfikotimaa_2026-12-25_ebddf69f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti viranomaisten tiedotustilaisuuden faktoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti viranomaisten tiedotustilaisuuden faktoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pietarin aluelennonjohto varoitti Suomea tunnistamattomasta kohteesta, joka oli tulossa Suomen ilmatilaan.",
+        "Pyhäjärvellä alas ammuttu H-101-ohjus tuli Venäjältä Laatokan suunnalta ja ylitti rajan Parikkalan lähistöllä.",
+        "Rajavartiolaitos on saanut ensimmäiset vastaukset Venäjältä ohjustapaukseen liittyen.",
+        "Venäjä ja Suomi ovat pitäneet yhteyttä perjantaina."
+      ],
+      "queries": [
+        "Pietarin aluelennonjohto tunnistamaton kohde Suomi",
+        "H-101 ohjus Pyhäjärvi Venäjä",
+        "Rajavartiolaitos Venäjä ohjustapaus vastaukset",
+        "Suomi Venäjä yhteydenpito perjantai ohjus"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

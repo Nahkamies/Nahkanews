@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-rajavartiolaitos-julkaisi-kuvia-pihtipudalta-loytyneesta",
+  "title": "Rajavartiolaitos julkaisi kuvia Pihtipudalta löytyneestä venäläisestä risteilyohjuksesta",
+  "summary": "Rajavartiolaitos on julkaissut 24. joulukuuta 2026 ilmasta otettuja kuvia Pihtipudalta löytyneen venäläisen risteilyohjuksen putoamispaikasta ja itse ohjuksesta. Kyseessä on Naton nimikkeen AS-23 ”Kodiak” (venäläinen H-101) mukainen lentokoneesta laukaistava ohjus, joka on noin 7,45 metriä pitkä ja painaa laukaisuhetkellä 2 300–2 400 kilogrammaa. Ohjuksen kantama on arvioitu olevan 2 500–4 500 kilometriä ja sen huippunopeus noin 955 km/h. Ohjus on suunniteltu välttämään tutkajärjestelmiä lentämällä matalalla, ja se voi kantaa 450 kilogrammaa räjähdysainetta.",
+  "created_at": "2026-12-25T15:03:07Z",
+  "date": "2026-12-25",
+  "time": "16:45",
+  "published_at": "2026-12-25T16:45:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka",
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfipolitiikka_2026-12-25_3850c80b.txt",
+    "highfikotimaa_2026-12-25_da9bae15.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-25",
+      "time": "16:45",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290791684&src=rss",
+      "text": "Viranomaiset julkaisivat uusia kuvia Pihtiputaalta löytyneestä venäläisestä risteilyohjuksesta. Kuvista näkyy, miltä ohjus ja löytöpaikka näyttävät\nUutinen päivittyy\nViranomaiset julkaisivat uusia kuvia Pihtipudalta löytyneestä venäläisestä risteilyohjuksesta. Kuvista näkyy, miltä ohjus ja löytöpaikka näyttävät",
+      "original_title": "Rajavartiolaitos julkaisi kuvan alas ammutusta venäläisestä risteilyohjuksesta (Yle)",
+      "file": "highfipolitiikka_2026-12-25_3850c80b.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "16:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290787805&src=rss",
+      "text": "Tässä on alas ammuttu venäläisohjus – Kuva julki\nRajavartiolaitos on julkaissut tuoreen kuvan venäläisohjuksen putoamispaikasta. Kuva on taltioitu ilmasta 24. joulukuuta 2026 osana tutkintaa, tiedotteessa kerrotaan.\nNaton nimitys ohjukselle on AS-23 ”Kodiak”, ja Venäjän nimitys on H-101. Iltalehti kertoi aiemmin kuvan mukaisen risteilyohjuksen strategisista tiedoista seuraavaa: ohjukseen mahtuu 450 kilogrammaa räjähdysainetta. Risteilyohjus kantaa tavanomaista taistelukärkeä, joka voidaan varustaa räjähde-, läpäisy- tai rypäleammuskärjellä.\nLentokoneesta laukaistava H-101 on 7,45 metriä pitkä, ja laukaisuhetkellä se painaa 2 300–2 400 kilogrammaa.\nTeknisten tietojen mukaan ohjus pystyy lentämään 2 500–2 800 kilometrin matkan. Venäjän puolustusministeriön vahvistamattomien raporttien mukaan ohjuksen enimmäiskantama on 4 500 kilometriä. Sen huippunopeus on 0,78 machia eli noin 955 kilometriä tunnissa.\nKyseinen ohjus on suunniteltu läpäisemään ilmapuolustusjärjestelmät lentämällä matalalla ja maastonmuotoja seuraten, jotta se voi välttää tutkajärjestelmiä.\nTekniset tiedot on kerätty yhdysvaltalaisen ajatushautomon Center for Strategic and International Studies (CSIS) verkkosivuilta.",
+      "original_title": "Tässä on alas ammuttu venäläisohjus – Kuva julki (Iltalehti)",
+      "file": "highfikotimaa_2026-12-25_da9bae15.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti viranomaistiedotteesta ja esittää teknisiä faktoja ohjukseen liittyen ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti viranomaistiedotteesta ja esittää teknisiä faktoja ohjukseen liittyen ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Kodiak",
+        "url": "https://en.wikipedia.org/wiki/Kodiak"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Rajavartiolaitos on julkaissut kuvan Pihtipudalta löytyneen venäläisen risteilyohjuksen putoamispaikasta.",
+        "Kuva putoamispaikasta on taltioitu ilmasta 24. joulukuuta 2026.",
+        "Ohjuksen Naton nimitys on AS-23 ”Kodiak” ja Venäjän nimitys H-101.",
+        "H-101-ohjus on 7,45 metriä pitkä ja painaa laukaisuhetkellä 2 300–2 400 kilogrammaa.",
+        "Ohjuksen huippunopeus on 0,78 machia eli noin 955 kilometriä tunnissa."
+      ],
+      "queries": [
+        "Rajavartiolaitos Pihtiputki venäläinen risteilyohjus",
+        "Pihtiputki ohjus putoamispaikka 24. joulukuuta 2026",
+        "AS-23 Kodiak H-101 missile",
+        "H-101 missile specifications weight length",
+        "H-101 missile top speed mach"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

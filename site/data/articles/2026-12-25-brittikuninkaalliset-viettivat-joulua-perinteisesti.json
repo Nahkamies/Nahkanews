@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-brittikuninkaalliset-viettivat-joulua-perinteisesti",
+  "title": "Brittikuninkaalliset viettivät joulua perinteisesti Sandringhamissa",
+  "summary": "Brittikuninkaalliset osallistuivat joulupäivän jumalanpalvelukseen Sandringhamissa, jossa mukana oli myös perinteiden ensikertalainen, viisivuotias Lucas Tindall. Kuningatar Camilla puuttui tilaisuudesta sairastumisen vuoksi, mutta muut perheenjäsenet tervehtivät kirkon ulkopuolella odottaneita kansalaisia. Walesin prinsessa Catherine oli yleisön keskuudessa erityisen suosittu yhteiskuvien kohteena.",
+  "created_at": "2026-12-25T15:02:12Z",
+  "date": "2026-12-25",
+  "time": "16:55",
+  "published_at": "2026-12-25T16:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_37a011b9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "16:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290792927&src=rss",
+      "text": "Kuninkaalliset\nTältä näytti brittikuninkaallisten jouluperinne – Mukana ensikertalainen\nBrittikuninkaalliset viettävät joulua perinteisin menoin.\nBrittikuninkaallisten jouluperinteisiin kuuluu joulukirkko Sandringhamissa. Kuningatar Camillaa ei kirkossa nähty sairastumisen vuoksi. Muut kuninkaalliset sen sijaan osallistuivat joulupäivän jumalanpalvelukseen.\nKuninkaallisten joukossa oli myös yksi ensikertalainen, nimittäin kuningashuoneen nuorin jäsen Lucas Tindall, 5. Lucas on Zara ja Mike Tindallin kuopus. Charlesin sisko Anne on Lucasin isoäiti.\nLucas piti isäänsä tiukasti kädestä kiinni matkalla joulukirkkoon.\nKävelyreitin varrella ja kirkon ulkopuolella oli paljon kansalaisia tervehtimässä kuninkaallisia, antamassa lahjoja sekä tietenkin pyytämässä yhteiskuviin. Daily Mailin mukaan Walesin prinsessa Catherine oli kaikista halutuinta selfieseuraa.",
+      "original_title": "Tältä näytti britti­kuninkaallisten jouluperinne – Mukana ensi­kertalainen (Iltalehti)",
+      "file": "highfiviihde_2026-12-25_37a011b9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti julkisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti julkisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Sandringham House",
+        "url": "https://en.wikipedia.org/wiki/Sandringham_House"
+      },
+      {
+        "title": "Zara Tindall",
+        "url": "https://en.wikipedia.org/wiki/Zara_Tindall"
+      },
+      {
+        "title": "Mike Tindall",
+        "url": "https://en.wikipedia.org/wiki/Mike_Tindall"
+      },
+      {
+        "title": "Mike Tindall (footballer)",
+        "url": "https://en.wikipedia.org/wiki/Mike_Tindall_(footballer)"
+      },
+      {
+        "title": "Finlandia (candy)",
+        "url": "https://en.wikipedia.org/wiki/Finlandia_(candy)"
+      },
+      {
+        "title": "Catherine of Pomerania, Countess Palatine of Neumarkt",
+        "url": "https://en.wikipedia.org/wiki/Catherine_of_Pomerania,_Countess_Palatine_of_Neumarkt"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Brittikuninkaalliset osallistuivat joulupäivän jumalanpalvelukseen Sandringhamissa.",
+        "Kuningatar Camilla ei osallistunut joulukirkkoon sairastumisen vuoksi.",
+        "Lucas Tindall osallistui joulukirkkoon ensimmäistä kertaa.",
+        "Lucas Tindall on Zara ja Mike Tindallin poika sekä prinsessa Annen lapsenlapsi.",
+        "Daily Mailin mukaan Walesin prinsessa Catherine oli kansalaisten haluimin selfiekumppani."
+      ],
+      "queries": [
+        "British royal family Sandringham Christmas service",
+        "Queen Camilla missing Sandringham Christmas service illness",
+        "Lucas Tindall first Sandringham Christmas service",
+        "Lucas Tindall Zara Mike Tindall Princess Anne",
+        "Princess Catherine most requested selfie partner Daily Mail"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

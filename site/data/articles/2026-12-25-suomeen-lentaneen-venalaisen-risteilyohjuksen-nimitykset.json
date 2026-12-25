@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-suomeen-lentaneen-venalaisen-risteilyohjuksen-nimitykset",
+  "title": "Suomeen lentäneen venäläisen risteilyohjuksen nimitykset johtuvat erilaisesta translitteroinnista",
+  "summary": "Suomen valtiojohto ja viranomaiset ovat käyttäneet aatonaattona Suomeen lentäneestä venäläisestä risteilyohjuksesta nimitystä Kh-101, kun taas Ilta-Sanomat on käyttänyt muotoa H-101. Kyseessä on sama ohjusmalli, ja nimityserot johtuvat kyrillisten kirjainten translitteroinnista latinalaisiksi aakkosiksi: venäjän kielen kirjain ”х” kirjoitetaan suomeksi h-kirjaimella ja englanniksi tyypillisesti kh-yhdistelmällä.",
+  "created_at": "2026-12-25T15:04:49Z",
+  "date": "2026-12-25",
+  "time": "16:35",
+  "published_at": "2026-12-25T16:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_2dac4c4e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "16:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290789271&src=rss",
+      "text": "Suomen valtiojohto ja viranomaiset käyttivät aatonaattona Suomeen lentäneestä, erittäin todennäköisesti venäläisestä risteilyohjuksesta perjantaina tiedotustilaisuudessa nimeä Kh-101.\nIlta-Sanomat on alkanut käyttää jutuissaan mallinimeä H-101 noudattaakseen suomenkielistä translitterointikäytäntöä. Kyseessä ei ole eri ohjus vaan vain erilainen kirjoitustapa.\nTranslitteroinnissa on kyse toisen kirjoitusjärjestelmän, tässä tapauksessa kyrillisten kirjainten siirtämisestä latinalaisiksi kirjaimiksi.\nKaksi eroavaa nimitystä johtuvat venäjän kielen erilaisesta translitteroinnista eri kielille. Venäjän kielessä ohjuksen nimi on Х-101. Venäjän kirjain ”х” translitteroidaan suomeksi h ja englanniksi yleensä kh.\nVenäläinen х äännetään vahvana ”hoona”, ja useissa kielissä se translitteroidaan kirjainyhdistelmällä kh tai ch. Siitä johtuvat myös viranomaisten ja median käyttämät erilaiset nimitykset ohjuksesta.",
+      "original_title": "H-101 vai Kh-101? Tämä on Suomeen todennäköisesti lentäneen ohjuksen nimi (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_2dac4c4e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi tapahtumasta, vaan pureutuu taustoittamaan ja selittämään kielellistä eroa ja translitterointikäytäntöjä eri nimitysten taustalla.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi tapahtumasta, vaan pureutuu taustoittamaan ja selittämään kielellistä eroa ja translitterointikäytäntöjä eri nimitysten taustalla."
+    },
+    "wikipedia": [
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      },
+      {
+        "title": "ZIS-101",
+        "url": "https://en.wikipedia.org/wiki/ZIS-101"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomen valtiojohto ja viranomaiset käyttivät tiedotustilaisuudessa nimeä Kh-101 ohjuksesta, joka lensi Suomeen perjantaina.",
+        "Kyseessä oli erittäin todennäköisesti venäläinen risteilyohjus.",
+        "Ilta-Sanomat käyttää jutuissaan mallinimeä H-101.",
+        "H-101 ja Kh-101 viittaavat samaan ohjukseen, mutta ovat eri translitterointitapoja venäjänkielisestä nimestä Х-101.",
+        "Venäjän kielen kirjain ”х” translitteroidaan suomeksi h-kirjaimeksi ja englanniksi yleensä kh-yhdistelmäksi."
+      ],
+      "queries": [
+        "Kh-101 ohjus Suomi perjantai",
+        "Venäjä Kh-101 risteilyohjus",
+        "Kh-101 vs H-101 missile",
+        "translitterointi venäjä h kh suomi englanti"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

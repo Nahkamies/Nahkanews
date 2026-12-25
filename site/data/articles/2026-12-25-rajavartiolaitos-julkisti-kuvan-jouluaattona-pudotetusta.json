@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-rajavartiolaitos-julkisti-kuvan-jouluaattona-pudotetusta",
+  "title": "Rajavartiolaitos julkisti kuvan jouluaattona pudotetusta venäläisestä H-101-risteilyohjuksesta",
+  "summary": "Rajavartiolaitos on julkaissut ilmasta otetun kuvan Pyhäjärven Havukkamäellä sijaitsevasta putoamispaikasta, jossa Ilmavoimien Hornet-hävittäjän alas ampuma venäläinen H-101-risteilyohjus sijaitsee. Ohjus putosi jouluaattona lumiseen metsään alueelle, jossa se ei aiheuttanut vaaraa sivullisille. Rajavartiolaitoksen päällikkö Markku Hassisen mukaan ohjus on pysynyt suurelta osin yhtenä kappaleena, minkä vuoksi se on edelleen vaarallinen ja vaatii raivaustyötä ennen siirtämistä. Ohjuksen räjähdekuorma voi olla jopa 400 kiloa, ja se pyritään tekemään vaarattomaksi joulupäivän aikana.",
+  "created_at": "2026-12-25T15:03:58Z",
+  "date": "2026-12-25",
+  "time": "16:40",
+  "published_at": "2026-12-25T16:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_78cb9ac0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "16:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290790196&src=rss",
+      "text": "Rajavartiolaitos julkaisi kuvan todennäköisen ohjuksen putoamispaikasta jouluaattona. Ohjus on pudonnut lumiseen metsään. Ilmavoimat ampui sen alas alueella, jossa se ei aiheuttanut merkittävää vaaraa sivullisille.\nKuvassa näkyy, että ohjus on päätynyt lumiseen metsään. Kuva on otettu torstaina ilmasta käsin.\nOhjus on yhä perjantaina Pyhäjärven Havukkamäellä, jossa se pyritään tekemään vaarattomaksi joulupäivän aikana. Ohjus on tiettävästi venäläinen H-101-risteilyohjus.\nLue lisää: Tällainen on Suomessa pudotettu venäläisohjus – ”Tämän vuosituhannen ase”\nTämänhetkisten tietojen mukaan ohjus on pysynyt suurelta osin yhtenä kappaleena. Näin siitä huolimatta, vaikka Ilmavoimien Hornet ampui sen alas.\n– Merkittävä osa siitä ohjuksesta on edelleenkin yhdessä kasassa. Joten voidaan todeta, että se on edelleenkin vaarallinen, minkä vuoksi sen siirtäminen ei ole mahdollista ilman raivaamistyötä, Rajavartiolaitoksen päällikkö Markku Hassinen sanoi tiedotustilaisuudessa perjantaina.\nSuomeen keskiviikkona kantautuneessa H-101-venäläisohjuksessa on räjähteitä. Tarkka määrä ei ole tiedossa. Ilmavoimien komentajan Timo Herrasen mukaan H-101-tyypin ohjus voi kantaa satojen kilojen, jopa neljänsadan kilon räjähdekuormaa.",
+      "original_title": "Ensimmäinen kuva ohjuksesta julki (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-25_78cb9ac0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu viranomaistiedotteisiin ja suoriin lainauksiin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu viranomaistiedotteisiin ja suoriin lainauksiin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Rajavartiolaitos julkaisi kuvan jouluaattona pudonneen ohjuksen putoamispaikasta.",
+        "Ohjus on pudonnut Pyhäjärven Havukkamäelle lumiseen metsään.",
+        "Ilmavoimien Hornet-hävittäjä ampui ohjuksen alas.",
+        "Ohjus on tyypiltään venäläinen H-101-risteilyohjus.",
+        "Ohjus on pysynyt suurelta osin yhtenä kappaleena ja sisältää räjähteitä."
+      ],
+      "queries": [
+        "Rajavartiolaitos ohjus Pyhäjärvi Havukkamäki",
+        "Hornet-hävittäjä ampui ohjuksen alas",
+        "venäläinen H-101-risteilyohjus",
+        "H-101 cruise missile explosives status"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

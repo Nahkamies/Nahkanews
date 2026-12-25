@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-puolustusvoimat-raivaa-pudotetun-ohjuksen-pyhajarvella-25",
+  "title": "Puolustusvoimat raivaa pudotetun ohjuksen Pyhäjärvellä 25. joulukuuta",
+  "summary": "Puolustusvoimat raivaa 25.12.2026 illan kuluessa Pyhäjärven Havukkamäen alueelle 23.12.2026 pudotetun ohjuksen. Poliisi ja Puolustusvoimat eristävät alueen, ja siellä on voimassa lentokielto. Raivaus toteutetaan räjäyttämällä, mikä voi aiheuttaa kovaa ääntä, mutta syrjäisen sijainnin vuoksi operaatio ei aiheuta vaaraa sivullisille. Tilanteen päättymisestä ilmoitetaan uudella tiedotteella.",
+  "created_at": "2026-12-25T15:07:38Z",
+  "date": "2026-12-25",
+  "time": "16:10",
+  "published_at": "2026-12-25T16:10:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-25_5b037ef3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-25",
+      "time": "16:10",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3290783873&src=rss",
+      "text": "Puolustusvoimat suorittaa 23.12.2026 Pyhäjärvelle Havukkamäen alueelle pudotetun ohjuksen raivaamisen 25.12.2026 illan kuluessa. Poliisi eristää alueen yhdessä Puolustusvoimien kanssa. Eristetyn alueen sisäpuolelle ei saa mennä. Alueella on myös lentokielto. Kohde on syrjäisellä alueella, eikä raivaamisesta muodostu vaaraa sivullisille. Raivaaminen toteutetaan räjäyttämällä, joten alueelta voi kuulua kovaa ääntä. Kun tilanne on ohi, annetaan asiasta uusi tiedote.\nOulun poliisilaitos\nVarningsmeddelande. Försvarsmakten utför röjning av den 23.12.2026 nedskjutna missilen i Pyhäjärvi Havukkamäki området i dag den 25.12.2026 under kvällen. Polisen spärrar av området i samarbete med försvarsmakten. Det är förbjudet att vistas i det avspärrade området. På området gäller även flygförbud. Platsen finns i ett avlägset område, och orsakar ingen fara för utomstående. Röjningen utförs genom sprängning, vilket kan orsaka hårt ljud från området. När situationen är över ges ett nytt meddelande.\nPolisinrättningen i Uleåborg.",
+      "original_title": "Vaaratiedote Keski-Suomeen ja Pohjois-Pohjanmaalle (Yle)",
+      "file": "highfikeskisuomi_2026-12-25_5b037ef3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen viranomaistiedote, joka välittää ajankohtaista ja käytännönläheistä tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen viranomaistiedote, joka välittää ajankohtaista ja käytännönläheistä tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "2026 in Finland",
+        "url": "https://en.wikipedia.org/wiki/2026_in_Finland"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "The Missile",
+        "url": "https://en.wikipedia.org/wiki/The_Missile"
+      },
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Puolustusvoimat raivaa 25.12.2026 illan kuluessa Pyhäjärven Havukkamäen alueelle pudotetun ohjuksen.",
+        "Ohjus putosi alueelle 23.12.2026.",
+        "Poliisi ja Puolustusvoimat eristävät raivausalueen.",
+        "Alueella on voimassa lentokielto.",
+        "Raivaaminen toteutetaan räjäyttämällä."
+      ],
+      "queries": [
+        "Puolustusvoimat Pyhäjärvi Havukkamäki ohjus 2026",
+        "ohjus putosi Pyhäjärvi Havukkamäki 23.12.2026",
+        "Pyhäjärvi Havukkamäki lentokielto raivausalue",
+        "Puolustusvoimat ohjuksen räjäyttäminen Pyhäjärvi 2026"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

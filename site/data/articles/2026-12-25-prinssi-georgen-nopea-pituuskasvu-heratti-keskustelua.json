@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-prinssi-georgen-nopea-pituuskasvu-heratti-keskustelua",
+  "title": "Prinssi Georgen nopea pituuskasvu herätti keskustelua sosiaalisessa mediassa joulun juhlan aikana",
+  "summary": "Brittiläiset kuninkaalliset viettivät joulupäivää perinteisessä jumalanpalveluksessa, josta kuningatar Camilla jäi poissa flunssan vuoksi. Tilaisuudessa otetut kuvat herättivät sosiaalisessa mediassa, erityisesti X-palvelussa, laajaa keskustelua 13-vuotiaan prinssi Georgen huomattavasta pituuskasvusta. Kommentoijat huomioivat pojan lähestyvän isänsä prinssi Williamin pituutta ja vitsailivat kasvupyrähdyksen vaikutuksista kuninkaallisten räätäleihin sekä Georgen Eton-koulun ruokailuun.",
+  "created_at": "2026-12-25T15:02:37Z",
+  "date": "2026-12-25",
+  "time": "16:45",
+  "published_at": "2026-12-25T16:45:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_129ca5d5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "16:45",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3290791558&src=rss",
+      "text": "Brittikuninkaalliset viettivät joulupäivää perinteisissä merkeissä käymällä jumalanpalveluksessa.\nPerhe edusti vajaalla miehityksellä, sillä Independent-lehden mukaan kuningatar Camilla on sairastunut flunssaan. Hän jätti päivän menot sairauden vuoksi väliin.\nMatkan varrella perhe tervehti kansalaisia. Tilaisuudesta otetuissa kuvissa monien huomio on kiinnittynyt pituutta roimasti hujahtaneeseen prinssi Georgeen. 13-vuotias Catherinen ja Williamin esikoinen lähentelee jo isänsä pituutta.\nAsia on herättänyt keskustelua muun muassa X:ssä.\n– Miten pitkä prinssi George on? eräs ihmettelee.\n– Tämä on viimeinen vuosi, kun prinssi William on perheen pisin. Prinssi George on jo pidempi kuin prinsessa Catherine, joku arvioi.\n– Prinssi George on 13-vuotias ja saavuttaa nopeasti 190-senttistä isäänsä. Hänestä tulee vielä todella pitkä, epäillään kommenteissa.\nJoku on julkaissut somessa rinnakkain kuvan tältä päivältä ja toisen kuvan huhtikuulta. George tosiaan näyttää kasvaneen pituutta runsaasti. Muutamat kommentoijat ihmettelevät pituuskasvua todella.\n– Mitä ihmettä hänelle syötetään Etonissa? eräs vitsailee viitaten Georgen kouluun.\n– George pitää kuninkaallisten räätälin kiireisenä kasvupyrähdyksillään.",
+      "original_title": "Prinssi Georgen muuttunut ulkonäkö ällistyttää somessa (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-25_129ca5d5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti julkisesta tapahtumasta ja sosiaalisen median reaktioista ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti julkisesta tapahtumasta ja sosiaalisen median reaktioista ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Prince",
+        "url": "https://en.wikipedia.org/wiki/Prince"
+      },
+      {
+        "title": "Finland–United Kingdom relations",
+        "url": "https://en.wikipedia.org/wiki/Finland%E2%80%93United_Kingdom_relations"
+      },
+      {
+        "title": "Catherine of Pomerania, Countess Palatine of Neumarkt",
+        "url": "https://en.wikipedia.org/wiki/Catherine_of_Pomerania,_Countess_Palatine_of_Neumarkt"
+      },
+      {
+        "title": "Independent politician",
+        "url": "https://en.wikipedia.org/wiki/Independent_politician"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      },
+      {
+        "title": "Eton College",
+        "url": "https://en.wikipedia.org/wiki/Eton_College"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Brittikuninkaalliset kävivät joulupäivän jumalanpalveluksessa.",
+        "Kuningatar Camilla jätti joulupäivän menot väliin flunssan vuoksi.",
+        "Prinssi George on 13-vuotias.",
+        "Prinssi George käy koulua Etonissa.",
+        "Sosiaalisessa mediassa on keskusteltu prinssi Georgen pituuskasvusta."
+      ],
+      "queries": [
+        "British royal family Christmas Day service",
+        "Queen Camilla Christmas Day absence flu",
+        "Prince George age",
+        "Prince George Eton College",
+        "Prince George height social media discussion"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

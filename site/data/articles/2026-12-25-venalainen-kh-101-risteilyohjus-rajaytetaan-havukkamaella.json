@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-venalainen-kh-101-risteilyohjus-rajaytetaan-havukkamaella",
+  "title": "Venäläinen Kh-101-risteilyohjus räjäytetään Havukkamäellä perjantai-iltana",
+  "summary": "Pelastuslaitos on julkaissut vaaratiedotteen keskiviikkona Havukkamäellä ammuttua venäläistä Kh-101-risteilyohjusta koskien. Puolustusvoimat raivaavat ohjuksen alueelta räjäyttämällä perjantai-illan kuluessa, minkä vuoksi alueelta voi kuulua kovaa ääntä. Poliisi ja Puolustusvoimat eristävät kohteen ja alueella on voimassa lentokielto. Ohjus sijaitsee syrjäisellä alueella, eikä raivausoperaatio aiheuta vaaraa sivullisille. Sisäministeriön varautumisjohtaja Jussi Korhonen totesi, ettei vaaratiedotetta annettu heti keskiviikkona, koska uhka ei tuolloin edellyttänyt väestön varoittamista.",
+  "created_at": "2026-12-25T15:04:25Z",
+  "date": "2026-12-25",
+  "time": "16:35",
+  "published_at": "2026-12-25T16:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_39cde641.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "16:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290788723&src=rss",
+      "text": "Vaaratiedote: Venäläisohjus räjähtää pian\nPelastuslaitos julkaisi vaaratiedotteen liittyen Havukkamäellä keskiviikkona ammuttuun venäläiseen Kh-101-risteilyohjukseen.\nTiedotteessa kerrotaan, että puolustusvoimat raivaa ohjuksen pois alueelta perjantai-illan kuluessa.\n– Poliisi eristää alueen yhdessä Puolustusvoimien kanssa. Eristetyn alueen sisäpuolelle ei saa mennä. Alueella on myös lentokielto.\nOhjus on syrjäisellä alueella, eikä sen raivaaminen aiheuta vaaraa sivullisille. Kohde raivataan räjäyttämällä, joten alueelta voi kuulua kovaa ääntä.\nAsiasta annetaan uusi tiedote, kun tilanne on ohi. Pelastuslaitoksen vaaratiedote julkaistiin pelastuslaitoksen verkkosivuilla.\nSisäministeriön siviilivalmiusyksikön varautumisjohtaja Jussi Korhonen kertoi Iltalehdelle keskiviikkona, miksi epäillystä droonista tai ohjuksesta ei annettu tällöin vaaratiedotetta.\nKorhosen mukaan tämä johtui siitä, että sisäministeriön pelastusviranomaiset arvioivat Puolustusvoimilta saadun tiedon uhkasta sellaiseksi, ettei se edellyttänyt väestön varoittamista.",
+      "original_title": "Vaaratiedote: Venäläisohjus räjäytetään kohta (Iltalehti)",
+      "file": "highfikotimaa_2026-12-25_39cde641.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi viranomaistiedotteesta ja sisältää suoria lainauksia ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi viranomaistiedotteesta ja sisältää suoria lainauksia ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      },
+      {
+        "title": "Fireboat",
+        "url": "https://en.wikipedia.org/wiki/Fireboat"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Jussi Jääskeläinen",
+        "url": "https://en.wikipedia.org/wiki/Jussi_J%C3%A4%C3%A4skel%C3%A4inen"
+      },
+      {
+        "title": "Ministry of the Interior (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Ministry_of_the_Interior_(Finland)"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "2026 in Finland",
+        "url": "https://en.wikipedia.org/wiki/2026_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Havukkamäellä ammuttiin keskiviikkona venäläinen Kh-101-risteilyohjus.",
+        "Puolustusvoimat raivaavat ohjuksen pois alueelta perjantai-illan kuluessa.",
+        "Poliisi ja Puolustusvoimat eristävät alueen ja alueella on lentokielto.",
+        "Ohjus raivataan räjäyttämällä.",
+        "Sisäministeriön siviilivalmiusyksikön varautumisjohtaja Jussi Korhonen kertoi Iltalehdelle, ettei vaaratiedotetta annettu keskiviikkona, koska uhka ei edellyttänyt väestön varoittamista."
+      ],
+      "queries": [
+        "Kh-101 cruise missile shot down Havukkamäki",
+        "Finnish Defence Forces missile clearance Havukkamäki",
+        "Havukkamäki flight ban police Defence Forces",
+        "Jussi Korhonen Ministry of Interior emergency alert"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
