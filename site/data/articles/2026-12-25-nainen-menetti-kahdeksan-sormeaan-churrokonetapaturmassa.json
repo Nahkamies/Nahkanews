@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-nainen-menetti-kahdeksan-sormeaan-churrokonetapaturmassa",
+  "title": "Nainen menetti kahdeksan sormeaan churrokonetapaturmassa Pariisin joulumarkkinoilla",
+  "summary": "Pariisin Champs-Elysees’n joulumarkkinoilla työskennellyt nainen menetti 22. joulukuuta kahdeksan sormeaan, kun churro-koneen turvamekanismi petti puhdistuksen aikana ja taikinasekoitin käynnistyi. Nainen kuljetettiin sairaalaan kriittisessä tilassa, mutta hän ei ole hengenvaarassa. Pariisin syyttäjänvirasto on aloittanut tapauksesta rikostutkinnan, ja asiassa epäillään työpaikalla tapahtunutta vammantuottamusta.",
+  "created_at": "2026-12-25T05:05:45Z",
+  "date": "2026-12-25",
+  "time": "06:05",
+  "published_at": "2026-12-25T06:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-25_d1809b78.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-25",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3290652218&src=rss",
+      "text": "Joulumarkkinoilla työskennellyt nainen menetti kahdeksan sormeaan Pariisissa, kertoo Le Parisien.\nOnnettomuus sattui 22. joulukuuta Champs-Elysees’n joulumarkkinoilla. Nainen työskenteli kojussa, jossa myytiin donitseja ja churroja.\nLe Parisienin mukaan nainen oli puhdistamassa churrokonetta, kun sen turvamekanismi petti ja taikinasekoitin käynnistyi. Naisen sormet leikkautuivat irti peukaloita lukuun ottamatta.\nNainen kuljetettiin sairaalaan kriittisessä tilassa. Lehden mukaan hän ei kuitenkaan ole hengenvaarassa.\nPariisin syyttäjänvirasto on aloittanut tapauksesta rikostutkinnan. Tapauksessa epäillään työpaikalla tapahtunutta vammantuottamusta.\nChamps-Elysees’n joulumarkkinat palasivat tänä vuonna Pariisin kuuluisalle paraatikadulle lähes kymmenen vuoden tauon jälkeen. Kadun varrelle on pystytetty noin sata myyntikojua.",
+      "original_title": "Nainen menetti kahdeksan sormeaan joulumarkkinoilla (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-25_d1809b78.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Le Parisien",
+        "url": "https://en.wikipedia.org/wiki/Le_Parisien"
+      },
+      {
+        "title": "Champs-Élysées",
+        "url": "https://en.wikipedia.org/wiki/Champs-%C3%89lys%C3%A9es"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nainen menetti kahdeksan sormeaan Pariisin Champs-Elysees’n joulumarkkinoilla 22. joulukuuta.",
+        "Onnettomuus tapahtui churrokonetta puhdistettaessa, kun koneen turvamekanismi petti ja sekoitin käynnistyi.",
+        "Nainen kuljetettiin sairaalaan kriittisessä tilassa, mutta hän ei ole hengenvaarassa.",
+        "Pariisin syyttäjänvirasto on aloittanut tapauksesta rikostutkinnan työpaikalla tapahtuneesta vammantuottamuksesta.",
+        "Champs-Elysees’n joulumarkkinoilla on pystytetty noin sata myyntikojua."
+      ],
+      "queries": [
+        "Champs-Elysees Christmas market accident December 22",
+        "churro machine accident Paris Christmas market",
+        "Paris prosecutor investigation Christmas market injury",
+        "Champs-Elysees Christmas market number of stalls"
+      ],
+      "results": [
+        {
+          "title": "Christmas Market Street Vendor Loses 8 Fingers in Freak Accident",
+          "url": "https://people.com/christmas-market-vendor-8-fingers-severed-churro-machine-12413720",
+          "snippet": "7 hours ago · A Paris street vendor severed eight fingers while cleaning a churro machine at a stall in the Champs-Élysées Christmas market in Paris on Tuesday, Dec. 22."
+        },
+        {
+          "title": "Woman loses eight fingers at Christmas market in freak accident",
+          "url": "https://www.mirror.co.uk/news/world-news/paris-christmas-market-freak-accident-38012069",
+          "snippet": "5 hours ago · The seller, identified as a woman, was rushed to the hospital in critical condition after eight fingers were severed at a stall at the Champs-Élysées Christmas market on Tuesday, December 22 ..."
+        },
+        {
+          "title": "Woman loses eight fingers in freak Churro machine accident at ...",
+          "url": "https://www.independent.co.uk/news/world/europe/christmas-market-paris-churro-accident-b3108063.html",
+          "snippet": "18 hours ago · Bryony Gooch Thursday 24 December 2026 10:27 GMT Comments (FILE) The incident took place at a Christmas market on the Avenue des Champs-Elysees in Paris (AFP/Getty)"
+        },
+        {
+          "title": "Woman loses eight fingers in horror Christmas market incident",
+          "url": "https://www.express.co.uk/news/world/2276973/woman-loses-eight-fingers-churro-machine-accident-paris-christmas-market",
+          "snippet": "5 hours ago · The seller, identified as a woman, was transported to hospital in a critical condition after eight fingers were severed at a stand at the Champs-Élysées Christmas market on Tuesday, 22 December ..."
+        },
+        {
+          "title": "Sur le marché de Noël des Champs-Élysées, une employée ...",
+          "url": "https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html",
+          "snippet": "2 days ago · Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets Ses huit doigts ont été sectionnés après un accident avec un robot pâtissier. L'employée a été transportée à l'hôpital en urgence absolue mardi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä naisen sormien (8 kpl) menetyksestä, onnettomuuden ajankohdasta (22.12.), paikasta (Champs-Élysées, Pariisi), syystä (churro-/munkkikoneen puhdistus) sekä kuljetuksesta sairaalaan kriittisessä tilassa.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Muut lähteet eivät mainitse yksityiskohtia turvamekanismin pettämisestä, peukaloiden säilymisestä, syyttäjänviraston rikostutkinnasta tai markkinoiden paluusta kymmenen vuoden tauon jälkeen. Nämä tiedot ovat alkuperäisessä artikkelissa, mutta puuttuvat lyhyistä katkelmista.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä keskeisten faktojen (aika, paikka, vamman laajuus) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se sisältää samat perustiedot kuin muut lähteet ja tarjoaa lisäksi yksityiskohtaisempaa taustoitusta (kuten viittauksen *Le Parisieniin* ja oikeudelliseen tutkintaan), jotka täydentävät kokonaiskuvaa ilman, että ne olisivat ristiriidassa muiden tietojen kanssa."
+    }
+  }
+}

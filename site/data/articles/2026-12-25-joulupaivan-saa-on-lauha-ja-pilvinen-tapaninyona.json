@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-joulupaivan-saa-on-lauha-ja-pilvinen-tapaninyona",
+  "title": "Joulupäivän sää on lauha ja pilvinen, tapaninyönä odotetaan sateita",
+  "summary": "Joulupäivä on laajalti pilvinen, ja lämpötilat vaihtelevat lounaan viiden plusasteen ja Lapin muutaman pakkasasteen välillä. Pohjoisessa sataa paikoin lunta tai räntää, kun taas etelässä on pääosin poutaista. Illalla lännestä leviää laaja sadealue, joka tuo tapaninyönä Suomen yli itään sateita, ja maan keskiosissa sekä pohjoisessa lunta voi sataa hetkittäin sakeasti.",
+  "created_at": "2026-12-25T05:06:15Z",
+  "date": "2026-12-25",
+  "time": "06:00",
+  "published_at": "2026-12-25T06:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-25_223449d2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-25",
+      "time": "06:00",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290651466&src=rss",
+      "text": "Joulupäivä on yleisesti pilvinen.\nPohjoisessa sataa paikoin vähän lunta tai räntää, etelässä on suurelta osin poutaista. Sumua voi olla paikoin päivälläkin.\nLämpötila vaihtelee lounaan noin viiden lämpöasteen ja Lapin muutaman pakkasasteen välillä.\nIllalla lännestä leviää laaja sadealue, joka liikuu tapaninyönä Suomen yli itään, maan keskiosassa sekä pohjoisessa lunta voi tulla hetkittäin sakeasti.",
+      "original_title": "Joulupäivän sää on lauha ja laajalti pilvinen (Yle)",
+      "file": "highfikotimaa_2026-12-25_223449d2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Keywords Studios",
+        "url": "https://en.wikipedia.org/wiki/Keywords_Studios"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulupäivä on yleisesti pilvinen.",
+        "Pohjoisessa sataa paikoin vähän lunta tai räntää ja etelässä on suurelta osin poutaista.",
+        "Lämpötila vaihtelee lounaan noin viiden lämpöasteen ja Lapin muutaman pakkasasteen välillä.",
+        "Lännestä leviää illalla laaja sadealue, joka liikkuu tapaninyönä Suomen yli itään.",
+        "Maan keskiosassa sekä pohjoisessa voi tulla tapaninyönä hetkittäin sakeasti lunta."
+      ],
+      "queries": [
+        "Suomen sääennuste joulupäivä",
+        "sääennuste Pohjois-Suomi ja Etelä-Suomi joulupäivä",
+        "lämpötilaennuste Suomi joulupäivä",
+        "sääennuste tapaninyö Suomi",
+        "lumisateet Suomen keskiosissa ja pohjoisessa tapaninyö"
+      ],
+      "results": [
+        {
+          "title": "Lämpötilaennuste - Foreca.fi",
+          "url": "https://www.foreca.fi/lampotila",
+          "snippet": "Jouluviikon sääennuste päivä päivältä on nyt täällä! Forecan meteorologi Joanna Rinne kertoo joulun ajan sääennusteen päivä päivältä – miltä näyttää joulun väri sinun luonasi? Julkaistu 21.12. Koko maailman lämpötilaennustekartta."
+        },
+        {
+          "title": "Suomi sää joulukuu 2026 | Suomi 14 päivän sääennuste",
+          "url": "https://www.xn--sennuste-0zaa.com/europe/finland?page=month&month=December",
+          "snippet": "Tarkista joulukuun 2026 sääennusteiden keskiarvo sijainnissa Suomi, mukaanlukien lämpötilat ja sadepäivien määrä. Näe Suomi päivittäinen sää joulukuusaa 2021 kalenteristamme."
+        },
+        {
+          "title": "Sää Suomi Joulukuu 2026: Lämpötila ja ilmasto",
+          "url": "https://fi.climate-data.org/eurooppa/suomi-171/c/joulukuu-12/",
+          "snippet": "Joulukuu kesäkuussa lämpimin päivä keskimäärin Suomi on 06.12, jolloin saavutetaan 1.5°C. Kylmin päivä on 28.12, jolloin alin lämpötila on -15°C. Kuukauden ensimmäisellä kolmanneksella korkeimmat lämpötilat ovat keskimäärin 1.2°C ja alimmat -10.2°C. Päivinä 11-20 keskimääräinen korkein lämpötila on 0.5°C ja alin on -10.5°C. Kuukauden lopulla korkeimmat lämpötilat ..."
+        },
+        {
+          "title": "Helsinki, Uusimaa, Suomi: Kuukausittainen sää | AccuWeather",
+          "url": "https://www.accuweather.com/fi/fi/helsinki/133328/december-weather/133328",
+          "snippet": "Get the monthly weather forecast for Helsinki, Uusimaa, Suomi, including daily high/low, historical averages, to help you plan ahead."
+        },
+        {
+          "title": "Joulukuu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/joulukuu",
+          "snippet": "Tilastotietoa joulukuun säästä Suomessa. Mukana lämpötila-, sademäärä- ja lumitilastot sekä kuukauden ylin ja alin lämpötila."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin konkreettisia sääennusteita (pilvisyys, sademäärät tai tarkat lämpötilat).\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, koska lähteet eivät tarjoa saman päivän ennustetta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu viittaus siihen, miltä vuodelta ennuste on. Lähteet 2 ja 3 viittaavat vuoteen 2026 tai yleisiin tilastoihin, kun taas artikkeli esittää ajankohtaisen ennusteen.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä sisällöltään; ne ovat sekaisin yleisiä tilastoja (Ilmatieteen laitos), historiallisia keskiarvoja (Lähde 3) ja yleisiä ennustesivuja (Foreca, AccuWeather). Mikään lähde ei anna tarkkaa sääennustetta tietylle joulupäivälle.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella. Lähteet ovat vain yleisiä sääportaaleja tai tilastoja, eivätkä ne vahvista artikkelin yksityiskohtaisia väitteitä. Artikkeli vaikuttaa olevan uutisvirrasta poimittu yksittäinen ennuste, jolle ei löydy tukea toimitetusta aineistosta."
+    }
+  }
+}

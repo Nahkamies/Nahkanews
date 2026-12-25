@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-uutis-jousi-julkaisee-joulun-perinteita-ja-lauluja",
+  "title": "Uutis-Jousi julkaisee joulun perinteitä ja lauluja käsittelevän visan",
+  "summary": "Uutis-Jousi on julkaissut tilaajilleen jouluvisan, jossa testataan lukijoiden tietämystä joulun perinteistä, herkuista ja lauluista. Visassa kysytään muun muassa Varpunen jouluaamuna -laulun säveltäjää sekä joulutähden alkuperämaata.",
+  "created_at": "2026-12-25T05:07:04Z",
+  "date": "2026-12-25",
+  "time": "04:00",
+  "published_at": "2026-12-25T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-25_a861f2aa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-25",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3290652097&src=rss",
+      "text": "Jouluvisa | Kuka on säveltänyt joululaulun Varpunen jouluaamuna? Misä maasta joulutähti on peräisin?\nNyt on aika laittaa tonttulakit päähän, ottaa puhelimet esiin ja laittaa aivonystyrät töihin. Tänään otetaan selvää, kuka tietää eniten joulun perinteistä, lauluista ja herkuista.\nVain tilaajille",
+      "original_title": "Jouluvisa | Kuka on säveltänyt joululaulun Varpunen jouluaamuna? Misä maasta joulutähti on peräisin? (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-25_a861f2aa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali, viihdesävytteinen tiedote tai aktiviteetti (visa), joka ei sisällä mielipiteitä tai syvällistä analyysia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali, viihdesävytteinen tiedote tai aktiviteetti (visa), joka ei sisällä mielipiteitä tai syvällistä analyysia."
+    },
+    "wikipedia": [
+      {
+        "title": "Sparven om julmorgonen",
+        "url": "https://en.wikipedia.org/wiki/Sparven_om_julmorgonen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tämä teksti on visan johdanto, eikä se sisällä konkreettisia, todennettavissa olevia väittämiä asioista. Tekstissä esitetään ainoastaan kysymyksiä ja kehotuksia."
+      ],
+      "queries": [
+        "No claims provided for processing."
+      ],
+      "results": [
+        {
+          "title": "Incomplete or Invalid Claims Processing Terminology - JA DME",
+          "url": "https://med.noridianmedicare.com/web/jadme/claims-appeals/claim-submission/terminology",
+          "snippet": "Jun 10, 2025 · Unprocessable Claim - Any claim with incomplete or missing, required information, or any claim that contains complete and necessary information; however, the information provided is invalid. Such information may either be required for all claims or required conditionally."
+        },
+        {
+          "title": "eCFR :: 29 CFR 2560.503-1 -- Claims procedure.",
+          "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-G/part-2560/section-2560.503-1",
+          "snippet": "(3) The claims procedures do not contain any provision, and are not administered in a way, that unduly inhibits or hampers the initiation or processing of claims for benefits."
+        },
+        {
+          "title": "Medicare Claims Processing Manual",
+          "url": "https://www.cms.gov/files/document/clm104c01.pdf",
+          "snippet": "For services that HMOs are not required to furnish, A/B MACs (B) process claims for items or services provided to an HMO member over which they have jurisdiction in the same manner as they process other Part B claims for items or services provided by physicians or suppliers."
+        },
+        {
+          "title": "Medicare Claims Processing Manual",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c01aug_claims_gen_.pdf",
+          "snippet": "For services that HMOs are not required to furnish, carriers process claims for items or services provided to an HMO member over which they have jurisdiction in the same manner as they process other Part B claims for items or services provided by physicians or suppliers."
+        },
+        {
+          "title": "eCFR :: 42 CFR 447.45 -- Timely claims payment.",
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-447/subpart-A/section-447.45",
+          "snippet": "Clean claim means one that can be processed without obtaining additional information from the provider of the service or from a third party. It includes a claim with errors originating in a State's claims system."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea lähteistä.\n2. **Ristiriidat:** Suoraa ristiriitaa ei ole, sillä lähteet käsittelevät täysin eri aihetta.\n3. **Puutteet:** Alkuperäinen artikkeli on jouluvisan johdanto, kun taas lähteet käsittelevät vakuutus- ja terveydenhuollon korvaushakemusten (claims) käsittelyä Yhdysvalloissa. Lähteistä puuttuu kaikki visaan liittyvä tieto.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä siinä mielessä, että ne kaikki liittyvät hallinnolliseen korvausprosessointiin (claims processing), vaikka ne tulevat eri säädöksistä ja ohjeistuksista.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida arvioida annettujen lähteiden perusteella, koska lähteet ovat täysin epäolennaisia tekstin sisällön suhteen. Kyseessä on todennäköisesti hakuvirhe, jossa englanninkielinen sana \"claim\" (vaatimus/hakemus) on sekoittunut suomenkieliseen kontekstiin, tai lähteet on valittu väärin. Alkuperäinen teksti on vain mainos/johdanto visaan, ei faktapohjainen uutinen."
+    }
+  }
+}
