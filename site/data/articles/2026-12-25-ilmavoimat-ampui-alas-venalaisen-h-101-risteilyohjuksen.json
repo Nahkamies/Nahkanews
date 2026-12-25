@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-ilmavoimat-ampui-alas-venalaisen-h-101-risteilyohjuksen",
+  "title": "Ilmavoimat ampui alas venäläisen H-101-risteilyohjuksen",
+  "summary": "Suomen ilmavoimat ampui keskiviikkona alas venäläisen H-101-risteilyohjuksen, joka on ilmasta maahan laukaistava hyökkäysase. Black Bird Groupin sota-analyytikko Emil Kastehelmen mukaan ohjuksen kantama on tuhansia kilometrejä ja sen satojen kilojen kokoinen taistelukärki pystyisi aiheuttamaan huomattavasti suurempaa tuhoa kuin Ukrainan käyttämät droonit. Tapaus on ennakkotapaus, eikä Kastehelmi osannut tarkentaa, millä perusteella ohjus oli harhautunut Suomen alueelle.",
+  "created_at": "2026-12-25T12:04:59Z",
+  "date": "2026-12-25",
+  "time": "13:20",
+  "published_at": "2026-12-25T13:20:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-25_4387081f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-25",
+      "time": "13:20",
+      "url": "https://high.fi/rd.cfm?rid=12&sid=3290749586&src=rss",
+      "text": "Keskiviikkona ilmavoimat ampui alas venäläisen ohjuksen. Kyseessä on H-101-risteilyohjus. Ohjus on nimenomaan ilmasta maahan laukaistava ohjus, jota käytetään hyökkäämiseen.\nOhjuksen kantama on tuhansia kilometrejä ja taistelukärki satojen kilojen kokonen.\n– Tämän tyyppinen ohjus pystyisi aiheuttamaan tuhoa, joka on täysin eri mittakaavassa kuin Ukrainan droonit, Black Bird Groupin sota-analyytikko Emil Kastehelmi kertoo Ylen erikoislähetyksessä.\nKastehelmi ei osaa sanoa, millaisessa tilanteessa risteilyohjus olisi voinut harhautua Suomeen.\n– Vastaavaa ei ole käynyt aiemmin näiden vuosien aikana. Tämä on ennakkotapaus, hän sanoo.",
+      "original_title": "Asiantuntija: Ohjuksen taistelukärki on satojen kilojen kokoinen (Yle)",
+      "file": "highfipolitiikka_2026-12-25_4387081f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tapahtuneesta välikohtauksesta ja välittää asiantuntijan faktapohjaista tietoa ohjuksen teknisistä ominaisuuksista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tapahtuneesta välikohtauksesta ja välittää asiantuntijan faktapohjaista tietoa ohjuksen teknisistä ominaisuuksista."
+    },
+    "wikipedia": [
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      },
+      {
+        "title": "Black Birders Week",
+        "url": "https://en.wikipedia.org/wiki/Black_Birders_Week"
+      },
+      {
+        "title": "2026 Ukrainian counteroffensives",
+        "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmavoimat ampui keskiviikkona alas venäläisen H-101-risteilyohjuksen.",
+        "H-101 on ilmasta maahan laukaistava hyökkäysohjus.",
+        "Ohjuksen kantama on tuhansia kilometrejä.",
+        "Ohjuksen taistelukärjen paino on satoja kiloja.",
+        "Kyseessä on ennakkotapaus, eikä vastaavaa ole tapahtunut aiemmin näiden vuosien aikana."
+      ],
+      "queries": [
+        "Finnish Air Force shot down H-101 missile",
+        "H-101 cruise missile specifications",
+        "H-101 missile range",
+        "H-101 missile warhead weight",
+        "first H-101 missile shot down Finland"
+      ],
+      "results": [
+        {
+          "title": "Kh-101 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kh-101",
+          "snippet": "The Kh-101 (Russian: Х-101; NATO reporting name: AS-23 \"Kodiak\") is a Russian air-launched cruise missile which operates at a maximum of Mach 0.8. Designed in the 1990s, it underwent testing in the 2000s and entered service in the 2010s, seeing use in the Syrian Civil War and the Russo-Ukrainian war. The Kh-102 is a strategic version of the Kh-101, armed with a nuclear warhead. Designed by ..."
+        },
+        {
+          "title": "Kh-101/Kh-102 Cruise Missile Overview | PDF | Cruise Missile ...",
+          "url": "https://www.scribd.com/document/751111753/ODIN-data-KH-101",
+          "snippet": "A stealthy missile, the Kh-101 / Kh-102 is designed to defeat air defense systems by flying low and hugging the terrain to avoid their radar systems. The Kh-101 is the conventional warhead version while the Kh-102 is the nuclear-capable version of the Raduga. The missile also has radar-absorbing capabilities which make it difficult to detect."
+        },
+        {
+          "title": "KH-101/102 - Missile Defense Advocacy AllianceUnexploded Kh-101 Warhead Shows russia Uses Missiles Fresh ...Russia upgrades Kh-101 cruise missile with additional warheadKh-101 AS-23A Kodiak - Army RecognitionKh-101 series – Open Source Munitions Portal",
+          "url": "https://www.missiledefenseadvocacy.org/missile-threat-and-proliferation/todays-missile-threat/russia/kh-101102/",
+          "snippet": "Overview Russia’s KH-101/102 cruise missiles are descendants of the Soviet era KH-55 missile. The KH-101 is the NATO designation for the missile carrying conventional warheads. It was first tested in 1995. When the cruise missile is affixed with a nuclear warhead, it is given the designation KH-102. The 1987 Intermediate-Range Nuclear Forces treaty (INF) prompted Russia to focus on tactical ... Jan 23, 2024 · The aerial attack of russian invasion forces on Ukraine on January 23rd included missil"
+        },
+        {
+          "title": "Unexploded Kh-101 Warhead Shows russia Uses Missiles Fresh ...",
+          "url": "https://en.defence-ua.com/industries/unexploded_kh_101_warhead_shows_russia_uses_missiles_fresh_from_conveyor_for_shelling_ukraine-9272.html",
+          "snippet": "Jan 23, 2024 · The aerial attack of russian invasion forces on Ukraine on January 23rd included missiles produced just recently, an inscription on an unexploded warhead of an intercepted missile testifies. The weight of the explosive component in this warhead, belonging to the Kh-101 land attack cruise missile, is about 450 kg."
+        },
+        {
+          "title": "Russia upgrades Kh-101 cruise missile with additional warhead",
+          "url": "https://defence-industry.eu/russia-upgrades-kh-101-cruise-missile-with-additional-warhead/",
+          "snippet": "Apr 2, 2024 · Russia has successfully upgraded the Kh-101 cruise missile, now featuring a warhead that weighs approximately 800kg, effectively doubling the payload from its previous capacity of around 400kg."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Kh-101 on ilmasta maahan laukaistava venäläinen risteilyohjus (Lähde 1, 2, 3). Taistelukärjen koko (satoja kiloja) saa tukea lähteistä 4 ja 5, joissa mainitaan painot 400–800 kg.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja teknisten tietojen osalta. Ohjuksen kantamaa (tuhansia kilometrejä) ei mainita katkelmissa, mutta se on tyypillistä strategisille risteilyohjuksille.\n3. **Puutteet:** Lähteet mainitsevat ohjuksen stealth-ominaisuudet, matalan lentokorkeuden ja sen ydinaseversion (Kh-102), joita artikkeli ei käsittele.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähde 5 täsmentää uudempaa päivitystä, jossa taistelukärjen paino on kasvanut noin 400 kilosta 800 kiloon.\n5. **Yleisarvio:** Artikkeli on teknisten tietojen osalta luotettava. Se perustuu asiantuntijalausuntoon ja sen väittämät ohjuksen tyypistä ja tehosta vastaavat avoimia lähteitä. Huomioitavaa on, että artikkeli raportoi yksittäisestä tapahtumasta (ohjuksen ampuminen alas), jota annetut tekniset lähteet eivät vahvista, mutta ne tukevat ohjuksen ominaisuuksien kuvausta."
+    }
+  }
+}

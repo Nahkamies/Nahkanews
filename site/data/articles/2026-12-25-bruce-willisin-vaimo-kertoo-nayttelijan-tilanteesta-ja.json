@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-bruce-willisin-vaimo-kertoo-nayttelijan-tilanteesta-ja",
+  "title": "Bruce Willisin vaimo kertoo näyttelijän tilanteesta ja vaatii dementiarekisterin perustamista",
+  "summary": "Bruce Willisin vaimo Emma Heming Willis kertoi USA Today -sivustolla 71-vuotiaan näyttelijän kamppailusta frontotemporaalisen dementian (FTD) ja afasian kanssa. Sairaus on vaikuttanut Willisin puhekykyyn niin paljon, ettei hän pysty enää sanomaan tunnetuimpia repliikkejään. Willis lopetti uransa sairastuttuaan ja muutti elokuussa 2025 hoitokotiin. Vaimo korostaa sairauden näkymättömyyttä ja vaatii Yhdysvaltojen kongressilta kansallisen dementiarekisterin perustamista, jotta diagnosointi ja terveydenhuollon työ tehostuisivat.",
+  "created_at": "2026-12-25T12:03:09Z",
+  "date": "2026-12-25",
+  "time": "13:45",
+  "published_at": "2026-12-25T13:45:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_c5cf82b8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "13:45",
+      "url": "https://high.fi/rd.cfm?rid=980&sid=3290753824&src=rss",
+      "text": "Bruce Willisistä musertava tieto vaimolta\nBruce Willis, 71, sairastaa frontotemporaalista dementiaa. Vaimo Emma Heming Willis, 50, julkaisi joulun alla kommentin USA Today -sivustolla, jossa hän kertoi miehensä voinnista.\n– Joka vuosi väitellään siitä, onko Die Hard jouluelokuva. Ja et voi ajatella elokuvaa ilman John McClanen ”Yippee-ki-yay” -sanontaa. Siitä on tullut lomailon tunnusmerkki, jonka sanoo mieheni Bruce Willis, vaimo kuvailee.\n– Nyt Bruce elää frontotemporaalisen dementian, eli FTD:n kanssa. Hänellä on afasia, joka on vaikuttanut hänen kykyynsä löytää ja muodostaa sanoja. Se on tuskallinen ironia tässä sairaudessa, joka heikentää sanoillaan elokuvahistoriaa tehnyttä miestä.\nEmma Heming Willis kertoo, ettei Bruce Willisin sukuhistoriasta tai geeneistä ole löytynyt syytä frontotemporaalisen dementian puhkeamiseen. Hän uskoo, että mikäli Yhdysvaltojen kongressi loisi kansallisen dementiarekisterin, se auttaisi sairauden tunnistamisessa ja julkisen terveydenhuollon työtä.\nHän kertoo tunnetusta näyttelijästä musertavan tiedon.\n– Bruce ei pysty enää sanomaan repliikkiä, joka teki hänestä kansainvälisesti tunnetun. Sairaus, joka otti sen häneltä pois, on suureksi osaksi näkymätön. Kongressi voi muuttaa tämän tekemällä listauksen dementiadiagnooseista, mukaan lukien frontotemporaalisesta dementiasta, vaimo sanoo.\nBruce Willisillä diagnosoitiin frontotemporaalinen dementia neljä vuotta sitten. Perhe kertoi dementiadiagnoosista julkisuuteen helmikuussa 2023. Vaimo on toimi Willisin omaishoitajana, kunnes näyttelijä muutti elokuussa 2025 hoitokotiin.\nEnnen dementiadiagnoosia Bruce Willisillä kerrottiin olevan afasia, joka heikentää kykyä tuottaa puhetta. Afasia osoittautui muistisairauden oireeksi. Näyttelijä lopetti uransa sairastuttuaan.\nWillis tapasi vaimonsa Emma Heming Willisin 2000-luvun puolivälissä, ja he alkoivat seurustella vuonna 2008. Parilla on kaksi tytärtä, Mabel ja Evelyn. Bruce Willisillä on myös tyttäret Rumer, Scout ja Tallulah yhdessä Demi Mooren kanssa. Perheenjäsenet ovat läheisiä keskenään.",
+      "original_title": "Bruce Willisistä musertava tieto vaimolta (Iltalehti)",
+      "file": "highfiviihde_2026-12-25_c5cf82b8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti vaimon julkaisemista tiedoista ja näyttelijän terveydentilasta ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti vaimon julkaisemista tiedoista ja näyttelijän terveydentilasta ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Bruce Willis",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Willis"
+      },
+      {
+        "title": "Emma Heming Willis",
+        "url": "https://en.wikipedia.org/wiki/Emma_Heming_Willis"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Bruce Willis sairastaa frontotemporaalista dementiaa (FTD).",
+        "Bruce Willisillä on afasia, joka vaikuttaa hänen kykyynsä löytää ja muodostaa sanoja.",
+        "Bruce Willisin sukuhistoriasta tai geeneistä ei ole löytynyt syytä sairauden puhkeamiseen.",
+        "Bruce Willisille diagnosoitiin frontotemporaalinen dementia neljä vuotta sitten.",
+        "Bruce Willis muutti elokuussa 2025 hoitokotiin."
+      ],
+      "queries": [
+        "Bruce Willis frontotemporal dementia",
+        "Bruce Willis aphasia symptoms",
+        "Bruce Willis dementia genetic cause",
+        "Bruce Willis FTD diagnosis date",
+        "Bruce Willis care home August 2025"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
