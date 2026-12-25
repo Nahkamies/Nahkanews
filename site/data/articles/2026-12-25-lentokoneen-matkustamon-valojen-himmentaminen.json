@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-lentokoneen-matkustamon-valojen-himmentaminen",
+  "title": "Lentokoneen matkustamon valojen himmentäminen laskeutumisvaiheessa on turvallisuustoimenpide",
+  "summary": "Lentokoneiden valojen himmentäminen ennen laskeutumista ei ole tunnelmallinen valinta, vaan Euroopan lentoturvallisuusvirasto EASA:n mukainen turvatoimi. Toimenpiteen tarkoituksena on totuttaa matkustajien ja henkilökunnan silmät hämärään, jotta mahdollisen sähkökatkon tai onnettomuuden sattuessa hätäuloskäynnit löytyisivät nopeammin ja ympäristön hahmottaminen olisi helpompaa. Matkustajia kehotetaan myös pienentämään elektronisten laitteidensa kirkkautta sekä laskemaan etäisyys lähimpään hätäuloskäyntiin varautumistilanteiden varalta.",
+  "created_at": "2026-12-25T10:03:06Z",
+  "date": "2026-12-25",
+  "time": "11:30",
+  "published_at": "2026-12-25T11:30:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-25_18e46e2a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-25",
+      "time": "11:30",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3290723339&src=rss",
+      "text": "Oletko ihmetellyt, miksi lentokoneen valot sammutetaan ennen laskeutumista? Taustalla on vakava syy\nLentokoneen lähestyessä määränpäätään matkustajia pyydetään kiinnittämään turvavyönsä, nostamaan istuinten selkänojat pystyasentoon ja sulkemaan tarjotinpöydät. Usein myös matkustamon valaistusta himmennetään.\nMoni saattaa kuvitella, että valaistuksen himmentämisellä pyritään luomaan rauhallinen tunnelma ennen laskeutumista. Todellisuudessa kyse on tärkeästä turvallisuustoimenpiteestä.\nJokainen sekunti saattaa olla ratkaiseva\nEuroopan lentoturvallisuusviraston EASA:n mukaan valaistuksen himmentämisen tarkoituksena on totuttaa matkustajien ja lentohenkilökunnan silmät hämärään, kertoo Stara.\nMahdollisessa onnettomuustilanteessa lentokoneen normaali valaistus saattaa sammua kokonaan. Kirkkaasta valosta äkillisesti pimeyteen joutuneen ihmisen silmät tarvitsevat aikaa sopeutuakseen uusiin olosuhteisiin.\nKun silmät ovat jo tottuneet hämärään, matkustajien on helpompi hahmottaa ympäristöään ja löytää tiensä hätäuloskäynneille.\nTurvallisuustoimenpide on erityisen hyödyllinen Suomen pimeinä talvikuukausina.\nKiinnitä huomiota myös puhelimeesi\nMatkustamon valaistuksen himmentyessä kannattaa säätää myös oman puhelimen tai tabletin näytön kirkkautta pienemmälle.\nLentomatkustajien kannattaa lisäksi painaa mieleensä lähimmän hätäuloskäynnin sijainti jo ennen lentoonlähtöä.\nLähin poistumisreitti saattaa nimittäin sijaita oman istumapaikan takana. Laske myös, kuinka monta penkkiriviä sinun ja hätäuloskäynnin välissä on.\nTieto saattaa osoittautua kullanarvoiseksi, mikäli matkustamo täyttyy savusta tai näkyvyys heikkenee muusta syystä.\nEnsi kerralla lentokoneen valojen himmentyessä tiedätkin, ettei kyse ole suinkaan tunnelmavalaistuksesta.\nLähde: Stara",
+      "original_title": "Oletko ihmetellyt, miksi lentokoneen valot sammutetaan ennen laskeutumista? Taustalla on vakava syy (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-25_18e46e2a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on faktapohjainen ja neutraali selitys turvallisuustoimenpiteen taustoista, perustuen viranomaislähteeseen (EASA).",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on faktapohjainen ja neutraali selitys turvallisuustoimenpiteen taustoista, perustuen viranomaislähteeseen (EASA)."
+    },
+    "wikipedia": [
+      {
+        "title": "European Union Aviation Safety Agency",
+        "url": "https://en.wikipedia.org/wiki/European_Union_Aviation_Safety_Agency"
+      },
+      {
+        "title": "Stara Zagora",
+        "url": "https://en.wikipedia.org/wiki/Stara_Zagora"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lentokoneen matkustamon valaistusta himmennetään usein ennen laskeutumista.",
+        "Euroopan lentoturvallisuusvirasto EASA:n mukaan valaistuksen himmentämisen tarkoituksena on totuttaa matkustajien ja lentohenkilökunnan silmät hämärään.",
+        "Valaistuksen himmentämisellä pyritään helpottamaan ympäristön hahmottamista ja hätäuloskäyntien löytämistä mahdollisen onnettomuustilanteen sattuessa."
+      ],
+      "queries": [
+        "aircraft cabin lighting dimming before landing",
+        "EASA cabin lighting dimming purpose",
+        "aircraft cabin lighting emergency evacuation visibility"
+      ],
+      "results": [
+        {
+          "title": "Why Airplane Cabin Lights Are Dimmed During Takeoff and Landing",
+          "url": "https://www.travelandleisure.com/why-do-airplanes-dim-lights-during-takeoff-and-landing-12147824",
+          "snippet": "Dec 15, 2026 · According to Agnes Chantre, chief pilot at Air Tahiti Nui, dimming the cabin lights is important because it allows passengers’ eyes to adapt to darkness."
+        },
+        {
+          "title": "Why Do Airlines Turn Off The Cabin Lights During Takeoff And ...",
+          "url": "https://simpleflying.com/why-airlines-turn-off-cabin-lights/",
+          "snippet": "Jul 24, 2026 · Having the cabin lights dimmed in such a situation is important, as it allows the cabin crew to see out of the window more clearly. If all the cabin lights were on, the glare on the window surface would prevent a clear sight of the aircraft's exterior."
+        },
+        {
+          "title": "Why Cabin Crew Dim The Cabin Lights During Takeoff And Landing",
+          "url": "https://simpleflying.com/dim-cabin-lights-takeoff-landing/",
+          "snippet": "Sep 20, 2023 · As such, it is perhaps not surprising that safety is the primary reason cabin lights are dimmed shortly before takeoff and landing procedures. The lighting is dimmed for the same reason crew members ask passengers to raise their window shades - for safety in case of an emergency."
+        },
+        {
+          "title": "Why are cabin lights dimmed for take-off and landing?",
+          "url": "https://flyawaysimulation.com/ask/answers/cabin-lights-dimmed-takeoff-landing/",
+          "snippet": "Sep 14, 2026 · Learn why cabin lights are dimmed for take-off and landing, how eye adaptation aids evacuation, and why exterior lights stay on."
+        },
+        {
+          "title": "Why do planes dim the cabin lights before takeoff and landing?",
+          "url": "https://www.cntravellerme.com/story/why-do-planes-dim-the-cabin-lights-before-takeoff-and-landing",
+          "snippet": "Jun 15, 2026 · It can feel a little dramatic, sort of like the plane is setting a mood, but planes dimming the cabin lights isn't an aesthetic choice. There's a precise safety reason behind it, and it applies to takeoff too."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 1, 4 ja 5 tukevat väitettä, että valojen himmentäminen on turvallisuustoimenpide, jonka tarkoituksena on totuttaa matkustajien silmät hämärään mahdollista evakuointia varten.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa, mutta se esittää silmien sopeutumisen ainoana syynä.\n3. **Puutteet:** Alkuperäinen artikkeli jättää mainitsematta tärkeän syyn, joka löytyy lähteestä 2: valojen himmentäminen vähentää heijastuksia ikkunoista, jolloin lentohenkilökunta näkee ulos koneesta selkeämmin. Lisäksi lähteet 3 ja 5 korostavat, että toimenpide tehdään sekä nousun että laskun yhteydessä, kun taas artikkeli keskittyy vain laskeutumiseen.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä. Ne täydentävät toisiaan tarjoamalla kaksi eri turvallisuusperustetta (matkustajien näkökyky hämärässä ja miehistön näkyvyys ulos).\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja sen perustiedot ovat oikein. Se on kuitenkin yksinkertaistanut asiaa ja jättänyt pois yhden keskeisen turvallisuusnäkökulman (miehistön näkyvyys), mikä tekee siitä puutteellisen."
+    }
+  }
+}
