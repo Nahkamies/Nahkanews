@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-saavaroitukset-pohjoisen-paluuliikenteeseen-tiet",
+  "title": "Säävaroitukset pohjoisen paluuliikenteeseen: tiet muuttuvat liukkaiksi lumi- ja vesisateiden vuoksi",
+  "summary": "Ilmatieteen laitoksen mukaan maan etelä- ja keskiosiin saapuu lauantai-iltana vesisateita, jotka muuttuvat sunnuntaina lumisiksi sadealueen edetessä Lappiin. Pohjoiseen työntyvä lauha ilma ja sateet aiheuttavat laajasti liukkaita teitä, mikä vaatii tarkkaavaisuutta paluuliikenteessä. Poikkeuksellisesti Rovaniemellä lämpötila voi nousta sunnuntaina yli neljään asteeseen.",
+  "created_at": "2026-12-26T15:06:00Z",
+  "date": "2026-12-26",
+  "time": "16:25",
+  "published_at": "2026-12-26T16:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_32b06d97.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "16:25",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291097139&src=rss",
+      "text": "Vesisateita saapuu lauantai-illan aikana maan etelä- ja keskiosaan, kertoo Ilmatieteen laitos.\nHuomenna sunnuntaina sateet muuttuvat osin lumisiksi sadealueen edetessä Lappiin. Lauhaa ilmaa työntyy myös pohjoiseen, ja tiet muuttuvat laajalti liukkaiksi lumi- ja vesisateen takia.\nIlmatieteen laitoksen mukaan huomenna Rovaniemellä voi olla yli neljä astetta lämmintä, mikä on poikkeuksellista vuodenaikaan nähden.",
+      "original_title": "Pohjoisen paluuliikenteessä tarkkana, sillä tiet muuttuvat liukkaiksi (Yle)",
+      "file": "highfikotimaa_2026-12-26_32b06d97.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu Ilmatieteen laitoksen tietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu Ilmatieteen laitoksen tietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      },
+      {
+        "title": "Esapekka Lappi",
+        "url": "https://en.wikipedia.org/wiki/Esapekka_Lappi"
+      },
+      {
+        "title": "Rovaniemi",
+        "url": "https://en.wikipedia.org/wiki/Rovaniemi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vesisateita saapuu lauantai-illan aikana maan etelä- ja keskiosaan.",
+        "Sateet muuttuvat sunnuntaina osin lumisiksi sadealueen edetessä Lappiin.",
+        "Tiet muuttuvat laajalti liukkaiksi lumi- ja vesisateen takia.",
+        "Rovaniemellä voi olla sunnuntaina yli neljä astetta lämmintä."
+      ],
+      "queries": [
+        "sääennuste Etelä- ja Keski-Suomi lauantai",
+        "sääennuste Lappi sunnuntai lumi",
+        "liikennevaroitukset liukkaat tiet lumi vesisade",
+        "Rovaniemen lämpötila sunnuntai"
+      ],
+      "results": [
+        {
+          "title": "Sää - Rovaniemi - 14 päivän ennuste: lämpötila, tuuli ja ...",
+          "url": "https://www.ventusky.com/fi/rovaniemi",
+          "snippet": "15 hours ago · Yleinen sääntö on, että suurten kaupunkien keskustoissa on 1 °C - 3 °C lämpimämpää kuin ympäröivällä alueella tai luonnonmaisemissa. Merkittävät lämpötilaerot pienellä alueella johtuvat talvella pääasiassa inversiosta. Lyhyt, mutta huomattava viileneminen voi myös tapahtua paikallisen kesämyrskyn jälkeen."
+        },
+        {
+          "title": "Sää Rovaniemi 10 vrk - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Rovaniemi/10vrk",
+          "snippet": "Katso sää tänään, huomenna ja seuraavat 10 päivää: sääsymboli, vuorokauden ylin ja alin lämpötila, tuuli ja sademäärä."
+        },
+        {
+          "title": "Sää Rovaniemi - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/rovaniemi",
+          "snippet": "15 hours ago · Sää rovaniemi - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        },
+        {
+          "title": "Tuntiennuste Rovaniemi - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Rovaniemi/details",
+          "snippet": "Tunneittainen sääennuste Rovaniemi. Paikkakuntakohtainen sää ja auringon nousu- ja laskuajat Suomeen ja ulkomaille."
+        },
+        {
+          "title": "Sää Ruikantörmä, Rovaniemi - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/rovaniemi/ruikantörmä",
+          "snippet": "15 hours ago · Sää ruikantörmä, rovaniemi - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Mitään väittämistä ei saada tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteet eivät sisällä konkreettisia sääennusteita (lämpötiloja tai sademääriä), joten ne eivät ole suoraan ristiriidassa artikkelin kanssa.\n3. **Puuttuvat tiedot:** Lähteet ovat vain yleisiä linkkejä sääpalveluihin tai yleisiä huomioita kaupunkien lämpötilaeroista. Niistä puuttuu kaikki artikkelissa mainittu spesifi tieto sateista, liukkaista teistä tai Rovaniemen yli neljän asteen lämpötilasta.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat yhteneväisiä siinä mielessä, että ne kaikki viittaavat sääpalveluihin, mutta ne eivät tarjoa varsinaista sisältöä vertailua varten.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat vain hakutuloksia tai yleisiä sivuja, eivätkä ne sisällä artikkelin väittämiä tukevaa dataa. Artikkeli vaikuttaa uutiselta, mutta tarjotut \"lähteet\" eivät toimi todisteina sen sisällölle."
+    }
+  }
+}
