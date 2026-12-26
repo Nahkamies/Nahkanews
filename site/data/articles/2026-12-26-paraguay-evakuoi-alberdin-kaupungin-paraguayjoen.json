@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-paraguay-evakuoi-alberdin-kaupungin-paraguayjoen",
+  "title": "Paraguay evakuoi Alberdin kaupungin Paraguayjoen tulvauhan vuoksi",
+  "summary": "Paraguayn hallitus on aloittanut vapaaehtoisen evakuoinnin Argentiinan rajalla sijaitsevassa 7 500 asukkaan Alberdin kaupungissa, koska nouseva Paraguayjoki uhkaa katkaista kaupungin ainoan tieyhteyden. Viranomaiset ovat antaneet asukkaille kaksi vuorokautta aikaa poistua alueelta, sillä pelätään tulvavallien pettävän veden paineen alla. Tilanne on seurausta El Niño -sääilmiöstä, jonka vuoksi hallitus on julistanut ilmastokatastrofin; tähän mennessä ilmiö on pakottanut Paraguayssa noin 50 000 ihmistä jättämään kotinsa.",
+  "created_at": "2026-12-26T23:03:55Z",
+  "date": "2026-12-26",
+  "time": "20:05",
+  "published_at": "2026-12-26T20:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_c76efe9d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "20:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291143662&src=rss",
+      "text": "Paraguayn hallitus ilmoitti lauantaina evakuoivansa ennaltaehkäisevästi 7 500 asukkaan kaupungin Paraguayjoen tulvimisen vuoksi. Joen pinta nousee ja uhkaa katkaista ainoan tien Alberdin kaupunkiin, viranomaiset kertoivat.\nEvakuointi on toistaiseksi vapaaehtoista mutta koskee kaikkia kaupungin asukkaita. Viranomaisten mukaan evakuointiin on aikaa kaksi vuorokautta.\nAlberdi sijaitsee Argentiinan rajalla noin 150 kilometrin päässä pääkaupunki Asuncionista etelään. Kaupunki on käytännössä täysin veden ympäröimä. Toistaiseksi kaupungin tulvavalli on pitänyt, mutta viranomaiset pelkäävät sen heikentyvän veden paineessa.\nParaguayn hallitus julisti joulun alla ilmastokatastrofin El Niño -sääilmiön vuoksi. Tähän mennessä noin 50 000 ihmistä Paraguayssa on joutunut jättämään kotinsa sen vuoksi.",
+      "original_title": "Paraguay evakuoi pikkukaupungin tulvan tieltä (Yle)",
+      "file": "highfiulkomaat_2026-12-26_c76efe9d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Paraguay",
+        "url": "https://en.wikipedia.org/wiki/Paraguay"
+      },
+      {
+        "title": "Alberdi",
+        "url": "https://en.wikipedia.org/wiki/Alberdi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Paraguayn hallitus ilmoitti lauantaina evakuoivansa ennaltaehkäisevästi 7 500 asukkaan Alberdin kaupungin.",
+        "Evakuointi on toistaiseksi vapaaehtoista ja asukkailla on aikaa kaksi vuorokautta.",
+        "Alberdi sijaitsee Argentiinan rajalla noin 150 kilometrin päässä Asuncionista etelään.",
+        "Paraguayn hallitus on julistanut ilmastokatastrofin El Niño -sääilmiön vuoksi.",
+        "Noin 50 000 ihmistä on joutunut jättämään kotinsa Paraguayssa El Niño -ilmiön vuoksi."
+      ],
+      "queries": [
+        "Paraguay Alberdi city evacuation",
+        "Alberdi Paraguay evacuation timeline",
+        "Alberdi Paraguay location distance Asuncion",
+        "Paraguay climate disaster El Niño",
+        "Paraguay El Niño displacement statistics"
+      ],
+      "results": [
+        {
+          "title": "Así será la evacuación de Alberdi: prevén sacar a 2.000 ...",
+          "url": "https://www.abc.com.py/nacionales/2026/12/25/asi-sera-la-evacuacion-de-alberdi-preven-sacar-a-2000-familias-pero-faltan-lugares/",
+          "snippet": "20 hours ago · El plan de evacuación de la ciudad de Alberdi por la crecida del río Paraguay prevé 2.000 familias, pero los albergues detallados solo alcanzan para 1.320."
+        },
+        {
+          "title": "Paraguay announces evacuation of town before anticipated El ...",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding",
+          "snippet": "23 hours ago · The office of Paraguay’s president has announced the preventive evacuation of the town of Alberdi, where storms linked to the weather phenomenon El Nino are causing the Paraguay River to rise ..."
+        },
+        {
+          "title": "Gobierno inicia operación de evacuación de Alberdi y ...",
+          "url": "https://www.lanacion.com.py/politica/2026/12/26/gobierno-inicia-operacion-de-evacuacion-de-alberdi-y-priorizara-salvar-vidas/",
+          "snippet": "23 hours ago · El Gobierno inicia este sábado 26 de diciembre el plan de evacuación preventiva y voluntaria de dos mil familias de la ciudad de Alberdi (Ñeembucú) hacia Villeta (Central). Se habilitarán ..."
+        },
+        {
+          "title": "Paraguay evacuates town of 7,500 amid floods linked to El ...",
+          "url": "https://www.bssnews.net/news/460741",
+          "snippet": "23 hours ago · window.\" Alberdi, located about 150 kilometers (93 miles) south of Asuncion and across the river from the Argentine city of Formosa, is \"virtually surrounded by water and, with only one overland access route, faces the risk of being cut off,\" the presidency said in a statement. The evacuation is being carried out under a state of \"climate ..."
+        },
+        {
+          "title": "Paraguay ordena la evacuación preventiva de una ciudad de 7. ...",
+          "url": "https://larepublica.pe/mundo/2026/12/26/paraguay-ordena-la-evacuacion-preventiva-de-una-ciudad-de-7500-habitantes-por-la-crecida-del-rio-paraguay-1363050",
+          "snippet": "23 hours ago · El Gobierno de Paraguay ordenó la evacuación preventiva de Alberdi, una ciudad de 7.500 habitantes situada al sur del país, ante el riesgo de que la crecida del río Paraguay la deje aislada ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet tukevat väitteitä Alberdin kaupungin ennaltaehkäisevästä ja vapaaehtoisesta evakuoinnista, kaupungin asukasluvusta (7 500), sijainnista (150 km Asuncionista etelään), riskistä jäädä eristyksiin ainoan tien katketessa sekä El Niño -ilmiön vaikutuksesta.\n\n**2. Ristiriidat:** Merkittäviä ristiriitoja ei ole. Lähde 1 ja 3 mainitsevat 2 000 perheen evakuoinnin, mikä on linjassa 7 500 asukkaan kokonaismäärän kanssa.\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tieto evakuointikohteesta (Villeta) sekä tarkempi tieto majoituskapasiteetin puutteesta (Lähde 1: majapaikkoja vain 1 320 perheelle).\n\n**4. Lähteiden yhteneväisyys:** Lähteet ovat keskenään hyvin yhteneviä ja vahvistavat toisensa.\n\n**5. Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se välittää keskeiset faktat tarkasti ja vastaa lähteiden antamaa tietoa."
+    }
+  }
+}
