@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-asiantuntijan-mukaan-suomeen-paatynyt-venalaisohjus",
+  "title": "Asiantuntijan mukaan Suomeen päätynyt venäläisohjus saattoi olla näppäilyvirheen seurausta",
+  "summary": "Virolainen sotilasteknologian asiantuntija Erik Markus Kannike esittää analyysissään, että 23. joulukuuta Parikkalan kautta Suomeen päätynyt venäläinen risteilyohjus oli alun perin suunnattu Kiovaan, mutta kääntyi 90 astetta väärään suuntaan teknisen virheen tai väärän binääriluvun syötön vuoksi. Kannike perustelee teoriaansa ohjuksen poikkeavalla lentoradalla: se lensi liian hitaasti, suoraan ja korkealla ollakseen suunniteltu hyökkäys Suomeen. Ohjus lensi Laatokalta noin 280 kilometriä 550 kilometrin tuntivauhdilla ennen pudotustaan, ja sen reitti kulki kohti Haapajärven asevarikkoa.",
+  "created_at": "2026-12-26T12:04:32Z",
+  "date": "2026-12-26",
+  "time": "13:30",
+  "published_at": "2026-12-26T13:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_331b29b6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "13:30",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3291060282&src=rss",
+      "text": "Hurja teoria venäläisohjuksesta julki\nVenäjän risteilyohjuksen päätyminen Suomeen saattoi olla näppäilyvirhe, kirjoittaa virolainen sotilasteknologian asiantuntija Erik Markus Kannike.\nHän on julkaissut verkkosivuillaan analyysin ohjuksen lentoreitistä ja esittää, että Kiovaan suunnattu ohjus olisi näppäilyvirheen takia kääntynyt 90 astetta Suomea kohti.\nMyös Puolustusvoimain entinen komentaja, kansanedustaja Jarmo Lindberg (kok) jakoi Kanniken julkaisun viestipalvelu X:ssä.\nPoikkeava lentorata\nViranomaisten mukaan ohjus ylitti rajan Parikkalassa 23. joulukuuta kello 11.18 ja lensi 280 kilometriä viivasuoraan satojen metrien korkeudessa, noin 550 kilometrin tuntivauhdilla ennen pudotustaan kello 11.53. Ilmavoimien komentaja Timo Herranen kertoi sen saapuneen suoraan Laatokalta.\nKannike huomauttaa analyysissaan, että normaalisti H-101 lentää matalalla noin 700 kilometrin tuntivauhdilla ja mutkittelee tutkien välttämiseksi.\n– Ohjus lensi Suomen yllä liian korkealla, hitaasti ja suoraan ollakseen hyökkäys, Kannike analysoi.\nLinja kulki kohti armeijan asevarikkoa Haapajärvellä, noin 30 kilometriä edempänä, mutta suomalaiset puolustuslähteet kertoivat Ylelle, että Suomessa on sen verran räjähdevarastoja, että lähes mikä tahansa maan poikki vedetty viiva osuu ennen pitkää johonkin niistä.\nKanniken mukaan poikkeava lentorata ja vähintään puolen tunnin myöhästyminen Vologdan laukaisualueelta viittaavat siihen, ettei ohjusta ollut ohjelmoitu Suomeen, vaan se harhautui kesken lennon.\nYhden bitin virhe?\nKanniken teorian ydin liittyy maantieteeseen ja vanhaan tekniikkaan: Vologdasta katsottuna Suomi sijaitsee tasan 90 asteen kulmassa Kiovaan nähden.\nVaikka maastotiedot ja käännökset ladataan ohjukseen ennen lentoa, sen inertiasuunnistusjärjestelmään syötetään suuntatieto vasta ilmassa kahdeksan binääriluvun sarjana. Ensimmäinen luku määrittää suunnan 180 asteen tarkkuudella ja toinen tasan 90 asteen tarkkuudella.\nKanniken mukaan lukusarjan toisen numeron syöttäminen väärin kääntää Kiovaan tarkoitetun ohjuksen kohti Suomea. Sama virhe voi syntyä myös ilman ihmistä, jos ikääntyneet laitteet pettävät tai hyytyvät kovassa pakkasessa.\n– Tuon yhden bitin ollessa väärin Vologdan alueen länsiosasta Kiovaan laukaistu ohjus suuntaa sille rajaosuudelle, josta tämä ohjus tuli sisään. Se on minun hypoteesini käännökselle, ja se selittäisi myös, miksi ohjuksen saapuminen kesti niin kauan, Kannike arvioi.\nSuomen viranomaiset ovat sanoneet tietävänsä ohjuksen laukaisupaikan, mutta sitä ei ole kerrottu julkisuuteen.\nMiksi varajärjestelmät eivät estäneet harhautumista?\nKanniken mukaan ohjuksen olisi pitänyt saapua Suomeen jo ennen yhtätoista, mutta se lensi ensin ohjelmoidut käännöksensä Venäjän yllä ennen kuin kääntyi kohti Suomea.\nH-101-ohjuksen lentotietokone vaatii, että sen kolme navigointijärjestelmää, inertiayksikkö, satelliittivastaanotin ja optinen korrelaattori, ovat samaa mieltä sijainnista.\nJos satelliittisignaali häiriintyy ja optinen järjestelmä sokeutuu vieraassa maastossa, ohjus siirtyy turvatilaan. Tällöin AOMZ-lennonautomatisointiyksikkö kytkee maastonseurannan pois, nostaa ohjuksen useiden satojen metrien korkeuteen ja pitää sen suoralla kurssilla noin 550 km/h nopeudella törmäysten välttämiseksi.\nKanniken mukaan on myös mahdollista, että vientirajoitukset ovat ajaneet venäläiset ohjusvalmistajat käyttämään kaupallisia harmaan markkinan liitäntäsiruja, joiden pakkasen kestäminen ei ole yhtä hyvä.\n– Venäjä ampuu yhteislaukaukset noin tunnin lennon päässä Suomen rajalta, joten mikä tahansa siellä suuntansa menettävä ohjus voi yltää Suomeen.\nPuolustusvoimat räjäytti hylyn joulupäivänä, mutta keskusrikospoliisi tutkii mahdollisesti talteen saatua elektroniikkaa. Jos ohjuksen muisti on säilynyt, se voi kertoa, olisiko Kannikkeen teoria mahdollinen.",
+      "original_title": "Hurja teoria venäläis­ohjuksesta julki (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_331b29b6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ulkopuolisen asiantuntijan esittämästä teoriasta ja viittaa lähteisiin ilman, että kirjoittaja itse ottaisi kantaa asiaan.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ulkopuolisen asiantuntijan esittämästä teoriasta ja viittaa lähteisiin ilman, että kirjoittaja itse ottaisi kantaa asiaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Jarmo Lindberg",
+        "url": "https://en.wikipedia.org/wiki/Jarmo_Lindberg"
+      },
+      {
+        "title": "History of trams in Helsinki",
+        "url": "https://en.wikipedia.org/wiki/History_of_trams_in_Helsinki"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Meryans",
+        "url": "https://en.wikipedia.org/wiki/Meryans"
+      },
+      {
+        "title": "ZIS-101",
+        "url": "https://en.wikipedia.org/wiki/ZIS-101"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjän risteilyohjus ylitti rajan Parikkalassa 23. joulukuuta kello 11.18.",
+        "Ohjus lensi noin 280 kilometriä viivasuoraan satojen metrien korkeudessa noin 550 kilometrin tuntivauhdilla ja putosi kello 11.53.",
+        "Ilmavoimien komentaja Timo Herranen kertoi ohjuksen saapuneen suoraan Laatokalta.",
+        "Erik Markus Kannike esittää analyysissaan, että ohjus oli suunnattu Kiovaan, mutta kääntyi näppäilyvirheen vuoksi 90 astetta Suomea kohti.",
+        "Kansanedustaja Jarmo Lindberg jakoi Kanniken analyysin viestipalvelu X:ssä."
+      ],
+      "queries": [
+        "Venäjä risteilyohjus Parikkala 23. joulukuuta",
+        "Venäjän ohjus lentorata Suomi 23.12.",
+        "Timo Herranen Venäjän ohjus Laatokka",
+        "Erik Markus Kannike ohjusanalyysi Kiova Suomi",
+        "Jarmo Lindberg Erik Markus Kannike X"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Pyhäjärven ohjuksella tarkoitetaan venäläistä risteilyohjusta, joka lensi 23. joulukuuta 2026 Suomeen ja joka ammuttiin alas Pyhäjärven Havukkamäen alueelle. Ohjuksen tyyppi oli H-101 -risteilyohjus ja se torjuttiin AIM-120 AMRAAM -tutkaohjuksella."
+        },
+        {
+          "title": "Stubb: Kyseessä oli todennäköisesti venäläinen risteilyohjus",
+          "url": "https://yle.fi/a/74-20263911/64-3-316473",
+          "snippet": "12 hours ago · Presidentti Alexander Stubb sanoo, että ilmatilaamme keskiviikkona 23. joulukuuta loukannut kohde oli erittäin todennäköisesti venäläinen H-101 risteilyohjus, ja siinä oli räjähdysainetta. Toistaiseksi ei ole perusteita olettaa, että kyseessä oli Suomeen tahallisesti kohdistunut teko ..."
+        },
+        {
+          "title": "Pietarin lennonjohto varoitti Suomea rajaa kohti lentävästä ...",
+          "url": "https://www.lentoposti.fi/uutiset/pietarin_lennonjohto_varoitti_suomea_rajaa_kohti_lent_v_st_maalista_ohjus_ylitti_rajan_parikkalassa",
+          "snippet": "1 day ago · Pietarin siviilennojohto varoitti suomalaislennonjohtoa aamupäivällä 23. joulukuuta 2026 kohti rajaa lentävästä tunnistamattomasta maalista. Suomen Ilmavoimat seurasi ja torjui sittemmin H-101 (Kh-101, Natokoodi: Kodiak) -risteilyohjukseksi tunnistetun kohteen. Risteilyohjus ylitti rajan ..."
+        },
+        {
+          "title": "Nämä ovat avoimia kysymyksiä ohjustapauksessa | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/venalaisohjuksen-ymparilla-on-yha-avoimia-kysymyksia-tutkija-arvioi/9439534",
+          "snippet": "1 day ago · Entä miksi Venäjä varoitti Suomea lähestyvästä ohjuksesta? Suomen ilmatilaan keskiviikkona23. joulukuuta lentäneen venäläisen risteilyohjuksen ympärillä on edelleen useita avoimia kysymyksiä. Ohjus lensi Suomen ilmatilaan Parikkalan suunnalta ja eteni suoraviivaisesti kohti Haapajärven asevarikon aluetta."
+        },
+        {
+          "title": "Dramaattiset 45 minuuttia järisyttivät Suomen joulua – Eilen ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/e02e559f-91b8-4960-a032-4d70861547d3",
+          "snippet": "12 hours ago · Aikataulu Jouluaaton aattona 23. joulukuuta kello 11.18 tunnistamaton kohde ylitti Suomen itärajan Parikkalan kohdalla Kaakkois-Suomessa. Pietarin alueellinen lennonjohto antoi Suomen viranomaisille ennakkovaroituksen Suomen ilmatilaan saapuvasta kohteesta. Samaan aikaan Leningradin alueella tiedotettiin torjutusta ukrainalaisesta ohjuksesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n**1. Tukea saavat väittämät:**\nLähteet vahvistavat ohjuksen tyypin (H-101), päivämäärän (23. joulukuuta), sisääntulopaikan (Parikkala), kellonajan (11.18) sekä lentoreitin suuntautumisen kohti Haapajärven asevarikkoa.\n\n**2. Ristiriidat:**\nLähdemateriaali ei sisällä tietoa Erik Markus Kanniken teoriasta, näppäilyvirheestä, binääriluvuista tai Vologdan laukaisualueesta. Nämä ovat alkuperäisen artikkelin erityisväitteitä, joita muut lähteet eivät vahvista tai kumoa.\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu keskeinen tieto siitä, että **Pietarin lennonjohto varoitti Suomea** lähestyvästä kohteesta (Lähteet 3 ja 5). Lisäksi se ei mainitse, että ohjus **ammuttiin alas** AIM-120 AMRAAM -ohjuksella (Lähde 1).\n\n**4. Lähteiden yhteneväisyys:**\nLähteet 1–5 ovat keskenään yhteneviä perusfaktojen (aika, paikka, ohjustyyppi) suhteen.\n\n**5. Yleisarvio:**\nArtikkeli on faktuaalisesti oikein perusasioissa, mutta se keskittyy lähes yksinomaan yhteen yksityiseen hypoteesiin (Kannike). Se on luotettava raportti kyseisestä teoriasta, mutta se jättää pois kriittisiä kontekstitietoja, kuten Venäjän antaman varoituksen, mikä saattaa vaikuttaa lukijan tulkintaan tapahtuman tahallisuudesta."
+    }
+  }
+}

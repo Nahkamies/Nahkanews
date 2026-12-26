@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-krp-tutkii-pyhajarvelle-paatyneen-venalaisohjuksen",
+  "title": "KRP tutkii Pyhäjärvelle päätyneen venäläisohjuksen elektroniikkaa ja alkuperää",
+  "summary": "Keskusrikospoliisin päällikkö Robin Lardot kertoi Helsingin Sanomille, että Pyhäjärven Havukkamäelle päätyneen H-101-ohjuksen elektroniikkaa tutkitaan parhaillaan ohjuksen alkuperäisen määränpään selvittämiseksi. Ohjus tehtiin vaarattomaksi perjantaina niin, että todisteet säilyivät, ja viranomaiset selvittävät nyt tarkkaa räjähdemäärää, joka voi olla mallissa jopa 400 kiloa. Venäjä ei ole vastannut tekniikkaan liittyviin kysymyksiin. KRP tutkii tapausta törkeänä yleisvaaran tuottamuksena, ja tekninen tutkinta jatkuu asianmukaisissa tiloissa, kun osat on siirretty pois metsiköstä. Alueella on edelleen voimassa eristys ja lentokielto.",
+  "created_at": "2026-12-26T12:05:12Z",
+  "date": "2026-12-26",
+  "time": "13:25",
+  "published_at": "2026-12-26T13:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_0065d7b3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "13:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291059175&src=rss",
+      "text": "Keskusrikospoliisin päällikkö Robin Lardot valottaa Helsingin Sanomille, millaisia yksityiskohtaisia tietoja Pyhäjärven venäläisohjuksesta pyritään paraikaa saamaan irti.\nPoliisipomon mukaan perjantai-iltainen ”vaarattomaksi tekeminen” hoidettiin niin, että ohjuksesta tuhoutui mahdollisimman vähän todisteita.\n– Selvitämme sen, kuinka paljon ohjuksessa oli räjähdettä ja käymme käsiksi elektroniikkaan, josta yritämme saada selville ohjuksen alkuperäisen määränpään, Lardot sanoo HS:lle.\nViranomaisten perjantaisessa tiedotustilaisuudessa kerrottiin, että kyseisessä H-101-ohjusmallissa voi olla jopa 400 kiloa räjähdeaineita.\nVenäjälle on esitetty lukuisia kysymyksiä ohjuksen tekniikasta, mutta ainakaan perjantaiseen iltapäivään mennessä vastauksia ei ollut herunut.\nKun ohjuksen tekninen tutkinta on valmis, osat siirretään Lardotin mukaan pois metsiköstä. Sen jälkeen tekninen tutkinta jatkuu ”asianmukaisissa tiloissa”, HS kertoo.\nPoliisi tiedotti perjantaina, että Havukkamäen alueella on edelleen eristys päällä ja myöskin lentokielto. KRP tutkii tapausta törkeänä yleisvaaran tuottamuksena.\nIS:n kuvaaja vieraili ohjuksen räjäytysalueella Pyhäjärven Havukkamäellä aamulla lauantaina. Paikalla oli edelleen operaatio käynnissä. Metsäteiden varsilla näkyi muun muassa Puolustusvoimien väkeä, poliisin auto ja ambulanssi.",
+      "original_title": "KRP-pomo Robin Lardot HS:lle: Näitä tietoja ohjuksen elektroniikasta kaivetaan esiin juuri nyt (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-26_0065d7b3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti viranomaisten tiedoista ja toimenpiteistä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti viranomaisten tiedoista ja toimenpiteistä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "National Bureau of Investigation (Finland)",
+        "url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+      },
+      {
+        "title": "Flying Finn (airline)",
+        "url": "https://en.wikipedia.org/wiki/Flying_Finn_(airline)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "KRP pyrkii selvittämään ohjuksen elektroniikan avulla sen alkuperäisen määränpään.",
+        "H-101-ohjusmallissa voi olla jopa 400 kiloa räjähdeaineita.",
+        "Venäjä ei ollut vastannut ohjuksen tekniikkaa koskeviin kysymyksiin perjantai-iltapäivään mennessä.",
+        "KRP tutkii tapausta törkeänä yleisvaaran tuottamuksena.",
+        "Havukkamäen alueella oli perjantaina voimassa eristys ja lentokielto."
+      ],
+      "queries": [
+        "KRP ohjus elektroniikka määränpää",
+        "H-101 ohjus räjähdeainemäärä",
+        "Venäjä H-101 ohjus tekniikka kysymykset",
+        "KRP törkeä yleisvaaran tuottaminen ohjus",
+        "Havukkamäki eristys lentokielto perjantai"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

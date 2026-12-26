@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-alko-oli-ensimmaista-kertaa-tapaninpaivana-auki-osassa",
+  "title": "Alko oli ensimmäistä kertaa tapaninpäivänä auki osassa myymälöitään",
+  "summary": "Tapaninpäivänä noin 90 Alkon myymälää oli poikkeuksellisesti avoinna sunnuntaiaukioloaikojen mukaisesti, mikä johti muun muassa Helsingin Kampin myymälässä asiakasryntäykseen. Historiallinen aukiolo on mahdollistunut kesällä hyväksytyn alkoholilain muutoksen myötä, joka sallii Alkojen aukiolon sunnuntaisin sekä pidemmät aukioloajat lauantaisin.",
+  "created_at": "2026-12-26T12:08:19Z",
+  "date": "2026-12-26",
+  "time": "13:00",
+  "published_at": "2026-12-26T13:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_12f7f720.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3291054210&src=rss",
+      "text": "Hirmuinen ryysis Alkossa\nHelsingissä Kampin kauppakeskuksessa vietettiin tapaninpäivänä historiallista hetkeä. Alkon ovi avautui ensimmäistä kertaa tapaninpäivänä.\nHeti ovien avauduttua myymälä täyttyi välittömästi.\nPaikalla ollut Iltalehden valokuvaaja Matti Matikainen kuvaa asiakkaiden saapumista Alkoon ryntäykseksi. Pieneen liiketilaan saapui heti ovien avattua kolmisenkymmentä henkeä.\nMatikainen kertoo, että kaksi minuuttia ennen ovien avautumista väkeä alkoi kerääntyä oville.\n– Juuri ennen ovien avaamista väkeä alkoi magneetin lailla saapua läheisistä kaupoista ja muualta Alkon jonoon.\nHän kertoo, että jonossa edusti tyypillinen kauppakeskusten asiakkaiden kirjo. Siis väkeä laidasta laitaan.\nVideosta huomaa, että ensimmäiset asiakkaat ovat jo kassalla puolisen minuuttia ovien aukaisemisen jälkeen.\n– Monella asiakkaalla on varmasti ollut mielessä täsmähaku tai joulujuomien täydennyt, Matikainen pohtii.\nTapaninpäivä on tavannut lukeutua vanhastaan niihin joulun pyhiin, jolloin Alko ei ole auki. Iltalehti kertoi aiemmin, että tilanne muuttui tänä vuonna osassa Alkoista. Silloin Alkoon pääsee ensimmäistä kertaa koskaan tapaninpäivänä. Alkon viestintäpäällikkö Vappu Göösin mukaan tapaninpäivänä asiakkaita palvelee noin 90 myymälää sunnuntaiaukioloaikojen mukaisesti.\nEduskunta hyväksyi kesällä alkoholilain muutoksen, joka mahdollistaa Alkojen aukiolon sunnuntaisin sekä entistä pidempään lauantaisin.",
+      "original_title": "Hirmuinen ryysis Alkossa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_12f7f720.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta, tukeutuen havaintoihin ja virallisiin tietoihin ilman kirjoittajan omia mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta, tukeutuen havaintoihin ja virallisiin tietoihin ilman kirjoittajan omia mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alko",
+        "url": "https://en.wikipedia.org/wiki/Alko"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "HIFK Hockey",
+        "url": "https://en.wikipedia.org/wiki/HIFK_Hockey"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Alkon myymälä Helsingin Kampin kauppakeskuksessa oli avoinna tapaninpäivänä ensimmäistä kertaa.",
+        "Noin 30 henkeä saapui Kampin Alkon liiketilaan heti ovien avauduttua.",
+        "Noin 90 Alkon myymälää palveli asiakkaita tapaninpäivänä sunnuntaiaukioloaikojen mukaisesti.",
+        "Eduskunta hyväksyi kesällä alkoholilain muutoksen, joka mahdollistaa Alkojen aukiolon sunnuntaisin ja pidempään lauantaisin."
+      ],
+      "queries": [
+        "Alko Kampin kauppakeskus tapaninpäivä aukiolo",
+        "Alko Kampin myymälä asiakasmäärä tapaninpäivä",
+        "Alko myymälät auki tapaninpäivänä määrä",
+        "Eduskunta alkoholilaki muutos sunnuntaiaukiolo"
+      ],
+      "results": [
+        {
+          "title": "Myymälöiden aukioloajat 2026 - Artikkelit | Alko",
+          "url": "https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat",
+          "snippet": "3 days ago · Alkoholilain muutos mahdollistaa pidemmät aukioloajat: 55 Alkon myymälää on avoinna sunnuntaisin ja 109 myymälää pidempään lauantaisin. Lue lisää. Noutopisteissämme verkkokauppatilauksia luovutetaan Alkon aukioloaikojen puitteissa."
+        },
+        {
+          "title": "Joulun aukioloajat 2026: kaupat, Alko, Posti ja apteekit",
+          "url": "https://joulunaika.fi/joulun-aukioloajat/",
+          "snippet": "Dec 10, 2026 · Joulun aukioloajat 2026: Alko jouluaattona klo 9–13, joulupäivänä kiinni. 13 kauppakeskuksen ja Postin ajat sekä ruokakauppojen tilanne 10.12.2026."
+        },
+        {
+          "title": "Aukioloajat - Kamppi Helsinki",
+          "url": "https://www.kamppihelsinki.fi/aukioloajat",
+          "snippet": "Tarkistathan aina tarkemmat aukioloajat liikkeen tai ravintolan omilta sivuilta."
+        },
+        {
+          "title": "Helsinki keskusta Kamppi | Alko",
+          "url": "https://www.alko.fi/fi/myymalat-palvelut/2144",
+          "snippet": "Alko tarjoaa maailmanluokan palvelua, vastuullisesti. Tarkista myymälöidemme aukioloajat ja tutustu verkkokauppamme yli 10 000 tuotteen valikoimaan."
+        },
+        {
+          "title": "Alko Kamppi · Kamppi Helsinki · Kamppi Helsinki",
+          "url": "https://www.kamppihelsinki.fi/liikkeet-palvelut/paivittaistavarat/alko-kamppi/-/7",
+          "snippet": "Urho Kekkosen katu 1, 00100 Helsinki. Alko Oy."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet eivät anna suoraa tukea artikkelin kuvaamalle tapahtumalle (ryntäys Kampissa), mutta Lähde 1 vahvistaa alkoholilain muutoksen mahdollistavan sunnuntaiaukiolon.\n2. **Ristiriidat:** Merkittävin ristiriita on myymälöiden määrässä. Alkuperäinen artikkeli väittää noin 90 myymälän olevan auki tapaninpäivänä, kun taas Lähde 1 mainitsee sunnuntaisin avoinna olevan 55 myymälää.\n3. **Puutteet:** Lähteet eivät vahvista tapaninpäivän aukioloa nimenomaan Kampin myymälässä tai kuvaile asiakasvirtoja.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä, mutta Lähde 1 ja 2 keskittyvät yleisiin aukioloaikoihin ja lakiin, kun taas muut ovat vain yhteystietoja.\n5. **Yleisarvio:** Artikkelia on vaikea todentaa annettujen lähteiden perusteella. Se perustuu vahvasti yksittäisen valokuvaajan havaintoihin ja Iltalehden raportointiin. Myymälämäärien ero (90 vs 55) herättää kysymyksiä tarkkuudesta. Artikkeli vaikuttaa enemmän uutiskuvaukselta kuin faktapohjaiselta raportilta, ja sen luotettavuus on tässä kontekstissa kohtalainen, mutta ei täysin varmistettavissa."
+    }
+  }
+}

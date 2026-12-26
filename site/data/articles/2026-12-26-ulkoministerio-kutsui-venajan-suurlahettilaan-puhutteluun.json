@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-ulkoministerio-kutsui-venajan-suurlahettilaan-puhutteluun",
+  "title": "Ulkoministeriö kutsui Venäjän suurlähettilään puhutteluun kahdesti ilmatilaloukkausten vuoksi",
+  "summary": "Suomen ulkoministeriö on kutsunut Venäjän suurlähettilään puhutteluun kahdesti vastauksena viimeaikaisiin ilmatilaloukkauksiin. Ensimmäinen puhuttelu koski 23.12. tapahtunutta tilannetta, jossa Venäjän risteilyohjus suuntautui Suomen puolelle Pyhäjärvellä, ja toinen perjantaina Porvoossa tapahtunutta epäiltyä loukkausta. Rajavartiolaitoksen päällikkö Markku Hassinen kertoi Venäjän vastanneen Pyhäjärven tapahtumiin kirjallisesti faksilla. Ulkoministeriö on vaatinut Venäjältä selvityksiä ja kansainvälisten sääntöjen noudattamista.",
+  "created_at": "2026-12-26T12:02:49Z",
+  "date": "2026-12-26",
+  "time": "13:45",
+  "published_at": "2026-12-26T13:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_b5c27cc1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "13:45",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291062967&src=rss",
+      "text": "Rajavartiolaitoksen päällikkö Markku Hassinen kertoi perjantaisessa tiedotustilaisuudessa, että Venäjältä on saatu ensimmäinen vastaus Pyhäjärven ohjustapahtumiin liittyen kirjallisesti faksilla. Perjantaina Porvoossa oli epäilty ilmatilaloukkaus, josta viranomaiset ovat myöskin pyytäneet lisätietoja Venäjältä.\nIlta-Sanomat kysyi ulkoministeriöltä lisätietoja siitä, miten yhteydenpito Venäjän kanssa on edennyt.\nUlkoministeriön viestinnästä vastattiin niukkasanaisesti.\nUlkoministeriö kertoi eilen X:ssä, että se kutsui Venäjän lähettilään puhutteluun liittyen 23.12. tapahtuneeseen alueloukkaukseen. Tällöin Venäjän risteilyohjus suuntautui Suomen puolelle.\nUlkoministeriöstä kerrotaan Ilta-Sanomille, että eilen pidettiin puhuttelu, jossa vaadittiin Venäjältä selvitystä asiaan.\nUlkoministeriö on kutsunut Venäjän suurlähettilään puhutteluun myös perjantaina tapahtuneesta ilmatilaloukkauksesta. Ulkoministeriön mukaan näin toimitaan aina ilmatilaloukkauksissa.\n– Venäjältä tulisi voida odottaa kansainvälisten sääntöjen noudattamista, ulkoministeriön viestinnästä todetaan sähköpostin välityksellä.",
+      "original_title": "Venäjän suurlähettiläs kutsuttu jo kahdesti puhutteluun (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-26_b5c27cc1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti viranomaisten tiedotustilaisuudesta ja ulkoministeriön vastauksista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti viranomaisten tiedotustilaisuudesta ja ulkoministeriön vastauksista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Turva",
+        "url": "https://en.wikipedia.org/wiki/Turva"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "Porvoo",
+        "url": "https://en.wikipedia.org/wiki/Porvoo"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjältä on saatu kirjallinen vastaus faksilla Pyhäjärven ohjustapahtumiin liittyen.",
+        "Porvoossa tapahtui perjantaina epäilty ilmatilaloukkaus.",
+        "Ulkoministeriö kutsui Venäjän lähettilään puhutteluun 23.12. tapahtuneeseen alueloukkaukseen, jossa risteilyohjus suuntautui Suomen puolelle.",
+        "Ulkoministeriö on pitänyt puhuttelun, jossa vaadittiin Venäjältä selvitystä 23.12. tapahtuneesta alueloukkauksesta.",
+        "Ulkoministeriö on kutsunut Venäjän suurlähettilään puhutteluun myös perjantaina tapahtuneesta ilmatilaloukkauksesta."
+      ],
+      "queries": [
+        "Venäjä Pyhäjärvi ohjustapahtuma vastaus",
+        "Porvoo ilmatilaloukkaus perjantai",
+        "Ulkoministeriö Venäjän lähettiläs puhuttelu 23.12.",
+        "Venäjä risteilyohjus Suomen alueloukkaus 23.12.",
+        "Ulkoministeriö Venäjän suurlähettiläs Porvoo ilmatilaloukkaus"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Pyhäjärven ohjuksella tarkoitetaan venäläistä risteilyohjusta, joka lensi 23. joulukuuta 2026 Suomeen ja joka ammuttiin alas Pyhäjärven Havukkamäen alueelle. Ohjuksen tyyppi oli H-101 -risteilyohjus ja se torjuttiin AIM-120 AMRAAM -tutkaohjuksella."
+        },
+        {
+          "title": "Venäjältä saatu ensimmäinen vastaus tapahtuneesta",
+          "url": "https://www.is.fi/kotimaa/art-2000012502645.html",
+          "snippet": "1 day ago · Venäjältä on saatu ensimmäinen vastaus keskiviikkona Suomen ilmatilaan tunkeutuneesta venäläisohjuksesta. Asiasta kertoi Rajavartiolaitoksen päällikkö Markku Hassinen tiedotustilaisuudessa. Hän ei paljastanut vastauksen sisältöä. Vastaukset annetaan kirjallisesti, Hassisen mukaan ..."
+        },
+        {
+          "title": "Suomi seisoo – laulu Venäjän ohjuksesta (Kh-101) PyhäjärvelläPuolustusvoimat räjäytti venäläisohjuksen Pyhäjärvellä | HS.fiSuomi: ”Todennäköisesti venäläinen ohjus” – Pyhäjärvellä ...",
+          "url": "https://www.youtube.com/watch?v=FQm46o3X4Tw",
+          "snippet": "Suomi seisoo – uusi kappale, joka sai inspiraationsa joulukuun 2026 Pyhäjärven ohjustapauksesta ja Suomen ilmatilassa torjutusta venäläisestä Kh-101-risteily... 1 day ago · Venäläisen ohjuksen päätymistä Suomeen tutkitaan törkeänä yleisvaaran tuottamuksena. Toistaiseksi ei ole viitteitä tahallisuudesta. 12 hours ago · Samaan aikaan kun asiantuntijat raapivat päätään ja ihmettelevät tietoja Suomessa alasammutusta ilma-aseesta, Suomen korkein johto ilmoitti perjantaina, että kyseessä oli \"todennäk"
+        },
+        {
+          "title": "Oliko jouluyllätys Venäjän juoni vai vahinko? Näin ...",
+          "url": "https://yle.fi/a/74-20264002",
+          "snippet": "1 day ago · Ohjuksen tahallisuutta tulee olemaan vaikea selvittää, sanoo kolme Ylen kuulemaa sotilas- ja puolustuslähdettä."
+        },
+        {
+          "title": "Suomi: ”Todennäköisesti venäläinen ohjus” – Pyhäjärvellä ...",
+          "url": "https://mvlehti.net/2026/12/26/todennakoisesti-venalainen-ohjus-suomen-mukaan-alasammuttu-ilma-ase-tuli-venajalta/",
+          "snippet": "12 hours ago · Samaan aikaan kun asiantuntijat raapivat päätään ja ihmettelevät tietoja Suomessa alasammutusta ilma-aseesta, Suomen korkein johto ilmoitti perjantaina, että kyseessä oli \"todennäköisesti\" Venäjän Kh-101-risteilyohjus. Kysymyksiä herättävät mm. ilmoitettu laukaisupaikka ja lentorata sekä se, että kyseiset venäläisohjukset, joita käytetään runsaasti erikoissotilaallisessa ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet tukevat väittämää siitä, että Rajavartiolaitoksen päällikkö Markku Hassinen kertoi Venäjältä saadusta ensimmäisestä kirjallisesta vastauksesta Pyhäjärven ohjustapahtumaan (Lähde 2). Myös ohjuksen tyyppi (Kh-101) ja tapahtuma-aika (23.12.) täsmäävät (Lähde 1, 3, 5).\n2. **Ristiriidat:** Lähteissä ei mainita Porvoon ilmatilaloukkausta, ulkoministeriön X-viestejä tai suurlähettilään kutsumista puhutteluun. Nämä tiedot esiintyvät vain alkuperäisessä artikkelissa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että ohjus ammuttiin alas (Lähde 1), että tapausta tutkitaan törkeänä yleisvaaran tuottamuksena (Lähde 3) ja että asiantuntijat kyseenalaistavat tiedot alasammutuksesta ja lentoradasta (Lähde 3, 5).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä ohjuksen tyypin ja ajankohdan suhteen, mutta Lähde 3 ja 5 tuovat esiin kriittisiä näkökulmia tapahtuman yksityiskohtiin.\n5. **Yleisarvio:** Alkuperäinen artikkeli on osittain luotettava (perustiedot ohjuksesta), mutta se keskittyy diplomaattisiin toimiin, joita muut lähteet eivät vahvista. Se jättää pois olennaisia tietoja ohjuksen tuhoamisesta ja tutkinnasta, mikä tekee siitä epätäydellisen."
+    }
+  }
+}

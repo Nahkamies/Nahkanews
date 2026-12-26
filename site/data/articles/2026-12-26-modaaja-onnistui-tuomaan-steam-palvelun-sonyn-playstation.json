@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-modaaja-onnistui-tuomaan-steam-palvelun-sonyn-playstation",
+  "title": "Modaaja onnistui tuomaan Steam-palvelun Sonyn PlayStation Portal -käsikonsolille",
+  "summary": "Kehittäjä scanf on saanut Steam-palvelun toimimaan PlayStation Portalilla hyödyntämällä laitteen Android-pohjaista käyttöjärjestelmää ja saavuttamalla root-käyttöoikeudet uusimmalla 8.0.0-laiteohjelmistolla. Joulukuun 23. päivänä julkaistun kokeilun myötä laitteelle on saatu asennettua myös Steam Link, Moonlight ja Chrome, vaikka menetelmän koodia ei ole vielä julkaistu. Aiemmin saatavilla ollut Sy1ensin qLiteOut-ratkaisu on huomattavasti rajoittuneempi, sillä se vaatii erillisen kehitysalustan ja root-oikeudet katoavat laitteen uudelleenkäynnistyksen yhteydessä.",
+  "created_at": "2026-12-26T12:09:04Z",
+  "date": "2026-12-26",
+  "time": "12:58",
+  "published_at": "2026-12-26T12:58:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-26_80797b48.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-26",
+      "time": "12:58",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3291053914&src=rss",
+      "text": "Modaaja sai Steamin toimimaan Sonyn PlayStation Portalilla\nSony suunnitteli PlayStation Portalin PlayStation-pelien etäpelaamiseen, mutta modaaja on onnistunut tuomaan käsikonsolille myös Steam-palvelun. Kehittäjä scanf julkaisi joulukuun 23. päivänä kuvan, jossa Steamin sisältöä suoratoistettiin laitteelle. Kaksi päivää myöhemmin hän kertoi saavuttaneensa root-käyttöoikeudet PlayStation Portalin uusimmalla 8.0.0-laiteohjelmistolla.\nLaitteelle on asennettu myös Steam Link, Moonlight ja Chrome. PlayStation Portal perustuu Android-käyttöjärjestelmään, joten scanf kertoo sen pystyvän ajamaan Android-sovelluksia. Käytettyä menetelmää tai sen koodia ei ole kuitenkaan vielä julkaistu. Modaajan tavoitteena on avata lähdekoodi myöhemmin.\nJo saatavilla on ennestään toinenkin vastaava ratkaisu, Sy1ensin kehittämä avoimen lähdekoodin qLiteOut. Se on kuitenkin huomattavasti rajoittuneempi sillä sen käyttö vaatii ESP32-C3-kehitysalustan, ja toimivuus on vahvistettu ainoastaan kesäkuussa 2025 julkaistulla 5.1.0-laiteohjelmistolla. Lisäksi root-oikeudet katoavat laitteen uudelleenkäynnistyksen yhteydessä.\nFinally remembered Steam after finishing GTA, streamed it right on the PsPortal, and the Winter Sale came at the perfect time.😚😚😚 #PS5 #psportal https://t.co/cnw6RYKdbS\n— scanf (@scanfsec) December 23, 2026",
+      "original_title": "Modaaja sai Steamin toimimaan Sonyn PlayStation Portalilla (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-26_80797b48.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti teknisestä saavutuksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti teknisestä saavutuksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Steam",
+        "url": "https://en.wikipedia.org/wiki/Steam"
+      },
+      {
+        "title": "Sony",
+        "url": "https://en.wikipedia.org/wiki/Sony"
+      },
+      {
+        "title": "PlayStation Portal",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_Portal"
+      },
+      {
+        "title": "Scanf",
+        "url": "https://en.wikipedia.org/wiki/Scanf"
+      },
+      {
+        "title": "Steam Link",
+        "url": "https://en.wikipedia.org/wiki/Steam_Link"
+      },
+      {
+        "title": "Moonlight",
+        "url": "https://en.wikipedia.org/wiki/Moonlight"
+      },
+      {
+        "title": "Google Chrome",
+        "url": "https://en.wikipedia.org/wiki/Google_Chrome"
+      },
+      {
+        "title": "Deee-Lite",
+        "url": "https://en.wikipedia.org/wiki/Deee-Lite"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kehittäjä scanf on saanut Steamin toimimaan PlayStation Portalilla.",
+        "Kehittäjä scanf on saavuttanut root-käyttöoikeudet PlayStation Portalin 8.0.0-laiteohjelmistolla.",
+        "PlayStation Portalille on asennettu Steam Link, Moonlight ja Chrome.",
+        "PlayStation Portal perustuu Android-käyttöjärjestelmään.",
+        "Sy1ensin kehittämä qLiteOut-ratkaisu vaatii ESP32-C3-kehitysalustan ja toimii laiteohjelmistolla 5.1.0."
+      ],
+      "queries": [
+        "scanf Steam PlayStation Portal",
+        "scanf PlayStation Portal root 8.0.0",
+        "PlayStation Portal Steam Link Moonlight Chrome",
+        "PlayStation Portal Android OS",
+        "Sy1ensin qLiteOut ESP32-C3 firmware 5.1.0"
+      ],
+      "results": [
+        {
+          "title": "PlayStation Portal Runs Steam via Firmware 8.0.0 Root Mod",
+          "url": "https://pro-gamer.gg/playstation-portal-steam-root-mod/",
+          "snippet": "Nov 16, 2026 · Developer scanf shows Steam Link, Moonlight, and Chrome on Sony's PlayStation Portal with claimed Firmware 8.0.0 root, alongside Sy1ens' open-source qLiteOut."
+        },
+        {
+          "title": "PlayStation Portal shown streaming Steam as developer claims ...",
+          "url": "https://www.notebookcheck.net/PlayStation-Portal-shown-streaming-Steam-as-developer-claims-jailbreak-for-latest-firmware.1488531.0.html",
+          "snippet": "1 day ago · A photo shows Steam's interface on Sony's PlayStation Portal, and the same developer now claims root access on firmware 8.0.0. The code for another jailbreak is already public, but its developer ..."
+        },
+        {
+          "title": "PlayStation Portal'da Steam yayını gösterildi - Technopat",
+          "url": "https://www.technopat.net/2026/12/26/steam-playstation-portal-ekranina-tasindi/",
+          "snippet": "12 hours ago · PlayStation Portal ekranında Steam arayüzü görüntülendi. Geliştirici scanf, Steam Link, Moonlight ve Chrome uygulamalarının kurulu olduğunu gösterdi."
+        },
+        {
+          "title": "Modder Gets Steam Running on Sony's PlayStation Portal",
+          "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
+          "snippet": "8 hours ago · Sony built the PlayStation Portal to stream PlayStation games, but curiously, one modder is using theirs for Steam. A developer called scanf shared a photo of Steam being streamed to the $250 handheld on December 23. Two days later, they claimed root access on firmware 8.0.0, which is the latest..."
+        },
+        {
+          "title": "PlayStation Portal for moonlight : r/MoonlightStreaming - Reddit",
+          "url": "https://www.reddit.com/r/MoonlightStreaming/comments/16cjlr6/playstation_portal_for_moonlight/",
+          "snippet": "I doubt it will work out of the box but if it does indeed have android under the hood I'm sure someone will get it working in due time. But to be fair better options already exist (Logitech g cloud/Steam Deck/ROG Ally etc)"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet 1, 3 ja 4 vahvistavat, että kehittäjä **scanf** on esitellyt Steamin, Moonlightin ja Chromen toimivan PlayStation Portalilla ja väittänyt saaneensa root-oikeudet laiteohjelmistolla 8.0.0.\n\n**2. Ristiriidat:** Alkuperäisessä artikkelissa on vakavia aikavirheitä. Se mainitsee joulukuun 2026 ja kesäkuun 2025, vaikka lähteet viittaavat nykyhetkeen tai vuoteen 2026 (Lähde 1). Erityisesti maininta \"kesäkuussa 2025 julkaistusta\" ohjelmistosta on loogisesti ristiriidassa, jos artikkeli on kirjoitettu vuoden 2026 lopulla.\n\n**3. Puuttuvat tiedot:** Alkuperäinen artikkeli mainitsee qLiteOutin ja ESP32-C3-alustan, joita ei mainita useimmissa lyhyissä katkelmissa (paitsi Lähde 1 mainitsee qLiteOutin). Muut lähteet eivät tarkenna koodin julkaisusta tai root-oikeuksien katoamisesta uudelleenkäynnistyksessä.\n\n**4. Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä scannin toiminnasta. Lähde 5 on spekulatiivinen keskustelufoorumipostaus, joka ei vahvista teknisiä yksityiskohtia.\n\n**5. Yleisarvio:** Artikkeli on **osittain luotettava** teknisen sisällön osalta, mutta **epäluotettava** päivämäärien suhteen. Aikaleimat (2025/2026) vaikuttavat sekavilta tai virheellisiltä, mikä heikentää tekstin uskottavuutta."
+    }
+  }
+}

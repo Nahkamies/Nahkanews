@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-venaja-lisaa-asepalvelukseen-kutsuttavien-maaraa-ja",
+  "title": "Venäjä lisää asepalvelukseen kutsuttavien määrää ja joustaa kutsuntojen aikatauluja",
+  "summary": "Presidentti Vladimir Putin on allekirjoittanut asetuksen, jonka mukaan ensi vuoden kutsunnoissa 18–30-vuotiaista miehistä määrätään asepalvelukseen 286 000 henkeä, mikä on 25 000 enemmän kuin vuoden 2026 tavoite. Vuonna 2025 uudistuva asevelvollisuusmalli sallii kutsunnat järjestää mihin aikaan vuodesta tahansa, kun aiemmin ne tapahtuivat kahdesti vuodessa. Vaikka Venäjän viranomaiset kiistävät varusmiesten lähettämisen Ukrainan sotaan, riippumattomien tilastojen mukaan ainakin 350 varusmiestä on kuollut taisteluissa lokakuun 2022 jälkeen.",
+  "created_at": "2026-12-26T12:02:12Z",
+  "date": "2026-12-26",
+  "time": "13:55",
+  "published_at": "2026-12-26T13:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_9d2b2d6a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "13:55",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291064746&src=rss",
+      "text": "Venäjällä voidaan jatkossa järjestää kutsunnat milloin vain.\nVenäjän presidentti Vladimir Putin allekirjoitti perjantaina asetuksen, jolla ensi vuoden kutsunnoissa määrätään asepalvelukseen 286 000 miestä.\nAiheesta uutisoi Moscow times -lehti.\nLuku on 25 000 henkeä suurempi kuin vuoden 2026 tavoite.\nKutsuntojen ikärajat säädettiin vuonna 2023 koskemaan 18–30-vuotiaita miehiä.\nVenäjä uudisti asevelvollisuusmalliaan vuonna 2025.\nViranomaiset kiistävät varusmiesten lähettämisen rintamalle\nMalli sallii kutsuntalautakuntien tehdä kutsuntatoimia mihin aikaan vuodesta tahansa, kun aiemmin varusmiehet lähetettiin palvelukseen kahdesti vuodessa.\nVenäjän viranomaiset väittävät, ettei kutsuntojen muutoksilla ole yhteyttä Ukrainan sotaan, ja kiistävät varusmiesten osallistuvan aktiivisiin taisteluihin.\nBBC:n ja Mediazonan ylläpitämän, venäläistappioita laskevan riippumattoman tilaston mukaan ainakin 350 varusmiestä on kuollut taisteluissa lokakuun 2022 jälkeen.",
+      "original_title": "Venäjä nostaa sotilaidensa määrää – Putin: Lisää miehiä kutsuntoihin (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-26_9d2b2d6a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti Putinin allekirjoittamasta asetuksesta ja siihen liittyvistä tilastoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti Putinin allekirjoittamasta asetuksesta ja siihen liittyvistä tilastoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "The Moscow Times",
+        "url": "https://en.wikipedia.org/wiki/The_Moscow_Times"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "Mediazona",
+        "url": "https://en.wikipedia.org/wiki/Mediazona"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vladimir Putin allekirjoitti asetuksen, jolla ensi vuoden kutsunnoissa määrätään asepalvelukseen 286 000 miestä.",
+        "Kutsuntojen ikärajat säädettiin vuonna 2023 koskemaan 18–30-vuotiaita miehiä.",
+        "Uusi malli sallii kutsuntatoimet mihin aikaan vuodesta tahansa, kun aiemmin varusmiehet lähetettiin palvelukseen kahdesti vuodessa.",
+        "Venäjän viranomaiset kiistävät varusmiesten osallistumisen aktiivisiin taisteluihin.",
+        "BBC:n ja Mediazonan tilaston mukaan ainakin 350 varusmiestä on kuollut taisteluissa lokakuun 2022 jälkeen."
+      ],
+      "queries": [
+        "Putin decree 286,000 conscripts next year",
+        "Russia conscription age limit 18-30 2023",
+        "Russia new conscription model year-round recruitment",
+        "Russia conscripts active combat participation claims",
+        "BBC Mediazona Russian conscript deaths since October 2022"
+      ],
+      "results": [
+        {
+          "title": "Putin signs decree drafting 286,000 conscripts for 2027 ...",
+          "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+          "snippet": "12 hours ago · Russian President Vladimir Putin signed a decree Friday ordering 286,000 citizens conscripted for mandatory military service in 2027, a 10% jump, or 25,000 more conscripts than in 2026, according ..."
+        },
+        {
+          "title": "Putin signs decree to conscript 286,000 Russians for military ...",
+          "url": "https://www.yahoo.com/news/world/articles/putin-signs-decree-conscript-286-135800436.html?fr=sycsrp_catchall",
+          "snippet": "22 hours ago · Russian leader Vladimir Putin has signed a decree to conscript 286,000 people aged 18 to 30 throughout 2027, up nearly 10% on the 2026 draft target."
+        },
+        {
+          "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+          "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+          "snippet": "1 day ago · President Vladimir Putin on Friday signed a decree ordering enlistment of 286,000 men for their compulsory military service in next year’s call-up. The number marks an increase of 25,000 ..."
+        },
+        {
+          "title": "Putin Orders Conscription of 286,000 Recruits in 2027 - KyivPost",
+          "url": "https://www.kyivpost.com/post/93955",
+          "snippet": "1 day ago · Russian President Vladimir Putin signed a decree on Friday ordering the conscription of 286,000 citizens for mandatory military service in 2027 – an increase of 25,000, or roughly 10 percent, compared with 2026, The Moscow Times reported. Under the decree, the Russian government, regional executive authorities, and draft commissions are tasked with ensuring the year-round conscription ..."
+        },
+        {
+          "title": "Putin Signs Decree to Draft 286,000 in 2027, up 9.6% During ...",
+          "url": "https://en.fnnews.com/news/202612260037500038",
+          "snippet": "12 hours ago · Russian President Vladimir Putin chairs a year-end meeting with government ministers in Moscow on the 25th (local time). While a temporary Christmas truce was in effect that day, Putin signed a decree calling up 286,000 conscripts next year. (Photo:"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä 286 000 kutsunnan määrästä, 25 000 hengen lisäyksestä vuoden 2026 tavoitteeseen verrattuna, 18–30-vuotiaiden ikärajasta, Moscow Timesin raportoinnista sekä mahdollisuudesta järjestää kutsuntoja ympäri vuoden.\n2. **Ristiriidat:** Alkuperäinen artikkeli puhuu \"ensi vuoden\" kutsunnoista ja mainitsee asevelvollisuusmallin uudistumisen vuonna 2025. Kaikki lähteet kuitenkin nimenomaan määrittävät kutsunnat vuodelle **2027**.\n3. **Puutteet:** Lähteet mainitsevat kutsunnan määrän nousseen noin 10 % (tai tarkalleen 9,6 %), mitä alkuperäinen artikkeli ei mainitse.\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat samat keskeiset luvut ja vuosiluvun (2027).\n5. **Yleisarvio:** Artikkeli on pääosin luotettava, mutta siinä on merkittävä epätarkkuus aikajänteessä. Se käyttää termiä \"ensi vuosi\" ja vuosilukua 2025, vaikka lähteet viittaavat vuoteen 2027. Tämä viittaa joko käännösvirheeseen tai huolimattomuuteen vuosilukujen kanssa.\n\n**Tuomio:** Luotettava faktojen osalta, mutta epätarkka vuosiluvun suhteen."
+    }
+  }
+}

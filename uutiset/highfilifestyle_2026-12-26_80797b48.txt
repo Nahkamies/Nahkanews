@@ -1,0 +1,12 @@
+Lähde: highfilifestyle
+Päivä: 2026-12-26
+Kello: 12:58
+Linkki: https://high.fi/rd.cfm?rid=995&sid=3291053914&src=rss
+Otsikko: Modaaja sai Steamin toimimaan Sonyn PlayStation Portalilla (Muropaketti / Pelit)
+
+Modaaja sai Steamin toimimaan Sonyn PlayStation Portalilla
+Sony suunnitteli PlayStation Portalin PlayStation-pelien etäpelaamiseen, mutta modaaja on onnistunut tuomaan käsikonsolille myös Steam-palvelun. Kehittäjä scanf julkaisi joulukuun 23. päivänä kuvan, jossa Steamin sisältöä suoratoistettiin laitteelle. Kaksi päivää myöhemmin hän kertoi saavuttaneensa root-käyttöoikeudet PlayStation Portalin uusimmalla 8.0.0-laiteohjelmistolla.
+Laitteelle on asennettu myös Steam Link, Moonlight ja Chrome. PlayStation Portal perustuu Android-käyttöjärjestelmään, joten scanf kertoo sen pystyvän ajamaan Android-sovelluksia. Käytettyä menetelmää tai sen koodia ei ole kuitenkaan vielä julkaistu. Modaajan tavoitteena on avata lähdekoodi myöhemmin.
+Jo saatavilla on ennestään toinenkin vastaava ratkaisu, Sy1ensin kehittämä avoimen lähdekoodin qLiteOut. Se on kuitenkin huomattavasti rajoittuneempi sillä sen käyttö vaatii ESP32-C3-kehitysalustan, ja toimivuus on vahvistettu ainoastaan kesäkuussa 2025 julkaistulla 5.1.0-laiteohjelmistolla. Lisäksi root-oikeudet katoavat laitteen uudelleenkäynnistyksen yhteydessä.
+Finally remembered Steam after finishing GTA, streamed it right on the PsPortal, and the Winter Sale came at the perfect time.😚😚😚 #PS5 #psportal https://t.co/cnw6RYKdbS
+— scanf (@scanfsec) December 23, 2026
