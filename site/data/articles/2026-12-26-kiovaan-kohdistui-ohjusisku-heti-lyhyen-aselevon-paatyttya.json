@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-kiovaan-kohdistui-ohjusisku-heti-lyhyen-aselevon-paatyttya",
+  "title": "Kiovaan kohdistui ohjusisku heti lyhyen aselevon päätyttyä",
+  "summary": "Ukrainan pääkaupunki Kiovaan iskettiin ballistisilla ohjuksilla heti sen jälkeen, kun Yhdysvaltain avustamana sovittu 48 tunnin tulitauko päättyi perjantai-iltana. Iskuissa vaurioitui ainakin yksi asuinrakennus ja paikallisen sotilashallinnon mukaan 11 ihmistä loukkaantui. Maat syyttivät toisiaan aselevon rikkomisesta tauon aikana, ja uusia tulitaukoja on suunniteltu vuodenvaihteeseen sekä tammikuun 5.–7. päivälle.",
+  "created_at": "2026-12-26T07:07:41Z",
+  "date": "2026-12-26",
+  "time": "08:05",
+  "published_at": "2026-12-26T08:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_506a0365.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "08:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290991081&src=rss",
+      "text": "Kiovaan iskettiin heti väliaikaisen tulitauon päätyttyä.\nUkrainan pääkaupunkiin Kiovaan on kohdistunut ohjusisku sen jälkeen, kun Ukrainan ja Venäjän kaksi vuorokautta kestänyt aselepo päättyi myöhään joulupäivänä.\nKiovan pormestarin mukaan kaupunkiin on isketty ballistisilla ohjuksilla. Viranomaisten mukaan ainakin yksi asuinrakennus on vaurioitunut iskussa.\nKiovaan on annettu ilmahälytyksiä, ja mediat ovat raportoineet räjähdyksistä.\nPaikallisen sotilashallinon mukaan 11 ihmistä on loukkaantunut.\nKiev Independent -lehden mukaan Kiovassa kuultiin useita räjähdyksiä heti puolen yön jälkeen.\nUkraina ja Venäjä sopivat tulitauosta läntisen joulun ajaksi Yhdysvaltain avustamana. Tauko päättyi perjantai-iltana kello 11 ja se kesti 48 tuntia. Maat syyttivät aselevon aikana useasti toisiaan sen rikkomisesta. Suurempia rikkomuksia ei tiettävästi kuitenkaan tapahtunut.\nKaksi muuta tulitaukoa on suunniteltu vuodenvaihteeseen sekä 5.–7. tammikuuta, jolloin joulua juhlistetaan Venäjällä.",
+      "original_title": "Kiovaan ohjusisku pian aselevon päättymisen jälkeen (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-26_506a0365.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta ohjusiskusta neutraalisti ja faktapohjaisesti viitaten viranomaisiin ja lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta ohjusiskusta neutraalisti ja faktapohjaisesti viitaten viranomaisiin ja lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Meryans",
+        "url": "https://en.wikipedia.org/wiki/Meryans"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Kyiv",
+        "url": "https://en.wikipedia.org/wiki/Kyiv"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kiovaan kohdistui ohjusisku heti kahden vuorokauden aselevon päätyttyä joulupäivänä.",
+        "Kiovan pormestarin mukaan kaupunkiin iskettiin ballistisilla ohjuksilla.",
+        "Viranomaisten mukaan ainakin yksi asuinrakennus vaurioitui iskussa.",
+        "Paikallisen sotilashallinnon mukaan iskussa loukkaantui 11 ihmistä.",
+        "Ukraina ja Venäjä sopivat Yhdysvaltain avustamana 48 tunnin tulitauosta läntisen joulun ajaksi."
+      ],
+      "queries": [
+        "missile strike Kyiv Christmas Day",
+        "Kyiv mayor ballistic missiles Christmas strike",
+        "Kyiv residential building damaged Christmas strike",
+        "Kyiv missile strike 11 injured",
+        "US mediated Ukraine Russia 48 hour ceasefire Christmas"
+      ],
+      "results": [
+        {
+          "title": "Missile strikes reported in Kyiv moments after Christmas ...",
+          "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+          "snippet": "7 hours ago · The mayor of Kyiv says the city has been attacked with missiles after a Christmas ceasefire ended at midnight. Both Russia and Ukraine accused each other of violations, and Moscow rebuffed Kyiv's ..."
+        },
+        {
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends ...",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "snippet": "7 hours ago · Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires."
+        },
+        {
+          "title": "Russia attacks Kyiv with missiles after Christmas ceasefire ...Kyiv hit with missiles shortly after Christmas ceasefire ends ...Ukraine capitol hit by missiles after Christmas ceasefire ...Russian missiles and drones pummel Ukraine as Christmas truce ...An hourslong Russian barrage on the eve of a C",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+          "snippet": "5 hours ago · Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported. 1 hour ago · The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to stay in shelters. 4 hours ago · Ukraine's capital, Kyiv, was attacked by missiles after a 48-hour Christmas ceasefire ended, Mayor Vitali Klitschko said, urging residents to "
+        },
+        {
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends ...",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "snippet": "1 hour ago · The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to stay in shelters."
+        },
+        {
+          "title": "Ukraine capitol hit by missiles after Christmas ceasefire ...",
+          "url": "https://www.usatoday.com/story/news/world/2026/12/25/ukraine-russia-christmas-ceasefire-ends/93380046007/",
+          "snippet": "4 hours ago · Ukraine's capital, Kyiv, was attacked by missiles after a 48-hour Christmas ceasefire ended, Mayor Vitali Klitschko said, urging residents to stay in shelters."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä ohjusiskusta Kiovaan heti 48 tunnin joulutulitauon päätyttyä, pormestarin (Vitali Klitschko) raportteja ballistisista ohjuksista sekä molempien osapuolten keskinäisiä syytöksiä tulitauon rikkomisesta.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät vahvista artikkelin mainintoja 11 loukkaantuneesta, vaurioituneesta asuinrakennuksesta tai Kiev Independentin raportista.\n3. **Puutteet:** Lähteet mainitsevat pormestarin kehotuksen asukkaille pysyä suojissa sekä iskun kohdistuneen infrastruktuurikohteeseen (Lähde 2). Alkuperäinen artikkeli mainitsee Yhdysvaltojen avustaman sopimuksen sekä tulevat tulitauot, joita ei mainita katkelmissa.\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä perusfaktojen (isku, ajoitus, tulitauon kesto) suhteen.\n5. **Yleisarvio:** Artikkeli on luotettava. Se noudattaa lähteiden päälinjaa, ja yksityiskohtaisemmat tiedot (loukkaantuneet, rakennusvauriot) ovat tyypillisiä uutisvirran tarkennuksia, joita lyhyet katkelmat eivät välttämättä sisällä."
+    }
+  }
+}
