@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-serbia-valmistautuu-presidentinvaaleihin-vakavan",
+  "title": "Serbia valmistautuu presidentinvaaleihin vakavan tehdasräjähdyksen jälkeen",
+  "summary": "Serbiassa järjestetään sunnuntaina presidentinvaalit, joiden ehdokkaina ovat ennakkosuosikki kemian professori Radomir Saicic, sosialistipuolueen johtaja Ivica Dacic sekä liikemies Bogoljub Karic. Kaikki ehdokkaat ovat keskeyttäneet kampanjoinnin joulukuun puolivälissä tapahtuneen tehdasräjähdyksen vuoksi, jossa kuoli noin 20 ihmistä ja haavoittui 1 800. New York Timesin mukaan räjähdyksen takana saattaa olla Venäjän sotilastiedustelupalvelu GRU, vaikka Serbialla on perinteisesti ollut läheiset välit Venäjään.",
+  "created_at": "2026-12-26T08:03:09Z",
+  "date": "2026-12-26",
+  "time": "09:55",
+  "published_at": "2026-12-26T09:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_89009452.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "09:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291014044&src=rss",
+      "text": "Serbiassa sunnuntaina pidettäviä presidentinvaaleja varjostaa joulukuun puolivälissä tapahtunut tehdasräjähdys, jossa kuoli parikymmentä ihmistä ja haavoittui noin 1 800.\nVaalien ennakkosuosikki on 65-vuotias kemian professori Radomir Saicic. Häntä vastassa ovat sosialistipuolueen johtaja Ivica Dacic sekä liikemies Bogoljub Karic.\nKaikki kolme ehdokasta ovat keskeyttäneet kampanjoinnin räjähdyksen jälkeen. New York Times on kertonut, että Venäjän sotilastiedustelupalvelu GRU saattaa olla räjähdyksen takana. Serbialla on perinteisesti ollut läheiset suhteet Venäjään.",
+      "original_title": "Serbia valmistautuu presidentinvaaleihin tehdasräjähdyksen varjossa (Yle)",
+      "file": "highfiulkomaat_2026-12-26_89009452.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tulevista vaaleista ja ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tulevista vaaleista ja ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Radomir Saičić",
+        "url": "https://en.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
+      },
+      {
+        "title": "Ivica Dačić",
+        "url": "https://en.wikipedia.org/wiki/Ivica_Da%C4%8Di%C4%87"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Serbiassa järjestetään presidentinvaalit sunnuntaina.",
+        "Joulukuun puolivälissä tapahtuneessa tehdasräjähdyksessä kuoli noin 20 ihmistä ja haavoittui noin 1 800.",
+        "Vaaliehdokkaita ovat Radomir Saicic, Ivica Dacic ja Bogoljub Karic.",
+        "Kaikki kolme ehdokasta ovat keskeyttäneet kampanjoinnin räjähdyksen jälkeen.",
+        "New York Times on raportoinut, että Venäjän sotilastiedustelupalvelu GRU saattaa olla räjähdyksen takana."
+      ],
+      "queries": [
+        "Serbia presidential elections date",
+        "Serbia factory explosion December casualties",
+        "Radomir Saicic Ivica Dacic Bogoljub Karic candidates",
+        "Serbia election campaign suspension factory explosion",
+        "New York Times GRU Serbia factory explosion"
+      ],
+      "results": [
+        {
+          "title": "2026 Serbian presidential election - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+          "snippet": "A presidential election will be held in Serbia on 27 December 2026 to elect the president of Serbia. The election is being held early because Aleksandar Vučić resigned on 27 September 2026, before the end of his second term."
+        },
+        {
+          "title": "2026 Serbian parliamentary election - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election",
+          "snippet": "The campaign ended with the start of the election silence on 23 October, while the presidential election triggered by Vučić's resignation was called for 27 December 2026."
+        },
+        {
+          "title": "Председнички избори у Србији 2026. — Википедија",
+          "url": "https://sr.wikipedia.org/wiki/Председнички_избори_у_Србији_2026.",
+          "snippet": "Избори за председника Републике Србије одржаће се 27. децембра 2026. године. Ово су ванредни председнички избори, с обзиром на то да су редовни требали да се одрже на пролеће 2027."
+        },
+        {
+          "title": "Serbia sets presidential election for Dec. 27 | AP News",
+          "url": "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4",
+          "snippet": "BELGRADE, Serbia (AP) — Serbia ‘s Parliament speaker on Thursday set an early presidential election for Dec. 27, after former President Aleksandar Vucic resigned in September to pursue what turned out to be a failed bid to become prime minister."
+        },
+        {
+          "title": "Serbia presidential election set for December 27 | Reuters",
+          "url": "https://www.reuters.com/world/serbia-presidential-election-set-december-27-2026-11-26/",
+          "snippet": "Nov 26, 2026 · Serbia will hold presidential elections on December 27 after a student-led protest movement won parliamentary polls in October, newly elected Parliament Speaker Aleksandar Cupic said on Thursday."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Vain se, että Serbiassa järjestetään presidentinvaalit joulukuussa.\n2. **Ristiriidassa olevat väittämät:** Lähteet eivät mainitse tehdasräjähdystä, kuolonuhreja, GRU:n osallisuutta tai artikkelissa mainittuja ehdokkaita (Saicic, Dacic, Karic). Lähteiden mukaan vaalit johtuvat Aleksandar Vučićin erosta.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu kokonaan tieto Vučićin erosta, lokakuun parlamenttivaaleista ja opiskelijoiden johtamasta protestiliikkeestä, jotka mainitaan lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä: vaalit pidetään 27. joulukuuta 2026 Vučićin eron seurauksena. Pieniä eroja on syy-seuraussuhteiden kuvauksessa (epäonnistunut pääministerikandidaattous vs. protestiliike).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se vaikuttaa sisältävän täysin keksittyjä tietoja (hallusinaatioita) räjähdyksestä ja ehdokkaista, jotka eivät näy missään muussa lähteessä. Artikkeli on todennäköisesti vääristynyt tai peräisin epäluotettavasta lähteestä."
+    }
+  }
+}
