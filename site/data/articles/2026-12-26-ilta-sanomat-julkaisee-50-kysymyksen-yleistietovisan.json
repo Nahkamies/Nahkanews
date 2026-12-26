@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-ilta-sanomat-julkaisee-50-kysymyksen-yleistietovisan",
+  "title": "Ilta-Sanomat julkaisee 50 kysymyksen yleistietovisan lukijoiden toiveesta",
+  "summary": "Ilta-Sanomat on julkaissut lukijoiden pyynnöstä laajan 50 kysymyksen yleistietovisan, jolla käyttäjät voivat testata sivistystään ja mitata tietotasoaan.",
+  "created_at": "2026-12-26T10:08:05Z",
+  "date": "2026-12-26",
+  "time": "11:05",
+  "published_at": "2026-12-26T11:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_43b14436.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291028664&src=rss",
+      "text": "Tätä on toivottu! 50 kysymyksen uusi jättivisa yleistiedosta\nOletko kävelevä tietosanakirja? Hämmästytkö muita uskomattomilla knoppitiedollasi? Vai luuletko päinvastoin, ettet tiedä mitään, mutta oletkin ”salaa fiksu?”\nOnko sinulla laaja yleissivistys ja oletko keskimääräistä parempi yleistiedossa? Tässä on testi, jolla voit mitata tietosi ja päteä porukassa. Jos osaat vastata kaikkiin 50 kysymykseen oikein, olet todella ansainnut porukan priimuksen arvonimen.\nSuuria yleistietovisoja ovat toivoneet nimenomaan IS:n lukijat, joten olkaa hyvä!",
+      "original_title": "Tätä on toivottu! 50 kysymyksen uusi jättivisa yleistiedosta (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-26_43b14436.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote uudesta visasta, vaikka se käyttääkin markkinoinnillista ja kehottelevaa kieltä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote uudesta visasta, vaikka se käyttääkin markkinoinnillista ja kehottelevaa kieltä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilta-Sanomat on julkaissut 50 kysymyksen yleistietovisan.",
+        "IS:n lukijat ovat toivoneet suuria yleistietovisoja."
+      ],
+      "queries": [
+        "Ilta-Sanomat 50 kysymyksen yleistietovisa",
+        "Ilta-Sanomat lukijoiden toiveet yleistietovisoista"
+      ],
+      "results": [
+        {
+          "title": "Ilta-Sanomat - IS - Suomen suurin uutismedia",
+          "url": "https://www.is.fi/",
+          "snippet": "Ilmavoimien hävittäjä on käynyt tunnistamassa venäläiskoneen. ”Ehdottomasti aion mennä junalla ensi kerralla”, väsähtänyt joulunviettäjä tiivistää rankan matkan jälkeiset tunnelmat. IS koosti tilannekuvan ja keskeiset avoimet kysymykset kuohuttavasta tapauksesta. Tämä on tilanne joulupäivän myöhäisiltana."
+        },
+        {
+          "title": "Iltalehti | IL - Suomen suurin uutispalvelu",
+          "url": "https://m.iltalehti.fi/",
+          "snippet": "10 hours ago · Uutiset, urheilu, viihde, talous, sää, terveys, ruoka, matkailu, autot ja tyyli – Iltalehti, kaikki tuoreet uutiset yhdestä osoitteesta kellon ympäri!"
+        },
+        {
+          "title": "Uutiset - Ilta-Sanomat",
+          "url": "https://www.is.fi/uutiset/",
+          "snippet": "Tuore alueloukkaus ei vaikuta entisen ilmavoimien komentajan ja nykyisen kansanedustajan mukaan poikkeukselliselta. Ilmavoimien hävittäjä on käynyt tunnistamassa venäläiskoneen. IS:n lukijat kertovat voimakkaasta äänestä Kemiönsaaren suunnalla. Suomenlahdella epäillään ilmatilaloukkausta."
+        },
+        {
+          "title": "Viihde - Ilta-Sanomat",
+          "url": "https://www.is.fi/viihde/",
+          "snippet": "Testaa, miten selviät joulun yleistietovisasta. Kuinka monta saat oikein?"
+        },
+        {
+          "title": "Perjantain nopea tietovisa – 10 kysymystä uutisista ja ...",
+          "url": "https://www.is.fi/kotimaa/art-2000011442111.html",
+          "snippet": "Aug 22, 2025 · Ilta-Sanomien 10 kysymystä on nopea visailu, jossa kysymykset liikkuvat päivän uutisista yleistietoon ja mielenkiintoisiin knoppeihin. Otatko visailuhaasteen vastaan?"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 4 vahvistaa, että Ilta-Sanomat on julkaissut yleistietovisan. Lähde 5 tukee väitettä, että IS julkaisee tietovisoja, joissa on knoppitietoa.\n2. **Ristiriidat:** Lähteissä ei mainita nimenomaan 50 kysymyksen \"jättivisaa\". Lähde 5 mainitsee vain 10 kysymyksen visan.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse visan teemaa (esim. joulu), johon Lähde 4 viittaa. Muut lähteet keskittyvät ajankohtaisiin uutisiin (ilmavoimat), joita alkuperäisessä tekstissä ei ole.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne käsittelevät eri aiheita: uutisia, viihdettä ja eri kokoisia tietovisoja.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa markkinointihenkiseltä mainoslinkiltä (high.fi), joka ohjaa lukijan IS:n sisältöön. Vaikka IS julkaisee visoja, annettujen lähteiden perusteella ei voida varmistaa nimenomaan 50 kysymyksen visan olemassaoloa tai lukijoiden toivetta siitä. Luotettavuus on kohtalainen viihdesisällön osalta, mutta faktuaalinen tuki on heikko."
+    }
+  }
+}

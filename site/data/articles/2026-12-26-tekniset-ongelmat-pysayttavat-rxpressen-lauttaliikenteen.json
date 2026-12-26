@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-tekniset-ongelmat-pysayttavat-rxpressen-lauttaliikenteen",
+  "title": "Tekniset ongelmat pysäyttävät ÆrøXpressen-lauttaliikenteen Tanskassa joulun pyhinä",
+  "summary": "ÆrøXpressen-lauttayhtiö on joutunut peruuttamaan kaikki Marstalin ja Rudkøbingin väliset vuorot teknisten ongelmien vuoksi lauantaina 26., sunnuntaina 27. ja maanantaina 28. joulukuuta. Häiriö osuu joulunajan vilkkaimpaan paluuliikenteeseen, ja matkustajia ohjataan käyttämään vaihtoehtoisia reittejä, kuten Ærøfærgerne-yhtiön yhteyksiä Svendborgin ja Ærøskøbingin välillä tai kulkemaan Søbyn kautta. Samanaikaisesti Vejdirektoratet varoittaa ruuhkista Jyllannista ja Fyniltä kohti Sjællandia sekä mahdollisista jonoista sähköautojen pikalatauspisteillä.",
+  "created_at": "2026-12-26T10:07:08Z",
+  "date": "2026-12-26",
+  "time": "11:06",
+  "published_at": "2026-12-26T11:06:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_b568cc7f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "11:06",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3291031964&src=rss",
+      "text": "Joulun matkustusaika vaarassa: Tanskan lauttaliikenteessä teknisiä ongelmia\nJulkaistu:\nTanskalaisille tärkeä joulunajan matkustusreitti keskeytyy useaksi päiväksi, kun ÆrøXpressen-lautta on joutunut pysäyttämään liikenteensä teknisten ongelmien takia. Marstalin ja Rudkøbingin välinen yhteys on poissa käytöstä lauantaina 26., sunnuntaina 27. ja maanantaina 28. joulukuuta, eikä vuoroja ajeta kumpaankaan suuntaan. Yhtiö kertoo olevansa pahoillaan tilanteesta ja ohjaa matkustajat käyttämään vaihtoehtoisia reittejä.\nKorvaavana yhteytenä suositellaan erityisesti Ærøfærgerne-yhtiön lauttaa Svendborgin ja Ærøskøbingin välillä. Lisäksi matkustajat voivat kulkea Søbyn kautta, josta on lauttayhteydet Faaborgiin ja Fynshaviin. Monille tämä merkitsee pidempää ja monimutkaisempaa matkareittiä, mikä voi venyttää matka-aikoja entisestään.\nHäiriö osuu ajankohtaan, jolloin Tanskan teillä odotetaan joulunajan vilkkainta paluuliikennettä. Vejdirektoratet ennakoi ruuhkia etenkin Jyllannista ja Fyniltä kohti Sjællandia, ja suosittelee ajoittamaan matkat ruuhkahuippujen ulkopuolelle sekä seuraamaan liikennetiedotteita. Myös pikalatauspisteille odotetaan jonoja, joten erityisesti sähköautoilijoiden kehotetaan varautumaan hyvin. Tilannetta vaikeuttaa se, että ÆrøXpressenillä on ollut samanlaisia teknisiä ongelmia ja peruutuksia jo ennen joulua.\n- Færge aflyser alle afgange de næste tre dage DR\n- Trist nyt på stor rejsedag: Dansk færge aflyser ALLE afgange Dagens\n- Færgeselskab på Ærø aflyser alle afgange i tre dage BT\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "Joulun matkustusaika vaarassa: Tanskan lauttaliikenteessä teknisiä ongelmia (Uutiskooste)",
+      "file": "highfiulkomaat_2026-12-26_b568cc7f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen uutiskooste, joka välittää ajankohtaista tietoa liikennehäiriöistä ja vaihtoehtoisista reiteistä ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen uutiskooste, joka välittää ajankohtaista tietoa liikennehäiriöistä ja vaihtoehtoisista reiteistä ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ærø",
+        "url": "https://en.wikipedia.org/wiki/%C3%86r%C3%B8"
+      },
+      {
+        "title": "Nordic Crown",
+        "url": "https://en.wikipedia.org/wiki/Nordic_Crown"
+      },
+      {
+        "title": "Vejdirektoratet",
+        "url": "https://en.wikipedia.org/wiki/Vejdirektoratet"
+      },
+      {
+        "title": "Marstal",
+        "url": "https://en.wikipedia.org/wiki/Marstal"
+      },
+      {
+        "title": "Rudkøbing",
+        "url": "https://en.wikipedia.org/wiki/Rudk%C3%B8bing"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "ÆrøXpressen-lautta on pysäyttänyt liikenteensä teknisten ongelmien vuoksi.",
+        "Marstalin ja Rudkøbingin välinen lauttayhteys on poissa käytöstä 26. 27. ja 28. joulukuuta.",
+        "Matkustajia suositellaan käyttämään vaihtoehtoisina reitteinä Ærøfærgerne-yhtiön lauttaa (Svendborg–Ærøskøbing) tai Søbyn kautta kulkevia yhteyksiä Faaborgiin ja Fynshaviin.",
+        "Vejdirektoratet ennakoi ruuhkia Jyllannista ja Fyniltä kohti Sjællandia.",
+        "ÆrøXpressenillä on ollut teknisiä ongelmia ja peruutuksia jo ennen joulua."
+      ],
+      "queries": [
+        "ÆrøXpressen technical problems service suspension",
+        "Marstal Rudkøbing ferry outage December 26-28",
+        "Ærøfærgerne Svendborg Ærøskøbing alternative route",
+        "Søby Faaborg Fynshavn ferry connections",
+        "Vejdirektoratet traffic congestion Jutland Funen Zealand"
+      ],
+      "results": [
+        {
+          "title": "Service Air Suspension System Immediately Message: What Does ...",
+          "url": "https://theautoinsiderblog.com/service-air-suspension-system-immediately-message/",
+          "snippet": "Sep 18, 2026 · Discover why your vehicle shows the Service Air Suspension System Immediately Message. Learn common causes, repair solutions, costs, and how to prevent suspension failures."
+        },
+        {
+          "title": "GM \"Service Suspension System\" Error Diagnosis and RepairWhat does it mean when it says “service suspension system”?",
+          "url": "https://www.youtube.com/watch?v=gfwIjinPHKc",
+          "snippet": "Aug 14, 2021 · This video shows how a dealership would diagnose and repair a Service Suspension System message on a GM vehicle. Dec 8, 2025 · When your vehicle flashes a “Service Suspension System” message, it indicates a fault within the electronically controlled suspension (ECS). This complex system, designed to provide a smoother and more controlled ride, is experiencing a problem that requires attention."
+        },
+        {
+          "title": "What does it mean when it says “service suspension system”?",
+          "url": "https://parkingday.org/what-does-it-mean-when-it-says-service-suspension-system/",
+          "snippet": "Dec 8, 2025 · When your vehicle flashes a “Service Suspension System” message, it indicates a fault within the electronically controlled suspension (ECS). This complex system, designed to provide a smoother and more controlled ride, is experiencing a problem that requires attention."
+        },
+        {
+          "title": "NEWS ABOUT TRAFFIC - ÆrøXpressen",
+          "url": "https://aeroexpressen.dk/en/aktuelt-om-trafik/",
+          "snippet": "Starting June 15, 2026, we will once again follow the official schedule—meaning we will not depart early, even if all passengers with reservations are on board. This measure was implemented for a time to save fuel, but we have now decided to add a small surcharge to the ticket price instead."
+        },
+        {
+          "title": "SEJLPLAN - ÆrøXpressen",
+          "url": "https://aeroexpressen.dk/sejlplan/",
+          "snippet": "SKAL DU TIL ELLER FRA ÆRØ?Book din tur herBOOK SejlplanOverfartstiden er midlertidigt sat op med 5 minutter til 55 minutter. Dette er for at spare brændstof, der er ekstraordinært dyrt for øjeblikket. Mandag til torsdag fra Marstal Afgang Marstal Ankomst Rudkøbing06:30 07:2508:5009:4511:1012:0513:30 14:2515:50 16:4518:1019:05Mandag til torsdag fra RudkøbingAfgang RudkøbingAnkomst ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väitteitä Tanskan lauttaliikenteen häiriöistä, joulun matkustusaikoihin tai reittiohjeisiin.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, koska lähteet eivät käsittele samaa aihetta. Lähde 4 ja 5 koskevat ÆrøXpresseniä, mutta ne käsittelevät aikatauluja ja polttoaineen säästötoimia, eivät teknisiä vikoja tai joulun peruutuksia.\n3. **Puutteet:** Alkuperäinen artikkeli viittaa DR:n, Dagens ja BT:n uutisiin, mutta näitä varsinaisia lähdetekstejä ei ole annettu vertailtavaksi.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 3 käsittelevät autojen jousitusjärjestelmiä (Service Suspension System), kun taas lähteet 4 ja 5 käsittelevät lauttayhtiön yleistä toimintaa. Lähteet eivät ole keskenään yhteneviä, koska ne käsittelevät eri aiheita.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella. Toimitettu lähdemateriaali on täysin epäolennaista (autojen korjaukset ja yleiset aikataulut), eikä se vahvista artikkelin väitteitä hätätilanteesta. Artikkeli vaikuttaa automaattisesti generoidulta koosteelta, jolle ei ole tarjottu oikeita vahvistuslähteitä."
+    }
+  }
+}
