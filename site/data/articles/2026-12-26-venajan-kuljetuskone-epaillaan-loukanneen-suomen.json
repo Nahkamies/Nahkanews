@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-venajan-kuljetuskone-epaillaan-loukanneen-suomen",
+  "title": "Venäjän kuljetuskone epäillään loukanneen Suomen ilmatilaa Porvoon edustalla",
+  "summary": "Venäjän asevoimien AN-124-kuljetuskoneen epäillään loukanneen Suomen ilmatilaa Suomenlahdella Porvoon edustalla perjantai-iltana 25.12.2026. Rajavartiolaitoksen mukaan alueloukkauksen kesto oli noin kaksi minuuttia. Ylen tietojen mukaan kone on ollut matkalla Kaliningradiin. Rajavartiolaitos on aloittanut tapauksesta esitutkinnan, ja vastaavia loukkauksia on tapahtunut samalla alueella myös aiemmin.",
+  "created_at": "2026-12-26T11:04:44Z",
+  "date": "2026-12-26",
+  "time": "12:30",
+  "published_at": "2026-12-26T12:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-26_7661a2cd.txt",
+    "highfikotimaa_2026-12-26_01a1f9f0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "12:30",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291047506&src=rss",
+      "text": "Epäillyn alueloukkauksen kesto oli noin kaksi minuuttia, Rajavartiolaitos tiedottaa.\nVenäjän epäillään loukanneen perjantai-iltana Suomen ilmatilaa Porvoon edustalla Suomenlahdella.\nRajavartiolaitoksen mukaan epäilty ilmatilaloukkaus tapahtui Venäjän asevoimien AN-124-kuljetuskoneella.\nRajavartiolaitos on aloittanut esitutkinnan epäillystä alueloukkauksesta.\nYlen tietojen mukaan kuljetuskone on ollut matkalla Kaliningradiin. Vastaavia loukkauksia on tapahtunut myös aiemmin.\nUutinen päivityy.",
+      "original_title": "Rajavartiolaitos: Epäillyn alueloukkauksen kesto oli noin kaksi minuuttia (Yle)",
+      "file": "highfikotimaa_2026-12-26_7661a2cd.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "12:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291045968&src=rss",
+      "text": "Kotimaa\nUutta tietoa joulupäivän alueloukkauksesta – Tätä konetta epäillään\nEpäillyn alueloukkauksen kesto oli noin kaksi minuuttia.\nVenäjän asevoimien AN-124 kuljetuskoneen epäillään loukanneen Suomen ilmatilaa Suomenlahdella, Porvoon edustalla perjantai-iltana 25.12.2026, tiedottaa Rajavartiolaitos.\nEpäilty alueloukkaus kesti noin kaksi minuuttia.\nSamalla alueella on tutkittu vastaavankaltaisia epäiltyjä alueloukkauksia myös aiemmin, käy ilmi tiedotteesta.\nRajavartiolaitos on jo aloittanut epäillyn alueloukkauksen esitutkinnan, ja aikoo tiedottaa tutkinnan tuloksista myöhemmin.",
+      "original_title": "Uutta tietoa joulupäivän alue­loukkauksesta – Tätä konetta epäillään (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_01a1f9f0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit välittävät neutraalisti ja faktapohjaisesti Rajavartiolaitoksen tiedotteen sisällön ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit välittävät neutraalisti ja faktapohjaisesti Rajavartiolaitoksen tiedotteen sisällön ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Antonov An-124 Ruslan",
+        "url": "https://en.wikipedia.org/wiki/Antonov_An-124_Ruslan"
+      },
+      {
+        "title": "Gulf of Finland",
+        "url": "https://en.wikipedia.org/wiki/Gulf_of_Finland"
+      },
+      {
+        "title": "Porvoo",
+        "url": "https://en.wikipedia.org/wiki/Porvoo"
+      },
+      {
+        "title": "Kaliningrad",
+        "url": "https://en.wikipedia.org/wiki/Kaliningrad"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjän asevoimien AN-124-kuljetuskoneen epäillään loukanneen Suomen ilmatilaa Suomenlahdella Porvoon edustalla perjantai-iltana 25.12.2026.",
+        "Epäillyn alueloukkauksen kesto oli noin kaksi minuuttia.",
+        "Rajavartiolaitos on aloittanut epäillyn alueloukkauksen esitutkinnan.",
+        "Samalla alueella on tutkittu vastaavankaltaisia epäiltyjä alueloukkauksia myös aiemmin.",
+        "Kuljetuskone on Ylen tietojen mukaan ollut matkalla Kaliningradiin."
+      ],
+      "queries": [
+        "Venäjä AN-124 Suomen ilmatila Porvoo 25.12.2026",
+        "Rajavartiolaitos Venäjän kuljetuskone esitutkinta 2026",
+        "Venäjän lentokoneet Suomenlahden ilmatilaloukkaukset",
+        "AN-124 kuljetuskone Kaliningrad lento 25.12.2026"
+      ],
+      "results": [
+        {
+          "title": "Henri Vanhanen: Venäläisten ilmatilaloukkaukset eivät ole ...",
+          "url": "https://www.verkkouutiset.fi/a/henri-vanhanen-venalaisten-ilmatilaloukkaukset-eivat-ole-pelkkia-vahinkoja/",
+          "snippet": "11 hours ago · Venäläisten sotilaskoneiden ilmatilaloukkaukset eivät ole uusi ilmiö, muistuttaa ulko- ja turvallisuuspolitiikan asiantuntija Henri Vanhanen viestipalvelu X:ssä. Vanhasen mukaan Ukrainan sodan aikana vuodesta 2022 lähtien Suomen ilmatilaa loukattu useita kertoja."
+        },
+        {
+          "title": "Venäjän sotilaskoneen epäillään loukanneen Suomen ilmatilaa",
+          "url": "https://www.verkkouutiset.fi/a/venajan-sotilaskoneen-epaillaan-loukanneen-suomen-ilmatilaa/",
+          "snippet": "1 day ago · Venäjän asevoimien lentokoneen epäillään loukanneen Suomen ilmatilaa Porvoon edustalla Suomenlahdella perjantai-iltana 25. joulukuuta. – Suhtaudumme epäiltyyn alueloukkaukseen vakavasti ja sen tutkinta on aloitettu välittömästi, puolustusministeri Antti Häkkänen (kok.) toteaa tiedotteessa."
+        },
+        {
+          "title": "Ilmatilaloukkaukset | HS.fi",
+          "url": "https://www.hs.fi/aihe/ilmatilaloukkaukset/",
+          "snippet": "Venäjän epäillyt ilmatilaloukkaukset näyttävät liittyvän Yhdysvaltain kanssa allekirjoitettavaan puolustusjulistukseen, arvioivat asiantuntijat HS:lle. Ne ovat myös keino sekoittaa suomalaista yhteiskuntaa, sanoo tutkija Mark Galeotti."
+        },
+        {
+          "title": "Venäjän asevoimien lentokone nyt asialla – epäilty ...",
+          "url": "https://www.paivanlehti.fi/venajan-asevoimien-lentokone-nyt-asialla-epailty-alueloukkaus-suomenlahdella/",
+          "snippet": "11 hours ago · ALUELOUKKAUS Puolustusministeriö kertoo, että Venäjän asevoimien lentokoneen epäillään loukanneen Suomen ilmatilaa Suomenlahdella, Porvoon edustalla perjantai-iltana 25.12.2026. – Suhtaudumme epäiltyyn alueloukkaukseen vakavasti ja sen tutkinta on aloitettu välittömästi, puolustusministeri Antti Häkkänen sanoo."
+        },
+        {
+          "title": "Jälleen alueloukkaus – Venäjän asevoimien lentokone lensi ...",
+          "url": "https://www.kaleva.fi/jalleen-alueloukkaus-venajan-asevoimien-lentokone/13826217",
+          "snippet": "1 day ago · Venäjän asevoimien lentokoneen epäillään loukanneen Suomen ilmatilaa Suomenlahdella, Porvoon edustalla perjantai-iltana 25.12.2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä loukkauksen sijainnista (Porvoon edusta, Suomenlahti), ajankohdasta (perjantai-ilta 25.12.2026), tutkinnan aloittamisesta sekä siitä, että vastaavia tapauksia on tapahtunut aiemmin.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu puolustusministeri Antti Häkkäsen kommentti asian vakavuudesta (Lähteet 2 ja 4) sekä asiantuntijoiden analyysit loukkausten syistä, kuten yhteys Yhdysvaltojen puolustusjulistukseen tai yhteiskunnan sekoittamiseen (Lähteet 1 ja 3).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä perusfaktojen (aika, paikka, osapuolet) suhteen. Ne täydentävät toisiaan tarjoamalla sekä virallisia tiedotteita että asiantuntija-arvioita.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava perusfaktojen osalta, sillä se noudattaa muiden lähteiden antamaa tietoa. Se on kuitenkin tiivistelmä, josta puuttuu laajempi poliittinen ja strateginen konteksti.\n\n*Huomio: Artikkelien päivämäärä 25.12.2026 viittaa tulevaisuuteen, mikä viittaa joko kirjoitusvirheeseen lähteissä tai kyseessä on kuvitteellinen skenaario.*"
+    }
+  }
+}

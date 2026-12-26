@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-kangaslammin-koulu-sonkajarvella-purettu",
+  "title": "Kangaslammin koulu Sonkajärvellä purettu",
+  "summary": "Sonkajärvellä sijainnut Kangaslammin koulu purettiin maan tasalle syksyllä. Rakennus toimi uransa aikana ensin opinahjona ja myöhemmin hiihtokeskuksena palvellen alueen koululaisia ja hiihtäjiä.",
+  "created_at": "2026-12-26T11:06:36Z",
+  "date": "2026-12-26",
+  "time": "10:00",
+  "published_at": "2026-12-26T10:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-26_051323fb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-26",
+      "time": "10:00",
+      "url": "https://high.fi/rd.cfm?rid=1236&sid=3291042877&src=rss",
+      "text": "Koulu hävisi maisemasta, mutta ei entisten oppilaiden mielistä\nKangaslammin koulu Sonkajärvellä toimi ensin opinahjona ja lopulta hiihtokeskuksena.\nPitkään koululaisia ja sen jälkeen lähinnä hiihtäjiä palvellut Kangaslammin koulu Sonkajärvellä purettiin maan tasalle kuluvana syksynä. Nyt koulusta ovat jäljellä vain muistot.\nVain tilaajille",
+      "original_title": "Koulu hävisi maisemasta, mutta ei entisten oppilaiden mielistä (Miilu)",
+      "file": "highfipohjoissavo_2026-12-26_051323fb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti rakennuksen purkamisesta ja sen historiasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti rakennuksen purkamisesta ja sen historiasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Sonkajärvi",
+        "url": "https://en.wikipedia.org/wiki/Sonkaj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kangaslammin koulu sijaitsi Sonkajärvellä.",
+        "Kangaslammin koulu toimi ensin opinahjona.",
+        "Kangaslammin koulu toimi myöhemmin hiihtokeskuksena.",
+        "Kangaslammin koulu purettiin maan tasalle syksyllä (artikkelin julkaisuvuonna)."
+      ],
+      "queries": [
+        "Kangaslammin koulu Sonkajärvi",
+        "Kangaslammin koulu opinahjo",
+        "Kangaslammin koulu hiihtokeskus",
+        "Kangaslammin koulu purkaminen"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
