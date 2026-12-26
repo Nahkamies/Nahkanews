@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-donald-trump-lahetti-omintakeiset-jouluntoivotukset",
+  "title": "Donald Trump lähetti omintakeiset jouluntoivotukset, joissa hän ylisti hallintoaan ja kritisoi rikollisia",
+  "summary": "Yhdysvaltain presidentti Donald Trump toivotti hyvää joulua kaikille paitsi rikollisuuteen syyllistyville. Viestissään Trump ylisti maan rikostilastoja ja korosti Yhdysvaltojen kasvavaa asemaa maailmalla, vaikka hän myönsi republikaanien pärjänneen välivaaleissa huonosti. Trump väitti, että olisi voittanut vaalit, mikäli olisi ollut ehdolla, ja totesi maan olevan matkalla suuremmaksi kuin koskaan ennen.",
+  "created_at": "2026-12-26T04:03:34Z",
+  "date": "2026-12-26",
+  "time": "05:25",
+  "published_at": "2026-12-26T05:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_cc304f4d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "05:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290955650&src=rss",
+      "text": "Trump toivotti hyvää joulua trumpmaiseen tapaan\nYhdysvaltain presidentti Donald Trump lähetti hyvin omintakeiset jouluntoivotukset.\nPresidentti toivotti hyvää joulua kaikille paitsi niille, jotka ”ryöstävät, murhaavat ja tappavat viattomia ihmisiä vain siitä syystä, että heidän aivonsa ovat tietyllä tavalla sekaisin, ymmällään ja sairaat”.\nPitkässä viestissään Trump myös muun muassa ylistää Yhdysvaltojen tämänhetkisiä rikostilastoja, jotka ovat ”parhaat historiassa”, sekä kirjoittaa värikkäästi laittomasta maahantulosta.\nTrumpin mukaan maailma ei enää naura Yhdysvalloille. Presidentti nostaa esiin myös välivaalit, joiden hän myöntää sujuneen kehnosti republikaanien näkökulmasta.\n– Mutta muistakaa, että minä en ollut ehdolla, ja jos olisin ollut, olisimme voittaneet, presidentti kirjoittaa.\nToivotuksessaan Trump kertoo, että hänelle on kunnia toimia amerikkalaisten presidenttinä ”tänä ennennäkemättömänä ajankohtana Yhdysvaltain historiassa”.\n– Amerikka on jälleen suuri, mutta olemme vain harvojen saavuttamalla tasolla, ja pian se on SUUREMPI KUIN KOSKAAN ENNEN. HYVÄÄ JOULUA!\nJos alla oleva upotus ei näy, voit katsoa sen painamalla tästä.",
+      "original_title": "Trump toivotti hyvää joulua trumpmaiseen tapaan (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-26_cc304f4d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Donald Trumpin julkaisemien jouluntoivotusten sisällöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Donald Trumpin julkaisemien jouluntoivotusten sisällöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump toivotti hyvää joulua kaikille paitsi niille, jotka ryöstävät, murhaavat ja tappavat viattomia ihmisiä.",
+        "Trump väitti Yhdysvaltojen rikostilastojen olevan parhaat historiassa.",
+        "Trump kirjoitti viestissään laittomasta maahantulosta.",
+        "Trump myönsi välivaalien sujuneen kehnosti republikaanien näkökulmasta.",
+        "Trump väitti, että jos hän olisi ollut ehdolla välivaaleissa, republikaanit olisivat voittaneet."
+      ],
+      "queries": [
+        "Donald Trump Christmas message 2023",
+        "US crime statistics historical records Trump",
+        "Donald Trump illegal immigration statements",
+        "Republican midterm election results Trump",
+        "Trump claim midterm election victory influence"
+      ],
+      "results": [
+        {
+          "title": "Trump's Misleading Crime Drop Claims - FactCheck.org",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/",
+          "snippet": "Aug 20, 2026 · In announcing the latest FBI annual report on nationwide crime, President Donald Trump wrongly cast the decline in crime in 2025 as a dramatic turnaround and made misleading claims about the..."
+        },
+        {
+          "title": "President Trump Delivers the Largest Drop in Violent Crime in ...",
+          "url": "https://www.whitehouse.gov/releases/2026/08/president-trump-delivers-largest-drop-in-violent-crime-in-american-history/",
+          "snippet": "Aug 18, 2026 · President Donald J. Trump and his Administration have delivered the most dramatic decline in violent crime in American history."
+        },
+        {
+          "title": "Trump Wrong on Crime Record - FactCheck.org",
+          "url": "https://www.factcheck.org/2020/06/trump-wrong-on-crime-record/",
+          "snippet": "Jun 11, 2020 · The U.S. murder rate was lower in 2014, and the violent crime rate overall has been lower in several past years, with the lowest levels decades ago, according to FBI data."
+        },
+        {
+          "title": "Is Trump right that US crime rate is lowest in 125 years?",
+          "url": "https://www.politifact.com/factchecks/2026/feb/12/donald-trump/murder-crime-rate-lowest-125-years-FBI/",
+          "snippet": "Feb 12, 2026 · President Donald Trump has been celebrating what he says is a major crime reduction achievement in the United States. On at least 10 occasions from Jan. 29 to Feb. 8, Trump has offered a..."
+        },
+        {
+          "title": "Is US crime at a historic low? - BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c75e4l4796vo",
+          "snippet": "Feb 24, 2026 · President Donald Trump has claimed that crime and murder in the US are at the lowest level for 125 years, with the White House attributing this to his \"unwavering commitment to restoring law..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Trump on toistuvasti väittänyt Yhdysvaltojen rikostilastojen olevan historiallisella tasolla (lähteet 2, 4, 5).\n2. **Ristiriidat:** Alkuperäinen artikkeli raportoi Trumpin väitteestä rikostilastojen olevan ”parhaat historiassa”. Faktantarkistuslähteet (1, 3) osoittavat tämän väitteen olevan harhaanjohtava tai väärä, sillä FBI:n datan mukaan rikollisuus on ollut alhaisempaa aiemminkin.\n3. **Puutteet:** Lähteet keskittyvät vain rikostilastoihin. Ne eivät vahvista tai kumoa artikkelin mainintoja joulutervehdyksestä, välivaaleista, maahantulosta tai Trumpin henkilökohtaisista kommenteista.\n4. **Lähteiden yhtenevyys:** Lähteet ovat ristiriidassa keskenään: Lähde 2 toistaa hallinnon näkemyksen rikosten laskusta, kun taas lähteet 1, 3, 4 ja 5 kyseenalaistavat väitteiden totuudenmukaisuuden.\n5. **Yleisarvio:** Artikkeli on luotettava *raporttina* Trumpin viestin sisällöstä (se kertoo, mitä Trump sanoi), mutta se on kriittisesti puutteellinen, koska se toistaa Trumpin väitteet rikostilastoista kriittisesti tarkastelematta. Artikkeli ei ole faktuaalisesti väärä kuvauksessaan viestistä, mutta se ei tarjoa lukijalle kontekstia väitteiden totuudenmukaisuudesta."
+    }
+  }
+}

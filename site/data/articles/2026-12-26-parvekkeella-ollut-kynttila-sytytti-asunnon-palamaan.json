@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-parvekkeella-ollut-kynttila-sytytti-asunnon-palamaan",
+  "title": "Parvekkeella ollut kynttilä sytytti asunnon palamaan Porvoossa",
+  "summary": "Lauantain vastaisena yönä noin kello 03.00 Peipontiellä Porvoossa syttyi tulipalo, jonka aiheutti parvekkeella ollut kynttilä. Palo tuhosi yhden asunnon täysin asuinkelvottomaksi, ja myös rakennuksen viereiset sekä yläpuoliset asunnot kärsivät savuvahinkoja. Pelastuslaitos sammutti palon ja tuuletti tilat, eikä palossa kuollut tai loukkaantunut kukaan.",
+  "created_at": "2026-12-26T04:02:26Z",
+  "date": "2026-12-26",
+  "time": "05:50",
+  "published_at": "2026-12-26T05:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_7288cb55.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "05:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290961631&src=rss",
+      "text": "Porvoossa tapahtui lauantain vastaisena yönä tuhoisa tulipalo, kun parvekkeella ollut kynttilä sytytti huoneiston tuleen.\nItä-Uudenmaan poliisilaitos sai tiedon Peipontiellä syttyneestä palosta kello kolmen maissa aamuyöllä.\nAsunto tuhoutui asuinkelvottomaksi palossa. Lisäksi rakennuksen viereiset ja yläpuoliset asunnot kärsivät savuvahinkoja.\nPelastuslaitos sammutti palon ja tuuletti rakennuksen muut tilat. Kukaan ei kuollut tai loukkaantunut palossa.",
+      "original_title": "Parvekekynttilä sytytti palon: Asunto tuhoutui Porvoossa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-26_7288cb55.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtuneesta palosta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtuneesta palosta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Fireboat",
+        "url": "https://en.wikipedia.org/wiki/Fireboat"
+      },
+      {
+        "title": "Porvoo",
+        "url": "https://en.wikipedia.org/wiki/Porvoo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Porvoossa tapahtui tulipalo lauantain vastaisena yönä.",
+        "Palo syttyi parvekkeella olleesta kynttilästä.",
+        "Itä-Uudenmaan poliisilaitos sai tiedon Peipontiellä syttyneestä palosta noin kello 3.00.",
+        "Asunto tuhoutui asuinkelvottomaksi ja viereiset sekä yläpuoliset asunnot kärsivät savuvahinkoja.",
+        "Palossa ei kuollut tai loukkaantunut ketään."
+      ],
+      "queries": [
+        "Porvoo tulipalo lauantain vastaisena yönä",
+        "Peipontie Porvoo tulipalo",
+        "Itä-Uudenmaan poliisilaitos Porvoo tulipalo Peipontie"
+      ],
+      "results": [
+        {
+          "title": "Parvekekynttilä sytytti palon: Asunto tuhoutui Porvoossa",
+          "url": "https://www.is.fi/kotimaa/art-2000012503033.html",
+          "snippet": "4 hours ago · Porvoossa tapahtui lauantain vastaisena yönä tuhoisa tulipalo, kun parvekkeella ollut kynttilä sytytti huoneiston tuleen. Itä-Uudenmaan poliisilaitos sai tiedon Peipontiellä syttyneestä palosta kello kolmen maissa aamuyöllä. Asunto tuhoutui asuinkelvottomaksi palossa."
+        },
+        {
+          "title": "Runosmäkeläisessä häkkivarastossa paloi lauantaiyönä",
+          "url": "https://www.ts.fi/a/7003162",
+          "snippet": "Jun 6, 2026 · Runosmäkeläisessä kerrostalossa Friskinpolulla syttyi tulipalo lauantain vastaisena yönä."
+        },
+        {
+          "title": "Rakenteilla ollut paritalo tuhoutui tulipalossa Porvoon ...",
+          "url": "https://www.itavayla.fi/uutiset/rakenteilla-ollut-paritalo-tuhoutui-tulipalossa-porvoon-kevatlaaksossa-6.2.86622.ee5bf5150a",
+          "snippet": "Sep 22, 2026 · PORVOO, KEVÄTLAAKSO Rakenteilla ollut paritalo tuhoutui lähes kokonaan tulipalossa Porvoon Niittysyrjäntiellä maanantai-iltana. Itä-Uudenmaan pelastuslaitos sai hälytyksen rakennuspalosta hieman kello 23:n jälkeen."
+        },
+        {
+          "title": "Huvilarakennus paloi Porvoossa | Uusimaa | Yle",
+          "url": "https://yle.fi/a/74-20111559",
+          "snippet": "Sep 14, 2024 · Porvoon Emäsalossa sijaitsevassa huvilarakennuksessa syttyi varhain lauantaiaamuna tulipalo. Rakennuksessa oli palon syttymishetkellä yksi henkilö sekä koira, jotka pääsivät poistumaan ulos."
+        },
+        {
+          "title": "Hevostalli tuhoutui osittain tulipalossa Tervossa lauantain ...",
+          "url": "https://yle.fi/a/74-20078454",
+          "snippet": "Mar 10, 2024 · Pelastuslaitos sai tulipalosta hälytyksen noin kello yhden aikaan sunnuntaiyönä. Päivystävän palomestari Arssi Heiskasen mukaan tulipalo syttyi todennäköisesti kattilahuoneessa, mistä palo levisi rakennuksen ullakolle. Kattilahuone ja sen yläpuolella oleva ullakkotila tuhoutuivat tulipalossa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 1 tukee lähes kaikkia artikkelin väittämät: palon syttymissyy (parvekekynttilä), sijainnin (Porvoo, Peipontie), ajankohdan (lauantain vastainen yö, klo 3) ja seurauksen (asunto asuinkelvoton).\n2. **Ristiriidat:** Mitään suoria ristiriitoja Lähteen 1 kanssa ei löydy. Muut lähteet (2–5) käsittelevät eri paloja eri aikoina ja paikoissa.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitaan savuvahingot ja loukkaantumisten puute, joita ei mainita lyhyessä katkelmassa Lähteestä 1. Nämä tiedot eivät kuitenkaan ole ristiriidassa lähteen kanssa.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä keskenään, sillä ne raportoivat viidestä eri tulipalosta. Vain Lähde 1 liittyy samaan tapahtumaan kuin alkuperäinen artikkeli.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä se on lähes sanasta sanaan yhtenevä Lähteen 1 kanssa. Muut lähteet ovat epäolennaisia tämän nimenomaisen tapauksen tarkistuksessa."
+    }
+  }
+}
