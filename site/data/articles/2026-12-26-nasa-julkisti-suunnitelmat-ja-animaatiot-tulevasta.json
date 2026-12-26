@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-nasa-julkisti-suunnitelmat-ja-animaatiot-tulevasta",
+  "title": "Nasa julkisti suunnitelmat ja animaatiot tulevasta kuutukikohdasta",
+  "summary": "Yhdysvaltain avaruushallinto Nasa on esitellyt animaatioilla suunnitelmat kuutukikohdasta, jonka rakentaminen alkaa vuonna 2027. Toiminta jaetaan kolmeen vaiheeseen: ympäristön ymmärtämiseen, perusinfrastruktuurin rakentamiseen sekä asumis- ja tutkimusjärjestelmien luomiseen. Tavoitteena on muuttaa Kuun pinnalla vietetty lyhyt aika vuoden mittaiseksi jatkuvaksi operaatioksi. Toiminnan johtaminen keskitetään Houstonin johtokeskukseen, joka koordinoi dataa, miehitettyjä lentoja sekä kansainvälisten ja kaupallisten kumppaneiden toimintaa.",
+  "created_at": "2026-12-26T05:05:09Z",
+  "date": "2026-12-26",
+  "time": "06:20",
+  "published_at": "2026-12-26T06:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_699fdd2e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "06:20",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3290967757&src=rss",
+      "text": "Uudet animaatiot näyttävät, miltä suunnitellusti jo ensi vuonna Kuun pinnalla olevat laitteet ja järjestelmät näyttävät.\nYhdysvaltain ilmailu- ja avaruushallintovirasto Nasa kertoi viime maanantaina tarkemmista suunnitelmista kuukeskuksen osalta, jonka rakentaminen alkaa vuonna 2027.\nKuutukikohdan toimintojen johtaminen keskitetään Nasan johtokeskukseen Houstoniin, virasto kertoi maanantaina. Siellä kootaan eri alusten, mönkijöiden ja miehitettyjen lentojen data sekä koordinoidaan kansainvälisten ja kaupallisten kumppaneiden toimintaa.\nJohtokeskuksen kautta tuetaan myös Kuun pinnalla asuvia ja työskenteleviä astronautteja.\nNasan tuoreet havainneanimaatiot näyttävät, miltä kuutukikohdan rakentamisen kolme eri vaihetta tulevat näyttämään.\nKuutukikohdan pääarkkitehti Nujoud Merancy muistuttaa, että ihmiskunnan yhteinen kokemus Kuun pinnalta on 12 päivää.\n– Sen muuttaminen vuoden mittaiseksi jatkuvaksi operaatioksi vaatii, että opimme ymmärtämään toimintaympäristön ensimmäisessä vaiheessa, rakennamme alustavan infrastruktuurin toisessa vaiheessa, mikä sisältää energia-, viestintä-, rahti- ja logistiikkajärjestelmät, ja sitten asumis- ja tutkimusjärjestelmien rakentamisen kolmannessa vaiheessa.",
+      "original_title": "Uudet videot julki: Ennennäkemättömän kuutukikohdan rakentaminen alkaa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-26_699fdd2e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Nasan tiedotteesta ja suunnitelmista ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Nasan tiedotteesta ja suunnitelmista ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "NASA",
+        "url": "https://en.wikipedia.org/wiki/NASA"
+      },
+      {
+        "title": "Kuu",
+        "url": "https://en.wikipedia.org/wiki/Kuu"
+      },
+      {
+        "title": "Houston",
+        "url": "https://en.wikipedia.org/wiki/Houston"
+      },
+      {
+        "title": "Near-rectilinear halo orbit",
+        "url": "https://en.wikipedia.org/wiki/Near-rectilinear_halo_orbit"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nasa kertoi suunnitelmista kuukeskuksesta, jonka rakentaminen alkaa vuonna 2027.",
+        "Kuutukikohdan toimintojen johtaminen keskitetään Nasan johtokeskukseen Houstoniin.",
+        "Kuutukikohdan rakentaminen etenee kolmessa eri vaiheessa.",
+        "Rakentamisen toinen vaihe sisältää energia-, viestintä-, rahti- ja logistiikkajärjestelmien rakentamisen.",
+        "Ihmiskunnan yhteinen kokemus Kuun pinnalta on 12 päivää."
+      ],
+      "queries": [
+        "NASA moon base construction 2027",
+        "NASA Houston moon base command center",
+        "NASA moon base construction phases",
+        "NASA moon base energy communication logistics phase",
+        "total human days on lunar surface"
+      ],
+      "results": [
+        {
+          "title": "Moon Base - NASA",
+          "url": "https://www.nasa.gov/moonbase/",
+          "snippet": "5 days ago · NASA is building a Moon Base near the lunar South Pole to strengthen American leadership in space, unlock scientific discovery, drive innovation with industry and international collaborators, and prepare humanity for missions to Mars."
+        },
+        {
+          "title": "Moon Base Phases - NASA",
+          "url": "https://www.nasa.gov/moonbase-phases/",
+          "snippet": "Dec 18, 2026 · NASA will establish a Moon Base in the lunar South Pole region through a phased, iterative approach that builds capability over time."
+        },
+        {
+          "title": "NASA outlines Moon Base to Mars plans in documentation ...",
+          "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226",
+          "snippet": "2 days ago · Initial missions like Artemis III in 2027, the Artemis IV lunar landing in 2028, and Artemis V in the 2028 to 2029 timeframe are part of the first phase of the Moon Base Program."
+        },
+        {
+          "title": "NASA Moon Base Challenge | Student Innovation Competition",
+          "url": "https://moonbasechallenge.org/",
+          "snippet": "High school and post-secondary students are invited to explore solutions to the challenges NASA will face when creating a long-term facility for astronauts to live and work on the Moon."
+        },
+        {
+          "title": "NASA Moon Base — missions, milestones and news | NASANOW",
+          "url": "https://www.nasanow.org/programs/moon-base",
+          "snippet": "Oct 25, 2026 · NASA Moon Base NASA's plan, announced on 24 March 2026, to build a lasting outpost near the Moon's south pole in three phases: robotic landers, rovers and drones until 2029, early living quarters from 2029 to 2032, and people living there from 2032."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että NASA rakentaa kuutukikohtaa kolmessa vaiheessa, tavoitteena pitkäaikainen asutus ja tutkimus. Myös maininta kansainvälisistä ja kaupallisista kumppaneista saa tukea.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää laitteiden olevan Kuun pinnalla \"jo ensi vuonna\", mutta lähteet 3 ja 5 viittaavat ensimmäisiin miehitettyihin laskeutumisiin (Artemis III) vuoteen 2027 ja pysyvämpään asutukseen vasta vuodesta 2032 alkaen.\n3. **Puutteet:** Lähteissä mainitaan tarkasti tukikohdan sijainti (Kuun etelänapa) ja strateginen tavoite valmistautua Mars-lennoille, mitä artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia; ne kuvaavat vaiheittaista etenemistä ja Artemis-ohjelman aikatauluja.\n5. **Yleisarvio:** Artikkeli on **osittain epäluotettava**. Se antaa liian optimistisen ja hätäisen kuvan aikataulusta (\"ensi vuonna\"), vaikka kyse on vuosikymmenen mittaisesta prosessista. Teksti on kuitenkin oikeassa rakennusvaiheiden peruslogiikan suhteen."
+    }
+  }
+}

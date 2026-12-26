@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-nilakan-yhtenaiskoulun-viidennella-luokalla-kirjoitettu",
+  "title": "Nilakan yhtenäiskoulun viidennellä luokalla kirjoitettu juttu lukemisen harrastamisesta",
+  "summary": "Nilakan yhtenäiskoulun 5. luokan oppilas on kirjoittanut harrastusjutun, jossa hän kertoo lukemisen olevan hänelle tärkeä vapaa-ajan vietteen. Kirjoittaja lukee lähes päivittäin, joskus useita tunteja kerrallaan, ja suosii erityisesti jännittäviä sarjakuvia sekä novelleja.",
+  "created_at": "2026-12-26T05:09:53Z",
+  "date": "2026-12-26",
+  "time": "04:00",
+  "published_at": "2026-12-26T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-26_192b5927.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-26",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3290964697&src=rss",
+      "text": "Kuuntele juttu\nMinä luen mieluiten vapaa ajalla sarjakuva kirjoja ja novelleja.\nSarjakuva kirjat joita luen ovat jännitäviä ja hauskoja ja novellit ova usein jänittäviä.\nMinä luen tosi usein ja melkein joka päivä ja joskus luen luen monta tuntia.\nJuttu on kirjoitettu Nilakan yhtenäiskoulussa 5. luokalla.",
+      "original_title": "Koululaisten harrastusjuttu | Harrastuksena lukeminen (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-26_192b5927.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on koululaisen kirjoittama henkilökohtainen kuvaus omista mieltymyksistään ja harrastuksistaan.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on koululaisen kirjoittama henkilökohtainen kuvaus omista mieltymyksistään ja harrastuksistaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish language",
+        "url": "https://en.wikipedia.org/wiki/Finnish_language"
+      },
+      {
+        "title": "List of comic books",
+        "url": "https://en.wikipedia.org/wiki/List_of_comic_books"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirjoittaja lukee vapaa-ajallaan sarjakuvakirjoja ja novelleja.",
+        "Kirjoittaja lukee lähes joka päivä.",
+        "Kirjoittaja lukee joskus useita tunteja kerrallaan.",
+        "Teksti on kirjoitettu Nilakan yhtenäiskoulun 5. luokalla."
+      ],
+      "queries": [
+        "(No search queries generated. The claims provided are personal habits and specific classroom details of an individual author, which are not searchable public facts or news events.)"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

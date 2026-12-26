@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-tapaninpaivan-saa-tuo-etelaan-tihkua-ja-pohjoiseen",
+  "title": "Tapaninpäivän sää tuo etelään tihkua ja pohjoiseen lumikuuroja",
+  "summary": "Tapaninpäivä on pilvinen, ja sää vaihtelee etelän viidestä asteesta pohjoisen lähes kymmeneen pakkasasteeseen. Etelässä sataa ajoittain vettä tai tihkua ja pohjoisessa lumikuuroja. Sunnuntaiyönä lounaasta nouseva sadealue valtaa suurimman osan maasta, mikä huonontaa ajokelin erityisesti pohjoisessa. Sadealue väistyy itään sunnuntai-illan ja maanantaiyön aikana.",
+  "created_at": "2026-12-26T05:03:35Z",
+  "date": "2026-12-26",
+  "time": "06:45",
+  "published_at": "2026-12-26T06:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_35ff972b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "06:45",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290973573&src=rss",
+      "text": "Säärintama sateineen väistyy itään. Tapaninpäivä on pilvinen, etelässä sataa ajoittain vettä tai tihkua. Pohjoisessa tulee lumikuuroja.\nLämpötila vaihtelee etelän viiden lämpöasteen ja pohjoisen liki kymmenen pakkasasteen välillä.\nIllan aikana uusia sateita nousee lounaasta Suomeen. Sunnuntaiyönä sateet valtaavat suurimman osan maata. Sunnuntaina sadealue yltää maan länsiosasta aina Pohjois-Lappiin saakka. Etelässä sataa vettä, pohjoisessa lunta. Ajokeli muuttuu varsinkin pohjoisessa huonoksi.\nSadealue väistyy illan ja maanantaiyön aikana itään.",
+      "original_title": "Tapaninpäivänä etelässä sataa ajoittain vettä tai tihkua (Yle)",
+      "file": "highfikotimaa_2026-12-26_35ff972b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Keywords Studios",
+        "url": "https://en.wikipedia.org/wiki/Keywords_Studios"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tapaninpäivänä etelässä sataa ajoittain vettä tai tihkua ja pohjoisessa tulee lumikuuroja.",
+        "Lämpötila vaihtelee Tapaninpäivänä etelän viiden plussan ja pohjoisen lähes kymmenen pakkasasteen välillä.",
+        "Sunnuntaiyönä sateet valtaavat suurimman osan maasta.",
+        "Sunnuntaina sadealue ulottuu maan länsiosasta Pohjois-Lappiin saakka.",
+        "Sadealue väistyy itään sunnuntai-illan ja maanantaiyön aikana."
+      ],
+      "queries": [
+        "sääennuste Tapaninpäivä",
+        "Tapaninpäivän lämpötilat Suomi",
+        "sääennuste sunnuntaiyö Suomi",
+        "sadealue Suomi sunnuntai Pohjois-Lappi",
+        "sääennuste maanantaiyö Suomi"
+      ],
+      "results": [
+        {
+          "title": "Tapaninpäivä – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Tapaninpäivä",
+          "snippet": "Tapaninpäivä Suomessa Tapaninpäivän perinteisiin kuuluu tapaninajelu, mieluiten hevosella. Hevosia opetettiin juoksemaan ja ajeltiin kylillä hupailemassa. Iloiset rekiretket tehtiin joukolla ja joulun hiljaisen hartaan tunnelman jälkeen nuoriso ja vanhempikin väki huristeli innoissaan kylänraitteja."
+        },
+        {
+          "title": "Tapani (myrsky) – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Tapani_(myrsky)",
+          "snippet": "Fortum arvioi sille aiheutuneen Suomessa noin 35 miljoonan euron kustannukset ja Ruotsissa 10 miljoonan euron kustannukset. Korjauksia tekivät enimmillään noin 750 henkeä. [14] Jälkiselvittelyissä eduskunta sääti vuonna 2013 voimaan tulleeseen Sähkömarkkinalakiin uudet toimitusvarmuustavoitteet."
+        },
+        {
+          "title": "Joulun sää muuttuu tapaninpäivänä | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/joulun-saa-muuttuu-tapaninpaivana-tata-on-luvassa/9438942",
+          "snippet": "3 days ago · Sateet alkavat tapaninpäivän vastaisena yönä. Vettä, vettä Seuraavaa runsaampaa sadetta odotetaan tapaninpäivän vastaisena yönä. Etelä-Suomessa sade tulee vetenä, kun taas maan keskivaiheilla on luvassa lumisateita. Tapaninpäivänä sää on hyvin lauha. – Lämpötilat ovat melkein Etelä-Lappia myöten plussalla, Rintaniemi kertoo."
+        },
+        {
+          "title": "Joulunaika - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/joulunaika",
+          "snippet": "Myös seuraavana jouluna, 1996 pakkanen kiristyi Tapaninpäivän aamuun asti. Tapaninpäivänä sää lauhtui nopeasti aivan ennätystahtiin. Kun aamulla pakkasta oli vielä Helsingin keskustassa 24 ja Helsinki-Vantaalla 27 astetta, niin illalla ja iltayöstä lämpötila oli jo liki nolla-astetta."
+        },
+        {
+          "title": "Tapaninpäivä lauantaina 26.12.2026: mitä päivä tarkoittaa ja ...",
+          "url": "https://arkisuomi.fi/tapaninpaiva-2026/",
+          "snippet": "5 days ago · Arki Suomi Julkaistu 21.12.2026 klo 12.01 Jaa Kuva: JIP / Wikimedia Commons, CC BY-SA 4.0 Tässä jutussa 4 osiota Mikä tapaninpäivä on? Tapaninpäivän perinteet Mitä tapaninpäivänä tapahtuu? Kauppojen ja palveluiden aukiolot"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 3 tukee väitettä sateista Tapaninpäivän vastaisena yönä sekä sateen muuttumisesta vetenä etelässä ja lumena pohjoisessa/keskiosissa.\n2. **Ristiriidat:** Lähde 3 väittää sään olevan \"hyvin lauha\" ja lämpötilojen olevan plussalla lähes Etelä-Lappia myöten, mikä on ristiriidassa alkuperäisen artikkelin mainitseman pohjoisen \"liki kymmenen pakkasasteen\" kanssa.\n3. **Puutteet:** Muut lähteet käsittelevät Tapaninpäivän perinteitä (Lähde 1), historiallista myrskyä (Lähde 2), vuoden 1996 sääennätyksiä (Lähde 4) ja kalenteritietoja (Lähde 5), joita alkuperäinen sääennuste ei luonnollisestikaan sisällä.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä, sillä ne käsittelevät eri aiheita (perinteet, historia, eri vuosien sää). Vain Lähde 3 on ajankohtainen sääennuste, mutta se antaa lämpötiloista optimistisemman kuvan kuin alkuperäinen artikkeli.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa tyypilliseltä sääennusteelta. Sen luotettavuutta on vaikea vahvistaa täysin, koska ainoa vertailukelpoinen ajankohtainen lähde (Lähde 3) antaa ristiriitaisen tiedon lämpötiloista. Artikkeli on kuitenkin johdonmukainen sääilmiöiden kuvauksessa."
+    }
+  }
+}

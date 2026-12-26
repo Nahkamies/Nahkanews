@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-perintoveron-maksamista-voi-lykata-tietyissa-tilanteissa",
+  "title": "Perintöveron maksamista voi lykätä tietyissä tilanteissa",
+  "summary": "Monet perivät vanhemmiltaan omistusasunnon osuuksia, jolloin perintöverolasku saapuu pian kuoleman jälkeen. Artikkelissa kerrotaan, että perintöveroa ei ole välttämättä pakko maksaa heti laskun saapuessa, vaan olemassa on keinoja veron maksun lykkäämiseksi tai järjestämiseksi, joista Verohallinto ei aktiivisesti tiedota.",
+  "created_at": "2026-12-26T05:07:52Z",
+  "date": "2026-12-26",
+  "time": "06:05",
+  "published_at": "2026-12-26T06:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_35406a61.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3290964137&src=rss",
+      "text": "Kotimaa\n”Verottaja ei tätä mainosta”\nMoni perii vanhemmaltaan puolet omistusasunnosta, mikä tarkoittaa käytännössä sitä, että perintöverolasku tipahtaa pian omaisen kuoleman jälkeen postiluukusta. Todella harva tietää, miten laskun kanssa voi toimia. On olemassa keino, mitä ehdottomasti kannattaa hyödyntää.",
+      "original_title": "Harva tietää, että perintöveroa ei ole pakko maksaa, kun lasku tulee – Verottaja ei mainosta tätä konstia (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_35406a61.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti käyttää ohjailevaa ja latautunutta kieltä (\"konsti\", \"ehdottomasti kannattaa hyödyntää\") ja antaa suosituksia lukijalle neutraalin tiedon sijaan.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti käyttää ohjailevaa ja latautunutta kieltä (\"konsti\", \"ehdottomasti kannattaa hyödyntää\") ja antaa suosituksia lukijalle neutraalin tiedon sijaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Sanna Marin",
+        "url": "https://en.wikipedia.org/wiki/Sanna_Marin"
+      },
+      {
+        "title": "Inheritance tax",
+        "url": "https://en.wikipedia.org/wiki/Inheritance_tax"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Perintöveroa ei ole pakko maksaa heti, kun lasku saapuu.",
+        "Omistusasunnon periminen (esim. puolet asunnosta) johtaa perintöverolaskuun.",
+        "Perintöverolasku saapuu yleensä pian omaisen kuoleman jälkeen."
+      ],
+      "queries": [
+        "perintöveron maksuaika ja eräpäivä",
+        "perintövero omistusasunnon periminen",
+        "perintöverolaskun saapumisaika kuoleman jälkeen"
+      ],
+      "results": [
+        {
+          "title": "Perintöveron maksuohjeet - vero.fi",
+          "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/maksuohjeet/",
+          "snippet": "Jan 1, 2026 · Perintöveron eräpäivät ja muut maksutiedot näet perintöveropäätöksestä ja OmaVerosta. Voit maksaa perintöveron OmaVerossa."
+        },
+        {
+          "title": "Perintöveron maksaminen 2026 – eräpäivät, erät ja maksuaika",
+          "url": "https://www.perintoverolaskuri.fi/perintoveron-maksaminen/",
+          "snippet": "Mar 13, 2026 · Perintöveron maksaminen 2026: katso aikajana päätöksestä eräpäiviin, maksuerät, maksu kuolinpesän varoista, maksujärjestely ja viivästyskorko."
+        },
+        {
+          "title": "Perintöveron maksu myöhässä - vero.fi",
+          "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/maksuohjeet/myohastymismaksu-ja-veronkorotus/",
+          "snippet": "Jan 1, 2024 · Maksuaikaa on siis 10 vuotta, ennen kuin perintöveroa peritään ulosotossa, perinnönsaajaa haetaan perintöveron perusteella konkurssiin tai tieto maksamatta olevasta perintöverosta merkitään verovelkarekisteriin. Verosta pitää kuitenkin maksaa viivästyskorkoa heti eräpäivästä lähtien."
+        },
+        {
+          "title": "Perintöveron maksaminen: miten ja milloin se pitää tehdä ...",
+          "url": "https://www.op-media.fi/omat-rahat/verotus/perintoveron-maksaminen/",
+          "snippet": "Sep 15, 2022 · Perintöveron ensimmäisen erän eräpäivä on noin kolmen kuukauden kuluttua perintöveropäätöksen tekemisestä. Toinen erä tulee maksuun kahden kuukauden kuluttua ensimmäisestä eräpäivästä."
+        },
+        {
+          "title": "Miksi saan muistutuksia perintöveron maksamisesta?",
+          "url": "https://www.veronmaksajat.fi/neuvot/henkiloverotus/perhe-lahjat-ja-perinto/perintoverotus/2026/miksi-saan-muistutuksia-perintoveron-maksamisesta/",
+          "snippet": "Oct 15, 2026 · Aika lasketaan perintöveron ensimmäisestä eräpäivästä. Veronpalautusta voidaan käyttää perintöveron maksuun. Jos perintöveroa ei maksa eräpäivänä, perintöverosta tulee kaksi maksumuistutusta. Kolmas muistutus tulee kymmenen vuoden kuluttua, jos vero on vielä silloin maksamatta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että perintöveroa ei välttämättä makseta heti eräpäivänä (Lähde 3 ja 5).\n2. **Ristiriidat:** Alkuperäinen artikkeli antaa ymmärtää, että veroa \"ei ole pakko maksaa\" ja kyseessä on \"konsti\". Lähteet kuitenkin selventävät, että kyse on vain maksun viivästymisestä, josta peritään **viivästyskorkoa** heti eräpäivästä lähtien (Lähde 3). Kyse ei ole verovapaudesta tai laillisesta kiertotavasta, vaan maksamatta jättämisestä.\n3. **Puutteet:** Artikkelista puuttuvat kriittiset tiedot viivästyskoroista, virallisista eräpäivistä (Lähde 4) sekä seurauksista, kuten ulosotosta, konkurssista tai merkinnästä verovelkarekisteriin 10 vuoden kuluttua (Lähde 3).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneväisiä ja täydentävät toisiaan kuvaamalla verotuksen prosessia ja seuraamuksia.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **harhaanjohtava ja epäluotettava**. Se käyttää klikkiotsikkoa ja esittää maksun viivästyttämisen \"konstina\", vaikka todellisuudessa se johtaa korkokuluihin ja mahdollisiin perintätoimiin. Artikkeli jättää tarkoituksella kertomatta maksamatta jättämisen taloudellisista ja oikeudellisista riskeistä."
+    }
+  }
+}

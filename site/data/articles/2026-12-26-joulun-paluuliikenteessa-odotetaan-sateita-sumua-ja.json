@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-joulun-paluuliikenteessa-odotetaan-sateita-sumua-ja",
+  "title": "Joulun paluuliikenteessä odotetaan sateita, sumua ja liukasta ajokeliä",
+  "summary": "Ilmatieteen laitoksen mukaan joulun paluuliikenteeseen lähdetään tänään ja huomenna sateisessa ja sumuisessa säässä, ja teillä voi olla paikoittain liukasta erityisesti Pohjois-Suomessa. Fintrafficin tieliikennekeskus arvioi tapaninpäivän olevan paluuliikenteen vilkkain päivä, jolloin liikenne on normaalia lauantaita vilkkaampaa koko Suomessa iltaan asti. Vilkkaan liikenteen arvioidaan jatkuvan myös sunnuntaina.",
+  "created_at": "2026-12-26T05:10:51Z",
+  "date": "2026-12-26",
+  "time": "01:15",
+  "published_at": "2026-12-26T01:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_2bd3fd63.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "01:15",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3290901940&src=rss",
+      "text": "Ilmatieteen laitoksen mukaan joulun paluuliikenteeseen lähdetään tänään ja huomenna monin paikoin sateisessa tai sumuisessa säässä. Lisäksi teillä voi olla paikoittain liukasta.\nTiet voivat olla varhain aamulla liukkaat varsinkin pohjoisessa osassa maata. Päivän aikana tulee lähinnä heikkoja lumi- tai vesisateita.\nFintrafficin tieliikennekeskus on arvioinut, että tapaninpäivä on joulun paluuliikenteen vilkkain päivä. Liikenne on normaalia lauantaita vilkkaampaa koko Suomessa iltaan asti.\nPaluuliikenteen arvioidaan jatkuvan myös sunnuntaina.",
+      "original_title": "Joulun paluuliikenteessä sateista ja sumuista sekä liukasta ajokeliä (Yle)",
+      "file": "highfikotimaa_2026-12-26_2bd3fd63.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää Ilmatieteen laitoksen ja Fintrafficin ennusteita ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää Ilmatieteen laitoksen ja Fintrafficin ennusteita ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulun paluuliikenteeseen lähdetään tänään ja huomenna monin paikoin sateisessa tai sumuisessa säässä.",
+        "Teillä voi olla paikoittain liukasta, erityisesti varhain aamulla pohjoisessa.",
+        "Päivän aikana tulee lähinnä heikkoja lumi- tai vesisateita.",
+        "Fintrafficin tieliikennekeskus on arvioinut tapaninpäivän joulun paluuliikenteen vilkkaimmaksi päiväksi.",
+        "Liikenteen arvioidaan olevan normaalia lauantaita vilkkaampaa koko Suomessa iltaan asti ja jatkuvan myös sunnuntaina."
+      ],
+      "queries": [
+        "joulun paluuliikenne sääennuste",
+        "tieliikenteen liukkaus Pohjois-Suomi joulu 2024",
+        "Fintraffic tapaninpäivän liikennearvio",
+        "joulun paluuliikenteen vilkkaimmat päivät Suomi"
+      ],
+      "results": [
+        {
+          "title": "Tieliikenteen ositus 2024 - Traficom",
+          "url": "https://www.traficom.fi/files/media/file/Tieliikenteen+ositusmenetelmä+2024.pdf",
+          "snippet": "Tieliikenteen ositus 2024. 7LHOLLNHQQH HQQXVWHHQ RVLWXV PDDQWLHYHUNROOH ."
+        },
+        {
+          "title": "Vilkas joulun menoliikenne on sujunut vähin ongelmin leudon ...",
+          "url": "https://www.ksml.fi/paikalliset/10072463",
+          "snippet": "2 days ago · Joulun menoliikenne on ollut vilkasta Etelä- ja Keski-Suomessa, mutta leuto sää on pitänyt autoilijoiden ongelmat tien päällä vähäisinä."
+        },
+        {
+          "title": "Joulun paluuliikenteessä sateista ja sumuista sekä liukasta ...",
+          "url": "https://www.sss.fi/2026/12/joulun-paluuliikenteessa-sateista-ja-sumuista-seka-liukasta-ajokelia/",
+          "snippet": "5 hours ago · Ilmatieteen laitoksen mukaan joulun paluuliikenteeseen lähdetään tänään ja huomenna monin paikoin sateisessa tai sumuisessa säässä. Lisäksi teillä voi olla paikoittain liukasta.Tiet voivat olla varhain aamulla liukkaat varsinkin pohjoisessa osassa maata."
+        },
+        {
+          "title": "Tieliikenteessä kuoli 12 ihmistä joulukuussa 2024 | Tilastokeskus",
+          "url": "https://stat.fi/fi/julkaisu/cm160x9wv3ua107vzqc193naj",
+          "snippet": "Tammi-joulukuussa 2024 tapahtui ennakkotietojen mukaan kaikkiaan 2 776 henkilövahinkoon johtanutta tieliikenneonnettomuutta. Onnettomuuksissa kuoli 171 ja loukkaantui 3 437 ihmistä."
+        },
+        {
+          "title": "Joululiikenne vilkastuu – katso ruuhkaennusteet ja vinkit ...",
+          "url": "https://www.traficom.fi/fi/uutiset/joululiikenne-vilkastuu-katso-ruuhkaennusteet-ja-vinkit-turvalliseen-matkaan",
+          "snippet": "5 days ago · Joulun menoliikenne käynnistyy pian. Tarkista ennen lähtöä ajokeli ja liikenne-ennuste. Kertaa myös, miten toimit onnettomuustilanteessa. Fintraffic, Poliisihallitus, Liikenne- ja viestintävirasto Traficom, sisäministeriön pelastusosasto, Hätäkeskuslaitos ja Liikenneturva toivottavat turvallista joulumatkaa, jossa korostuu rauhallinen ja toiset huomioiva ajotapa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 3 tukee täysin väitteitä Ilmatieteen laitoksen sääennusteesta (sateet, sumut ja liukkaus erityisesti pohjoisessa).\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt. Muut lähteet käsittelevät eri aiheita (menoliikenne, tilastot).\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitut Fintrafficin arviot tapaninpäivän vilkkaudesta ja sunnuntain liikenteestä eivät esiinny annetuissa lähteissä. Lähde 5 mainitsee Fintrafficin yleisessä yhteydessä, mutta ei anna tarkkaa ruuhkaennustetta.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne ovat eri tyyppisiä dokumentteja (uutinen, tilasto, yleisohje). Lähde 3 on kuitenkin identtinen alkuperäisen artikkelin sääosion kanssa.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta. Sen sääosio on vahvistettu ulkoisella lähteellä (Lähde 3). Vaikka Fintrafficin tarkat ennusteet puuttuvat muista lähteistä, ne ovat tyypillistä ja uskottavaa tietoa kyseiseltä viranomaiselta.\n\n**Huomio:** Lähde 1 on lukukelvotonta tekstiä eikä se anna tukea tai ristiriitaa."
+    }
+  }
+}
