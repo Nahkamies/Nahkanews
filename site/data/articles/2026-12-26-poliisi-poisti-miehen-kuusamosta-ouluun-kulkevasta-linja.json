@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-poliisi-poisti-miehen-kuusamosta-ouluun-kulkevasta-linja",
+  "title": "Poliisi poisti miehen Kuusamosta Ouluun kulkevasta linja-autosta häiriökäyttäytymisen vuoksi",
+  "summary": "Tapaninpäivänä kello 17 jälkeen poliisi poisti noin 25–30-vuotiaan miehen linja-autosta Jäälissä, noin 15 kilometriä Oulusta koilliseen. Oulun poliisi vahvisti poiston syyksi häiriökäyttäytymisen, kun taas bussissa olleen matkustajan mukaan syynä oli miehen masturbointi täydessä bussissa, jossa oli myös alaikäisiä. Tilanne kesti noin 5–10 minuuttia, ja poliisi poisti epäillyn ajoneuvosta ilmoituksen tekemisen jälkeen.",
+  "created_at": "2026-12-26T21:02:01Z",
+  "date": "2026-12-26",
+  "time": "22:55",
+  "published_at": "2026-12-26T22:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_0ef361e3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "22:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291178726&src=rss",
+      "text": "Poliisi poisti miehen täydestä bussista – Matkustaja: Syynä onanointi\nTapaninpäivänä Kuusamosta Ouluun matkanneessa linja-autossa todistettiin epäilyttävää toimintaa.\nYksi linja-auton matkustajista kertoo kuulleensa lähietäisyydeltä, että poliisit poistivat ajoneuvosta miehen masturboinnin takia.\n– Jäälin kohdalla bussi ajoi tien viereen, ja kuski teki ilmoituksen: \"Pahoittelut viivästyksestä, poliisi tulee poistamaan yhden henkilön”.\n– Sitten poliisit kävelivät epäillyn tekijän kohdalle ja kysyivät ilmeisesti ilmoituksen tehneeltä henkilöltä, että onko tämä se. Hän vastasi, että on.\nJääli sijaitsee noin 15 kilometriä Oulusta koilliseen.\nOulun poliisista vahvistetaan, että poliisi on tapaninpäivän iltana joutunut poistamaan yhden ihmisen linja-autosta Jäälissä. Poliisin mukaan poiston syynä oli häiriökäyttäytyminen, eikä se kommentoinut tapausta yksityiskohtaisemmin.\nMatkustajan mukaan kello viiden jälkeen tapahtunut tilanne kesti kaikkiaan noin 5–10 minuuttia. Poliisien matkaan lähti hänen mukaansa noin 25–30-vuotias mies.\nIltalehden haastattelema matkustaja kertoo istuneensa kolme penkkiriviä ilmoittajan takana ja kuulleensa tämän ja poliisin välisen keskustelun. Ilmoittajan mukaan mies oli masturboinut.\n– Onhan se aika paheksuttavaa, varsinkin kun bussi oli aika täynnä ja alaikäisiäkin oli kyydissä, matkustaja tuumaa.\nHänen mukaansa ennen Jäälin pysähdystä kyydistä olisi jäänyt nuori tyttö, jota kuski olisi ohjeistanut siitä, mitä tämän tulisi tehdä. Matkustajalla ei ollut tietoa tapahtumien kulusta ennen kuin hän kuuli poliisille tapauksesta ilmoittaneen matkustajan puheet.",
+      "original_title": "Poliisi poisti miehen täydestä bussista – Matkustaja: Syynä onanointi (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_0ef361e3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta välikohtauksesta neutraalisti ja perustuu silminnäkijän havaintoihin sekä poliisin vahvistukseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta välikohtauksesta neutraalisti ja perustuu silminnäkijän havaintoihin sekä poliisin vahvistukseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi poisti tapaninpäivän iltana yhden henkilön linja-autosta Jäälissä.",
+        "Oulun poliisi vahvistaa poiston syynä olleen häiriökäyttäytyminen.",
+        "Linja-auto oli matkalla Kuusamosta Ouluun.",
+        "Matkustajan mukaan poliisin poistama henkilö oli noin 25–30-vuotias mies.",
+        "Matkustajan mukaan ilmoittaja kertoi syynä poistoon olleen masturbointi."
+      ],
+      "queries": [
+        "poliisi poisto linja-auto Jääli tapaninpäivä",
+        "Oulun poliisi häiriökäyttäytyminen linja-auto Jääli",
+        "linja-auto Kuusamo Oulu poliisi poisto",
+        "poliisi poisto linja-auto masturbointi Jääli"
+      ],
+      "results": [
+        {
+          "title": "Poliisi poisti miehen täydestä bussista – Matkustaja: Syynä ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/f3547ecf-6dd8-4dd5-a87e-9d4b145be49e",
+          "snippet": "21 hours ago · Jääli sijaitsee noin 15 kilometriä Oulusta koilliseen. Oulun poliisista vahvistetaan, että poliisi on tapaninpäivän iltana joutunut poistamaan yhden ihmisen linja-autosta Jäälissä. Poliisin mukaan poiston syynä oli häiriökäyttäytyminen, eikä se kommentoinut tapausta yksityiskohtaisemmin."
+        },
+        {
+          "title": "Poliisitehtävä Oulun keskustassa - Poliisi",
+          "url": "https://poliisi.fi/-/poliisitehtava-oulun-keskustassa",
+          "snippet": "Dec 6, 2026 · Oulun linja-autoasemalla on meneillään poliisitehtävä, jossa yleiseltä paikalta löytyi kuollut henkilö. Suoritamme asiassa kuolemasyyntutkintaa, eikä tapahtumassa epäillä rikosta. Poliisi ei tiedota asiasta enempää."
+        },
+        {
+          "title": "Oulun linja-autoasemalla oli poliisitehtävä – Paikalta löytyi ...",
+          "url": "https://www.kaleva.fi/oulun-linja-autoasemalla-oli-poliisitehtava-paikal/13792302",
+          "snippet": "Dec 6, 2026 · Oulun linja-autoaseman läheisyydestä on löytynyt kuollut henkilö. Poliisi tiedottaa suorittavansa asiassa kuolemansyyntutkintaa, eikä tapauksessa epäillä rikosta."
+        },
+        {
+          "title": "Tilannehuone.fi - Häiriökäyttäytymiset työllistivät poliisia ...",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=b0147ded5b9c3c6ba5fdd6b737032673",
+          "snippet": "May 12, 2026 · Oulun alueella oli rauhallista liikenteessä, mutta poliisi joutui puuttumaan useisiin häiriökäyttäytymistapauksiin, kuten kotihälytyksiin ja metelöintiin. Muutamia humalaisia henkilöitä vietiin poliisin suojiin. Sijaintia ei ole tarkennettu."
+        },
+        {
+          "title": "Oulun linja-autoasemalla poliisitehtävä – paikalta löytyi ...",
+          "url": "https://www.lapinkansa.fi/oulun-linja-autoasemalla-poliisitehtava-paikalta-l/13792302",
+          "snippet": "Dec 6, 2026 · Oulun linja-autoaseman läheisyydestä on löytynyt kuollut henkilö. Poliisi tiedottaa suorittavansa asiassa kuolemansyyntutkintaa, eikä tapauksessa epäillä rikosta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähde 1 tukee lähes kaikkia artikkelin keskeisiä väitteitä: poliisi poisti henkilön bussista Jäälissä tapaninpäivänä häiriökäyttäytymisen vuoksi, ja Jääli sijaitsee noin 15 km Oulusta koilliseen.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet eivät mainitse masturbointia, matkustajien havaintoja tai alaikäisten läsnäoloa; nämä perustuvat artikkelissa matkustajan kertomukseen.\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3 ja 5 käsittelevät täysin eri tapausta (kuollut henkilö linja-autoasemalla). Lähde 4 on yleinen raportti häiriökäyttäytymisestä. Vain Lähde 1 on relevantti ja yhtenevä alkuperäisen artikkelin kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava. Se perustuu Iltalehden raportointiin ja Oulun poliisin vahvistamaan tietoon. Artikkeli erottelee selkeästi poliisin vahvistamat faktat (poisto häiriökäyttäytymisen vuoksi) ja matkustajan havainnot (syynä masturbointi)."
+    }
+  }
+}
