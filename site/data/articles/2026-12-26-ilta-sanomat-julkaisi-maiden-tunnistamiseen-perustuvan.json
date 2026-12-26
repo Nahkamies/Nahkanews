@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-ilta-sanomat-julkaisi-maiden-tunnistamiseen-perustuvan",
+  "title": "Ilta-Sanomat julkaisi maiden tunnistamiseen perustuvan visan",
+  "summary": "Ilta-Sanomat on julkaissut viihdetestin, jossa osallistujien tulee tunnistaa kymmenen eri maata niiden muodon perusteella. Tehtävää on vaikeutettu pikselöimällä maiden rajat.",
+  "created_at": "2026-12-26T17:08:29Z",
+  "date": "2026-12-26",
+  "time": "18:05",
+  "published_at": "2026-12-26T18:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-26_ac7eeede.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-26",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3291118811&src=rss",
+      "text": "Oheisessa IS:n testissä yritetään tunnistaa eri maita niiden muodon perusteella. Tehtävää vaikeuttaa se, että rajat eivät ole tarkkoja, vaan ne on pikselöity.\nMuista jakaa tulos kavereillesi somessa!\nTeitkö jo päivän 10 kysymystä? Visaan pääset täältä: 10kysymysta.fi!",
+      "original_title": "Mikä maa tämä on? Tee tunnistus­testi – parhaat saavat leikiten 10 oikein (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-26_ac7eeede.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote tai lyhyt esittely, joka ohjaa lukijan ulkoiseen tietovisaan.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote tai lyhyt esittely, joka ohjaa lukijan ulkoiseen tietovisaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilta-Sanomat on julkaissut testin, jossa maita yritetään tunnistaa niiden muodon perusteella.",
+        "Testin rajat on pikselöity.",
+        "Testissä on 10 kysymystä.",
+        "Sivustolla mainostetaan 10kysymysta.fi-visaa."
+      ],
+      "queries": [
+        "Ilta-Sanomat maiden muoto testi",
+        "10kysymysta.fi visa"
+      ],
+      "results": [
+        {
+          "title": "Oletko hyvä yleistiedossa? 20 kysymyksen visa paljastaaMikä salmi virtaa Venäjän ja Yhdysvaltojen välissä ...Mikä on 10 kysymystä visa? – Täydellinen opas 2026Nyt tulee helppo euroviisuvisa! Testaa, saatko yli 10 oikein",
+          "url": "https://www.is.fi/viihde/art-2000009485403.html",
+          "snippet": "Apr 22, 2023 · Oletko hyvä yleistiedossa? 20 kysymyksen visa paljastaa Taas on aika mitata yleistietoutta. Kysymykset eivät ole erityisen helppoja eivätkä erityisen vaikeita. Aug 19, 2025 · Mikä salmi virtaa Venäjän ja Yhdysvaltojen välissä? – Ratkaise päivän 10 kysymystä Päivän kymmenen kysymystä testaavat tietosi. Uusi visa joka päivä! Aug 9, 2026 · Mikä on 10 kysymystä visa – perusteet selitettynä 10 kysymystä visa on päivittäinen verkkotietokilpailu, jonka julkaisee suomalainen uutismedia 10"
+        },
+        {
+          "title": "Mikä on 10 kysymystä visa? – Täydellinen opas 2026",
+          "url": "https://kysymysnetti.com/mika-on-10-kysymysta-visa/",
+          "snippet": "Aug 9, 2026 · Mikä on 10 kysymystä visa – perusteet selitettynä 10 kysymystä visa on päivittäinen verkkotietokilpailu, jonka julkaisee suomalainen uutismedia 10kysymysta.fi. Visan rakenne on yksinkertainen: jokaisessa visailussa on tasan kymmenen kysymystä, jotka kattavat päivän uutiset, yleistiedon ja urheilun."
+        },
+        {
+          "title": "Nyt tulee helppo euroviisuvisa! Testaa, saatko yli 10 oikein",
+          "url": "https://www.is.fi/musiikki/art-2000011022431.html",
+          "snippet": "Feb 19, 2025 · Nyt tulee helppo euroviisuvisa! Testaa, saatko yli 10 oikein Jos olet seurannut Euroviisuja vuosien varrella, sinulla on mahdollisuus erittäin hyvään tulokseen."
+        },
+        {
+          "title": "Nopea tietovisa – 10 kysymystä uutisista ja yleistiedosta!",
+          "url": "https://www.10kysymysta.fi/",
+          "snippet": "10 kysymystä päivän ajankohtaisista aiheista, joka päivä maanantaista sunnuntaihin."
+        },
+        {
+          "title": "Mikä salmi virtaa Venäjän ja Yhdysvaltojen välissä ...",
+          "url": "https://www.aamulehti.fi/10kysymysta/art-2000011435466.html",
+          "snippet": "Aug 19, 2025 · Mikä salmi virtaa Venäjän ja Yhdysvaltojen välissä? – Ratkaise päivän 10 kysymystä Päivän kymmenen kysymystä testaavat tietosi. Uusi visa joka päivä!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1, 2, 4 ja 5 tukevat väitettä, että `10kysymysta.fi` on päivittäinen kymmenen kysymyksen tietovisa.\n2. **Ristiriidat:** Lähteissä ei mainita nimenomaan maiden muotojen tunnistamista tai pikselöityjä rajoja. Alkuperäinen artikkeli viittaa IS:n testiin, kun taas lähteet kuvaavat yleisluontoisempaa päivittäistä visaa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että 10 kysymystä -visa kattaa tyypillisesti päivän uutiset, yleistiedon ja urheilun (Lähde 2).\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 2, 4 ja 5 ovat keskenään yhteneviä ja kuvaavat samaa päivittäistä visapalvelua. Lähde 3 on erillinen Euroviisu-aiheinen visa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa olevan markkinointiteksti tai ohjaus tiettyyn visaan. Sen väitteet visan olemassaolosta ovat luotettavia, mutta itse visan sisällön (maiden muodot) tarkistaminen ei onnistu annettujen lähteiden perusteella, sillä ne kuvaavat yleisvisaa, eivät spesifiä maantietotestiä. Artikkeli on todennäköisesti luotettava mainoslinkki, mutta ei uutinen."
+    }
+  }
+}

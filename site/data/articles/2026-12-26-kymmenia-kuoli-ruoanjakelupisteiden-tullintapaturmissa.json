@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-kymmenia-kuoli-ruoanjakelupisteiden-tullintapaturmissa",
+  "title": "Kymmeniä kuoli ruoanjakelupisteiden tullintapaturmissa Nigeriassa",
+  "summary": "Nigeriassa tapahtui joulunpyhinä kaksi vakavaa tullintapaturmaa ruoanjakelutilaisuuksissa, joissa kymmenet ihmiset kuolivat. Perjantaina Calabarin kaupungissa Cross Riverin osavaltiossa kuoli vajaat 20 ihmistä ja lauantaina Bauchin osavaltiossa kristillisen yhteisön joulujuhlassa yli 20 ihmistä. Onnettomuuksien taustalla on maan vakava talouskriisi ja korkea köyhyysaste, joiden vuoksi perustarvikkeiden ja ruuan hinnat ovat nousseet monille saavuttamattomiin.",
+  "created_at": "2026-12-26T17:05:33Z",
+  "date": "2026-12-26",
+  "time": "18:30",
+  "published_at": "2026-12-26T18:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_dd5925c5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "18:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291123144&src=rss",
+      "text": "Nigeriassa kymmeniä ihmisiä kuoli joulunpyhinä tallauduttuaan ihmismassojen jalkoihin kahdessa eri ruuanjakelutapahtumassa. Ensimmäinen onnettomuuksista tapahtui perjantaina ja toinen lauantaina, kertoivat poliisi, paikallinen media ja ihmisoikeusjärjestö Amnesty International.\nLauantaina ihmisiä tallautui kristillisen yhteisön järjestämässä joulujuhlassa Bauchin osavaltiossa. Poliisin mukaan yli 20 ihmistä kuoli.\nPerjantaina vajaat 20 ihmistä tallautui kuoliaaksi jouluun liittyvässä ruuanjakelussa Calabarin kaupungissa Cross Riverin osavaltiossa, paikallinen media kertoi.\nNigeriaa riivaa vakava talouskriisi. Maahan on viime vuosina onnistuttu houkuttelemaan investointeja, mutta samalla ruuan, polttoaineen ja perustarvikkeiden hinnat ovat karanneet monien tavoittamattomiin. Nigerialaisista lähes kaksi kolmasosaa elää köyhyydessä.",
+      "original_title": "Kymmeniä tallautui kuoliaaksi Nigeriassa ruoanjakelupisteillä (Yle)",
+      "file": "highfiulkomaat_2026-12-26_dd5925c5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneista onnettomuuksista neutraalisti ja perustuu faktatietoihin sekä virallisiin lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneista onnettomuuksista neutraalisti ja perustuu faktatietoihin sekä virallisiin lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Nigeria",
+        "url": "https://en.wikipedia.org/wiki/Nigeria"
+      },
+      {
+        "title": "Amnesty International",
+        "url": "https://en.wikipedia.org/wiki/Amnesty_International"
+      },
+      {
+        "title": "Bauchi State",
+        "url": "https://en.wikipedia.org/wiki/Bauchi_State"
+      },
+      {
+        "title": "Calabar",
+        "url": "https://en.wikipedia.org/wiki/Calabar"
+      },
+      {
+        "title": "Cross River State",
+        "url": "https://en.wikipedia.org/wiki/Cross_River_State"
+      },
+      {
+        "title": "Solidium",
+        "url": "https://en.wikipedia.org/wiki/Solidium"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nigeriassa tapahtui kaksi eri ruoanjakelutapahtumaan liittyvää tallausonnettomuutta joulunpyhinä.",
+        "Bauchin osavaltiossa järjestetyssä kristillisen yhteisön joulujuhlassa kuoli poliisin mukaan yli 20 ihmistä.",
+        "Calabarin kaupungissa Cross Riverin osavaltiossa tapahtuneessa ruoanjakelussa kuoli paikallisen median mukaan vajaat 20 ihmistä.",
+        "Ensimmäinen onnettomuus tapahtui perjantaina ja toinen lauantaina.",
+        "Lähes kaksi kolmasosaa nigerialaisista elää köyhyydessä."
+      ],
+      "queries": [
+        "Nigeria food distribution stampedes Christmas",
+        "Bauchi state Christmas celebration stampede deaths",
+        "Calabar Cross River food distribution stampede",
+        "Nigeria poverty rate statistics"
+      ],
+      "results": [
+        {
+          "title": "20 women killed in second Nigeria stampede during Christmas ...",
+          "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+          "snippet": "45 minutes ago · This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar."
+        },
+        {
+          "title": "Christmas food distribution stampede claims 19 lives in Nigeria",
+          "url": "https://www.dfa.co.za/international-news/2026-12-26-christmas-food-distribution-stampede-claims-19-lives-in-nigeria/",
+          "snippet": "17 hours ago · A food distribution in southern Nigeria ended in tragedy, with at least 19 people killed and 12 injured in a stampede."
+        },
+        {
+          "title": "At Least 19 Dead in Christmas Day Stampede in Nigeria",
+          "url": "https://people.com/stampede-christmas-charity-event-19-dead-nigeria-12415372",
+          "snippet": "20 hours ago · At least 19 people were killed in a stampede as crowds gathered for a Christmas Day food giveaway in southern Nigeria. Amnesty International said the tragedy underscored the country’s worsening ..."
+        },
+        {
+          "title": "Second Nigeria stampede kills 20 women at Christmas food ...",
+          "url": "https://gulfnews.com/world/africa/second-nigeria-stampede-kills-20-women-at-christmas-food-distribution-1.500796938",
+          "snippet": "17 hours ago · Tragedy strikes again in Nigeria as 20 women lose their lives in a stampede at a Christmas food distribution event in Bauchi state."
+        },
+        {
+          "title": "Stampedes in Nigeria leave at least 32 dead during Christmas ...",
+          "url": "https://apnews.com/article/nigeria-christmas-stampedes-eaf1e6d852a7014f24166c948d7e906a",
+          "snippet": "ABUJA, Nigeria (AP) — The death toll from stampedes during two Christmas charity events in Nigeria has increased from 13 to 32, police said Sunday. The victims, including at least four children, collapsed during crowd surges as people grew desperate for food items while the country grapples with the worst cost-of-living crisis in a generation."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kahdesta eri tallausonnettomuudesta (perjantai Calabarissa, lauantai Bauchin osavaltiossa), kuolleiden määrää (yhteensä kymmeniä) sekä Nigeriassa vallitsevaa vakavaa elinkustannuskriisiä.\n2. **Ristiriidat:** Alkuperäinen artikkeli arvioi Calabarin kuolleiksi \"vajaat 20\", kun taas lähteet 1, 2 ja 3 ilmoittavat tarkasti 19 kuollutta. Bauchin osavaltiossa lähteet 1 ja 4 tarkentavat kuolleiksi nimenomaan 20 naista.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta loukkaantuneiden määrästä (12 hlö, Lähde 2) sekä siitä, että uhrien joukossa oli lapsia (Lähde 5).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneväisiä. Lähde 5 antaa hieman eri aikajanan kuolleiden määrän kasvusta (13 $\\rightarrow$ 32), mutta lopputulos vastaa muita lähteitä.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se välittää tapahtumien kulun ja kontekstin oikein, ja pienet erot kuolleiden määrissä johtuvat todennäköisesti tiedon päivittymisestä onnettomuuksien jälkeen."
+    }
+  }
+}
