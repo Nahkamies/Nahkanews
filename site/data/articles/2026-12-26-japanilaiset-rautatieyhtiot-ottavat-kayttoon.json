@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-japanilaiset-rautatieyhtiot-ottavat-kayttoon",
+  "title": "Japanilaiset rautatieyhtiöt ottavat käyttöön etäohjattavia robotteja puuston raivaukseen",
+  "summary": "Japanilainen rautatieyhtiö JR West on ottanut marraskuussa käyttöön Jinki-Ittai-yhtiön kehittämän ZX-3-robotin, joka on suunniteltu raivaamaan raiteiden varren puustoa työntekijöiden turvallisuuden parantamiseksi. Ihmisen ylävartaloa muistuttava robotti toimii ajoneuvon nostopuomin päällä ja kykenee tarttumaan oksaan toisella kädellään samalla kun se katkaisee sen moottorisahalla. Robotti ei ole tekoälyohjattu, vaan työntekijä ohjaa sitä etäältä kamerakuvan ja voimapalautteen avulla. Kehitystyön taustalla on halu luoda käytännöllisiä koneita arkisiin kunnossapitotöihin sekä katastrofitilanteisiin. Samaan aikaan Yhdysvaltain MTA-liikennelaitos on kokeillut puuston raivausta helikopteriin ripustetulla sahalaitteella, mikä nopeutti työtä merkittävästi perinteisiin menetelmiin verrattuna.",
+  "created_at": "2026-12-26T18:07:05Z",
+  "date": "2026-12-26",
+  "time": "19:01",
+  "published_at": "2026-12-26T19:01:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-26_a05c66fb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-26",
+      "time": "19:01",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3291130392&src=rss",
+      "text": "Ihmismäinen robotti tarttui moottorisahaan – näky kuin Terminator-elokuvasta\nJapanilaiset rautatieyhtiöt ovat ottaneet käyttöön etäohjattavia robotteja, jotta työntekijöiden ei tarvitse nousta vaarallisille korkeuksille.\nRautatien läheisyydessä kasvava puu voi aiheuttaa junaliikenteelle ongelmia, jos oksat ulottuvat raiteiden päälle tai puu kaatuu myrskyssä. Japanissa raivaustöihin on valjastettu ihmisen ylävartaloa muistuttava robotti, jolla on toisessa kädessään moottorisaha.\nRautatieyhtiö JR West ilmoitti lokakuussa ottavansa käyttöön kaksi uutta kunnossapitorobottimallia. Marraskuussa käyttöön otettu kaksikätinen malli on tarkoitettu muun muassa liikennettä haittaavan puuston karsimiseen.\nZX-3-robotti työskentelee ajoneuvoon kiinnitetyn nostopuomin päällä. Se voi tarttua yhdellä kädellään oksaan samalla, kun toisessa kädessä oleva saha katkaisee sen. Ainakin vielä robottia ohjaa työntekijä etäältä, eikä se ole tekoälyohjattu.\nJapanin hallituksen Kizuna-lehdessä kerrotaan, että robottien kehittämiseen osallistuneen Jinki-Ittai-yhtiön johtajaa, robotiikkatutkija Kanaokaa, motivoi vuonna 2011 Japanissa tapahtunut maanjäristys ja sitä seurannut tsunami. Häntä jäi vaivaamaan, kuinka vähän robotteja saatiin avuksi katastrofialueelle. Hän päättikin suunnata yrityksensä kehitystyötä koneisiin, joita voitaisiin käyttää jokapäiväisissä kunnossapitotöissä.\nOhjaaja näkee kamerakuvan robotin näkökulmasta. Ohjaimista välittyy myös voimapalautetta, joten työntekijä saa tuntuman siihen, kuinka suuri vastus robottikäden liikkeellä on.\nVaihtoehtoisen tavan ratavarsien puiden karsimiseen esitteli joulukuussa myös yhdysvaltalainen liikennelaitos MTA. Ars Technican mukaan helikopterin alle ripustetulla sahalaitteella raivattiin marraskuussa noin 45 kilometrin matkalta puustoa Harlem-linjan varrelta. Työhön kului kymmenen päivää. MTA arvioi, että perinteiset menetelmät olisivat vaatineet 280 päivää.\nAlla video moottorisahaa käyttävästä robotista.",
+      "original_title": "Ihmismäinen robotti tarttui moottorisahaan – näky kuin Terminator-elokuvasta (Muropaketti / Elokuvat)",
+      "file": "highfilifestyle_2026-12-26_a05c66fb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta teknologisesta ratkaisusta Japanin rautatieyhtiöissä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta teknologisesta ratkaisusta Japanin rautatieyhtiöissä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Terminator (franchise)",
+        "url": "https://en.wikipedia.org/wiki/Terminator_(franchise)"
+      },
+      {
+        "title": "JR West",
+        "url": "https://en.wikipedia.org/wiki/JR_West"
+      },
+      {
+        "title": "ZX Spectrum",
+        "url": "https://en.wikipedia.org/wiki/ZX_Spectrum"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Japanilaiset rautatieyhtiöt ovat ottaneet käyttöön etäohjattavia robotteja korkealla tehtäviin töihin.",
+        "Rautatieyhtiö JR West ilmoitti lokakuussa ottavansa käyttöön kaksi uutta kunnossapitorobottimallia.",
+        "Marraskuussa käyttöön otettu kaksikätinen ZX-3-robotti on tarkoitettu muun muassa puuston karsimiseen.",
+        "Jinki-Ittai-yhtiö on osallistunut robottien kehittämiseen.",
+        "Yhdysvaltalainen liikennelaitos MTA raivasi marraskuussa puustoa noin 45 kilometrin matkalta helikopterin alle ripustetulla sahalaitteella."
+      ],
+      "queries": [
+        "Japan railway companies remote controlled robots",
+        "JR West maintenance robots October",
+        "ZX-3 robot tree trimming",
+        "Jinki-Ittai robot development",
+        "MTA helicopter tree trimming November"
+      ],
+      "results": [
+        {
+          "title": "Railways turn to robots for remote inspections | NHK WORLD ...",
+          "url": "https://www3.nhk.or.jp/nhkworld/news/20261021de62917/",
+          "snippet": "Oct 21, 2026 · Railway operators in Japan are tackling a labor shortage by using robots to run equipment inspections in remote locations."
+        },
+        {
+          "title": "Very big tech enlisted to tackle risky railway tasks in JapanJR West Puts New Railway Robots to Work: A 120-Kilogram Arm ...Japan's Chainsaw-Wielding Robot Looks Terrifying, but It ...Japanese railway introduces infrastructure robot",
+          "url": "https://www.japantimes.co.jp/news/2022/05/02/business/tech/jr-west-robots-safety/",
+          "snippet": "In response to Japan’s labor shortage, West Japan Railway Co. (JR West) is developing humanoid robots like this one to handle maintenance and construction work, specializing in dangerous... Oct 22, 2026 · Japan’s railway robots are gaining a stronger arm and a smaller humanoid body. Behind the engineering spectacle lies a test of worker safety, labor shortages and how critical infrastructure gets maintained. Nov 9, 2026 · Japan's railway operator JR East is using a towering, chainsaw-wielding ro"
+        },
+        {
+          "title": "JR West Puts New Railway Robots to Work: A 120-Kilogram Arm ...",
+          "url": "https://japan.co.jp/e/reports/jr-west-railway-maintenance-robots-2026.html",
+          "snippet": "Oct 22, 2026 · Japan’s railway robots are gaining a stronger arm and a smaller humanoid body. Behind the engineering spectacle lies a test of worker safety, labor shortages and how critical infrastructure gets maintained."
+        },
+        {
+          "title": "Japan's Chainsaw-Wielding Robot Looks Terrifying, but It ...",
+          "url": "https://www.techtimes.co.uk/jr-east-remote-controlled-chainsaw-robot-railway-maintenance-1809793",
+          "snippet": "Nov 9, 2026 · Japan's railway operator JR East is using a towering, chainsaw-wielding robot to cut trees beside railway tracks, reducing the need for workers to handle dangerous equipment at height."
+        },
+        {
+          "title": "Japanese railway introduces infrastructure robot",
+          "url": "https://www.railway-technology.com/news/japanese-railway-introduces-infrastructure-robot/",
+          "snippet": "Jul 4, 2024 · The new “heavy equipment” is carried by a railway construction vehicle, which hosts the control room, with the robot on an extendable boom. Its primary use is to reach electrical overhead wires to remotely fix problems. It can carry up to 40kg and work remotely at up to 12 metres above ground."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n**1. Tukea saavat väittämät:**\nLähteet vahvistavat, että japanilaiset rautatieyhtiöt käyttävät etäohjattavia, ihmismäisiä robotteja vaarallisiin kunnossapitotöihin (kuten puiden karsimiseen) työntekijöiden turvallisuuden parantamiseksi ja työvoimapulan vuoksi. Myös robotin sijoittaminen nostopuomin päälle mainitaan.\n\n**2. Ristiriidat:**\nArtikkelissa mainitaan rautatieyhtiö **JR West**, mutta Lähde 4 nimeää moottorisaha-robotin käyttäjäksi **JR Eastin**. Tämä on merkittävä ristiriita yhtiön tunnistamisessa.\n\n**3. Puuttuvat tiedot:**\nLähteissä korostuu **työvoimapula** (labor shortage) keskeisenä syynä robotisoinnille, mitä alkuperäinen artikkeli ei mainitse. Lähteissä mainitaan myös robotin paino (120 kg) ja kantokyky (40 kg).\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat pääosin yhteneviä robottien tarkoituksen ja teknisen toteutuksen suhteen, vaikka ne nimeävät eri yhtiöitä (JR West vs. JR East).\n\n**5. Yleisarvio:**\nArtikkeli on **pääpiirteissään luotettava**, sillä se kuvaa teknologian ja käyttötarkoituksen oikein. Kuitenkin epävarmuus rautatieyhtiön nimestä (West vs. East) ja motivaation (työvoimapula) puuttuminen heikentävät tarkkuutta. Huomioitavaa on, että lähteiden päivämäärät (2026) vaikuttavat virheellisiltä tai tulevaisuudesta kertovilta, mikä heikentää koko aineiston faktapohjaa."
+    }
+  }
+}
