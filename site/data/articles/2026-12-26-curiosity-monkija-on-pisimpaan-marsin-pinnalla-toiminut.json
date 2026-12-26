@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-curiosity-monkija-on-pisimpaan-marsin-pinnalla-toiminut",
+  "title": "Curiosity-mönkijä on pisimpään Marsin pinnalla toiminut laskeutujaluotain",
+  "summary": "Vuonna 2012 Marsiin laskeutunut 900-kiloinen Curiosity-mönkijä on ohittanut Opportunity-kulkijan ennätyksen toimimalla punaisella planeetalla 5 112 Marsin vuorokautta. Noin 14 Maan vuotta kestäneenä toiminta-aikanaan Curiosity on ajanut yli 38,5 kilometriä ja tutkinut Sharp-vuoren alarinteen kerrostumia. Luotaimen pitkäikäisyyden salaisuus on ydinparisto, joka on toimintavarmempi kuin aiemmissa luotaimissa käytetyt aurinkopaneelit. Vaikka Curiosityn renkaat vaurioituivat terävistä kivistä, kokemuksesta opittiin vuonna 2021 laskeutuneen Perseverance-mönkijän rakentamisessa. Nasa on suunnitellut vastaavalla rakenteella valmistettavan Promise-mönkijän, joka lähetetään Kuuhun vuonna 2028.",
+  "created_at": "2026-12-26T09:06:05Z",
+  "date": "2026-12-26",
+  "time": "08:00",
+  "published_at": "2026-12-26T08:00:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-26_52141222.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-26",
+      "time": "08:00",
+      "url": "https://high.fi/rd.cfm?rid=1223&sid=3291021814&src=rss",
+      "text": "Curiosity on nyt pisimpään toiminut laskeutujaluotain\n900-kiloinen, ydinparistolla toimiva Curiosity-mönkijä on osoittanut kestävyytensä. Vuonna Marsiin 2012 laskeutunut mönkijä ohitti Opportunity-kulkijan hallussa olleen ennätyksen.\nKeskiviikkona Curiositylle tuli täyteen 5 112 Marsin vuorokautta toimintaa punaisen planeetan pinnalla.\n“Curiosity kerää edelleen arvokasta dataa, nyt kauemmin kuin yksikään toinen Mars-laskeutuja. Tämä on perintö kaikilta sen rakentaneilta ja sitä käyttäneiltä ihmisiltä”, sanoo Joseph Carsten mönkijätiimistä.\nRunsaat 14 Maan vuotta kestäneenä toiminta-aikanaan Curiosity on ajanut Marsissa yli 38,5 kilometriä.\nAluksi mönkijän tavoitteeksi asetettiin Sharp-vuoren huippua kohti kiipeäminen. Tämän sijasta kulkija on ohjattu mutkittelemaan vuoren alarinteen maastossa, mikä on mahdollistanut alueen kerrostumien huolellisemman tutkimisen.\nCuriosityn pitkäikäisyyden salaisuus on teholähteenä toimiva ydinparisto, jossa plutoniumin hajoamisen tuottamaa lämpöä hyödynnetään sähkötehon tuottamiseksi. Laitteisto on erittäin toimintavarma eikä sisällä liikkuvia osia.\nVuosina 2004-2019 Marsissa toimineen Opportunityn ja 2004-2011 työskennelleen Spiritin sekä monen muunkin Marsin laskeutujan kohtaloksi kävi niiden aurinkopaneelien vähentynyt teho.\nCuriosityn Akilleen kantapääksi ovat osoittautuneet renkaat. Ne vaurioituivat pahasti jo mönkijän ensimmäisinä toimintavuosina sen ajaessa tasaisella kovalla alueella, jossa oli teräviä irtokiviä.\nVaurioista oppia ammentaen sisarmönkijä Perseveranceen valittiin tukevammat renkaat. Niiden ansiosta vuonna 2021 Marsiin laskeutunut Perseverance on ottanut haltuunsa luotainten ajomatkaennätyksen. Tähän mennessä se on taittanut jo 45,3 kilometriä.\nMarraskuussa Nasa julkisti samalla rakenteella valmistettavan kolmannen mönkijän, Promisen, joka viedään Marsin sijaan Kuun pinnalle vuonna 2028.\nAiheesta lisää Nasa (englanniksi)",
+      "original_title": "Curiosity on nyt pisimpään toiminut laskeutujaluotain (Tähdet ja avaruus)",
+      "file": "highfitiede_2026-12-26_52141222.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti Curiosity-luotaimen saavuttamasta ennätyksestä ja sen teknisistä tiedoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti Curiosity-luotaimen saavuttamasta ennätyksestä ja sen teknisistä tiedoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Curiosity",
+        "url": "https://en.wikipedia.org/wiki/Curiosity"
+      },
+      {
+        "title": "Mars",
+        "url": "https://en.wikipedia.org/wiki/Mars"
+      },
+      {
+        "title": "Opportunity",
+        "url": "https://en.wikipedia.org/wiki/Opportunity"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Curiosity-mönkijä on painoltaan 900 kiloa ja toimii ydinparistolla.",
+        "Curiosity laskeutui Marsiin vuonna 2012 ja on toiminut siellä 5 112 Marsin vuorokautta.",
+        "Curiosity on ajanut Marsissa yli 38,5 kilometriä.",
+        "Perseverance-mönkijä laskeutui Marsiin vuonna 2021 ja on ajanut 45,3 kilometriä.",
+        "Opportunity toimi Marsissa vuosina 2004–2019 ja Spirit vuosina 2004–2011."
+      ],
+      "queries": [
+        "Curiosity rover weight power source",
+        "Curiosity rover Mars landing date duration",
+        "Curiosity rover total distance traveled Mars",
+        "Perseverance rover Mars landing distance traveled",
+        "Opportunity and Spirit rovers Mars mission dates"
+      ],
+      "results": [
+        {
+          "title": "Curiosity (rover) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Curiosity_(rover)",
+          "snippet": "The rover is still operational 15 years since its launch, and as of December 23, 2026, Curiosity has been active on Mars for 5112 sols (5252 total days; 14 years, 139 days) since its landing (see current status)."
+        },
+        {
+          "title": "Timeline of Mars Science Laboratory - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Timeline_of_Mars_Science_Laboratory",
+          "snippet": "Curiosity rover on Mars (5 August 2015) The Mars Science Laboratory and its rover, Curiosity, were launched from Earth on 26 November 2011. As of December 24, 2026, Curiosity has been in Gale Crater on the planet Mars for 5112 sols (5253 total days; 14 years, 140 days) since landing on 6 August 2012. (See Current status.)"
+        },
+        {
+          "title": "Mars Science Laboratory Curiosity Rover - Mars Missions ...",
+          "url": "https://www.jpl.nasa.gov/missions/mars-science-laboratory-curiosity-rover-msl/",
+          "snippet": "The Mars Science Laboratory mission's Curiosity rover landed in Mars' Gale Crater the evening of August 5, 2012, PDT (morning of August 6 EDT), using a series of complicated landing maneuvers never before attempted."
+        },
+        {
+          "title": "Mars Science Laboratory: Curiosity Rover - NASA Science",
+          "url": "https://science.nasa.gov/mission/msl-curiosity/",
+          "snippet": "3 days ago · NASA’s Curiosity Mars rover reached the pinnacle — so far — of its 14-year-old mission on Aug. 26, 2026, when it marked an elevation gain of 1 kilometer in its journey from Gale Crater on Mars up the slope of Mount Sharp."
+        },
+        {
+          "title": "Curiosity Has Landed - NASA Science",
+          "url": "https://science.nasa.gov/resource/curiosity-has-landed/",
+          "snippet": "Aug 6, 2012 · Relive the nail-biting terror and joy as NASA's Curiosity rover successfully landed on Mars the evening of Aug. 5 PDT (morning of Aug. 6 EDT)."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:**\nLähteet tukevat Curiosityn laskeutumisvuotta (2012), toiminta-aikaa (yli 14 Maan vuotta / 5 112 Marsin vuorokautta) ja sen sijaintia Mount Sharpilla/Gale-kraatterissa.\n\n**2. Ristiriidat:**\nArtikkeli väittää, että mönkijä on ohjattu *pois* huipulle kiipeämisestä mutkittelemaan alarinteen maastossa. Lähde 4 kuitenkin kertoo, että Curiosity saavutti 26. elokuuta 2026 uuden korkeusennätyksen noustessaan 1 kilometrin korkeuteen Mount Sharpilla.\n\n**3. Puuttuvat tiedot:**\nLähteissä mainitaan tarkka laskeutumispäivämäärä (5./6. elokuuta 2012) ja laskeutumispaikka (Gale-kraatteri), joita artikkeli ei tarkemmin määrittele.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään yhteneviä. Ne täydentävät toisiaan aikajanan ja teknisten yksityiskohtien osalta.\n\n**5. Yleisarvio:**\nArtikkeli on pääosin luotettava ja faktuaalisesti tarkka perusasioiden (kesto, tekniikka) suhteen. Se on kuitenkin ristiriidassa uusimman tiedon kanssa mönkijän etenemisestä vuoren huipulle. Huomioitavaa on, että lähteiden päivämäärät (vuosi 2026) viittaavat tulevaisuuteen tai simulointiin, mikä tekee koko aineistosta ajallisesti erikoista, mutta vertailun puitteissa artikkeli seuraa lähteiden aikajanaa."
+    }
+  }
+}
