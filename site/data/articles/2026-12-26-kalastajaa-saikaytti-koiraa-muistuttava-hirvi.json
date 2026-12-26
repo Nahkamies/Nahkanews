@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-kalastajaa-saikaytti-koiraa-muistuttava-hirvi",
+  "title": "Kalastajaa säikäytti koiraa muistuttava hirvi",
+  "summary": "Arto oli poikiensa kanssa kalastamassa, kun he kokivat yllätyksen kuullessaan kovan loiskahduksen. Tilanteesta tallennettu video on ollut kovalla käytöllä Arton kotona, sillä videolla näkyvä hirvi muistutti miehen mielestä kovasti hänen lemmikkikoiraansa.",
+  "created_at": "2026-12-26T06:02:39Z",
+  "date": "2026-12-26",
+  "time": "07:50",
+  "published_at": "2026-12-26T07:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_35feef87.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "07:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3290987906&src=rss",
+      "text": "IS ExtraTällaista kerrostaloasuntoa kokenut asiantuntija ei ostaisi – yksi erityisen paha varoitusmerkki: ”Kääntyisin kannoillani”\nKotimaa Tätä videota kesältä Arto on näyttänyt lapsilleen toistuvasti Arto oli poikiensa kanssa kalastamassa, kun kuului ”kauhea molskahdus”. Arton mielestä hirvi muistutti kovasti hänen lemmikkikoiraansa. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi Sulje Videotallenne on ollut kovalla käytöllä Arton kotona. Veera Aitto-oja 7:49 Lue lisää kirjoittajalta Veera Aitto-oja Seuraa ja lue artikkeliin liittyviä aiheita EläimetHuumoriKalastusKesäLukijan videoVideojuttu Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi",
+      "original_title": "Tätä videota kesältä Arto on näyttänyt lapsilleen toistuvasti (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-26_35feef87.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli on lyhyt, kuvaileva videojuttu, joka raportoi faktapohjaisesti yksittäisestä tapahtumasta ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli on lyhyt, kuvaileva videojuttu, joka raportoi faktapohjaisesti yksittäisestä tapahtumasta ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Arto",
+        "url": "https://en.wikipedia.org/wiki/Arto"
+      },
+      {
+        "title": "RK 95 TP",
+        "url": "https://en.wikipedia.org/wiki/RK_95_TP"
+      },
+      {
+        "title": "Firefox (mythology)",
+        "url": "https://en.wikipedia.org/wiki/Firefox_(mythology)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Arto oli poikiensa kanssa kalastamassa.",
+        "Kalastuksen aikana kuului \"kauhea molskahdus\".",
+        "Arto on näyttänyt tapahtumasta tallennettua videota lapsilleen toistuvasti.",
+        "Arton mielestä videolla näkyvä hirvi muistutti hänen lemmikkikoiraansa."
+      ],
+      "queries": [
+        "Arto kalastus video hirvi",
+        "Arto kalastus kauhea molskahdus",
+        "Arto kalastusvideo lemmikkikoira hirvi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
