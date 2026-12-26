@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-happamat-ja-suolaiset-ruoat-voivat-liuottaa-alumiinia",
+  "title": "Happamat ja suolaiset ruoat voivat liuottaa alumiinia folioon ja ruokaan",
+  "summary": "39-vuotias Henrik huomasi joulukinkkunsa pinnalla alumiinihilettä, kun hän oli säilyttänyt folioon käärityn ja sinapilla kuorrutetun kinkun metallilautasella jääkaapissa. Ruokaviraston ja Marttaliiton mukaan happamat tai hyvin suolaiset ruoat eivät sovellu säilytettäväksi folioon, sillä ne voivat liuottaa alumiinia ruokaan, mikä voi olla myrkyllistä. Myös folion ja teräsastian välinen sähköpari voi aiheuttaa alumiinin syöpymistä. Ruokavirasto suosittelee jouluruokien säilyttämiseen lasi-, teräs- tai keraamisia astioita.",
+  "created_at": "2026-12-26T20:02:38Z",
+  "date": "2026-12-26",
+  "time": "21:55",
+  "published_at": "2026-12-26T21:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_51b6778a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "21:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291167698&src=rss",
+      "text": "Jouluaaton iltana Henrik, 39, kääri joulukinkun alumiinifolioon ja asetti sen jääkaappiin metallilautaselle.\nTapaninpäivänä kinkkua alkoi taas tehdä mieli. Jokin kinkussa oli kuitenkin muuttunut. Sinappihuntu kimalteli.\nHenrik huomasi, että folioon oli ilmestynyt reikiä. Hän raaputti kinkun pintaa. Siitä irtoili alumiinihilettä.\n– Ilmeisesti hapan sinappi ja kinkun suola reagoivat folion kanssa, Henrik sanoo.\nHenrik ei ollut törmännyt ilmiöön aiemmin. Hän toteaa tosin, ettei ole paistanut joulukinkkuakaan kovin montaa kertaa.\nRuokaviraston mukaan happamia tai hyvin suolaisia ruokia ei pidä kääriä folioon.\nMarttaliiton kodinhoidon ja asumisen johtava asiantuntija Niina Silander kertoi aiemmin IS:lle, että ruoan happamuus voi johtaa alumiinin liukenemiseen ruokaan.\n– Ruokaan tai juomaan liuetessaan alumiini voi olla myrkyllistä, Silander sanoi.\nMyöskään metalliastiassa olevia ruokia ei saa suojata foliolla. Ruokaviraston mukaan folion ja teräsastian väliin syntyy niin sanottu sähköpari. Tämän myötä alumiinia voi syöpyä ja liueta ruokaan.\nAlumiinifolioiden pakkauksissa on yleensä käyttöohjeet, joista voi varmistaa, millaisen ruoan säilytykseen folio soveltuu.\nRuokavirasto neuvoo säilyttämään jouluruokia lasista, ruostumattomasta teräksestä tai uudemmasta keramiikasta valmistetuissa astioissa. Foliokin soveltuu esimerkiksi keraamisten astioiden suojaamiseen.",
+      "original_title": "Henrik, 39, laittoi joulukinkun jääkaappiin – jotain outoa tapahtui (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-26_51b6778a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti yksittäisestä tapahtumasta ja välittää asiantuntijoiden sekä viranomaisten neutraaleja ohjeita.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti yksittäisestä tapahtumasta ja välittää asiantuntijoiden sekä viranomaisten neutraaleja ohjeita."
+    },
+    "wikipedia": [
+      {
+        "title": "Henrik",
+        "url": "https://en.wikipedia.org/wiki/Henrik"
+      },
+      {
+        "title": "Finnish Food Authority",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Food_Authority"
+      },
+      {
+        "title": "Martha Organization",
+        "url": "https://en.wikipedia.org/wiki/Martha_Organization"
+      },
+      {
+        "title": "List of Finnish MPs",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_MPs"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Henrik kääri joulukinkun alumiinifolioon ja asetti sen metallilautaselle.",
+        "Alumiinifolioon ilmestyi reikiä ja kinkun pintaan irtoili alumiinihilettä.",
+        "Ruokaviraston mukaan happamia tai hyvin suolaisia ruokia ei pidä kääriä folioon.",
+        "Ruokaviraston mukaan folion ja teräsastian väliin syntyy sähköpari, joka voi aiheuttaa alumiinin syöpymistä ja liukenemista ruokaan.",
+        "Marttaliiton asiantuntijan mukaan ruoan happamuus voi johtaa alumiinin liukenemiseen ruokaan."
+      ],
+      "queries": [
+        "alumiinifolio metallilautanen sähköpari syöpyminen",
+        "Ruokavirasto alumiinifolio happamat suolaiset ruoat",
+        "alumiinifolio teräsastia sähköpari reaktio",
+        "Marttaliitto alumiinin liukeneminen ruokaan happamuus"
+      ],
+      "results": [
+        {
+          "title": "Galvaaninen korroosio – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Galvaaninen_korroosio",
+          "snippet": "Galvaanista korroosiota tapahtuu johtuen eri metallien välisestä potentiaalierosta. Epäjalompi metalli, jolla on siis matalampi potentiaali, muodostuu sähköisessä parissa anodiksi ja syöpyy. Muodostuneen parin jalommasta metallista syntyy katodi ja sen syöpyminen hidastuu tai loppuu täysin."
+        },
+        {
+          "title": "Alumiini – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Alumiini",
+          "snippet": "Alumiini on kevyt, himmeänhopeinen metalli. Se on myös helposti taottavaa, taipuisaa ja helposti valettavaa. Alumiinin hopeinen väri ei häviä, vaikka alumiinin jauhaisi pieneksi, joten sitä voidaan käyttää hopeisissa maaleissa. Alumiini heijastaa valoa erittäin hyvin. Se on myös erittäin hyvä lämmön- ja sähkönjohdin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteiden tiedot tukevat artikkelin väitettä \"sähköparista\". Wikipedia (Lähde 1) vahvistaa, että eri metallien välisestä potentiaalierosta syntyy galvaaninen korroosio, jossa epäjalompi metalli (kuten alumiini teräkseen verrattuna) syöpyy.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on käytännönläheinen uutinen, kun taas lähteet ovat yleistietoa metallien kemiasta. Lähteet eivät vahvista Ruokaviraston tai Marttaliiton antamia nimenomaisia terveysvaroituksia tai säilytysohjeita, sillä ne eivät käsittele elintarvikkeita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä; Lähde 2 kuvailee alumiinin fysikaalisia ominaisuuksia ja Lähde 1 sen kemiallista käyttäytymistä korroosiossa.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta. Se perustuu asiantuntijoiden (Ruokavirasto, Marttaliitto) ohjeisiin, ja sen kuvaama kemiallinen ilmiö (alumiinin syöpyminen) on tieteellisesti perusteltu galvaanisen korroosion kautta. Artikkeli yhdistää teoreettisen kemian ja käytännön ruoanvalmistuksen oikeaoppisesti."
+    }
+  }
+}

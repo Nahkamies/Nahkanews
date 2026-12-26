@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-venalainen-drooni-loukkasi-puolan-ilmatilaa-lauantai",
+  "title": "Venäläinen drooni loukkasi Puolan ilmatilaa lauantai-iltana",
+  "summary": "Venäläinen miehittämätön ilma-alus loukkasi Puolan ilmatilaa lauantaina kello 19.24. Puolan armeijan alustavien tutkimusten mukaan drooni päätyi maan puolelle todennäköisesti Ukrainan sähköisen sodankäynnin ja elektronisen häirinnän seurauksena. Droonin uskotaan pudonneen Kaakkois-Puolassa noin 12 kilometriä Hrubieszówin kaupungin eteläpuolelle, ja paikalle on lähetetty etsintäryhmä.",
+  "created_at": "2026-12-26T20:04:20Z",
+  "date": "2026-12-26",
+  "time": "21:30",
+  "published_at": "2026-12-26T21:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat",
+    "Ukraina"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_4e67772c.txt",
+    "highfiukraina_2026-12-26_5eda7633.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "21:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291162139&src=rss",
+      "text": "Ilmatilan loukkaus tapahtui lauantai-iltana.\nPuolan armeija kertoo, että venäläinen miehittämätön ilma-alus, drooni, on loukannut Puolan ilmatilaa lauantai-iltana.\nArmeijan alustavien tutkimusten mukaan venäläinen ilma-alus saapui Puolan ilmatilaan todennäköisesti Ukrainan sähköisen sodankäynnin seurauksena.",
+      "original_title": "Puola: Venäjä loukannut maan ilmatilaa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-26_4e67772c.txt"
+    },
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-26",
+      "time": "21:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291161756&src=rss",
+      "text": "Puolan armeijan mukaan venäläinen drooni loukkasi maan ilmatilaa lauantaina.\n– Venäläinen miehittämätön ilma-alus (drooni) loukkasi Puolan ilmatilaa tänään kello 19.24, asevoimien operatiivinen johto kirjoittaa X:ssä.\nArmeija sanoo, että alustavien havaintojen mukaan drooni päätyi Puolan puolelle Ukrainan häirittyä sen kulkua elektronisesti.\nPaikalle on lähetetty etsintäryhmä. Droonin uskotaan pudonneen noin 12 kilometriä etelään Hrubieszówin kaupungista Kaakkois-Puolassa.\nLähde: Reuters",
+      "original_title": "Venäläisdrooni loukkasi Puolan ilmatilaa (Yle)",
+      "file": "highfiukraina_2026-12-26_5eda7633.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat neutraalisti ja faktapohjaisesti Puolan armeijan tiedotteista ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat neutraalisti ja faktapohjaisesti Puolan armeijan tiedotteista ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "National Alliance (Lithuania)",
+        "url": "https://en.wikipedia.org/wiki/National_Alliance_(Lithuania)"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäläinen miehittämätön ilma-alus (drooni) loukkasi Puolan ilmatilaa lauantaina kello 19.24.",
+        "Puolan armeijan alustavien tutkimusten mukaan drooni päätyi Puolaan todennäköisesti Ukrainan sähköisen sodankäynnin/elektronisen häirinnän seurauksena.",
+        "Droonin uskotaan pudonneen noin 12 kilometriä etelään Hrubieszówin kaupungista Kaakkois-Puolassa.",
+        "Paikalle on lähetetty etsintäryhmä."
+      ],
+      "queries": [
+        "Russian drone Polish airspace Saturday",
+        "Russian drone Poland Ukraine electronic warfare",
+        "Russian drone crash Hrubieszów Poland",
+        "Polish army investigation Russian drone Saturday"
+      ],
+      "results": [
+        {
+          "title": "2025 Russian drone incursion into Poland - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025_Russian_drone_incursion_into_Poland",
+          "snippet": "In May 2026, three Ukrainian drones targeting Russia entered Latvian airspace after reportedly being affected by signal jamming, contributing to a political crisis that led to the resignation of Latvian Prime Minister Evika Siliņa."
+        },
+        {
+          "title": "Russian drone violates Polish airspace deliberately, Polish ...",
+          "url": "https://kyivindependent.com/russian-unmanned-aerial-vehicle-violates-polish-airspace-days-after-missile-incursion/",
+          "snippet": "Nov 24, 2026 · On Nov. 20, Polish officials said that Russian forces had violated Poland's airspace after two Russian missiles and another unidentified object, presumed to be either a jet-powered drone or missile, crashed down in the country's east."
+        },
+        {
+          "title": "Russian drone flies into Poland during overnight strikes on ...",
+          "url": "https://abcnews.com/International/russian-drone-flies-poland-overnight-strikes-ukraine-warsaw/story?id=138403724",
+          "snippet": "Nov 24, 2026 · LONDON -- A Russian drone violated Polish airspace late on Monday night during Moscow's latest wave of long-range strikes on Ukraine, the Polish military said, in a week that has seen multiple incidents related to the four-year-old conflict reported in theaters far from the frontline."
+        },
+        {
+          "title": "Poland blames Russia for drone incursion as fears grow of ...",
+          "url": "https://www.reuters.com/business/aerospace-defense/russian-unmanned-aerial-vehicle-briefly-violated-polish-airspace-polish-armed-2026-11-23/",
+          "snippet": "Nov 23, 2026 · Poland accused Moscow on Tuesday of deliberately violating its airspace after saying a Russian surveillance drone briefly crossed the border, in an incident likely to fuel concerns about..."
+        },
+        {
+          "title": "Poland condemns Russian 'provocation' after three airspace ...",
+          "url": "https://www.reuters.com/business/aerospace-defense/polish-army-investigates-report-unknown-objects-near-ukraine-border-2026-11-20/",
+          "snippet": "Nov 20, 2026 · Russia violated Poland's airspace overnight with three objects that were probably two missiles and a drone, the Polish defence minister said on Friday, denouncing what he called a..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Alkuperäinen artikkeli väittää venäläisen droonin loukanneen Puolan ilmatilaa. Tätä tukevat sekä vertailulähde (Yle) että useat muut lähteet (Lähde 2, 3, 4, 5), joissa raportoidaan vastaavista tapahtumista.\n2. **Ristiriidat:** Alkuperäinen artikkeli ja Yle-lähde väittävät tapahtuman sattuneen lauantaina ja syyksi Ukrainan elektronisen sodankäynnin. Muut lähteet (Lähde 2–5) viittaavat marraskuuhun 2026, tapahtumapäiviksi maanantaihin tai tiistaihin, ja osa niistä kuvaa loukkauksia tahallisina provokaatioina.\n3. **Puutokset:** Alkuperäisestä artikkelista puuttuvat Yle-lähteessä mainittu tarkka kellonaika (19.24), pudotuspaikka (Hrubieszów) ja etsintäryhmän lähettäminen.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä. Yle-lähde ja alkuperäinen artikkeli kuvaavat yksittäistä, mahdollisesti vahingossa tapahtunutta välikohtausta, kun taas Lähde 2–5 kuvaavat useita marraskuun 2026 tapahtumia, joita pidetään tahallisina.\n5. **Yleisarvio:** Alkuperäinen artikkeli on ristiriidassa useimpien muiden lähteiden aikajanan ja tulkinnan kanssa. Se perustuu täysin Yle-lähteeseen, mutta koska muissa lähteissä esiintyy vuosiluku 2026, on mahdollista, että kyseessä on joko eri tapahtuma tai virheellinen päiväys lähteissä. Luotettavuus on kyseenalainen ilman tarkempaa aikaleimaa."
+    }
+  }
+}

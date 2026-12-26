@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-pyhajarvelle-pudonnut-venalaisohjus-tehty-vaarattomaksi",
+  "title": "Pyhäjärvelle pudonnut venäläisohjus tehty vaarattomaksi ja tekninen tutkinta on käynnissä",
+  "summary": "Puolustusvoimat ja poliisi tekivät Pyhäjärvelle pudonneen venäläisohjuksen vaarattomaksi räjäyttämällä sen perjantaina. Keskusrikospoliisin päällikkö Robin Lardot kertoo, että todisteet ovat säilyneet hyvin ja tutkinnassa on varmistettu ohjuksen sisältäneen räjähteitä. Seuraavaksi poliisi selvittää räjähteiden määrän ja tyypin sekä ohjuksen mallin. Tutkinnassa keskitytään erityisesti ohjuksen elektroniikkaan, jonka avulla pyritään selvittämään muun muassa ohjuksen alkuperäinen määränpää. Alue on edelleen eristetty ja vartioitu, ja eristys puretaan vasta osien poissiirron ja lopputarkastuksen jälkeen.",
+  "created_at": "2026-12-26T20:04:57Z",
+  "date": "2026-12-26",
+  "time": "21:30",
+  "published_at": "2026-12-26T21:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_738519ee.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "21:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291161658&src=rss",
+      "text": "Uutta tietoa Pyhäjärven venäläisohjuksesta\nKeskusrikospoliisin (KRP) päällikkö Robin Lardot kertoo Iltalehdelle Suomeen lentäneen venäläisohjuksen teknisen tutkinnan tilanteesta.\nPyhäjärvelle pudonnut ohjus tehtiin perjantaina vaarattomaksi räjäyttämällä. Puolustusvoimat teki onnistuneen operaation yhdessä poliisin kanssa.\n– Näyttää siltä, että mahdolliset todisteet ovat säilyneet varsin hyvin, Lardot kertoo.\nOhjuksen teknistä tutkintaa on jatkettu vaarattomaksi tekemisen jälkeen.\n– Olemme hyvin lähellä sitä tilannetta, että pääsemme valmistelemaan osien poissiirtoa.\nAlue on edelleen eristetty, ja sitä vartioidaan jatkuvasti. Kun osat on kuljetettu pois, alue tarkastetaan vielä kertaalleen. Tämän jälkeen poliisi arvioi, voidaanko eristys purkaa.\nTeknisessä tutkinnassa on saatu varmennettua, että ohjuksessa oli räjähteitä, Lardot kertoo.\nSeuraavaksi poliisi selvittää, mitä räjähteitä ohjuksessa oli ja kuinka paljon. Tutkinnassa pyritään myös varmistamaan ohjuksen tyyppi ja malli.\nKRP on saanut teknisen tutkinnan avulla tunnistettua ohjuksesta osia, joissa on elektroniikkaa. Seuraavaksi KRP tutkii elektroniikasta saatavia tietoja. Elektroniikan avulla yritetään selvittää muun muassa ohjuksen alkuperäistä määränpäätä.\n– Haluamme saada irti sen, mikä on saatavissa, mutta se tulee varmuudella olemaan haastava työ. En lähde tarkemmin arvioimaan mahdollisen elektroniikan tutkimista, koska se on varsin herkkää, millaisia kolhuja se on saanut ja missä muodossa tiedot mahdollisesti ovat.\nLardot ei lähde myöskään arvioimaan, kauanko tekninen tutkinta vie aikaa. Hän sanoo, että elektroniikan tutkiminen vaatii huolellista perehtymistä. Ohjuksen osia tullaan tutkimaan tutkintaan soveltuvissa tiloissa.",
+      "original_title": "Uutta tietoa Pyhäjärven venäläis­ohjuksesta (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_738519ee.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka välittää KRP:n päällikön antamia tietoja tutkinnan etenemisestä ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka välittää KRP:n päällikön antamia tietoja tutkinnan etenemisestä ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "National Bureau of Investigation (Finland)",
+        "url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+      },
+      {
+        "title": "Flying Finn (airline)",
+        "url": "https://en.wikipedia.org/wiki/Flying_Finn_(airline)"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhäjärvelle pudonnut venäläisohjus tehtiin vaarattomaksi räjäyttämällä perjantaina.",
+        "Puolustusvoimat ja poliisi toteuttivat operaation ohjuksen vaarattomaksi tekemiseksi.",
+        "Tekninen tutkinta on varmentanut, että ohjuksessa oli räjähteitä.",
+        "KRP on tunnistanut ohjuksesta osia, joissa on elektroniikkaa.",
+        "Ohjuksen pudonneen alueen eristys on edelleen voimassa ja aluetta vartioidaan."
+      ],
+      "queries": [
+        "venäläisohjus Pyhäjärvi räjäytys",
+        "Puolustusvoimat poliisi Pyhäjärvi ohjusoperaatio",
+        "Pyhäjärvi venäläisohjus tekninen tutkinta räjähteet",
+        "KRP venäläisohjus elektroniikka tutkinta",
+        "Pyhäjärvi ohjus pudonneen alueen eristys"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Pyhäjärven ohjuksella tarkoitetaan venäläistä risteilyohjusta, joka lensi 23. joulukuuta 2026 Suomeen ja joka ammuttiin alas Pyhäjärven Havukkamäen alueelle. Ohjuksen tyyppi oli H-101 -risteilyohjus ja se torjuttiin AIM-120 AMRAAM -tutkaohjuksella."
+        },
+        {
+          "title": "Pyhäjärvellä alas ammuttu venäläisohjus raivattu ...",
+          "url": "https://yle.fi/a/74-20264016",
+          "snippet": "1 day ago · Pyhäjärvellä alas ammuttu venäläisohjus raivattu onnistuneesti Ilmavoimat pudotti H-101-ohjuksen keskiviikkona aamupäivällä. Venäjä varoitti Suomea lähestyvästä kohteesta."
+        },
+        {
+          "title": "Vaaratiedote: Venäläisohjus räjäytetty - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/5dd6ab74-0b9c-4c24-a036-cfe53f780f24",
+          "snippet": "1 day ago · Poliisin mukaan räjäytys onnistui suunnitelmien mukaisesti ja siitä ei aiheutunut henkilö- tai omaisuusvahinkoja. Tekninen tutkinta jatkuu alueella edelleen, joten alueen eristys ja lentokielto ovat voimassa, kunnes toisin ilmoitetaan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä ohjuksen räjäyttämisestä (vaarattomaksi tekemisestä), teknisen tutkinnan jatkumisesta sekä alueen eristyksestä.\n2. **Ristiriidat:** Alkuperäinen artikkeli sanoo ohjuksen \"pudonneen\", kun taas lähteet 1 ja 2 kertovat sen tulleen ammuttua alas (Lähde 1: AIM-120 AMRAAMilla).\n3. **Puutokset:** Alkuperäisestä artikkelista puuttuvat ohjuksen tarkka tyyppi (H-101), tapahtuma-aika (23.12.2026) sekä tieto siitä, että Venäjä oli varoittanut lähestyvästä kohteesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Lähde 2 mainitsee Ilmavoimien pudottaneen ohjuksen keskiviikkona, kun taas Lähde 1 tarkentaa päivämäärän ja käytetyn asejärjestelmän.\n5. **Yleisarvio:** Artikkeli on luotettava kuvaamaan poliisin ja KRP:n toimintaa sekä tutkinnan teknistä etenemistä. Se on kuitenkin puutteellinen tapahtuman taustoissa (ammunta vs. putoaminen) ja yksityiskohdissa (ohjustyyppi), keskittyen vain tutkinnan vaiheisiin.\n\n**Huomio:** Lähteissä mainittu vuosi 2026 viittaa siihen, että kyseessä on joko fiktiivinen skenaario tai virhe lähteissä, sillä päivämäärä on tulevaisuudessa."
+    }
+  }
+}
