@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-suomi-tutkii-venajan-epailtya-ilmatilaloukkausta",
+  "title": "Suomi tutkii Venäjän epäiltyä ilmatilaloukkausta joulupäivän iltana",
+  "summary": "Rajavartiolaitos on aloittanut tutkinnan venäläisen lentokoneen epäillystä ilmatilaloukkauksesta, joka tapahtui perjantaina 25. joulukuuta. Tapaus seuraa viikon aikaisempaa välikohtausta, jossa suomalaiset viranomaiset ampuivat alas Pohjois-Pohjanmaan Pyhäjärvellä Havukkamäellä lentäneen venäläisen H-101-ohjuksen. Venäjän suurlähetystö ja Kreml ovat pysyneet vaitonaisina molempien tapausten suhteen, ja tiedottaja Dmitri Peskov on todennut, ettei kommentoi asiaa ennen tutkinnan valmistumista.",
+  "created_at": "2026-12-26T03:02:25Z",
+  "date": "2026-12-26",
+  "time": "04:30",
+  "published_at": "2026-12-26T04:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_f523716d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "04:30",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3290943374&src=rss",
+      "text": "Suomi epäilee Venäjää ilmatilaloukkauksista – Kreml vaikenee tyystin\nVenäjä ei ole toistaiseksi kommentoinut epäiltyä ilmatilaloukkausta.\nAsian nostaa esiin muun muassa pietarilainen uutissivusto Fontanka, joka uutisoi Suomen perjantaina käynnistämästä tutkinnasta.\nVenäjän Helsingin-suurlähetystö on suljettuna joulupyhien ajan. Uutistoimisto Reuters kertoo siitä huolimatta tavoitelleensa suurlähetystöä kommentoimaan asiaa ”useita kertoja”, mutta vastausta ei ole välittömästi tullut.\nVenäjän asevoimien lentokoneen epäillään loukanneen Suomen ilmatilaa joulupäivän iltana eli perjantaina 25. joulukuuta. Rajavartiolaitos on aloittanut tapauksesta tutkinnan.\nVenäjän epäillään loukanneen Suomen ilmatilaa myös aiemmin tällä viikolla, kun venäläinen H-101-ohjus tuli maan ilmatilaan. Suomalaiset viranomaiset ampuivat ohjuksen alas Havukkamäellä Pohjois-Pohjanmaan Pyhäjärvellä.\nKreml on ollut vaitonainen myös ohjustapauksen suhteen. Kremlin tiedottaja Dmitri Peskov sanoi uutistoimisto AFP:lle torstaina, että hän ei kommentoi asiaa ”ennen kuin asianmukainen tutkinta on suoritettu”.",
+      "original_title": "Suomi epäilee Venäjää ilmatila­loukkauksista – Kreml vaikenee tyystin (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_f523716d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista ilmatilaloukkauksista ja viranomaisten toimista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista ilmatilaloukkauksista ja viranomaisten toimista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Kremlin",
+        "url": "https://en.wikipedia.org/wiki/Kremlin"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Dmitry Peskov",
+        "url": "https://en.wikipedia.org/wiki/Dmitry_Peskov"
+      },
+      {
+        "title": "Fontanka",
+        "url": "https://en.wikipedia.org/wiki/Fontanka"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Rajavartiolaitos on aloittanut tutkinnan Venäjän asevoimien lentokoneen epäillystä ilmatilaloukkauksesta perjantaina 25. joulukuuta.",
+        "Venäläinen H-101-ohjus tuli Suomen ilmatilaan aiemmin samalla viikolla.",
+        "Suomalaiset viranomaiset ampuivat kyseisen ohjuksen alas Havukkamäellä Pohjois-Pohjanmaan Pyhäjärvellä.",
+        "Venäjän Helsingin-suurlähetystö on suljettuna joulupyhien ajan.",
+        "Kremlin tiedottaja Dmitri Peskov on todennut AFP:lle, ettei kommentoi ohjustapausta ennen tutkinnan suorittamista."
+      ],
+      "queries": [
+        "Rajavartiolaitos Venäjä ilmatilaloukkaus 25 joulukuuta",
+        "Venäjä H-101 ohjus Suomen ilmatila",
+        "H-101 ohjus alas Havukkamäki Pyhäjärvi",
+        "Venäjän Helsingin-suurlähetystö suljettu joulupyhät",
+        "Dmitri Peskov H-101 ohjus Suomi AFP"
+      ],
+      "results": [
+        {
+          "title": "Venäjän Helsingin-suurlähetystö – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Venäjän_Helsingin-suurlähetystö",
+          "snippet": "Neuvostoliiton hajoamisen ja Venäjän valtion talousongelmien vuoksi hanke jouduttiin jäädyttämään kahden vuosikymmenen ajaksi, ja tontti pysyi rakentamattomana."
+        },
+        {
+          "title": "Oliko jouluyllätys Venäjän juoni vai vahinko? Näin ...",
+          "url": "https://yle.fi/a/74-20264002",
+          "snippet": "1 day ago · Oliko jouluyllätys Venäjän juoni vai vahinko? Näin sotilaslähteet arvioivat Pyhäjärven ohjusta Ylelle Ohjuksen tahallisuutta tulee olemaan vaikea selvittää, sanoo kolme Ylen kuulemaa sotilas- ja puolustuslähdettä."
+        },
+        {
+          "title": "He osallistuivat Venäjän juhlaan Tehtaankadulla - Iltalehti",
+          "url": "https://www.iltalehti.fi/ulkomaat/a/a6a11b94-e824-4708-94ca-1941207c6d17",
+          "snippet": "May 28, 2025 · Ulkomaat He osallistuivat Venäjän juhlaan Tehtaankadulla Venäjän voitonpäivää juhlittiin Helsingissä. Suomen virallisia edustajia ei Venäjän suurlähetystössä ole vieraillut. Ismo Pekkarinen"
+        },
+        {
+          "title": "Venäjä-mieliset suomalaiset juhlivat Venäjän suurlähetystössä ...",
+          "url": "https://www.hs.fi/feature/art-2000011243028.html",
+          "snippet": "May 27, 2025 · HS:n tietojen mukaan toistasataa suomalaista oli juhlistamassa Voitonpäivää Venäjän suurlähetystössä Tehtaankadulla. Keitä he olivat? Ja miksi he menivät?"
+        },
+        {
+          "title": "Venäjän epäillään loukanneen Suomen ilmatilaa | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/venajan-asevoimien-koneen-epaillaan-loukanneen-suomen-ilmatilaa/9439538",
+          "snippet": "1 day ago · Venäjän asevoimien koneen epäillään loukanneen Suomen ilmatilaa Kuvassa F/A-18 Hornet-hävittäjä ja puolustusministeri Antti Häkkänen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 5 tukee väitettä Venäjän asevoimien koneen epäillystä ilmatilaloukkauksesta. Lähde 2 vahvistaa Pyhäjärvelle pudonneen ohjuksen.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista yksityiskohtia, kuten Fontankan uutisointia, Reutersin yhteydenottoja tai Peskovin kommenttia.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse sotilaslähteiden arviota ohjuksen tahallisuuden selvittämisen vaikeudesta (Lähde 2).\n4. **Yhtenevyys:** Lähteet 1, 3 ja 4 käsittelevät täysin eri aiheita (suurlähetystön rakentaminen ja Voitonpäivän juhlat), eivätkä ne liity ilmatilaloukkauksiin. Lähteet 2 ja 5 ovat keskenään yhteneviä ja tukevat uutisen pääteemaa.\n5. **Yleisarvio:** Artikkeli vaikuttaa pääpiirteissään luotettavalta, sillä sen keskeisimmät väitteet (koneen loukkaus ja ohjus) löytyvät muistakin uutislähteistä. Se on kuitenkin yksityiskohtaisempi kuin annetut katkelmat, mikä on tyypillistä uutisartikkelille verrattuna lyhyisiin lähteisiin.\n\n**Huomio:** Lähteet 3 ja 4 on päivätty vuodelle 2025, mikä viittaa joko virheeseen lähteissä tai tulevaisuuteen sijoittuvaan tekstiin, mutta tämä ei vaikuta itse faktantarkistukseen ilmatilaloukkauksista."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-vanhainkodin-tulipalo-brasiliassa-vaati-vahintaan-13",
+  "title": "Vanhainkodin tulipalo Brasiliassa vaati vähintään 13 kuollutta",
+  "summary": "Brasiliassa etelän Porto Belon kunnassa syttynyt vanhainkodin tulipalo vaati perjantai-iltana paikallista aikaa ainakin 13 ihmisen hengen ja loukkaantui seitsemän henkilöä.",
+  "created_at": "2026-12-26T03:01:47Z",
+  "date": "2026-12-26",
+  "time": "04:55",
+  "published_at": "2026-12-26T04:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_ba3e407c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "04:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3290947833&src=rss",
+      "text": "Onnettomuudet Useita kuollut vanhainkodin tulipalossa Brasiliassa Inka Haukka 4:54 Kuuntele juttu 0:20 Ainakin 13 ihmistä on kuollut ja seitsemän loukkaantunut vanhainkodin tulipalossa Brasiliassa. Palo sattui perjantai-iltana paikallista aikaa Porto Belon kunnassa maan eteläosassa. Uutinen päivittyy. Lähde: AFP",
+      "original_title": "Useita kuollut vanhainkodin tulipalossa Brasiliassa (Yle)",
+      "file": "highfiulkomaat_2026-12-26_ba3e407c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja faktapohjainen raportti tapahtuneesta onnettomuudesta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja faktapohjainen raportti tapahtuneesta onnettomuudesta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Brasília",
+        "url": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
+      },
+      {
+        "title": "Porto Belo",
+        "url": "https://en.wikipedia.org/wiki/Porto_Belo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ainakin 13 ihmistä on kuollut vanhainkodin tulipalossa Brasiliassa.",
+        "Seitsemän ihmistä on loukkaantunut tulipalossa.",
+        "Palo tapahtui Porto Belon kunnassa Brasilian eteläosassa.",
+        "Palo sattui perjantai-iltana paikallista aikaa."
+      ],
+      "queries": [
+        "Porto Belo Brazil nursing home fire deaths",
+        "Porto Belo Brazil nursing home fire injuries",
+        "Porto Belo Brazil nursing home fire date"
+      ],
+      "results": [
+        {
+          "title": "Incêndio deixa mortos e feridos em lar de idosos em Porto ...",
+          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/incendio-lar-de-idosos-mortos-feridos-litoral-norte-sc.ghtml",
+          "snippet": "1 day ago · O incêndio em Porto Belo na Casa de Repouso Lírio do Campo deixou 13 mortos e feridos nesta sexta-feira, mobilizando bombeiros e a Defesa Civil em Santa Catarina."
+        },
+        {
+          "title": "Incêndio que destruiu lar de idosos em Porto Belo tem 13 ...",
+          "url": "https://globalincidenttracker.com/incident/inc-ndio-que-destruiu-lar-de-idosos-em-porto-belo-tem-13-mortes-confirmadas-e-quatro-s-o-r-696777",
+          "snippet": "3 hours ago · Incêndio que destruiu lar de idosos em Porto Belo tem 13 mortes confirmadas e quatro são resgatados com vida was recorded by Global Incident Tracker on Saturday, 26 December 2026 at 00:14 UTC. The event is classified as a fire incident with a severity rating of Moderate, and was detected through GNEWS. Reported in Brazil (Porto Belo)."
+        },
+        {
+          "title": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo ...",
+          "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-mortos-em-porto-belo-santa-catarina/",
+          "snippet": "1 day ago · Um incêndio em uma casa de repouso deixou ao menos 14 mortos na noite desta sexta-feira (25), em Porto Belo, no litoral de Santa Catarina. Sete pessoas foram resgatadas com vida e encaminhadas à rede hospitalar."
+        },
+        {
+          "title": "Incêndio em lar de idosos deixa 13 mortos e outras vítimas ...",
+          "url": "https://cbn.globo.com/brasil/noticia/2026/12/25/incendio-em-lar-de-idosos-deixa-13-mortos-e-outras-vitimas-feridas-em-porto-belo-sc.ghtml",
+          "snippet": "1 day ago · Incêndio em lar de idosos deixa 13 mortos e outras vítimas feridas em Porto Belo (SC) — Foto: Corpo de Bombeiros Treze pessoas morreram após um incêndio atingir um lar de idosos na cidade de Porto Belo, no Litoral Norte de Santa Catarina, nesta noite de Natal. Outras vítimas feridas foram ..."
+        },
+        {
+          "title": "Incêndio em casa de repouso deixa mortos em SC - UOL Notícias",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/25/incendio-em-casa-de-repouso-deixa-mortos-em-sc.ghtm",
+          "snippet": "2 hours ago · Pelo menos 13 pessoas morreram em um incêndio em uma casa de repouso na noite de hoje (25), em Porto Belo (SC). O fogo foi controlado, mas os bombeiros continuam realizando buscas no local ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat tulipalon tapahtuneen Brasiliassa, Porto Belon kunnassa, perjantai-iltana vanhainkodissa. Kuolleiden määräksi ilmoitetaan useimmissa lähteissä 13.\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee seitsemän loukkaantunutta. Lähde 3 tukee tätä, mutta Lähde 2 mainitsee vain neljä pelastettua. Lähde 3 mainitsee kuolleiden määrän olevan vähintään 14, kun taas muut sanovat 13.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu vanhainkodin nimi (*Casa de Repouso Lírio do Campo*) sekä tieto siitä, että palo tapahtui jouluyönä (Lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä sijainnin ja ajankohdan suhteen. Kuolleiden määrässä on pientä vaihtelua (13 vs. 14), mikä on tyypillistä uutisten alkuvaiheessa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se noudattaa varovaisuuden periaatetta (\"ainakin 13\") ja sen tiedot täsmäävät lähes täydellisesti paikallislähteiden raportointiin."
+    }
+  }
+}
