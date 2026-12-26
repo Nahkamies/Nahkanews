@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T16:11:12Z",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T16:09:14Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Suomessa on ammuttu alas venäläinen risteilyohjus, mikä on herättänyt laajaa kansainvälistä huomiota ja johtanut pääministerin sekä presidentin tiedotustilaisuuksiin. Samaan aikaan kansainvälisellä kentällä Amsterdam valmistautuu korottamaan turistiveroaan, ja Thaimaan Pattayalla on tapahtunut vakava henkirikos.",
+  "intro": "Yhdysvallat on siirtänyt sotalaivan Kuuban edustalle samalla, kun Suomi epäilee Venäjän loukanneen ilmatilaansa kahdesti. Samaan aikaan Ecuadorissa rankkasateet aiheuttavat tuhoja, ja tiede- sekä viihderintamilla on saatu uutisia Curiosity-mönkijän ennätyksistä sekä Netflixin The Diplomat -sarjasta.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-25-shakin-stevensin-merry-christmas-everyone-hitin",
-      "article_title": "Shakin' Stevensin Merry Christmas Everyone -hitin syntyhistoria ja videokuvausten kulissit",
-      "category": "Lifestyle",
-      "question": "Missä Shakin' Stevensin Merry Christmas Everyone -kappaleen musiikkivideon lumiset kohtaukset kuvattiin?",
+      "article_id": "2026-12-26-usa-n-sotalaiva-on-saapunut-kuuban-edustalle-jannitteiden",
+      "article_title": "USA:n sotalaiva on saapunut Kuuban edustalle jännitteiden kiristyessä",
+      "category": "Ulkomaat",
+      "question": "Mikä sotalaiva havaittiin 24. joulukuuta noin 12 kilometrin päässä Kuuban itäkärjestä?",
       "options": [
-        "Ruotsin Santaworldissa",
-        "Suomen Lapissa",
-        "Norjan lumikylässä",
-        "Sveitsin Alpeilla"
+        "USS Hershel ”Woody” Williams",
+        "USS Zumwalt",
+        "USS Gerald R. Ford",
+        "USS Enterprise"
       ],
       "answer_index": 0,
-      "explanation": "Artikkelin mukaan musiikkivideo kuvattiin Ruotsin Santaworldissa, missä lumisia kohtauksia jouduttiin toteuttamaan lumikoneilla."
+      "explanation": "Artikkelin mukaan USS Hershel ”Woody” Williams -sotalaiva havaittiin jouluaattona lähellä Kuuban itäkärkeä."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-25-suomessa-alas-ammuttu-venalainen-ohjus-heratti-laajaa",
-      "article_title": "Suomessa alas ammuttu venäläinen ohjus herätti laajaa kansainvälistä huomiota",
+      "article_id": "2026-12-26-suomi-epailee-venajan-loukanneen-ilmatilaansa-kahdesti-ja",
+      "article_title": "Suomi epäilee Venäjän loukanneen ilmatilaansa kahdesti ja kansainvälinen tuki Suomelle vahvistuu",
       "category": "Ulkomaat",
-      "question": "Mikä oli presidentti Alexander Stubbin arvio Pyhäjärvellä alas ammutusta venäläisestä ohjuksesta?",
+      "question": "Ketkä kansainväliset johtajat tuomitsivat Suomeen kohdistuneen ohjaustapauksen?",
       "options": [
-        "Epäilyjen mukaan ohjus oli peräisin harjoitusalueelta Baltiasta.",
-        "Ohjuksen lähettäjää ei saada koskaan varmuudella selville.",
-        "Kyseessä oli täysin suunniteltu ja tahallinen sotatoimi.",
-        "Ei ole syytä uskoa teon olleen tahallinen hyökkäys Suomea vastaan."
+        "Justin Trudeau, Giorgia Meloni ja Pedro Sánchez",
+        "Jens Stoltenberg, Volodymyr Zelenskyi ja Rishi Sunak",
+        "Joe Biden, Emmanuel Macron ja Olaf Scholz",
+        "Mark Carney, António Costa ja Ursula von der Leyen"
       ],
       "answer_index": 3,
-      "explanation": "Stubb totesi tiedotustilaisuudessa, ettei ole syytä uskoa teon olleen tahallinen hyökkäys Suomea vastaan."
+      "explanation": "Artikkelissa mainitaan Kanadan pääministeri Mark Carney, Eurooppa-neuvoston puheenjohtaja António Costa ja komission puheenjohtaja Ursula von der Leyen."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-25-amsterdam-korottaa-turistiveroa-matkailijavirtojen",
-      "article_title": "Amsterdam korottaa turistiveroa matkailijavirtojen hillitsemiseksi",
-      "category": "Viihde",
-      "question": "Mihin prosenttiin Amsterdamin turistivero nousee vuonna 2027?",
+      "article_id": "2026-12-26-el-nino-ilmion-aiheuttamat-tulvat-ja-maanvyoryt-uhkaavat",
+      "article_title": "El Niño -ilmiön aiheuttamat tulvat ja maanvyöryt uhkaavat Ecuadoria",
+      "category": "Ulkomaat",
+      "question": "Kuinka monta ihmistä on kuollut Ecuadorissa rankkasateiden aiheuttamissa tulvissa ja maanvyöryissä?",
       "options": [
-        "16 prosenttiin",
-        "18,5 prosenttiin",
-        "20 prosenttiin",
-        "14,5 prosenttiin"
+        "Vähintään 12 ihmistä",
+        "Vähintään 30 ihmistä",
+        "Vähintään 17 ihmistä",
+        "Vähintään 5 ihmistä"
       ],
-      "answer_index": 0,
-      "explanation": "Amsterdam korottaa turistiveroaan 12,5 prosentista 16 prosenttiin vuonna 2027 matkailijavirtojen hillitsemiseksi."
+      "answer_index": 2,
+      "explanation": "Artikkeli kertoo rankkasateiden johtaneen vähintään 17 ihmisen kuolemaan Esmeraldasin maakunnassa."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-25-naton-paasihteeri-mark-rutte-ja-eu-tukevat-suomea",
-      "article_title": "Naton pääsihteeri Mark Rutte ja EU tukevat Suomea venäläisen ohjuksen jälkeen",
-      "category": "Ulkomaat",
-      "question": "Kuka EU:n edustaja ilmoitti X-palvelussa, että Suomi voi luottaa EU:n tukeen ohjusepisodin jälkeen?",
+      "article_id": "2026-12-26-suomen-ja-venajan-rajaviranomaiset-tapaavat",
+      "article_title": "Suomen ja Venäjän rajaviranomaiset tapaavat keskustellakseen Suomeen päätyneestä risteilyohjuksesta",
+      "category": "Kotimaa",
+      "question": "Mille alueelle Suomeen tullut ja alas ammuttu H-101-risteilyohjus putosi?",
       "options": [
-        "Charles Michel",
-        "Roberta Metsola",
-        "Ursula von der Leyen",
-        "Kaja Kallas"
+        "Pyhäjärven Havukkamäen alueelle",
+        "Laatokan rannalle",
+        "Porvoon saaristoon",
+        "Parikkalan rajavyöhykkeelle"
       ],
-      "answer_index": 3,
-      "explanation": "EU:n ulkoasioiden ja turvallisuuspolitiikan korkea edustaja Kaja Kallas osoitti tukeaan Suomelle sosiaalisessa mediassa."
+      "answer_index": 0,
+      "explanation": "Artikkelin mukaan ohjus putosi Pyhäjärven Havukkamäen alueelle tultuaan ilmatilaan Parikkalan korkeudelta."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-25-paaministeri-orpo-pyhajarvelle-pudotettu-ilma-alus-on",
-      "article_title": "Pääministeri Orpo: Pyhäjärvelle pudotettu ilma-alus on todennäköisesti venäläinen KH-101-risteilyohjus",
+      "article_id": "2026-12-26-virolaisasiantuntija-bittivirhe-saattoi-ohjata-venalaisen",
+      "article_title": "Virolaisasiantuntija: Bittivirhe saattoi ohjata venäläisen risteilyohjuksen Kiovan sijaan Suomeen",
       "category": "Kotimaa",
-      "question": "Mikä viranomaistaho on pyytänyt Venäjältä lisätietoja Pyhäjärvelle pudonneesta ilma-aluksesta?",
+      "question": "Mistä ilmatilasta Venäjä laukaisi 36 kappaletta H-101-ohjusta Ukrainaa kohti?",
       "options": [
-        "Keskusrikospoliisi",
-        "Ulkoasiainministeriö",
-        "Rajavartiolaitos",
-        "Puolustusministeriö"
+        "Murmanskin tukikohdasta",
+        "Pietarin yltä",
+        "Vologdan alueelta",
+        "Kaliningradin alueelta"
       ],
       "answer_index": 2,
-      "explanation": "Rajavartiolaitos on pyytänyt Venäjältä lisätietoja tapahtuneesta, mutta vastausta ei ole toistaiseksi saatu."
+      "explanation": "Artikkelin mukaan Venäjä laukaisi ohjukset Vologdan alueen ilmatilasta."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-25-suomalaismies-ammuttiin-kuoliaaksi-thaimaan-pattayalla",
-      "article_title": "Suomalaismies ammuttiin kuoliaaksi Thaimaan Pattayalla",
-      "category": "Ulkomaat",
-      "question": "Minkä ikäinen Thaimaan Pattayalla ampumisesta epäilty mies on?",
+      "article_id": "2026-12-26-asiantuntijat-pitavat-venajan-ilmatilanloukkauksia",
+      "article_title": "Asiantuntijat pitävät Venäjän ilmatilanloukkauksia todennäköisesti tahallisina hybridisodankäynnin testeinä",
+      "category": "Kotimaa",
+      "question": "Kuka Hybridiosaamiskeskuksen edustaja pitää Venäjän tekemiä ilmatilanloukkauksia todennäköisesti tahallisina?",
       "options": [
-        "35-vuotias",
-        "50-vuotias",
-        "28-vuotias",
-        "42-vuotias"
+        "Pääsihteeri Juhani Pihlajamaa",
+        "Verkostojohtaja Jukka Savolainen",
+        "Vanhempi tutkija Erik Kannike",
+        "Tutkimusjohtaja Mika Aaltola"
       ],
-      "answer_index": 0,
-      "explanation": "Poliisi epäilee ampumisesta 35-vuotiasta thaimaalaismiestä, joka on uhrin seurustelukumppanin sukulainen."
+      "answer_index": 1,
+      "explanation": "Artikkelin mukaan Hybridiosaamiskeskuksen verkostojohtaja Jukka Savolainen pitää ilmatilanloukkauksia todennäköisesti tahallisina."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-25-suomessa-pyhajarvella-ammuttiin-alas-venalainen-kh-101",
-      "article_title": "Suomessa Pyhäjärvellä ammuttiin alas venäläinen KH-101-risteilyohjus",
-      "category": "Ulkomaat",
-      "question": "Minkä maan johtajalle presidentti Alexander Stubb lähetti viestin tapahtuneesta?",
+      "article_id": "2026-12-26-venajan-kuljetuskone-epaillaan-loukanneen-suomen",
+      "article_title": "Venäjän kuljetuskone epäillään loukanneen Suomen ilmatilaa Porvoon edustalla",
+      "category": "Kotimaa",
+      "question": "Minkä nimisen lentokoneen epäillään loukanneen Suomen ilmatilaa Porvoon edustalla perjantai-iltana?",
       "options": [
-        "Iso-Britannian",
-        "Ranskan",
-        "Yhdysvaltojen",
-        "Saksan"
+        "Su-35",
+        "An-124",
+        "Il-76",
+        "Tu-154"
       ],
-      "answer_index": 2,
-      "explanation": "Presidentti Stubb tiedotti asiasta Nato-maiden lisäksi Yhdysvaltojen presidentti Donald Trumpille."
+      "answer_index": 1,
+      "explanation": "Artikkelin mukaan Venäjän asevoimien AN-124-kuljetuskoneen epäillään loukanneen ilmatilaa."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-25-rajavartiolaitos-julkaisi-kuvia-pihtipudalta-loytyneesta",
-      "article_title": "Rajavartiolaitos julkaisi kuvia Pihtipudalta löytyneestä venäläisestä risteilyohjuksesta",
-      "category": "Politiikka",
-      "question": "Mikä on Pihtipudalta löytyneen venäläisen H-101-ohjuksen pituus?",
+      "article_id": "2026-12-26-curiosity-monkija-on-pisimpaan-marsin-pinnalla-toiminut",
+      "article_title": "Curiosity-mönkijä on pisimpään Marsin pinnalla toiminut laskeutujaluotain",
+      "category": "Tiede",
+      "question": "Kuinka pitkän matkan Curiosity-mönkijä on ajanut Marsissa?",
       "options": [
-        "Noin 6,10 metriä",
-        "Noin 7,45 metriä",
-        "Noin 9,00 metriä",
-        "Noin 5,20 metriä"
+        "Yli 45,3 kilometriä",
+        "Yli 25,2 kilometriä",
+        "Yli 38,5 kilometriä",
+        "Yli 52,0 kilometriä"
       ],
-      "answer_index": 1,
-      "explanation": "Artikkelin mukaan ohjus on noin 7,45 metriä pitkä ja painaa laukaisuhetkellä 2 300–2 400 kilogrammaa."
+      "answer_index": 2,
+      "explanation": "Artikkelissa kerrotaan Curiosityn ajaneen Marsissa yli 38,5 kilometriä."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-25-ilmavoimien-alas-ampuman-lentavan-kohteen-alkupera-on",
-      "article_title": "Ilmavoimien alas ampuman lentävän kohteen alkuperä on edelleen mysteeri",
-      "category": "Kotimaa",
-      "question": "Kuinka kaukana Haapajärven puolustusvoimien varikosta kohteen löytöpaikka Pyhäjärvellä sijaitsee?",
+      "article_id": "2026-12-26-johtajuusasiantuntijat-ylistavat-netflixin-the-diplomat",
+      "article_title": "Johtajuusasiantuntijat ylistävät Netflixin The Diplomat -sarjan neljännen kauden loppukohtausta",
+      "category": "Lifestyle",
+      "question": "Kuka ilmoittaa ensimmäisenä erostaan tehtävistään Netflixin The Diplomat -sarjan neljännen kauden loppukohtauksessa?",
       "options": [
-        "Noin 100 kilometrin päässä",
-        "Noin 10 kilometrin päässä",
-        "Noin 60 kilometrin päässä",
-        "Noin 30 kilometrin päässä"
+        "Miguel Ganon",
+        "Kate Wyler",
+        "Hal Wyler",
+        "Billie Appiah"
       ],
-      "answer_index": 3,
-      "explanation": "Kohteen löytöpaikka sijaitsee noin 30 kilometrin päässä Puolustusvoimien varikosta Haapajärvellä."
+      "answer_index": 1,
+      "explanation": "Artikkelin mukaan Kate Wyler eroaa vastalauseena presidentin toiminnalle, mikä käynnistää muiden erojen ketjureaktion."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-25-antti-lindtman-kritisoi-venajaa-pihtiputaan",
-      "article_title": "Antti Lindtman kritisoi Venäjää Pihtiputaan ohjusjupakasta ja tutkijat arvioivat Suomen kristillisyyttä",
-      "category": "Kotimaa",
-      "question": "Mitä SDP:n puheenjohtaja Antti Lindtman vaatii Venäjältä Pihtiputaan ohjusjupakan johdosta?",
+      "article_id": "2026-12-26-prinsessa-catherinen-kaytos-sandringhamin",
+      "article_title": "Prinsessa Catherinen käytös Sandringhamin joulujumalanpalveluksessa herätti keskustelua sosiaalisessa mediassa",
+      "category": "Viihde",
+      "question": "Keiden henkilöiden osallistuminen Sandringhamin joulujumalanpalvelukseen tapahtui ensimmäistä kertaa?",
       "options": [
-        "Julkista anteeksipyyntöä YK:n turvallisuusneuvostossa",
-        "Selvitystä siitä, miten ohjus päätyi Suomen alueelle",
-        "Kaikkien rajajoukkojen vetämistä lähialueilta",
-        "Virallista korvausta aiheutuneista vahingoista"
+        "Peter Phillips ja hänen puolisonsa",
+        "Kuningas Charles ja kuningatar Camilla",
+        "Harriet Sperling ja hänen tyttärensä Georgina",
+        "Prinssi George ja prinsessa Charlotte"
       ],
-      "answer_index": 1,
-      "explanation": "Antti Lindtman tuomitsi toiminnan vaarallisena ja vaati Venäjältä selvitystä siitä, miten ohjus päätyi Suomen alueelle."
+      "answer_index": 2,
+      "explanation": "Artikkelissa mainitaan tilaisuuteen osallistuneiden Harriet Sperlingin ja hänen tyttärensä Georginan olleen mukana ensimmäistä kertaa."
     }
   ]
 }

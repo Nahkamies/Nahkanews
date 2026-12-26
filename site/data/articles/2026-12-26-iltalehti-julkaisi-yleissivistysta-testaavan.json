@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-iltalehti-julkaisi-yleissivistysta-testaavan",
+  "title": "Iltalehti julkaisi yleissivistystä testaavan tietokilpailun",
+  "summary": "Iltalehti on julkaissut tietokilpailukirjailija Magnus Malin laatiiman yleistietovisan, jolla lukijat voivat testata sivistystään. Testi koostuu yhdeksästä kysymyksestä, jotka sisältävät sekä monivalintoja että avoimia vastauksia, ja pisteitä on jaossa yhteensä 12. Yhdessä kysymyksessä testattavan on nimettävä neljä M-kirjaimella alkavaa Euroopan maata.",
+  "created_at": "2026-12-26T16:06:17Z",
+  "date": "2026-12-26",
+  "time": "17:05",
+  "published_at": "2026-12-26T17:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-26_d7010fcd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-26",
+      "time": "17:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291104705&src=rss",
+      "text": "Kotimaa\nOsaatko nimetä neljä M-kirjaimella alkavaa Euroopan maata? Testaa, kuinka sivistynyt olet\nMillä tolalla on yleistietosi? Se selviää pian!\nIltalehden testi kertoo, kuinka hyvä yleissivistys sinulla on. Testissä on yhdeksän kysymystä, mutta pisteitä on jaossa 12, mikä tarkoittaa sitä, että yhdessä kysymyksessä täytyy tietää neljä vastausta.\nKoska kyseessä on yleistietovisa, käsittelevät kysymykset mitä vain taivaan ja maan välillä. Osa kysymyksistä on perinteisiä monivalintakysymyksiä, mutta joissakin tapauksissa sinun tulee kirjoittaa vastaus itse.\nKysymykset on laatinut tietokilpailukirjailija Magnus Mali. Onnea matkaan!\nLisää testejä ja visoja löydät tältä sivulta.",
+      "original_title": "Osaatko nimetä neljä M-kirjaimella alkavaa Euroopan maata? Testaa, kuinka sivistynyt olet (Iltalehti)",
+      "file": "highfikotimaa_2026-12-26_d7010fcd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen ilmoitus uudesta tietovisasta ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen ilmoitus uudesta tietovisasta ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "The Chase (British game show)",
+        "url": "https://en.wikipedia.org/wiki/The_Chase_(British_game_show)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iltalehti on julkaissut yleissivistystä testaavan testin.",
+        "Testissä on yhdeksän kysymystä.",
+        "Testissä on jaossa yhteensä 12 pistettä.",
+        "Yhdessä kysymyksessä vaaditaan neljä vastausta.",
+        "Kysymykset on laatinut tietokilpailukirjailija Magnus Mali."
+      ],
+      "queries": [
+        "Iltalehti yleissivistys testi",
+        "Magnus Mali tietokilpailukirjailija"
+      ],
+      "results": [
+        {
+          "title": "Magnus Mali – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Magnus_Mali",
+          "snippet": "Magnus Turkka Anders Mali[1] (s. 1982 [2] Tammela [3]) on suomalainen tietokilpailukirjailija, tietokilpailija ja tietovisatuottaja. [4] 2000-vuosikymmenellä hän osallistui useisiin television visailuohjelmiin, mukaan lukien Haluatko miljonääriksi? -ohjelmaan, josta hän voitti 45 000 euroa ollessaan 21-vuotias. [5]"
+        },
+        {
+          "title": "Magnus Mali | Apu360",
+          "url": "https://www.apu.fi/tekijat/magnus-mali",
+          "snippet": "Magnus Mali on suomalainen tietokilpailukirjailija ja visailuammattilainen, joka laatii kysymyksiä lehtiin, televisio-ohjelmiin ja lautapeleihin. Hän tekee muun muassa Apu-visan kysymykset ja vetää tietovisoja yritystapahtumissa ja juhlissa."
+        },
+        {
+          "title": "Magnus Mali - Otava",
+          "url": "https://otava.fi/kirjailijat/magnus-mali/",
+          "snippet": "Magnus Mali on Suomen tuotteliain tietovisanikkari, joka on tehnyt tuhansia kysymyksiä lautapeleihin, tv-ohjelmiin, lehtiin ja pubivisoihin. Mali on julkaissut kuusi tietokilpailukirjaa, vuonna 2023 ilmestyi ensimmäinen Knoppi."
+        },
+        {
+          "title": "Hän on suomalaisten visailuohjelmien kuningas – Magnus ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/han-on-suomalaisten-visailuohjelmien-kuningas-magnus-malilla-on-jaatava-yleistieto-yleensa-vastaus-on-oikein/7340544",
+          "snippet": "Apr 18, 2019 · Magnus Mali on yksi Jahti-ohjelman tietoviisaista. Tietokilpailija Magnus Mali ahmii tietoa erityisesti kirjoista, lehdistä ja elokuvista. Tietokilpailukirjailija ja tietokilpailija Magnus Mali oli jo lapsena niin kiinnostunut eri asioista, että luki monet koulukirjatkin etukäteen."
+        },
+        {
+          "title": "Tietovisailija Magnus Mali tienasi yli 100 000 euroa ...",
+          "url": "https://www.ksml.fi/paikalliset/9948616",
+          "snippet": "Nov 12, 2026 · Jyväskyläläisen tietokilpailukirjailija ja tietovisatuottaja Magnus Malin tulot nousivat vuonna 2025 yhteensä 112 831 euroon. Ansiotuloja oli 82 656 euroa ja pääomatuloa 30 175 euroa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitettä, että Magnus Mali on tietokilpailukirjailija, joka laatii kysymyksiä lehtiin (Lähteet 1, 2, 3).\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin väitteiden kanssa, sillä lähteet keskittyvät Malin henkilöhistoriaan, eivät Iltalehden yksittäiseen visaan.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt mainosteksti visalle. Lähteet tarjoavat laajasti taustatietoa Malin urasta, saavutuksista (esim. *Haluatko miljonääriksi?*), kirjoista ja tuloista, joita artikkelissa ei mainita.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä ja vahvistavat Malin roolin tietovisatuottajana ja kirjailijana.\n5. **Yleisarvio:** Artikkeli on luotettava siinä määrin, että sen mainitsema asiantuntija (Magnus Mali) on todellinen ja tunnettu alan ammattilainen. Itse visan sisältöä (kysymysten määrä ja tyyppi) ei voida vahvistaa annetuista lähteistä, mutta ne tukevat tekstin kontekstia.\n\n**Huomio:** Lähde 5 sisältää tulevaisuuteen viittaavia päivämääriä (2025–2026), mikä viittaa virheeseen kyseisessä lähteessä, mutta tämä ei vaikuta artikkelin luotettavuuteen."
+    }
+  }
+}

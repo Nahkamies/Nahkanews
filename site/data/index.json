@@ -1,8 +1,203 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T15:07:49Z",
-  "count": 2571,
+  "generated_at": "2026-12-26T16:09:14Z",
+  "count": 2584,
   "articles": [
+    {
+      "id": "2026-12-26-venalaisohjus-tuhottiin-rajaytyksella-pyhajarvella",
+      "title": "Venäläisohjus tuhottiin räjäytyksellä Pyhäjärvellä joulupäivänä",
+      "summary": "Pyhäjärvellä kuului joulupäivänä noin kello 16.45 voimakas räjähdys, joka liittyi viranomaisten operaatioon paikkakunnalle pudotetun venäläisohjuksen tuhoamiseksi. Poliisi tiedotti samana iltana kello 18.28 raivauksen sujuneen suunnitelmien mukaan. Tapaus on herättänyt laajaa keskustelua noin 4 500 asukkaan kunnassa, ja ohjuksen lentoradan on raportoitu kohdistuneen kohti Puolustusvoimien asevarastoa.",
+      "date": "2026-12-26",
+      "time": "17:55",
+      "published_at": "2026-12-26T17:55:00",
+      "created_at": "2026-12-26T16:02:23Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-vladimir-putin-yhdisteli-joulun-aikaan-hyvantekevaisyytta",
+      "title": "Vladimir Putin yhdisteli joulun aikaan hyväntekeväisyyttä ja tiukkoja vaatimuksia Ukrainaan",
+      "summary": "Venäjän presidentti Vladimir Putin keskusteli jouluaattona 11-vuotiaan Semjon Harkovskin kanssa, jonka haaveen vierailemisesta lasten radion studiolla Putin auttoi toteuttamaan. Samaan aikaan Putin esitti vaatimuksia Ukrainaan kansanäänestyksestä ja korosti rauhansopimuksen palvelevan Venäjän etuja. Joulunajalle sovittiin kolme tulitaukoa (24.–26.12., 31.12.–1.1. ja 6.–8.1.), mutta Venäjä ja Ukraina syyttivät toisiaan lukuisista sopimusrikkomuksista. Putin korosti puheissaan patriotismin ja perinteisten arvojen merkitystä, kun taas virallinen uudenvuoden vastaanotto peruttiin Ukrainan sodan vuoksi.",
+      "date": "2026-12-26",
+      "time": "17:50",
+      "published_at": "2026-12-26T17:50:00",
+      "created_at": "2026-12-26T16:03:28Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-tuomas-holopainen-ja-johanna-kurkela-tekevat",
+      "title": "Tuomas Holopainen ja Johanna Kurkela tekevät uudenvuodeksi unelmakarttoja",
+      "summary": "Nightwish-yhtyeen Tuomas Holopainen ja hänen vaimonsa Johanna Kurkela viettävät uudenvuotta Kiteellä luomalla unelmakarttoja, joihin he merkitsevät tulevaisuuden haaveitaan ja rastittavat toteutuneet tavoitteet. Pariskunta on säilyttänyt karttojaan jopa kymmenen vuoden ajan, ja Holopainen mainitsee muun muassa Auri-yhtyeen kiertueen toteutuneeksi unelmaksi. Samassa Turun Sanomien haastattelussa Holopainen ei kommentoinut lokakuussa julkistettua uutista solisti Floor Jansenin jättämisestä Nightwishistä soolouran vuoksi.",
+      "date": "2026-12-26",
+      "time": "17:50",
+      "published_at": "2026-12-26T17:50:00",
+      "created_at": "2026-12-26T16:02:55Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-venaja-jatkoi-iskujaan-kiovaan-heti-joulutulitauon",
+      "title": "Venäjä jatkoi iskujaan Kiovaan heti joulutulitauon päätyttyä",
+      "summary": "Venäjä hyökkäsi ballistisilla ohjuksilla ja kymmenillä lennokeilla Ukrainan pääkaupunki Kiovaan perjantai-iltana, vain tunti sen jälkeen kun kaksipäiväinen joulutulitauko päättyi. Kiovan pormestari Vitali Klitschkon ja Ukrainan puolustusviranomaisten mukaan iskuissa kuoli ainakin yksi ihminen ja 13 haavoittui. Hyökkäykset aiheuttivat tuhoja muun muassa asuinrakennuksiin, ja paikalliset asukkaat aloittivat vaurioiden korjaamisen lauantaina.",
+      "date": "2026-12-26",
+      "time": "17:35",
+      "published_at": "2026-12-26T17:35:00",
+      "created_at": "2026-12-26T16:03:59Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-usa-n-suurlahetysto-kiitteli-suomen-kykya-puolustaa",
+      "title": "USA:n suurlähetystö kiitteli Suomen kykyä puolustaa rajojaan venäläisohjus-tapauksen jälkeen",
+      "summary": "Yhdysvaltojen Helsingin-suurlähetystö on kommentoinut Helsingin Sanomille Suomen toimia aatonaattona Pohjois-Pohjanmaalla alas ammuttua venäläistä H-101-risteilyohjusta, kehuen Suomen päättäväisyyttä puolustaa itsemääräämisoikeuttaan ja rajojaan Nato-liittolaisena. Vaikka presidentti Donald Trump ei ole kommentoinut tapausta tai perjantaina Porvoon edustalla tapahtunutta epäiltyä ilmatilaloukkausta, suurlähetystö korosti Trumpin sitoutumista rauhan turvaamiseen Ukrainassa. Suomen ja Venäjän rajaviranomaisten on määrä tavata alkuviikosta keskustellakseen ohjuksen päätymisestä Suomeen.",
+      "date": "2026-12-26",
+      "time": "17:30",
+      "published_at": "2026-12-26T17:30:00",
+      "created_at": "2026-12-26T16:04:34Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-loppuvuosi-jatkuu-lauhaana-ja-lumipeite-puuttuu-oulun",
+      "title": "Loppuvuosi jatkuu lauhaana ja lumipeite puuttuu Oulun eteläpuolelta",
+      "summary": "Forecan meteorologi Kristian Roinen mukaan loppuvuosi ja tammikuu pysyvät märkinä, eikä kunnon lumipeitettä ole luvassa Oulun eteläpuolelle etelätuulien vuoksi. Sunnuntaina Ruotsista saapuva matalapaine tuo vesi- ja räntäsateita koko maahan, ja maanantaina lämpötilat Etelä- ja Keski-Suomessa pysyvät 2–5 plusasteessa, mikä sulattaa mahdolliset lumet. Ilmatieteen laitos varoittaa huonosta ajokelistä Pohjois-Suomessa, Pohjois-Karjalassa ja Pohjois-Savossa lumi- ja räntäsateiden sekä sään lauhtumisen seurauksena.",
+      "date": "2026-12-26",
+      "time": "17:25",
+      "published_at": "2026-12-26T17:25:00",
+      "created_at": "2026-12-26T16:05:11Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-suomalaiset-fiskarsin-sakset-nakyvat-uudessa-harry-potter",
+      "title": "Suomalaiset Fiskarsin sakset näkyvät uudessa Harry Potter -tv-sarjassa",
+      "summary": "Joulupäivänä HBO Maxiin ilmestyneessä Harry Potter ja viisasten kivi -sarjassa nähdään kohtaus, jossa Petunia-hahmo leikkaa Harryn hiuksia suomalaisilla, oranssikahvaisilla Fiskarsin saksilla. Havainto on herättänyt positiivista keskustelua suomalaisten fanien keskuudessa sosiaalisessa mediassa. Fiskars vahvisti jo aiemmin trailerin yhteydessä, että kyseessä ovat heidän saksensa, mutta tarkensi, ettei kyseessä ole sovittu tuotesijoittelu tai yhteistyö sarjan tuotannon kanssa. Sarja on saanut yleisesti ottaen hyvää palautetta niin Suomessa kuin kansainvälisestikin.",
+      "date": "2026-12-26",
+      "time": "17:10",
+      "published_at": "2026-12-26T17:10:00",
+      "created_at": "2026-12-26T16:05:50Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-iltalehti-julkaisi-yleissivistysta-testaavan",
+      "title": "Iltalehti julkaisi yleissivistystä testaavan tietokilpailun",
+      "summary": "Iltalehti on julkaissut tietokilpailukirjailija Magnus Malin laatiiman yleistietovisan, jolla lukijat voivat testata sivistystään. Testi koostuu yhdeksästä kysymyksestä, jotka sisältävät sekä monivalintoja että avoimia vastauksia, ja pisteitä on jaossa yhteensä 12. Yhdessä kysymyksessä testattavan on nimettävä neljä M-kirjaimella alkavaa Euroopan maata.",
+      "date": "2026-12-26",
+      "time": "17:05",
+      "published_at": "2026-12-26T17:05:00",
+      "created_at": "2026-12-26T16:06:17Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-carola-esiintyy-turun-logomossa-huhtikuussa-2027",
+      "title": "Carola esiintyy Turun Logomossa huhtikuussa 2027",
+      "summary": "Ruotsalainen laulaja Carola Häggkvist palaa Manner-Suomeen esiintymään Turun Logomossa lauantaina 17. huhtikuuta 2027. Esitys nimeltä Jag är Carola – En musikalisk livsberättelse on musiikillinen elämäkerta, joka perustuu artistin 8. syyskuuta 2026 julkaistuun omaelämäkertaan ja yhdistää musiikin sekä kerronnan lapsuudesta vuoteen 2000. Konsertti on Carolan kevään ainoa esiintyminen Manner-Suomessa, mutta uudistettu versio esityksestä nähdään jo 9. huhtikuuta Ahvenanmaalla. Lipunmyynti tapahtumaan on jo alkanut.",
+      "date": "2026-12-26",
+      "time": "17:02",
+      "published_at": "2026-12-26T17:02:00",
+      "created_at": "2026-12-26T16:07:25Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-basisti-ja-levytuottaja-norbert-putnam-on-kuollut-84",
+      "title": "Basisti ja levytuottaja Norbert Putnam on kuollut 84-vuotiaana",
+      "summary": "Yhdysvaltalainen studiomuusikko ja levytuottaja Norbert Putnam on kuollut 84 vuoden ikäisenä, kertoi Country Music Hall of Fame torstaina. Putnam oli keskeinen hahmo Muscle Shoals -soundin varhaisessa rakentamisessa Alabaman Fame-studiolla ja myöhemmin arvostettu muusikko Nashvillen Music Row’n studioilla. Hän tunnettiin erityisesti pitkästä yhteistyöstään Elvis Presleyn kanssa, jolle hän soitti bassoa kymmenillä Memphisissä ja Nashvillessä tehdyillä äänitteillä, kuten vuoden 1971 Elvis Country -albumilla. Uransa aikana Putnam toimi myös levytuottajana, muun muassa Joan Baezin Blessed Are… -albumilla, ja hän oli mukana Area Code 615 -superyhtyeessä.",
+      "date": "2026-12-26",
+      "time": "17:02",
+      "published_at": "2026-12-26T17:02:00",
+      "created_at": "2026-12-26T16:06:48Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-peer-guntin-backseat-albumi-saa-uusintapainoksen-40",
+      "title": "Peer Güntin Backseat-albumi saa uusintapainoksen 40-vuotisen historian kunniaksi",
+      "summary": "Peer Güntin vuonna 1986 julkaistu toinen studioalbumi Backseat julkaistaan uudelleen sen 40-vuotisen historian kunniaksi. Alkuperäinen julkaisu oli merkittävä kaupallinen menestys, joka nousi Suomen virallisen albumilistan kärkeen ja ylitti 25 000 kappaleen kultalevyrajan. Levy sisältää suomalaisen rockin klassikoita, kuten nimikkokappaleen sekä kappaleet Bad Boys Are Here ja Liquor And Drugs. Rumba-lehti antoi albumille ilmestyessään arvosanan +9/10, kiitellen erityisesti yhtyeen kykyä siirtää konserttien energia studioäänityksiin. Uusintapainoksen tarkempia julkaisutietoja tai formaatteja ei ole vielä tiedotettu.",
+      "date": "2026-12-26",
+      "time": "17:01",
+      "published_at": "2026-12-26T17:01:00",
+      "created_at": "2026-12-26T16:08:36Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-26-cosmic-hockey-yhdistaa-jaakiekon-ja-valoshown",
+      "title": "Cosmic Hockey yhdistää jääkiekon ja valoshow’n tavoittaakseen nuoria Pohjois-Amerikassa",
+      "summary": "Pohjois-Amerikassa kiertävä Cosmic Hockey on viihdekeskeinen ottelukiertue, jossa perinteinen jääkiekko yhdistyy visuaalisiin tehosteisiin ja yleisön osallistamiseen. Ottelut koostuvat kahdesta 30 minuutin erästä, joista jälkimmäinen pelataan pimeässä hallissa hohtavilla varusteilla, mailoilla ja kiekoilla. Konsepti painottaa fyysisyyden sijasta yksilötaitoja ja sosiaaliseen mediaan sopivia elämyksiä, mikä on houkutellut katsomoihin erityisesti lapsia ja nuoria. Tapahtuma toimii esimerkkinä siitä, miten urheilua voidaan muokata viihteellisemmäksi nuoren yleisön tavoittamiseksi.",
+      "date": "2026-12-26",
+      "time": "17:01",
+      "published_at": "2026-12-26T17:01:00",
+      "created_at": "2026-12-26T16:08:02Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-26-sonata-arctica-valmistelee-12-studioalbumiaan",
+      "title": "Sonata Arctica valmistelee 12. studioalbumiaan",
+      "summary": "Sonata Arctica on työstämässä uransa kahdentoista studioalbumin sarjan jatkoa, joka seuraa vuonna 2024 julkaistua Clear Cold Beyond -levyä. Kosketinsoittaja Henrik Klingenberg kertoi Reigning Phoenix -levy-yhtiön haastattelussa, että kappaleet ovat valmiit ja suurin osa instrumenttiosuuksista on jo äänitetty. Työlistalla ovat vielä lauluraidat sekä osa sooloista, ja miksausvaiheen on määrä alkaa keväällä. Yhtye tavoittelee albumin julkaisua ensi vuoden syksyllä, mutta tarkkaa päivämäärää ei ole vielä vahvistettu.",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "published_at": "2026-12-26T17:00:00",
+      "created_at": "2026-12-26T16:09:14Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-26-venajan-jattimainen-antonov-an-124-kuljetuskone-epaillaan",
       "title": "Venäjän jättimäinen Antonov AN-124 -kuljetuskone epäillään loukanneen Suomen ilmatilaa",

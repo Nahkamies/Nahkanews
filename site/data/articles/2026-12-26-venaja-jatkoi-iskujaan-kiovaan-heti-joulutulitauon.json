@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-venaja-jatkoi-iskujaan-kiovaan-heti-joulutulitauon",
+  "title": "Venäjä jatkoi iskujaan Kiovaan heti joulutulitauon päätyttyä",
+  "summary": "Venäjä hyökkäsi ballistisilla ohjuksilla ja kymmenillä lennokeilla Ukrainan pääkaupunki Kiovaan perjantai-iltana, vain tunti sen jälkeen kun kaksipäiväinen joulutulitauko päättyi. Kiovan pormestari Vitali Klitschkon ja Ukrainan puolustusviranomaisten mukaan iskuissa kuoli ainakin yksi ihminen ja 13 haavoittui. Hyökkäykset aiheuttivat tuhoja muun muassa asuinrakennuksiin, ja paikalliset asukkaat aloittivat vaurioiden korjaamisen lauantaina.",
+  "created_at": "2026-12-26T16:03:59Z",
+  "date": "2026-12-26",
+  "time": "17:35",
+  "published_at": "2026-12-26T17:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-26_b2621a2c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-26",
+      "time": "17:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291111897&src=rss",
+      "text": "Kiovassa joulu vietettiin ilman Venäjän iskuja, mutta heti Tapaninpäivän vastaisena yönä alkoi tapahtua.\nVenäjä jatkoi iskujaan Ukrainan pääkaupunkiin Kiovaan kaksi päivää kestäneen joulutulitauon jälkeen. Kiovan pormestari Vitali Klitschko raportoi uutistoimisto Reutersin mukaan Venäjän iskuista vain tunti sen jälkeen, kun tulitauko oli päättynyt perjantai-iltana.\nUkrainan puolustusviranomaisten mukaan Venäjä hyökkäsi ballistisilla ohjuksilla sekä kymmenillä lennokeilla.\nReutersin kuvaamalla videolla näkyy vaurioitunut asuinrakennus, jonka ikkunoita on särkynyt. Paikalliset asukkaat korjasivat ikkunoita ja siivosivat tuhoja lauantaina.\n– On hyvin irvokasta, että pommitukset alkoivat heti tulitauon päätyttyä. Minun on hieman vaikea pukea ajatuksiani sanoiksi, sillä en ole vielä täysin toipunut iskusta, vaurioituneen talon asukas Dmytro Ruzik kertoo Reutersille.\nLähialueen asukas Yuliia Tymoshkova kertoo odottaneensa Venäjän jatkavan iskujaan.\n– Suoraan sanottuna en ollut edes varma, etteivät he hyökkäisi tulitauon aikana. Mutta luojan kiitos he eivät hyökänneet jouluna, Tymoshkova sanoo.\nUkrainan viranomaisten mukaan ainakin yksi ihminen kuoli pommituksessa ja 13 haavoittui.\nKatso artikkelin videolta, miltä Kiovassa näyttää Venäjän iskujen jäljiltä.",
+      "original_title": "Tältä näyttää Kiovassa heti tulitauon päätyttyä (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-26_b2621a2c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista iskuista viitaten viranomaislähteisiin ja uutistoimisto Reutersiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista iskuista viitaten viranomaislähteisiin ja uutistoimisto Reutersiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Meryans",
+        "url": "https://en.wikipedia.org/wiki/Meryans"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä jatkoi iskujaan Kiovaan kaksi päivää kestäneen joulutulitauon päätyttyä perjantai-iltana.",
+        "Venäjä hyökkäsi Kiovaan ballistisilla ohjuksilla ja kymmenillä lennokeilla.",
+        "Iskuissa vaurioitui asuinrakennus, jonka ikkunoita särkyi.",
+        "Ukrainan viranomaisten mukaan pommituksissa kuoli ainakin yksi ihminen ja 13 haavoittui.",
+        "Kiovan pormestari Vitali Klitschko raportoi iskuista noin tunti tulitauon päättymisen jälkeen."
+      ],
+      "queries": [
+        "Venäjä iskut Kiova joulutulitauon jälkeen",
+        "Venäjä ballistiset ohjukset lennokit Kiova",
+        "Kiova asuinrakennus vauriot pommitukset",
+        "Kiova pommitukset kuolleen ja haavoittuneiden määrä",
+        "Vitali Klitschko Kiova iskut tulitauon jälkeen"
+      ],
+      "results": [
+        {
+          "title": "Venäjä iski Kiovaan tunti joulutulitauon päättymisen jälkeen",
+          "url": "https://ukkuutiset.fi/uutiset/venaja-iski-kiovaan-tunti-joulutulitauon-paattymisen-jalkeen-b1ab08a.html",
+          "snippet": "16 hours ago · Venäjä iski ballistisilla ohjuksilla Kiovaan noin tunti joulutulitauon päättymisen jälkeen. Ainakin 11 ihmistä loukkaantui, ja isku katkaisi vesihuollon kaupungin itärannalta."
+        },
+        {
+          "title": "Venäjä iski Kiovaan heti joulupauson päättymisen jälkeen · h.ua",
+          "url": "https://fi.h.ua/2026/12/26/venaja-iskee-kiovaan-joulupauson-jalkeisen",
+          "snippet": "16 hours ago · Miksi tämä on tärkeää Iskut alkoivat välittömästi ensimmäisen joulupauson vaiheen päättymisen jälkeen, mikä kyseenalaisti tauon kestävyyden. Kiovaan kohdistui yhdessä yössä kaksi raketta, ja osuma aiheutti vahinkoja infrastruktuurille ja asuinrakennukselle. Hyökkäys tapahtui samalla, kun kaupungin sähkö- ja vesijärjestelmät olivat yhä vahinkojen ja korjausten vuoksi ..."
+        },
+        {
+          "title": "Venäjä: tulitauko myös länsimaiden jouluksi | Uutiset | Yle",
+          "url": "https://yle.fi/a/74-20010573/64-3-316172",
+          "snippet": "16 hours ago · Venäjä aloitti iskut vain tunti sen jälkeen, kun maiden välinen tulitauko oli päättynyt. Viranomaisten mukaan viisikerroksinen asuinrakennus vaurioitui iskussa. Pormestari Vitali Klitško kehotti yöllä asukkaita pysymään suojassa, kun useita ohjuksia lähestyi pääkaupunkia."
+        },
+        {
+          "title": "Venäjä pommitti Kiovan voimalaitosta, tuhannet kerrostalot ...",
+          "url": "https://ukkuutiset.fi/uutiset/venaja-pommitti-kiovan-voimalaitosta-tuhannet-kerrostalot-il-3dc0395.html",
+          "snippet": "16 hours ago · Venäjä iski Kiovan voimalaitokseen ja tappoi 1 ihmisen alle tunnin kuluttua joulutulitauon päättymisestä. Zelenskyin mukaan vähintään 3 000 kerrostaloa on ilman lämmitystä tämän ja aiemman iskun seurauksena."
+        },
+        {
+          "title": "Laaja ohjushyökkäys Kiovaan, kaupungin itäosa ilman vettä",
+          "url": "https://www.verkkouutiset.fi/a/laaja-ohjushyokkays-kiovaan-kaupungin-itaosa-ilman-vetta/",
+          "snippet": "16 hours ago · Kiovassa on raportoitu myös sähkökatkoista. Venäjän iskut aiheuttivat Kiovassa laajoja sähkö-, vesi- ja lämpökatkoja jo joulun alla. Yli 7 000 tulitaukorikkomusta Yhdysvaltain välittämän 48 tunnin joulutulitauon oli määrä koskea koko Ukrainaa. Ukrainan asevoimien yleisesikunnan mukaan Venäjä rikkoi tulitaukoa kaikkiaan 7 383 ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Venäjä iski Kiovaan noin tunti joulutulitauon päättymisen jälkeen, hyökkäykseen käytettiin ohjuksia, asuinrakennus vaurioitui ja pormestari Klitschko raportoi iskuista. Myös yhden kuolleen tiedoksi tuleminen saa tukea (Lähde 4).\n2. **Ristiriidat:** Loukkaantuneiden määrässä on eroa: alkuperäinen artikkeli mainitsee 13 haavoittuneen, kun taas Lähde 1 mainitsee vähintään 11.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat merkittävät infrastruktuurivahingot, kuten vesihuollon katkeaminen itärannalla (Lähde 1, 5), sähkö- ja lämpökatkot sekä tieto siitä, että vähintään 3 000 kerrostaloa jäi ilman lämmitystä (Lähde 4). Lisäksi muissa lähteissä mainitaan laajemmat tulitaukorikkomukset koko Ukrainassa (Lähde 5).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä hyökkäyksen ajoituksen ja kohteen suhteen, vaikka painotukset (ihmisuhrit vs. infrastruktuuri) vaihtelevat.\n5. **Yleisarvio:** Artikkeli on luotettava perusfaktojen (aika, paikka, tapahtuma) osalta, mutta se on puutteellinen. Se keskittyy inhimillisiin kuvauksiin ja yksittäisiin asukkaisiin, jättäen huomioimatta hyökkäyksen laajemmat strategiset vaikutukset kaupungin huoltovarmuuteen."
+    }
+  }
+}
