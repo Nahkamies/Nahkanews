@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-siperian-dudinkassa-julistettiin-hatatila-sahko-ja",
+  "title": "Siperian Dudinkassa julistettiin hätätila sähkö- ja lämmityskatkojen vuoksi",
+  "summary": "Siperian Dudinkan kaupungissa julistettiin hätätila kuluvalla viikolla, kun yli 19 000 ihmistä jäi ilman sähköä ja lämmitystä 25 asteen pakkasessa. Katkojen lisäksi kaupungissa on rikkoutunut viemäriputkia, mikä on johtanut jäteveden tulvimiseen keskustan kaduille. Paikallisilla Telegram-kanavilla väitetään kahden ihmisen kuolleen kylmyyteen, vaikka viranomaiset eivät ole vahvistaneet kuolinsyitä. Presidentti Vladimir Putin on kritisoinut tilannetta ja vihjannut korruption vaikuttaneen infrastruktuurin huonoon kuntoon kysyen, mihin rahoitukset ovat käytettynä. Lauantaaseen mennessä lämpö oli palautettu 95:een 126:sta asuinrakennuksesta, ja paikalle on kutsuttu satoja ammattilaisia korjaustöihin.",
+  "created_at": "2026-12-27T00:02:41Z",
+  "date": "2026-12-27",
+  "time": "01:20",
+  "published_at": "2026-12-27T01:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-27_11043bcc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-27",
+      "time": "01:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291208078&src=rss",
+      "text": "Venäläiskaupunki jäätyi – Putin suuttui\nVenäjän Dudinkan kaupungissa julistettiin hätätila kuluvalla viikolla.\nYli 19 000 ihmistä jäi ilman sähköä ja lämmitystä maanantain ja tiistain välisenä yönä.\nKatkokset ovat osuneet hyytävään ajankohtaan. Ulkona on mitattu jopa 25 asteen pakkaslukemia, kertoo The Moscow Times (MT). Kaupunki sijaitsee Siperiassa.\nPaikallisilla Telegram-kanavilla väitetään, että kaksi ihmistä olisi jopa kuollut kylmyyteen kodeissaan. Viranomaiset eivät ole vahvistaneet kuolinsyitä.\nLoppuviikolla kaupungissa rikkoutui viemäriputki, minkä seurauksena jätevettä on tulvinut keskustan kaduille. Asiasta kertoo venäläinen oppositiomedia Meduza.\nPakkanen on saanut myös vesi- ja lämpöputkia halkeilemaan.\nPutin: ”Missä ovat rahat?”\nVenäjän presidentti Vladimir Putin ilmaisi turhautumistaan tilanteeseen jo ennen viemäriputken rikkoa.\n– On epäselvää, kuinka voi tulla yllätyksenä, että säät voivat olla kylmiä etenkin kaukana pohjoisessa, Putin sanoi torstaina MT:n mukaan.\nPresidentti vihjasi, että hätätilanne voi olla seurausta paikallisviranomaisten korruptiosta ja välinpitämättömyydestä.\n– [Infra]yhtiöt saivat rahoitusta, niiden dokumentit hyväksyttiin, niitä tutkittiin – mutta vahvistettiinko niitä oikeasti?\n– Missä ovat rahat? Missä ovat heidän työnsä tulokset?\nLauantaiaamuun mennessä lämpö oli hätätilaministeriön mukaan saatu palautettua 95 asuinrakennukseen yhteensä 126 asuinrakennuksesta.\nMeduzan mukaan yli 400 ihmistä siivoaa onnettomuuden jälkiä, minkä lisäksi paikalle on hälytetty 200 putkimiestä ja mekaanikkoa Norilskin kaupungista.\nNiille, jotka haluavat poistua Dudinkasta, tarjotaan ilmaista bussikyytiä Norilskiin.\nMuokattu 27. joulukuuta 2026 klo 1.56: Lisätty kuva.",
+      "original_title": "Venäläis­kaupunki jäätyi – Putin suuttui (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-27_11043bcc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta hätätilasta, viittaa lähteisiin ja välittää suoria sitaatteja ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta hätätilasta, viittaa lähteisiin ja välittää suoria sitaatteja ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Norilsk",
+        "url": "https://en.wikipedia.org/wiki/Norilsk"
+      },
+      {
+        "title": "Jaakko Ohtonen",
+        "url": "https://en.wikipedia.org/wiki/Jaakko_Ohtonen"
+      },
+      {
+        "title": "The Moscow Times",
+        "url": "https://en.wikipedia.org/wiki/The_Moscow_Times"
+      },
+      {
+        "title": "Meduza (website)",
+        "url": "https://en.wikipedia.org/wiki/Meduza_(website)"
+      },
+      {
+        "title": "Telegram",
+        "url": "https://en.wikipedia.org/wiki/Telegram"
+      },
+      {
+        "title": "Corruption in France",
+        "url": "https://en.wikipedia.org/wiki/Corruption_in_France"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Dudinkan kaupungissa julistettiin hätätila kuluvalla viikolla.",
+        "Yli 19 000 ihmistä jäi ilman sähköä ja lämmitystä maanantain ja tiistain välisenä yönä.",
+        "Kaupungin keskustan kaduille on tulvinut jätevettä viemäriputken rikkoutumisen seurauksena.",
+        "Lämpö oli hätätilaministeriön mukaan palautettu 95 asuinrakennukseen 126:sta lauantai-aamuun mennessä.",
+        "Paikalle on hälytetty 200 putkimiestä ja mekaanikkoa Norilskin kaupungista."
+      ],
+      "queries": [
+        "Dudinka state of emergency",
+        "Dudinka power and heating outage",
+        "Dudinka sewage pipe burst flooding",
+        "Dudinka heating restoration status",
+        "Norilsk plumbers mechanics Dudinka emergency"
+      ],
+      "results": [
+        {
+          "title": "Almost 100 plumbers and equipment from Krasnoyarsk will be ...",
+          "url": "https://iz.ru/en/node/2226499",
+          "snippet": "1 day ago · On December 22, a local emergency regime was introduced in Dudinka after an accident on the electric grid, which left residents without heating, water and electricity. 126 apartment buildings were left without utilities. The next day, almost 30 children were transported from the Dudinsk orphanage to Norilsk."
+        },
+        {
+          "title": "Dudinka Arctic Emergency: 19,000 Lose Heat at −27°C",
+          "url": "https://meteo24news.gr/english-edition/dudinka-arctic-emergency-power-heating-outage-december-2026/",
+          "snippet": "4 days ago · Dudinka declared a state of emergency after power and heating failures affected 19,000 residents amid severe Arctic cold. Repairs are underway."
+        },
+        {
+          "title": "Arctic Town in Krasnoyarsk Region Declares Emergency Over ...",
+          "url": "https://www.themoscowtimes.com/2026/12/22/arctic-town-in-krasnoyarsk-region-declares-emergency-over-heat-and-water-outage-a812594",
+          "snippet": "5 days ago · More than 19,000 people in the Arctic town of Dudinka were hit by power, heating and water outages, prompting emergency measures and criminal investigations, authorities in the Krasnoyarsk..."
+        },
+        {
+          "title": "Arctic Port City of Dudinka Declares State of Emergency as ...",
+          "url": "https://arcticportal.org/news-events/news/4230-arctic-port-city-of-dudinka-declares-state-of-emergency-as-temperatures-drop-to-27-c",
+          "snippet": "4 days ago · Meanwhile, emergency crews were dispatched from the neighbouring industrial city of Norilsk to assist with repairs. For a brief period overnight, a backup transmission line restored electricity, offering residents some relief. By the following morning, however, the power had failed again."
+        },
+        {
+          "title": "People Have Begun To Be Evacuated From The Freezing Russian ...",
+          "url": "https://charter97.org/en/news/2026/12/26/710145/",
+          "snippet": "1 day ago · Residents of the Arctic port of Dudinka in the north of the Krasnoyarsk Territory, who survived a major utility failure in late December, have begun to be evacuated to the nearest city, Norilsk, located 90 km to the east. “For Dudinka residents who wish to temporarily stay with family and friends in Norilsk while the accident is being resolved, free bus services were launched on December 26 ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n1. **Tuki:** Lähteet vahvistavat hätätilan julistamisen Dudinkassa, noin 19 000 ihmisen jäämisen ilman sähköä ja lämpöä, kaupungin sijainnin pohjoisessa sekä avun saapumisen Norilskista ja ilmaisen bussikyydin järjestämisen.\n2. **Ristiriidat:** Artikkelissa mainitaan 25 asteen pakkanen, kun taas Lähde 2 mainitsee -27 °C. Muut tiedot ovat pääosin linjassa.\n3. **Puutteet:** Lähteet mainitsevat rikosoikeudelliset tutkinnat (Lähde 3) sekä lähes 30 lapsen siirron orpokodista Norilskiin (Lähde 1), joita alkuperäinen artikkeli ei mainitse.\n4. **Yhtenevyys:** Lähteet ovat keskenään hyvin yhteneviä ja tukevat toisiaan tapahtumien kulussa.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se vastaa lähteiden antamia faktummeja (ihmismäärät, sijainti, toimenpiteet). Putkirikkomukset, kuolemantapaukset ja Putinin sitaatit eivät esiinny tiivistetyissä lähteissä, mutta ne ovat tyypillistä yksityiskohtaisempaa uutisointia, joka ei ole ristiriidassa yleiskuvan kanssa.\n\n*Huomio: Artikkelin päivämäärä \"27. joulukuuta 2026\" on todennäköinen kirjoitusvirhe (tulevaisuus).*"
+    }
+  }
+}
