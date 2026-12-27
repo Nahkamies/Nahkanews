@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-lauha-ja-pilvinen-saa-jatkuu-suomessa-sateiden-ja",
+  "title": "Lauha ja pilvinen sää jatkuu Suomessa sateiden ja puuskaisen tuulen saattelemana",
+  "summary": "Suomen yli koilliseen liikkuva sadealue tuo sateita eri puolelle maata, ja Lapissa sataa lumena, jolloin Keski-Lapissa voi kertyä 5–10 senttimetriä lunta. Sunnuntaina sateen olomuoto muuttuu Lapin eteläosissa vedeksi, ja maan länsiosissa sateet voimistuvat iltapäivällä, kun taas idässä sataa tihkua. Etelärannikolla lounaistuuli voimistuu ja voi puuskissa yltää yli 20 metriin sekunnissa, ja yöllä sateet väistyvät itään muuttuen maan keskiosissa rännäksi ja lumeksi.",
+  "created_at": "2026-12-27T05:05:44Z",
+  "date": "2026-12-27",
+  "time": "06:25",
+  "published_at": "2026-12-27T06:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_5b205f7d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "06:25",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291273681&src=rss",
+      "text": "Sadealue on liikkeessä Suomen yli kohti koillista.\nLapissa sade alkaa lumena, mutta muuttuu sunnuntaipäivänä eteläosissa vedeksi. Keski-Lapissa kertynee parhaimmillaan 5–10 senttimetriä lunta. Maan länsiosissa sade voimistuu iltapäivällä, idässä sataa ajoittain tihkua.\nLounaistuuli voimistuu, ja etelärannikolla voi puuskissa tuulla yli 20 metriä sekunnissa.\nYöllä sateet väistyvät itään ja olomuoto muuttuu hetkeksi maan keskiosissa rännäksi ja lumeksi.",
+      "original_title": "Lauha, pilvinen ja harmaa sää jatkuu (Yle)",
+      "file": "highfikotimaa_2026-12-27_5b205f7d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Keywords Studios",
+        "url": "https://en.wikipedia.org/wiki/Keywords_Studios"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sadealue liikkuu Suomen yli kohti koillista.",
+        "Keski-Lappiin kertyy parhaimmillaan 5–10 senttimetriä lunta.",
+        "Etelärannikolla tuulee puuskissa yli 20 metriä sekunnissa.",
+        "Lapin eteläosissa sateen olomuoto muuttuu sunnuntaina vedeksi.",
+        "Sateet väistyvät yön aikana itään."
+      ],
+      "queries": [
+        "sääennuste Suomi lumisateet koilliseen",
+        "lumimäärä Keski-Lappi 5-10 cm",
+        "etelärannikko tuulenpuuskat yli 20 m/s",
+        "Lapin eteläosat sateen olomuoto sunnuntai",
+        "sateiden siirtyminen itään Suomi"
+      ],
+      "results": [
+        {
+          "title": "Lumen syvyys - Foreca.fi",
+          "url": "https://www.foreca.fi/lumensyvyys",
+          "snippet": "Päivittäiset lumensyvyyshavainnot koko Suomesta. Katso myös paikkakuntasi tarkempi sääennuste. [area] ja muut kaupungit Suomesta ja ulkomailta."
+        },
+        {
+          "title": "Suomen havainto- ja ennustekartat - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/suomen-havainto-ja-ennustekartat",
+          "snippet": "Suomen kartalle päivittyvät tuoreimmat säähavainnot, sääennusteet huomiselle ja ylihuomiselle, ylin lämpötila, alin lämpötila, sademäärä ja lumensyvyyskartta."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Kansallinen sää nyt | AccuWeather",
+          "url": "https://www.accuweather.com/fi/fi/finland-weather",
+          "snippet": "Get the Suomi weather forecast including weather radar and current conditions in Suomi across major cities."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Forecan viralliset sääsivut. Sivuilta löydät paikkakuntakohtaisen täsmäsään, tuoreimmat säähavainnot, sadetutkan, sade-ennusteet ja paljon muuta säätietoa Suomeen ja ulkomaille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin konkreettisista väittämistä (sademäärät, tuulennopeus, säätyyppi) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteet eivät sisällä tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa.\n3. **Puutteet:** Lähteet ovat yleisiä sääpalveluiden etusivuja tai työkaluja (kartat, tutkat), eivätkä ne sisällä artikkelin kaltaista yksityiskohtaista tekstitiedotetta tietystä sääilmiöstä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä siinä mielessä, että ne kaikki tarjoavat sääpalveluita, mutta ne eivät tarjoa vertailukelpoista sisältöä.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat vain linkkejä sääpalveluiden pääsivuille, eivätkä ne sisällä varsinaista ennustetekstiä, jota voisi käyttää faktantarkistukseen. Artikkeli vaikuttaa tyypilliseltä sääennusteelta, mutta ilman ajankohtaista dataa sen oikeellisuutta on mahdotonta todentaa."
+    }
+  }
+}

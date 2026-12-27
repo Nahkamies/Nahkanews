@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-ikaantyneiden-paivatoiminta-pielavedella-tarjoaa-tarkeaa",
+  "title": "Ikääntyneiden päivätoiminta Pielavedellä tarjoaa tärkeää sosiaalista tukea ja virkistystä",
+  "summary": "Pohjois-Savon hyvinvointialueen Pielavedellä järjestettävä ikääntyneiden päivätoiminta toimii osallistujilleen merkittävänä henkireikänä. Toiminta sijoittuu Ilonakodin entisiin tiloihin, joissa ikääntyneet pääsevät sosiaaliseen kanssakäymiseen ja yhteiseen tekemiseen.",
+  "created_at": "2026-12-27T05:10:52Z",
+  "date": "2026-12-27",
+  "time": "04:00",
+  "published_at": "2026-12-27T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-27_9f0ea084.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3291269156&src=rss",
+      "text": "Päivätoiminta piristää: ”Tämä on meille ihan henkireikä”\nIkääntyneiden päivätoimintaa ei jätetä väliin vähässä tingassa.\nIlonakodin entisistä tiloista kantautuu iloinen puheensorina. Koolla on yksi Pohjois-Savon hyvinvointialueen Pielavedellä toimivista ikääntyneiden päivätoimintaryhmistä.\nVain tilaajille",
+      "original_title": "Päivätoiminta piristää: ”Tämä on meille ihan henkireikä” (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-27_9f0ea084.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on kuvaileva ja faktapohjainen raportti paikallisesta palvelusta, jossa käytetään lainauksia havainnollistamaan tilannetta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on kuvaileva ja faktapohjainen raportti paikallisesta palvelusta, jossa käytetään lainauksia havainnollistamaan tilannetta."
+    },
+    "wikipedia": [
+      {
+        "title": "Pielavesi",
+        "url": "https://en.wikipedia.org/wiki/Pielavesi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savon hyvinvointialueella toimii ikääntyneiden päivätoimintaryhmiä Pielavedellä.",
+        "Päivätoimintaa järjestetään Ilonakodin entisissä tiloissa."
+      ],
+      "queries": [
+        "Pohjois-Savon hyvinvointialue Pielavesi ikääntyneiden päivätoiminta",
+        "Ilonakoti Pielavesi päivätoiminta"
+      ],
+      "results": [
+        {
+          "title": "Kuntoutus- ja asumispalveluita vireässä Ilomantsissa | Ilonakoti",
+          "url": "https://ilonakoti.fi/",
+          "snippet": "Ilonakoti tarjoaa monipuolisia kuntoutus- ja asumispalveluita, tuettua asumista, työnohjausta, yhteisöhoitoa positiivisella asenteella ja ilolla elämään."
+        },
+        {
+          "title": "Ilonakoti Residential Care Home, Pielavesi - Pshyvinvointialue",
+          "url": "https://pshyvinvointialue.fi/en/palvelukanava/ilonakoti-3/",
+          "snippet": "Ilonakoti, a residential care unit in Pielavesi, is a 15-bed facility offering short-term care. Ilonakoti operates from the former inpatient ward of the health centre."
+        },
+        {
+          "title": "Pielaveden asumisyksikkö Ilonakoti - Pohjois-Savon ...",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/ilonakoti-pohjois-savon-hyvinvointialue/57fc1b9f-5700-417c-9900-66aaa0859f9a",
+          "snippet": "Pielaveden asumisyksikkö Ilonakoti on lyhytaikaista ympärivuorokautista hoitoa tarjoava yksikkö."
+        },
+        {
+          "title": "Päivätoiminta piristää: ”Tämä on meille ihan henkireikä”",
+          "url": "https://www.pielavesi-keitele.fi/paikalliset/10063249",
+          "snippet": "5 hours ago · Ikääntyneiden päivätoimintaa ei jätetä väliin vähässä tingassa. Ilonakodin entisistä tiloista kantautuu iloinen puheensorina. Koolla on yksi Pohjois-Savon hyvinvointialueen Pielavedellä toimivista ikääntyneiden päivätoimintaryhmistä."
+        },
+        {
+          "title": "Ilonakodin tiloissa on nyt päivätoimintaa | Paikalliset ...",
+          "url": "https://www.pielavesi-keitele.fi/paikalliset/6487263",
+          "snippet": "Jan 17, 2024 · Ikääntyvien päivätoimintaa on Pielavedellä käynnistelty joulukuun puolivälistä alkaen entisissä Ilonakodin tiloissa Kontiotiellä. Asumispalvelut siirtyivät sieltä vuodeosaston tiloihin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat suoraan väittämää siitä, että Pielavedellä järjestetään ikääntyneiden päivätoimintaa Ilonakodin entisissä tiloissa Pohjois-Savon hyvinvointialueen alaisuudessa.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt uutinen, kun taas Lähde 5 tarkentaa toiminnan alkamisajankohdan (joulukuun puoliväli) ja tarkan sijainnin (Kontiotie) sekä mainitsee asumispalveluiden siirtymisen vuodeosaston tiloihin.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä. Lähde 1 viittaa Ilomantsiin, mutta muut lähteet (2–5) vahvistavat Pielaveden Ilonakodin ja sen toiminnan muutokset.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on johdonmukainen muiden lähteiden kanssa ja Lähde 4 on käytännössä identtinen alkuperäisen tekstin kanssa.\n\n**Yhteenveto:** Artikkeli on faktuaalisesti oikein."
+    }
+  }
+}

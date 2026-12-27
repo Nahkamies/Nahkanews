@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-uutis-jousi-jarjestaa-verkkokyselyn-uuden-vuoden-toiveista",
+  "title": "Uutis-Jousi järjestää verkkokyselyn uuden vuoden toiveista",
+  "summary": "Uutis-Jousi kerää lukijoiltaan vastauksia verkkokyselyyn, jossa tiedustellaan tulevan vuoden toiveita sekä arvioita päättyvästä vuodesta. Kyselyn tarkoituksena on kerätä aineistoa aiheesta tehtävää uutisjuttua.",
+  "created_at": "2026-12-27T05:11:19Z",
+  "date": "2026-12-27",
+  "time": "04:00",
+  "published_at": "2026-12-27T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-27_7abc46e4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3291268758&src=rss",
+      "text": "Verkkokysely | Mitä toivot uudelta vuodelta? Vastaa kyselyyn Vuoden vaihtumista juhlitaan pian. Veera Salminen Laura Määttänen Tänään 6:00 Kuuntele juttu Kuuntelu epäonnistui. Päivitä sivu ja yritä uudelleen. Uusi vuosi on jo aivan nurkan takana. Mitä toivot tulevalta vuodelta? Millainen päättyvä vuotesi oli? Teemme aiheesta juttua, vastaa kyselyyn alla.",
+      "original_title": "Verkkokysely | Mitä toivot uudelta vuodelta? Vastaa kyselyyn (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-27_7abc46e4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote ja kutsu osallistua lukijakyselyyn ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote ja kutsu osallistua lukijakyselyyn ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Pasha Pozdniakova",
+        "url": "https://en.wikipedia.org/wiki/Pasha_Pozdniakova"
+      },
+      {
+        "title": "Malla Malmivaara",
+        "url": "https://en.wikipedia.org/wiki/Malla_Malmivaara"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Highfipohjoissavo on julkaissut verkkokyselyn, jossa kysytään toiveita uudesta vuodesta ja arviota päättyvästä vuodesta.",
+        "Julkaisun tekijöiksi on merkitty Veera Salminen ja Laura Määttänen.",
+        "Julkaisun ajankohdaksi on merkitty kello 6:00.",
+        "Kyselyn vastausten perusteella aiheesta tehdään juttu."
+      ],
+      "queries": [
+        "Highfipohjoissavo verkkokysely uusi vuosi",
+        "Veera Salminen Laura Määttänen Highfipohjoissavo"
+      ],
+      "results": [
+        {
+          "title": "Verkkokysely | Mitä toivot uudelta vuodelta? Vastaa kyselyyn",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10065137",
+          "snippet": "5 hours ago · Uusi vuosi on jo aivan nurkan takana. Mitä toivot tulevalta vuodelta? Millainen päättyvä vuotesi oli? Teemme aiheesta juttua, vastaa kyselyyn alla."
+        },
+        {
+          "title": "Haavoittuvuudet | Traficom - Kyberturvallisuuskeskus",
+          "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet",
+          "snippet": "Ajankohtaista tietoa ohjelmistohaavoittuvuuksista. Liikenne- ja viestintävirasto Traficomin Kyberturvallisuuskeskus kehittää ja valvoo viestintäverkkojen ja -palveluiden toimintavarmuutta ja turvallisuutta. Tuotamme kyberturvallisuuden tilannekuvaa."
+        },
+        {
+          "title": "Verkkoselvitys",
+          "url": "https://kaivaja.verkkoselvitys.fi/",
+          "snippet": "Kaivulupa and Verkkoselvitys streamline cable inquiries and customer service, enabling users to submit requests simultaneously for both services."
+        },
+        {
+          "title": "Kirjautuminen VTJkyselyyn - Digi- ja väestötietovirasto",
+          "url": "https://dvv.fi/kirjautuminen-vtjkyselyyn",
+          "snippet": "VTJkyselyyn voi kirjautua Digi- ja väestötietoviraston myöntämällä varmennekortilla, joka on sidoksissa työsuhteeseen tai työnantajaan, esimerkiksi organisaatiokortilla tai sote-kortilla. Varmennekorttikirjautumista varten pitää tehdä manuaalinen korttiliitos VTJkyselyssä. Alla video-ohje, sekä PDF-ohje liitoksen tekemiseen. Varmennekortin liittäminen käyttäjätunnukseen ..."
+        },
+        {
+          "title": "Etusivu - Ulosottolaitos",
+          "url": "https://www.ulosottolaitos.fi/",
+          "snippet": "Näillä sivuilla annetaan yleistä tietoa ulosottoviranomaisten toiminnasta. Erityistapauksia ja poikkeuksia ei ole selostettu. Tästä syystä menettely yksittäisessä ulosottoasiassa saattaa poiketa tässä esitetystä. Yksittäisessä asiassa toimivaltainen viranomainen on asiaa hoitava ulosottomies. Ulosottolaitos ei vastaa sisällössä mahdollisesti ilmenevistä puutteista."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Alkuperäisen artikkelin väittämät (kysely uudenvuodentoiveista ja menneen vuoden pohdinnasta) saavat täyden tuen Lähteestä 1, joka on tekstiltään identtinen.\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole ristiriitoja.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitaan kirjoittajat (Veera Salminen, Laura Määttänen) ja julkaisuaika, joita ei ole Lähteessä 1. Muut lähteet (2–5) käsittelevät täysin eri aiheita (kyberturvallisuus, kaivuluvat, väestötietojärjestelmä, ulosotto), eivätkä ne liity artikkeliin.\n4. **Lähteiden yhtenevyys:** Vain Lähde 1 on yhtenevä alkuperäisen artikkelin kanssa. Lähteet 2–5 ovat epäolennaisia ja käsittelevät eri aihepiirejä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava suhteessa saatavilla olevaan Lähde 1:een. Kyseessä on tyypillinen kevyt uutisartikkeli/kyselypyyntö, jonka sisältö on vahvistettu. Muut lähteet eivät anna perusteita kyseenalaistaa tekstiä."
+    }
+  }
+}
