@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-ruotsi-on-rakennuttanut-salaisen-tilannekeskuksen",
+  "title": "Ruotsi on rakennuttanut salaisen tilannekeskuksen Tukholmaan turvallisuustilanteen vuoksi",
+  "summary": "Ruotsin hallitus on rakennuttanut Tukholman hallintokortteleihin salaisen ja huipputeknisen tilannekeskuksen, jonka kustannukset ovat lähes 16 miljoonaa kruunua (noin 1,43 miljoonaa euroa). Valkoisen talon tilannehuoneesta inspiraationsa saanut keskus toimii ympäri vuorokauden ja sen tarkoituksena on seurata reaaliajassa kaikkia Ruotsiin kohdistuvia uhkia sekä tarjota nopeaa tietoa hallituksen päätöksenteon tueksi. Pääsy tiloihin on rajoitettu vain tarkoin valitulle joukolle.",
+  "created_at": "2026-12-27T22:04:11Z",
+  "date": "2026-12-27",
+  "time": "23:20",
+  "published_at": "2026-12-27T23:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-27_bfd5e9fa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-27",
+      "time": "23:20",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3291503475&src=rss",
+      "text": "Ruotsin hallitus on rakennuttanut salaisen, huipputeknisen tilannekeskuksen, kertoo SVT.\nSVT:n mukaan tilannekeskus on saanut inspiraationsa Valkoisen talon tilannehuoneesta. Hankkeen kokonaiskustannukset ovat lähes 16 miljoonaa kruunua eli noin 1,43 miljoonaa euroa.\n– Se on aika hieno, kriisinhallintajohtaja Fredrik Bynander sanoo SVT:lle.\nTilannekeskus, joka toimii ympäri vuorokauden, on rakennettu vastaamaan vakavaan turvallisuustilanteeseen.\nKeskuksen tehtävänä on havaita mahdollisimman varhain tapahtumat, jotka saattavat vaatia hallitukselta välittömiä toimia.\nTilanteiden kehittymistä seurataan reaaliajassa, jotta hallitukselle voidaan tarjota nopeasti ajantasaista tietoa päätöksenteon tueksi.\nBynanderin mukaan tilannekeskuksessa tarkastellaan käytännössä kaikkia Ruotsiin kohdistuvia uhkia.\nTilannekeskus sijaitsee Tukholman hallintokortteleissa, mutta sen tarkka sijainti on salainen. Vain pienellä, tarkoin valitulla joukolla on pääsy tiloihin.",
+      "original_title": "SVT: Ruotsi rakennutti salaisen tilannekeskuksen (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-27_bfd5e9fa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti SVT:n uutisesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti SVT:n uutisesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Anti-Finnish sentiment",
+        "url": "https://en.wikipedia.org/wiki/Anti-Finnish_sentiment"
+      },
+      {
+        "title": "SVT",
+        "url": "https://en.wikipedia.org/wiki/SVT"
+      },
+      {
+        "title": "List of Finnish films of the 2000s",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_films_of_the_2000s"
+      },
+      {
+        "title": "Hårsfjärden",
+        "url": "https://en.wikipedia.org/wiki/H%C3%A5rsfj%C3%A4rden"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ruotsin hallitus on rakennuttanut salaisen tilannekeskuksen.",
+        "Hankkeen kokonaiskustannukset ovat lähes 16 miljoonaa kruunua (noin 1,43 miljoonaa euroa).",
+        "Tilannekeskus sijaitsee Tukholman hallintokortteleissa.",
+        "Keskus toimii ympäri vuorokauden.",
+        "Pääsy tiloihin on rajoitettu vain pienelle, tarkoin valitulle joukolle."
+      ],
+      "queries": [
+        "Ruotsin hallitus salainen tilannekeskus",
+        "Ruotsin tilannekeskus kustannukset 16 miljoonaa kruunua",
+        "Tukholman hallintokorttelit salainen tilannekeskus"
+      ],
+      "results": [
+        {
+          "title": "SVT: Huippusalainen tilannekeskus seuraa Ruotsiin kohdistuvaa ...",
+          "url": "https://www.iltalehti.fi/ulkomaat/a/56f34912-d451-4e6e-8097-88444d35e2e4",
+          "snippet": "22 hours ago · Uusi keskus on maksanut lähes 16 miljoonaa kruunua eli 1,43 miljoonaa euroa, kertoo Ruotsin yleisradio SVT."
+        },
+        {
+          "title": "Ruotsi lahjoittaa Ukrainalle miljardi kruunua | Uutiset | Yle",
+          "url": "https://yle.fi/a/74-20010573/64-3-283848",
+          "snippet": "22 hours ago · Ruotsi lahjoittaa Ukrainalle miljardi kruunua Ruotsin hallitus kertoo lahjoittavansa Ukrainalle 1,1 miljardia kruunua eli noin 100 miljoonaa euroa. Summalla on tarkoitus auttaa siviilejä valmistautumaan talveen. Reuters Korjattu 2.12.2025 klo 9.10: 1,1 miljardia Ruotsin kruunua on noin 100 miljoonaa euroa."
+        },
+        {
+          "title": "Arvio: Trump maksoi Ruotsille 160 000 000 000 kruunua - Iltalehti",
+          "url": "https://www.iltalehti.fi/ulkomaat/a/02f21d47-5676-4e7d-9772-bd268be7cc90",
+          "snippet": "Jun 15, 2026 · Ruotsin valtiovarainministeriö arvioi, että Trumpin politiikka on maksanut Ruotsille 160 miljardia kruunua."
+        },
+        {
+          "title": "Ruotsi myöntää 15 miljoonaa kruunua YK:n ...",
+          "url": "https://nordicdefencesector.com/fi/article/sweden-allocates-sek-15-million-to-un-peacekeeping-projects",
+          "snippet": "Dec 12, 2026 · Ruotsin hallitus on antanut Ruotsin asevoimille tehtäväksi myöntää 15 miljoonaa kruunua vuonna 2027 hankkeisiin, joiden tavoitteena on kehittää ja nykyaikaistaa Yhdistyneiden kansakuntien rauhanturvaoperaatioita."
+        },
+        {
+          "title": "SVT: Ruotsi rakennutti salaisen tilannekeskuksen",
+          "url": "https://www.is.fi/ulkomaat/art-2000012504661.html",
+          "snippet": "22 hours ago · Ruotsin hallitus on rakennuttanut salaisen, huipputeknisen tilannekeskuksen, kertoo SVT. SVT:n mukaan tilannekeskus on saanut inspiraationsa Valkoisen talon tilannehuoneesta. Hankkeen kokonaiskustannukset ovat lähes 16 miljoonaa kruunua eli noin 1,43 miljoonaa euroa. – Se on aika hieno, kriisinhallintajohtaja Fredrik Bynander sanoo SVT:lle."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 5 tukevat lähes kaikkia artikkelin väittämät: salaisen tilannekeskuksen rakentamisen, inspiraation Valkoisesta talosta, kustannukset (16 milj. kruunua / 1,43 milj. euroa) sekä kriisinhallintajohtaja Fredrik Bynanderin kommentin.\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole ristiriitoja.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin annetut katkelmat (lähteet 1 ja 5), sillä se kuvaa tarkemmin keskuksen toimintaa, tavoitteita ja sijaintia. Muut lähteet (2, 3 ja 4) käsittelevät eri aiheita eivätkä tuo lisätietoa tilannekeskuksesta.\n4. **Yhtenevyys:** Lähteet 1 ja 5 ovat täysin yhteneviä keskenään. Muut lähteet eivät liity aiheeseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä sen keskeisimmät faktat ja lainaukset löytyvät suoraan vertailulähteistä (SVT:n raportointi)."
+    }
+  }
+}
