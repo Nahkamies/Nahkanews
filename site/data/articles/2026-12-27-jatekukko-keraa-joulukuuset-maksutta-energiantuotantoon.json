@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-jatekukko-keraa-joulukuuset-maksutta-energiantuotantoon",
+  "title": "Jätekukko kerää joulukuuset maksutta energiantuotantoon",
+  "summary": "Jätekukko järjestää joulun jälkeen maksuttoman joulukuusien keräyksen koko toimialueellaan sekajätteen keräyksen yhteydessä. Kuuset toimitetaan energiantuotantoon, ja ne voi jättää jäteastian tai jätetilan luokse tai toimittaa maksutta lajitteluasemille. Kuusia ei saa pakata jätesäkkiin, ja yli 150 senttiä pitkät kuuset on katkaistava. Logistiikkapäällikkö Aki Malinen muistuttaa, että kuusien tulee pysyä näkyvillä lumen alla tai jäätyneenä maana, jotta kuljettaja voi noutaa ne reitin varrelta.",
+  "created_at": "2026-12-27T12:08:15Z",
+  "date": "2026-12-27",
+  "time": "11:00",
+  "published_at": "2026-12-27T11:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-27_b96695e0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3291359842&src=rss",
+      "text": "Kuuset hyödynnetään energiantuotannossa.\nKuuntele juttu\nJätekukko hoitaa tänäkin vuonna joulukuusien maksuttoman keräyksen koko toimialueella. Keräys toteutetaan sekajätteen keräyksen yhteydessä.\nYhtiön tiedotteessa kerrotaan, että kuuset toimitetaan hyödynnettäväksi energiantuotannossa. Joulukuusia kerätään joulun jälkeen.\n– Keräys alkaa joustavasti sitten, kun joulukuusia alkaa näkyä jätepisteillä. Kuljettaja kuormaa kuusia kyytiin reitin varrelta vaihtelevia määriä, arvioiden kuitenkin kapasiteetin riittävyyden jäteastioiden tyhjentämiseksi, Jätekukon logistiikkapäällikkö Aki Malinen kertoo tiedotteessa.\nJoulukuusen voi jättää oman jäteastian tai taloyhtiön jätetilan luokse. Kuusta ei saa pakata jätesäkkiin. Jos joulukuusi on yli 150 senttiä pitkä, se tulee katkaista ennen kerättäväksi jättämistä.\n– Keräystä odottaessa kannattaa huolehtia, ettei joulukuusi peity lumen alle tai jäädy kiinni maahan, sanoo Malinen.\nMyös Jätekukon lajitteluasemat vastaanottavat yksittäisiä joulukuusia maksutta.",
+      "original_title": "Jätekukko kerää joulukuuset maksutta – älä pakkaa kuusta jätesäkkiin (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-27_b96695e0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön ohjeita joulukuusien keräyksestä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön ohjeita joulukuusien keräyksestä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Myllykosken Pallo −47",
+        "url": "https://en.wikipedia.org/wiki/Myllykosken_Pallo_%E2%88%9247"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jätekukko kerää joulukuuset maksutta koko toimialueella sekajätteen keräyksen yhteydessä.",
+        "Joulukuuset toimitetaan hyödynnettäväksi energiantuotannossa.",
+        "Joulukuusia ei saa pakata jätesäkkiin.",
+        "Yli 150 senttiä pitkät joulukuuset tulee katkaista ennen kerättäväksi jättämistä.",
+        "Jätekukon lajitteluasemat vastaanottavat yksittäisiä joulukuusia maksutta."
+      ],
+      "queries": [
+        "Jätekukko joulukuusien keräys toimialue",
+        "Jätekukko joulukuuset energiantuotanto",
+        "Jätekukko joulukuusien keräysohjeet",
+        "Jätekukko lajitteluasemat joulukuuset maksutta"
+      ],
+      "results": [
+        {
+          "title": "Jätekukko kerää joulukuuset maksutta – älä pakkaa kuusta ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10064450",
+          "snippet": "12 hours ago · Kuuntelu epäonnistui. Päivitä sivu ja yritä uudelleen. Jätekukko hoitaa tänäkin vuonna joulukuusien maksuttoman keräyksen koko toimialueella. Keräys toteutetaan sekajätteen keräyksen yhteydessä. Yhtiön tiedotteessa kerrotaan, että kuuset toimitetaan hyödynnettäväksi ..."
+        },
+        {
+          "title": "Jätekukko kerää joulukuusia: joulukuusen voi jättää ...Energiansäästölamppu - JätekukkoJätekukko alkaa kerätä joulukuusia | YleJätekukko kerää joulukuusia maksutta joulun jälkeen ...JätekukkoJoulukuuset energiantuotantoon | Paikalliset | Lieksan Lehti",
+          "url": "https://yle.fi/a/74-20010920",
+          "snippet": "Dec 30, 2022 · Jätekukko kerää tänäkin vuonna kotitalouksien joulukuuset pois koko toimialueellaan. Omakotiasukkaat voivat jättää kuuset jäteastian läheisyyteen, rivi- ja kerrostaloasukkaat oman talon jätekatoksen viereen. Jätekukko on kuntien omistama palveluyhtiö, joka tuottaa kaikki kiinteistön päivittäiseen jätehuoltoon liittyvät palvelut. Kattaviin palveluihimme kuuluvat jätteenkuljetuspalvelut, jätehuollon palveluneuvonta, lajitteluasemat, Kuopion jätekeskus sekä Rinki-ekopisteverkostoa tä"
+        },
+        {
+          "title": "Energiansäästölamppu - Jätekukko",
+          "url": "https://www.jatekukko.fi/lajittelu-ja-neuvonta/lajittelun-abc/energiansaastolamppu.html",
+          "snippet": "Jätekukko on kuntien omistama palveluyhtiö, joka tuottaa kaikki kiinteistön päivittäiseen jätehuoltoon liittyvät palvelut. Kattaviin palveluihimme kuuluvat jätteenkuljetuspalvelut, jätehuollon palveluneuvonta, lajitteluasemat, Kuopion jätekeskus sekä Rinki-ekopisteverkostoa täydentävät ekopisteet. Jätekukon toimialue kattaa 15 kuntaa ja alueella on 215 000 asukasta."
+        },
+        {
+          "title": "Jätekukko alkaa kerätä joulukuusia | Yle",
+          "url": "https://yle.fi/a/3-10581586",
+          "snippet": "Jan 7, 2019 · Jätekukko alkaa taas kerätä joulukuusia toimialueellaan. Omakotitaloasukkaat voivat jättää kuuset jäteastin läheisyyteen, rivi- ja kerrostaloasukkaat oman talonsa jätekatoksen viereen."
+        },
+        {
+          "title": "Jätekukko kerää joulukuusia maksutta joulun jälkeen ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/8152157",
+          "snippet": "Dec 18, 2024 · Jätekukko kerää kotitalouksien joulukuuset maksutta koko toimialueellaan. Kuusien keruu tehdään vaiheittain joulun jälkeen sekajätteen keräyksen yhteydessä. Asukkaat voivat jättää joulukuusen oman jäteastian tai taloyhtiön jätetilan viereen, Jätekukko kertoo tiedotteessaan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat väitteitä maksuttomasta keräyksestä koko toimialueella, keräyksen toteuttamisesta sekajätteen kuljetusten yhteydessä sekä kuusien jättämisestä jäteastian tai jätetilan viereen.\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole suoria ristiriitoja.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu lähteissä mainittu tieto Jätekukon omistusmuodosta (kuntien omistama) sekä toimialueen laajuudesta (15 kuntaa, 215 000 asukasta).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne vahvistavat saman toimintatavan useana eri vuonna (2019, 2022, 2024), mikä viittaa vakiintuneeseen käytäntöön.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se on yksityiskohtaisempi kuin lyhyet katkelmat (sisältäen tarkat ohjeet pituudesta ja pakkauksesta), ja sen ydinväittämät on vahvistettu useissa riippumattomissa lähteissä, kuten Yle ja Lieksan Lehti."
+    }
+  }
+}

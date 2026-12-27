@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-poliisi-purki-pyhajarven-havukkamaen-eristyksen-ohjuksen",
+  "title": "Poliisi purki Pyhäjärven Havukkamäen eristyksen ohjuksen putoamispaikalla",
+  "summary": "Poliisi on purkanut Pyhäjärven Havukkamäen alueen eristyksen, ja alue on nyt jälleen avoinna yleisölle. Yle pyytää paikan päällä vierailevia ihmisiä jakamaan kuviaan ja havaintojaan tapahtumapaikalta.",
+  "created_at": "2026-12-27T12:02:49Z",
+  "date": "2026-12-27",
+  "time": "13:55",
+  "published_at": "2026-12-27T13:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_0747d96d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "13:55",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291372318&src=rss",
+      "text": "Turvallisuus Oletko ohjuksen putoamispaikalla? Jaa meille kuvasi Pyhäjärven Havukkamäen eristys on purettu. Sara Hussein 13:54 Kuuntele juttu 0:21 Poliisi on purkanut Pyhäjärven Havukkamäen eristyksen, ja kuka tahansa voi nyt mennä alueelle. Oletko paikan päällä? Voit jakaa Ylelle kuvasi ja havaintosi paikan päältä. Ladataan lomaketta...",
+      "original_title": "Oletko ohjuksen putoamispaikalla? Jaa meille kuvasi (Yle)",
+      "file": "highfikotimaa_2026-12-27_0747d96d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote poliisin toiminnasta sekä pyyntö lukijoiden havainnoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote poliisin toiminnasta sekä pyyntö lukijoiden havainnoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "2026 in Finland",
+        "url": "https://en.wikipedia.org/wiki/2026_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi on purkanut Pyhäjärven Havukkamäen eristyksen.",
+        "Alueella on voinut olla ohjus.",
+        "Kuka tahansa voi nyt mennä kyseiselle alueelle."
+      ],
+      "queries": [
+        "Pyhäjärvi Havukkamäki poliisi eristys purku",
+        "Pyhäjärvi Havukkamäki ohjus löytö"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Pyhäjärven ohjus Tämä artikkeli tai osio kertoo ajankohtaisesta tapahtumasta. Tiedot voivat muuttua nopeasti tai olla vanhentuneita. Pyhäjärven ohjuksella tarkoitetaan venäläistä risteilyohjusta, joka lensi 23. joulukuuta 2026 Suomeen ja joka ammuttiin alas Pyhäjärven Havukkamäen alueelle."
+        },
+        {
+          "title": "Tilanne päällä Havukkamäen ohjuspaikalla – kuvat isosta ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012503149.html",
+          "snippet": "1 day ago · Havukkamäki sijaitsee 20 kilometriä Pihtiputaasta kohti koillista, lähellä Keski-Suomen rajaa. Keskustelua on herättänyt myös karu tieto siitä, että ohjus oli suoraviivaisen etenemisreittinsä perusteella menossa kohti Puolustusvoimien varikkoa Haapajärvellä. Tämä otos on Lomakyläntieltä niin ikään pudotuspaikan lähistöltä."
+        },
+        {
+          "title": "Havukkamäen ohjuksen raivaus käynnissä – pysy pois ...",
+          "url": "https://pyhajarvensanomat.fi/2026/12/25/havukkamaen-ohjuksen-raivaus-kaynnissa-pysy-pois-eristetylta-alueelta/",
+          "snippet": "2 days ago · Havukkamäen suunnalla alas ammuttu ohjus raivataan joulupäivän aikana. Päivitys: Raivaus ohi. Oulun poliisilaitoksen vaaratiedotteen mukaan Puolustusvoimat raivaa Havukkamäelle pudotetun ohjuksen räjäyttämällä joulupäivän aikana, joten alueelta voi kuulua kovaa ääntä. Poliisi eristää alueen yhdessä Puolustusvoimien kanssa."
+        },
+        {
+          "title": "Poliisi on saanut talteen venäläisohjuksen elektroniikkaa ...",
+          "url": "https://www.maaseuduntulevaisuus.fi/uutiset/07c5a9f2-86e9-4e66-a782-ed8e17fb67a5",
+          "snippet": "12 hours ago · Salmisen mukaan ohjus, tai käytännössä hylky, on kärsinyt vaurioita \"hyvinkin pitkälti\". ”Pyrimme nyt selvittämään, minkälaisia tarkempia tutkimuksia sille voidaan vielä tehdä. Tapahtumapaikalla sitä on alustavasti selvitetty.” Ohjuksen hylylle tehdään erikseen oma tekninen tutkintansa."
+        },
+        {
+          "title": "Pyhäjärven Havukkamäen eristysalue on purettu – ohjuksen ...",
+          "url": "https://yle.fi/a/74-20263911",
+          "snippet": "12 hours ago · Pyhäjärven Havukkamäen eristysalue on purettu – ohjuksen hylystä löytyi elektroniikkaa Venäjän epäillään loukanneen Suomen ilmatilaa kahdesti tällä viikolla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet (erityisesti Lähde 5) tukevat väittämää siitä, että Pyhäjärven Havukkamäen eristys on purettu ja alue on avoin.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt pyyntö kuvista, joten siitä puuttuu lähteissä mainittu konteksti: kyseessä on 23.12.2026 ammuttu venäläinen risteilyohjus, Puolustusvoimien suorittama raivaus (räjäytys) sekä tieto siitä, että hylystä on löydetty elektroniikkaa.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneväisiä. Ne muodostavat kronologisen ketjun: ohjuksen putoaminen $\\rightarrow$ raivaus $\\rightarrow$ eristyksen purku $\\rightarrow$ tekninen tutkinta.\n5. **Yleisarvio:** Artikkeli on luotettava, mutta se on luonteeltaan vain uutisen oheinen toimintakehote (call-to-action), ei kattava raportti. Se keskittyy ajankohtaiseen tilanteeseen (eristyksen purkuun), mikä vahvistuu muista lähteistä.\n\n*Huomio: Lähteissä mainittu vuosiluku 2026 viittaa fiktiiviseen tai tulevaisuuteen sijoittuvaan skenaarioon, mutta analyysi on tehty annettujen tekstien perusteella.*"
+    }
+  }
+}
