@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-jouluruokia-myydaan-joulun-jalkeen-voimakkaasti",
+  "title": "Jouluruokia myydään joulun jälkeen voimakkaasti alennettuna",
+  "summary": "Joulun jälkeiset ruoat myydään kaupoissa nyt pilkkahintaan, ja esimerkiksi Espoolaisessa K-supermarket Malminmäessä on tarjolla jopa yhden sentin laatikoita. Myös kinkkuja myydään noin neljän euron kilohintaan ja konvehteja puoleen hintaan, mutta S-ryhmän kinkkualennukset päättyvät sunnuntaina. K-citymarket Forssan kauppias Mikko Virtanen kertoo, että kinkut ja suklaat myydään yleensä nopeasti loppuun, kun taas esimerkiksi rosollin myynti on ollut hankalampaa.",
+  "created_at": "2026-12-27T18:04:13Z",
+  "date": "2026-12-27",
+  "time": "19:30",
+  "published_at": "2026-12-27T19:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_d35ab2c8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "19:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291448354&src=rss",
+      "text": "TalSa: Jouluruokia myydään nyt jopa sentillä – Tämä tuote jää silti kauppoihin\nJouluruokia myydään nyt lähes ilmaiseksi, uutisoi Taloussanomat.\nEspoolaisen K-supermarket Malminmäen valikoimasta löytyy sunnuntaina laatikoita, jotka maksavat vain sentin. Myös muita jouluruokia myydään pilkkahintaan.\nEsimerkiksi joulun konvehteja on tarjolla puoleen hintaan, ja kinkut myydään vain noin neljän euron kilohinnoin. S-ryhmien sivujen mukaan kinkun alennus on kuitenkin vain sunnuntaille asti.\nK-citymarket Forssan kauppias Mikko Virtanen kertoo Taloussanomille, että kinkut ja suklaat myydään lähes aina loppuun. Hänen mukaansa alennuskinkkuja jäi kaupalle tänä vuonna niin vähän, ettei niistä tarvinnut tehdä erikseen mainosjulkaisua.\nVirtanen kertoo kuitenkin, että esimerkiksi rosollia on ollut hankalampaa myydä.\nHän selittää kinkkujen lyhyitä alennusmyyntejä sillä, että kinkkujen parasta ennen -päiväys menee umpeen nopeasti.",
+      "original_title": "TalSa: Jouluruokia myydään nyt jopa sentillä – Tämä tuote jää silti kauppoihin (Iltalehti)",
+      "file": "highfikotimaa_2026-12-27_d35ab2c8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi jouluruokien alennusmyynneistä ja kauppiaiden havainnoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi jouluruokien alennusmyynneistä ja kauppiaiden havainnoista."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "K-supermarket Malminmäen valikoimasta löytyy sunnuntaina laatikoita, jotka maksavat yhden sentin.",
+        "Joulukonvehteja myydään puoleen hintaan.",
+        "Kinkkuja myydään noin neljän euron kilohintaan.",
+        "S-ryhmän kinkkujen alennus on voimassa vain sunnuntaina.",
+        "K-citymarket Forssan kauppias Mikko Virtanen toteaa, että rosollia on ollut hankalampaa myydä kuin kinkkuja ja suklaata."
+      ],
+      "queries": [
+        "K-supermarket Malminmäki 1 sentin laatikot",
+        "K-supermarket Malminmäki joulukonvehdit puoleen hintaan",
+        "K-supermarket Malminmäki kinkun hinta 4 euroa",
+        "S-ryhmä kinkun alennus sunnuntai",
+        "Mikko Virtanen K-citymarket Forssa rosollin myynti"
+      ],
+      "results": [
+        {
+          "title": "S-ryhmä - S-ryhmä",
+          "url": "https://s-ryhma.fi/tyopaikat/miksi-s-ryhmaan",
+          "snippet": "Varmistamme S-ryhmässä näiden periaatteiden toteutumisen. Ylläpidämme tasa-arvo- ja yhdenvertaisuussuunnitelmia, jotka laaditaan yhteistyössä henkilöstön edustajien kanssa."
+        },
+        {
+          "title": "Alennusta S-ryhmän marketeista - S-Business",
+          "url": "https://s-business.fi/edut-ja-alennukset/marketit-ja-tavaratalot.html",
+          "snippet": "Hanki kokoustarjoilut ja taukotilan kahvitarvikkeet vaivattomasti lähimmästä S-ryhmän marketista. Saat S-Business-kortilla aina alennusta ostoksistasi S-marketissa, Prismassa, Alepassa ja Salessa sekä Food Market Herkussa."
+        },
+        {
+          "title": "Henkilöstöedut - S-Pankki",
+          "url": "https://www.s-pankki.fi/fi/s-pankki-yrityksena/ura/henkilostoedut/",
+          "snippet": "Henkilöstöedut S-pankkilaisena sekä S-ryhmäläisenä sinä ja samaan asiakasomistajatalouteen kuuluvat perheenjäsenesi pääsette hyödyntämään S-Pankin tarjoamia henkilöstöetuja. Lisäksi saatte käyttöönne S-Pankin maksuttomat palvelut − pankkitilin, maksukortin sekä verkko- ja mobiilipankin."
+        },
+        {
+          "title": "Erinomaiset edut – KPO",
+          "url": "https://osuuskauppakpo.fi/toissa-meilla/henkilokuntaedut",
+          "snippet": "Osuuskauppa KPO:n työntekijät saavat käyttöönsä yhdet Suomen monipuolisimmista henkilöstöeduista: S-Etukortilla maksamalla saa Bonuksen lisäksi eri suuruisia alennuksia kaikista yli 2000 S-ryhmän toimipaikasta."
+        },
+        {
+          "title": "Katso edut ja alennukset! - S-Business",
+          "url": "https://s-business.fi/edut-ja-alennukset.html",
+          "snippet": "S-Business-asiakkaana tankkaat yrityksesi autot edullisemmin kaikilla ABC-asemilla ympäri Suomen. Kun keskität tankkaukset ABC:lle, saat alennusta jopa 4 snt/litra."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki lähteistä:** Yksikään annetuista lähteistä ei tue artikkelin väitteitä jouluruokien alennusmyynneistä, hinnoista tai kauppiaiden kommenteista.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä ne käsittelevät eri aiheita.\n3. **Puuttuvat tiedot:** Lähteet keskittyvät S-ryhmän henkilöstöetuihin, yritysalennuksiin (S-Business) ja tasa-arvosuunnitelmiin. Ne eivät mainitse jouluruokia, K-ryhmän kauppoja tai tiettyjä tuotteita kuten kinkkuja tai rosollia.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki käsittelevät S-ryhmän organisaatiota ja etuohjelmia, mutta ne eivät liity uutisartikkelin aiheeseen.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Lähteet ovat täysin epärelevantteja uutisen sisällön suhteen. Artikkeli viittaa Taloussanomiin ja Iltalehteen, mutta näitä alkuperäisiä uutislähteitä ei ole annettu tarkistettavaksi. Tämän aineiston perusteella artikkelin luotettavuutta ei voida vahvistaa."
+    }
+  }
+}
