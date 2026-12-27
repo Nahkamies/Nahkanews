@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-iltalehti-esittelee-suomen-vaarallisimpien-alaikaisten",
+  "title": "Iltalehti esittelee Suomen vaarallisimpien alaikäisten tyttöjen hoitoyksikön",
+  "summary": "Iltalehti on päässyt harjoittamaan journalistista tarkastusta Suomessa sijaitsevassa suljetussa yksikössä, jossa hoidetaan hengenvaarallisina pidettyjä alaikäisiä tyttöjä. Artikkelissa kuvataan tiloja, joita ei ole aiemmin näytetty ulkopuolisille, ja nostetaan esiin erityisesti suljettu eristyshuone sekä se tosiasia, että yksikköön päätyneet viipyvät siellä usein vuosikausien ajan.",
+  "created_at": "2026-12-27T08:06:28Z",
+  "date": "2026-12-27",
+  "time": "09:10",
+  "published_at": "2026-12-27T09:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_b79be682.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "09:10",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291308340&src=rss",
+      "text": "Kotimaa Osasto 20 Suomessa on paikka, jossa hoidetaan hengenvaarallisia tyttöjä. Jos sinne päätyy, ei pois pääse vuosiin. Pääsimme tiloihin, joita ei ole ulkopuolisille koskaan aiemmin näytetty. Suljettu eristyshuone jätti sanattomaksi. Katri Koskinen Tänään klo 9:04 Lue myös Nämä vaarallisena pidetyt ihmiset matkustavat joka päivä yksin Suomenlinnan lautalla Kotimaa24.10. 16:15 Järkyttävä rikosepäily Savossa: Hoitaja raiskasi naista 2 vuotta Kotimaa14.9. 15:25 Potilas hyökkäsi hoitajan kimppuun sairaalan pihalla Kotimaa26.8. 19:07 Katin äiti joutui kesäkuussa sairaalaan – Tytär pitää nyt kouraisevan puheenvuoron vanhusten kohtelusta Kotimaa22.8. 11:01 Rahan tuhlaus voi kieliä sairaudesta – Diagnoosiin menee keskimäärin kahdeksan vuotta Mieli ja masennus1.7. 16:20",
+      "original_title": "Tänne päätyvät Suomen vaarallisimmat alaikäiset tytöt – Ovella lapsi kysyy yhden tietyn kysymyksen (Iltalehti)",
+      "file": "highfikotimaa_2026-12-27_b79be682.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti on taustoittava reportaasi, joka käyttää vahvaa latautunutta kieltä (\"järkyttävä\", \"jätti sanattomaksi\") ja sisältää toimittajan tulkintaa tilanteesta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti on taustoittava reportaasi, joka käyttää vahvaa latautunutta kieltä (\"järkyttävä\", \"jätti sanattomaksi\") ja sisältää toimittajan tulkintaa tilanteesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Turku Prison",
+        "url": "https://en.wikipedia.org/wiki/Turku_Prison"
+      },
+      {
+        "title": "Sauli Koskinen",
+        "url": "https://en.wikipedia.org/wiki/Sauli_Koskinen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomessa on paikka, jossa hoidetaan hengenvaarallisia tyttöjä.",
+        "Kyseisestä paikasta ei pääse pois vuosiin.",
+        "Toimittaja on päässyt tiloihin, joita ei ole aiemmin näytetty ulkopuolisille.",
+        "Tiloissa on suljettu eristyshuone."
+      ],
+      "queries": [
+        "hengenvaarallisten tyttöjen hoitopaikka Suomi",
+        "Suomen suljetut hoitoyksiköt tyttöjen hoito",
+        "toimittajan raportti suljetuista hoitotiloista Suomi",
+        "suljetut eristyshuoneet hoitopaikoissa Suomi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

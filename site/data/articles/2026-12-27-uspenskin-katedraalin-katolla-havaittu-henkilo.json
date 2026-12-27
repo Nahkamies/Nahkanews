@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-uspenskin-katedraalin-katolla-havaittu-henkilo",
+  "title": "Uspenskin katedraalin katolla havaittu henkilö jouluaattoiltana hämmentää",
+  "summary": "Helsingissä jouluaattoiltana noin kello seitsemän lukija havaitsi tuntemattoman henkilön liikkuvan Uspenskin katedraalin katolla ilman näkyviä turvavaljaita. Helsingin ortodoksinen seurakunta, pelastuslaitos ja poliisi ilmoittivat, ettei heillä ole tietoa tapahtumasta, eikä kirkossa ollut kyseisenä aikana käynnissä huoltotöitä tai tapahtumia.",
+  "created_at": "2026-12-27T08:08:57Z",
+  "date": "2026-12-27",
+  "time": "09:00",
+  "published_at": "2026-12-27T09:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_cd39b446.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "09:00",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291306575&src=rss",
+      "text": "Lukija kertoo olleensa perheensä kanssa kävelyllä jouluaattoiltana Helsingissä, kun hänen siskonsa huomasi liikettä Uspenskin katedraalin katolla.\nKello oli noin seitsemän illalla. Perhe odotteli kyytiä ja ihmetteli asiaa.\n– Mietittiin, että mitä tapahtuu, että tekeekö hän jotain töitä siellä. Hän vaikutti vain pyörivän ympyrää katolla, lukija kertoo.\n– Ajattelimme, että jos siellä on jokin tärkeä tapahtuma ja jotain korjattavaa, ja henkilö oli siksi katolla.\nLukijan mukaan vaikutti siltä, ettei katolla olleella henkilöllä ollut esimerkiksi turvavaljaita.\nHelsingin ortodoksisella seurakunnalla ei tapaninpäivään mennessä ollut tietoa tapahtuneesta. Seurakunnan viestinnän mukaan jouluaaton iltana kirkossa ei ollut enää tapahtumia tai henkilökuntaa. Kirkko oli suljettu. Seurakunnan mukaan kirkolla ei myöskään ollut käynnissä työ- tai huoltotehtäviä, jotka tapahtunutta selittäisivät.\nHelsingin pelastuslaitoksella ei ole ollut kuvaukseen sopivaa tehtävää tapahtuma-aikaan. Myöskään Helsingin poliisilla ei ollut tietoa asiasta.",
+      "original_title": "Näky Uspenskin katedraalin katolla hämmensi jouluna – siellä ei olisi pitänyt olla ketään (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-27_cd39b446.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti havainnosta ja toteaa faktat kysymällä vahvistusta asianosaisilta (seurakunta, pelastuslaitos ja poliisi).",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti havainnosta ja toteaa faktat kysymällä vahvistusta asianosaisilta (seurakunta, pelastuslaitos ja poliisi)."
+    },
+    "wikipedia": [
+      {
+        "title": "Uspenski Cathedral",
+        "url": "https://en.wikipedia.org/wiki/Uspenski_Cathedral"
+      },
+      {
+        "title": "Vantaa",
+        "url": "https://en.wikipedia.org/wiki/Vantaa"
+      },
+      {
+        "title": "Isoisänsilta",
+        "url": "https://en.wikipedia.org/wiki/Isois%C3%A4nsilta"
+      },
+      {
+        "title": "2024 Estlink 2 incident",
+        "url": "https://en.wikipedia.org/wiki/2024_Estlink_2_incident"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lukija havaitsi jouluaattoiltana noin kello 19 liikettä Uspenskin katedraalin katolla.",
+        "Lukijan mukaan katolla olleella henkilöllä ei näyttänyt olevan turvavaljaita.",
+        "Helsingin ortodoksinen seurakunta ilmoitti, ettei kirkossa ollut jouluaattoiltana tapahtumia, henkilökuntaa tai käynnissä olevia huoltotehtäviä.",
+        "Helsingin pelastuslaitoksella ei ollut kuvaukseen sopivaa tehtävää kyseisenä aikana.",
+        "Helsingin poliisilla ei ollut tietoa asiasta."
+      ],
+      "queries": [
+        "henkilö Uspenskin katedraalin katolla jouluaatto",
+        "Helsingin ortodoksinen seurakunta Uspenskin katedraali jouluaatto",
+        "Helsingin pelastuslaitos Uspenskin katedraali jouluaatto",
+        "Helsingin poliisi Uspenskin katedraali jouluaatto"
+      ],
+      "results": [
+        {
+          "title": "Erikoinen näky Helsingissä jouluaattona – henkilö liikkui ...",
+          "url": "https://www.is.fi/nopeat/2000012503966/",
+          "snippet": "6 minutes ago · Erikoinen näky Helsingissä jouluaattona – henkilö liikkui kirkon katolla Helsingissä jouluaattoiltana kävelyllä ollut perhe huomasi henkilön liikkuvan Uspenskin katedraalin katolla. Seurakunnan mukaan kirkko oli jo suljettu, eikä käynnissä ollut huoltotöitä."
+        },
+        {
+          "title": "Vigilia jouluaattona Uspenskin katedraalista - YouTube",
+          "url": "https://www.youtube.com/watch?v=hYlMhsIfZZg",
+          "snippet": "Vigilia jouluaattona Uspenskin katedraalista Helsingin ortodoksinen seurakunta 3.89K subscribers Subscribed"
+        },
+        {
+          "title": "IHME 2026 -joulukonsertit, 21.12.2026 - Uspenskin katedraali ...",
+          "url": "https://liveklassisk.com/fi/concerts/202612211800_ihme_2026_joulukonsertit",
+          "snippet": "6 days ago · 21.12.2026 - Uspenskin katedraali, Helsinki. Virittäydy joulun tunnelmaan IHME-joulukonserttien taianomaisessa tunnelmassa."
+        },
+        {
+          "title": "Uspenskin katedraalin joulukonsertteihin kaivattiin ...",
+          "url": "https://www.hos.fi/uspenskin-katedraalin-joulukonsertteihin-kaivataan-vapaaehtoisia/",
+          "snippet": "Dec 12, 2025 · 12.12.2025 - Joulukuussa Uspenskin katedraalissa järjestetään kymmenkunta konserttia. Vapaaehtoistia on ilmoittaunut mukaan niin runsaasti, että seurakunta sulkee haun ja kiittää kaikkia tehtävistä kiinnostuneita."
+        },
+        {
+          "title": "Uspenskin katedraalikuoron joulukonsertti 2023 - YouTubeVerkkolähetys: Joulupäivän liturgia Uspenskin katedraalista ...",
+          "url": "https://www.youtube.com/watch?v=quX8pQoYaqs",
+          "snippet": "May 7, 2026 · KRISTUS SYNTYY - KIITTÄKÄÄ!Ortodoksinen joulukonsertti joulun esijuhlan alkaessaUspenskin katedraalikuorojohtaa dir.cant. Varvara MerrasTaltioitu 20.12.2023 KuunteleKristus syntyy – kiittäkää! Lämpimästi tervetuloa seuraamaan joulupäivän liturgiaa suorana verkkolähetyksenä Uspenskin katedraalista Helsingistä. Palvelus on seurattavissa myös suoraan Helsingin ortodoksisen seurakunnan YouTube -kanavalla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähde 1 tukee artikkelin ydinsisältöä: perhe näki henkilön Uspenskin katedraalin katolla jouluaattoiltana, ja seurakunta vahvisti, ettei kirkossa ollut käynnissä huoltotöitä eikä se ollut auki.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet (2–5) käsittelevät konsertteja ja jumalanpalveluksia, mutta eivät tuo uutta tietoa itse katotapahtumasta. Alkuperäisessä artikkelissa mainitut poliisin ja pelastuslaitoksen tiedustelut puuttuvat muista lähteistä.\n4. **Lähteiden yhteneväisyys:** Lähde 1 on täysin yhtenevä artikkelin kanssa. Lähteet 2–5 ovat epäolennaisia uutisen faktantarkistuksen kannalta, sillä ne ovat vain yleisiä tiedotteita tai videoita.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava suhteessa saatavilla olevaan tietoon. Se perustuu lukijakertomukseen ja viranomaisten/seurakunnan vahvistuksiin, ja Lähde 1 vahvistaa uutisen pääkohdat. Kyseessä on tyypillinen havainto-uutinen, jossa ei ole löytynyt virallista selitystä tapahtumalle."
+    }
+  }
+}
