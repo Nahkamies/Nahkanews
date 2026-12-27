@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-steam-deckin-myynnin-arvioidaan-laskeneen-merkittavasti",
+  "title": "Steam Deckin myynnin arvioidaan laskeneen merkittävästi vuonna 2026",
+  "summary": "Boiling Steam -sivuston arvioiden mukaan Valven Steam Deckin myynti putosi vuonna 2026 noin 76 prosenttia, laskien 1,13 miljoonasta laitteesta noin 270 000 kappaleeseen. Luvut perustuvat Steamin myydyimpien tuotteiden listaukseen, eivät Valven omiin tilastoihin, joten niihin liittyy epävarmuutta. Myynnin romahduksen syinä pidetään toukokuussa tehtyjä huomattavia hinnankorotuksia OLED-malleihin sekä alkuvuoden saatavuusongelmia, joiden vuoksi laite oli useilla alueilla loppuunmyyty. Myynnin tulevaisuutta varjostaa muistien odotettu saatavuuden heikkeneminen vuonna 2027.",
+  "created_at": "2026-12-27T17:12:14Z",
+  "date": "2026-12-27",
+  "time": "18:10",
+  "published_at": "2026-12-27T18:10:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-27_ac3db9ce.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-27",
+      "time": "18:10",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3291430823&src=rss",
+      "text": "Steam Deckin suosio romahti kuluneena vuotena\nSteam Deckin myynti romahti arviolta 76 prosenttia vuonna 2026.\nValven Steam Deckin myynti on laskenut huomattavasti kuluvan vuoden aikana. Linux-pelaamiseen keskittyvä Boiling Steam arvioi, että Valve myi vuonna 2026 noin 270 000 Steam Deckiä, kun vuotta aiemmin määrä oli noin 1,13 miljoonaa. Arvion perusteella myynti putosi peräti 76 prosenttia.\nLuvut eivät perustu Valven julkaisemiin myyntitilastoihin, vaan Steam Deckin sijoitukseen Steamin viikoittaisella myydyimpien tuotteiden listalla. Arvioihin liittyy siksi huomattavaa epävarmuutta. Vuoden 2026 myyntimäärän arvioidaan olevan 200 000–340 000 laitetta ja vuoden 2025 määrän 900 000–1,4 miljoonaa. Lisäksi vuoden 2026 laskelma päättyy jo joulukuun 8. päivään.\nYhtenä mahdollisena syynä myynnin laskuun pidetään toukokuussa toteutettua hinnankorotusta. 512 gigatavun OLED-mallin hinta nousi Yhdysvalloissa 549 dollarista 789 dollariin ja teratavun mallin 649 dollarista 949 dollariin. Myös saatavuusongelmat ovat saattaneet vaikuttaa lukuihin ja laite oli alkuvuodesta loppuunmyyty useilla alueilla ja putosi keväällä hetkellisesti Steamin sadan myydyimmän tuotteen listalta.\nMyynnin tulevasta kehityksestä ei ole varmuutta, sillä muistien saatavuuden odotetaan heikkenevän entisestään vuonna 2027.",
+      "original_title": "Steam Deckin suosio romahti kuluneena vuotena (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-27_ac3db9ce.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti ulkopuolisen tahon tekemistä arvioista ja esittää mahdolliset syyt myynnin laskuun ilman kirjoittajan omia mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti ulkopuolisen tahon tekemistä arvioista ja esittää mahdolliset syyt myynnin laskuun ilman kirjoittajan omia mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Steam Deck",
+        "url": "https://en.wikipedia.org/wiki/Steam_Deck"
+      },
+      {
+        "title": "Valve",
+        "url": "https://en.wikipedia.org/wiki/Valve"
+      },
+      {
+        "title": "Steam distillation",
+        "url": "https://en.wikipedia.org/wiki/Steam_distillation"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Boiling Steam arvioi Valven myyneen vuonna 2026 noin 270 000 Steam Deckiä.",
+        "Boiling Steam arvioi Valven myyneen vuonna 2025 noin 1,13 miljoonaa Steam Deckiä.",
+        "Myyntiarviot perustuvat Steam Deckin sijoitukseen Steamin viikoittaisella myydyimpien tuotteiden listalla.",
+        "512 gigatavun OLED-mallin hinta nousi Yhdysvalloissa 549 dollarista 789 dollariin.",
+        "Teratavun OLED-mallin hinta nousi Yhdysvalloissa 649 dollarista 949 dollariin."
+      ],
+      "queries": [
+        "Boiling Steam Steam Deck sales forecast 2026",
+        "Boiling Steam Steam Deck sales forecast 2025",
+        "Boiling Steam Deck sales estimation methodology",
+        "Steam Deck 512GB OLED price increase USA",
+        "Steam Deck 1TB OLED price increase USA"
+      ],
+      "results": [
+        {
+          "title": "Steam Deck Sales Reportedly Collapse 76% in 2026 After ...",
+          "url": "https://finance.yahoo.com/technology/articles/steam-deck-sales-reportedly-collapse-180449923.html?fr=sycsrp_catchall",
+          "snippet": "23 hours ago · According to Boiling Steam, Steam Deck sales fell from an estimated 900,000–1.4 million units in 2025 to roughly 200,000–340,000 units in 2026. Boiling Steam places the midpoint at ..."
+        },
+        {
+          "title": "\"A Complete Disaster\": Boiling Steam estimates four-fold drop ...",
+          "url": "https://www.invenglobal.com/articles/30504/a-complete-disaster-boiling-steam-estimates-four-fold-drop-in-steam-deck-sales",
+          "snippet": "17 hours ago · Linux gaming site Boiling Steam estimated on December 21, 2026, that sales of Valve's Steam Deck handheld PC fell about four-fold in 2026 compared with 2025, following supply shortages and a price increase. In its year-end analysis, Boiling Steam put 2026 sales through December 8 at between 200,000 and 340,000 units, with a median of about 270,000."
+        },
+        {
+          "title": "Steam Deck Sales Fell of a Cliff in 2026 - Steam Deck HQ",
+          "url": "https://steamdeckhq.com/news/steam-deck-sales-low-in-2026/",
+          "snippet": "5 days ago · In 2025, for example, Boiling Steam estimated between 0.90m and 1.37m Steam Decks were sold, so it’s likely that just over a million were actually sold in 2025. So how are the sales figures looking for 2026 using the same methodology? In a word, poor. At best, in 2026, the Steam Deck is estimated to have sold just 340k units; at worst, only 200k."
+        },
+        {
+          "title": "Price Hikes Cause Steam Deck Sales To Plummet By 75%, With ...",
+          "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/",
+          "snippet": "1 day ago · Steam Deck sales plummet to 200,000-340,000 units in 2026, down 79% from 2025, with prices soaring to nearly $800 for the OLED model."
+        },
+        {
+          "title": "Steam Deck sales reportedly plunge 76% in 2026, with an ...",
+          "url": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html",
+          "snippet": "1 day ago · Valve has sold an estimated 270,000 Steam Deck units so far in 2026, down from about 1.13 million in 2025, according to Boiling Steam. The Linux gaming outlet points to supply shortages and May's ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetusta artikkelista:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia artikkelin väittämiä: myynnin romahdusta vuonna 2026, arvioituja määriä (200 000–340 000 kpl), vertailua vuoteen 2025 (n. 1,13 milj. kpl), 76 % laskua, laskentamenetelmää (Steam-lista), joulukuun 8. päivän katkaisupäivää sekä syitä (hinnankorotukset ja saatavuusongelmat).\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole. Lähde 4 mainitsee 79 % laskun, mutta artikkeli käyttää muiden lähteiden 76 % lukua.\n3. **Puutteet:** Artikkeli mainitsee vuoden 2027 muistien saatavuuden heikkenemisen, mitä ei mainita toimitetuissa katkelmissa. Toisaalta lähteet korostavat myynnin laskua \"nelinkertaiseksi\" tai \"katastrofaaliseksi\", mitä artikkeli kuvaa maltillisemmin.\n4. **Lähteiden yhtenevyys:** Lähteet ovat erittäin yhteneviä. Ne perustuvat kaikki samaan Boiling Steam -sivuston analyysiin ja toistavat samat lukuarvot.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava suhteessa annettuihin lähteisiin. Se on tiivistänyt tiedot tarkasti ja maininnut kriittisesti, että kyse on epävarmoista arvioista eikä Valven virallisista tilastoista.\n\n*Huomio: Tekstien aikajänne (vuosi 2026) viittaa siihen, että kyseessä on joko fiktiivinen skenaario tai tulevaisuuteen sijoittuva raportti.*"
+    }
+  }
+}

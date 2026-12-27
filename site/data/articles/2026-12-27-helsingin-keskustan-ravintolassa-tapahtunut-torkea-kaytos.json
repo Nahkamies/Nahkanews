@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-helsingin-keskustan-ravintolassa-tapahtunut-torkea-kaytos",
+  "title": "Helsingin keskustan ravintolassa tapahtunut törkeä käytös herätti ravintolapomon anteeksipyynnön",
+  "summary": "22-vuotias Ansku ja 25-vuotias Julia kokivat lauantai-iltana Helsingin keskustassa sijaitsevassa suosikkiravintolassa miesten törkeää käytöstä, johon kuului muun muassa ei-toivottua koskettelua. Tapaus oli niin vakava, että ravintolan johtaja pyysi tapahtuneesta anteeksi.",
+  "created_at": "2026-12-27T17:13:17Z",
+  "date": "2026-12-27",
+  "time": "18:05",
+  "published_at": "2026-12-27T18:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_2b8b45a0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291428016&src=rss",
+      "text": "Kotimaa ”Lopeta!” Helsingin keskustan suosikkiravintolasta liikkuu rajuja väitteitä. 22-vuotias Ansku ja 25-vuotias Julia viettivät siellä lauantai-illan. Järkyttäviä asioita tapahtui. ”Tunnen, kuinka miehen käsi kouraisee pakaraani hameen alta.” Tekijät (2) Tänään klo 18:00 Lue myös Menimme seksiristeilylle – Ruokapöydässä vaaleahiuksinen nainen teki asiansa täysin selväksi Kotimaa24.12. 20:00 Iidalle, 24, tarjottiin tippiä suuseksistä Kotimaa29.11. 20:00 Täällä Salon miehet vonkaavat naisia hävyttömästi Kotimaa27.6. 17:03 Nina, 35, lähti Helsingistä Leville bilettämään – Ilta sai iloisen käänteen: ”Rahamiehiä olivat selvästi” Kotimaa25.4. 18:58 ”Ai tytöt menee munajahtiin?” – Kolme naista lähti Leville, eivätkä he peittele nyt mitään Kotimaa11.4. 9:26",
+      "original_title": "Ansku, 22, ja Julia, 25, menivät helsin­kiläiseen kohubaariin – Miesten käytös oli niin törkeää, että ravintola­pomokin pyysi anteeksi (Iltalehti)",
+      "file": "highfikotimaa_2026-12-27_2b8b45a0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi konkreettisesta tapahtumasta ja henkilöiden kokemuksista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi konkreettisesta tapahtumasta ja henkilöiden kokemuksista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Pihla Viitala",
+        "url": "https://en.wikipedia.org/wiki/Pihla_Viitala"
+      },
+      {
+        "title": "Julia",
+        "url": "https://en.wikipedia.org/wiki/Julia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "22-vuotias Ansku ja 25-vuotias Julia viettivät lauantai-illan Helsingin keskustassa sijaitsevassa ravintolassa.",
+        "Ansku väittää, että mies kouraisi hänen pakaraansa hameen alta.",
+        "Ravintolan johtaja on pyytänyt anteeksi tapahtunutta."
+      ],
+      "queries": [
+        "Helsingin keskusta ravintola ahdistelu Ansku Julia",
+        "ravintola johtaja anteeksipyyntö ahdistelu Helsinki"
+      ],
+      "results": [
+        {
+          "title": "Noin kello 23.30 mies teki Julialle vakavia asioita ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/f960d32c-3fae-441f-8ec5-2692dda78139",
+          "snippet": "17 hours ago · Helsingin keskustan suosikkiravintolasta liikkuu rajuja väitteitä. 22-vuotias Ansku ja 25-vuotias Julia viettivät siellä lauantai-illan. Järkyttäviä asioita tapahtui. ”Tunnen, kuinka miehen käsi kouraisee pakaraani hameen alta.”"
+        },
+        {
+          "title": "Ravintola Jason | Ravintola Helsingin keskustassa",
+          "url": "https://www.ravintolajason.fi/",
+          "snippet": "Ravintola Jason on Michelin-palkitun Jari Vesivalon ensimmäinen täysin oma ravintola Helsingin keskustassa."
+        },
+        {
+          "title": "& Julia - Helsingin Kaupunginteatteri",
+          "url": "https://hkt.fi/esitykset/julia/",
+          "snippet": "Lontoon ja Broadwayn hurmanneen & Julia-musikaalin on kirjoittanut Emmy-palkitun komediasarjan Schitt’s Creek kirjoittaja David West Read ja musiikin on säveltänyt ruotsalainen popsuuruus Max Martin."
+        },
+        {
+          "title": "Brasa Ravintola – Parasta tai ei mitään - Brasa Ravintola",
+          "url": "https://brasa.fi/",
+          "snippet": "Brasa ravintolan avotuli roihuaa Helsingin sydämessä Senaatintorin historiallisessa miljöössä. Helppo tulla ja mukava olla!"
+        },
+        {
+          "title": "Kultá Kitchen & Bar - Ravintola Helsingin Bulevardilla - www ...",
+          "url": "https://www.kitchenkulta.fi/",
+          "snippet": "2 days ago · Kultá Kitchen & Bar on Lapland Hotels Bulevardin pohjoisen jylhyydestä, kauneudesta ja mauista inspiroitunut ravintola Helsingin keskustan syleilyssä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee lähes sanasta sanaan alkuperäisen artikkelin väitteitä Anskun (22) ja Julian (25) kokemuksista helsinkiläisessä ravintolassa sekä sitaattia pakaran kouraimisesta.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta alkuperäisen artikkelin väite ravintolapomon anteeksipyynnöstä ei saa tukea mistään annetuista lähteistä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu ravintolan nimi ja tarkka kellonaika (klo 23.30), jotka mainitaan tai vihjataan lähteissä (Lähde 1). Muut lähteet (2–5) ovat epärelevantteja mainoksia tai teatteriesityksiä, eivätkä ne tuo uutisarvoista tietoa.\n4. **Yhtenevyys:** Lähde 1 on täysin yhtenevä alkuperäisen tekstin kanssa. Muut lähteet eivät liity aiheeseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on sisällöltään luotettava suhteessa Lähde 1:een, mutta se on tyyliltään klikkiotsikoinen ja fragmentaarinen. Se vaikuttaa olevan kooste Iltalehden jutusta, mutta tekstissä on mukana myös muita epäliittyviä linkkejä/otsikoita, mikä heikentää sen journalistista rakennetta."
+    }
+  }
+}

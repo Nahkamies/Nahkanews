@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-varkauksia-joulupukin-pajakylassa-rovaniemen",
+  "title": "Varkauksia Joulupukin Pajakylässä Rovaniemen joulusesongin aikana",
+  "summary": "Lapin poliisilaitos tutkii varkauksia, joita tapahtui Rovaniemellä sijaitsevassa Pajakylässä joulun aikaan. Aatonaattona ulkomaalaisilta turisteilta varastettiin repuista käteistä ja luottokortteja, joilla tehtiin maksuja ulkomaille. Joulupäivänä yksi ulkomaalainen henkilö menetti vartioimatta jättämänsä laukun, ja tapauksen omaisuusvahinko oli noin 1 000 euroa. Poliisi muistuttaa suurissa ihmisjoukoissa olevan syytä varoa taskuvarkauksia.",
+  "created_at": "2026-12-27T17:07:11Z",
+  "date": "2026-12-27",
+  "time": "18:40",
+  "published_at": "2026-12-27T18:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_9746e09f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "18:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291436599&src=rss",
+      "text": "Ulkomaalaisilta turisteilta varastettiin joulun aikaan tavaraa Joulupukin Pajakylässä, tiedottaa Lapin poliisilaitos.\nUlkomaalaiset turistit vierailivat aatonaattona Rovaniemellä sijaitsevassa Pajakylässä.\nJouluaattona he ilmoittivat poliisille, että heidän repuistaan oli anastettu luottokortit sekä käteistä rahaa. Luottokorteilla oli tehty maksuja ulkomaille. Poliisi tutkii tapausta varkautena.\nJoulupäivänä ulkomaalainen henkilö puolestaan ilmoitti poliisille, että hän oli jättänyt Pajakylässä laukkunsa hetkeksi vartioimatta, minkä jälkeen se oli hävinnyt. Omaisuusvahinko oli noin 1 000 euroa.\nPoliisi varoitti aiemmin, että joulusesongin aikaan suurissa ihmisjoukoissa on syytä olla tarkkana taskuvarkauksien varalta.",
+      "original_title": "Varkaat iskivät Joulupukin Pajakylässä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-27_9746e09f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Santa Claus Village",
+        "url": "https://en.wikipedia.org/wiki/Santa_Claus_Village"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ulkomaisilta turisteilta varastettiin tavaraa Joulupukin Pajakylässä joulun aikaan.",
+        "Aatonaatona vieraillut ryhmä ilmoitti jouluaattona luottokorttien ja käteisen anastuksesta repuistaan.",
+        "Varastetuilla luottokorteilla oli tehty maksuja ulkomaille.",
+        "Joulupäivänä ulkomaalainen henkilö ilmoitti laukkunsa hävinneen Pajakylässä.",
+        "Joulupäivän laukkurevun omaisuusvahinko oli noin 1 000 euroa."
+      ],
+      "queries": [
+        "varkaudet Joulupukin Pajakylässä joulun aikaan",
+        "luottokorttien ja käteisen anastukset Joulupukin Pajakylässä",
+        "varastetut luottokortit ulkomaiset maksut Pajakylä",
+        "laukkurevö Joulupukin Pajakylässä joulupäivänä"
+      ],
+      "results": [
+        {
+          "title": "Turisteilta varastettiin rahaa ja luottokortteja Joulupukin ...",
+          "url": "https://www.lapinkansa.fi/turisteilta-varastettiin-rahaa-ja-luottokortteja-j/13827016",
+          "snippet": "17 hours ago · Ulkomaalaiset turistit joutuivat varkauden kohteeksi Joulupukin Pajakylässä Rovaniemellä joulun aikaan. Ensimmäisessä tapauksessa turistit ilmoittivat jouluaattona Rovaniemen poliisilaitoksella, että heidän repuistaan oli varastettu luottokortteja ja käteistä rahaa keskiviikkona 23. joulukuuta."
+        },
+        {
+          "title": "Usein kysytyt kysymykset - Joulupukin Pajakylä",
+          "url": "https://santaclausvillage.info/fi/info-ja-vinkit/usein-kysytyt-kysymykset/",
+          "snippet": "Voiko Joulupukin Pajakylässä lennättää dronea? Joulupukin pajakylän ja napapiirin alue sijaitsevat Rovaniemen lentoaseman läheisyydessä. Aina kun etäisyytesi lentoasemasta on pienempi kuin 5 km, tarvitset lentämiseen luvan kyseisen lentoaseman lennonjohdolta."
+        },
+        {
+          "title": "Joulupukin Pajakylä joutuu poliisin tehovalvontaan",
+          "url": "https://www.verkkouutiset.fi/a/joulupukin-pajakyla-joutuu-poliisin-tehovalvontaan/",
+          "snippet": "Nov 25, 2026 · Yhteispartion voi tavata valvontatehtävissä myös Rovaniemellä sijaitsevassa Joulupukin Pajakylässä. – Lähdimme tällä talvisesongilla tehostamaan toimintaa lentoasemilla ennustetun matkailijoiden määrän lisääntymisen vuoksi, kommentoi Lapin poliisilaitoksen Valvonta- ja hälytyssektorin komisario Jukka-Pekka Salmela tiedotteessa."
+        },
+        {
+          "title": "Kuinka pääset Pajakylään - Joulupukin Pajakylä",
+          "url": "https://santaclausvillage.info/fi/info-ja-vinkit/kuinka-paaset-pajakylaan/",
+          "snippet": "Voit tavata Joulupukin ja ylittää taianomaisen Napapiirin vuoden jokaisena päivänä Joulupukin Pajakylässä Rovaniemellä. Rovaniemi on Lapin pääkaupunki ja Joulupukin virallinen kotikaupunki."
+        },
+        {
+          "title": "Joulupukin verotus - vero.fi",
+          "url": "https://www.vero.fi/henkiloasiakkaat/verokortti-ja-veroilmoitus/tulot/ansiotulot/joulupukin-verotus/",
+          "snippet": "Nov 30, 2026 · Joulupukille maksettu korvaus on yleensä työkorvausta, ei palkkaa. Näiden ohjeiden avulla hoidat veroasiat oikein, jos olet tilannut joulupukin yksityishenkilönä tai yrityksen puolesta – tai olet itse joulupukki. Yksityishenkilö maksaa joulupukille korvausta Sinun ei tarvitse toimittaa ennakonpidätystä joulupukille maksamastasi korvauksesta, jos maksat samalle henkilölle enintään ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee väittämää ulkomaalaisilta turisteilta varastetuista luottokorteista ja käteisestä Rovaniemen Pajakylässä joulun aikaan. Myös ajankohta (ilmoitus jouluaatona, varkaus 23.12.) täsmää.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta vain Lähde 1 vahvistaa osan tiedoista.\n3. **Puuttuva tieto:** Muut lähteet eivät mainitse joulupäivän laukkavarkautta (1 000 € vahinko), ulkomaisia maksuja tai poliisin yleistä varoitusta taskuvarkauksista. Lähde 3 mainitsee poliisin tehovalvonnan alueella, mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne käsittelevät eri aiheita (varkaus, drone-säännöt, valvonta, matkailutiedot ja verotus). Vain Lähde 1 liittyy uutiseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä sen keskeisimmät tiedot täsmäävät Lähde 1:n kanssa. Koska Lähde 1 on vain katkelma, se ei kata kaikkia yksityiskohtia, mutta ei myöskään kumoa niitä. Artikkeli on todennäköisesti kooste poliisin tiedotteesta."
+    }
+  }
+}

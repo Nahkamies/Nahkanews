@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-cafe-korvari-valittu-helsingin-parhaaksi-kahvilaksi",
+  "title": "Café Korvari valittu Helsingin parhaaksi kahvilaksi lukijaäänestyksessä",
+  "summary": "Helsingin Uutisten joulukuussa järjestetyssä lukijaäänestyksessä Töölön Café Korvari nousi kaupungin parhaaksi kahvilaksi, erityisesti puustien laadun ansiosta. Toiseksi sijoittui Vuosaaren Villa Ullas ja kolmanneksi Jätkäsaaren 18 grams. Jaetulle neljännelle sijalle päätyivät Helsinginkadun Meli Cafe & Bakery sekä Mikonkadun Roasberg. Äänestäjät kiittelivät voittajia muun muassa tuoreista leivonnaisista, korkealaatuisesta kahvista, lämpimästä palvelusta ja viihtyisästä tunnelmasta.",
+  "created_at": "2026-12-27T17:02:36Z",
+  "date": "2026-12-27",
+  "time": "19:00",
+  "published_at": "2026-12-27T19:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-27_534000bc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3291440478&src=rss",
+      "text": "Helsingin Uutisten lukijat valitsivat kaupungin 20 parasta kahvilaa.\nKuuntele juttu\nTöölön Stenbäckinkadulla sijaitseva Café Korvari on Helsingin Uutisten Helsingin paras kahvila 2026 -kilpailun voittaja. Valinta tehtiin joulukuussa järjestetyn lukijaäänestyksen perusteella.\n– Mehukkaimmat puustit ehdottomasti! HU:n lukija perustelee valintaansa.\nÄänestyksessä toiseksi tuli Vuosaaren Villa Ullas ja toiseksi Jätkäsaaren 18 grams.\n– Ehdottomasti Stadin parhaimmat ja tuoreimmat pullat! Lisäksi kahvila antaa nuorille mahdollisuuden päästä kokeilemaan työelämää, Villa Ullasta kommentoidaan.\n– 18 gramsissa suhtaudutaan kahviin intohimolla ja kunnioituksella. Kahvilassa on mitä mainioin tunnelma ja palvelu on lämmintä ja ystävällistä joten siellä on ilo vierailla joka kerta.\nJaetulle neljännelle tilalle tulivat Helsinginkadun Meli Cafe & Bakery ja Mikonkadun Roasberg.\n– Ihanat leivät, superhyvät munkit ja kahvit. Aurinkoinen palvelu, Meliä kiitellään.\nRoasberg sai äänestäjiltä vuolaita kehuja.\n– Paras ja mukavin henkilökunta joka ottaa huomioon kaikki lämpimästi. Paikka huokuu rentoa fiilistä ja täällä kokee olevansa oikeasti osa paikkaa Eli täällä asiakas helposti saa tuntea olevansa läsnä. Myös täällä on paljon vaihtuvia maalauksia eri taiteilijoilta eri kuukausi.\nLue äänestyksen voittajasta, Café Korvarista lisää tästä jutusta.",
+      "original_title": "\"Mehukkaimmat puustit!\" –nämä 20 kahvilaa ovat Helsingin ehdotonta kärkeä (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-27_534000bc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti lukijaäänestyksen tuloksista ja lainaa äänestäjien perusteluja ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti lukijaäänestyksen tuloksista ja lainaa äänestäjien perusteluja ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ulla Irina Rossek",
+        "url": "https://en.wikipedia.org/wiki/Ulla_Irina_Rossek"
+      },
+      {
+        "title": "Grams (search)",
+        "url": "https://en.wikipedia.org/wiki/Grams_(search)"
+      },
+      {
+        "title": "Angelo Meli",
+        "url": "https://en.wikipedia.org/wiki/Angelo_Meli"
+      },
+      {
+        "title": "Helsingin Uutiset",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Uutiset"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Uutiset järjesti lukijaäänestyksen Helsingin parhaasta kahvilasta vuonna 2026.",
+        "Café Korvari voitti kyseisen lukijaäänestyksen.",
+        "Vuosaaren Villa Ullas ja Jätkäsaaren 18 grams sijoittuivat äänestyksessä toisiksi.",
+        "Helsinginkadun Meli Cafe & Bakery ja Mikonkadun Roasberg sijoittuivat jaetulle neljännelle sijalle.",
+        "Äänestys järjestettiin joulukuussa."
+      ],
+      "queries": [
+        "Helsingin Uutiset paras kahvila lukijaäänestys 2026",
+        "Café Korvari Helsingin parhaat kahvilat 2026",
+        "Villa Ullas 18 grams kahvilaäänestys 2026",
+        "Meli Cafe & Bakery Roasberg sijoitus 2026"
+      ],
+      "results": [
+        {
+          "title": "Helsingin kahvilat jotka kannattaa kokea vuonna 2026 - Time Out",
+          "url": "https://www.timeout.com/fi/helsinki/ravintolat/helsingin-parhaat-kahvilat",
+          "snippet": "Tässä ne ovat: Helsingin parhaat kahvilat vuonna 2026! Olemme valinneet listalle Helsingin kahviloita monenlaisilla kriteereillä: yksissä kahvi on poikkeuksellisen hyvää, toisissa ..."
+        },
+        {
+          "title": "Kahvila Korvari on kuin suoraan Kaurismäen elokuvasta | Avec",
+          "url": "https://avecmedia.fi/aromi/helsingin-parhaaksi-aanestetty-kahvila-on-kuin-suoraan-kaurismaen-elokuvasta-yrittaja-on-pitanyt-korvaria-jo-36-vuotta/",
+          "snippet": "6 days ago · Töölössä sijaitseva Café Korvari on Helsingin Uutisten järjestämän Helsingin paras kahvila 2026 -kilpailun voittaja. Valinta tehtiin lukijaäänestyksen perusteella. Café Korvari sai 15 prosenttia annetuista äänistä. Kahvilan omistaja, 72-vuotias Juha Holm on mielissään voitosta. Hän ..."
+        },
+        {
+          "title": "Etusivu :: Café Korvari",
+          "url": "https://www.cafekorvari.fi/",
+          "snippet": "Café Korvari • Stenbäckinkatu 12, 00250 Helsinki • Avoinna ma-to 6–16, pe 6–14, la 7–16 • puh. 040-5282805 • cafekorvari@gmail.com Sijaitsemme kävelymatkan päässä seuraavista kohteista:"
+        },
+        {
+          "title": "Helsingin parhaat kahvilat | Helsinkian",
+          "url": "https://helsinkian.life/fi/kokemukset/2026/helsingin-parhaat-kahvilat",
+          "snippet": "Tutustu Helsingin parhaisiin kahviloihin: minimalistisista paahtimokahviloista tunnelmallisiin korttelikahviloihin. Löydä paikallisten suosikit, herkulliset leivonnaiset, laadukas erikoiskahvi ja viihtyisimmät paikat aamiaiselle, brunssille tai rauhalliselle kahvihetkelle."
+        },
+        {
+          "title": "\"Mehukkaimmat puustit!\" –nämä 20 kahvilaa ovat Helsingin ...",
+          "url": "https://www.helsinginuutiset.fi/paikalliset/10063016",
+          "snippet": "17 hours ago · Töölön Stenbäckinkadulla sijaitseva Café Korvari on Helsingin Uutisten Helsingin paras kahvila 2026 -kilpailun voittaja. Valinta tehtiin joulukuussa järjestetyn lukijaäänestyksen perusteella. – Mehukkaimmat puustit ehdottomasti! HU:n lukija perustelee valintaansa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 5 tukevat väittämää, että Café Korvari voitti Helsingin Uutisten \"Helsingin paras kahvila 2026\" -kilpailun lukijaäänestyksessä. Lähde 3 vahvistaa kahvilan sijainnin Stenbäckinkadulla.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa on looginen virhe sijoituksissa: sekä Villa Ullas että 18 grams on merkitty toisiksi.\n3. **Puutteet:** Lähde 2 mainitsee tarkempia tietoja, kuten voittajan saaman ääniosuuden (15 %) ja omistaja Juha Holmin, joita alkuperäisessä artikkelissa ei ole.\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Lähde 5 on lähes identtinen alkuperäisen artikkelin kanssa. Lähteet 1 ja 4 ovat yleisiä suosituslistauksia, jotka eivät suoraan vahvista tai kumoa äänestystuloksia, mutta tukevat aihepiiriä.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava, sillä sen keskeisimmät väittämät (voittaja ja kilpailun järjestäjä) löytyvät muista lähteistä. Tekstissä on kuitenkin huolimaton kirjoitusvirhe sijoitusten kohdalla, mikä viittaa kiireiseen editointiin."
+    }
+  }
+}

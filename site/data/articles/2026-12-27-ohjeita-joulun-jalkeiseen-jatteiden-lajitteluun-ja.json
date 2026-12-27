@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-ohjeita-joulun-jalkeiseen-jatteiden-lajitteluun-ja",
+  "title": "Ohjeita joulun jälkeiseen jätteiden lajitteluun ja ruokahävikin välttämiseen",
+  "summary": "Helsingin seudun ympäristöpalvelut muistuttaa joulun jälkeisestä oikeaoppisesta lajittelusta, jossa lahjapaperit, narut ja rikkinäiset koristeet kuuluvat sekajätteeseen ja sähkölaitteet SER-keräykseen. Konvehtien kääreet lajitellaan materiaalin mukaan muoviin, kartonkiin tai metalliin, ja alumiinikääreen tunnistaa rypistystestillä. Metallinkeräykseen kuuluvat myös tuikkukuoret ja alumiinivuoat, kun taas paistorasva tulee joko jähmettyneenä biojätteeseen tai nestemäisenä suljettuna sekajätteeseen. Ruokahävikin välttämiseksi yli jääneet jouluruoat suositellaan pakastettavaksi tai hyödynnettäväksi uusissa aterioissa.",
+  "created_at": "2026-12-27T17:09:55Z",
+  "date": "2026-12-27",
+  "time": "18:20",
+  "published_at": "2026-12-27T18:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_8f4542d4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "18:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291432052&src=rss",
+      "text": "Jouluna kotiin voi kertyä suurikin kasa jätettä paitsi joululahjojen avaamisesta, myös esimerkiksi jouluruoista ja rikkinäisistä koristeista.\nJätteet on hyvä muistaa joulunakin lajitella oikein. Ohjeita lajitteluun kerrotaan Helsingin seudun ympäristöpalveluiden nettisivuilla.\nYleisiä roskia ovat lahjapaperit ja -narut, jotka kuuluvat sekajätteeseen. Samaan syssyyn voi heittää kynttilänjämät ja rikkinäiset koristeet, kuten joulukuusen pallot.\nOn hyvä muistaa, että rikkoutuneet valosarjat ja sähkökyntteliköt ovat sähkölaiteromua. Ne voi viedä SER-keräykseen tai Sortti-asemalle.\nJoulukalenteri puolestaan joutaa kartonginkeräykseen, samoin tyhjäksi syöty konvehtirasia.\nKonvehtien kääreet voivat olla muovia tai paperia, jolloin ne lajitellaan muovipakkaus- tai kartonginkeräykseen. Sen sijaan alumiiniset kääreet lajitellaan metalliin.\nKääreen materiaalin voi päätellä yksinkertaisella rypistystestillä. Rypistäessä alumiininen kääre jää pieneen myttyyn. Se myös repeää helposti.\nMetallinkeräykseen kuuluvat myös tuikkukynttilän alumiinikuoret, joululaatikoisen alumiinivuoat sekä paistofoliot.\nEräs sudenkuoppa on joulukinkun paistorasva. Sitä ei saa koskaan kaataa lavuaariin tai vessanpönttöön.\nRasvan voi lajitella jähmettyneenä biojätteseen. Jos rasva on juoksevaa, sen voi sulkea maitopurkkiin tai muovirasiaan ja lajitella sekajätteeseen.\nJoulupöydästä saattaa jäädä yli ruokia. Niitä voi esimerkiksi pakastaa tai käyttää uusissa aterioissa ruokahävikin välttämiseksi.",
+      "original_title": "Joulusuklaiden kääreissä piilee virheen vaara (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-27_8f4542d4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen opas, joka antaa käytännön ohjeita jätteiden lajitteluun ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen opas, joka antaa käytännön ohjeita jätteiden lajitteluun ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Lahjapaperit, -narut, kynttilänjämät ja rikkinäiset koristeet kuuluvat sekajätteeseen.",
+        "Rikkoutuneet valosarjat ja sähkökyntteliköt ovat sähkölaiteromua, jotka viedään SER-keräykseen tai Sortti-asemalle.",
+        "Joulukalenterit ja tyhjät konvehtirasiat kuuluvat kartonginkeräykseen.",
+        "Alumiiniset konvehtikääreet, tuikkukynttilöiden alumiinikuoret, alumiinivuoat ja paistofoliot kuuluvat metallinkeräykseen.",
+        "Jähmettynyt paistorasva lajitellaan biojätteeseen ja juokseva rasva suljettuna astiana sekajätteeseen."
+      ],
+      "queries": [
+        "lahjapaperit narut kynttilänjämät jätehuolto",
+        "sähkökyntteliköt SER-keräys Sortti-asema",
+        "joulukalenterit konvehtirasiat kartonginkeräys",
+        "alumiiniset konvehtikääreet metallinkeräys",
+        "paistorasvan lajittelu biojäte sekajäte"
+      ],
+      "results": [
+        {
+          "title": "Joulukonvehdit ja konvehtirasiat - Fazer.com",
+          "url": "https://www.fazer.com/fi/tuotteet/joulu/joulukonvehdit-ja-konvehtirasiat/",
+          "snippet": "Fazerin joulukonvehdit ja konvehtirasiat sopivat juhlapöytään ja lahjaksi. Valikoimassa myös laktoosittomia ja vegaanisia joulukonvehteja. Tutustu ja tilaa!"
+        },
+        {
+          "title": "Taidejoulukalenterit ja joulukalenterikortit | Museoshop",
+          "url": "https://museoshop.fi/collections/joulukalenterit",
+          "snippet": "Aloita taidejoulu jo joulukuun ensimmäisestä päivästä. Löydä kauniit joulukalenterit, taideaiheiset joulukalenterikortit ja joulukalenterikynttilä."
+        },
+        {
+          "title": "Joulukalenterit 2026 – Suomikauppa.fi",
+          "url": "https://suomikauppa.fi/collections/joulukalenterit",
+          "snippet": "Joulukalenterit 2026 Konvehtirasiat ja joulusuklaat Marmeladit ja joulukarkit Glögi ja joulun juomat Piparit ja keksit"
+        },
+        {
+          "title": "CandyKing Irtokarkit joulukalenteri 600g | K-Ruoka VerkkokauppaJoulukalenterit – PutinkiJoulukalenterikortit – PutinkiKartonkinen joulukalenteri – näin tilaat onnistuneen ...",
+          "url": "https://www.k-ruoka.fi/kauppa/tuote/candyking-irtokarkit-joulukalenteri-600g-6420256437131",
+          "snippet": "CandyKing Irtokarkit joulukalenterissa on 24 luukkua irtokarkkihyllyn herkullisimpia suosikkeja joulunodotukseen. Kalenterissa puolet luukuista sisältää suklaisia makeisia. Lisäksi luukuista paljastuu herkullisia hedelmäkarkkeja, sopivan kirpeitä karkkeja, salmiakkia, lakritsia ja pehmeitä vaahtokarkkeja. Joulunodotuksen herkutteluhetken voi jakaa perheenjäsenen kanssa, sillä jokainen ... Englantilaiset joulukalenterit The Art Filelta ja Roger la Bordelta sekä hollantilaiselta Quirelta, vievät s"
+        },
+        {
+          "title": "Joulukalenterit – Putinki",
+          "url": "https://putinki.fi/collections/joulukalenterit",
+          "snippet": "Englantilaiset joulukalenterit The Art Filelta ja Roger la Bordelta sekä hollantilaiselta Quirelta, vievät sinut satumaisiin kaupunkeihin, joulun ihmemaahan, kissojen ja koirien jouluun sekä keskelle talvista metsää, jossa eläimet valmistautuvat joulun viettoon. Nämä suloiset ja yksityiskohtia täynnä olevat joulukalenterit ovat täydellinen valinta luomaan joulun odotukseen juuri ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väitteitä. Lähteet ovat kaupallisia tuotekuvauksia (konvehdit, kalenterit), kun taas artikkeli käsittelee jätteiden lajittelua.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele lajittelua tai materiaaleja.\n3. **Puutteet:** Artikkelista puuttuu lähteissä mainittu tuotevalikoima (esim. vegaaniset konvehdit, taidekalenterit). Tämä ei kuitenkaan ole merkittävää, sillä artikkelin tarkoitus on antaa kierrätysohjeita, ei markkinoida tuotteita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki liittyvät joulutuotteiden myyntiin.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat täysin eri aihepiiriä (myynti vs. kierrätys) kuin artikkeli. Artikkeli itsessään vaikuttaa loogiselta opas-tekstiltä, mutta annetut verkkolähteet eivät tarjoa sille faktapohjaa.\n\n**Huomio:** Alkuperäisen artikkelin otsikko (\"Joulusuklaiden kääreissä piilee virheen vaara\") on harhaanjohtava, sillä teksti on neutraali lajitteluopas, ei varoitus vaarasta."
+    }
+  }
+}
