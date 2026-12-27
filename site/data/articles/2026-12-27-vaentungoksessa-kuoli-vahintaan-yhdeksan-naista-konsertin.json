@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-vaentungoksessa-kuoli-vahintaan-yhdeksan-naista-konsertin",
+  "title": "Väentungoksessa kuoli vähintään yhdeksän naista konsertin yhteydessä Kamerunissa",
+  "summary": "Kamerunin pääkaupungissa Yaoundessa järjestetyn ranskalaisen räppäri Tiakolan stadionkonsertin yhteydessä tapahtunut väentungos johti lauantaina vähintään yhdeksän nuoren naisen kuolemaan. Onnettomuus tapahtui stadionin sisäänkäynnillä, kun odotettua suurempi ihmismäärä aiheutti paniikin ja työnnön jonossa. Kuolonuhrien määrän uskotaan mahdollisesti vielä nousevan.",
+  "created_at": "2026-12-27T09:02:13Z",
+  "date": "2026-12-27",
+  "time": "10:55",
+  "published_at": "2026-12-27T10:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-27_20f6e2ce.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-27",
+      "time": "10:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291331224&src=rss",
+      "text": "Kamerunissa ainakin yhdeksän nuorta naista kuoli väentungoksessa ennen stadionkonsertin alkua lauantaina. Ranskalaisen räppärin Tiakolan oli määrä esiintyä maan pääkaupungissa Yaoundessa sijaitsevalla stadionilla.\nKamerunilaisen ministerin mukaan tungos oli syntynyt stadionin sisäänkäynnille. Konserttiin odotettiin 15 000:ta ihmistä, mutta todellinen tulijoiden määrä oli ilmeisesti suurempi.\nStadionin henkilökunnan jäsen kertoi uutistoimisto AFP:lle, että ihmisiä oli pyydetty muodostamaan jono, mutta nämä olivat alkaneet työntää ja töniä toisiaan. Stadionin ulkopuolella tapahtumia seuranneet kertoivat, että ovella oli syntynyt paniikki.\nKuolonuhrien määrä saattaa vielä nousta.",
+      "original_title": "Naisia kuoli väentungoksessa ennen konsertin alkua Kamerunissa (Yle)",
+      "file": "highfiulkomaat_2026-12-27_20f6e2ce.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimiston ja viranomaisten tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimiston ja viranomaisten tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tiakola",
+        "url": "https://en.wikipedia.org/wiki/Tiakola"
+      },
+      {
+        "title": "Yaoundé",
+        "url": "https://en.wikipedia.org/wiki/Yaound%C3%A9"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kamerunissa kuoli ainakin yhdeksän nuorta naista väentungoksessa lauantaina.",
+        "Tungos tapahtui Yaoundessa sijaitsevalla stadionilla ennen räppäri Tiakolan konserttia.",
+        "Konserttiin odotettiin 15 000 ihmistä, mutta tulijoiden määrä oli ilmeisesti suurempi.",
+        "Kamerunilaisen ministerin mukaan tungos syntyi stadionin sisäänkäynnille.",
+        "Stadionin henkilökunnan jäsen kertoi AFP:lle, että ihmiset alkoivat työntää ja töniä toisiaan jonossa."
+      ],
+      "queries": [
+        "Cameroon crowd crush Yaoundé stadium",
+        "Tiakola concert Yaoundé deaths",
+        "Tiakola Cameroon concert attendance",
+        "Cameroon minister Yaoundé stadium stampede",
+        "AFP Tiakola concert crowd crush report"
+      ],
+      "results": [
+        {
+          "title": "Yaoundé stadium disaster - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yaoundé_stadium_disaster",
+          "snippet": "On 24 January 2022, at least eight people were killed in a crowd crush at the south entrance of Olembe Stadium in Yaoundé, Cameroon. The incident occurred as fans were attempting to enter the arena to watch a football match between Cameroon and the Comoros at the 2021 Africa Cup of Nations. [1][2]"
+        },
+        {
+          "title": "Nine people killed in crush at Cameroon stadium before ... - BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "snippet": "4 hours ago · At least nine people are thought to have died in a crowd crush before a stadium concert in Cameroon. The incident happened on Saturday night at the Ngoa-Ekelle military stadium in the capital ..."
+        },
+        {
+          "title": "Cameroon concert crush kills nine women in Yaounde | The ...",
+          "url": "https://www.straitstimes.com/world/nine-women-killed-in-crowd-crush-before-french-rappers-show-in-cameroon",
+          "snippet": "9 hours ago · Nine women killed in crowd crush at French rapper Tiakola’s concert in Yaoundé, Cameroon Read more at straitstimes.com."
+        },
+        {
+          "title": "Tiakola concert in Cameroon: Nine women killed in crowd crush",
+          "url": "https://gulfnews.com/world/africa/nine-women-killed-in-crowd-crush-before-french-rapper-tiakolas-cameroon-concert-1.500797119",
+          "snippet": "9 hours ago · Yaoundi: At least nine women were crushed to death as crowds entered a stadium in Cameroon's capital where a French rapper was set to perform on Saturday, according to the country's state broadcaster."
+        },
+        {
+          "title": "People killed in crush at Cameroon stadium before Tiakola ...",
+          "url": "https://au.news.yahoo.com/people-killed-crush-cameroon-stadium-041237260.html",
+          "snippet": "9 hours ago · A number of people have died in a crowd crush before a stadium concert in Cameroon, local officials say. The incident happened on Saturday night at the military stadium in the capital Yaoundé ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2, 3, 4 ja 5 tukevat väitteitä yhdeksästä kuolleesta naisesta, tapahtumapaikkaa (Yaoundé), ajankohtaa (lauantai) ja esiintyjää (ranskalainen räppäri Tiakola).\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja tuoreiden lähteiden (2–5) kanssa. Lähde 1 viittaa vuoden 2022 jalkapallo-otteluun, joka on eri tapahtuma.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita stadionin nimeä (Ngoa-Ekelle military stadium), joka esiintyy lähteissä 2 ja 5.\n4. **Lähteiden yhtenevyys:** Lähteet 2–5 ovat keskenään yhteneviä ja käsittelevät samaa konserttitragediaa. Lähde 1 on täysin eri tapahtumasta, mikä voi johtua hakutulosten samankaltaisuudesta (stadiononnettomuus Kamerunissa).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se vastaa tarkasti useimpien riippumattomien lähteiden (BBC, Straits Times) raportointia.\n\n**Huomio:** Lähde 1 on irrelevantti tämän tapauksen kannalta."
+    }
+  }
+}

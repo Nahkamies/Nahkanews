@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-kenraali-jarmo-lindberg-hammastyi-venajan-vastauksesta",
+  "title": "Kenraali Jarmo Lindberg hämmästyi Venäjän vastauksesta Pyhäjärvellä alasammuttuun ohjukseen",
+  "summary": "Kansanedustaja ja kenraali evp Jarmo Lindberg totesi Ylen lähetyksessä hämmästyneensä siitä, että Venäjä vastasi rajavartiolaitoksen kysymykseen Pyhäjärvellä alasammutun H-101-risteilyohjuksen tyypistä, sillä Venäjä ei yleensä kommentoi rajaloukkauksia. Vaikka Kremlin tiedottaja Dmitri Peskov totesi ohjuksen voineen lentää Suomeen ”mistä tahansa” ja presidentti Alexander Stubb piti ohjusta erittäin todennäköisesti venäläisenä, Venäjä on sittemmin pysynyt hiljaa ja Peskov ilmoitti jouluaattona pidättäytyvänsä kommenteista tutkinnan ajan.",
+  "created_at": "2026-12-27T09:05:53Z",
+  "date": "2026-12-27",
+  "time": "10:25",
+  "published_at": "2026-12-27T10:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_6163116e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "10:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291325383&src=rss",
+      "text": "Kansanedustaja, ilmavoimien kenraali evp Jarmo Lindberg (kok) totesi Ylen erikoislähetyksessä, että on tavallista, ettei Venäjä kommentoi ilmatila- tai rajaloukkauksia.\n– Nyt tässä on sellaisia tiedonmurusia ollut, että rajavartiolaitos on ollut yhteydessä Venäjään ja on esittänyt sarjan kysymyksiä, joista ensimmäiseen, eli tähän ohjustyyppiin, Venäjältä on tullut vastaus, Lindberg sanoo.\n– Hieman hämmästyin, koska yleensä sieltä ei tule yhtään mitään. Nyt sitten pyritään jatkamaan dialogia. Mutta periaate Venäjällä on se, että he eivät ole koskaan kommentoineet näitä.\nPyhäjärvellä alasammuttu venäläinen risteilyohjus on mallia H-101.\nVenäjä on pysynyt hiljaa Suomeen suuntautuneesta riesteilyohjuksesta.\nTorstaina Kremlin tiedottaja Dmitri Peskov kommentoi, että Suomeen keskiviikkona päätynyt ohjus on voinut lentää maahan ”mistä tahansa”.\nPerjantaina tiedostustilaisuudessa presidentti Alexander Stubb sanoi, että ohjus on erittäin todennäköisesti venäläinen.\nSittemmin Kreml ei ole avannut sanaista arkkuaan. Peskov sanoi jouluaattona pidättäytyvänsä kaikista asiaa koskevista kommenteista, kunnes asia on tutkittu.\nVenäjä ei tiettävästi ole kommentoinut myöskään maansa Helsingin-suurlähettilään puhutteluita Suomen ulkoministeriössä.",
+      "original_title": "Yle: Yksi asia Venäjän toiminnassa hämmästytti Jarmo Lindbergin (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-27_6163116e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti eri henkilöiden (Lindberg, Peskov, Stubb) esittämiä toteamuksia ja faktatietoja ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti eri henkilöiden (Lindberg, Peskov, Stubb) esittämiä toteamuksia ja faktatietoja ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Jarmo Lindberg",
+        "url": "https://en.wikipedia.org/wiki/Jarmo_Lindberg"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "ZIS-101",
+        "url": "https://en.wikipedia.org/wiki/ZIS-101"
+      },
+      {
+        "title": "Dmitry Peskov",
+        "url": "https://en.wikipedia.org/wiki/Dmitry_Peskov"
+      },
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Kremlin",
+        "url": "https://en.wikipedia.org/wiki/Kremlin"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhäjärvellä alasammuttu venäläinen risteilyohjus on mallia H-101.",
+        "Rajavartiolaitos on esittänyt Venäjälle sarjan kysymyksiä, joista Venäjä on vastannut ohjustyyppiä koskevaan kysymykseen.",
+        "Kremlin tiedottaja Dmitri Peskov totesi torstaina, että Suomeen päätynyt ohjus on voinut lentää maahan ”mistä tahansa”.",
+        "Presidentti Alexander Stubb sanoi perjantaina, että ohjus on erittäin todennäköisesti venäläinen.",
+        "Dmitri Peskov ilmoitti jouluaattona pidättäytyvänsä kommenteista, kunnes asia on tutkittu."
+      ],
+      "queries": [
+        "H-101 cruise missile Pyhäjärvi",
+        "Finnish Border Guard questions Russia missile",
+        "Dmitri Peskov missile Finland statement",
+        "Alexander Stubb Russian missile statement",
+        "Dmitri Peskov missile investigation Christmas Eve"
+      ],
+      "results": [
+        {
+          "title": "Finnish president says downed object was likely Russian ...",
+          "url": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257",
+          "snippet": "1 day ago · Finnish President Alexander Stubb says an object shot down in Finland's airspace was likely a Russian cruise missile."
+        },
+        {
+          "title": "EU and NATO rally behind Finland after it shot down Russian ...",
+          "url": "https://www.politico.com/news/2026/12/25/eu-and-nato-rally-behind-finland-after-helsinki-shot-down-russian-missile-in-its-airspace",
+          "snippet": "1 day ago · Finland confirmed Friday that the object it shot down earlier this week was a Russian cruise missile, prompting EU and NATO leaders to stand behind Helsinki and renew calls to strengthen Europe ..."
+        },
+        {
+          "title": "Finnish authorities begin investigation into downed device",
+          "url": "https://yle.fi/a/74-20263965",
+          "snippet": "3 days ago · The Finnish Border Guard is cooperating with police in its investigation. Image: Hanna Juopperi / Yle Missile alert in Russia In Russia, Leningrad Oblast Governor Aleksandr Drozdenko announced a missile alert in the Tikhvin area, about 100 kilometers east of St. Petersburg, at 10:50am Finnish time. At 11:18am, he said the danger had passed. Russian authorities later claimed to have shot down a ..."
+        },
+        {
+          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "snippet": "2 days ago · A photograph released by the Finnish Border Guard on Thursday showing debris at the site where the Finnish Air Force shot down what was later described as a possible Russian cruise missile."
+        },
+        {
+          "title": "Finnish border guards post photos of site where downed ...",
+          "url": "https://www.yahoo.com/news/world/articles/finnish-border-guards-show-photos-161400305.html?fr=sycsrp_catchall",
+          "snippet": "1 day ago · The Finnish Border Guard has posted a photograph of the site where a downed Russian Kh-101 missile crashed in Pyhäjärvi on 23 December. Source: European Pravda Details: The missile was shot down ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Pyhäjärvellä alasammuttu ohjus oli venäläinen risteilyohjus (Lähde 1, 2, 5), mallia Kh-101 (Lähde 5) ja että presidentti Stubb totesi sen olevan todennäköisesti venäläinen (Lähde 1, 4).\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta lähteet eivät vahvista Jarmo Lindbergin mainitsemaa rajavartiolaitoksen ja Venäjän välistä dialogia tai Dmitri Peskovin tarkkoja kommentteja.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta Leningradin alueen kuvernööri Aleksandr Drozdenkon ilmoittamasta ohjusvaroituksesta Tikhvinin alueella (Lähde 3) sekä EU:n ja Naton tuesta Suomelle (Lähde 2).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä ohjuksen tyypin, alkuperän ja tapahtumapaikan suhteen.\n5. **Yleisarvio:** Artikkeli on luotettava perusfaktojen (ohjustyyppi, paikka, Stubbin kommentit) osalta. Se keskittyy kuitenkin enemmän Jarmo Lindbergin analyysiin ja Kremlin viestintään, joita ulkopuoliset lähteet eivät vahvista tai laajenna. Artikkeli vaikuttaa olevan kooste Ylen ja IS:n uutisoinnista."
+    }
+  }
+}

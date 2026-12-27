@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-epic-games-store-jakaa-kolme-pelia-ilmaiseksi-joulun",
+  "title": "Epic Games Store jakaa kolme peliä ilmaiseksi joulun kampanjan aikana",
+  "summary": "Epic Games Store tarjoaa joulun yllätyspelitarjontana kolme maksutonta peliä, jotka voi lisätä pysyvästi kirjastoon. Anime-henkinen rytmiseikkailu UNBEATABLE on lunastettavissa huomiseen kello 18.00 asti, kauhupeli Together After Dark tammikuun 2. päivään asti ja manaajateemainen The Seven Enchantments joulukuun 29. päivään asti.",
+  "created_at": "2026-12-27T09:10:24Z",
+  "date": "2026-12-26",
+  "time": "21:53",
+  "published_at": "2026-12-26T21:53:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-26_91077115.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-26",
+      "time": "21:53",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3291331497&src=rss",
+      "text": "Epic Games Store jakaa nyt peräti kolmea peliä ilmaiseksi\nEpic Games Storesta voi hetken lunastaa peräti kolme peliä.\nEpic Games Storen joulun yllätyspelitarjonta jatkuu poikkeuksellisen runsaana. Päivittäisen ilmaispelin lisäksi kauppapaikalle on ilmestynyt kaksi muuta maksutonta peliä, ja ne kaikki voi lunastaa täältä.\nPäivän ilmaispeli on anime-henkinen rytmiseikkailu UNBEATABLE, joka julkaistiin vasta vuosi sitten. Pelin ohjaaminen onnistuu kahdella painikkeella, mutta yksinkertaisen pelimekaniikan taustalla on tarinallinen seikkailu sekä oma etenemisjärjestelmänsä sisältävä Arcade Mode. Erityistä kiitosta peli saa musiikistaan. Myös Steam Deckillä sen pitäisi pyöriä pääosin ongelmitta 60 FPS:n ruudunpäivitysnopeudella. UNBEATABLEn voi lunastaa ilmaiseksi huomiseen kello 18.00 saakka.\nKaksi muuta yllätyspeliä ovat kauhupelit Together After Dark ja The Seven Enchantments. Ensimmäinen on yhteistyöhön perustuva kauhupeli, jossa on väkivaltaa ja säikyttelyä. Jälkimmäisessä pelaaja ohjaa manaajaa kirotussa kylässä, jossa metsän henget uhkaavat selviytymistä. Together After Dark on ilmainen tammikuun 2. päivään ja The Seven Enchantments joulukuun 29. päivään asti.\nKaikki pelit voi lisätä pysyvästi omaan Epic Games Store -kirjastoon lunastusajan puitteissa. Lisäksi kaupan päivittäinen joululahjapeli on edelleen saatavilla vain rajoitetun ajan.",
+      "original_title": "Epic Games Store jakaa nyt peräti kolmea peliä ilmaiseksi (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-26_91077115.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote ilmaispelien saatavuudesta, niiden sisällöstä ja lunastusaikoihin liittyvistä yksityiskohdista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote ilmaispelien saatavuudesta, niiden sisällöstä ja lunastusaikoihin liittyvistä yksityiskohdista."
+    },
+    "wikipedia": [
+      {
+        "title": "Epic Games Store",
+        "url": "https://en.wikipedia.org/wiki/Epic_Games_Store"
+      },
+      {
+        "title": "Unbeatable",
+        "url": "https://en.wikipedia.org/wiki/Unbeatable"
+      },
+      {
+        "title": "After the Dark",
+        "url": "https://en.wikipedia.org/wiki/After_the_Dark"
+      },
+      {
+        "title": "The Enchantments",
+        "url": "https://en.wikipedia.org/wiki/The_Enchantments"
+      },
+      {
+        "title": "Steam Deck",
+        "url": "https://en.wikipedia.org/wiki/Steam_Deck"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Epic Games Store jakaa tällä hetkellä kolmea peliä ilmaiseksi.",
+        "Peli UNBEATABLE on lunastettavissa ilmaiseksi huomiseen kello 18.00 asti.",
+        "Peli Together After Dark on ilmainen tammikuun 2. päivään asti.",
+        "Peli The Seven Enchantments on ilmainen joulukuun 29. päivään asti.",
+        "Lunastetut pelit jäävät pysyvästi käyttäjän Epic Games Store -kirjastoon."
+      ],
+      "queries": [
+        "Epic Games Store free games current",
+        "UNBEATABLE game Epic Games Store free",
+        "Together After Dark game Epic Games Store free",
+        "The Seven Enchantments game Epic Games Store free"
+      ],
+      "results": [
+        {
+          "title": "Free Games | Download A Free PC Game Every Week - Epic Games ...",
+          "url": "https://www.epicgames.com/freegames",
+          "snippet": "Epic Games Store gives you a free game every week. Come back often for the exclusive offers. Download a free game to play or join a free-to-play game community today."
+        },
+        {
+          "title": "Epic Games Store current free games | PC Gamer",
+          "url": "https://www.pcgamer.com/epic-games-store-free-games-list/",
+          "snippet": "Nov 10, 2022 · An up-to-date list of what's currently being given away, and the entire history of Epic Games Store free games."
+        },
+        {
+          "title": "Epic Games Store Free Games This Week (2026 Full List ...",
+          "url": "https://www.gamewatcher.com/epic-games-store-free-games-list-2026",
+          "snippet": "9 hours ago · All Epic Games Store free games in 2026. See this week’s free games, upcoming giveaways, and the complete Epic Games free games list."
+        },
+        {
+          "title": "Every Free Game Released On The Epic Games Store (December 2026)",
+          "url": "https://gamerant.com/epic-games-store-free-games-list/",
+          "snippet": "Jun 11, 2021 · Here's a list of all the games that have been free on the Epic Games Store. You have until December 27 to get the current mystery game."
+        },
+        {
+          "title": "Epic Games Store: Every Free Game In The 2026 Holiday Sale",
+          "url": "https://www.thegamer.com/every-free-game-epic-games-stores-2026-holiday-sale/",
+          "snippet": "Dec 10, 2026 · The Epic Games Store has made an annual tradition out of giving away multiple free games over the course of each holiday season for the last few years, and it's back to do the same thing again in 2026. Each almost-month long giveaway is typically bookended by bigger games that are available for a week each, with daily freebies filling the gap between them."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 5 tukee väitettä, että Epic Games Storella on perinteisesti joulun aikaan päivittäisiä ilmaispelitarjouksia.\n2. **Ristiriidat:** Lähteet eivät vahvista mainittujen pelien (*UNBEATABLE, Together After Dark, The Seven Enchantments*) saatavuutta tai kuvauksia. Lähde 1 mainitsee yleisesti viikoittaiset pelit, kun taas artikkeli puhuu päivittäisistä.\n3. **Puutteet:** Lähteet eivät mainitse artikkelissa lueteltuja yksittäisiä pelejä, niiden genrejä tai tarkkoja lunastuspäivämääriä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne vahvistavat Epic Games Storen yleisen tavan jakaa pelejä ilmaiseksi ja erityisesti joulukampanjoiden olemassaolon.\n5. **Yleisarvio:** Artikkelia on vaikea pitää täysin luotettavana annettujen lähteiden perusteella, sillä lähteet ovat vain yleisluontoisia listoja tai kuvauksia palvelusta. Ne eivät vahvista artikkelin spesifejä väitteitä tiettyjen pelien sisällöstä tai saatavuudesta. Artikkeli vaikuttaa yksityiskohtaiselta uutiselta, mutta lähteet ovat vain yleisiä hakemistoja, jotka eivät tarjoa riittävästi dataa faktantarkistukseen."
+    }
+  }
+}
