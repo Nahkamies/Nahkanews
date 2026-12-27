@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-poliisilla-yli-sata-tehtavaa-savon-joulun-aikana",
+  "title": "Poliisilla yli sata tehtävää Savon joulun aikana",
+  "summary": "Pohjois-Savon poliisilla oli joulun aikana reilu sata tehtävää, joista merkittävä osa liittyi pahoinpitelyihin ja rattijuopumuksiin. Joulupäivän ja tapaninpäivän aamun välinen aika oli kuitenkin rauhallinen, eikä kyseisellä aikavälillä raportoitu vakavia väkivalta- tai liikennerikoksia.",
+  "created_at": "2026-12-27T07:11:45Z",
+  "date": "2026-12-26",
+  "time": "09:31",
+  "published_at": "2026-12-26T09:31:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-26_883c2c45.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-26",
+      "time": "09:31",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291301497&src=rss",
+      "text": "Pahoinpitelyt ja rattijuopumukset työllistivät Savon joulua – poliisilla reilu sata tehtävää\nJoulupäivää vietettiin Pohjois-Savossa rauhallisesti poliisin näkökulmasta. Joulupäivän ja tapaninpäivän aamun välillä tutkintaan ei tullut yhtään vakavampaa väkivaltarikosta tai liikennerikosta.\nVain tilaajille",
+      "original_title": "Pahoinpitelyt ja rattijuopumukset työllistivät Savon joulua – poliisilla reilu sata tehtävää (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-26_883c2c45.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti poliisin tilastoista ja tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti poliisin tilastoista ja tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisilla oli joulun aikana reilu sata tehtävää.",
+        "Joulupäivän ja tapaninpäivän aamun välillä ei tullut tutkintaan yhtään vakavampaa väkivaltarikosta.",
+        "Joulupäivän ja tapaninpäivän aamun välillä ei tullut tutkintaan yhtään vakavampaa liikennerikosta."
+      ],
+      "queries": [
+        "poliisin tehtävät joulun aikana",
+        "vakavat väkivaltarikokset joulupäivä tapaninpäivä",
+        "vakavat liikennerikokset joulupäivä tapaninpäivä"
+      ],
+      "results": [
+        {
+          "title": "Tapaninpäivä – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Tapaninpäivä",
+          "snippet": "Tapaninpäivä eli toinen joulupäivä on joulunseudun kirkkopyhä, ensimmäisen marttyyrin Stefanoksen ja hänen myötään kaikkien marttyyrien muistopäivä. Tapaninpäivä, 26. joulukuuta on aina ollut myös hevosten ja hevosmiesten päivä. [1]"
+        },
+        {
+          "title": "Joulun paluuliikenne huipussaan tapaninpäivänä kello 14 ...",
+          "url": "https://yle.fi/a/3-5472890",
+          "snippet": "Dec 26, 2011 · Joulun paluuliikenne on huipussaan maanantaina tapaninpäivänä kello 14 ja 19 välillä. Kova tuuli haittaa paluuliikennettä. Aukeilla tieosuuksilla tuulli voi heilauttaa ajoneuvoa. Matkapuhelinliikenne ja nettiyhteydet ovat vaikeuksissa tukiasemien shäkökatkojen takia. Autossa onkin syytä pitää radio auki ja virittää se YLE Radio Suomen taajudelle"
+        },
+        {
+          "title": "Tapaninpäivä: Lue, miten ja miksi tapaninpäivää juhlitaan ...",
+          "url": "https://kotiliesi.fi/ihmiset/nostalgia/tapaninpaiva/",
+          "snippet": "Dec 21, 2020 · Tapaninpäivä on hevosten ja marttyyrien juhla – mutta kuka oli herra Tapani? Lue, miten ja miksi päivää juhlitaan! Tapaninpäivää vietetään perinteisesti joulukuun 26. päivänä. Kokosimme yhteen tietopaketin, jossa on kaikki, mitä tapaninpäivästä kannattaa tietää."
+        },
+        {
+          "title": "Joulunajan arkipyhät ja autoliikenteen työehtosopimukset - AKT",
+          "url": "https://akt.fi/akt-lehti-artikkeli/joulunajan-arkipyhat-ja-autoliikenteen-tyoehtosopimukset/",
+          "snippet": "Dec 22, 2021 · Joulunajan arkipyhiä ovat joulupäivä, tapaninpäivä ja uudenvuodenpäivä. Kyseiset päivät vaikuttavat maksettaviin korvauksiin ja työvuorosuunnitteluun. Jos jakson tunnit jäävät alle 80 tunnin, maksetaan palkka takuupalkkana. Työnantaja voi AKT:n autoliikennealojen työehtosopimusten mukaan ohjelmoida työtuntijärjestelmään vuosityöajanlyhennyspäivän (pekkanen) myös ..."
+        },
+        {
+          "title": "Pankkipäivät joulu 2026 – maksut, palkat ja eräpäivät",
+          "url": "https://tribune.fi/pankkipaivat-joulu/",
+          "snippet": "Nov 17, 2026 · Pankkipäivät joulu 2026: jouluaatto, joulupäivä, uudenvuodenpäivä ja loppiainen eivät ole pankkipäiviä. Näin tilisiirrot, palkat ja eräpäivät liikkuvat."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suoraan ristiriidassa artikkelin väitteiden kanssa.\n3. **Puuttuva tieto:** Alkuperäisestä artikkelista puuttuu lähteissä mainittu yleistieto tapaninpäivän merkityksestä (marttyyrit, hevoset), liikennehuipuista, työehtosopimuksista ja pankkipäivistä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne käsittelevät tapaninpäivää ja joulun aikaa eri näkökulmista (perinne, liikenne, työoikeus, pankkitoiminta).\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella todentaa. Annetut lähteet ovat yleisluontoisia tietopankkeja tai ohjeistuksia, kun taas alkuperäinen artikkeli on paikallinen uutinen poliisin toiminnasta. Lähteet eivät sisällä uutisartikkelin kaltaista ajankohtaista tai paikallista rikostilastotietoa, joten ne eivät sovellu artikkelin faktantarkistukseen."
+    }
+  }
+}

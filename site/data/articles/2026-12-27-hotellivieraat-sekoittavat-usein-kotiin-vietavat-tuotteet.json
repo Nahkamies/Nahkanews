@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-hotellivieraat-sekoittavat-usein-kotiin-vietavat-tuotteet",
+  "title": "Hotellivieraat sekoittavat usein kotiin vietävät tuotteet ja hotellin omaisuuden",
+  "summary": "Nevadan yliopiston professori Mehmet Erdem muistuttaa Travel + Leisure -julkaisussa, että vain kertakäyttöiset tuotteet, kuten pienet shampoopullot ja hotellitossut, saa ottaa mukaansa. Hotellihuoneeseen tulee jättää muun muassa pyyhkeet, lakanat, kylpytakit, hiustenkuivaajat, silitysraudat sekä kirjat ja lehdet. Tavaroiden luvaton vieminen aiheuttaa hotelleille suuria kustannuksia ja voi johtaa asiakkaalle korvausvaatimuksiin, rikosoikeudellisiin seuraamuksiin tai majoituskieltoon. Epäselvissä tapauksissa asia on syytä varmistaa vastaanotosta.",
+  "created_at": "2026-12-27T07:08:18Z",
+  "date": "2026-12-27",
+  "time": "08:13",
+  "published_at": "2026-12-27T08:13:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-27_5f3c567b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-27",
+      "time": "08:13",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3291296496&src=rss",
+      "text": "Moni hotellivieras luulee virheellisesti, että nämäkin tavarat saa ottaa mukaansa\nOletko joskus hotellihuoneesta lähtiessäsi miettinyt, mitkä huoneessa olevista tuotteista saa pakata matkalaukkuun?\nPienet shampoopullot, palasaippuat ja kertakäyttöiset hotellitossut saa yleensä ottaa mukaansa, mutta kaikkia hotellihuoneessa asiakkaiden käyttöön tarkoitettuja tavaroita ei ole tarkoitettu kotiin vietäviksi.\nNevadan yliopistossa hotellialan professorina työskentelevä Mehmet Erdem kertoo Travel + Leisure -julkaisulle, että hotellivierailla on toisinaan väärä käsitys siitä, mitkä tavarat saa ottaa mukaansa.\nEtenkin näiden tavaroiden kohdalla syntyy väärinkäsityksiä\nEsimerkiksi hotellihuoneessa olevat kirjat ja aikakauslehdet saattavat vaikuttaa tuotteilta, jotka on tarkoitettu asiakkaiden mukaan otettaviksi. Usein ne kuuluvat kuitenkin hotellihuoneen varustukseen, ja ne on tarkoitettu myös seuraavien asiakkaiden luettaviksi.\nHotellihuoneeseen tulee jättää muun muassa seuraavat tavarat:\n- Kylpypyyhkeet ja käsipyyhkeet\n- Lakanat ja tyynyliinat\n- Kylpytakit\n- Kirjat ja aikakauslehdet, ellei toisin mainita\n- Hiustenkuivaajat\n- Silitysraudat\n- Sisustusesineet\nHotelleista katoaa toisinaan myös huomattavasti erikoisempia tavaroita. Erdem kertoo kuulleensa tapauksista, joissa hotellivieraat ovat vieneet huoneista jopa suihkupäitä ja marmorilaattoja.\nPienistäkin tavaroista kertyy hotelleille suuria kustannuksia\nYksittäisen pyyhkeen vieminen saattaa tuntua hotellivieraasta melko harmittomalta, mutta hotellille katoavista tavaroista voi kertyä huomattavia kustannuksia.\nHotellin omaisuuden luvattomasta mukaan ottamisesta voi seurata asiakkaalle korvausvaatimuksia tai jopa rikosoikeudellisia seuraamuksia. Hotelli saattaa myös kieltäytyä majoittamasta kyseistä asiakasta tulevaisuudessa.\nJos olet epävarma siitä, saako jonkin hotellihuoneessa olevan tuotteen ottaa mukaansa, kannattaa asia varmistaa vastaanotosta ennen lähtöä.\nLähde: Travel+Leisure",
+      "original_title": "Moni hotellivieras luulee virheellisesti, että nämäkin tavarat saa ottaa mukaansa (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-27_5f3c567b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen opas, joka perustuu asiantuntijan antamiin tietoihin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen opas, joka perustuu asiantuntijan antamiin tietoihin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Mehmet Erdem",
+        "url": "https://en.wikipedia.org/wiki/Mehmet_Erdem"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nevadan yliopiston hotellialan professori Mehmet Erdem on antanut haastattelun Travel + Leisure -julkaisulle.",
+        "Pienet shampoopullot, palasaippuat ja kertakäyttöiset hotellitossut on yleensä tarkoitettu otettaviksi mukaansa.",
+        "Hotellihuoneen pyyhkeet, lakanat, kylpytakit, hiustenkuivaajat, silitysraudat ja sisustusesineet kuuluvat hotellin varustukseen ja ne tulee jättää huoneeseen.",
+        "Hotellihuoneista on kadonnut tapauksissa myös suihkupäitä ja marmorilaattoja.",
+        "Hotellin omaisuuden luvattomasta mukaan ottamisesta voi seurata korvausvaatimuksia, rikosoikeudellisia seuraamuksia tai majoituskielto."
+      ],
+      "queries": [
+        "Mehmet Erdem University of Nevada Travel + Leisure",
+        "hotel toiletries take home policy",
+        "hotel room items to leave behind",
+        "hotel theft shower heads marble tiles",
+        "consequences of stealing hotel property"
+      ],
+      "results": [
+        {
+          "title": "Are You Allowed To Take Hotel Room Toiletries Home?",
+          "url": "https://www.southernliving.com/can-you-take-hotel-room-toiletries-11941700",
+          "snippet": "Apr 4, 2026 · Should You Take Hotel Toiletries Home With You? In short, it is fine to bring these in-room tiny toiletries home, as they’re allotted for your stay in the room that you paid for. This includes shower products, hygiene items, and body care products. In addition, it is acceptable to bring home things that won’t be reused, such as slippers."
+        },
+        {
+          "title": "Hotel Room Freebies: What Items Are Free to Take - Travel",
+          "url": "https://www.travelandleisure.com/what-can-you-take-from-hotel-room-7499106",
+          "snippet": "Jul 2, 2026 · Travelers can take toiletries, such as shampoo and soap, from hotel rooms without concern. Items like linens, books, and appliances should not be taken, as doing this could lead to criminal charges."
+        },
+        {
+          "title": "Is It OK to Take Hotel Toiletries? · Room Check Guide",
+          "url": "https://roomcheckguide.com/hotel-toiletries-take-2",
+          "snippet": "Apr 23, 2026 · Wondering if it's okay to take hotel toiletries? Get the definitive answer and understand hotel policies on complimentary amenities. Read now!"
+        },
+        {
+          "title": "Can I Take Toiletries From a Hotel? - Room Check Guide",
+          "url": "https://roomcheckguide.com/hotel-toiletries-take",
+          "snippet": "Sep 11, 2026 · Wondering if you can take hotel toiletries? Discover the unspoken rules, what's acceptable, and how to enjoy your stay without worry."
+        },
+        {
+          "title": "11 Free Items You Can Take Home from Your Hotel Room",
+          "url": "https://cluballiance.aaa.com/the-extra-mile/advice/travel/free-items-you-can-take-from-your-hotel-room",
+          "snippet": "Apr 1, 2026 · Bottled toiletries Hotel guests are also welcome to take home mini-size shampoos, conditioners, moisturizers and body washes, although their availability doesn’t translate to an invitation to raid the housekeeping cart. The only toiletry items you are permitted to take with you are the items that are left over in your own hotel room."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitettä, että pienet hygieniatuotteet (shampoot, saippuat) ja kertakäyttötossut saa ottaa mukaansa. Myös väite siitä, että lakanat, kirjat ja kodinkoneet (kuten hiustenkuivaajat) tulee jättää hotelliin, saa tukea lähteistä. Lähde 2 vahvistaa, että tavaroiden vieminen voi johtaa rikossyytteisiin.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee professorin Mehmet Erdemin ja erikoiset varkaudet (suihkupäät, marmorilaatat), joita ei mainita tiivistetyissä lähteissä. Toisaalta lähteet (erityisesti Lähde 5) tarkentavat, että vain huoneessa olevat tuotteet saa ottaa, ei esimerkiksi siivousvaunuista.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä: kaikki vahvistavat pienten hygieniatuotteiden olevan ilmaisia ja suurempien varusteiden kuuluvan hotellille.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se noudattaa yleisiä hotellikäytäntöjä, ja sen keskeiset väittämät on vahvistettu useissa riippumattomissa lähteissä. Artikkeli on jopa yksityiskohtaisempi kuin annetut lähteet."
+    }
+  }
+}

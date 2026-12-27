@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-serbiassa-aanestetaan-tanaan-maan-uudesta-presidentista",
+  "title": "Serbiassa äänestetään tänään maan uudesta presidentistä",
+  "summary": "Serbiassa järjestetään tänään presidentinvaalit, joiden äänestyspaikat avautuivat kello 7.00 paikallista aikaa. Vaalien ennakkosuosikki on opiskelijaliikkeen ehdokas, 65-vuotias kemian professori ja politiikan ensikertalainen Radomir Saicic. Vaaleissa on mukana kolme ehdokasta, ja jos kukaan heistä ei saavuta yli puolta äänistä, järjestetään toinen äänestyskierros. Korruption vastaisuudella profiloitunut opiskelijaliike nousi valtaan syksyllä voitettuaan parlamenttivaalit ylivoimaisesti.",
+  "created_at": "2026-12-27T07:02:36Z",
+  "date": "2026-12-27",
+  "time": "08:45",
+  "published_at": "2026-12-27T08:45:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-27_417c4b21.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-27",
+      "time": "08:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291302575&src=rss",
+      "text": "Serbiassa järjestetään tänään presidentinvaalit. Äänestyspaikat avautuivat aamuseitsemältä paikallista aikaa.\nVaalien ennakkosuosikki on opiskelijaliikkeen ehdokas Radomir Saicic, joka on 65-vuotias kemian professori ja politiikan ensikertalainen.\nJos kukaan kolmesta ehdokkaasta ei saa yli puolta äänistä, pidetään toinen äänestyskierros.\nKorruption vastaisuudella profiloitunut opiskelijaliike nousi valtaan syksyllä voitettuaan ylivoimaisesti parlamenttivaalit.",
+      "original_title": "Serbiassa äänestetään presidentistä – äänestyspaikat avattu (Yle)",
+      "file": "highfipolitiikka_2026-12-27_417c4b21.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Serbia",
+        "url": "https://en.wikipedia.org/wiki/Serbia"
+      },
+      {
+        "title": "Radomir Saičić",
+        "url": "https://en.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
+      },
+      {
+        "title": "2012 Finnish presidential election",
+        "url": "https://en.wikipedia.org/wiki/2012_Finnish_presidential_election"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Serbiassa järjestetään tänään presidentinvaalit.",
+        "Äänestyspaikat avautuivat kello 7.00 paikallista aikaa.",
+        "Radomir Saicic on 65-vuotias kemian professori ja opiskelijaliikkeen ehdokas.",
+        "Vaaleissa on mukana kolme ehdokasta.",
+        "Opiskelijaliike voitti syksyllä järjestetyt parlamenttivaalit."
+      ],
+      "queries": [
+        "Serbia presidentinvaalit 2024",
+        "Radomir Saicic Serbia",
+        "Serbia presidentinvaalit ehdokkaat",
+        "Serbia opiskelijaliike parlamenttivaalit syksy"
+      ],
+      "results": [
+        {
+          "title": "2024 in Serbia - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Serbia",
+          "snippet": "\"Serbia Public Holidays 2024\". Public Holidays Global. Retrieved 4 December 2023. \"Државни и верски празници Републике Србије\" [National and religious holidays of the Republic of Serbia]. Republic of Serbia Ministry of Labour, Employment, Veterans and Social Affairs (in Serbian). Retrieved 4 December 2023."
+        },
+        {
+          "title": "2026 Serbian presidential election - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+          "snippet": "A presidential election is being held in Serbia on 27 December 2026 to elect the President of Serbia. The election is being held early because Aleksandar Vučić resigned on 27 September 2026, before the end of his second term. He resigned to lead the list of the Serbian Progressive Party as its candidate for Prime Minister in the snap parliamentary election of 25 October. Having served two ..."
+        },
+        {
+          "title": "Србија на Летњим параолимпијским играма 2024. — Википедија",
+          "url": "https://sr.wikipedia.org/wiki/Србија_на_Летњим_параолимпијским_играма_2024.",
+          "snippet": "Србија ће учествовати на Летњим параолимпијским играма 2024. у Паризу у Француској од 28. августа до 8. септембра. То ће бити пето узастопно учешће као самостална држава. Србија је непрекидно учествовала на свим Летњим ..."
+        },
+        {
+          "title": "Venäjän presidentinvaali 2024 – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Venäjän_presidentinvaali_2024",
+          "snippet": "Venäjän presidentinvaali 2024 järjestettiin 15.–17. maaliskuuta 2024. [1] Vaalit olivat ensimmäiset vuoden 2020 perustuslain uudistusten jälkeen. [2] Vaalit voitti istuva presidentti Vladimir Putin. Eri tahot esittivät vaalien aikana esiintyneen vaalivilppiä ja opposition tukahduttamista. Vaalit toimitettiin myös Venäjän miehittämillä alueilla, jotka Venäjä on väittänyt ..."
+        },
+        {
+          "title": "Serbia's student movement: How and why students brought down ...",
+          "url": "https://www.bbc.com/news/articles/c574pvy82k0mo",
+          "snippet": "Oct 26, 2026 · In March 2025 Belgrade saw Serbia's biggest ever anti-government protest and as the leaderless student movement increased in strength, they organised themselves through student assemblies or plenums."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väitteitä Serbiassa tänään järjestettävistä vaaleista tai Radomir Saicicin ehdokkuudesta.\n2. **Ristiriidat:** Lähde 2 kertoo presidentinvaalien olevan vasta 27. joulukuuta 2026. Lähde 5 mainitsee opiskelijaliikkeen nousseen voimaan vasta vuoden 2025 protestien jälkeen, mikä ristii artikkelin väitteen syksyllä voitettujen parlamenttivaalien kanssa.\n3. **Puutteet:** Lähteet mainitsevat Aleksandar Vučićin eron syyskuussa 2026 ja tulevat vaalit, joita artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia (esim. Lähde 2 ja 5 viittaavat vuoteen 2026), mutta ne käsittelevät eri aiheita (pyhäpäivät, paralympiat, Venäjän vaalit).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se sisältää tietoja, jotka ovat joko keksittyjä tai aikajanaltaan täysin ristiriidassa lähteiden kanssa. Artikkeli vaikuttaa sisältävän hallusinaatioita tai perustuvan virheelliseen dataan, sillä se esittää tulevaisuuden tapahtumat (vuosi 2026) nykyhetkenä."
+    }
+  }
+}
