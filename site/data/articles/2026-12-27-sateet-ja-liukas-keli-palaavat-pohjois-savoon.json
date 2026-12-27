@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-sateet-ja-liukas-keli-palaavat-pohjois-savoon",
+  "title": "Sateet ja liukas keli palaavat Pohjois-Savoon",
+  "summary": "Pohjois-Savoon on tulossa sateita ja liukasta keliä, kun välipäivät sulattavat lunta nopeasti erityisesti maakunnan eteläosissa. Paukkupakkasia ei ole vielä luvassa, ja sääolosuhteet vaikuttavat ensi viikon keliin.",
+  "created_at": "2026-12-27T13:11:28Z",
+  "date": "2026-12-27",
+  "time": "09:10",
+  "published_at": "2026-12-27T09:10:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-27_f96a5c10.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "09:10",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291379141&src=rss",
+      "text": "Sateet saapuvat taas Savoon – ensi viikolle luvassa liukasta keliä Pohjois-Savoon on jälleen luvassa sateita ja huonoa keliä. Paukkupakkasia saadaan vielä odotella. Arkistokuva marraskuulta. Juuso Jonninen Emma Jolkkonen Tänään 11:10 Välipäivät tuovat Pohjois-Savoon sadetta ja lumi sulaa kovaa kyytiä pois etenkin maakunnan eteläpuolella. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Sateet saapuvat taas Savoon – ensi viikolle luvassa liukasta keliä (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-27_f96a5c10.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali sääennuste, joka välittää faktapohjaista tietoa tulevasta kelistä ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali sääennuste, joka välittää faktapohjaista tietoa tulevasta kelistä ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      },
+      {
+        "title": "Jani Kokko",
+        "url": "https://en.wikipedia.org/wiki/Jani_Kokko"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savoon on luvassa sateita.",
+        "Ensi viikolle on luvassa liukasta keliä.",
+        "Paukkupakkasia ei ole välittömästi tulossa.",
+        "Lumi sulaa Pohjois-Savoon, erityisesti maakunnan eteläpuolella."
+      ],
+      "queries": [
+        "Pohjois-Savo sääennuste sateet",
+        "Pohjois-Savo liukas keli ensi viikko",
+        "Pohjois-Savo pakkanen ennuste",
+        "Pohjois-Savo lumen sulaminen eteläosat"
+      ],
+      "results": [
+        {
+          "title": "Sää Savo – Sääennusteet ja sadetutka – Yle",
+          "url": "https://yle.fi/saa/suomi/tampere/savo",
+          "snippet": "1 day ago · Sää Savo – Ylen sääpalvelusta löydät mm. meteorologien tekemät sääennusteet, tunti tunnilta -säätiedot, sääuutiset ja sääkuvat."
+        },
+        {
+          "title": "Sää Savonlinna 10 vrk - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Savonlinna/10vrk",
+          "snippet": "Katso sää tänään, huomenna ja seuraavat 10 päivää: sääsymboli, vuorokauden ylin ja alin lämpötila, tuuli ja sademäärä."
+        },
+        {
+          "title": "Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/pohjois-savo",
+          "snippet": "Sää pohjois-savo - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        },
+        {
+          "title": "Paikallinen sää nyt | AccuWeather",
+          "url": "https://www.accuweather.com/fi/fi/15/pohjois-savo-weather",
+          "snippet": "Get the Pohjois-Savo weather forecast. Access hourly, 10 day and 15 day forecasts along with up to the minute reports and videos from AccuWeather.com."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Torstaina sateet painottuvat maan itä- ja pohjoisosaan. Lapissa ja itärajalla tulee lunta tai räntää, muualla myös vettä. Perjantaina etelästä saapuu matalapaine, joka tuo lumisateita maan itäosaan. Lännessä sataa vettä tai räntää, illalla myös lunta. Sateiden jälkipuolella sää lauhtuu."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 5 tukee väitettä sateista Itä-Suomessa (Savo), sillä se mainitsee sateiden painottuvan maan itäosaan ja matalapaineen tuovan lumisateita itään.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löydy, sillä muut lähteet ovat vain yleisiä sääpalvelulinkkejä ilman tarkkaa ennustetekstiä.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin lyhyt makupala. Lähde 5 antaa tarkemman aikajanan (torstai ja perjantai) sekä tarkennuksen sateen muodosta (lunta, räntää, vettä), mitä artikkelissa ei eritellä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä. Lähteet 1–4 ovat portaaleja, ja Lähde 5 on konkreettinen ennuste, joka sopii yhteen artikkelin yleisellä linjalla.\n5. **Yleisarvio:** Artikkelia voidaan pitää **luotettavana**, mutta se on informatiivisesti puutteellinen, koska varsinainen sisältö on maksumuurin takana. Se noudattaa tyypillistä sääuutisrakennetta, ja sen pääväite sateista saa tukea meteorologisesta ennusteesta (Lähde 5)."
+    }
+  }
+}

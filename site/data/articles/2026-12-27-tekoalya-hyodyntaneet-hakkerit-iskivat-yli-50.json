@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-tekoalya-hyodyntaneet-hakkerit-iskivat-yli-50",
+  "title": "Tekoälyä hyödyntäneet hakkerit iskivät yli 50 kiinalaiseen maksuyhtiöön",
+  "summary": "Talousmedia Caixinin mukaan tekoälytyökaluja käyttäneet hakkerit hyökkäsivät yli 50 kiinalaisen maksuyhtiön järjestelmiin, viimeisimmän aallon osuessa 24. joulukuuta. Hyökkääjät pääsivät yritysten toiminnanohjaus- ja toimistojärjestelmiin, muuttivat koodia ja lähettivät väärennettyjä maksumääräyksiä suoraan pankkeihin, mikä johti joissain tapauksissa useiden miljoonien juanien menetyksiin. Useimmat kohteet käyttivät Kingdeen ja Yonyoun ohjelmistoja, ja yhtiöt ovat sittemmin varoittaneet asiakkaitaan sekä suositelleet lisävarmistusten käyttöönottoa. Tapaukset ovat osa syyskuusta lähtien maailmanlaajuisesti rahoitusalaa koetellutta tekoälyavusteista hyökkäysaaltoa, josta tietoturvayhtiö Group-IB on raportoinut 54 tapausta elokuun ja joulukuun alun välillä.",
+  "created_at": "2026-12-27T13:04:36Z",
+  "date": "2026-12-27",
+  "time": "14:40",
+  "published_at": "2026-12-27T14:40:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-27_c2b835d4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-27",
+      "time": "14:40",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3291382709&src=rss",
+      "text": "viihde /\nCaixin: tekoälyä käyttäneet hakkerit iskivät yli 50 kiinalaiseen maksuyhtiöön\nHakkerit ovat käyttäneet tekoälytyökaluja hyökkäyksissä, joiden kohteena on ollut yli 50 kiinalaista maksuyhtiötä. Tiedon julkaisi talousmedia Caixin, jonka lähteet ovat alan sisältä. Viranomaiset eivät ole vahvistaneet lukua.\nTuorein aalto nähtiin Caixinin mukaan 24. joulukuuta illalla. Yksi yritys menetti useita miljoonia juaneja. Kohteita tai tekijöitä ei ole nimetty.\nRahat lähtivät yrityksen omasta järjestelmästä\nPankkeihin ei tiettävästi murtauduttu. Hyökkääjät pääsivät sen sijaan yritysten toiminnanohjaus- ja toimistojärjestelmiin, muuttivat niiden koodia ja lähettivät pankille maksumääräyksiä.\nTämä onnistui, koska järjestelmät oli kytketty suoraan pankkiin. Pankin silmissä määräys tuli oikealta asiakkaalta.\nUseimmat kohteet käyttivät Kingdeen ja Yonyoun ohjelmistoja. Ne ovat Kiinan tunnetuimpia toiminnanohjauksen toimittajia. Se ei vielä osoita, että vika olisi ollut niiden tuotteissa.\nBloombergin mukaan yhtiöt varoittivat asiakkaitaan joulupäivänä. Kingdee suositteli keskeyttämään suorat pankkimaksut, kunnes niihin on lisätty varmistuksia. Myös pankit kehottivat yrityksiä lisäämään hyväksyntävaiheita verkkomaksuihin.\nMitä tekoäly teki?\nTästä tiedetään vähiten. Julkisuuteen ei ole kerrottu, etsikö tekoäly haavoittuvuuksia, kirjoittiko se haittakoodia vai auttoiko se jossain muussa.\nCaixinin mukaan nämä ovat ensimmäiset Manner-Kiinasta kerrotut tapaukset aallossa, joka on syyskuun lopusta lähtien osunut rahoitusalaan eri puolilla maailmaa. Iskuja on raportoitu muun muassa Euroopassa, Yhdysvalloissa, Japanissa ja Etelä-Koreassa.\nTietoturvayhtiö Group-IB on laskenut tekoälyavusteisia murtoja 54 rahoitusalan organisaatioon elokuun ja joulukuun alun välillä. Vuoden alkupuoliskolla tapauksia oli yksi.\nSama aukko voi olla muuallakin\nSuora pankkiyhteys säästää taloushallinnossa aikaa, ja siksi se on käytössä myös Suomessa. Kiinan tapaus näyttää, mitä käy, jos maksun luominen ja hyväksyminen tapahtuvat samassa järjestelmässä. Kun toinen ihminen hyväksyy maksun erillisessä kanavassa, pelkkä järjestelmään pääsy ei riitä rahojen siirtämiseen.",
+      "original_title": "Caixin: tekoälyä käyttäneet hakkerit iskivät yli 50 kiinalaiseen maksuyhtiöön (Findance)",
+      "file": "highfiviihde_2026-12-27_c2b835d4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ulkopuolisten lähteiden (Caixin, Bloomberg, Group-IB) välittämistä tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ulkopuolisten lähteiden (Caixin, Bloomberg, Group-IB) välittämistä tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Caixin",
+        "url": "https://en.wikipedia.org/wiki/Caixin"
+      },
+      {
+        "title": "Kingdee",
+        "url": "https://en.wikipedia.org/wiki/Kingdee"
+      },
+      {
+        "title": "Yonyou",
+        "url": "https://en.wikipedia.org/wiki/Yonyou"
+      },
+      {
+        "title": "Michael Bloomberg",
+        "url": "https://en.wikipedia.org/wiki/Michael_Bloomberg"
+      },
+      {
+        "title": "Group-IB",
+        "url": "https://en.wikipedia.org/wiki/Group-IB"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yli 50 kiinalaista maksuyhtiötä on joutunut tekoälyä hyödyntävien hakkerihyökkäysten kohteeksi.",
+        "Viimeisin hyökkäysaalto tapahtui 24. joulukuuta illalla, ja yksi yritys menetti useita miljoonia juaneja.",
+        "Hyökkääjät pääsivät yritysten toiminnanohjaus- ja toimistojärjestelmiin ja lähettivät niiden kautta maksumääräyksiä pankkeihin.",
+        "Useimmat kohteena olleet yritykset käyttivät Kingdeen ja Yonyoun ohjelmistoja.",
+        "Tietoturvayhtiö Group-IB on laskenut tekoälyavusteisia murtoja 54 rahoitusalan organisaatioon elokuun ja joulukuun alun välillä."
+      ],
+      "queries": [
+        "AI hacker attacks Chinese payment companies",
+        "Chinese payment company attack December 24",
+        "AI attacks Kingdee Yonyou software",
+        "Group-IB AI attacks financial organizations 2023",
+        "AI-assisted breaches Chinese financial sector Group-IB"
+      ],
+      "results": [
+        {
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin ...",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+          "snippet": "13 hours ago · Hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan (hundreds of thousands of dollars), financial news ..."
+        },
+        {
+          "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global ...",
+          "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+          "snippet": "Dec 10, 2026 · Since then, Group-IB said it had seen hackers use Artex and CyberStrikeAI to attack a cryptocurrency exchange and at least eight other financial companies globally."
+        },
+        {
+          "title": "China payment accounts hit by AI-assisted cyberattacks ...",
+          "url": "https://www.yahoo.com/news/world/articles/china-payment-accounts-hit-ai-045041693.html?fr=sycsrp_catchall",
+          "snippet": "13 hours ago · Investing.com-- Chinese hackers used artificial intelligence tools to breach corporate banking systems and steal millions of yuan from some companies, Caixin reported on Saturday, citing people in ..."
+        },
+        {
+          "title": "AI hacks target Chinese corporate payment links to banks ...",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+          "snippet": "13 hours ago · Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising ..."
+        },
+        {
+          "title": "AI Attack on 50+ Chinese Payment Firms: Claimed vs Verified ...",
+          "url": "https://www.explainx.ai/blog/ai-assisted-attack-50-chinese-payment-firms-caixin-settlement-accounts-claimed-vs-verified-december-2026",
+          "snippet": "13 hours ago · Caixin reported on December 26, 2026 that hackers using AI tools attacked settlement accounts tied to more than 50 Chinese third-party payment institutions, and that one company lost several million yuan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 1, 3, 4 ja 5 tukevat väitteitä yli 50 kiinalaisen maksuyhtiön kohteeksi joutumisesta, tekoälytyökalujen käytöstä, Caixinin raportoinnista sekä siitä, että yksi yritys menetti miljoonia juaneja.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei löydy. Lähde 2 mainitsee eri aikajanan ja kohteita (kryptopörssi), mutta se käsittelee yleisempää globaalia trendiä, ei nimenomaan tätä kiinalaista hyökkäysaaltoa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin annetut katkelmat; se mainitsee ohjelmistotoimittajat (Kingdee, Yonyou) ja Bloombergin tiedot, joita ei ole muissa lähteissä. Toisaalta lähteet 1 ja 5 tarkentavat, että kyse oli nimenomaan kolmansien osapuolten maksupalveluiden (*third-party payment firms*) tilityksistä.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 3, 4 ja 5 ovat hyvin yhteneviä ja perustuvat samaan Caixinin raporttiin. Lähde 2 on eri kontekstissa oleva analyysi.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se perustuu useisiin riippumattomiin talous- ja uutislähteisiin, on kriittinen tekoälyn roolin suhteen (myöntää tiedon puutteen) ja antaa varovaisia tulkintoja ohjelmistovioista."
+    }
+  }
+}

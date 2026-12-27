@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-iakas-asukas-kuoli-rintamamiestalon-tulipalossa",
+  "title": "Iäkäs asukas kuoli rintamamiestalon tulipalossa Rovaniemellä tapaninpäivänä",
+  "summary": "Rovaniemellä Pellontien varrella sijannut rintamamiestalo tuhoutui täysin tulipalossa lauantaina tapaninpäivänä. Palossa kuoli talossa yksin asunut iäkäs henkilö. Pelastuslaitos sai hälytyksen aamulla, mutta talo oli saapuessa jo täyden palamisen vaiheessa. Lapin poliisi tutkii tapausta palonsyyn ja kuolemansyyn tutkintana, eikä rikosepäilyjä ole tällä hetkellä.",
+  "created_at": "2026-12-27T13:07:05Z",
+  "date": "2026-12-27",
+  "time": "14:20",
+  "published_at": "2026-12-27T14:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_aee78d6a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "14:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291377824&src=rss",
+      "text": "Kotimaa\nTalo tuhoutui tulipalossa, asukas kuoli\nPelastuslaitos sai tiedon voimakkaasta rintamamiestalon tulipalosta tapaninpäivänä. Syttymissyystä ei ole toistaiseksi tietoa.\nYksi ihminen kuoli rintamamiestalon tulipalossa Rovaniemellä lauantaina, tiedottaa Lapin poliisi. Kyseessä oli talon iäkäs asukas, joka asui talossa yksin. Poliisin ensitietojen mukaan kyseessä ei syytä epäillä rikosta.\nPoliisi tutkii tapausta palonsyyn ja kuolemansyyn tutkintana.\nPelastuslaitos sai hälytyksen rakennuspalosta Pellontien varresta tapaninpäivän aamuna. Paikalle saapuessaan pelastuslaitos havaitsi, että talo oli täyden palamisen vaiheessa. Rakennus paloi täysin. Sammutustyöt ovat edelleen käynnissä.",
+      "original_title": "Talo tuhoutui tulipalossa, asukas kuoli (Iltalehti)",
+      "file": "highfikotimaa_2026-12-27_aee78d6a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja perustuu poliisin sekä pelastuslaitoksen tiedotteisiin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja perustuu poliisin sekä pelastuslaitoksen tiedotteisiin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Lapland (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Lapland_(Finland)"
+      },
+      {
+        "title": "Fireboat",
+        "url": "https://en.wikipedia.org/wiki/Fireboat"
+      },
+      {
+        "title": "Rovaniemi",
+        "url": "https://en.wikipedia.org/wiki/Rovaniemi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Rovaniemellä sijaitseva rintamamiestalo paloi täysin tapaninpäivänä.",
+        "Tulipalossa kuoli talon iäkäs asukas, joka asui talossa yksin.",
+        "Palo tapahtui Pellontien varrella.",
+        "Poliisin ensitietojen mukaan tapauksessa ei syytä epäillä rikosta.",
+        "Poliisi tutkii tapausta palonsyyn ja kuolemansyyn tutkintana."
+      ],
+      "queries": [
+        "Rovaniemen Pellontie rintamamiestalo palo tapaninpäivä",
+        "Rovaniemen Pellontie tulipalo kuollut asukas",
+        "poliisi Rovaniemen Pellontie tulipalo tutkinta"
+      ],
+      "results": [
+        {
+          "title": "Iäkäs asukas kuoli rintamamiestalon palossa Rovaniemellä",
+          "url": "https://www.kaleva.fi/iakas-asukas-kuoli-rintamamiestalon-palossa-rovani/13826337",
+          "snippet": "1 day ago · Iäkäs asukas kuoli rintamamiestalon palossa Rovaniemellä. Hälytys keskisuuresta tulipalosta tuli lauantaina tapaninpäivän aamuna kello 9.23 aikaan."
+        },
+        {
+          "title": "Vanhus kuollut tulipalossa Rovaniemellä - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/be81cb2a-20c9-4981-81eb-ec818c82141e",
+          "snippet": "13 hours ago · Pelastuslaitos sai tiedon voimakkaasta rintamamiestalon tulipalosta tapaninpäivänä. Syttymissyystä ei ole toistaiseksi tietoa."
+        },
+        {
+          "title": "Rovaniemen rajussa rakennuspalossa menehtyi iäkäs henkilö ...",
+          "url": "https://tilannemedia.fi/rovaniemen-rajussa-rakennuspalossa-menehtyi-iakas-henkilo-talo-oli-ilmiliekeissa-pelastajien-saapuessa/",
+          "snippet": "1 day ago · Omakotitalon tulipalo vaati yhden ihmisen hengen Pellontiellä Rovaniemellä tapaninpäivän aamuna. – Mainos – – Tämäkin mainos olisi ollut piilossa Tilannemedian Mainokseton-jäsenyydellä – Lapin poliisilaitos kertoo, että tulipalossa menehtyi rinta ..."
+        },
+        {
+          "title": "Tulipalo kerrostalossa Rovaniemen keskustassa – asunto oli ...",
+          "url": "https://www.lapinkansa.fi/tulipalo-kerrostalossa-rovaniemen-keskustassa-asun/13797131",
+          "snippet": "Dec 8, 2026 · Kerrostalossa syttyi tulipalo Rovaniemen keskustassa tiistai-iltana. Hälytys keskisuuresta rakennuspalosta tuli 19.50 aikaan. Lapin pelastuslaitoksen mukaan palo oli kerrostalon neljännessä kerroksessa olevasssa asunnossa. Palo saatiin sammuetttua nopeasti eikä se ehtinyt levitä muihin tiloihin."
+        },
+        {
+          "title": "Yksi ihminen kuoli Lapualla rajussa kerrostalopalossaTyhjillään oleva puurakennus tuhoutuu tulipalossa ...Yksi kuoli tulipalossa Pieksämäellä - Ilta-Sanomat",
+          "url": "https://yle.fi/a/74-20069826",
+          "snippet": "Jan 17, 2024 · Henkilö pelastettiin asunnosta, jossa tulipalo syttyi, mutta hän kuoli myöhemmin vammoihinsa. Palaneessa asunnossa oli pelastuslaitoksen mukaan vain yksi ihminen. Nov 21, 2024 · Pelastuslaitos sai hälytyksen tulipalosta torstaina iltapäivällä ennen kolmea. Suuri puurakennus on täyden palon vaiheessa. Päivystävä palomestari Timo Nyholm arvelee, että rakennus tuhoutuu palossa täysin. Lapin pelastuslaitos on paikalla, ja sammutustyöt ovat käynnissä. Paikalla on yksitoista pelastuslai"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 tukevat väitteitä iäkkään asukkaan kuolemasta, rintamamiestalon palamisesta Rovaniemellä, ajankohdasta (tapaninpäivän aamu) ja sijainnista (Pellontie). Myös syttymissyyn tuntemattomuus (Lähde 2) on vahvistettu.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja tukevien lähteiden välillä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkka hälytysaika (klo 9.23), joka mainitaan Lähteessä 1.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 3 ovat keskenään yhteneviä ja käsittelevät samaa tapahtumaa. Lähteet 4 ja 5 käsittelevät täysin eri paloja eri aikoina ja paikoissa (kerrostalopalot Rovaniemellä ja Lapualla sekä puurakennus Pieksämäellä), joten ne eivät ole relevantteja tämän tapauksen tarkistuksessa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on johdonmukainen ja sen tiedot täsmäävät useisiin riippumattomiin uutislähteisiin."
+    }
+  }
+}

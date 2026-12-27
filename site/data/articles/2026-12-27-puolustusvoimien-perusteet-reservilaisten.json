@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-puolustusvoimien-perusteet-reservilaisten",
+  "title": "Puolustusvoimien perusteet reserviläisten kertausharjoituksiin kutsumiselle",
+  "summary": "Ilta-Sanomat on selvittänyt syitä sille, miksi kaikki reserviläiset eivät saa kertausharjoituskäskyjä, vaikka Puolustusvoimat korostaa reservin osaamisen ylläpidon merkitystä Suomen puolustuskyvylle. Artikkelissa tarkastellaan konkreettisia tekijöitä ja perusteluja, jotka vaikuttavat siihen, ketkä reserviläiset kutsutaan harjoituksiin ja ketkä jäävät niiden ulkopuolelle.",
+  "created_at": "2026-12-27T13:10:04Z",
+  "date": "2026-12-27",
+  "time": "14:05",
+  "published_at": "2026-12-27T14:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_96f24437.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "14:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291374230&src=rss",
+      "text": "Moni reserviläinen ihmettelee, miksi kertausharjoituskäskyä ei ole koskaan tullut, vaikka Puolustusvoimat painottaa reservin osaamisen ylläpitoa. IS selvitti, mitkä tekijät ratkaisevat, kuka kutsutaan kertaamaan ja kuka jää kokonaan ulkopuolelle.\nPuolustusvoimien viesti reserviläisille on selvä: osaamista pitäisi ylläpitää kertausharjoituksilla – muodostavathan reserviläiset Suomen puolustuskyvyn kivijalan.\nSilti suurelle joukolle suomalaisia tämä lupaus ei toteudu koskaan. Monille jää mysteeriksi, miksi kertauskutsua ei kuulu. IS selvitti, mistä se johtuu. Tämä juttu paljastaa konkreettiset syyt ja nimeää liudan selittäviä tekijöitä, miksi jotkut kertaavat usein ja toiset eivät koskaan.",
+      "original_title": "3 syytä, miksi ei kutsuta kertausharjoituksiin – Puolustusvoimien perustelut, jotka harva tuntee (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-27_96f24437.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi faktoja, vaan pyrkii selittämään ja tulkitsemaan syitä ja tekijöitä (\"paljastaa konkreettiset syyt\", \"selittävät tekijät\") ilmiön taustalla.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi faktoja, vaan pyrkii selittämään ja tulkitsemaan syitä ja tekijöitä (\"paljastaa konkreettiset syyt\", \"selittävät tekijät\") ilmiön taustalla."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Utti Jaeger Regiment",
+        "url": "https://en.wikipedia.org/wiki/Utti_Jaeger_Regiment"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Puolustusvoimat painottaa reservin osaamisen ylläpitoa.",
+        "Reserviläiset muodostavat Suomen puolustuskyvyn kivijalan.",
+        "Suurelle joukolle suomalaisia ei tule kertausharjoituskutsua."
+      ],
+      "queries": [
+        "Puolustusvoimat reservin osaamisen ylläpito",
+        "Suomen puolustuskyvyn reserviläiset",
+        "kertausharjoituskutsut tilastot Suomi"
+      ],
+      "results": [
+        {
+          "title": "Reservin koulutus - Puolustusvoimat",
+          "url": "https://puolustusvoimat.fi/reservin-koulutus",
+          "snippet": "Koulutus 2020 -ohjelman mukanaan tuomat nykyaikaiset opetus- ja oppimismenetelmät siirretään hallitusti myös kaikkeen reservin koulutukseen. Koulutuksessa hyödynnetään kurssimuotoisuutta, verkko-opiskelua (ADL) ja simulaattoreiden käyttöä."
+        },
+        {
+          "title": "Reservin koulutusjärjestelmää kehitetään - Puolustusvoimat",
+          "url": "https://puolustusvoimat.fi/-/reservin-koulutusjarjestelmaa-kehitetaan",
+          "snippet": "May 31, 2022 · Asevelvollisuusjärjestelmä tuottaa laajan ja monipuolisen reservin, jolla mahdollistetaan koko maan puolustaminen. Asevelvollisuutta kehitetään jatkuvasti ja reservin koulutuksen kehittäminen on osa parlamentaarisen asevelvollisuuskomitean suosittelemia toimenpiteitä."
+        },
+        {
+          "title": "Reservin täydennyskurssit - Reserviläinen - Puolustusvoimat ...",
+          "url": "https://intti.fi/reservin-taydennyskurssit",
+          "snippet": "Koulutamme motivoituneita reserviläisiä miehistöstä aliupseereiksi ja aliupseereista upseereiksi täydennyskursseilla. Puolustusvoimat tarvitsee osaavaa ja motivoitunutta henkilöstöä poikkeusolojen tehtäviin. Kannustamme kaikkia kiinnostuneita reserviläisiä hakeutumaan kursseille!"
+        },
+        {
+          "title": "Reservin ylennykset - Reserviläinen - Puolustusvoimat - Intti.fi",
+          "url": "https://intti.fi/fi/reservin-ylennykset",
+          "snippet": "Reserviläisten ylennykset perustuvat sodan ajan tehtävään, sopivuuteen ja tehtävässä palveltujen kertausharjoituspäivien määrään. Ylennys reservissä perustuu osoitettuihin kykyihin poikkeusolojen tehtävässä, omassa sodan ajan (SA) joukossa."
+        },
+        {
+          "title": "3 syytä, miksi ei kutsuta kertausharjoituksiin ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012501673.html",
+          "snippet": "13 hours ago · IS EXTRA | Moni reserviläinen ihmettelee, miksi kertausharjoituskäskyä ei ole koskaan tullut, vaikka Puolustusvoimat painottaa reservin osaamisen ylläpitoa. IS selvitti, mitkä tekijät ratkaisevat, kuka kutsutaan kertaamaan ja kuka jää kokonaan ulkopuolelle."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähde 5 on identtinen alkuperäisen artikkelin johdannon kanssa, mikä vahvistaa tekstin olevan peräisin Ilta-Sanomien artikkelista. Lähteet 2 ja 3 tukevat yleistä väitettä reservin osaamisen ja koulutuksen tärkeydestä puolustuskyvylle.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, sillä alkuperäinen teksti on vain johdanto, joka ei vielä esitä varsinaisia \"3 syytä\".\n3. **Puutteet:** Alkuperäinen artikkeli on vain lyhyt esittely. Se lupaa paljastaa konkreettiset syyt kutsumatta jättämiseen, mutta ei tee sitä. Muut lähteet (1–4) keskittyvät koulutusmenetelmiin, kehitystyöhön ja ylennyksiin, eivätkä ne vastaa kysymykseen siitä, miksi kutsuja ei tule.\n4. **Yhtenevyys:** Lähteet ovat yhteneviä. Viralliset Puolustusvoimien lähteet (1–4) kuvaavat järjestelmän tavoitteita, kun taas IS-artikkeli (5) käsittelee järjestelmän käytännön toteutumista ja reserviläisten kokemuksia.\n5. **Yleisarvio:** Alkuperäinen teksti on luotettava siinä mielessä, että se on IS-artikkelin johdanto. Se ei kuitenkaan itsessään tarjoa faktatietoa syistä, vaan toimii vain \"teaserina\" varsinaiselle jutulle."
+    }
+  }
+}
