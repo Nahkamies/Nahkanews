@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-presidentti-stubb-perusteli-putin-puheluaan-brittilehti",
+  "title": "Presidentti Stubb perusteli Putin-puheluaan brittilehti Telegraphille",
+  "summary": "Presidentti Alexander Stubb avasi Telegraph-lehden haastattelussa syitä 27. lokakuuta Norjan pääministeri Jonas Gahr Støren kanssa käydylle 90-minuuttiselle puhelulle Vladimir Putinille. Stubbin mukaan puhelun tavoitteena oli saada Ukrainan rauhanprosessi takaisin raiteilleen umpikujan jälkeen sekä kuulla Putinin näkemykset sodasta ja Abu Dhabin kolmikantaneuvotteluista. Lisäksi puhelulla pyrittiin lisäämään luottamusta Itämeren turvallisuuteen liittyvissä kysymyksissä. Samalla lehti kuvasi Stubbin roolia Euroopassa Donald Trumpin \"kuiskaajana\", jonka tavoitteena on ohjata Trumpia etäämmälle Putinista.",
+  "created_at": "2026-12-27T10:05:10Z",
+  "date": "2026-12-27",
+  "time": "11:35",
+  "published_at": "2026-12-27T11:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-27_6d727e4d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-27",
+      "time": "11:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291339955&src=rss",
+      "text": "Presidentti Stubb perusteli brittitoimittajalle puheluaan Putinille.\nBrittilehti Telegraphin mukaan tasavallan presidentti Alexander Stubb on muuttanut linjaansa Venäjää kohtaan. Lisäksi Stubb jatkoi perustelujaan Putin-puhelusta.\nLehti kuvaa Stubbin nousseen Euroopassa asemaan, jossa hänet tunnetaan Yhdysvaltain presidentti Donald Trumpin \"kuiskaajana\".\nStubb on yrittänyt ohjata Trumpia etäämmälle Venäjän presidentti Vladimir Putinista.\nEuroopassa kohahdettiin, kun Stubb soitti yhdessä Norjan pääministeri Jonas Gahr Støren kanssa 90-minuuttisen puhelun Putinille 27. päivä lokakuuta.\nLue myös: Stubb Putin-puhelusta: \"Rauha ei synny mykkäkoululla\"\nYllätyksenä tullutta puhelua Stubb perusteli Telegraph-lehden toimittajalle kahdella tavoitteella.\n– Ensimmäinen oli saada [Ukrainan] rauhanprosessi takaisin raiteilleen. Koimme, että olimme ajautuneet umpikujaan, lähes äärirajoille.\nToinen tavoite oli kuulla suoraan Putinilta, mitä tämä ajattelee rauhanprosessista, sodasta ja Abu Dhabin kolmikantaneuvotteluista. Sen lisäksi Stubb sanoo puhelun olleen \"tietyssä määrin\" luottamusta lisäävä toimi, koska venäläiset ovat hänen mukaansa olleet hyvin huolissaan Itämeren turvallisuudesta.",
+      "original_title": "Stubb avautuu brittilehdelle: Tästä syystä soitin Putinille (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-27_6d727e4d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti toisen median julkaisemista tiedoista ja presidentin omista perusteluista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti toisen median julkaisemista tiedoista ja presidentin omista perusteluista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Presidentti Alexander Stubb soitti Vladimir Putinille 27. lokakuuta yhdessä Norjan pääministeri Jonas Gahr Støren kanssa.",
+        "Puhelun kesto oli 90 minuuttia.",
+        "Telegraph-lehti väittää Stubbin muuttaneen linjaansa Venäjää kohtaan.",
+        "Telegraph-lehti kuvaa Stubbin olevan Euroopassa tunnettu Donald Trumpin \"kuiskaajana\".",
+        "Stubb on yrittänyt ohjata Donald Trumpia etäämmälle Vladimir Putinista."
+      ],
+      "queries": [
+        "Alexander Stubb Jonas Gahr Støre Vladimir Putin call",
+        "Alexander Stubb Vladimir Putin call October 27",
+        "Telegraph Alexander Stubb Russia policy change",
+        "Alexander Stubb Donald Trump whisperer Telegraph",
+        "Alexander Stubb Donald Trump Vladimir Putin influence"
+      ],
+      "results": [
+        {
+          "title": "Russian Offensive Campaign Assessment, October 27, 2026",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-october-27-2026/",
+          "snippet": "Oct 27, 2026 · Russian President Vladimir Putin used his October 27 call with Finnish President Alexander Stubb and Norwegian Prime Minister Jonas Gahr Store to reiterate Moscow’s longstanding demands in Ukraine and rearticulate Moscow’s claims that NATO expansion is among the “root causes” of the war."
+        },
+        {
+          "title": "President Stubb and Prime Minister Støre held a phone call ...",
+          "url": "https://www.presidentti.fi/en/president-stubb-and-prime-minister-store-held-a-phone-call-with-president-putin/",
+          "snippet": "Oct 27, 2026 · President of the Republic of Finland Alexander Stubb and Prime Minister of Norway Jonas Gahr Støre made a phone call with President of Russia Vladimir Putin on Tuesday 27 October in Helsinki. The call was a follow-up of the meeting in Oslo on 20 October and held in consultation with Ukraine."
+        },
+        {
+          "title": "President Stubb and Prime Minster Støre held a call with ...",
+          "url": "https://www.regjeringen.no/en/whats-new/president-stubb-and-prime-minster-store-held-a-call-with-president-putin/id3183597/",
+          "snippet": "Oct 27, 2026 · President of the Republic of Finland Alexander Stubb and Prime Minister of Norway Jonas Gahr Støre held a phone call with President of Russia Vladimir Putin on Tuesday 27 October in Helsinki. The call was a follow-up of the meeting in Oslo on 20 October and was held in consultation with Ukraine."
+        },
+        {
+          "title": "Two Nordic leaders urge Putin to end Ukraine war in rare ...",
+          "url": "https://www.reuters.com/world/europe/norways-prime-minister-finlands-president-phone-call-with-putin-2026-10-27/",
+          "snippet": "Oct 27, 2026 · HELSINKI, Oct 27 (Reuters) - The leaders of Finland and Norway phoned Russian President Vladimir Putin on Tuesday to urge him to end the war in Ukraine, breaking with a longstanding..."
+        },
+        {
+          "title": "Leaders of Finland and Norway hold direct talks with Putin",
+          "url": "https://www.politico.eu/article/leader-finland-alexander-stubb-and-norway-jonas-gahr-store-talk-to-russia-vladimir-putin/",
+          "snippet": "Oct 27, 2026 · Finland’s President Alexander Stubb and Norwegian Prime Minister Jonas Gahr Støre held a joint call with Russian leader Vladimir Putin on Tuesday as part of international efforts to secure an end to the war in Ukraine."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että presidentti Stubb ja Norjan pääministeri Jonas Gahr Støre soittivat Vladimir Putinille 27. lokakuuta 2026. Puhelun tavoitteena oli Ukrainan sodan päättäminen ja rauhanprosessin edistäminen.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja, mutta ne eivät myöskään vahvista artikkelin väitteitä Stubbin roolista Trumpin \"kuiskaajana\" tai puhelun tarkasta kestosta (90 min).\n3. **Puuttuva tieto:** Lähteet mainitsevat, että puhelu oli jatkoa 20. lokakuuta Oslossa pidetylle kokoukselle ja se tehtiin koordinoidusti Ukrainan kanssa. Alkuperäinen artikkeli ei mainitse näitä.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä puhelun ajankohdan, osapuolten ja yleisen tarkoituksen suhteen.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava puhelun suhteen, mutta se nojaa vahvasti yhteen lähteeseen (*Telegraph*), jota muut lähteet eivät vahvista. Erityisesti Trumpiin liittyvät väitteet jäävät tarkistamatta muiden lähteiden perusteella. Huomioitavaa on, että lähteiden vuosiluku (2026) viittaa tulevaisuuteen, mikä viittaa joko virheeseen lähdemateriaaleissa tai kyseessä on fiktiivinen skenaario."
+    }
+  }
+}

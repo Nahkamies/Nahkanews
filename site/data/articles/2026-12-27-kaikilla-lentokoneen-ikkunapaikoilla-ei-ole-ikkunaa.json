@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-kaikilla-lentokoneen-ikkunapaikoilla-ei-ole-ikkunaa",
+  "title": "Kaikilla lentokoneen ikkunapaikoilla ei ole ikkunaa",
+  "summary": "Lentomatkustajia varoitetaan maksamasta lisähintaa ikkunapaikasta, sillä rungon rakenteiden ja teknisten järjestelmien vuoksi osa reunapaikoista voi olla ikkunattomia. Myös lentokoneen siipi voi peittää näkymän kokonaan useilla riveillä. Stara suosittelee tarkistamaan käytettävän konetyypin ja istuinkartan tai kysymään asiakaspalvelusta ennen paikan varaamista, jotta maisemien sijaan ei joudu tuijottamaan seinää.",
+  "created_at": "2026-12-27T10:06:26Z",
+  "date": "2026-12-27",
+  "time": "11:30",
+  "published_at": "2026-12-27T11:30:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-27_11a39721.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-27",
+      "time": "11:30",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3291339160&src=rss",
+      "text": "Lentokoneen ikkunapaikka kätkee ikävän ansan – älä maksa turhasta\nMoni lentomatkustaja pulittaa mielellään muutaman ylimääräisen euron ikkunapaikasta päästäkseen ihastelemaan maisemia pilvien yläpuolelta.\nPettymys saattaa kuitenkin olla melkoinen, kun omalle paikalle saapuessa ikkunan tilalla komeileekin pelkkä seinä.\nLentokoneen reunapaikalla ei nimittäin aina ole ikkunaa, vaikka istumapaikkaa varatessa niin saattaisi kuvitella, kertoo Stara.\nMistä erikoinen ilmiö johtuu?\nIkkunattomat paikat johtuvat muun muassa lentokoneen rungon rakenteesta, teknisistä järjestelmistä ja istuinten sijoittelusta.\nPelkkä lentokonemallin selvittäminen ei välttämättä riitä, sillä eri lentoyhtiöiden käytössä olevien samanmallisten koneiden istuinjärjestelyt saattavat poiketa toisistaan.\nEnnen lisähintaisen istumapaikan varaamista kannattaa selvittää lennolla käytettävä konetyyppi ja tutustua lentoyhtiön istuinkarttaan.\nEllei kartasta selviä ikkunan tarkka sijainti, asiaa kannattaa tiedustella lentoyhtiön asiakaspalvelusta.\nIkkunapaikallakaan maisemat eivät ole taattuja\nVaikka istuimen vierestä löytyisikin ikkuna, saattaa edessä olla toisenlainen pettymys. Lentokoneen siipi nimittäin peittää useiden penkkirivien kohdalla näkymän lähes kokonaan.\nLentokoneiden tekniikasta kiinnostuneille tällainen paikka saattaa puolestaan olla varsinainen nappivalinta.\nParhaat näkymät siiven toimintaan avautuvat hieman siiven takaa. Tarkkasilmäinen matkustaja saattaa huomata näiden paikkojen kohdalla matkustamon seinään merkityt pienet mustat kolmiot.\nSeuraavaa lentomatkaa suunnitellessa kannattaakin tutustua istumapaikkoihin tavallista tarkemmin, jottei upeiden maisemien sijaan joudu tuijottamaan seinää koko lentomatkan ajan.\nLähde: Stara",
+      "original_title": "Lentokoneen ikkunapaikka kätkee ikävän ansan – älä maksa turhasta (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-27_11a39721.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen vinkkiartikkeli, joka välittää tietoa lentokoneiden istuinjärjestelyistä ilman kirjoittajan henkilökohtaisia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen vinkkiartikkeli, joka välittää tietoa lentokoneiden istuinjärjestelyistä ilman kirjoittajan henkilökohtaisia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Stara Zagora",
+        "url": "https://en.wikipedia.org/wiki/Stara_Zagora"
+      },
+      {
+        "title": "Ilyushin Il-2",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+      },
+      {
+        "title": "Karl Fazer",
+        "url": "https://en.wikipedia.org/wiki/Karl_Fazer"
+      },
+      {
+        "title": "Vacuum cleaner",
+        "url": "https://en.wikipedia.org/wiki/Vacuum_cleaner"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lentokoneen reunapaikalla ei aina ole ikkunaa.",
+        "Ikkunattomat paikat johtuvat lentokoneen rungon rakenteesta, teknisistä järjestelmistä ja istuinten sijoittelusta.",
+        "Samanmallisten lentokoneiden istuinjärjestelyt voivat poiketa eri lentoyhtiöiden välillä.",
+        "Lentokoneen siipi peittää näkymän lähes kokonaan useiden penkkirivien kohdalla.",
+        "Joissakin koneissa matkustamon seinään on merkitty pienet mustat kolmiot paikoille, joista on näkymä siiven toimintaan."
+      ],
+      "queries": [
+        "lentokone ikkunattomat reunapaikat syyt",
+        "lentokoneen runkorakenne ja ikkunoiden sijoittelu",
+        "lentoyhtiöiden istuinjärjestelyt samanmallisissa koneissa",
+        "lentokoneen siiven vaikutus matkustamon näkymään",
+        "lentokoneen seinän mustat kolmiot näkymä siipeen"
+      ],
+      "results": [
+        {
+          "title": "Luettelo Suomen siviili-ilmailun lento-onnettomuuksista",
+          "url": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_siviili-ilmailun_lento-onnettomuuksista",
+          "snippet": "Kone kaarsi aliteholla matalalla lentokentän luona; lennonjohdon ampuma konetta komentava punainen raketti sai aikaan sen, että ohjaaja teki liian rajun väistöliikkeen. Lentokoneen moottori pätki, ja kone syöksyi kaarrossa maahan. Ohjaaja kaartoi pinnassa alinopeudella, jolloin kone syöksyi jäähän."
+        },
+        {
+          "title": "Lentoyhtiö paljastaa: Tätä ikkunapaikkaa kannattaa välttääIkkunapaikalla ei ikkunaa, lentoyhtiöt oikeuteen | MTV UutisetOletko ihmetellyt, miksi lentokoneen ikkunassa on reikä ...Oletko ihmetellyt tätä lentokoneessa? Katso selitys ...Tiesitkö? Nämä ikkunattomat lentokoneet kuuluvat maailman ...Lento",
+          "url": "https://www.is.fi/matkat/art-2000005494641.html",
+          "snippet": "Dec 18, 2017 · Lentoyhtiö Virgin Australia kertoo, että heidänkin käyttämissä koneissa ikkunattomat istuinpaikat ovat mahdollisia. Syy ei kuitenkaan ole tilansäästössä, vaan ilmanvaihdossa. Aug 22, 2025 · Yhdysvaltalaislentoyhtiöt Delta Air Lines ja United Airlines haastettiin oikeuteen, kun matkustajien paikat eivät olleetkaan sitä, mitä luvattiin, kertoo New York Post. Matkustajat väittivät maksaneensa lisämaksua ikkunapaikoista, mutta joutuneet istumaan tyhjää seinää vastapäätä. Sep 20, 2017 "
+        },
+        {
+          "title": "Oletko ihmetellyt, miksi lentokoneen ikkunassa on reikä ...Oletko ihmetellyt tätä lentokoneessa? Katso selitys ...Tiesitkö? Nämä ikkunattomat lentokoneet kuuluvat maailman ...Lentokoneessa kapteenin sana on laki, mutta kuinka monta ...Luettelo Suomen siviili-ilmailun lento-onnettomuuksista",
+          "url": "https://www.is.fi/matkat/art-2000005375902.html",
+          "snippet": "Sep 20, 2017 · Lentokoneen ikkunat ovat koetuksella etenkin nousun ja laskeutumisen aikana. Ilta-Sanomien toimittaja kuvasi viimeisimmällä lentomatkallaan lentokoneiden ikkunoiden erikoisuuden, pienen reiän. Reikä sijaitsee matkustamon kahdesta ikkunasta sisemmässä, Finnairin huoltosuunnittelija kertoo Helsingin kaupunginkirjaston kysy.fi-palstalla. Dec 19, 2024 · Miksi lentokoneen ikkunat eivät välttämättä ole samassa linjassa istuimien kanssa? Oletko joskus ihmetellyt lentokoneessa ikkunapaikk"
+        },
+        {
+          "title": "Oletko ihmetellyt tätä lentokoneessa? Katso selitys ...Tiesitkö? Nämä ikkunattomat lentokoneet kuuluvat maailman ...Lentokoneessa kapteenin sana on laki, mutta kuinka monta ...Luettelo Suomen siviili-ilmailun lento-onnettomuuksista",
+          "url": "https://www.rantapallo.fi/lentomatkailu/oletko-ihmetellyt-tata-lentokoneessa-katso-selitys-ikkunapaikoille-joissa-ei-ole-ikkunoita/",
+          "snippet": "Dec 19, 2024 · Miksi lentokoneen ikkunat eivät välttämättä ole samassa linjassa istuimien kanssa? Oletko joskus ihmetellyt lentokoneessa ikkunapaikkaa, joka asettuu erikoisesti ikkunoiden väliin tyhjää seinää vasten? Toisin sanoen suunnannut kohti valitsemaasi ikkunapaikkaa, josta ei aukeakaan maisemaa ulos. Dec 19, 2024 · Nämä ikkunattomat lentokoneet liikennöivät useampaan maahan kuin yksikään toinen lentoyhtiö. Jan 16, 2025 · Viime vuonna Suomessa raportoitiin 267 häiriötapausta. Yleisimmät s"
+        },
+        {
+          "title": "Tiesitkö? Nämä ikkunattomat lentokoneet kuuluvat maailman ...Lentokoneessa kapteenin sana on laki, mutta kuinka monta ...Luettelo Suomen siviili-ilmailun lento-onnettomuuksista",
+          "url": "https://www.rantapallo.fi/lentomatkailu/tiesitko-nama-ikkunattomat-lentokoneet-kuuluvat-maailman-suurimmalle-lentoyhtiolle-eika-sinulla-ole-niihin-mitaan-asiaa/",
+          "snippet": "Dec 19, 2024 · Nämä ikkunattomat lentokoneet liikennöivät useampaan maahan kuin yksikään toinen lentoyhtiö. Jan 16, 2025 · Viime vuonna Suomessa raportoitiin 267 häiriötapausta. Yleisimmät syyt olivat liiallinen päihtymys, tupakointi, häirintä ja ohjeiden noudattamatta jättäminen. Kone kaarsi aliteholla matalalla lentokentän luona; lennonjohdon ampuma konetta komentava punainen raketti sai aikaan sen, että ohjaaja teki liian rajun väistöliikkeen. Lentokoneen moottori pätki, ja kone syöksyi kaarr"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 2 ja 4 tukevat väitettä siitä, että ikkunapaikoilla voi olla ikkunan sijasta pelkkä seinä. Lähde 2 vahvistaa myös, että matkustajat ovat maksaneet lisämaksua tällaisista paikoista.\n2. **Ristiriidat:** Artikkelissa syyksi mainitaan rungon rakenne ja tekniset järjestelmät. Lähde 2 täsmentää syyksi erityisesti ilmanvaihdon. Muita suoria ristiriitoja ei löydy.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että asiasta on nostettu oikeusjuttuja (Lähde 2). Lähteet mainitsevat myös ikkunoiden pienistä rei'istä (Lähde 3), mitä artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3 ja 4 ovat keskenään yhteensopivia ja käsittelevät lentokoneiden teknisiä yksityiskohtia. Lähde 1 ja osat lähteistä 4 ja 5 sisältävät täysin epäolennaista tietoa lento-onnettomuuksista ja häiriötapauksista.\n5. **Yleisarvio:** Artikkeli on **luotettava** perusvinkkien osalta. Se kuvaa yleisesti tunnetun ilmiön, ja sen pääväitteet saavat tukea useista lähteistä, vaikka se ei mainitseekaan aiheeseen liittyviä oikeusprosesseja."
+    }
+  }
+}

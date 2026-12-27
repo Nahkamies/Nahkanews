@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-poliisi-muistuttaa-odottamaan-kuittia",
+  "title": "Poliisi muistuttaa odottamaan kuittia itsepalvelukassoilla turhien rikosilmoitusten välttämiseksi",
+  "summary": "Itä-Suomen poliisi on huomauttanut itsepalvelukassojen käyttäjiä odottamaan kuitin saamista ennen kaupasta poistumista, sillä huolimattomuus aiheuttaa viikoittain runsaasti turhia näpistysilmoituksia. Erityisesti bonuskorttien käyttö on johtanut tilanteisiin, joissa asiakas luulee maksaneensa ostoksensa, mutta maksupääte on rekisteröinyt vain bonukset. Vaikka tahattomat erehdykset usein selvittyvät jälkikäteen maksamalla, ne työllistävät turhaan poliisia, kauppiaita ja asiakkaita. Poliisi kehottaa erityistä tarkkaavaisuuteen sähköistä kuittia käyttäviä asiakkaita.",
+  "created_at": "2026-12-27T10:07:08Z",
+  "date": "2026-12-27",
+  "time": "11:20",
+  "published_at": "2026-12-27T11:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_6c0531ed.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "11:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291336390&src=rss",
+      "text": "Teetkö sinäkin kaupassa näin? Poliisi: Lopeta\nItsepalvelukassoilla asioivien ihmisten huolimattomuus työllistää poliisia täysin turhaan. Itä-Suomen poliisi julkaisi painavan muistutuksen kaikille pikakassojen käyttäjille: odota, että saat ostoksistasi kuitin.\nPoliisi kertoo saavansa viikoittain runsaasti rikosilmoituksia kauppojen itsepalvelukassoilla tehdyistä näpistyksistä.\nOsassa tapauksissa on kyse aidosta omaisuusrikoksesta: tilanteesta, jossa ihmisellä on ollut todellinen tarkoitus poistua tuotteita maksamatta.\nOsa tapauksista on taas tahattomia, poliisi kertoo:\n– Asiakas ei ole ollut anastamassa, vaan on luullut ihan oikeasti maksavansa ostamansa tuotteet ja poistunut kaupasta niin sanotusti hyvillä mielin.\n– Tämän jälkeen on hämmästys ollut suuri, kun poliisi on soittanut ja ilmoittanut, että tuotteet ovat jääneet maksamatta ja asiasta on kirjattu rikosilmoitus.\nTapauksia yhdistää se, että asiakas on ensin vilauttanut maksupäätteeseen bonuskorttia. Vaikka bonuskorttiin olisikin yhdistetty maksukortti, on maksupääte rekisteröinyt ensimmäisellä näyttökerralla vain bonukset.\nPoliisi muistuttaa, että korttia on vilautusten välissä käytettävä hetkeksi lukijalaitteen ulottumattomissa.\n– Tällaisten inhimillisten erehdysten perusteella tehdyissä tapauksissa lopputulema on se, että asiakas käy maksamassa kauppaliikkeeseen ostokset ja kauppaliike peruu vaatimuksensa.\n– Nämä tapaukset kuitenkin työllistävät poliisia, kauppaliikettä ja asiakasta aivan turhaan. Jotta näiltä turhilta näpistysilmoituksilta ja poliisin yllättäviltä yhteydenotoilta vältyttäisiin, niin kannattaa odottaa, että saa pikakassalta ostoksista kuitin.\nErityisen tarkkoja tulisi poliisin mukaan olla ihmisten, jotka ovat tilanneet kuittinsa sähköisesti eivätkä saa sitä kassalta.\nJuttu on julkaistu ensimmäisen kerran 3.10.2026.",
+      "original_title": "Teetkö sinäkin kaupassa näin? Poliisi: Lopeta (Iltalehti)",
+      "file": "highfikotimaa_2026-12-27_6c0531ed.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti välittää neutraalisti poliisin antamaa ohjeistusta ja tietoa yleisestä ilmiöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti välittää neutraalisti poliisin antamaa ohjeistusta ja tietoa yleisestä ilmiöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "New Valamo",
+        "url": "https://en.wikipedia.org/wiki/New_Valamo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Itä-Suomen poliisi saa viikoittain runsaasti rikosilmoituksia itsepalvelukassoilla tehdyistä näpistyksistä.",
+        "Osa näpistyksistä on tahattomia erehdyksiä, joissa asiakas on luullut maksaneensa tuotteet.",
+        "Tahattomat näpitykset johtuvat usein siitä, että maksupääte rekisteröi ensimmäisellä vilautuksella vain bonuskortin tiedot, vaikka siihen olisi yhdistetty maksukortti.",
+        "Inhimillisten erehdysten seurauksena asiakas maksaa ostokset jälkikäteen ja kauppaliike peruu vaatimuksensa.",
+        "Poliisi kehottaa asiakkaita odottamaan kuitin saamista ennen kaupasta poistumista."
+      ],
+      "queries": [
+        "Itä-Suomen poliisi itsepalvelukassa näpitykset",
+        "tahattomat näpitykset itsepalvelukassoilla",
+        "bonuskortti maksupääte maksun epäonnistuminen",
+        "itsepalvelukassa maksun jälkikäteen suorittaminen",
+        "poliisin ohjeet itsepalvelukassan kuitin odottamiseen"
+      ],
+      "results": [
+        {
+          "title": "Itsepalvelukassa – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Itsepalvelukassa",
+          "snippet": "Aiheesta muualla Wikimedia Commonsissa on kuvia tai muita tiedostoja aiheesta Itsepalvelukassa."
+        },
+        {
+          "title": "Itä-Suomen poliisilaitos - Poliisi",
+          "url": "https://poliisi.fi/ita-suomen-poliisilaitos",
+          "snippet": "Itä-Suomen poliisilaitoksen alueella turvapaikkaa ja tilapäistä suojelua hakevia sekä heitä auttavia pyydetään ottamaan yhteyttä poliisiin ensisijaisesti sähköpostilla. Poliisin yhteystiedot tilapäisen suojelun nojalla oleskelulupaa hakeville ja turvapaikanhakijoille."
+        },
+        {
+          "title": "Itä-Suomen poliisilaitos, toimipisteet ja palvelut - Poliisi",
+          "url": "https://poliisi.fi/ita-suomen-poliisilaitos-toimipisteet",
+          "snippet": "Itä-Suomen poliisilaitoksen alueella turvapaikkaa ja tilapäistä suojelua hakevia sekä heitä auttavia pyydetään ottamaan yhteyttä poliisiin ensisijaisesti sähköpostilla. Poliisin yhteystiedot tilapäisen suojelun nojalla oleskelulupaa hakeville ja turvapaikanhakijoille."
+        },
+        {
+          "title": "Itsepalvelukassoilla asioineet hämmästyvät, kun poliisi ...",
+          "url": "https://www.is.fi/digitoday/art-2000012486664.html",
+          "snippet": "10 hours ago · Itsepalvelukassoilla asioineet hämmästyvät, kun poliisi soittaa tästä virheestä Asiakkaiden erehdys työllistää poliisia ja kauppoja."
+        },
+        {
+          "title": "TARKKANA ITSEPALVELU -KASSOILLA... - Itä-Suomen poliisilaitos ...",
+          "url": "https://www.facebook.com/poliisiIS/posts/tarkkana-itsepalvelu-kassoilla-asioidessameille-kirjautuu-viikoittain-ilmoituksi/1406235631692030/",
+          "snippet": "Oct 2, 2026 · * Sulje kortti heti soittamalla pankkisi sulkunumeroon tai sulje kortti mobiilisovelluksen kautta. * Tee rikosilmoitus netissä: poliisi.fi. Talleta pankkien sulkunumerot puhelimeesi: Sulkupalvelut: 020 333 (24/7). OP:n asiakkaat 0100 0555, Danske Bankin 0200 2585. #poliisiIS #tva #petos #maksuvälinepetos Mitä pienempi turvaraja, sitä ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 4 tukee väitettä siitä, että itsepalvelukassoilla tapahtuvat erehdykset työllistävät poliisia ja kauppoja sekä aiheuttavat asiakkaissa hämmästystä.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, mutta Lähde 5 käsittelee korttien sulkemista ja maksuvälinepetoksia, kun taas artikkeli keskittyy tahattomaan maksamatta jäämiseen bonuskorttien vuoksi.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Lähde 5:ssä esiintyviä ohjeita korttien sulkemisesta tai netissä tehtävistä rikosilmoituksista.\n4. **Lähteiden yhtenevyys:** Lähteet ovat hajanaisia. Lähteet 2 ja 3 käsittelevät turvapaikanhakijoita, Lähde 1 on yleinen Wikipedia-viite ja Lähde 4 sekä 5 liittyvät poliisin viestintään, mutta eri näkökulmista (erehdykset vs. petokset).\n5. **Yleisarvio:** Artikkelia voidaan pitää **osittain luotettavana**, sillä Lähde 4 vahvistaa pääteeman. Kuitenkin lähteiden vähäisyys ja epäsuoruus (ei suoraa vahvistusta bonuskortti-mekanismille) jättävät yksityiskohdat tarkistamatta. Huomionarvoista on artikkelin tulevaisuuden päivämäärä (3.10.2026), mikä viittaa joko kirjoitusvirheeseen tai fiktiiviseen sisältöön."
+    }
+  }
+}

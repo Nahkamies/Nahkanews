@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-tutkija-kritisoi-naton-vaisua-reagointia-venalaisen",
+  "title": "Tutkija kritisoi Naton vaisua reagointia venäläisen ohjuksen päätymiseen Suomeen",
+  "summary": "Saksan asevoimien yliopiston tutkija Carlo Masala arvioi Helsingin Sanomille, että Suomen ilmavoimat toimivat täydellisesti ampuessaan venäläisen risteilyohjuksen alas, mutta Nato epäonnistui reagoinnissaan. Masalan mukaan Naton pyrkimys välttää jäsenmaiden välisiä erimielisyyksiä ja tapahtuman vähättely voivat rohkaista Venäjää uusiin provokaatioihin Suomessa tai Puolassa. Sekä Masala että yhdysvaltalainen asiantuntija Jim Townsend pitävät mahdollisena, että ohjuksen suuntaaminen kohti ammusvarastoa oli tahallinen testi Suomen reagointikyvylle.",
+  "created_at": "2026-12-27T10:03:11Z",
+  "date": "2026-12-27",
+  "time": "11:50",
+  "published_at": "2026-12-27T11:50:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-27_737f7baa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-27",
+      "time": "11:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291343345&src=rss",
+      "text": "Tutkijan mukaan Naton vaisu reagointi venäläisohjuksen päätymiseen Suomeen voi rohkaista Venäjää uusiin provokaatioihin.\nSuomen ilmavoimat toimi täydellisesti ampuessaan venäläisen risteilyohjuksen alas, mutta sotilasliitto Nato epäonnistui reagoinnissaan, arvioi turvallisuuspolitiikan tutkija Carlo Masala Helsingin Sanomille.\nSaksanitalialainen Masala johtaa tiedustelu- ja turvallisuustieteiden keskusta Saksan asevoimien yliopiston Münchenin-kampuksella.\nMasalan mukaan Nato on vähätellyt tapahtunutta välttääkseen jäsenmaidensa väliset erimielisyydet mahdollisista vastatoimista.\n– Se vain rohkaisee Venäjää tekemään samaa uudestaan Suomessa, Puolassa tai missä vain, Masala kommentoi HS:lle.\nLue myös: Ulkoministeri Valtonen paljastaa Ylellä: Tällainen toive esitettiin Venäjälle\nTeko saattoi olla testi Suomelle\nMasala pitää mahdollisena sitä, että Venäjä suuntasi ohjuksen Suomeen tarkoituksellisesti testatakseen maan reagointia. Epäilyksiä herättää hänen mukaansa erityisesti ohjuksen lentoreitti kohti ammusvarastoa.\nMyös yhdysvaltalainen Nato-asiantuntija Jim Townsend epäilee HS:ssa teon olleen tahallinen. Townsend työskentelee Center for a New American Security -ajatushautomossa. Aiemmin hän vastasi Eurooppa- ja Nato-politiikasta Yhdysvaltain puolustusministeriössä.\nYhdysvaltojen",
+      "original_title": "Saksalaistutkija HS:lle: Suomi teki kaiken oikein, Natolta epäonnistuminen (MTV Uutiset)",
+      "file": "highfiukraina_2026-12-27_737f7baa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Artikkeli ei tyydy vain raportoimaan tapahtumasta, vaan se keskittyy asiantuntijoiden tulkintoihin ja arvioihin tapahtuman syistä ja seurauksista.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Artikkeli ei tyydy vain raportoimaan tapahtumasta, vaan se keskittyy asiantuntijoiden tulkintoihin ja arvioihin tapahtuman syistä ja seurauksista."
+    },
+    "wikipedia": [
+      {
+        "title": "NATO",
+        "url": "https://en.wikipedia.org/wiki/NATO"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      },
+      {
+        "title": "Carlo Masala",
+        "url": "https://en.wikipedia.org/wiki/Carlo_Masala"
+      },
+      {
+        "title": "James Townsend",
+        "url": "https://en.wikipedia.org/wiki/James_Townsend"
+      },
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomen ilmavoimat ampui venäläisen risteilyohjuksen alas.",
+        "Carlo Masala johtaa tiedustelu- ja turvallisuustieteiden keskusta Saksan asevoimien yliopiston Münchenin-kampuksella.",
+        "Carlo Masala arvioi Helsingin Sanomille, että Nato epäonnistui reagoinnissaan ohjusvälikohtaukseen.",
+        "Jim Townsend työskentelee Center for a New American Security -ajatushautomossa.",
+        "Jim Townsend epäilee Helsingin Sanomille, että ohjuksen suuntaaminen Suomeen oli tahallista."
+      ],
+      "queries": [
+        "Finnish Air Force shot down Russian cruise missile",
+        "Carlo Masala University of the Bundeswehr Munich",
+        "Carlo Masala NATO response missile incident",
+        "Jim Townsend Center for a New American Security",
+        "Jim Townsend Russian missile Finland intentional"
+      ],
+      "results": [
+        {
+          "title": "Finnish president says downed object was likely Russian ...",
+          "url": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257",
+          "snippet": "1 day ago · Finnish President Alexander Stubb says an object shot down in Finland's airspace was likely a Russian cruise missile."
+        },
+        {
+          "title": "Finland says object it shot down was 'highly likely' Russian ...",
+          "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+          "snippet": "2 days ago · The suspected cruise missile entered Finnish airspace from Russia and was shot down by a Finnish air force plane on Wednesday around 30 km (20 miles) from the Haapajarvi ammunition depot, where ..."
+        },
+        {
+          "title": "Finnish president says Russian cruise missile was shot down ...Finnish President Says Object Shot Down in Airspace 'Highly ...Finland says it likely shot down an armed Russian cruise missileFinland Says Object Shot Down by F/A-18s Was Likely Russian ...Object shot down likely a Russian cruise missil",
+          "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+          "snippet": "1 day ago · Finnish President Alexander Stubb on Friday said that it is “highly likely” that an object shot down in his country’s airspace on Wednesday was a Russian cruise missile carrying explosives ... 1 day ago · Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian cruise missile carrying ... 2 days ago · Finnish President Alexander Stubb says an object shot down by his country’s a"
+        },
+        {
+          "title": "Finnish President Says Object Shot Down in Airspace 'Highly ...",
+          "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
+          "snippet": "1 day ago · Finnish President Alexander Stubb said Friday that the unmanned object Finland’s military shot down in its airspace on Wednesday was “highly likely” to be a Russian cruise missile carrying ..."
+        },
+        {
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+          "snippet": "2 days ago · Finnish President Alexander Stubb says an object shot down by his country’s air force was “highly likely” to have been an armed Russian air-launched cruise missile. The object was brought ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Suomen ilmavoimat ampuivat alas kohteen, joka oli \"erittäin todennäköisesti\" venäläinen risteilyohjus (lähteet 1–5). Lähde 2 tukee väitettä ohjuksen lentoreitistä kohti Haapajärven ammusvarastoa.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin kanssa, mutta ne eivät myöskään vahvista artikkelin sisältämiä analyyseja tai sitaatteja.\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy tutkijoiden (Masala, Townsend) kriittiseen analyysiin Naton reagoinnista. Verkkolähteet taas keskittyvät uutiseen itse tapahtumasta ja presidentti Stubbin vahvistuksiin ohjuksen luonteesta.\n4. **Yhtenevyys:** Lähteet 1–5 ovat täysin yhteneviä keskenään; ne raportoivat samasta tapahtumasta ja presidentin lausunnoista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on todennäköisesti luotettava raportti HS:n haastatteluista, mutta se on luonteeltaan analyyttinen mielipidekirjoitus/uutinen. Verkkolähteet vahvistavat tapahtuman faktat (ohjus, ammusvarasto), mutta eivät kommentoi Naton toimintaa. Artikkelin väitteet Naton \"epäonnistumisesta\" ovat asiantuntijoiden tulkintoja, eivät objektiivisia faktoja, joita annetut lähteet voisivat vahvistaa tai kumota."
+    }
+  }
+}

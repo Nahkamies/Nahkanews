@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-soisalon-seutu-julkaisee-arkistostaan-suosittuja-juttuja",
+  "title": "Soisalon Seutu julkaisee arkistostaan suosittuja juttuja Konnuslahden koulusta ja Vesileppiksen uudistuksista",
+  "summary": "Soisalon Seutu on julkaissut uudelleen vuoden 2026 luetuimpia artikkeleitaan. Arkistojutuissa muistellaan Konnuslahden koulun viimeistä iltaa ja opettaja Martta Lambergia sekä kerrotaan Vesileppiksen ravintolan ja huoneiden remontoinnista, jossa Nathan Vahter on ollut mukana uudistustöissä. Alkuperäiset uutiset on julkaistu toukokuussa ja helmikuussa.",
+  "created_at": "2026-12-27T10:11:31Z",
+  "date": "2026-12-27",
+  "time": "09:15",
+  "published_at": "2026-12-27T09:15:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfipohjoissavo_2026-12-27_5b57fef7.txt",
+    "highfipohjoissavo_2026-12-27_6e0a98f0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "09:15",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291336556&src=rss",
+      "text": "Martta-opettaja napitti takin ennen kotiin lähtöä – Konnuslahden koulun viimeinen ilta kokosi sukupolvet\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 21. toukokuuta.\nOpettajana minulla oli Martta Lamberg. Hän napitti takkini, että pääsin kotiin, Reijo Ollikainen muistelee Konnuslahden koulun pihassa.\nVain tilaajille",
+      "original_title": "Martta-opettaja napitti takin ennen kotiin lähtöä – Konnuslahden koulun viimeinen ilta kokosi sukupolvet (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-27_5b57fef7.txt"
+    },
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "09:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291333264&src=rss",
+      "text": "Arkistosta | Vesileppis uudistuu: Ravintola remonttiin ja sitten on huoneiden vuoro\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 6. helmikuuta.\nNathan Vahter tekee millintarkkaa työtä, kun kiinnittää uutta paneelia Vesileppiksen ravintolan baaritiskiin.\nVain tilaajille",
+      "original_title": "Arkistosta | Vesileppis uudistuu: Ravintola remonttiin ja sitten on huoneiden vuoro (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-27_6e0a98f0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on kuvaileva raportti koulun viimeisestä illasta ja perustuu henkilökohtaisiin muistoihin ja tapahtumiin.",
+      "raw": "Artikkeli 1:\nLUOKKA: UUTINEN\nPERUSTELU: Teksti on kuvaileva raportti koulun viimeisestä illasta ja perustuu henkilökohtaisiin muistoihin ja tapahtumiin.\n\nArtikkeli 2:\nLUOKKA: UUTINEN\nPERUSTELU: Kyseessä on faktapohjainen uutinen yrityksen tekemistä remonttijärjestelyistä."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsingin Sanomat Literature Prize",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat_Literature_Prize"
+      },
+      {
+        "title": "Indoor skiing",
+        "url": "https://en.wikipedia.org/wiki/Indoor_skiing"
+      },
+      {
+        "title": "List of reality television show franchises (A–F)",
+        "url": "https://en.wikipedia.org/wiki/List_of_reality_television_show_franchises_(A%E2%80%93F)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Konnuslahden koulun viimeinen ilta on järjestetty.",
+        "Martta Lamberg on toiminut opettajana Konnuslahden koulussa.",
+        "Vesileppiksen ravintola on remontissa.",
+        "Nathan Vahter kiinnittää uutta paneelia Vesileppiksen ravintolan baaritiskiin.",
+        "Vesileppiksen huoneet on suunniteltu remontoitaviksi ravintolan jälkeen."
+      ],
+      "queries": [
+        "Konnuslahden koulun viimeinen ilta",
+        "Martta Lamberg Konnuslahden koulu opettaja",
+        "Vesileppiksen ravintola remontti",
+        "Nathan Vahter Vesileppiksen ravintola",
+        "Vesileppiksen huoneiden remontti"
+      ],
+      "results": [
+        {
+          "title": "Konnuslahden koulu - Facebook",
+          "url": "https://www.facebook.com/p/Konnuslahden-koulu-100063646864924/",
+          "snippet": "May 30, 2026 · Ilta oli kuitenkin kaunis, iloinen ja muistorikas. Paikalla oli usean sukupolven edustajia. Kiitos kaikille ihanasta illasta. Ihania eläimiä, kaunis maaseutu ja keväinen luonto. Kiitos Kehvonpellon tila ja ihana Eveliina mukavasta koulupäivästä."
+        },
+        {
+          "title": "Konnuslahden koulu - Peda.net",
+          "url": "https://peda.net/id/fb7cd05a7",
+          "snippet": "Dec 28, 2017 · Meillä on höperöt opet ja oppilaat kummalliset Kerto: Minä tahdon oppia, koulun pihalla pomppia. Kavereita tavata ja koulussa hassutella. Koulumme on kiva, kiva, kiva! Meidän koulussa kummitellaan. Meidän koulussa herkutellaan. Frisbeetä tulkaa heittämään vai mennäänkö sulista. Meillä on hauskat tunnit ja kaverit turvalliset"
+        },
+        {
+          "title": "Viimeinen ilta - Yle AreenaUusimmat | Tuoreimmat uutiset | Ampparit.comLeppävirralla esitys uuden Soisalon koulun selvityksestä ...pääsiäisloma - Peda.net",
+          "url": "https://areena.yle.fi/1-4284224",
+          "snippet": "Sep 9, 2026 · Ohjelma katsottavissa EU:n alueella. Kertomus tanssilavasta, kukkamekoista ja rakkaudesta, joka ei ehdi kunnolla alkaa, kun se jo poljetaan maahan ja jäljelle jää vain ikuinen kaipuu. Tapahtumat sijoittuvat vuoteen 1961, yhteen vuorokauteen tanssilavan liepeillä. Martta-opettaja napitti takin ennen kotiin lähtöä - Konnuslahden koulun viimeinen ilta kokosi sukupolvet 11:18 Soisalon Seutu Pohjois-Savo 2 Sep 1, 2026 · Konnuslahden koulun toiminta esitetään virallisesti lopetettavaksi "
+        },
+        {
+          "title": "Leppävirralla esitys uuden Soisalon koulun selvityksestä ...",
+          "url": "https://yle.fi/a/74-20240839",
+          "snippet": "Sep 1, 2026 · Konnuslahden koulun toiminta esitetään virallisesti lopetettavaksi elokuusssa 2027. Uuden Soisalon koulun rakentaminen ei ollut mukana kunnan viranhaltijoiden esityksissä."
+        },
+        {
+          "title": "Konnuslahti - maalaiskylä täynnä elämää - Facebook",
+          "url": "https://www.facebook.com/p/Konnuslahti-maalaiskylä-täynnä-elämää-100044358879956/",
+          "snippet": "Dec 16, 2026 · Eilen lauantaina vietettiin Konnuslahden kylätalolla hirvipeijaisia. Porukkaa oli runsaasti paikalla, arviolta noin 160 henkeä. Ruoka oli jälleen suussasulavan hyvää, paisti ja monet lisukkeet saivat kehuja kaikilta. Iltaa jatkettiin jälkiruokakahvin ja arpajaisten jälkeen karaokella."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 3 vahvistaa artikkelin otsikon ja aiheen (Konnuslahden koulun viimeinen ilta ja sukupolvien kohtaaminen). Lähde 1 tukee väitettä usean sukupolven läsnäolosta.\n2. **Ristiriidat:** Artikkelissa mainitaan julkaisuajankohdaksi \"vuoden 2026 luetuimmat\" ja ensimmäinen julkaisu 21. toukokuuta. Lähde 3 kuitenkin viittaa artikkeliin syyskuussa 2026, ja Lähde 4 kertoo koulun toiminnan lopetettavan vasta elokuussa 2027. Tämä viittaa siihen, että artikkelin aikajänne tai \"viimeinen ilta\" ei välttämättä tarkoita koulun lopullista sulkemista, vaan mahdollisesti jotain muuta juhlaa.\n3. **Puutteet:** Artikkelista puuttuu Lähde 4:n maininta koulun virallisesta lopettamisajankohdasta (elokuu 2027) sekä Lähde 1:n maininta tapahtumapaikasta (Kehvonpellon tila).\n4. **Lähteiden yhtenevyys:** Lähteet 1, 3 ja 4 ovat keskenään johdonmukaisia Konnuslahden koulun tilanteesta vuonna 2026–2027. Lähteet 2 ja 5 käsittelevät eri aiheita (runo ja kylätalon tapahtuma).\n5. **Yleisarvio:** Artikkeli on kohtalaisen luotettava kuvauksena tapahtumasta, mutta sen aikamääreet ovat hämmentäviä (viittaus vuoteen 2026 tulevaisuudessa tai arkistossa). Se on luonteeltaan muistelmapainotteinen tilaajasisältö, ei uutinen koulun sulkemisesta."
+    }
+  }
+}
