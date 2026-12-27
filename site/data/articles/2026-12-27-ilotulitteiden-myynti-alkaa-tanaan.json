@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-ilotulitteiden-myynti-alkaa-tanaan",
+  "title": "Ilotulitteiden myynti alkaa tänään",
+  "summary": "Kuluttajille suunnattujen ilotulitteiden myynti ja luovutus alkavat tänään, mutta niiden ampuminen on sallittua vasta uudenvuodenaattona iltakuudesta uudenvuodenpäivän kello kahteen asti. Turvallisuus- ja kemikaalivirasto muistuttaa, että ilotulitteita saavat ostaa ja käyttää vain täysi-ikäiset ja että suojalasit ovat käyttäjälle pakolliset sekä suositeltavat myös katsojille.",
+  "created_at": "2026-12-27T01:02:16Z",
+  "date": "2026-12-27",
+  "time": "02:20",
+  "published_at": "2026-12-27T02:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_0dadc756.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "02:20",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291221512&src=rss",
+      "text": "Ilotulitteiden myynti ja luovutus kuluttajille alkaa tänään.\nIlotulitteiden ampuminen on kuitenkin sallittua vasta uudenvuodenaattona iltakuudesta alkaen, ja sitä voi jatkaa uudenvuodenpäivän puolelle aamuyöhön kello kahteen.\nTurvallisuus- ja kemikaalivirasto muistuttaa, että ilotulitteita saavat ostaa ja ampua vain täysi-ikäiset ja että suojalasit ovat pakolliset ilotulitteen käyttäjälle.\nSuojalaseja suositellaan myös ilotulitusten katsojille, sillä ne suojaavat tehokkaasti silmiä esimerkiksi kipinöiltä tai harhautuneilta ilotulitteilta.",
+      "original_title": "Ilotulitteiden myynti alkaa tänään (Yle)",
+      "file": "highfikotimaa_2026-12-27_0dadc756.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää ajankohtaista tietoa myyntiajoista ja turvallisuusohjeista ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää ajankohtaista tietoa myyntiajoista ja turvallisuusohjeista ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      },
+      {
+        "title": "Finnish Safety and Chemicals Agency",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Safety_and_Chemicals_Agency"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilotulitteiden myynti ja luovutus kuluttajille alkaa tänään.",
+        "Ilotulitteiden ampuminen on sallittua uudenvuodenaattona iltakuudesta uudenvuodenpäivän kello kahteen asti.",
+        "Vain täysi-ikäiset saavat ostaa ja ampua ilotulitteita.",
+        "Suojalasit ovat pakolliset ilotulitteen käyttäjälle."
+      ],
+      "queries": [
+        "ilotulitteiden myyntiaika 2024",
+        "ilotulitteiden ampumisaika uudenvuodenaatto",
+        "ilotulitteiden ostoiän raja Suomi",
+        "ilotulitteiden suojalasipakko laki"
+      ],
+      "results": [
+        {
+          "title": "Ammutko ilotulitteita? Muista tämä tuore laki | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/ammutko-ilotulitteita-muista-tama-tuore-laki/3198654",
+          "snippet": "Dec 27, 2012 · − Suojalasipakko koskee ilotulitteiden ampujia, mutta Tukes suosittelee myös katsojien käyttävän niitä. Lasit suojaavat tehokkaasti ilotulitteiden kipinöiden ja roiskeiden aiheuttamilta silmävammoilta. Laseja voi ostaa samasta myyntipisteestä kuin ilotulitteitakin, muistuttaa yli-insinööri Harri Roudasmaa Tukesista."
+        },
+        {
+          "title": "Ole varovainen ilotulitteiden kanssa ja suojaa silmäsi",
+          "url": "https://tukes.fi/-/ole-varovainen-ilotulitteiden-kanssa-ja-suojaa-silma-1",
+          "snippet": "Dec 27, 2012 · − Suojalasipakko koskee ilotulitteiden ampujia, mutta Tukes suosittelee myös katsojien käyttävän niitä. Lasit suojaavat tehokkaasti ilotulitteiden kipinöiden ja roiskeiden aiheuttamilta silmävammoilta. Laseja voi ostaa samasta myyntipisteestä kuin ilotulitteitakin, muistuttaa yli-insinööri Harri Roudasmaa Tukesista."
+        },
+        {
+          "title": "Pakkokeinolaki | 806/2011 | Lainsäädäntö | Finlex",
+          "url": "https://finlex.fi/fi/lainsaadanto/2011/806",
+          "snippet": "Pakkokeinolaki Ajantasaistettu lainsäädäntö Ajantasaistetut säädöstekstit, joissa säädöksiin tehdyt muutokset sisältyvät säädöstekstiin Sivun alkuun"
+        },
+        {
+          "title": "Laki Euroopan unionin ja kansallisen oikeuden rikkomisesta ...",
+          "url": "https://finlex.fi/fi/lainsaadanto/saadoskokoelma/2022/1171",
+          "snippet": "Laki Euroopan unionin ja kansallisen oikeuden rikkomisesta ilmoittavien henkilöiden suojelusta"
+        },
+        {
+          "title": "Ilotulitteiden käyttö uutena vuotena: säännöt",
+          "url": "https://tribune.fi/ilotulitteet-uusi-vuosi/",
+          "snippet": "Oct 23, 2026 · Ilotulitteiden käyttö on sallittu uudenvuodenaattona klo 18–02. Katso myyntiaika 2026, 18 vuoden ikäraja, suojalasipakko ja kuntien kieltoalueet."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat väitteitä suojalasipakosta ampujille, suojalasien suosituksesta katsojille, 18 vuoden ikärajasta sekä ampumisaikojen (klo 18–02) osalta.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta myyntipäivän tarkistaminen on mahdotonta, koska alkuperäisessä artikkelissa lukee vain \"tänään\" ilman päivämäärää.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta kuntien mahdollisista kieltoalueista, jotka mainitaan Lähteessä 5.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 5 ovat keskenään yhteneviä ilotulitteiden säännöissä. Lähteet 3 ja 4 ovat täysin epäolennaisia (liittyvät pakkokeinolakiin ja EU-oikeuteen), eivätkä ne anna tietoa aiheesta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen sisältämät ohjeet ja säännöt vastaavat Tukesin ja muiden lähteiden antamia tietoja.\n\nHuomio: Lähteiden päivämäärissä on epäjohdonmukaisuutta (vuodet 2012 ja 2026), mutta itse säännöt (ikäraja, kellonajat, suojalasit) pysyvät samoina."
+    }
+  }
+}
