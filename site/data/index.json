@@ -1,8 +1,113 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T18:07:13Z",
-  "count": 2854,
+  "generated_at": "2026-12-27T19:06:03Z",
+  "count": 2861,
   "articles": [
+    {
+      "id": "2026-12-27-lasten-ja-nuorten-suun-terveys-huolestuttavalla-tasolla",
+      "title": "Lasten ja nuorten suun terveys huolestuttavalla tasolla Sievissä",
+      "summary": "Sieviläisten lasten ja nuorten hampaiden reikiintyminen on huolestuttavaa, ja jopa yläkouluikäisiltä joudutaan poistamaan pysyviä hampaita karieksen vuoksi. Pohjois-Pohjanmaan hyvinvointialueen erikoishammaslääkäri Mirka Niskasen mukaan tilanne on vakava; vuosina 2023–2025 tarkastetuista 12-vuotiaista vain 39 prosentilla oli täysin terveet pysyvät hampaat, kun Suomen keskiarvo on 60 prosenttia. Tilanteen korjaamiseksi kunnassa järjestetään kampanja, jonka tavoitteena on hankkia sähköhammasharja jokaiseen perheeseen. Hankkeessa ovat mukana Sievin kunta sekä paikalliset yritykset Sievin Jalkine, Ojala Machine ja Scanfil Oyj.",
+      "date": "2026-12-27",
+      "time": "20:50",
+      "published_at": "2026-12-27T20:50:00",
+      "created_at": "2026-12-27T19:03:01Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-27-ukrainalainen-aitajuoksija-viktor-solianov-on-kuollut",
+      "title": "Ukrainalainen aitajuoksija Viktor Solianov on kuollut Venäjän hyökkäyssodassa",
+      "summary": "Ukrainan yleisurheiluliitto tiedotti keskiviikkona 29-vuotiaan Viktor Solianovin kuolemasta Venäjän hyökkäyssodassa. Solianov oli yksi maan johtavista aitajuoksijoista ja voitti Ukrainan mestaruudet 110 metrin aidoissa vuosina 2020 ja 2022 sekä 60 metrin aidoissa vuosina 2020 ja 2021. Hän edusti maataan muun muassa alle 23-vuotiaiden EM-kisoissa 2019 ja sisäratojen EM-kisoissa 2021, ja kilpaili viimeisen kerran vuonna 2024. Solianovin henkilökohtainen ennätys 110 metrin aidoissa oli 14,01 sekuntia.",
+      "date": "2026-12-27",
+      "time": "20:50",
+      "published_at": "2026-12-27T20:50:00",
+      "created_at": "2026-12-27T19:02:26Z",
+      "category": "Ukraina",
+      "source_names": [
+        "Ukraina"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-27-poliisi-varoittaa-pyhajarven-havukkamaelle-pudotetun",
+      "title": "Poliisi varoittaa Pyhäjärven Havukkamäelle pudotetun ohjuksen sirpaleiden keräämisestä",
+      "summary": "Pyhäjärven Havukkamäelle pudotetun ohjuksen sirpaleita on voinut levitä laajalle alueelle, ja poliisi kehottaa kansalaisia välttämään niiden koskettamista ja keräämistä mahdollisten haitallisten aineiden vuoksi. Jo kerättyjä sirpaleita ei tule enää käsitellä tai siirtää, ja poliisi pyytää ilmoittamaan löydöistä ja niiden sijainneista sähköpostitse osoitteeseen vihjeet.oulu@poliisi.fi.",
+      "date": "2026-12-27",
+      "time": "20:40",
+      "published_at": "2026-12-27T20:40:00",
+      "created_at": "2026-12-27T19:03:32Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-27-uusi-big-brother-suomi-kausi-alkanut-ja-ensimmaiset",
+      "title": "Uusi Big Brother Suomi -kausi alkanut ja ensimmäiset asukkaat esitelty",
+      "summary": "Big Brother Suomi -kausi käynnistyi sunnuntaina 27. joulukuuta, ja ensimmäisenä taloon asteli 23-vuotias tampereella opiskeleva Emma. Myös 39-vuotias myyntipäällikkö Tuulia on yksi kauden asukkaista. Ohjelman aikana asukkaat suorittavat tehtäviä budjettinsa kasvattamiseksi ja nimeävät toisiaan häätöäänestyksiin, joiden tuloksen katsojat ratkaisevat sunnuntaisin. Ohjelmisto, mukaan lukien koostelähetykset ja 24/7 live-striimit, on katsottavissa MTV Katsomo+ -palvelussa.",
+      "date": "2026-12-27",
+      "time": "20:35",
+      "published_at": "2026-12-27T20:35:00",
+      "created_at": "2026-12-27T19:04:13Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-27-mcdonaldsin-fyysiset-lahjakortit-eivat-toimi-tietomurron",
+      "title": "McDonald’sin fyysiset lahjakortit eivät toimi tietomurron aiheuttaman palvelukatkoksen vuoksi",
+      "summary": "McDonald’sin fyysiset lahjakortit ovat olleet toimimattomia joulukuun alusta lähtien, koska lahjakorttipalvelu Retain24 joutui sulkemaan järjestelmänsä tietomurron vuoksi. Ongelma on vaikuttanut useisiin suomalaisiin ketjuihin, kuten Rustaan, Julaan ja Partioaittaan. McDonald’sin markkinointipäällikkö Satu Ylikorteksen mukaan digitaaliset kortit toimivat, mutta fyysisistä korteista ei saa hyvitystä; niiden käyttöaikaa on kuitenkin pidennetty kolmella kuukaudella. Ravintoloille annettiin ohje lopettaa korttien myynti 4. joulukuuta, mutta osa asiakkaista on ehtinyt ostaa toimimattomia kortteja joululahjaksi.",
+      "date": "2026-12-27",
+      "time": "20:30",
+      "published_at": "2026-12-27T20:30:00",
+      "created_at": "2026-12-27T19:04:51Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-27-big-brother-suomi-alkaa-mtv-lla-27-joulukuuta-14",
+      "title": "Big Brother Suomi alkaa MTV:llä 27. joulukuuta 14 kilpailijalla",
+      "summary": "Big Brother Suomi palaa televisioruutuihin sunnuntaina 27. joulukuuta MTV:llä. Uudella kaudella on mukana 14 kilpailijaa, joista 13 on valittu etukäteen ja yhden katsojat ovat valinneet. Asukkaat viettävät talossa enintään kahdeksan viikkoa, suorittavat rahaa tuottavia tehtäviä ja nimeävät toisiaan häätöön, kun taas katsojat päättävät sunnuntaisin, kuka poistuu ohjelmasta. Sunnuntaisia suoria lähetyksiä juontaa Jenni Poikelus. Ensimmäisten asukkaiden joukkoon kuuluvat muun muassa Emma, Kristofer, Zinna, Tuulia, Luka, Essi ja Ari-Jussi.",
+      "date": "2026-12-27",
+      "time": "20:25",
+      "published_at": "2026-12-27T20:25:00",
+      "created_at": "2026-12-27T19:05:31Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-27-asiantuntija-yhdysvallat-saattaa-kohdistaa-iskun-kuubaan",
+      "title": "Asiantuntija: Yhdysvallat saattaa kohdistaa iskun Kuubaan lähipäivinä",
+      "summary": "Yhdysvaltain sota-alus on havaittu Kuuban rannikon lähellä ja Floridaan on siirretty lähes 20 ilmatankkauskonetta, mikä viittaa kiristyneeseen tilanteeseen. Helsingin yliopiston professori Teivo Teiväisen mukaan presidentti Donald Trumpilla on kiire toteuttaa toimia ennen tammikuun valtapäivää, jolloin demokraatit saavat enemmistön kongressiin. Vaikka Kuuba on ilmoittanut olevansa valmis vastaamaan hyökkäykseen, sen kalusto on vanhentunutta. Teiväinen ei usko maihinnousuun sissisodan riskien vuoksi, eikä hän odota Kiinan tai Venäjän tarjoavan Kuuballe merkittävää sotilaallista tukea.",
+      "date": "2026-12-27",
+      "time": "20:20",
+      "published_at": "2026-12-27T20:20:00",
+      "created_at": "2026-12-27T19:06:03Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
     {
       "id": "2026-12-27-lehtisaaren-alepa-on-maailman-pienin-pysyva-myymala",
       "title": "Lehtisaaren Alepa on maailman pienin pysyvä myymälä",

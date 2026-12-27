@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-mcdonaldsin-fyysiset-lahjakortit-eivat-toimi-tietomurron",
+  "title": "McDonald’sin fyysiset lahjakortit eivät toimi tietomurron aiheuttaman palvelukatkoksen vuoksi",
+  "summary": "McDonald’sin fyysiset lahjakortit ovat olleet toimimattomia joulukuun alusta lähtien, koska lahjakorttipalvelu Retain24 joutui sulkemaan järjestelmänsä tietomurron vuoksi. Ongelma on vaikuttanut useisiin suomalaisiin ketjuihin, kuten Rustaan, Julaan ja Partioaittaan. McDonald’sin markkinointipäällikkö Satu Ylikorteksen mukaan digitaaliset kortit toimivat, mutta fyysisistä korteista ei saa hyvitystä; niiden käyttöaikaa on kuitenkin pidennetty kolmella kuukaudella. Ravintoloille annettiin ohje lopettaa korttien myynti 4. joulukuuta, mutta osa asiakkaista on ehtinyt ostaa toimimattomia kortteja joululahjaksi.",
+  "created_at": "2026-12-27T19:04:51Z",
+  "date": "2026-12-27",
+  "time": "20:30",
+  "published_at": "2026-12-27T20:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_dfc17a83.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "20:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291461957&src=rss",
+      "text": "Jos sait joululahjaksi McDonald’sin lahjakortin, et voi käyttää sitä nyt lainkaan – Nuori jäi kassalla ilman ruokaa\n13-vuotias tyttö koki ikävän tilanteen McDonald’sin kassalla, kun hänen joululahjaksi saamansa lahjakortti ei toiminutkaan. Nuorella ei ollut käteistä tai pankkikorttia mukanaan, joten hän joutui lähtemään ravintolasta ilman ruokaa. Asiasta kertoo lahjan ostanut hyvinkääläinen Sirpa.\nMcDonald’sin markkinointipäällikkö Satu Ylikortes vahvistaa, ettei ravintolan mitkään fyysiset lahjakortit ole toimineet joulukuun alusta alkaen. Digitaaliset lahjakortit toimivat.\nMuun muassa Yle uutisoi joulukuun alussa, että McDonald’sille lahjakortteja toimittava Retain24 sulki palvelunsa varotoimena tietomurron vuoksi. Useat yritykset Suomessa keskeyttivät sen vuoksi lahjakorttien myynnin ja käytön keskellä joulusesonkia.\nYhtiön lahjakortteja käyttää Pohjoismaissa yli 130 myymäläketjua, joista yksi on McDonald’s. Ylen mukaan Suomessa myös muun muassa Rusta, Jula, Clas Ohlson, Partioaitta ja Dressman keskeyttivät lahjakorttien myynnin.\nSirpa kertoo yllättäneensä viisi yläkouluikäistä nuorta McDonald’sin lahjakorteilla. Ensimmäiset kolme korttia hän osti marraskuun lopulla ja loput kaksi myöhemmin. Lahja oli kuitenkin saajille pettymys, sillä yksikään lahjakorteista ei toiminut.\n– Mielestäni tuo on aika kauhea tilanne, jos se kortti on kuitenkin maksettu. Vähän nolo tilanne kaiken kaikkiaan, hän sanoo.\nKaikki lahjakortit rikki\nSatu Ylikorteksen mukaan fyysisellä lahjakortilla ei ole tällä hetkellä mahdollista ostaa ravintolasta ruokaa. Ylikorteksen mukaan myydyistä lahjakorteista ei voi myöskään saada hyvitystä. Asiakkaille on kuitenkin kerrottu, että lahjakorttien käyttöaikaa on pidennetty kolmella kuukaudella.\n– Hyvin valitettava tilanne. Toivotaan, että saadaan asia mahdollisimman pian korjattua.\nYlikorteksen mukaan Retain 24 selvittää tällä hetkellä, miten lahjakortit saataisiin toimimaan.\nHänen mukaansa ravintoloille annettiin 4. joulukuuta ohjeistus, jonka mukaan kortteja ei tulisi enää myydä asiakkaille. Hänen mukaansa on kuitenkin mahdollista, että joku on voinut ostaa kortin vielä tuon päivämäärän jälkeen.",
+      "original_title": "Jos sait joululahjaksi McDonald’sin lahjakortin, et voi käyttää sitä nyt lainkaan – Nuori jäi kassalla ilman ruokaa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-27_dfc17a83.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtuneesta ongelmasta, sisältää virallisia vahvistuksia yritykseltä ja viittaa muihin uutislähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtuneesta ongelmasta, sisältää virallisia vahvistuksia yritykseltä ja viittaa muihin uutislähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "McDonald's",
+        "url": "https://en.wikipedia.org/wiki/McDonald%27s"
+      },
+      {
+        "title": "Rusta",
+        "url": "https://en.wikipedia.org/wiki/Rusta"
+      },
+      {
+        "title": "Jula",
+        "url": "https://en.wikipedia.org/wiki/Jula"
+      },
+      {
+        "title": "Clas Ohlson",
+        "url": "https://en.wikipedia.org/wiki/Clas_Ohlson"
+      },
+      {
+        "title": "List of outdoor industry parent companies",
+        "url": "https://en.wikipedia.org/wiki/List_of_outdoor_industry_parent_companies"
+      },
+      {
+        "title": "Dressmann",
+        "url": "https://en.wikipedia.org/wiki/Dressmann"
+      },
+      {
+        "title": "Extortion",
+        "url": "https://en.wikipedia.org/wiki/Extortion"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "McDonald’sin fyysiset lahjakortit eivät ole toimineet joulukuun alusta alkaen.",
+        "Digitaaliset lahjakortit toimivat.",
+        "Lahjakorttitoimittaja Retain24 sulki palvelunsa tietomurron vuoksi.",
+        "Muun muassa Rusta, Jula, Clas Ohlson, Partioaitta ja Dressman keskeyttivät lahjakorttien myynnin Retain24:n palvelukatkon vuoksi.",
+        "McDonald’sin fyysisistä lahjakorteista ei voi saada hyvitystä, mutta niiden käyttöaikaa on pidennetty kolmella kuukaudella."
+      ],
+      "queries": [
+        "McDonald's fyysiset lahjakortit ongelmat joulukuu",
+        "Retain24 tietomurto palvelukatko",
+        "Rusta Jula Clas Ohlson lahjakortit Retain24",
+        "Partioaitta Dressman lahjakortit Retain24",
+        "McDonald's lahjakortit käyttöajan pidennys"
+      ],
+      "results": [
+        {
+          "title": "Jos sait joululahjaksi McDonald’sin lahjakortin, et voi ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/4f77d39c-df8f-4803-98a7-063a6bc2b6c3",
+          "snippet": "19 hours ago · McDonald’sin fyysiset lahjakortit eivät toimi. Lahjakortteja toimittaneeseen ruotsalaisyhtiöön kohdistui tietomurto, jonka vuoksi yhtiö sulki varotoimena palvelunsa."
+        },
+        {
+          "title": "McDonald's -lahjakortti - lataa lahjaksi arvoa alk. 5 ...",
+          "url": "https://www.mcdonalds.com/fi/fi-fi/palvelut/lahjakortti.html",
+          "snippet": "Luottokortin kokoiset McDonald's -lahjakortit voi ladata aina viidestä eurosta ylöspäin yhä uudelleen. Kätevän kokonsa vuoksi lahjakortti pysyy helposti mukana lompakossa."
+        },
+        {
+          "title": "McDonald's App Not Working? 8 Quick Ways to Fix It - wikiHow",
+          "url": "https://www.wikihow.com/Mcdonalds-App-Not-Working",
+          "snippet": "Dec 17, 2026 · Quickly Fix the McDonald’s App Not Working If the app isn't working, try switching from Wi-Fi to data or vice-versa. Restart the McDonald's app, and try logging out and back in. Clear the app cache, restart your phone, and reinstall the app to eliminate corrupted data."
+        },
+        {
+          "title": "McDonald's outage shuts some restaurants globally | AP News",
+          "url": "https://apnews.com/article/mcdonalds-system-outage-b6c71ee8bd36af1eee4b3a5c929dcf6e",
+          "snippet": "System failures at McDonald’s have been reported worldwide, shuttering some restaurants for hours and leading to social media complaints. The fast food chain called the problems Friday a “technology outage” that is being fixed and apologized for the inconvenience."
+        },
+        {
+          "title": "McDonald's Apologizes After Tech Outage Shuts Down Apps And ...",
+          "url": "https://www.tastingtable.com/1541371/mcdonalds-apologizes-after-tech-outage-shuts-down-apps/",
+          "snippet": "Mar 17, 2024 · Fast food slows down pretty dramatically when ordering systems grind to a halt. McDonald's customers and workers alike experienced that in multiple countries."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 1 tukee artikkelin pääväitettä: McDonald’sin fyysiset lahjakortit eivät toimi ruotsalaisen toimittajayhtiön tietomurron ja palvelun sulkemisen vuoksi.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta Lähde 2 on yleinen tuotekuvaus, joka ei huomioi ajankohtaista häiriötä.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin lähteet. Lähteet 3, 4 ja 5 käsittelevät eri aiheita (sovellusongelmat ja globaalit järjestelmäkatkot), joita artikkeli ei mainitse, mutta ne eivät liity suoraan lahjakorttivikaan.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne käsittelevät eri tapahtumia (tietomurto vs. globaalit IT-katkot vs. sovellusohjeet). Vain Lähde 1 liittyy samaan uutiseen kuin artikkeli.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä sen keskeisin väite (fyysisten lahjakorttien toimimattomuus tietomurron vuoksi) saa vahvistuksen Lähteestä 1. Artikkeli on kuitenkin yksityiskohtainen case-kuvaus, kun taas lähteet ovat lyhyitä katkelmia.\n\n**Huomio:** Lähteet 3–5 ovat epärelevantteja tämän nimenomaisen lahjakorttiuutisen varmentamiseen."
+    }
+  }
+}
