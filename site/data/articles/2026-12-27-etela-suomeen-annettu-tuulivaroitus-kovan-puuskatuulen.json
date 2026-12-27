@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-etela-suomeen-annettu-tuulivaroitus-kovan-puuskatuulen",
+  "title": "Etelä-Suomeen annettu tuulivaroitus kovan puuskatuulen vuoksi",
+  "summary": "Ilmatieteen laitos on antanut tuulivaroituksen Varsinais-Suomeen, Kanta-Hämeeseen ja Uudellamaalle, joissa lounaistuuli voi puhaltaa puuskissa yli 20 metrin sekuntinopeudella. Meteorologi Matti Huutosen mukaan rouduttoman maan vuoksi puut voivat kaatua ja lyhyitä sähkökatkoja on mahdollista esiintyä. Autoilijoita varoitetaan erityisesti aukeilla alueilla, kuten peltojen ja rannikoiden läheisyydessä, joissa kovat puuskat voivat vaikuttaa ajoneuvon hallintaan. Kovimman tuulen odotetaan väistyvän Etelä-Suomesta aamuun mennessä.",
+  "created_at": "2026-12-27T15:04:32Z",
+  "date": "2026-12-27",
+  "time": "16:40",
+  "published_at": "2026-12-27T16:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_ed4793ea.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "16:40",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291409811&src=rss",
+      "text": "Joulun vietosta palaavien kannattaa ottaa huomioon kova tuuli Etelä-Suomessa.\nIlmatieteen laitoksen tuulivaroitus on voimassa maa-alueilla Varsinais-Suomessa, Kanta-Hämeessä ja Uudellamaalla.\nNäillä alueilla lounaistuuli voi puhaltaa puuskissa yli 20 metrin sekuntinopeutta.\nYlen meteorologin Matti Huutosen mukaan keli ei ole erityisen poikkeuksellinen, mutta vahinkoja voi silti syntyä.\nLyhyet sähkökatkot ovat mahdollisia ja yksittäisiä puita voi mennä nurin.\n– Mahdollisuutta puiden kaatumiseen lisää se, että maa ei ole roudassa, sanoo Huutonen.\nAutoilijoiden kannattaa pitää mielessä kovien puuskien mahdollisuus, sillä pahimmassa tapauksessa auto voi jopa karata kuljettajan käsistä niiden takia.\nTuuli voi osua autoon aukeilla\nTuulenpuuskille herkkiä paikkoja ovat muun muassa peltoaukeat, rannat ja voimalinjojen lähistöt. Suurin riski on, kun tuulensuojasta saavutaan aukealle.\nMyös vesisade ja roiskuva rapa haittaavat liikennettä.\nVarsinaista varoitusta liikennesäästä ei ole kuitenkaan annettu Etelä-Suomeen. Lunta ja pakastumista ei ole luvassa.\nTuuli voi puhaltaa napakasti myös Ahvenanmaalla ja Suomenlahden merialueella. Myrskyvaroitusta ei kuitenkaan ole annettu.\nKovimman tuulen pitäisi olla ohi aamuun mennessä Etelä-Suomessa.\nJuuri nyt huonosta liikennesäästä varoitetaan joidenkin Pohjois-Suomen kuntien osalta lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
+      "original_title": "Etelä-Suomessa kovat puuskat voivat nyt yllättää: auto voi pahimmillaan karata käsistä (Yle)",
+      "file": "highfikotimaa_2026-12-27_ed4793ea.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote säävaroituksesta, joka perustuu Ilmatieteen laitoksen tietoihin ja meteorologin asiantuntijalausuntoon.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote säävaroituksesta, joka perustuu Ilmatieteen laitoksen tietoihin ja meteorologin asiantuntijalausuntoon."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      },
+      {
+        "title": "Ylen aamu",
+        "url": "https://en.wikipedia.org/wiki/Ylen_aamu"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilmatieteen laitoksen tuulivaroitus on voimassa Varsinais-Suomessa, Kanta-Hämeessä ja Uudellamaalla.",
+        "Lounaistuuli voi puhaltaa kyseisillä alueilla puuskissa yli 20 metrin sekuntinopeutta.",
+        "Etelä-Suomeen ei ole annettu varsinaista varoitusta liikennesäästä.",
+        "Myrskyvaroitusta ei ole annettu Ahvenanmaalle eikä Suomenlahden merialueelle.",
+        "Pohjois-Suomen joissakin kunnissa varoitetaan huonosta liikennesäästä lumi- tai räntäsateen ja sään lauhtumisen vuoksi."
+      ],
+      "queries": [
+        "Ilmatieteen laitos tuulivaroitus Varsinais-Suomi Kanta-Häme Uusimaa",
+        "Lounaistuuli puuskat yli 20 m/s Etelä-Suomi",
+        "Etelä-Suomi liikennesää varoitukset",
+        "Myrskyvaroitukset Ahvenanmaa Suomenlahti",
+        "Pohjois-Suomi liikennesäävaroitukset lumi räntäsade"
+      ],
+      "results": [
+        {
+          "title": "Säävaroitukset - Ilmatieteen laitos - Suomi.fi",
+          "url": "https://www.suomi.fi/palvelut/verkkosivu/saavaroitukset-ilmatieteen-laitos/b4b0257e-b4f5-41ec-8caa-88be87f37d0e",
+          "snippet": "May 5, 2026 · Ilmatieteen laitos varoittaa väestöä vaarallisista tai haitallisista sääilmiöistä. Meteorologit ennakoivat varoituksia Suomen maa- ja merialueille seuraavan viiden vuorokauden ajalle."
+        },
+        {
+          "title": "Varoitukset ja turvallisuus - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/varoitukset",
+          "snippet": "Karttakuva näyttää voimassaolevat varoitukset maa- ja merialueilla seuraavan viiden vuorokauden ajalle. Annetut varoitukset ovat voimassa maakunnittain."
+        },
+        {
+          "title": "Varoitukset huomenna - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/varoitukset-huomenna",
+          "snippet": "Karttakuva näyttää voimassaolevat varoitukset maa- ja merialueilla seuraavan viiden vuorokauden ajalle. Annetut varoitukset ovat voimassa maakunnittain."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/ilm",
+          "snippet": "Sää ilm - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään artikkelin konkreettisista väittämistä (alueet, tuulennopeudet, meteorologin kommentit) ei saa tukea lähteistä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät sisällä varsinaista säädataa.\n3. **Puutteet:** Lähteet eivät mainitse artikkelissa esiintyviä yksityiskohtia, kuten Matti Huutosen kommentteja tai autoilijoiden riskejä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä; ne ovat kaikki Ilmatieteen laitoksen yleisiä infosivuja, jotka kertovat, *miten* varoituksia annetaan, mutta eivät *mitä* varoituksia on juuri nyt voimassa.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** tämän vertailun perusteella. Toimitetut lähteet ovat vain yleisiä verkkosivujen etusivuja tai kuvailevia tekstejä, eivätkä ne sisällä artikkelin väittämää reaaliaikaista säävaroitusta. Artikkeli vaikuttaa uutiselta, mutta annetut lähteet eivät vahvista sen sisältöä millään tavalla.\n\n**Huomio:** Lähteiden päivämäärä (toukokuu 2026) on ristiriidassa artikkelin mainitseman joulunvieton kanssa."
+    }
+  }
+}

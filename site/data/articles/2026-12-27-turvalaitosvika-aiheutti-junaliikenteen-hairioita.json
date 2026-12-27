@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-turvalaitosvika-aiheutti-junaliikenteen-hairioita",
+  "title": "Turvalaitosvika aiheutti junaliikenteen häiriöitä Helsingin seudulla",
+  "summary": "Turvalaitosvika rataosuuksilla Huopalahti–Leppävaara ja Huopalahti–Kannelmäki aiheutti myöhään iltapäivällä merkittäviä junaliikenteen häiriöitä, mukaan lukien A-junien kokonaisperumiset sekä P- ja I-junien rajoituksia. Fintraffic tiedotti kello 16.30 vian olevan korjattu ja häiriön ohi, ja liikenteen odotetaan palautuvan normaaliksi illan aikana.",
+  "created_at": "2026-12-27T15:06:05Z",
+  "date": "2026-12-27",
+  "time": "16:25",
+  "published_at": "2026-12-27T16:25:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-27_7233cb14.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-27",
+      "time": "16:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291406122&src=rss",
+      "text": "Junaliikenteessä on ollut myöhään iltapäivällä häiriö rataosuuksilla Huopalahti-Leppävaara ja Huopalahti-Kannelmäki. Syynä oli turvalaitosvika, Fintraffic tiedotti.\nVika on aiheuttanut junille myöhästymisiä sekä perumisia.\nFintraffic tiedotti puoli viiden aikaan, että turvalaitosvika oli korjattu ja häiriö on ohi. Junaliikenne palautuu normaaliksi tämän illan aikana.\nAiemmin kaikki A-junat peruttiin, Helsingin Sanomat kertoi. Lisäksi joka toinen P-juna peruttiin ja joka toinen I-juna kääntyy Kannelmäestä takaisin tulosuuntaansa, Fintrafficin rataliikennekeskuksesta kerrottiin HS:lle.",
+      "original_title": "Junaliikenne palautumassa normaaliksi illan aikana (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-27_7233cb14.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikennehäiriöstä ja perustuu suoraan tiedotteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikennehäiriöstä ja perustuu suoraan tiedotteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      },
+      {
+        "title": "Huopalahti",
+        "url": "https://en.wikipedia.org/wiki/Huopalahti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Junaliikenteessä oli myöhään iltapäivällä häiriö rataosuuksilla Huopalahti-Leppävaara ja Huopalahti-Kannelmäki.",
+        "Häiriön syynä oli Fintrafficin mukaan turvalaitosvika.",
+        "Fintraffic tiedotti klo 16.30, että vika oli korjattu ja häiriö ohi.",
+        "Kaikki A-junat peruttiin häiriön aikana.",
+        "Joka toinen P-juna peruttiin ja joka toinen I-juna kääntyi Kannelmäestä takaisin."
+      ],
+      "queries": [
+        "junaliikenne häiriö Huopalahti Leppävaara Kannelmäki",
+        "Fintraffic turvalaitosvika junaliikenne",
+        "A-juna peruutukset Huopalahti Leppävaara",
+        "P-juna ja I-juna liikennehäiriö Kannelmäki"
+      ],
+      "results": [
+        {
+          "title": "Helsingin seudun lähijunaliikenteen linjat – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Helsingin_seudun_lähijunaliikenteen_linjat",
+          "snippet": "Junan pysähdyspaikat ovat Pasila, Huopalahti, Leppävaara, Espoo, Kauklahti, Masala ja Kirkkonummi. Linjalla liikennöi arkisin seitsemän junavuoroa vuorokaudessa molempiin suuntiin."
+        },
+        {
+          "title": "Junaliikenteessä häiriöitä - Ilta-Sanomat",
+          "url": "https://www.is.fi/politiikka/art-2000012504273.html",
+          "snippet": "15 hours ago · Junaliikenteessä on häiriö rataosuuksilla Huopalahti-Leppävaara ja Huopalahti-Kannelmäki. Syynä on turvalaitosvika, Fintraffic tiedotti. Vika aiheuttaa junille myöhästymisiä sekä perumisia. Toistaiseksi kaikki A-junat on peruttu, Helsingin Sanomat kertoi."
+        },
+        {
+          "title": "Junaliikenne palaa normaaliksi Helsingin Pasilan ja Espoon ...",
+          "url": "https://yle.fi/a/74-20179760",
+          "snippet": "Aug 28, 2025 · Helsingin ja Espoon Leppävaaran välillä junaliikenteen pysäyttänyt sähköratavaurio on korjattu, kertoo Fintrafic. Vielä alkuiltapäivästä junaliikenteessä voi olla yksittäisiä perumisia ja myöhästymisiä, mutta liikenteen arvioidaan normalisoituvan iltapäivään mennessä."
+        },
+        {
+          "title": "Poikkeustilanteet - VR",
+          "url": "https://www.vr.fi/radalla/poikkeustilanteet",
+          "snippet": "Teemme parhaamme päivittäin, jotta junaliikenne kulkisi täsmällisesti ja matkustajat pääsisivät perille annetussa aikataulussa. Junan täsmällisyyteen voivat vaikuttaa mm. muut junat, ratainfra (Väylävirasto) sekä kalusto ja sääolosuhteet."
+        },
+        {
+          "title": "Vika pääkaupunkiseudun junaliikenteessä ohi - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000011376585.html",
+          "snippet": "Jul 20, 2025 · Pääkaupunkiseudun rautatieliikenteessä havaittiin sunnuntaina häiriö. Huopalahti-Leppävaara välillä havaittiin liikenteenohjauksen järjestelmävika, Fintraffic Rataliikennekeskus kertoi tiedotteessaan. Järjestelmävika korjaantui illalla. Junaliikenne palautuu normaaliksi noin kello 19."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 2 tukee väitteitä häiriön sijainnista (Huopalahti-Leppävaara ja Huopalahti-Kannelmäki), syystä (turvalaitosvika), myöhästymisistä, perumisista sekä A-junien perumisesta.\n2. **Ristiriidat:** Lähde 3 mainitsee syyksi sähköratavaurion, kun taas artikkeli ja Lähde 2 puhuvat turvalaitosvikasta. Lähde 3:n aikajana (normalisoituminen iltapäivään mennessä) poikkeaa artikkelin illasta.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tarkkaa kellonaikaa liikenteen palautumiselle (klo 19), joka löytyy Lähteestä 5.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole täysin yhteneviä. Lähde 2 ja 5 kuvaavat järjestelmä/turvalaitosvikaa, kun taas Lähde 3 puhuu sähköratavauriosta. Lähde 1 ja 4 ovat yleistietoa eivätkä liity kyseiseen tapahtumaan.\n5. **Yleisarvio:** Artikkeli on **luotettava**, sillä se on hyvin linjassa Lähteen 2 kanssa. Ristiriita Lähteen 3 kanssa voi johtua siitä, että kyseessä on eri päivänä tapahtunut häiriö (Lähde 3 on päivätty elokuulle, Lähde 5 heinäkuulle). Artikkeli on todennäköisesti kooste useista uutislähteistä (IS, HS, Fintraffic)."
+    }
+  }
+}

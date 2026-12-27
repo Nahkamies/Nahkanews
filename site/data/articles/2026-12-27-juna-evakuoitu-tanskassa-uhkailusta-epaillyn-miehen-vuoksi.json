@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-juna-evakuoitu-tanskassa-uhkailusta-epaillyn-miehen-vuoksi",
+  "title": "Juna evakuoitu Tanskassa uhkailusta epäillyn miehen vuoksi",
+  "summary": "Tanskan Kaakkois-Jyllannissa Hørningin eteläpuolella on evakuoitu IC3-junaa epäilyttävän tilanteen vuoksi. Poliisi on ottanut junassa olleen miehen kiinni uhkailusta, ja operaation aikana rataosuuden junaliikenne keskeytettiin. Poliisi arvioi, ettei tilanne aiheuttanut vaaraa muille ihmisille.",
+  "created_at": "2026-12-27T15:02:54Z",
+  "date": "2026-12-27",
+  "time": "16:50",
+  "published_at": "2026-12-27T16:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-27_5c1c7301.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-27",
+      "time": "16:50",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3291411787&src=rss",
+      "text": "Tanskan Kaakkois-Jyllannissa poliisi on evakuoinut junaa ja paikalla on useita poliiseja, kertoo tanskalainen DR.\nJunassa Hørningin eteläpuolella on havaittu jotakin epäilyttävää ja asiaa selvitetään, poliisi kertoi ensin. Junaa evakuoitiin yhteistyössä rautatieyhtiö DSB:n kanssa.\nHetken päästä poliisi kertoi ottaneensa Hørningissä ilmenneen epäilyttävän tilanteen yhteydessä kiinni yhden junassa olleen henkilön. Miestä epäillään uhkailusta.\n– Tämänhetkisen arviomme mukaan ihmisille ei aiheudu vaaraa, poliisi kertoo DR:n mukaan.\nJunaliikenne on keskeytetty rataosuudella poliisioperaation vuoksi.\nIC3-junassa matkustava Isac Faden kertoo DR:lle nähneensä junassa viidestä kymmeneen poliisia sekä käsiraudoissa olevan miehen.\nUutinen päivittyy",
+      "original_title": "DR: Junaa evakuoitu Tanskassa (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-27_5c1c7301.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu suoraan lähteisiin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti ajankohtaisesta tapahtumasta ja se perustuu suoraan lähteisiin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "DR",
+        "url": "https://en.wikipedia.org/wiki/DR"
+      },
+      {
+        "title": "DSB",
+        "url": "https://en.wikipedia.org/wiki/DSB"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi on evakuoinut junan Tanskan Kaakkois-Jyllannissa Hørningin eteläpuolella.",
+        "Poliisi on ottanut junassa olleen miehen kiinni uhkailusta.",
+        "Junaliikenne on keskeytetty kyseisellä rataosuudella poliisioperaation vuoksi.",
+        "Evakuointi on tehty yhteistyössä rautatieyhtiö DSB:n kanssa.",
+        "Silminnäkijä on raportoinut nähneensä junassa viidestä kymmeneen poliisia sekä käsiraudoissa olevan miehen."
+      ],
+      "queries": [
+        "train evacuation Hørning Southeast Jutland",
+        "man arrested threats train Denmark",
+        "train traffic interruption Southeast Jutland police operation",
+        "DSB train evacuation Hørning",
+        "police operation train Hørning witness report"
+      ],
+      "results": [
+        {
+          "title": "Police evacuate train passengers in Denmark over security ...",
+          "url": "https://denmarkdigest.dk/general/police-evacuate-train-passengers-in-denmark-over-security-th",
+          "snippet": "15 hours ago · From Berlingske • Danish police are evacuating an IC3 passenger train due to a suspected security threat."
+        },
+        {
+          "title": "Østjyllands Politi | Aarhus - FacebookTrain cancellations in Jutland due to signal errorPolice halt Southeastern train in Whitstable after ‘person ...Service disruption - SoutheasternOperations and disruptions - SBBAlerts and Advisories | WMATA",
+          "url": "https://www.facebook.com/OjylPoliti/",
+          "snippet": "4 days ago · Se med torsdag den 17. december kl. 19.30-20.00, hvor borgmester Anders Winnerskjold og politidirektør Frits Kjeldsen inviterer til online møde. Du kan høre om politiets indsats, få konkrete råd til at sikre dit hjem og nabolag og stille spørgsmål direkte til politiet og kommunens tryghedsmedarbejder. A signal error has led to the cancellation of multiple train departures in Jutland. Passengers should expect significant delays and disruptions to their travel plans. Nov 30, 2026 · A "
+        },
+        {
+          "title": "Train cancellations in Jutland due to signal error",
+          "url": "https://denmarkdigest.dk/general/train-cancellations-in-jutland-due-to-signal-error",
+          "snippet": "A signal error has led to the cancellation of multiple train departures in Jutland. Passengers should expect significant delays and disruptions to their travel plans."
+        },
+        {
+          "title": "Police halt Southeastern train in Whitstable after ‘person ...",
+          "url": "https://www.kentonline.co.uk/whitstable/news/police-halt-train-amid-incident-onboard-service-347960/",
+          "snippet": "Nov 30, 2026 · A train was halted after police were called to reports of an assault onboard a service in Whitstable."
+        },
+        {
+          "title": "Service disruption - Southeastern",
+          "url": "https://www.southeasternrailway.co.uk/travel-information/service-updates/service-disruption",
+          "snippet": "Simpler maintenance and fault-finding will help engineers resolve problems quicker, and layout changes will enable higher train speeds on affected sections. Technical information on this project is available on the Network Rail website."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee väitettä siitä, että Tanskan poliisi evakuoi IC3-matkustajajunaa turvallisuusuhan vuoksi.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta lähteet 2 ja 3 puhuvat Jyllannin junaperuutuksista, jotka johtuivat opastinvirheestä (signal error), eivät poliisioperaatiosta.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi (mainitsee Hørningin, pidätetyn miehen ja Isac Fadenin) kuin annetut lyhyet lähteet. Muut lähteet eivät vahvista pidätystä tai uhkailua.\n4. **Yhtenevyys:** Lähteet eivät ole yhteneviä. Lähde 1 käsittelee evakuointia, lähteet 2 ja 3 teknistä vikaa, ja lähteet 4 ja 5 liittyvät kokonaan eri maahan (Southeastern/UK).\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä se viittaa suoraan tanskalaiseen DR-uutiseen ja antaa tarkkoja yksityiskohtia. Annetut verkkolähteet ovat pirstaleisia, ja osa niistä on epärelevantteja (UK:n junat). Lähde 1 vahvistaa tapahtuman ydinsisällön."
+    }
+  }
+}
