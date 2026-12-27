@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-panikointi-rap-artistin-konsertin-sisaanpaasylla-johti-21",
+  "title": "Panikointi rap-artistin konsertin sisäänpääsyllä johti 21 ihmisen kuolemaan Kamerunissa",
+  "summary": "Ranskalais-kongolaisen Tiakolan lauantaina Yaoundessa järjestetty konsertti päättyi tragediaan, kun tuhansien fanien yrittäessä tunkeutua stadionille kapeiden sisäänpääsyteiden kautta syntyi paniikki ja törmäyksiä. Kamerunin pääministeri Joseph Dion Nguten mukaan välikohtauksessa kuoli 21 ihmistä ja 31 loukkaantui. Ngute on kehottanut kansalaisia pysymään rauhallisina ja välttämään sosiaalisessa mediassa leviävien provosoivien väitteiden huomioimista.",
+  "created_at": "2026-12-27T20:03:41Z",
+  "date": "2026-12-27",
+  "time": "21:20",
+  "published_at": "2026-12-27T21:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-27_78c69ad2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-27",
+      "time": "21:20",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3291474009&src=rss",
+      "text": "Ainakin 21 ihmistä on kuollut Kamerunissa tallouduttuaan hengiltä ennen suositun rap-artistin keikkaa.\nUutistoimisto Reutersin mukaan ranskalais-kongolaisen Tiakolan oli määrä esiintyä maan pääkaupungissa Yaoundessa lauantaina. Keikkapaikka ajautui kuitenkin kaaokseen, kun tuhannet fanit yrittivät tunkea konserttistadionille kapeiden sisäänpääsyteiden kautta.\n– Ihmisiä päästettiin sisään lipuntarkastuksen kautta yksi kerrallaan. Jonottajat kyllästyivät odotteluun, joten taempana olleet alkoivat töniä, jolloin edessä olleet työnsivät heitä takaisin, 19-vuotias silminnäkijä kertoi Reutersille.\nKamerunin pääministerin Joseph Dion Nguten mukaan kuolleiden ohella 31 ihmistä loukkaantui välikohtauksessa.\nNgute kehotti tilanteen jälkimainingeissa ihmisiä pysymään rauhallisina eikä provosoitumaan tilanteesta somessa kiertävistä väitteistä.",
+      "original_title": "Suositun räppärin keikka sai järkyttävän käänteen – 21 kuollut (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-27_78c69ad2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta neutraalisti, perustuen uutistoimiston tietoihin ja virallisiin lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta neutraalisti, perustuen uutistoimiston tietoihin ja virallisiin lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tiakola",
+        "url": "https://en.wikipedia.org/wiki/Tiakola"
+      },
+      {
+        "title": "Kamerun",
+        "url": "https://en.wikipedia.org/wiki/Kamerun"
+      },
+      {
+        "title": "Yaoundé",
+        "url": "https://en.wikipedia.org/wiki/Yaound%C3%A9"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "title": "Joseph Ngute",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Ngute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ainakin 21 ihmistä kuoli Kamerunissa ennen rap-artisti Tiakolan keikkaa.",
+        "Tiakolan oli määrä esiintyä Yaoundessa lauantaina.",
+        "Kaaos syntyi, kun tuhannet fanit yrittivät tunkeutua stadionille kapeiden sisäänpääsyteiden kautta.",
+        "Kamerunin pääministerin Joseph Dion Nguten mukaan välikohtauksessa loukkaantui 31 ihmistä.",
+        "Reuters on uutislähde, joka on raportoinut tapahtumasta ja haastatellut silminnäkijää."
+      ],
+      "queries": [
+        "Tiakola concert Cameroon deaths",
+        "Tiakola Yaoundé concert incident",
+        "Joseph Dion Ngute Cameroon concert casualties",
+        "Tiakola Yaoundé stadium crowd crush"
+      ],
+      "results": [
+        {
+          "title": "At least 21 killed in Cameroon stadium crush ahead of concert ...",
+          "url": "https://www.cnn.com/2026/12/27/africa/deadly-crowd-crush-tiakola-cameroon",
+          "snippet": "20 hours ago · At least 21 people died in a crush at a concert in Cameroon attended by thousands of fans of French-Congolese rap artist Tiakola on Saturday, according to a provisional toll provided by the prime ..."
+        },
+        {
+          "title": "Stampede Ahead of Tiakola Concert in Cameroon Leaves At Least ...",
+          "url": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
+          "snippet": "20 hours ago · A stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola, left at least 21 people dead, authorities said Dec. 27."
+        },
+        {
+          "title": "At least 21 die in Cameroon stadium crush before show by ...",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "snippet": "2 hours ago · At least 21 people have been killed and 31 others injured in a crush at a stadium in Cameroon as fans queued for a concert by the French-Congolese rapper Tiakola."
+        },
+        {
+          "title": "Cameroon stampede ahead of French rapper Tiakola's concert ...",
+          "url": "https://apnews.com/article/cameroon-stampede-french-rapper-tiakola-concert-killed-2f01f474e6097b44f3e03a3930d94324",
+          "snippet": "39 minutes ago · A stampede in Yaoundé, Cameroon, ahead of a concert by French rapper Tiakola has left at least 21 people dead."
+        },
+        {
+          "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+          "url": "https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/",
+          "snippet": "12 minutes ago · At least 21 people died in a crush at a concert in Cameroon attended by thousands of fans of French-Congolese rap artist Tiakola on Saturday, according to a provisional toll provided by the ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia artikkelin väittämät: kuolleiden määrää (vähintään 21), loukkaantuneiden määrää (31), artistia (Tiakola), tapahtumapaikkaa (Yaoundé, Kamerun) sekä syytä (ruuhka/panikki stadionilla).\n2. **Ristiriidat:** Artikkelissa ei ole havaittavissa ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin annetut katkelmat; se sisältää silminnäkijän kuvauksen ja pääministerin kehotuksen rauhallisuuteen, joita ei mainita lyhyissä lähteissä. Lähteet eivät kuitenkaan kumoa näitä tietoja.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä keskeisten faktojen (uhrien määrä, artisti ja sijainti) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se vastaa täysin useiden riippumattomien lähteiden raportoimia tietoja ja tarjoaa lisäksi syventävää kontekstia.\n\n**Huomio:** Alkuperäisessä tekstissä on kirjoitusvirhe (\"tallouduttuaan hengiltä\" $\\rightarrow$ todennäköisesti tarkoitettu \"tukehtuneena\" tai \"menehtyään\"), mutta tämä ei vaikuta uutisen faktuaaliseen oikeellisuuteen."
+    }
+  }
+}
