@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-yhdysvaltain-siruvientirajoitukset-astuvat-voimaan",
+  "title": "Yhdysvaltain siruvientirajoitukset astuvat voimaan tammikuussa presidentti Trumpin vastustuksesta huolimatta",
+  "summary": "Yhdysvaltain presidentti Donald Trump on ilmoittanut kieltäytyvänsä allekirjoittamasta uutta siruvientilakia, mutta sallivansa sen astua voimaan automaattisesti 1. tammikuuta. Kongressin yksimielisesti tukema laki kieltää Nvidian kehittyneiden Blackwell-sirujen myynnin Kiinaan, tiukentaa viennin valvontaa ja koventaa rangaistuksia rikkomuksista. Trump on kritisoinut lakia Truth Social -palvelussa kutsuen sitä tarpeettomaksi ja vaaralliseksi kansalliselle turvallisuudelle sekä Yhdysvaltain ja Kiinan välisille suhteille. Laki syntyi Nvidia-skandaalin seurauksena, kun molemmat puolueet halusivat estää huipputeknologian päätymisen Kiinaan.",
+  "created_at": "2026-12-27T23:02:05Z",
+  "date": "2026-12-28",
+  "time": "00:35",
+  "published_at": "2026-12-28T00:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_871f7d05.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "00:35",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291520339&src=rss",
+      "text": "Yhdysvaltain presidentti Donald Trump ilmoitti sunnuntaina kieltäytyvänsä allekirjoittamasta uutta siruvientilakia, mutta sallivansa sen etenemisen. Tämä tarkoittaa sitä, että kehittyneiden tietokonesirujen vientiä kiristävä laki astuu voimaan automaattisesti 1. tammikuuta.\nMolemmat puolueet tukivat lakia kongressissa yksimielisesti Nvidia-skandaalin jälkimainingeissa. Sekä republikaanit että demokraatit ovat olleet tyytymättömiä siihen, että Trumpin hallinto on sallinut yhdysvaltalaisen huipputeknologian päätymisen Kiinaan.\nUusi laki kieltää Nvidian kehittyneiden Blackwell-sirujen myynnin Kiinaan, tiukentaa siruviennin valvontaa ja koventaa rangaistuksia rikkomuksista.\nTrump arvosteli sunnuntaina Truth Social -viestipalvelussa lakia tarpeettomaksi ja vaaralliseksi maan kansalliselle turvallisuudelle. Lisäksi hän varoitti lain vaarantavan Yhdysvaltain ja Kiinan suhteet.\nTrump on pyrkinyt ylläpitämään hyviä suhteita Kiinan presidenttiin Xi Jinpingiin. Joulukuun G20-kokouksessa Trump väläytti Yhdysvaltojen ja Kiinan yhteistä roolia tekoälyn sääntelyssä, vaikka hän on muuten vastustanut tekoälyn tiukkoja rajoituksia.\nLähteet: AP, AFP",
+      "original_title": "Trump sallii vastahakoisesti siruvientirajoitusten voimaantulon (Yle)",
+      "file": "highfiulkomaat_2026-12-28_871f7d05.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta päätöksestä ja lain sisällöstä viitaten uutistoimistoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta päätöksestä ja lain sisällöstä viitaten uutistoimistoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Nvidia",
+        "url": "https://en.wikipedia.org/wiki/Nvidia"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Truth Social",
+        "url": "https://en.wikipedia.org/wiki/Truth_Social"
+      },
+      {
+        "title": "Xi Jinping",
+        "url": "https://en.wikipedia.org/wiki/Xi_Jinping"
+      },
+      {
+        "title": "G20",
+        "url": "https://en.wikipedia.org/wiki/G20"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump kieltäytyi allekirjoittamasta uutta siruvientilakia, mutta sallii sen etenemisen.",
+        "Kehittyneiden tietokonesirujen vientiä kiristävä laki astuu voimaan 1. tammikuuta.",
+        "Laki kieltää Nvidian Blackwell-sirujen myynnin Kiinaan, tiukentaa vientivalvontaa ja koventaa rangaistuksia.",
+        "Trump arvosteli lakia Truth Social -viestipalvelussa sunnuntaina.",
+        "Trump väläytti joulukuun G20-kokouksessa Yhdysvaltojen ja Kiinan yhteistä roolia tekoälyn sääntelyssä."
+      ],
+      "queries": [
+        "Donald Trump chip export law signature",
+        "US advanced computer chip export law January 1",
+        "Nvidia Blackwell chips China export ban",
+        "Donald Trump Truth Social chip export law",
+        "Trump G20 AI regulation US China"
+      ],
+      "results": [
+        {
+          "title": "Addressing Remote Access to Advanced ... - Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+          "snippet": "Nov 19, 2026 · In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests."
+        },
+        {
+          "title": "Trump Says He Won’t Sign Chips Export Control Bill but It Can ...",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+          "snippet": "23 hours ago · WEST PALM BEACH, Fla. (AP) — A package of new export controls including tougher requirements for highly advanced computer chips leaving the country will become law on Jan. 1 after President ..."
+        },
+        {
+          "title": "Senate passes chip export bills to block China's AI access",
+          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+          "snippet": "Dec 20, 2026 · The Senate unanimously passed several bills aimed at cracking down on China’s access to advanced AI chips Sunday in the wake of the Nvidia scandal. The bills cleared the chamber via unanimous..."
+        },
+        {
+          "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip ...",
+          "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+          "snippet": "4 days ago · Trump received the bill on December 21, according to congressional records. His deadline to decide whether to approve or veto it is January 1."
+        },
+        {
+          "title": "U.S. Commerce restricts remote access to advanced ...",
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/11/commerce-advanced-semiconductor-export-controls.html",
+          "snippet": "Nov 16, 2026 · The Department of Commerce today released an interim final rule establishing new export controls intended to prevent certain foreign actors from using advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:**\nLähteet tukevat väitteitä siitä, että Trump kieltäytyi allekirjoittamasta siruvientilakia, mutta se astuu voimaan automaattisesti 1. tammikuuta (Lähde 2). Myös kongressin yksimielinen tuki ja \"Nvidia-skandaalin\" tausta mainitaan (Lähde 3).\n\n**2. Ristiriidat:**\nArtikkelissa väitetään Trumpin kutsuneen lakia \"vaaralliseksi maan kansalliselle turvallisuudelle\". Tämä on ristiriidassa yleisen linjan kanssa, sillä lähteet 1, 3 ja 5 nimenomaan perustavat rajoitukset kansallisen turvallisuuden suojaamiseen.\n\n**3. Puuttuvat tiedot:**\nAlkuperäinen artikkeli ei mainitse tarkkaa päivämäärää, jolloin laki toimitettiin Trumpille (21. joulukuuta, Lähde 4). Se ei myöskään erottele kauppaministeriön säädöksiä (IFR) ja kongressin lakialoitteita.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään yhteneviä. Ne vahvistavat aikajanan, Nvidia-skandaalin vaikutuksen ja lain voimaantulon.\n\n**5. Yleisarvio:**\nArtikkeli on **pääosin luotettava** faktojen (päivämäärät, prosessi) osalta. Kuitenkin Trumpin sitaatit ja motiivit (turvallisuusriski vs. turvallisuuden lisääminen) vaikuttavat tulkinnallisilta tai vaativisivat tarkempaa vahvistusta Truth Social -viesteistä, joita muut lähteet eivät suoraan lainaa."
+    }
+  }
+}
