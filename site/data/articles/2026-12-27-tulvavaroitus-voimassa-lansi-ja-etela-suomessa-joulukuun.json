@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-tulvavaroitus-voimassa-lansi-ja-etela-suomessa-joulukuun",
+  "title": "Tulvavaroitus voimassa Länsi- ja Etelä-Suomessa joulukuun loppuun",
+  "summary": "Tulvakeskus on antanut tulvavaroituksen Varsinais-Suomeen, Satakuntaan, Etelä-Pohjanmaalle ja Pohjanmaalle ajalle 26.12.–28.12. Voimakkaiden sateiden seurauksena joet ja purot voivat tulvia paikallisteille sekä alavimmille pelloille.",
+  "created_at": "2026-12-27T06:03:28Z",
+  "date": "2026-12-27",
+  "time": "07:55",
+  "published_at": "2026-12-27T07:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-27_ad892e16.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-27",
+      "time": "07:55",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291292755&src=rss",
+      "text": "Sade aiheuttaa tulvavaaran monissa osissa maata.\nVaroitus on annettu Varsinais-Suomeen, Satakuntaan, Etelä-Pohjanmaalle ja Pohjanmaalle, kertoo Tulvakeskus. Varoitus on voimassa 26.12.–28.12.\nTulvakeskuksen mukaan joet ja purot voivat sateen takia tulvia paikallisteille ja alavimmille pelloille.",
+      "original_title": "Tulvavaroitus voimassa monissa osissa maata (Yle)",
+      "file": "highfikotimaa_2026-12-27_ad892e16.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää ajankohtaista tietoa viranomaisen (Tulvakeskus) antamasta varoituksesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää ajankohtaista tietoa viranomaisen (Tulvakeskus) antamasta varoituksesta."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Tulvavaroitus on annettu Varsinais-Suomeen, Satakuntaan, Etelä-Pohjanmaalle ja Pohjanmaalle.",
+        "Varoitus on voimassa 26.12.–28.12.",
+        "Tulvakeskus on antanut varoituksen.",
+        "Joet ja purot voivat tulvia paikallisteille ja alavimmille pelloille."
+      ],
+      "queries": [
+        "Tulvavaroitus Varsinais-Suomi Satakunta Etelä-Pohjanmaa Pohjanmaa",
+        "Tulvavaroitus 26.12.–28.12.",
+        "Tulvakeskus varoitukset",
+        "Joet ja purot tulviminen paikalliteille pelloille"
+      ],
+      "results": [
+        {
+          "title": "Tulvavaroituksia annettu – aikainen kevät ja runsasluminen ...Tulvavaroitus annettu eri puolille maata, Etelä-Pohjanmaan ...Hätätulkkilista - Kuurojen Liitto",
+          "url": "https://yle.fi/a/74-20081536",
+          "snippet": "Mar 30, 2024 · Varoitukset ovat voimassa Etelä-Pohjanmaalla, Pohjanmaalla, Varsinais-Suomessa, Uudellamaalla ja Kanta-Hämeessä. Kevät tulee nyt melko varhain, arvioi Suomen ympäristökeskus Syken tutkija Harri Myllyniemi. Apr 17, 2022 · Tulvavaroitus on sunnuntaina voimassa Uudellamaalla, Päijät-Hämeessä, Kanta-Hämeessä, Etelä-Pohjanmaalla ja Kymenlaaksossa. Varoituksen mukaan joet voivat tulvia alavimmille pelloille. Jan 13, 2026 · Lista niistä tulkkifirmoista, joista voi kysyä hätätilanteisiin "
+        },
+        {
+          "title": "Tulvavaroitus annettu eri puolille maata, Etelä-Pohjanmaan ...",
+          "url": "https://www.hs.fi/suomi/art-2000008756756.html",
+          "snippet": "Apr 17, 2022 · Tulvavaroitus on sunnuntaina voimassa Uudellamaalla, Päijät-Hämeessä, Kanta-Hämeessä, Etelä-Pohjanmaalla ja Kymenlaaksossa. Varoituksen mukaan joet voivat tulvia alavimmille pelloille."
+        },
+        {
+          "title": "Varoitukset | Vesi.fi",
+          "url": "https://www.vesi.fi/varoitus/",
+          "snippet": "Varsinais-Suomi Tulva Voimassa 26.12. – 28.12. Tulvakeskus/Syke: Sade voi aiheuttaa jokien ja purojen tulvimista paikallisteille ja alavimmille pelloille."
+        },
+        {
+          "title": "Varoitukset ja turvallisuus - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/varoitukset",
+          "snippet": "Karttakuva näyttää voimassaolevat varoitukset maa- ja merialueilla seuraavan viiden vuorokauden ajalle. Annetut varoitukset ovat voimassa maakunnittain."
+        },
+        {
+          "title": "Tulvakeskus - Vesi.fi",
+          "url": "https://www.vesi.fi/vesitieto/tulvakeskus/",
+          "snippet": "Jan 30, 2026 · Se ennustaa ja varoittaa tulvista ja kuivuudesta sekä ylläpitää niihin liittyvää tilannekuvaa. Tulvakeskus on valmiudessa vuoden ympäri tulvien varalta ja ankaran kuivuuden varalta etenkin kesäkaudella. Se seuraa sisävesien vesitilannetta ja merenpinnan korkeutta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 3 tukee väitteitä voimassaoloajasta (26.12.–28.12.), alueesta (Varsinais-Suomi) sekä tulvimisvaaran kohteista (paikalliset tiet ja alavimmat pellot).\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee Satakunnan, Etelä-Pohjanmaan ja Pohjanmaan. Lähde 3 mainitsee vain Varsinais-Suomen. Lähteet 1 ja 2 mainitsevat eri alueita, mutta ne koskevat eri vuosia (2022 ja 2024), eivät joulukuuta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta Syke-tutkijoiden arvioista tai tarkemmista sääsyistä, joita muissa lähteissä (esim. aikainen kevät) pohditaan, vaikka ne eivät liity tähän nimenomaiseen ajankohtaan.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, koska ne raportoivat eri vuosilta ja eri tilanteista (kevättulvat vs. talvisateet). Vain Lähde 3 vastaa alkuperäisen artikkelin ajankohtaa.\n5. **Yleisarvio:** Artikkeli on osittain luotettava, sillä se perustuu Lähde 3:n tietoihin. On kuitenkin epäselvää, mistä Satakunnan, Etelä-Pohjanmaan ja Pohjanmaan tiedot ovat peräisin, sillä ne eivät näy annetussa Lähde 3:n katkelmassa. Artikkeli vaikuttaa olevan kooste, jossa on saatettu sekoittaa eri ajankohtien varoitukset."
+    }
+  }
+}

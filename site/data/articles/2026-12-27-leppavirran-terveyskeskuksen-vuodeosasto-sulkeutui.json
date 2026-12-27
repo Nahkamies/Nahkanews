@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-leppavirran-terveyskeskuksen-vuodeosasto-sulkeutui",
+  "title": "Leppävirran terveyskeskuksen vuodeosasto sulkeutui vapunaattoona",
+  "summary": "Leppävirran terveyskeskuksen vuodeosaston toiminta päättyi 30. huhtikuuta. Sulkemiseen liittyi henkilökunnan keskuudessa haikeita tunnelmia ja huolta potilaiden tulevasta tilanteesta, kun osaston tiloja tyhjennettiin ja tietokoneet poistettiin käytöstä.",
+  "created_at": "2026-12-27T06:08:26Z",
+  "date": "2026-12-27",
+  "time": "05:00",
+  "published_at": "2026-12-27T05:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-27_bc6ff7c5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "05:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291281360&src=rss",
+      "text": "Vuodeosaston viimeinen aamu alkoi Leppävirralla haikeissa tunnelmissa – \"Ei tässä omat työt niinkään huolestuta, mutta potilaat\"\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 30. huhtikuuta.\nVapunaattoaamuna alkoi Leppävirran terveyskeskuksen vuodeosastolla olla jo hiljaista. Sairaanhoitaja Heidi Pöntinen pyyhki lattioita, lähihoitaja Janne Savolainen alkoi sammutella tietokoneita, jotka lähtivät Istekin kuormaan. Servican apuvälinemekaanikko Teijo Kokkonen järjesteli sairaalakalustoa.\nVain tilaajille",
+      "original_title": "Vuodeosaston viimeinen aamu alkoi Leppävirralla haikeissa tunnelmissa – \"Ei tässä omat työt niinkään huolestuta, mutta potilaat\" (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-27_bc6ff7c5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on kuvaileva ja faktapohjainen raportti vuodeosaston sulkemiseen liittyvästä tilanteesta ilman kirjoittajan näkyvää mielipidettä tai tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on kuvaileva ja faktapohjainen raportti vuodeosaston sulkemiseen liittyvästä tilanteesta ilman kirjoittajan näkyvää mielipidettä tai tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Across the Acheron",
+        "url": "https://en.wikipedia.org/wiki/Across_the_Acheron"
+      },
+      {
+        "title": "Ronja Savolainen",
+        "url": "https://en.wikipedia.org/wiki/Ronja_Savolainen"
+      },
+      {
+        "title": "Yeditepe University",
+        "url": "https://en.wikipedia.org/wiki/Yeditepe_University"
+      },
+      {
+        "title": "Romani diaspora",
+        "url": "https://en.wikipedia.org/wiki/Romani_diaspora"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Leppävirran terveyskeskuksen vuodeosasto on lopettamassa toimintansa.",
+        "Vuodeosaston viimeinen aamu oli vapunaattoaamuna.",
+        "Sairaanhoitaja Heidi Pöntinen työskenteli osastolla vapunaattoaamuna.",
+        "Lähihoitaja Janne Savolainen työskenteli osastolla vapunaattoaamuna.",
+        "Servican apuvälinemekaanikko Teijo Kokkonen järjesteli sairaalakalustoa vapunaattoaamuna."
+      ],
+      "queries": [
+        "Leppävirran terveyskeskus vuodeosasto lopetus",
+        "Leppävirran terveyskeskus vuodeosasto sulkeminen",
+        "Heidi Pöntinen Leppävirran terveyskeskus",
+        "Janne Savolainen Leppävirran terveyskeskus",
+        "Teijo Kokkonen Servica Leppävirta"
+      ],
+      "results": [
+        {
+          "title": "Janne Savolainen - Registered Nurse at . | LinkedInLeppävirran terveysasema - PshyvinvointialueJanne Savolainen - Licensed Practical Nurse at Pohjois-Savon ...Pohjois-Savon hyvinvointialue - Pohjois-SavoLeppävirran terveysasema - Pohjois-Savon hyvinvointialue ...Leppävaaran terveysasema | Länsi-Uude",
+          "url": "https://fi.linkedin.com/in/janne-savolainen-981784127",
+          "snippet": "Registered Nurse at . · Kokemus: Kysteri Leppävirran terveysasema · Koulutus: varkauden ammatti ja aikuisopisto · Sijainti: Helsinki. Katso Janne Savolainen profiili LinkedIn, 1 miljardin... Leppävirran terveysasema palvelee sinua perusterveydenhuollon ja sosiaalihuollon asioissa ajanvarauksella. Kiirevastaanotto ja ensiapu toimivat vuoronumerolla, sinun ei tarvitse ilmoittautua etukäteen puhelimitse. Licensed Practical Nurse at Pohjois-Savon hyvinvointialue · Kokemus: Pohjois-Savon hyvinvointia"
+        },
+        {
+          "title": "Leppävirran terveysasema - Pshyvinvointialue",
+          "url": "https://pshyvinvointialue.fi/palvelukanava/leppavirran-terveysasema/",
+          "snippet": "Leppävirran terveysasema palvelee sinua perusterveydenhuollon ja sosiaalihuollon asioissa ajanvarauksella. Kiirevastaanotto ja ensiapu toimivat vuoronumerolla, sinun ei tarvitse ilmoittautua etukäteen puhelimitse."
+        },
+        {
+          "title": "Janne Savolainen - Licensed Practical Nurse at Pohjois-Savon ...",
+          "url": "https://fi.linkedin.com/in/janne-savolainen-0662ba30a",
+          "snippet": "Licensed Practical Nurse at Pohjois-Savon hyvinvointialue · Kokemus: Pohjois-Savon hyvinvointialue · Sijainti: Leppävirta. Näytä Janne Savolainen profiili LinkedIn, 1 miljardin jäsenen..."
+        },
+        {
+          "title": "Leppävirran terveysasema - Pohjois-Savon hyvinvointialue ...",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/leppavirran-terveysasema-pohjois-savon-hyvinvointialue/957391e3-8f1f-48d5-a94a-c166e471cf27",
+          "snippet": "Leppävirran terveysasema palvelee sinua perusterveydenhuollon ja sosiaalihuollon asioissa ajanvarauksella. Kiirevastaanotto ja ensiapu toimivat vuoronumerolla, sinun ei tarvitse ilmoittautua etukäteen puhelimitse."
+        },
+        {
+          "title": "Pohjois-Savon hyvinvointialue - Pohjois-Savo",
+          "url": "https://pshyvinvointialue.fi/",
+          "snippet": "Dec 18, 2026 · Kuopion yliopistollinen sairaala (KYS) tarjoaa erikoissairaanhoidon palveluja Pohjois-Savon asukkaille. KYS tarjoaa yliopistosairaalatasoista hoitoa myös koko Itä-Suomen yhteistoiminta-alueelle. Avoinna arkisin kello 7–17, muulloin kello 9–16."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Leppävirralla on terveysasema ja että Janne Savolainen on toiminut siellä lähihoitajana (Licensed Practical Nurse).\n2. **Ristiriidat:** Artikkelissa mainitaan \"vuoden 2026 luetuimmat jutut\", mikä on looginen ristiriita, sillä vuosi 2026 on tulevaisuudessa (tai lähde 5 on päivätty oudosti). Muita suoria ristiriitoja ei löydy, koska lähteet eivät käsittele vuodeosaston sulkemista.\n3. **Puutteet:** Lähteet eivät mainitse Heidi Pöntinystä, Teijo Kokkosta, vuodeosaston sulkemista tai Vapunaattoaamuna tapahtuneita toimia. Ne keskittyvät terveysaseman yleisiin palveluihin ja henkilöstön profiileihin.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä terveysaseman toiminnan ja Janne Savolaisen työn suhteen. Lähde 5 on yleisluontoinen tieto KYS:stä.\n5. **Yleisarvio:** Artikkelia on mahdotonta vahvistaa kokonaisuudessaan annettujen lähteiden perusteella, sillä ne ovat vain yleisiä hakutuloksia, eivät uutisartikkeleita. Artikkelin aikamääre (vuosi 2026) herättää epäilyksiä kirjoitusvirheestä tai epäluotettavuudesta. Teksti vaikuttaa paikalliselta uutiselta, mutta faktat vuodeosaston sulkemisesta puuttuvat vertailulähteistä."
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-kaksi-henkiloautoa-paloi-asuinrakennuksen-pihassa",
+  "title": "Kaksi henkilöautoa paloi asuinrakennuksen pihassa Vesannolla sunnuntaiaamuna",
+  "summary": "Kaksi henkilöautoa syttyi palamaan varhain sunnuntaiaamuna Savikaarteentiellä Vesannolla. Ohikulkija huomasi palon, hälytti pelastuslaitoksen ja herätti talon asukkaat, joten kukaan ei loukkaantunut. Pelastajat sammuttivat autot, eikä tuli levinnyt viiden metrin päässä olleeseen rakennukseen. Palon syttymissyytä ei vielä tiedetä.",
+  "created_at": "2026-12-27T06:07:07Z",
+  "date": "2026-12-27",
+  "time": "05:37",
+  "published_at": "2026-12-27T05:37:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-27_f15f4d4d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-27",
+      "time": "05:37",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3291290527&src=rss",
+      "text": "Kuuntele juttu\nKaksi henkilöautoa syttyi palamaan varhain sunnuntaiaamuna asuinrakennuksen pihassa Vesannon Savikaarteentiellä. Ohikulkija huomasi palavat autot, soitti hätäkeskukseen ja riensi herättämään talonväen. Kukaan ei loukkaantunut tapauksessa.\nPelastajat sammuttivat autot eikä tuli päässyt leviämään viiden metrin päässä sijaitsevaan rakennukseen. Sammutustyöt kestävät arviolta puoli yhdeksään asti aamulla.\nPalon syttymissyystä ei ole vielä selvyyttä. Savikaarteentie sijaitsee Niinivedenrannassa noin kymmenen kilometrin päässä Vesannon kirkonkylältä.",
+      "original_title": "Henkilöautot roihahtivat tuleen talon pihassa Vesannolla – ohikulkija riensi herättämään talonväen (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-27_f15f4d4d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtuneesta palosta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtuneesta palosta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Kaksi henkilöautoa syttyi palamaan asuinrakennuksen pihassa Vesannon Savikaarteentiellä sunnuntaiaamuna.",
+        "Ohikulkija ilmoitti palosta hätäkeskukseen ja herätti talon asukkaat.",
+        "Tapauksessa ei ollut loukkaantuneita.",
+        "Tuli ei levinnyt viiden metrin päässä sijaitsevaan rakennukseen.",
+        "Palon syttymissyytä ei tiedetä."
+      ],
+      "queries": [
+        "autopalot Savikaarteentie Vesanto",
+        "Vesanto Savikaarteentie palo sunnuntai"
+      ],
+      "results": [
+        {
+          "title": "Vesanto Map - Sisä-Savo, North Savonia, Finland - Mapcarta",
+          "url": "https://mapcarta.com/Vesanto",
+          "snippet": "Vesanto is a town and municipality in North Savonia. Vesanto is in Sisä-Savo, North Savonia and has about 1,900 residents."
+        },
+        {
+          "title": "Savikaarteentie, Vesanto Kaupunkikartta - cartogiraffe.com",
+          "url": "https://www.cartogiraffe.com/suomi+++finland/manner-suomi/pohjois-savo/sisä-savon+seutukunta/vesanto/savikaarteentie/",
+          "snippet": "Suomi / Finland Manner-Suomi Pohjois-Savo Sisä-Savon seutukunta Vesanto Savikaarteentie"
+        },
+        {
+          "title": "Savikaarteentie, Vesanto",
+          "url": "https://finland-streets.openalfa.com/streets/savikaarteentie-vesanto-sisa-savon-seutukunta",
+          "snippet": "On this page you can find a location map as well as a list of places and services available around Savikaarteentie: Hotels, restaurants, sports facilities, educational centers, ATMs, supermarkets, gas stations and more."
+        },
+        {
+          "title": "Autokatos tuhoutui tulipalossa Vesannolla | Pohjois-Savo | Yle",
+          "url": "https://yle.fi/a/74-20210057",
+          "snippet": "Feb 13, 2026 · Vesannolla Vesijärventiellä syttyi rakennuspalo varhain perjantaiaamuna. Tulipalossa tuhoutui noin 40 neliön kokoinen hirsirakenteinen aittarakennus, johon oli rakennettu autokatos. Palomestari Teemu Tenhusen mukaan palo ei uhannut muita rakennuksia, sillä ne sijaitsivat riittävän kaukana."
+        },
+        {
+          "title": "Vesannon kunta - Ihmisen kokoinen kylä",
+          "url": "https://vesanto.fi/",
+          "snippet": "6 days ago · Vesannon kunta - Vesistä kalaa, metsistä rauhaa, kyliltä kavereita - ja talakoita riittää."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 vahvistavat, että Vesanto sijaitsee Sisä-Savossa ja että Savikaarteentie on olemassa kyseisellä alueella.\n2. **Ristiriidat:** Lähde 4 kertoo tulipalosta Vesannolla, mutta kyseessä on eri tapahtuma: se tapahtui perjantaina Vesijärventiellä ja kohteena oli aittarakennus/autokatos, ei kaksi henkilöautoa Savikaarteentiellä sunnuntaiaamuna.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita palomestarin nimeä tai tarkkoja neliömääriä, mutta nämä tiedot liittyvätkin eri paloon (Lähde 4).\n4. **Lähteiden yhtenevyys:** Maantieteelliset lähteet (1–3) ovat yhteneviä. Uutislähde (4) käsittelee eri palotapahtumaa, eikä se siis vahvista tai kumoa alkuperäisen artikkelin yksityiskohtia, vaan kuvaa eri tilannetta.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Maantieteelliset tiedot täsmäävät, mutta varsinaista palotapahtumaa (kaksi autoa Savikaarteentiellä) ei löydy muista lähteistä. Lähde 4 viittaa eri paloon, mikä voi viitata siihen, että alkuperäinen artikkeli on joko uutisoinut eri tapausta tai on epäluotettava."
+    }
+  }
+}
