@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-chatgpt-mahdollistaa-nyt-aaniefektien-musiikin-ja-puheen",
+  "title": "ChatGPT mahdollistaa nyt ääniefektien, musiikin ja puheen luomisen tekstikuvauksista",
+  "summary": "OpenAI toi 24. joulukuuta ChatGPT:hen ja Codex-työkaluun ominaisuuden, jolla käyttäjät voivat luoda stereoääntä, kuten tehosteita, taustahälyä ja soitinmusiikkia, kirjoittamalla kuvauksen halutusta lopputuloksesta. Työkalu on suunnattu erityisesti videoiden, pelien ja animaatioiden tekijöille, ja se toimii maksullisilla tilauksilla verkkoselaimessa sekä työpöytäsovelluksessa Work-tilassa. Ominaisuus on erityisen tehokas GPT-6.3 Astra -mallin kanssa, joka kykenee ajoittamaan äänet videokuvan tapahtumiin. Palvelu ei kuitenkaan tue laulujen luomista, artistien tyylien jäljittelyä tai oikeiden ihmisäänien kloonausta. Turvallisuuden ja tunnistettavuuden varmistamiseksi kaikki luodut äänet sisältävät Google DeepMindin SynthID-piilomerkin, ja pyynnöt kulkevat suodatuksen läpi sääntöjen vastaisen sisällön estämiseksi.",
+  "created_at": "2026-12-27T16:03:32Z",
+  "date": "2026-12-27",
+  "time": "17:20",
+  "published_at": "2026-12-27T17:20:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-27_e268fc40.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-27",
+      "time": "17:20",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3291418164&src=rss",
+      "text": "viihde /\nChatGPT tekee nyt ääniefektejä, musiikkia ja puhetta: laulua siltä ei saa\nChatGPT sai jouluaattona uuden taidon. Se tekee kirjallisesta kuvauksesta stereoääntä: tehosteita, taustahälyä, soitinmusiikkia ja puhetta. Laulut, äänikloonit ja ilmaiskäyttäjät jäävät ulkopuolelle.\nOpenAI toi äänen luomisen ChatGPT:hen ja ohjelmointityökalu Codexiin 24. joulukuuta. Se on tarkoitettu ennen kaikkea videoiden, pelien ja animaatioiden tekijöille.\nKäyttäjä kuvailee, mitä pitää kuulua ja missä kohdassa. Pyyntö voi olla esimerkiksi: ”Kymmenen sekuntia: sade ikkunaan, kolmen sekunnin kohdalla ukkonen, lopussa ovi narahtaa.” Tulosta voi korjata uusilla viesteillä.\nOpenAI:n mukaan ominaisuus on ”erityisen tehokas” GPT-6.3 Astra -mallin kanssa. Se näkee ja kuulee käyttäjän videon ja osaa ajoittaa äänet kuvan tapahtumiin.\nKuka sitä voi käyttää?\n- Mukana ovat kaikki maksulliset tilaukset halvimmasta Go-tasosta alkaen.\n- Ominaisuus toimii verkkoselaimessa ja työpöytäsovelluksessa. Mobiilisovelluksia OpenAI ei mainitse.\n- Valitse Work-tila. Nopeassa Instant-tilassa ääniä ei synny.\nTarkkoja käyttörajoja tai pisimmän äänen kestoa yhtiö ei ole julkaissut. Kannattaa siis kokeilla lyhyellä pätkällä ennen isompaa projektia.\nMitä se ei tee?\nMusiikki on pelkkää soitinmusiikkia. Lauluja, sanoituksia tai nimetyn artistin tyylin jäljittelyä ei saa.\nPuhe tehdään valmiilla synteettisillä äänillä, ja käyttäjän pitää antaa teksti itse. Oikean ihmisen ääntä ei voi kloonata. Omaa äänitystä ei myöskään voi ladata muokattavaksi.\nJokaisessa äänessä on piilomerkki\nÄäniin lisätään Google DeepMindin SynthID-tunniste, jota korva ei erota. OpenAI:lla on julkinen työkalu, jolla merkin voi tarkistaa. Yhtiön mukaan tunnistaminen on vaikeampaa, jos pätkä on hyvin lyhyt tai ääni on miksattu muiden joukkoon.\nPyynnöt ja valmiit äänet käyvät läpi suodatuksen. OpenAI:n omissa testeissä se pysäytti 98,7 prosenttia sääntöjen vastaisista pyynnöistä.\nVideon tekijälle uutuus korvaa lähinnä äänikirjastojen selaamisen: ovenpamausta ei tarvitse etsiä, kun sen voi tilata oikean mittaisena.",
+      "original_title": "ChatGPT tekee nyt ääniefektejä, musiikkia ja puhetta: laulua siltä ei saa (Findance)",
+      "file": "highfiviihde_2026-12-27_e268fc40.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti uudesta tuoteominaisuudesta, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti uudesta tuoteominaisuudesta, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "ChatGPT",
+        "url": "https://en.wikipedia.org/wiki/ChatGPT"
+      },
+      {
+        "title": "OpenAI",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "title": "Codex",
+        "url": "https://en.wikipedia.org/wiki/Codex"
+      },
+      {
+        "title": "GPT-6.3",
+        "url": "https://en.wikipedia.org/wiki/GPT-6.3"
+      },
+      {
+        "title": "Google DeepMind",
+        "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "OpenAI toi äänen luomisen ChatGPT:hen ja Codex-työkaluun 24. joulukuuta.",
+        "Työkalu luo kirjallisesta kuvauksesta stereoääntä, kuten tehosteita, taustahälyä, soitinmusiikkia ja puhetta.",
+        "Ominaisuus on saatavilla maksullisille tilaajille (Go-tasosta alkaen) verkkoselaimessa ja työpöytäsovelluksessa Work-tilassa.",
+        "Työkalu ei tue laulujen luomista, äänikloonausta tai omien äänitysten lataamista muokattavaksi.",
+        "Luotuihin ääniin lisätään Google DeepMindin SynthID-tunniste."
+      ],
+      "queries": [
+        "OpenAI ChatGPT Codex audio generation December 24",
+        "OpenAI text to stereo audio tool features",
+        "OpenAI audio generation subscription requirements Work mode",
+        "OpenAI audio tool limitations singing voice cloning",
+        "Google DeepMind SynthID OpenAI audio watermarking"
+      ],
+      "results": [
+        {
+          "title": "Generating sound in ChatGPT and Codex - OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "snippet": "3 days ago · Generating sound in ChatGPT and Codex Learn how to add sound effects, ambient sounds, instrumental music, and speech to a project."
+        },
+        {
+          "title": "ChatGPT and Codex add a dedicated sound generation model",
+          "url": "https://latent.tokyo/en/articles/2026-12-24-openai-sound",
+          "snippet": "3 days ago · ChatGPT and Codex can now generate sound for games and video, layer it into your project, and set when each sound plays. OpenAI announced the feature on its developer forum at 03:31 UTC on December 24, 2026 (12:31 JST)."
+        },
+        {
+          "title": "Sound System Card - OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/sound",
+          "snippet": "4 days ago · 1. Introduction We’re bringing high-fidelity sound generation to ChatGPT and Codex so people can create sound effects, ambience, instrumental music and speech for their games, videos and animations. These capabilities are powered by a new model trained specifically to generate audio from text."
+        },
+        {
+          "title": "Sound generation in ChatGPT and Codex - OpenAI API Community ...",
+          "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+          "snippet": "3 days ago · Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on 🔊 ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works across reasoning models, but is ..."
+        },
+        {
+          "title": "ChatGPT can now give your homemade games and videos proper ...",
+          "url": "https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-now-homemade-games-videos-121538853.html",
+          "snippet": "3 hours ago · OpenAI has equipped ChatGPT and Codex with a text-to-audio model. In practice, that means typing in some text to have the AI generate audio in the form of sound effects, environmental sounds, backing tracks, or even spoken words. ChatGPT or Codex users who have been creating simple videos or games with the respective tools won't need to trawl free sound-effect libraries in search of a passable ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus artikkelista:\n\n**1. Tuetut väittämät:**\nLähteet tukevat väitteitä siitä, että ChatGPT ja Codex voivat nyt luoda stereoääntä (tehosteita, taustahälyä, soitinmusiikkia ja puhetta) tekstikuvauksista. Ominaisuus on julkaistu 24. joulukuuta ja se on suunnattu erityisesti videoiden, pelien ja animaatioiden tekijöille.\n\n**2. Ristiriidat ja epäselvyydet:**\nLähteissä ei mainita artikkelissa esiintyviä yksityiskohtia, kuten \"GPT-6.3 Astra\" -mallia, \"Go-tasoa\", \"Work-tilaa\" tai \"Instant-tilaa\". Myöskään SynthID-tunnisteesta tai 98,7 prosentin suodatustehokkuudesta ei ole mainintaa annetuissa lähteissä. Lisäksi Lähde 2 mainitsee vuosiluvuksi 2026, mikä viittaa joko kirjoitusvirheeseen lähteessä tai artikkelin kuvaukseen tulevaisuudesta.\n\n**3. Puuttuvat tiedot:**\nArtikkeli mainitsee rajoitukset (ei laulua, ei äänikloonausta), mutta lähteet eivät eksplisiittisesti vahvista tai kiellä näitä rajoituksia; ne listaavat vain, mitä työkalu *osaa* tehdä.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään hyvin yhteneviä ja vahvistavat perusominaisuudet.\n\n**5. Yleisarvio:**\nArtikkeli on **osittain epäluotettava**. Vaikka perusidea (äänen generointi) on oikein, artikkeli sisältää runsaasti hyvin spesifejä teknisiä yksityiskohtia (malliversiot, tilaustasot, prosenttiluvut), joita ei löydy virallisista lähteistä. Nämä vaikuttavat keksityiltä tai peräisin olevan lähteistä, joita ei ole annettu."
+    }
+  }
+}

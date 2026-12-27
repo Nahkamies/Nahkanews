@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T16:09:14Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T16:08:34Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Yhdysvallat on siirtänyt sotalaivan Kuuban edustalle samalla, kun Suomi epäilee Venäjän loukanneen ilmatilaansa kahdesti. Samaan aikaan Ecuadorissa rankkasateet aiheuttavat tuhoja, ja tiede- sekä viihderintamilla on saatu uutisia Curiosity-mönkijän ennätyksistä sekä Netflixin The Diplomat -sarjasta.",
+  "intro": "Yhdysvaltalainen ajatushautomo arvioi Venäjän ohjusloukkauksen Suomen ilmatilaan olleen tahallinen teko. Samaan aikaan kotimaassa poliitikot vaativat tiukkoja vastatoimia, ja kansainvälisesti uutisoidaan muun muassa kyberrikollisuudesta sekä Lähi-idän jännitteistä.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-26-usa-n-sotalaiva-on-saapunut-kuuban-edustalle-jannitteiden",
-      "article_title": "USA:n sotalaiva on saapunut Kuuban edustalle jännitteiden kiristyessä",
-      "category": "Ulkomaat",
-      "question": "Mikä sotalaiva havaittiin 24. joulukuuta noin 12 kilometrin päässä Kuuban itäkärjestä?",
+      "article_id": "2026-12-27-isw-arvioi-venajan-risteilyohjuksen-tunkeutuneen-suomen",
+      "article_title": "ISW arvioi Venäjän risteilyohjuksen tunkeutuneen Suomen ilmatilaan tarkoituksella",
+      "category": "Kotimaa",
+      "question": "Mikä yhdysvaltalainen taho arvioi raportissaan Venäjän risteilyohjuksen ilmatilaloukkauksen olleen todennäköisesti tahallinen?",
       "options": [
-        "USS Hershel ”Woody” Williams",
-        "USS Zumwalt",
-        "USS Gerald R. Ford",
-        "USS Enterprise"
+        "Institute for the Study of War",
+        "Pentagon",
+        "Rand Corporation",
+        "Center for Strategic and International Studies"
       ],
       "answer_index": 0,
-      "explanation": "Artikkelin mukaan USS Hershel ”Woody” Williams -sotalaiva havaittiin jouluaattona lähellä Kuuban itäkärkeä."
+      "explanation": "Institute for the Study of War (ISW) arvioi raportissaan ohjuksen tulleen Suomen ilmatilaan tarkoituksella."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-26-suomi-epailee-venajan-loukanneen-ilmatilaansa-kahdesti-ja",
-      "article_title": "Suomi epäilee Venäjän loukanneen ilmatilaansa kahdesti ja kansainvälinen tuki Suomelle vahvistuu",
+      "article_id": "2026-12-27-pohjois-korean-hakkerit-varastaneet-miljardeja",
+      "article_title": "Pohjois-Korean hakkerit varastaneet miljardeja kryptovaluuttaa sosiaalisen manipuloinnin avulla",
       "category": "Ulkomaat",
-      "question": "Ketkä kansainväliset johtajat tuomitsivat Suomeen kohdistuneen ohjaustapauksen?",
+      "question": "Kuinka suuren osuuden tämän vuoden globaaleista kryptovaluuttavarkauksista TRM Labs arvioi Pohjois-Korean olevan vastuussa?",
       "options": [
-        "Justin Trudeau, Giorgia Meloni ja Pedro Sánchez",
-        "Jens Stoltenberg, Volodymyr Zelenskyi ja Rishi Sunak",
-        "Joe Biden, Emmanuel Macron ja Olaf Scholz",
-        "Mark Carney, António Costa ja Ursula von der Leyen"
+        "Yli 80 prosenttia",
+        "Yli 50 prosenttia",
+        "Yli 70 prosenttia",
+        "Yli 60 prosenttia"
       ],
-      "answer_index": 3,
-      "explanation": "Artikkelissa mainitaan Kanadan pääministeri Mark Carney, Eurooppa-neuvoston puheenjohtaja António Costa ja komission puheenjohtaja Ursula von der Leyen."
+      "answer_index": 0,
+      "explanation": "TRM Labsin mukaan Pohjois-Korea on vastuussa yli 80 prosentista tämän vuoden kryptovaluuttavarkauksista."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-26-el-nino-ilmion-aiheuttamat-tulvat-ja-maanvyoryt-uhkaavat",
-      "article_title": "El Niño -ilmiön aiheuttamat tulvat ja maanvyöryt uhkaavat Ecuadoria",
-      "category": "Ulkomaat",
-      "question": "Kuinka monta ihmistä on kuollut Ecuadorissa rankkasateiden aiheuttamissa tulvissa ja maanvyöryissä?",
+      "article_id": "2026-12-27-venalainen-risteilyohjus-ylitti-useita-itaisen-suomen",
+      "article_title": "Venäläinen risteilyohjus ylitti useita itäisen Suomen kuntia ennen alasampumista",
+      "category": "Politiikka",
+      "question": "Missä kunnassa keskiviikkona Suomen yllä lentänyt venäläinen H-101-risteilyohjus lopulta ammuttiin alas?",
       "options": [
-        "Vähintään 12 ihmistä",
-        "Vähintään 30 ihmistä",
-        "Vähintään 17 ihmistä",
-        "Vähintään 5 ihmistä"
+        "Leppävirralla",
+        "Savonlinnassa",
+        "Kuopiossa",
+        "Pyhäjärvellä"
       ],
-      "answer_index": 2,
-      "explanation": "Artikkeli kertoo rankkasateiden johtaneen vähintään 17 ihmisen kuolemaan Esmeraldasin maakunnassa."
+      "answer_index": 3,
+      "explanation": "Ohjus kulki useiden kuntien yllä, kunnes se ammuttiin alas Pyhäjärvellä noin puolentoista tunnin kuluttua."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-26-suomen-ja-venajan-rajaviranomaiset-tapaavat",
-      "article_title": "Suomen ja Venäjän rajaviranomaiset tapaavat keskustellakseen Suomeen päätyneestä risteilyohjuksesta",
+      "article_id": "2026-12-27-asiantuntija-kritisoi-yhdysvaltain-suurlahetyston",
+      "article_title": "Asiantuntija kritisoi Yhdysvaltain suurlähetystön vastausta Suomen ilmatilan loukkauksiin",
       "category": "Kotimaa",
-      "question": "Mille alueelle Suomeen tullut ja alas ammuttu H-101-risteilyohjus putosi?",
+      "question": "Kuka kritisoi Yhdysvaltain suurlähetystön X-palvelussa antamaa vastausta Venäjän toimiin sen normalisoinniksi?",
       "options": [
-        "Pyhäjärven Havukkamäen alueelle",
-        "Laatokan rannalle",
-        "Porvoon saaristoon",
-        "Parikkalan rajavyöhykkeelle"
+        "Yhdysvaltain suurlähettiläs Suomessa",
+        "Presidentti Alexander Stubb",
+        "Helsingin yliopiston professori Juhana Aunesluoma",
+        "Viron puolustustutkimuskeskuksen johtaja Kristi Raik"
       ],
-      "answer_index": 0,
-      "explanation": "Artikkelin mukaan ohjus putosi Pyhäjärven Havukkamäen alueelle tultuaan ilmatilaan Parikkalan korkeudelta."
+      "answer_index": 3,
+      "explanation": "Viron puolustustutkimuskeskuksen johtaja Kristi Raik arvosteli suurlähetystön viestiä Venäjän aggressiivisen toiminan normalisoinniksi."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-26-virolaisasiantuntija-bittivirhe-saattoi-ohjata-venalaisen",
-      "article_title": "Virolaisasiantuntija: Bittivirhe saattoi ohjata venäläisen risteilyohjuksen Kiovan sijaan Suomeen",
-      "category": "Kotimaa",
-      "question": "Mistä ilmatilasta Venäjä laukaisi 36 kappaletta H-101-ohjusta Ukrainaa kohti?",
+      "article_id": "2026-12-27-israel-teki-ilmaiskun-hizbollahin-johtajaan-beirutin",
+      "article_title": "Israel teki ilmaiskun Hizbollahin johtajaan Beirutin eteläpuolella tulitauon aikana",
+      "category": "Ulkomaat",
+      "question": "Kenet Israelin armeija ilmoitti ottaneensa kohteekseen ilmaiskussaan Beirutin eteläpuolella?",
       "options": [
-        "Murmanskin tukikohdasta",
-        "Pietarin yltä",
-        "Vologdan alueelta",
-        "Kaliningradin alueelta"
+        "Libanonin puolustusministeri",
+        "Iranin tiedustelupäällikkö",
+        "Hizbollahin johtaja Hassan Nasrallah",
+        "Hizbollahin sotilaallinen esikuntapäällikkö Bilal Abu Issa"
       ],
-      "answer_index": 2,
-      "explanation": "Artikkelin mukaan Venäjä laukaisi ohjukset Vologdan alueen ilmatilasta."
+      "answer_index": 3,
+      "explanation": "Iskun kohteena oli Hizbollahin sotilaallinen esikuntapäällikkö Bilal Abu Issa."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-26-asiantuntijat-pitavat-venajan-ilmatilanloukkauksia",
-      "article_title": "Asiantuntijat pitävät Venäjän ilmatilanloukkauksia todennäköisesti tahallisina hybridisodankäynnin testeinä",
-      "category": "Kotimaa",
-      "question": "Kuka Hybridiosaamiskeskuksen edustaja pitää Venäjän tekemiä ilmatilanloukkauksia todennäköisesti tahallisina?",
+      "article_id": "2026-12-27-chatgpt-mahdollistaa-nyt-aaniefektien-musiikin-ja-puheen",
+      "article_title": "ChatGPT mahdollistaa nyt ääniefektien, musiikin ja puheen luomisen tekstikuvauksista",
+      "category": "Viihde",
+      "question": "Mikä turvatunniste lisätään automaattisesti kaikkiin ChatGPT:n uudella työkalulla luotuihin ääniin?",
       "options": [
-        "Pääsihteeri Juhani Pihlajamaa",
-        "Verkostojohtaja Jukka Savolainen",
-        "Vanhempi tutkija Erik Kannike",
-        "Tutkimusjohtaja Mika Aaltola"
+        "OpenAI AudioLock",
+        "Microsoft Watermark AI",
+        "Meta SoundSign",
+        "Google DeepMindin SynthID"
       ],
-      "answer_index": 1,
-      "explanation": "Artikkelin mukaan Hybridiosaamiskeskuksen verkostojohtaja Jukka Savolainen pitää ilmatilanloukkauksia todennäköisesti tahallisina."
+      "answer_index": 3,
+      "explanation": "Turvallisuuden varmistamiseksi kaikki luodut äänet sisältävät Google DeepMindin SynthID-piilomerkin."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-26-venajan-kuljetuskone-epaillaan-loukanneen-suomen",
-      "article_title": "Venäjän kuljetuskone epäillään loukanneen Suomen ilmatilaa Porvoon edustalla",
-      "category": "Kotimaa",
-      "question": "Minkä nimisen lentokoneen epäillään loukanneen Suomen ilmatilaa Porvoon edustalla perjantai-iltana?",
+      "article_id": "2026-12-27-serbiassa-aanestetaan-presidentista-korruption-vastaisen",
+      "article_title": "Serbiassa äänestetään presidentistä korruption vastaisen opiskelijaliikkeen ollessa ennakkosuosikki",
+      "category": "Ulkomaat",
+      "question": "Mikä tapahtuma varjosti Serbian presidentinvaaleja joulukuussa ?",
       "options": [
-        "Su-35",
-        "An-124",
-        "Il-76",
-        "Tu-154"
+        "Valtava lumimyrsky ja sähkökatkot",
+        "Laajat opiskelijamielenosoitukset pääkaupungissa",
+        "Baricin räjähdetehtaalla tapahtuneet räjähdykset",
+        "Kansallisen television lakko"
       ],
-      "answer_index": 1,
-      "explanation": "Artikkelin mukaan Venäjän asevoimien AN-124-kuljetuskoneen epäillään loukanneen ilmatilaa."
+      "answer_index": 2,
+      "explanation": "Vaaleja varjostivat 12. joulukuuta Baricin räjähdetehtaalla sattuneet räjähdykset, joissa kuoli 20 ihmistä."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-26-curiosity-monkija-on-pisimpaan-marsin-pinnalla-toiminut",
-      "article_title": "Curiosity-mönkijä on pisimpään Marsin pinnalla toiminut laskeutujaluotain",
-      "category": "Tiede",
-      "question": "Kuinka pitkän matkan Curiosity-mönkijä on ajanut Marsissa?",
+      "article_id": "2026-12-27-nvidian-toimitusjohtaja-jensen-huang-pyysi-anteeksi",
+      "article_title": "Nvidian toimitusjohtaja Jensen Huang pyysi anteeksi henkilökohtaiset virheensä työntekijöilleen",
+      "category": "Viihde",
+      "question": "Kuinka suureksi putosi Jensen Huangin peruspalkka hänen palattuaan Nvidian toimitusjohtajaksi?",
       "options": [
-        "Yli 45,3 kilometriä",
-        "Yli 25,2 kilometriä",
-        "Yli 38,5 kilometriä",
-        "Yli 52,0 kilometriä"
+        "Nollaan dollariin",
+        "Yhteen dollariin vuodessa",
+        "Puoleen entisestä",
+        "Sataan tuhanteen dollariin vuodessa"
       ],
-      "answer_index": 2,
-      "explanation": "Artikkelissa kerrotaan Curiosityn ajaneen Marsissa yli 38,5 kilometriä."
+      "answer_index": 1,
+      "explanation": "Paluun myötä Huangin peruspalkka putosi yhteen dollariin vuodessa ja hän menetti osakepalkkionsa."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-26-johtajuusasiantuntijat-ylistavat-netflixin-the-diplomat",
-      "article_title": "Johtajuusasiantuntijat ylistävät Netflixin The Diplomat -sarjan neljännen kauden loppukohtausta",
-      "category": "Lifestyle",
-      "question": "Kuka ilmoittaa ensimmäisenä erostaan tehtävistään Netflixin The Diplomat -sarjan neljännen kauden loppukohtauksessa?",
+      "article_id": "2026-12-27-benjamin-netanjahun-kannattajien-mellakoissa-tel-avivissa",
+      "article_title": "Benjamin Netanjahun kannattajien mellakoissa Tel Avivissa loukkaantui ainakin 31 poliisia",
+      "category": "Ulkomaat",
+      "question": "Kuinka monta poliisia loukkaantui Tel Avivissa järjestetyissä Benjamin Netanjahun kannattajien mielenosoituksissa?",
       "options": [
-        "Miguel Ganon",
-        "Kate Wyler",
-        "Hal Wyler",
-        "Billie Appiah"
+        "Ainakin 31",
+        "Ainakin 21",
+        "Ainakin 41",
+        "Ainakin 11"
       ],
-      "answer_index": 1,
-      "explanation": "Artikkelin mukaan Kate Wyler eroaa vastalauseena presidentin toiminnalle, mikä käynnistää muiden erojen ketjureaktion."
+      "answer_index": 0,
+      "explanation": "Tel Avivissa tapahtuneissa väkivaltaisissa yhteenotoissa loukkaantui ainakin 31 poliisia."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-26-prinsessa-catherinen-kaytos-sandringhamin",
-      "article_title": "Prinsessa Catherinen käytös Sandringhamin joulujumalanpalveluksessa herätti keskustelua sosiaalisessa mediassa",
-      "category": "Viihde",
-      "question": "Keiden henkilöiden osallistuminen Sandringhamin joulujumalanpalvelukseen tapahtui ensimmäistä kertaa?",
+      "article_id": "2026-12-27-eduskunnan-ukraina-ryhma-vaatii-paattavaisia-vastatoimia",
+      "article_title": "Eduskunnan Ukraina-ryhmä vaatii päättäväisiä vastatoimia Venäjän ohjuksen päätymisestä Suomen ilmatilaan",
+      "category": "Politiikka",
+      "question": "Mitkä kaksi kansanedustajaa vaativat eduskunnan Ukraina-ystävyysryhmän puolesta vastatoimia ohjusvälikohtauksen vuoksi?",
       "options": [
-        "Peter Phillips ja hänen puolisonsa",
-        "Kuningas Charles ja kuningatar Camilla",
-        "Harriet Sperling ja hänen tyttärensä Georgina",
-        "Prinssi George ja prinsessa Charlotte"
+        "Antti Häkkänen ja Mika Kari",
+        "Alexander Stubb ja Pekka Haavisto",
+        "Aleksi Jäntti ja Oras Tynkkynen",
+        "Jussi Halla-aho ja Antti Lindtman"
       ],
       "answer_index": 2,
-      "explanation": "Artikkelissa mainitaan tilaisuuteen osallistuneiden Harriet Sperlingin ja hänen tyttärensä Georginan olleen mukana ensimmäistä kertaa."
+      "explanation": "Ukraina-ystävyysryhmän puheenjohtajat Aleksi Jäntti ja Oras Tynkkynen vaativat tilanteeseen konkreettisia vastatoimia."
     }
   ]
 }

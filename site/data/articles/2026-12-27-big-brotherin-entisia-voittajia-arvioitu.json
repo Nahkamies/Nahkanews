@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-big-brotherin-entisia-voittajia-arvioitu",
+  "title": "Big Brotherin entisiä voittajia arvioitu",
+  "summary": "High.fi-sivusto on arvioinut kaikkien Big Brother -kausien voittajia ja nostanut esiin yhden heistä erityisesti suurimpana pettymyksenä. Arvioinnissa on tarkasteltu ohjelman historiaa, johon on kuulunut voittajien lisäksi suuria tunteita, seksiskandaaleja sekä työntekijän potkut hävytön näky vuoksi.",
+  "created_at": "2026-12-27T16:05:34Z",
+  "date": "2026-12-27",
+  "time": "17:05",
+  "published_at": "2026-12-27T17:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-27_4934937f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-27",
+      "time": "17:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291414614&src=rss",
+      "text": "Viihdeuutiset\nIsoveli valvoo\nPettymyksiä, suuria tunteita ja seksikohuja. Niin hävytön näky, että työntekijä sai potkut. Näitä kaikkia Big Brother on tarjonnut katsojille vuosien mittaan. Päätimme arvioida kaikki voittajat. Erityisesti yksi oli ”suurin pettymys”.",
+      "original_title": "Tämä BB-voittaja oli “suuri pettymys” (Iltalehti)",
+      "file": "highfiviihde_2026-12-27_4934937f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on arvioiva ja subjektiivinen katsaus, jossa kirjoittaja tekee arvellaan voittajien onnistumisesta.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on arvioiva ja subjektiivinen katsaus, jossa kirjoittaja tekee arvellaan voittajien onnistumisesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Big Brother (franchise)",
+        "url": "https://en.wikipedia.org/wiki/Big_Brother_(franchise)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tässä artikkelissa ei esitetä konkreettisia, todennettavissa olevia väittämistä, vaan se sisältää ainoastaan yleisluontoisia väitteitä ohjelman sisällöstä ja viittauksen tekijöiden tekemään arviointiin."
+      ],
+      "queries": [
+        "Since the provided text states that there are no concrete or verifiable claims to extract, there are no search queries to generate."
+      ],
+      "results": [
+        {
+          "title": "Claim Evaluation Guidelines | PDF | Parody | Medicare (United ...",
+          "url": "https://www.scribd.com/document/660811488/CR-Claims-Experiment-Task-2-Guidelines-V-lf",
+          "snippet": "This document provides guidelines for rating content as part of a CR Claims Experiment task involving the evaluation of claims. It describes a multi-question process for identifying the central claim of a document, evaluating suggested claims, searching for evidence, and assessing the trustworthiness and accuracy of claims and evidence. Reviewers are asked to follow specific guidelines at each ..."
+        },
+        {
+          "title": "Claimify: Extracting high-quality claims from language model ...",
+          "url": "https://www.microsoft.com/en-us/research/blog/claimify-extracting-high-quality-claims-from-language-model-outputs/",
+          "snippet": "Mar 19, 2025 · To the best of our knowledge, Claimify is the first claim extraction system that identifies when the source text has multiple possible interpretations and extracts claims only when there is high confidence in the correct interpretation. Next steps We’re currently working on new methods for evaluating LLM-generated texts."
+        },
+        {
+          "title": "Verifiable Claim: AI Prompting for Factual Accuracy",
+          "url": "https://inferensys.com/glossary/context-engineering-and-prompt-architecture/hallucination-mitigation-prompts/verifiable-claim",
+          "snippet": "This often takes the form of a stepwise verification or a fact-checking loop. Typical Steps: Generate an initial answer. Extract all discrete factual claims from that answer. For each claim, search the provided context for supporting evidence. Output a verification table with columns for 'Claim', 'Supporting Evidence', and 'Verification Status'."
+        },
+        {
+          "title": "V S : Evaluating the factuality of veriable claims in long ...",
+          "url": "https://aclanthology.org/2024.findings-emnlp.552.pdf",
+          "snippet": "Figure 1: The pipeline of VERISCORE involving claim extraction and claim verification with Google Search. VERISCORE extracts verifiable claims. Each claim is used as a search query to retrieve evidence via Google Search, and an LLM then verifies the claim against the search results. We also show SAFE’s extracted claims from the same text to highlight its propensity to extract unverifiable ..."
+        },
+        {
+          "title": "Uolo v2 - v7 Claim Evaluation Guidelines | PDF | Climate ...",
+          "url": "https://www.scribd.com/document/878807000/Uolo-V7-Guidelines",
+          "snippet": "The Uolo v2 - Reduced v7 Guidelines document outlines procedures for reviewing claims in Facebook and Instagram content, emphasizing the identification of central claims and the importance of evidence. It provides detailed instructions on how to evaluate content components, categorize claims, and handle sensitive issues like child exploitation. The guidelines are designed to improve ..."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä ne käsittelevät täysin eri aihetta.\n3. **Puutteet:** Alkuperäinen artikkeli on viihdeuutinen Big Brotherista, kun taas kaikki viisi lähdettä ovat teknisiä ohjeistuksia tai tutkimuksia väitteiden analysoinnista, tekoälystä ja faktantarkistusmenetelmistä. Lähteistä puuttuu kaikki artikkeliin liittyvä sisältö.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki käsittelevät tiedon oikeellisuuden arviointia ja väitteiden erottamista teksteistä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida todentaa annettujen lähteiden perusteella. Lähteet eivät ole relevantteja artikkelin aiheen kannalta, joten ne eivät anna pohjaa arvioida artikkelin luotettavuutta. Kyseessä on täydellinen aihepiirien epätasapaino."
+    }
+  }
+}
