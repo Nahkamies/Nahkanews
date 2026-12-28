@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-yksi-ihminen-kuoli-omakotitalopalossa-eurajoella",
+  "title": "Yksi ihminen kuoli omakotitalopalossa Eurajoella maanantaiaamuna",
+  "summary": "Eurajoen Ketunpesän alueella syttynyt omakotitalopalo vaati yhden ihmishengen maanantaiaamuna noin kello 6.30. Pelastus- ja sammutustöiden yhteydessä rakennuksesta löytynyt vainaja on poliisin epäilyn mukaan talon asukas. Lounais-Suomen poliisi tutkii parhaillaan kuolemansyytä sekä tulipalon syytä, mutta asiassa ei tämän hetken tiedoin epäillä rikosta.",
+  "created_at": "2026-12-28T14:06:12Z",
+  "date": "2026-12-28",
+  "time": "15:40",
+  "published_at": "2026-12-28T15:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-28_fe9d6f45.txt",
+    "highfikotimaa_2026-12-28_50167779.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "15:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291729757&src=rss",
+      "text": "Kotimaa\nTalosta löytyi kuollut ihminen Eurajoella\nAamuvarhaisella tuleen syttyneestä omakotitalosta löytyi vainaja, joka oli ilmeisesti talon oma asukas.\nViranomaiset saivat ilmoituksen Eurajoen Ketunpesän alueella havaitusta tulipalosta maanantaiaamuna puoli seitsemän aikaan.\nKetunpesä sijaitsee Eurajoen taajama-alueen laidalla, joten pelastusyksiköt ja poliisi olivat paikalla nopeasti. Sammutus- ja pelastustöiden yhteydessä rakennuksesta löytyi kuollut ihminen.\nLounais-Suomen poliisin mukaan vainajan epäillään olleen talon asukas. Hänen henkilöllisyytensä varmistuu myöhemmin.\nPoliisi ei ainakaan tässä vaiheessa epäile asiassa rikosta. Kuolemansyyntutkinnan lisäksi poliisi tutkii tulipalon syytä.",
+      "original_title": "Tuhoisa tulipalo Eurajoella – Yksi kuoli (Iltalehti)",
+      "file": "highfikotimaa_2026-12-28_fe9d6f45.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "15:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291726787&src=rss",
+      "text": "Yksi ihminen kuoli maanantaiaamuna Eurajoella syttyneessä tulipalossa, tiedottaa Lounais-Suomen poliisilaitos.\nIlmoitus Eurajoen Ketunpesän alueella syttyneestä palosta tuli kello 6.30 jälkeen aamulla.\nPelastus- ja sammutustöiden aikana rakennuksesta löytyi kuollut ihminen. Poliisi epäilee, että kyseessä on talon asukas.\nPoliis tutkii kuolemansyytä ja tapauksesta on käynnistetty myös palonsyyntutkinta.\nAsiassa ei tämän hetken tiedoin epäillä rikosta.",
+      "original_title": "Kuollut ihminen löytyi kesken tulipalon sammutustöiden Eurajoella (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-28_50167779.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat tapahtuneesta neutraalisti ja faktapohjaisesti tukeutuen viranomaistietoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat tapahtuneesta neutraalisti ja faktapohjaisesti tukeutuen viranomaistietoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Eurajoki",
+        "url": "https://en.wikipedia.org/wiki/Eurajoki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Eurajoen Ketunpesän alueella syttyi omakotitalopalon maanantaiaamuna noin kello 6.30.",
+        "Sammutus- ja pelastustöiden yhteydessä rakennuksesta löytyi kuollut ihminen.",
+        "Lounais-Suomen poliisi epäilee vainajan olleen talon asukas.",
+        "Poliisi ei tämän hetken tiedoin epäile asiassa rikosta.",
+        "Poliisi tutkii kuolemansyytä sekä tulipalon syytä."
+      ],
+      "queries": [
+        "Eurajoki Ketunpesä omakotitalopalo",
+        "Eurajoki Ketunpesä tulipalo kuollut ihminen",
+        "Lounais-Suomen poliisi Eurajoki tulipalo tutkinta"
+      ],
+      "results": [
+        {
+          "title": "Eurajoen rakennuspalossa kuoli yksi ihminen - Poliisi",
+          "url": "https://poliisi.fi/-/eurajoen-rakennuspalossa-kuoli-yksi-ihminen",
+          "snippet": "14 hours ago · Eurajoella maanantaiaamuna syttyneessä omakotitalon tulipalossa on menehtynyt yksi ihminen. Poliisi tutkii palon syttymissyytä."
+        },
+        {
+          "title": "Tuhoisa tulipalo Eurajoella – Yksi kuoli - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/9c068474-5306-46fe-be64-21f134a4cc90",
+          "snippet": "14 hours ago · Ketunpesä sijaitsee Eurajoen taajama-alueen laidalla, joten pelastusyksiköt ja poliisi olivat paikalla nopeasti. Sammutus- ja pelastustöiden yhteydessä rakennuksesta löytyi kuollut ihminen."
+        },
+        {
+          "title": "Kuollut ihminen löytyi kesken tulipalon sammutustöiden Eurajoella",
+          "url": "https://www.is.fi/kotimaa/art-2000012506231.html",
+          "snippet": "14 hours ago · Yksi ihminen kuoli maanantaiaamuna Eurajoella syttyneessä tulipalossa, tiedottaa Lounais-Suomen poliisilaitos. Ilmoitus Eurajoen Ketunpesän alueella syttyneestä palosta tuli kello 6.30 jälkeen aamulla. Pelastus- ja sammutustöiden aikana rakennuksesta löytyi kuollut ihminen. Poliisi epäilee, että kyseessä on talon asukas."
+        },
+        {
+          "title": "Yksi ihminen menehtyi rajussa omakotitalon tulipalossa Eurajoella",
+          "url": "https://tilannemedia.fi/yksi-ihminen-menehtyi-rajussa-omakotitalon-tulipalossa-eurajoella/",
+          "snippet": "14 hours ago · Omakotitalon tulipalo vaati yhden ihmisen hengen Suvannontiellä Eurajoen Ketunpesässä maanantaina aamulla."
+        },
+        {
+          "title": "Kuollut löytyi palavasta omakotitalosta Eurajoella ...",
+          "url": "https://ukkuutiset.fi/uutiset/kuollut-loytyi-palavasta-omakotitalosta-eurajoella-epaillaan-215f30c.html",
+          "snippet": "14 hours ago · Poliisi ja pelastus olivat kohteessa nopeasti. Pelastus- ja sammutustöiden yhteydessä rakennuksesta löytyi kuollut ihminen, jonka epäillään olleen talon asukas. Vainajan henkilöllisyys varmistuu myöhemmin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Kaikki artikkelin pääväittämät saavat tukea lähteistä: tulipalon sijainti (Eurajoki, Ketunpesä), ajankohta (maanantaiaamu n. 6.30), yksi kuollut (epäilty asukas), poliisin nopeus paikalla sekä se, ettei rikosta epäillä ja syytä tutkita.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tarkka katuosoite (Suvannontie), joka mainitaan Lähteessä 4.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneviä. Ne perustuvat samaan poliisin tiedotteeseen ja toistavat samat faktat.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on johdonmukainen muiden lähteiden kanssa ja välittää tiedot tarkasti.\n\n**Yhteenveto:** Artikkeli on faktuaalisesti oikein."
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-bangladeshin-entinen-paaministeri-sheikh-hasina-ei",
+  "title": "Bangladeshin entinen pääministeri Sheikh Hasina ei päässyt palaamaan kotimaahansa Intiasta",
+  "summary": "Entinen pääministeri Sheikh Hasina yritti maanantaina palata Bangladeshiin Intian Benapolen rajanylityspaikalta, mutta Intian turvallisuusjoukot saattoivat hänet takaisin. Hasinan mukaan paluun estivät Bangladeshin viranomaiset. Tieto mahdollisesta paluusta aiheutti maassa levottomuuksia, joissa kuoli vähintään seitsemän ihmistä ja yli 60 loukkaantui. Hasina pakeni Intiaan elokuussa 2024 opiskelijoiden johtaman kansannousun seurauksena, ja häntä odottaa kotimaassa kuolemantuomio sekä kolme sotarikostuomioistuimen aloittamaa joukkomurhatutkintaa.",
+  "created_at": "2026-12-28T14:05:17Z",
+  "date": "2026-12-28",
+  "time": "15:40",
+  "published_at": "2026-12-28T15:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_ba5eb9fe.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "15:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291729780&src=rss",
+      "text": "Bangladeshin entinen pääministeri Sheikh Hasina yritti maanantaina palata kotimaahansa Intiasta, mutta ei päässyt rajan yli. Bangladeshissa häntä odottaa kuolemantuomio.\nHasina saapui Intiassa Benapolen rajanylityspaikalle ja lähti kävelemään kohti Bangladeshia. Intian turvallisuusjoukot saattoivat hänet kuitenkin takaisin. Hasinan mukaan Bangladeshin viranomaiset estivät hänen paluunsa.\nTieto Hasinan mahdollisesta paluusta johti levottomuuksiin Bangladeshissa. Poliisin ja sairaalaviranomaisten mukaan yhteenotoissa kuoli ainakin seitsemän ihmistä ja loukkaantui yli 60.\nHasina pakeni Intiaan elokuussa 2024, kun opiskelijoiden johtama kansannousu kaatoi hänen hallituksensa. Hänen poikansa mukaan Hasina ei todennäköisesti yritä palata uudelleen ennen kuin Bangladeshin hallitus vaihtuu.\nBangladeshin sotarikostuomioistuin (ICT) aloitti toissa vuonna kolme joukkomurhatutkintaa Hasinasta.\nLähde: Reuters",
+      "original_title": "Bangladeshin entinen pääministeri ei päässyt palaamaan (Yle)",
+      "file": "highfiulkomaat_2026-12-28_ba5eb9fe.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, eikä se sisällä kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Sheikh Hasina",
+        "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
+      },
+      {
+        "title": "Bangladesh",
+        "url": "https://en.wikipedia.org/wiki/Bangladesh"
+      },
+      {
+        "title": "Turbonilla intia",
+        "url": "https://en.wikipedia.org/wiki/Turbonilla_intia"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sheikh Hasina yritti palata Intiasta Bangladeshiin maanantaina, mutta ei päässyt rajan yli.",
+        "Bangladeshissa Hasinaa odottaa kuolemantuomio.",
+        "Hasinan mahdolliseen paluuseen liittyvissä yhteenotoissa kuoli vähintään seitsemän ihmistä ja loukkaantui yli 60.",
+        "Sheikh Hasina pakeni Intiaan elokuussa 2024 opiskelijoiden johtaman kansannousun seurauksena.",
+        "Bangladeshin sotarikostuomioistuin (ICT) on aloittanut kolme joukkomurhatutkintaa Hasinasta."
+      ],
+      "queries": [
+        "Sheikh Hasina attempt return India Bangladesh",
+        "Sheikh Hasina death penalty Bangladesh",
+        "Sheikh Hasina return clashes casualties",
+        "Sheikh Hasina flee India August 2024",
+        "Bangladesh ICT Sheikh Hasina genocide investigation"
+      ],
+      "results": [
+        {
+          "title": "Ousted leader Sheikh Hasina fails to return to Bangladesh ...",
+          "url": "https://www.cnn.com/2026/12/28/asia/sheikh-hasina-bangladesh-return-india-intl-hnk",
+          "snippet": "14 hours ago · Ousted Bangladeshi Prime Minister Sheikh Hasina gestures as she arrives at the Petrapole land port border crossing with Bangladesh amid tightened security as she returns home, in Petrapole, India ..."
+        },
+        {
+          "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
+          "url": "https://www.bbc.com/news/articles/crn44yd9q1d5o",
+          "snippet": "14 hours ago · What to know about Sheikh Hasina's attempt to return to Bangladesh, where she faces the death sentence."
+        },
+        {
+          "title": "Sheikh Hasina arrives at India border as ousted ex-PM vows ...",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "snippet": "7 hours ago · Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made ..."
+        },
+        {
+          "title": "Ousted prime minister Sheikh Hasina denied entry into ...",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "snippet": "5 hours ago · Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political ..."
+        },
+        {
+          "title": "Sheikh Hasina tries to cross into Bangladesh, faces stone ...",
+          "url": "https://www.indiatoday.in/world/story/sheikh-hasina-bangladesh-return-bid-bnp-blockade-benapole-border-3069892-2026-12-28",
+          "snippet": "14 hours ago · Will try again next month: Sheikh Hasina gets emotional as return attempt thwarted Sheikh Hasina's dramatic homecoming bid ended in failure as stone-pelting, BNP protests and a border blockade forced her back to India. Breaking down, the ousted Bangladesh PM vowed to try again next month, declaring, \"I will try again, again and again ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet tukevat väitteitä siitä, että Sheikh Hasina yritti palata Bangladeshiin Intiasta, mutta hänet käännytettiin rajalta. Myös tieto kuolemantuomiosta, elokuun 2024 pakoonpääsystä ja opiskelijoiden johtamasta noususta on lähteissä.\n\n**2. Ristiriidat:** Alkuperäinen artikkeli väittää Hasinan saapuneen *Benapolen* rajanylityspaikalle (Bangladeshin puoli), kun taas Lähde 1 mainitsee *Petrapolen* (Intian puoli). Lähde 4 väittää Hasinan olleen maanpaossa yli kaksi vuotta, mikä on ristiriidassa elokuun 2024 pakoajankohdan kanssa.\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu Lähde 5:n maininta kivien heittämisestä, BNP-puolueen protesteista ja Hasinan lupaus yrittää paluuta uudelleen ensi kuussa. Myöskään levottomuuksien uhrilukuja ei mainita muissa katkelmissa.\n\n**4. Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtumien kulusta, mutta niissä on ristiriita maanpaon kestosta (elokuu 2024 vs. yli kaksi vuotta).\n\n**5. Yleisarvio:** Artikkeli on pääosin luotettava ja perustuu Reutersin tietoihin. Se on tiivistelmä, joka seuraa lähteiden päälinjaa, vaikka yksityiskohdat (kuten tarkka rajanylityspaikka ja protestien luonne) vaihtelevat tai puuttuvat."
+    }
+  }
+}
