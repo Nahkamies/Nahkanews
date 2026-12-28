@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-iltalehti-julkaisi-lyhenteisiin-keskittyvan-tietovisan",
+  "title": "Iltalehti julkaisi lyhenteisiin keskittyvän tietovisan",
+  "summary": "Tietokilpailukirjailija Magnus Malin laati Iltalehdelle lyhenteitä testaavan tietovisan, jossa on seitsemän kysymystä ja yhteensä kymmenen pistettä. Visassa kysytään muun muassa suomalaisen kirjakustantamon nimeä, ja täydet pisteet vaativat vankkaa yleissivistystä.",
+  "created_at": "2026-12-28T16:07:47Z",
+  "date": "2026-12-28",
+  "time": "17:35",
+  "published_at": "2026-12-28T17:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_a05a2dc2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "17:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291759248&src=rss",
+      "text": "Kotimaa\nMistä sanoista tulee WSOY? Vain kielinero tietää nämä kaikki lyhenteet\nSaatko täydet kymmenen pistettä? Testaa!\nOn jälleen aika arvuutella lyhenteitä. Testissä on seitsemän kysymystä, mutta pisteitä on jaossa täydet kymmenen.\nSe tarkoittaa sitä, että yksi kysymys on kolmen pisteen arvoinen. Siinä kysytään erään maineikkaan suomalaisen kirjakustantamon nimeä.\nOsa kysymyksistä on varmasti helppoja, mutta erityisesti loppua kohden kysymykset voivat tuottaa jo päänvaivaa. Täydet pisteet edellyttävät erittäin vankkaa yleissivistystä.\nKysymykset on laatinut tietokilpailukirjailija Magnus Mali.\nOnnea matkaan! Lisää Iltalehden testejä löydät tältä sivulta.",
+      "original_title": "Testaa, kuinka hyvin tunnet lyhenteet – Vain sanamestari saa 10/10 (Iltalehti)",
+      "file": "highfikotimaa_2026-12-28_a05a2dc2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali, viihdyttävän tietokilpailun esittelyteksti, joka ei sisällä mielipiteitä tai syvällistä analyysia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali, viihdyttävän tietokilpailun esittelyteksti, joka ei sisällä mielipiteitä tai syvällistä analyysia."
+    },
+    "wikipedia": [
+      {
+        "title": "WSOY",
+        "url": "https://en.wikipedia.org/wiki/WSOY"
+      },
+      {
+        "title": "Beat the Chasers",
+        "url": "https://en.wikipedia.org/wiki/Beat_the_Chasers"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Testissä on seitsemän kysymystä.",
+        "Testissä on jaossa yhteensä kymmenen pistettä.",
+        "Yksi kysymyksistä on kolmen pisteen arvoinen.",
+        "Yhdessä kysymyksessä kysytään suomalaisen kirjakustantamon nimeä.",
+        "Kysymykset on laatinut tietokilpailukirjailija Magnus Mali."
+      ],
+      "queries": [
+        "Magnus Mali tietokilpailu",
+        "Magnus Mali quiz questions",
+        "Magnus Mali kirjakustantamo kysymys"
+      ],
+      "results": [
+        {
+          "title": "Magnus Mali - Who Wants To Be A Millionaire Wiki",
+          "url": "https://millionaire.fandom.com/wiki/Magnus_Mali",
+          "snippet": "Mali has written four quizzing books: Tietovisa 1 (2014), Tietovisa 2 (2015), Uusi tietovisa (2016), and Haluatko miljonääriksi? (2017). He has also made some questions for Heikoin lenkki in 2017."
+        },
+        {
+          "title": "Haluatko miljonääriksi? (book) | Who Wants To Be A ...Mali Empire Overview Practice Test Test Questions | QuizletMali Quiz: 15 Questions | Masters of TriviaThe Mali Empire Quiz: 15 Questions | Masters of TriviaMagnus Mali | The Chase Wiki | FandomMali Empire Trivia Questions & Answers – AnyGuesser T",
+          "url": "https://millionaire.fandom.com/wiki/Haluatko_miljonääriksi?_(book)",
+          "snippet": "Haluatko miljonääriksi? is the third quiz book of Haluatko miljonääriksi?, the Finnish version of Who Wants to Be a Millionaire?. Published in Spring 2017, the book has over 800 questions written by Magnus Mali, a contestant on the show and a Chaser on the Finnish version of The Chase. See full list on millionaire.fandom.com •Haluatko miljonääriksi? Visailukirja, the first Finnish Millionaire book •Haluatko miljonääriksi? Uudet haasteet, the second Finnish Millionaire book See full list on milli"
+        },
+        {
+          "title": "Mali Empire Overview Practice Test Test Questions | Quizlet",
+          "url": "https://quizlet.com/test-questions/mali-empire-overview-practice-test-15cda6cc-6703-4f14-8a80-8c560d31ac4d",
+          "snippet": "Dec 10, 2024 · Explain how the expansion of the Kingdom of Mali contributed to its historical significance in West Africa."
+        },
+        {
+          "title": "Mali Quiz: 15 Questions | Masters of Trivia",
+          "url": "https://mastersoftrivia.com/en/all-quizzes/geography/continents/africa/mali/",
+          "snippet": "Nov 22, 2026 · Mali quiz: 15 free trivia questions on Bamako, Timbuktu, the Niger River, Mansa Musa, the Mali Empire and the modern history of Mali."
+        },
+        {
+          "title": "The Mali Empire Quiz: 15 Questions | Masters of Trivia",
+          "url": "https://mastersoftrivia.com/en/all-quizzes/history/regions-civilizations/empires-dynasties/mali-empire/",
+          "snippet": "Nov 29, 2026 · The Mali Empire reached its height under Mansa Musa, whose pilgrimage to Mecca in 1324 made its wealth famous, and Timbuktu became a centre of learning. This quiz has 15 questions."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitettä, että Magnus Mali on tietokilpailukirjailija.\n2. **Ristiriidat:** Lähteissä ei ole tietoa kyseisestä lyhennetestistä, sen pisteytyksestä tai WSOY-kysymyksestä, joten näitä ei voida vahvistaa tai kumota.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Malin roolia *The Chase* -ohjelman jahtaajana tai hänen kirjoittamiaan tietovisa-kirjoja, jotka mainitaan lähteissä 1 ja 2.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat yhteneviä ja käsittelevät Magnus Malia. Lähteet 3, 4 ja 5 ovat täysin epäolennaisia, sillä ne käsittelevät Malin valtakuntaa Afrikassa, eivät henkilöä.\n5. **Yleisarvio:** Artikkeli vaikuttaa tyypilliseltä klikkiotsikoidulta viihdesisällöltä. Vaikka Magnus Malin henkilöllisyys on todennäköisesti oikein, itse testin sisältöä ei voida varmentaa annetuista lähteistä. Artikkeli on luotettava vain siinä mielessä, että se on mainos/johdanto Iltalehden visaan.\n\n**Huomio:** Lähteet 3–5 ovat harhaanjohtavia hakutuloksia, jotka perustuvat sanan \"Mali\" eri merkityksiin."
+    }
+  }
+}

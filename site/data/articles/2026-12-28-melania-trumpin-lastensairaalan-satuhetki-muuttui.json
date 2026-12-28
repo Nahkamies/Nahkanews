@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-melania-trumpin-lastensairaalan-satuhetki-muuttui",
+  "title": "Melania Trumpin lastensairaalan satuhetki muuttui sosiaalisen median meemiksi",
+  "summary": "Yhdysvaltain presidentin puoliso Melania Trump viihdytti joulukuun alussa Washington D.C:n lastensairaalan potilaita lukemalla heille Michael Brownin Santa Mouse -satukirjan. Tilaisuudesta on tullut sosiaalisessa mediassa ilmiö, sillä Melanian puheesta on tehty TikTokissa suosittu Santa Mouse Remix -teknokappale, jolla irvaillaan hänen esiintymiselleen. Samanaikaisesti Melania Trump kiisti jyrkästi republikaanipoliitikko Thomas Massien esittämät todisteettomat väitteet hänen mahdollisista kytköksistään Jeffrey Epsteiniin liittyviin henkilöihin.",
+  "created_at": "2026-12-28T16:03:35Z",
+  "date": "2026-12-28",
+  "time": "17:55",
+  "published_at": "2026-12-28T17:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_aed45daf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "17:55",
+      "url": "https://high.fi/rd.cfm?rid=980&sid=3291764212&src=rss",
+      "text": "Melania Trumpista tuli someilmiö\nYhdysvaltain presidentin Donald Trumpin puoliso Melania Trump viihdytti pieniä potilaita Washington D.C:ssä sijaitsevassa lastensairaalassa joulukuun alkupuolella.\nYhdysvaltain ensimmäinen nainen piti lapsille tilaisuudessa satuhetken. Kirjaksi oli valikoitunut Michael Brownin klassikkoteos Santa Mouse. Kyseinen satukirja ilmestyi vuonna 1996.\n– Luen nyt Santa Mouse -kirjan. Tiedättekö tämän kirjan? Ette? Se on todella söpö, Melania kysyi pienistä potilaista koostuvalta yleisöltään.\nSosiaalisessa mediassa satuhetki on alkanut elää omaa elämäänsä. Melanian puheesta on tehty Santa Mouse Remix -niminen kappale. Teknokappaletta on käytetty useissa Tiktok-videoissa, joissa irvaillaan Melanian satuhetkelle.\nKyseessä ei ole ensimmäinen kerta, kun presidentin puoliso on päätynyt someilmiöksi. Viime vuoden lokakuussa Melania piti puheen merivoimien juhlatilaisuudessa. Tuolloin hän huudatti yleisöään Hooyah-huudoillaan, jotka levisivät pian myös sosiaalisessa mediassa.\nSanasota ennen joulua\nMelania ja edustajainhuoneen väistyvä republikaanijäsen Thomas Massie, 55, kävivät kipakan sanasodan ennen joulunpyhiä. Poliitikko vihjaili, että Melania olisi työskennellyt Jeffrey Epsteiniin kytköksissä olleiden henkilöiden kanssa. Massie ei kuitenkaan esittänyt mitään todisteita asiasta.\nMelania kiisti jyrkästi poliitikon syytökset.\n– Syytöksesi ja vihjailusi ovat valheita, Massie. Lausuntoni tästä asiasta on ollut julkinen jo kuukausien ajan. Lue se. Opettele puhumaan totta, Melania kirjoitti päivityksessään.\n– Käytössäsi on miljoonia sivuja asiakirjoja. Siteeraa edes yhtä kohtaa, joka todistaa väitteesi minusta oikeaksi, jos todella seisot perättömien valheidesi takana.",
+      "original_title": "Melania Trumpista tuli someilmiö (Iltalehti)",
+      "file": "highfiviihde_2026-12-28_aed45daf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista asioista, kuten satutunnista ja sosiaalisessa mediassa syntyneestä reaktiosta sekä julkisesta sanasodasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista asioista, kuten satutunnista ja sosiaalisessa mediassa syntyneestä reaktiosta sekä julkisesta sanasodasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Melania Trump",
+        "url": "https://en.wikipedia.org/wiki/Melania_Trump"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Michael Brown (writer)",
+        "url": "https://en.wikipedia.org/wiki/Michael_Brown_(writer)"
+      },
+      {
+        "title": "TikTok",
+        "url": "https://en.wikipedia.org/wiki/TikTok"
+      },
+      {
+        "title": "Thomas Massie",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Massie"
+      },
+      {
+        "title": "Jeffrey Epstein",
+        "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Melania Trump piti joulukuun alussa satuhetken Washington D.C:ssä sijaitsevassa lastensairaalassa ja luki lapsille Michael Brownin Santa Mouse -kirjan.",
+        "Melanian puheesta satuhetkeltä on tehty Santa Mouse Remix -niminen teknokappale, jota on käytetty Tiktok-videoissa.",
+        "Melania Trump huudatti merivoimien juhlatilaisuudessa yleisöään \"Hooyah\"-huudoilla lokakuussa edellisenä vuonna.",
+        "Edustajainhuoneen republikaanijäsen Thomas Massie vihjaili Melania Trumpin työskennelleen Jeffrey Epsteiniin kytköksissä olleiden henkilöiden kanssa.",
+        "Melania Trump kiisti Thomas Massien syytökset ja vaati tätä esittämään todisteita väitteilleen."
+      ],
+      "queries": [
+        "Melania Trump Santa Mouse children's hospital Washington",
+        "Santa Mouse Remix techno TikTok",
+        "Melania Trump Navy ceremony Hooyah October",
+        "Thomas Massie Melania Trump Jeffrey Epstein claims",
+        "Melania Trump response Thomas Massie Epstein allegations"
+      ],
+      "results": [
+        {
+          "title": "First Lady Melania Trump leads US sailors in 'hooyah' chantMelania Trump gives Navy sailors a 'Hooyah!' - YouTubeFirst Lady Melania Trump leads US sailors in 'hoo-yah' chantFirst lady Melania Trump greeted sailors with a “hooyah” as ...Melania Trump greets sailors with 'hooyah' at Navy 250 eventMela",
+          "url": "https://www.youtube.com/watch?v=tPbgtitUdhE",
+          "snippet": "Oct 6, 2025 · Melania Trump led US Navy sailors in a \"Hooyah\" chant as she opened her speech at the Navy 250 Celebration in Virginia on Sunday, 5 October. Oct 5, 2025 · First lady Melania Trump led Navy sailors in a \"Hooyah\" chant while marking the 250th anniversary of the military branch in Norfolk, Virginia. Oct 6, 2025 · U.S. President Donald Trump traveled to Norfolk on Sunday (October 5) to attend \"Titans of the Sea: A Salute to the Fleet,\" commemorating the U.S. Navy's 250th birthday. Oct "
+        },
+        {
+          "title": "Melania Trump gives Navy sailors a 'Hooyah!' - YouTubeFirst Lady Melania Trump leads US sailors in 'hoo-yah' chantFirst lady Melania Trump greeted sailors with a “hooyah” as ...Melania Trump greets sailors with 'hooyah' at Navy 250 eventMelania Trump begins US Navy address with ‘Hooyah’ chantFirst l",
+          "url": "https://www.youtube.com/watch?v=g8AmX9A_6lo",
+          "snippet": "Oct 5, 2025 · First lady Melania Trump led Navy sailors in a \"Hooyah\" chant while marking the 250th anniversary of the military branch in Norfolk, Virginia. Oct 6, 2025 · U.S. President Donald Trump traveled to Norfolk on Sunday (October 5) to attend \"Titans of the Sea: A Salute to the Fleet,\" commemorating the U.S. Navy's 250th birthday. Oct 6, 2025 · First lady Melania Trump greeted sailors with a “hooyah” as she took the stage Sunday at an event in Norfolk, Virginia, marking the U.S. Navy’s 2"
+        },
+        {
+          "title": "First Lady Melania Trump leads US sailors in 'hoo-yah' chant",
+          "url": "https://www.yahoo.com/news/videos/first-lady-melania-trump-leads-122158888.html?fr=sycsrp_catchall",
+          "snippet": "Oct 6, 2025 · U.S. President Donald Trump traveled to Norfolk on Sunday (October 5) to attend \"Titans of the Sea: A Salute to the Fleet,\" commemorating the U.S. Navy's 250th birthday."
+        },
+        {
+          "title": "First lady Melania Trump greeted sailors with a “hooyah” as ...Melania Trump greets sailors with 'hooyah' at Navy 250 eventMelania Trump begins US Navy address with ‘Hooyah’ chantFirst lady Melania Trump revved up Navy sailors after she ...",
+          "url": "https://www.facebook.com/CSPAN/videos/first-lady-melania-trump-greeted-sailors-with-a-hooyah-as-she-took-the-stage-sun/802536639159907/",
+          "snippet": "Oct 6, 2025 · First lady Melania Trump greeted sailors with a “hooyah” as she took the stage Sunday at an event in Norfolk, Virginia, marking the U.S. Navy’s 250th anniversary. Oct 5, 2025 · First lady Melania Trump greeted sailors with a \"hooyah\" as she spoke at an event celebrating the U.S. Navy's 250th anniversary in Norfolk, Virginia. Oct 6, 2025 · Melania Trump led US Navy sailors in a \"Hooyah\" chant as she opened her speech at the Navy 250 Celebration in Virginia on Sunday, 5 October. Oct "
+        },
+        {
+          "title": "Melania Trump greets sailors with 'hooyah' at Navy 250 event",
+          "url": "https://www.yahoo.com/news/videos/melania-trump-greets-sailors-hooyah-171339757.html?fr=sycsrp_catchall",
+          "snippet": "Oct 5, 2025 · First lady Melania Trump greeted sailors with a \"hooyah\" as she spoke at an event celebrating the U.S. Navy's 250th anniversary in Norfolk, Virginia."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että Melania Trump johti merivoimien sotilaita \"Hooyah\"-huudoissa juhlatilaisuudessa.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää \"Hooyah\"-tapahtuman sattuneen \"viime vuoden lokakuussa\". Lähteet taas päivittävät tapahtuman vuodelle 2025 (lokakuu), mikä tekee artikkelin aikajänteestä epäloogisen tai virheellisen.\n3. **Puutteet:** Lähteet eivät mainitse lainkaan artikkelin muita pääaiheita: lastensairaalan satuhetkeä, *Santa Mouse* -kirjaa, Tiktok-remixiä tai sanasotaa Thomas Massien kanssa.\n4. **Yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä koskien merivoimien juhlaa ja \"Hooyah\"-huutoja.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Suurin osa sen sisällöstä jää lähteiden ulkopuolelle, ja aikamääreissä on merkittävä ristiriita lähteiden kanssa. Artikkeli vaikuttaa yhdistelevän eri aikakausien tai mahdollisesti keksittyjä tapahtumia tavalla, jota annetut lähteet eivät vahvista."
+    }
+  }
+}

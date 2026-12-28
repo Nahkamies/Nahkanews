@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-steam-palvelussa-julkaistiin-ennatysmaara-peleja-ja",
+  "title": "Steam-palvelussa julkaistiin ennätysmäärä pelejä ja tekoälyn käyttö kehityksessä lisääntyy",
+  "summary": "Steam-kauppapaikalla on julkaistu kuluvan vuoden aikana yli 35 000 peliä, mikä tarkoittaa keskimäärin lähes 100 julkaisua vuorokaudessa. Julkaisumäärät ovat kasvaneet räjähdysmäisesti kymmenen vuoden takaisesta, jolloin pelejä julkaistiin yhteensä 4 645 kappaletta. Kasvun taustalla on muun muassa generatiivisen tekoälyn hyödyntäminen, jota noin 40 prosentissa uusista peleistä käytetään. Julkaisutahti odotetaan kiihtyvän entisestään ensi vuonna, sillä Valve on uudistanut pelien vahvistusprosessin; aiemmin yli kuukauden kestänyt prosessi voi nyt valmistua vain viidessä minuutissa.",
+  "created_at": "2026-12-28T16:19:14Z",
+  "date": "2026-12-28",
+  "time": "17:00",
+  "published_at": "2026-12-28T17:00:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-28_24963ab0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-28",
+      "time": "17:00",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3291751449&src=rss",
+      "text": "Steamissa julkaistiin tänä vuonna huikea määrä pelejä – tahti tulee kiihtymään ensi vuonna\nTekoälyä kehitystyössä hyödyntävien pelien lukumäärä on noussut huomattavasti Steamissa, jossa on julkaistu ennätysmäärä pelejä.\nSteamissa julkaistiin kuluvan vuoden aikana keskimäärin lähes 100 peliä vuorokaudessa, eli yhteensä yli 35 000 peliä. Kymmenen vuotta sitten vastaava luku oli 4 645 peliä, The Gamer -sivusto on uutisoinut.\nJulkaisutahti tulee mitä luultavimmin olemaan suurempi ensi vuonna, sillä Valve on julkistanut uuden ja helpomman tavan tuoda pelejä sen kauppa-alustalleen. Aiemmin vahvistusprosessi saattoi kestää yli kuukauden, joka ei ole erikoista ajatellen sitä, kuinka paljon generatiivisella tekoälyllä luotuja pelejä julkaistaan Steamissa.\nValven mukaan uusi vahvistamistapa voi kestää vain viitisen minuuttia.\nSteamin julkista dataa on äskettäin analysoitu, ja sen perusteella noin 40 prosenttia Steamiin tuoduista peleistä löytyy tekoälytyökaluilla kehitettyä sisältöä. Viime vuonna 24 prosenttia pelikehittäjistä myönsi käyttävänsä tekoälyä, vuonna 2023 se koski 13,2 prosenttia kehittäjistä.\nLUE MYÖS: Kehuttua peliä myytiin Steamissa 95 prosentin alennuksella, kunnes se poistettiin myynnistä kokonaan",
+      "original_title": "Steamissa julkaistiin tänä vuonna huikea määrä pelejä – tahti tulee kiihtymään ensi vuonna (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-28_24963ab0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaista tietoa ja tilastoja Steamin julkaisumääristä sekä Valven uusista toimintatavoista viitaten ulkopuoliseen lähteeseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaista tietoa ja tilastoja Steamin julkaisumääristä sekä Valven uusista toimintatavoista viitaten ulkopuoliseen lähteeseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Steam",
+        "url": "https://en.wikipedia.org/wiki/Steam"
+      },
+      {
+        "title": "Valve",
+        "url": "https://en.wikipedia.org/wiki/Valve"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Steamissa on julkaistu kuluvan vuoden aikana yli 35 000 peliä.",
+        "Kymmenen vuotta sitten Steamissa julkaistiin yhteensä 4 645 peliä.",
+        "Valven mukaan uusi pelien vahvistamistapa voi kestää vain viisi minuuttia.",
+        "Noin 40 prosenttia Steamiin tuoduista peleistä sisältää tekoälytyökaluilla kehitettyä sisältöä.",
+        "Vuonna 2023 tekoälyn käyttöä myönsi 13,2 prosenttia pelikehittäjistä ja viime vuonna 24 prosenttia."
+      ],
+      "queries": [
+        "Steam number of games released 2024",
+        "Steam games released per year 2014",
+        "Valve Steam game verification process time",
+        "percentage of Steam games using AI tools",
+        "game developers using AI statistics 2023 2024"
+      ],
+      "results": [
+        {
+          "title": "List of video games released in 2014 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2014",
+          "snippet": "The following is a comprehensive index of games released in 2014, sorted chronologically by release date, and divided by quarter. Information regarding developer, publisher, platform, genre, and type of release is provided where available."
+        },
+        {
+          "title": "Steam Game Release Summary by Year · SteamDB",
+          "url": "https://steamdb.info/stats/releases/",
+          "snippet": "Games that have achieved broad player engagement and some commercial success are eligible to create content that players can use in their Steam Community profile."
+        },
+        {
+          "title": "Top Rated Steam Releases of 2014 · SteamDB",
+          "url": "https://steamdb.info/stats/gameratings/2014/",
+          "snippet": "Top rated Steam games released in 2014 ranked by user reviews. Browse the best games of 2014."
+        },
+        {
+          "title": "Steam game releases by month and year · SteamPlayerBase",
+          "url": "https://steamplayerbase.com/release-stats",
+          "snippet": "How many games come out on Steam each month and each year, how many reviews they get, and the running total since 2006."
+        },
+        {
+          "title": "Data:Games added on Steam per year.chart - Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/Data:Games_added_on_Steam_per_year.chart",
+          "snippet": "Sep 13, 2026 · Games added on Steam Year 0 3000 6000 9000 12,000 15,000 18,000 21,000 2004 2006 2008 2010 2012 2014 2016 2018 2020 2022 2024 Games added on Steam Games added on Steam per year."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Annetut lähteet eivät tue artikkelin konkreettisia väitteitä (kuten pelimääriä tai tekoälyn käyttöastetta), sillä lähteet ovat vain listoja tai yleisiä kuvauksia tietokannoista ilman varsinaista dataa.\n2. **Ristiriidat:** Suoria ristiriitoja ei voida todeta, koska lähteiden katkelmat eivät sisällä numeerista tietoa tai analyyseja tekoälystä.\n3. **Puutteet:** Alkuperäinen artikkeli viittaa *The Gamer* -sivustoon ja Valven uusiin prosesseihin, mutta näitä lähteitä ei ole mukana vertailuaineistossa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki viittaavat Steamin julkaisuhistoriaan ja tilastoihin, mutta ne eivät tarjoa vastausta artikkelin väitteisiin.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta ei voida vahvistaa tai kumota annettujen lähteiden perusteella, sillä lähteet ovat vain hakemistoja/otsikoita, eivät sisältöä. Artikkeli vaikuttaa kuitenkin yksityiskohtaiselta ja viittaa ulkopuoliseen uutislähteeseen (*The Gamer*), mikä on tyypillistä uutisoinnille.\n\n**Huomio:** Toimitetut lähteet (1–5) ovat vain linkkejä tai lyhyitä kuvauksia, eivätkä ne sisällä artikkelissa mainittuja tilastoja."
+    }
+  }
+}

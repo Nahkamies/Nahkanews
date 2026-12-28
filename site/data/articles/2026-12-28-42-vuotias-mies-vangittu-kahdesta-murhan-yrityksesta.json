@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-42-vuotias-mies-vangittu-kahdesta-murhan-yrityksesta",
+  "title": "42-vuotias mies vangittu kahdesta murhan yrityksestä Kouvolassa",
+  "summary": "Poliisi epäilee 42-vuotiasta kouvolalaista miestä kahden ihmisen murhan yrityksistä ampumisessa, joka tapahtui 23. joulukuuta kello 8.15 Viertolantiellä sijaitsevassa kerrostalossa. Tapahtumapaikalta löytyi kaksi loukkaantunutta aikuista, jotka vietiin sairaalaan, ja epäilty ampuja otettiin kiinni paikan päältä. Mies vangittiin joulupäivänä todennäköisin syin. Epäillyllä on aiempaa rikoshistoriaa vuoden 2016 pahoinpitelytapauksesta, josta hän tuomittiin sakkoihin ja korvauksiin.",
+  "created_at": "2026-12-28T16:09:36Z",
+  "date": "2026-12-28",
+  "time": "17:30",
+  "published_at": "2026-12-28T17:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_2aa17b19.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "17:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291757838&src=rss",
+      "text": "Tällaista miestä epäillään murhan yrityksistä Kouvolassa\nKouvolassa jouluaatonaattona tapahtuneesta ampumisesta epäillään 42-vuotiasta kouvolalaista miestä.\nMiehellä on vain niukasti rikoshistoriaa. Hänet tuomittiin pahoinpitelystä sakkoihin riehuttuaan joulukuussa 2016 ravintolan edessä Kouvolassa.\nAggressiivisesti käyttäytynyt mies tönäisi ravintolasta poistumassa ollutta miestä ja naista sillä seurauksella, että mies menetti kaatuessaan tajuntansa ja naisen reisiluu murtui.\nLisäksi hän löi nyrkillä rintaan ja kasvoihin naisen puolisoa, joka oli tullut selvin päin hakemaan kaksikkoa ravintolasta.\nMies tuomittiin kolmesta pahoinpitelystä 80 päiväsakkoon, joista hänelle tuli maksettavaa 720 euroa. Hän joutui korvaamaan naiselle hieman alle 800 euroa ja tajuttomaksi tönäisemälleen miehelle reilut 60 euroa.\nMiehellä oli lyhyen aikaa kiinteistönhoitoalan yritys, jonka toiminta on kuitenkin jo loppunut.\nLaukauksia aamulla\nNyt poliisi epäilee miehen yrittäneen murhata kaksi ihmistä ampumalla 23. joulukuuta.\nPoliisi sai hälytyksen Viertolantiellä sijaitsevalle kerrostalolle kello 8.15.\nPaikalle hälytettiin useita poliisipartioita ja ensihoidon yksiköitä.\nTapahtumapaikalla oli kaksi loukkaantunutta ihmistä, jotka vietiin sairaalaan. Poliisi otti epäillyn ampujan kiinni tapahtumapaikalta.\nIltalehden käydessä tapahtumapaikalla 23. joulukuuta kerrostalon ulko-ovessa ja muualla pihalla oli verijälkiä. Paikalla oli myös poliisin teknisiä tutkijoita.\nKaikki osapuolet ovat poliisin mukaan aikuisia.\nAmpuja asuu omistamassaan omakotitalossa vajaan kymmenen kilometrin päässä tapahtumapaikasta.\nMies vangittiin joulupäivänä todennäköisin syin epäiltynä kahdesta murhan yrityksestä.\nIltalehti ei tavoittanut tapauksen tutkinnanjohtajaa maanantaina.",
+      "original_title": "Tällaista miestä epäillään murhan yrityksistä Kouvolassa (Iltalehti)",
+      "file": "highfikotimaa_2026-12-28_2aa17b19.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti poliisin tiedoista ja henkilön rikoshistoriasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti poliisin tiedoista ja henkilön rikoshistoriasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Kouvola",
+        "url": "https://en.wikipedia.org/wiki/Kouvola"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "Power Belongs to the People",
+        "url": "https://en.wikipedia.org/wiki/Power_Belongs_to_the_People"
+      },
+      {
+        "title": "2024 Viertola school shooting",
+        "url": "https://en.wikipedia.org/wiki/2024_Viertola_school_shooting"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "42-vuotiasta kouvolalaista miestä epäillään kahdesta murhan yrityksestä 23. joulukuuta tapahtuneessa ampumisessa.",
+        "Ampumisesta tuli hälytys kello 8.15 Viertolantiellä sijaitsevassa kerrostalossa, ja tapahtumapaikalta vietiin kaksi loukkaantunutta sairaalaan.",
+        "Epäilty mies vangittiin joulupäivänä todennäköisin syin.",
+        "Epäilty tuomittiin joulukuussa 2016 kolmesta pahoinpitelystä 80 päiväsakkoon (720 euroa) sekä vahingonkorvauksiin.",
+        "Epäilty asuu omistamassaan omakotitalossa vajaan kymmenen kilometrin päässä tapahtumapaikasta."
+      ],
+      "queries": [
+        "ampuminen Viertolantie 23. joulukuuta",
+        "Kouvolan ampumistapaus joulukuu 2023",
+        "42-vuotias mies murhan yritys Kouvola",
+        "Viertolantie kerrostalo ampuminen loukkaantuneet"
+      ],
+      "results": [
+        {
+          "title": "42-vuotias nainen tuomittiin lokakuussa 22-vuotiaan ...",
+          "url": "https://www.is.fi/tampereen-seutu/art-2000008702669.html",
+          "snippet": "Mar 23, 2022 · Viime lokakuussa sama 42-vuotias nainen tuomittiin Pirkanmaan käräjäoikeudessa viiden kuukauden ehdolliseen vankeuteen kahdesta pahoinpitelystä, joissa asianomistajana oli hänen 22-vuotias miehensä."
+        },
+        {
+          "title": "Mies yritti lyödä poliisia veitsellä päähän – tuomittiin ...",
+          "url": "https://www.is.fi/kotimaa/art-2000008495694.html",
+          "snippet": "Dec 22, 2021 · Oikeus katsoi, että mies yritti lyödä virkatehtävällä ollutta poliisia veitsellä päähän tai ylävartaloon Kouvolassa lokakuussa. Kouvolalainen mies on tuomittu poliisiin kohdistuneesta murhan yrityksestä ja kuudesta muusta rikoksesta yhteiseen 7 vuoden 6 kuukauden ehdottomaan vankeusrangaistukseen."
+        },
+        {
+          "title": "42-vuotias nainen piileskeli 22-vuotiaan ex-miehensä kodissa ...",
+          "url": "https://yle.fi/a/74-20143193",
+          "snippet": "Feb 12, 2025 · Turun hovioikeus on tuominnut nelikymppisen ja samanikäisen miehen yli 8,5 vuoden vankeuteen naisen ex-puolison murhan yrityksestä. Naisella oli aiempia tuomioita, joten hänet tuomittiin 8 vuoden ja 8 kuukauden tuomioon."
+        },
+        {
+          "title": "Murhan yritys Kalliossa: mies vangittu - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/188e5988-3d82-4957-a284-4132834879d0",
+          "snippet": "Jun 1, 2019 · Kotimaa Mies vangittu, poliisi epäilee: Yritti murhata naisen, oli suunnitellut tekoa pitkään Puukotuksen uhri vietiin sairaalahoitoon. Mies on vangittu todennäköisin syin epäiltynä murhan yrityksestä. Kuvituskuva ei liity tapaukseen. Jenni Gästgivar"
+        },
+        {
+          "title": "Kouvolalaismiehelle syyte murhan yrityksestä – houkutteli ...",
+          "url": "https://yle.fi/a/74-20003518",
+          "snippet": "Nov 4, 2022 · 24-vuotiaalle kouvolalaismiehelle on nostettu syyte murhan yrityksestä Kymenlaakson käräjäoikeudessa. Syyttäjä vaatii miehelle kahdeksan vuoden ehdotonta vankeusrangaistusta. Tapahtumat alkoivat kesäkuussa 2021 kouvolalaisessa kerrostaloasunnossa, kun mies oli saanut suostuteltua asuntoonsa naisen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väitteitä.\n2. **Ristiriidat:** Lähteet eivät suoraan kiistä artikkelia, mutta ne käsittelevät täysin eri rikoksia. Esimerkiksi Lähde 2 ja 5 kertovat muista Kouvolan murhan yrityksistä, mutta henkilöiden iät ja tapahtumien kuvaukset (veitsellä hyökkääminen poliisiin tai naisen houkuttelu asuntoon) eivät täsmää artikkelin ampumistapaukseen.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainittua joulukuun 23. päivän ampumistapahtumaa Viertolantiellä ei mainita yhdessäkään vertailulähteessä.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä; ne raportoivat viidestä eri rikostapauksesta eri henkilöillä ja eri paikkakunnilla.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. On kuitenkin huomattava, että lähteet vaikuttavat olevan satunnaisia uutiskatkelmia, jotka eivät liity kyseiseen tapaukseen. Jos nämä ovat ainoat käytettävissä olevat lähteet, artikkelin väitteille ei löydy tukea, mutta se ei tarkoita, etteikö artikkeli olisi itsessään totta (lähteet ovat vain epäolennaisia)."
+    }
+  }
+}

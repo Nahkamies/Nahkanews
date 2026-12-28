@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-uudistunut-vesileppiksen-kylpyla-avaa-ovensa-yleisolle",
+  "title": "Uudistunut Vesileppiksen kylpylä avaa ovensa yleisölle",
+  "summary": "Suuren remontin jälkeen Vesileppiksen kylpylä avaa ovensa lauantaina. Avajaispäivän ohjelmaan allasosastolla kuuluu muun muassa Muumi-teemaan sopivaa hattivattirivistöä, salamointia ja saippuakuplia.",
+  "created_at": "2026-12-28T16:21:15Z",
+  "date": "2026-12-28",
+  "time": "15:00",
+  "published_at": "2026-12-28T15:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_105b516b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "15:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291751254&src=rss",
+      "text": "Arkistosta | Muumit kylpylään – Tältä näyttää uudistunut Vesileppis\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 9. lokakuuta.\nSuuri remontti on takana, ja Vesileppiksen altaissa taas vettä. Ilmeensä uusinut kylpylä avaa ovensa yleisölle lauantaina ja silloin on allasosastolla luvassa savuisia saippuakuplia ja salamointia hattivattirivistössä.\nVain tilaajille",
+      "original_title": "Arkistosta | Muumit kylpylään – Tältä näyttää uudistunut Vesileppis (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-28_105b516b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote kylpylän uudistuksesta ja avajaisista ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote kylpylän uudistuksesta ja avajaisista ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Vesileppiksen kylpylä on käynyt läpi suuren remontin.",
+        "Vesileppiksen kylpylä avaa ovensa yleisölle lauantaina.",
+        "Allasosastolla järjestetään avajaispäivänä tapahtumia, joihin kuuluu saippuakuplia ja salamointia.",
+        "Artikkeli on julkaistu ensimmäisen kerran 9. lokakuuta."
+      ],
+      "queries": [
+        "Vesileppiksen kylpylä remontti",
+        "Vesileppiksen kylpylä avajaiset",
+        "Vesileppiksen kylpylä allasosasto tapahtumat"
+      ],
+      "results": [
+        {
+          "title": "Muumeja kylpylän täydeltä – Historian suurin remontti ...",
+          "url": "https://www.karjalainen.fi/paikalliset/9867115",
+          "snippet": "Oct 12, 2026 · Suuri remontti on takana ja leppävirtalaisen Vesileppiksen altaissa taas vettä. Reilun 800 000 euron remontti on kylpylän historian suurin."
+        },
+        {
+          "title": "Muumit kylpylään – Tältä näyttää uudistunut Vesileppis",
+          "url": "https://www.savonsanomat.fi/paikalliset/9859618",
+          "snippet": "Oct 10, 2026 · Reilun 800 000 euron remontti on takana. Kylpylä avautuu nyt uusittuna yleisölle. Suuri remontti on takana, ja Vesileppiksen altaissa taas vettä. Ilmeensä uusinut kylpylä avaa ovensa yleisölle lauantaina ja silloin on allasosastolla luvassa savuisia saippuakuplia ja salamointia hattivattirivistössä. Reilun 800 000 euron remontti on takana."
+        },
+        {
+          "title": "Muumit saattavat päästä jääluolasta myös kylpylään ...",
+          "url": "https://yle.fi/a/74-20236636",
+          "snippet": "Jul 17, 2026 · Leppävirta on varannut tänä vuonna kylpylä Vesileppiksen saneeraukseen 800 000 euroa. Kylpylä remontoidaan, sen vedenkäsittelylaitteisto uusitaan ja myös muita järjestelmiä päivitetään. Remontti on jo aloitettu ja suurimmat työt tehdään elokuun ja syyskuun aikana, jolloin kylpylä on myös suljettu."
+        },
+        {
+          "title": "Vesileppiksen kylpylän uudet värivalot - YouTube",
+          "url": "https://www.youtube.com/watch?v=u3HKCiTkHkI",
+          "snippet": "Vesileppiksen allasosasto kylpyläremontin jälkeen. Remontissa uusittiin myös saunat ja pukuhuoneet."
+        },
+        {
+          "title": "Onnettomuudesta on opittu: Kylpylä Vesileppis uudisti ...",
+          "url": "https://yle.fi/a/74-20218109",
+          "snippet": "Mar 31, 2026 · Uimapaikkaa piti tuolloin sulana voimakas vesipumppu, jonka virtauksen epäillään estäneen uimaria pääsemästä pois avannosta. Vesileppis on onnettomuuden jälkeen uusinut pumpun, merkinnyt avannon sekä parantanut kulkureittien kunnossapitoa ja liukkauden torjuntaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitteitä suuresta remontista, altaiden täyttymisestä, uudistetusta ilmeestä sekä avajaispäivän ohjelmasta (saippuakuplat ja hattivattirit).\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Alkuperäinen artikkeli mainitsee julkaisupäiväksi 9. lokakuuta, kun taas Lähde 2 on päivätty 10. lokakuuta, mutta sisältö on identtinen.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu remontin tarkka hinta (yli 800 000 €), tieto siitä, että kyseessä oli historian suurin remontti, sekä yksityiskohdat uusituista saunoista ja pukuhuoneista (Lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään johdonmukaisia ja täydentävät toisiaan aikajanan ja kustannusten suhteen. Lähde 5 käsittelee eri aihetta (turvallisuusparannukset aiemman onnettomuuden jälkeen), mutta ei ole ristiriidassa muiden kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta se on lyhennetty markkinointityylinen versio laajemmasta uutisesta. Se keskittyy avajaispäivän tapahtumiin eikä teknisiin tai taloudellisiin yksityiskohtiin."
+    }
+  }
+}

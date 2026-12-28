@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T16:08:34Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T16:21:57Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Yhdysvaltalainen ajatushautomo arvioi Venäjän ohjusloukkauksen Suomen ilmatilaan olleen tahallinen teko. Samaan aikaan kotimaassa poliitikot vaativat tiukkoja vastatoimia, ja kansainvälisesti uutisoidaan muun muassa kyberrikollisuudesta sekä Lähi-idän jännitteistä.",
+  "intro": "Yhdysvallat on tehnyt sotilaallisen iskun Kuuban pääkaupunkiin Havannaan droonivarastoihin. Samaan aikaan Suomessa eduskunnan valiokunnat vaativat vaaratiedottamisen nopeuttamista venäläisen ohjuskriisin vuoksi, ja enemmistö suomalaisista kannattaa yksityishenkilöiden ilotulitteiden kieltämistä.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-27-isw-arvioi-venajan-risteilyohjuksen-tunkeutuneen-suomen",
-      "article_title": "ISW arvioi Venäjän risteilyohjuksen tunkeutuneen Suomen ilmatilaan tarkoituksella",
-      "category": "Kotimaa",
-      "question": "Mikä yhdysvaltalainen taho arvioi raportissaan Venäjän risteilyohjuksen ilmatilaloukkauksen olleen todennäköisesti tahallinen?",
+      "article_id": "2026-12-28-yhdysvallat-teki-sotilaallisen-iskun-kuuban-paakaupunki",
+      "article_title": "Yhdysvallat teki sotilaallisen iskun Kuuban pääkaupunki Havannaan",
+      "category": "Ulkomaat",
+      "question": "Mihin kohteisiin Yhdysvallat kohdisti iskun Kuuban pääkaupungissa Havannassa?",
       "options": [
-        "Institute for the Study of War",
-        "Pentagon",
-        "Rand Corporation",
-        "Center for Strategic and International Studies"
+        "Öljynjalostamoihin",
+        "Droonivarastoihin",
+        "Vesivoimaloihin",
+        "Satamalaitureihin"
       ],
-      "answer_index": 0,
-      "explanation": "Institute for the Study of War (ISW) arvioi raportissaan ohjuksen tulleen Suomen ilmatilaan tarkoituksella."
+      "answer_index": 1,
+      "explanation": "Yhdysvallat hyökkäsi Havannaan kohdistaen iskun droonivarastoihin."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-27-pohjois-korean-hakkerit-varastaneet-miljardeja",
-      "article_title": "Pohjois-Korean hakkerit varastaneet miljardeja kryptovaluuttaa sosiaalisen manipuloinnin avulla",
-      "category": "Ulkomaat",
-      "question": "Kuinka suuren osuuden tämän vuoden globaaleista kryptovaluuttavarkauksista TRM Labs arvioi Pohjois-Korean olevan vastuussa?",
+      "article_id": "2026-12-28-enemmisto-suomalaisista-kannattaa-yksityishenkiloiden",
+      "article_title": "Enemmistö suomalaisista kannattaa yksityishenkilöiden ilotulitteiden kieltämistä",
+      "category": "Viihde",
+      "question": "Kuinka suuri osuus kyselyyn vastanneista naisista kannatti yksityishenkilöiden ilotulitteiden kieltämistä?",
       "options": [
-        "Yli 80 prosenttia",
-        "Yli 50 prosenttia",
-        "Yli 70 prosenttia",
-        "Yli 60 prosenttia"
+        "89 prosenttia",
+        "77 prosenttia",
+        "65 prosenttia",
+        "53 prosenttia"
       ],
-      "answer_index": 0,
-      "explanation": "TRM Labsin mukaan Pohjois-Korea on vastuussa yli 80 prosentista tämän vuoden kryptovaluuttavarkauksista."
+      "answer_index": 1,
+      "explanation": "Kyselyn mukaan naisista 77 prosenttia oli kiellon tarpeesta vähintään jokseenkin samaa mieltä."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-27-venalainen-risteilyohjus-ylitti-useita-itaisen-suomen",
-      "article_title": "Venäläinen risteilyohjus ylitti useita itäisen Suomen kuntia ennen alasampumista",
-      "category": "Politiikka",
-      "question": "Missä kunnassa keskiviikkona Suomen yllä lentänyt venäläinen H-101-risteilyohjus lopulta ammuttiin alas?",
+      "article_id": "2026-12-28-helsingin-paapoliisiasemalle-otetaan-kayttoon-pakolliset",
+      "article_title": "Helsingin pääpoliisiasemalle otetaan käyttöön pakolliset turvatarkastukset tammikuussa 2027",
+      "category": "Viihde",
+      "question": "Milloin pakolliset turvatarkastukset otetaan käyttöön Helsingin Pasilan pääpoliisiasemalla?",
       "options": [
-        "Leppävirralla",
-        "Savonlinnassa",
-        "Kuopiossa",
-        "Pyhäjärvellä"
+        "15.1.2027 alkaen",
+        "1.3.2027 alkaen",
+        "1.2.2027 alkaen",
+        "1.1.2027 alkaen"
       ],
       "answer_index": 3,
-      "explanation": "Ohjus kulki useiden kuntien yllä, kunnes se ammuttiin alas Pyhäjärvellä noin puolentoista tunnin kuluttua."
+      "explanation": "Helsingin poliisilaitos aloittaa kaikkien asiakkaiden turvatarkastukset Pasilassa 1.1.2027 alkaen."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-27-asiantuntija-kritisoi-yhdysvaltain-suurlahetyston",
-      "article_title": "Asiantuntija kritisoi Yhdysvaltain suurlähetystön vastausta Suomen ilmatilan loukkauksiin",
+      "article_id": "2026-12-28-eduskunnan-valiokunnat-vaativat-vaaratiedottamisen",
+      "article_title": "Eduskunnan valiokunnat vaativat vaaratiedottamisen nopeuttamista venäläisen ohjuskriisin seurauksena",
       "category": "Kotimaa",
-      "question": "Kuka kritisoi Yhdysvaltain suurlähetystön X-palvelussa antamaa vastausta Venäjän toimiin sen normalisoinniksi?",
+      "question": "Mitä tyyppiä oleva venäläisohjus pudotettiin Pyhäjärven Havukkamäen maastoon?",
       "options": [
-        "Yhdysvaltain suurlähettiläs Suomessa",
-        "Presidentti Alexander Stubb",
-        "Helsingin yliopiston professori Juhana Aunesluoma",
-        "Viron puolustustutkimuskeskuksen johtaja Kristi Raik"
+        "Iskander-ohjus",
+        "Kinzhal-ohjus",
+        "H-101-risteilyohjus",
+        "Kalibr-ohjus"
       ],
-      "answer_index": 3,
-      "explanation": "Viron puolustustutkimuskeskuksen johtaja Kristi Raik arvosteli suurlähetystön viestiä Venäjän aggressiivisen toiminan normalisoinniksi."
+      "answer_index": 2,
+      "explanation": "Ilmavoimat pudotti venäläisen H-101-risteilyohjuksen Pyhäjärven Havukkamäen maastoon."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-27-israel-teki-ilmaiskun-hizbollahin-johtajaan-beirutin",
-      "article_title": "Israel teki ilmaiskun Hizbollahin johtajaan Beirutin eteläpuolella tulitauon aikana",
+      "article_id": "2026-12-28-kuuba-varoittaa-vastaavansa-voimalla-yhdysvaltojen",
+      "article_title": "Kuuba varoittaa vastaavansa voimalla Yhdysvaltojen iskuihin",
       "category": "Ulkomaat",
-      "question": "Kenet Israelin armeija ilmoitti ottaneensa kohteekseen ilmaiskussaan Beirutin eteläpuolella?",
+      "question": "Miten Kuuba on toistaiseksi toiminut Yhdysvaltojen hyökkäyksen jälkeen eskalaation välttämiseksi?",
       "options": [
-        "Libanonin puolustusministeri",
-        "Iranin tiedustelupäällikkö",
-        "Hizbollahin johtaja Hassan Nasrallah",
-        "Hizbollahin sotilaallinen esikuntapäällikkö Bilal Abu Issa"
+        "Se on evakuoinut Havannan asukkaat",
+        "Se on lähettänyt vastaprotestin YK:lle",
+        "Se on pidättynyt toistaiseksi vastatoimista",
+        "Se on sulkenut rajansa ulkomaalaisilta"
       ],
-      "answer_index": 3,
-      "explanation": "Iskun kohteena oli Hizbollahin sotilaallinen esikuntapäällikkö Bilal Abu Issa."
+      "answer_index": 2,
+      "explanation": "Kuuba on toistaiseksi pidättynyt vastatoimista eskalaation välttämiseksi."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-27-chatgpt-mahdollistaa-nyt-aaniefektien-musiikin-ja-puheen",
-      "article_title": "ChatGPT mahdollistaa nyt ääniefektien, musiikin ja puheen luomisen tekstikuvauksista",
-      "category": "Viihde",
-      "question": "Mikä turvatunniste lisätään automaattisesti kaikkiin ChatGPT:n uudella työkalulla luotuihin ääniin?",
+      "article_id": "2026-12-28-yhdysvallat-teki-tasmaiskun-kuuban-havannan-satamaan-ja",
+      "article_title": "Yhdysvallat teki täsmäiskun Kuuban Havannan satamaan ja asevarastoihin",
+      "category": "Ulkomaat",
+      "question": "Missä palvelussa presidentti Donald Trump ilmoitti Kuubaan tehdystä iskusta maanantaiaamuna?",
       "options": [
-        "OpenAI AudioLock",
-        "Microsoft Watermark AI",
-        "Meta SoundSign",
-        "Google DeepMindin SynthID"
+        "X-palvelussa",
+        "Instagramissa",
+        "Truth Social -palvelussa",
+        "Facebookissa"
       ],
-      "answer_index": 3,
-      "explanation": "Turvallisuuden varmistamiseksi kaikki luodut äänet sisältävät Google DeepMindin SynthID-piilomerkin."
+      "answer_index": 2,
+      "explanation": "Donald Trump ilmoitti iskusta Truth Social -palvelussa maanantaiaamuna Suomen aikaa."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-27-serbiassa-aanestetaan-presidentista-korruption-vastaisen",
-      "article_title": "Serbiassa äänestetään presidentistä korruption vastaisen opiskelijaliikkeen ollessa ennakkosuosikki",
-      "category": "Ulkomaat",
-      "question": "Mikä tapahtuma varjosti Serbian presidentinvaaleja joulukuussa ?",
+      "article_id": "2026-12-28-uusi-tutkimus-kyseenalaistaa-neandertalinihmisten",
+      "article_title": "Uusi tutkimus kyseenalaistaa neandertalinihmisten kannibalismin ja korostaa kulttuurisia hautajaisteperinteitä",
+      "category": "Tiede",
+      "question": "Missä tiedejulkaisussa neandertalinihmisten jäännöksiä käsittelevä kansainvälinen tutkimus julkaistiin?",
       "options": [
-        "Valtava lumimyrsky ja sähkökatkot",
-        "Laajat opiskelijamielenosoitukset pääkaupungissa",
-        "Baricin räjähdetehtaalla tapahtuneet räjähdykset",
-        "Kansallisen television lakko"
+        "Cell",
+        "Science Advances",
+        "Science",
+        "Nature"
       ],
-      "answer_index": 2,
-      "explanation": "Vaaleja varjostivat 12. joulukuuta Baricin räjähdetehtaalla sattuneet räjähdykset, joissa kuoli 20 ihmistä."
+      "answer_index": 1,
+      "explanation": "Tutkimus julkaistiin Science Advances -lehdessä."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-27-nvidian-toimitusjohtaja-jensen-huang-pyysi-anteeksi",
-      "article_title": "Nvidian toimitusjohtaja Jensen Huang pyysi anteeksi henkilökohtaiset virheensä työntekijöilleen",
-      "category": "Viihde",
-      "question": "Kuinka suureksi putosi Jensen Huangin peruspalkka hänen palattuaan Nvidian toimitusjohtajaksi?",
+      "article_id": "2026-12-28-yksi-ihminen-kuoli-omakotitalopalossa-eurajoella",
+      "article_title": "Yksi ihminen kuoli omakotitalopalossa Eurajoella maanantaiaamuna",
+      "category": "Kotimaa",
+      "question": "Mihin aikaan Eurajoen Ketunpesän alueella syttyneestä omakotitalopalosta ilmoitettiin tai se tapahtui maanantaiaamuna?",
       "options": [
-        "Nollaan dollariin",
-        "Yhteen dollariin vuodessa",
-        "Puoleen entisestä",
-        "Sataan tuhanteen dollariin vuodessa"
+        "Noin kello 6.30",
+        "Noin kello 5.00",
+        "Noin kello 8.00",
+        "Noin kello 4.30"
       ],
-      "answer_index": 1,
-      "explanation": "Paluun myötä Huangin peruspalkka putosi yhteen dollariin vuodessa ja hän menetti osakepalkkionsa."
+      "answer_index": 0,
+      "explanation": "Omakotitalopalo vaati yhden ihmishengen maanantaiaamuna noin kello 6.30."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-27-benjamin-netanjahun-kannattajien-mellakoissa-tel-avivissa",
-      "article_title": "Benjamin Netanjahun kannattajien mellakoissa Tel Avivissa loukkaantui ainakin 31 poliisia",
-      "category": "Ulkomaat",
-      "question": "Kuinka monta poliisia loukkaantui Tel Avivissa järjestetyissä Benjamin Netanjahun kannattajien mielenosoituksissa?",
+      "article_id": "2026-12-28-tuusniemen-tyottomyysaste-nousi-marraskuun-lopussa-17-1",
+      "article_title": "Tuusniemen työttömyysaste nousi marraskuun lopussa 17,1 prosenttiin",
+      "category": "Pohjois-Savo",
+      "question": "Mikä oli Tuusniemen työttömyysaste marraskuun lopussa?",
       "options": [
-        "Ainakin 31",
-        "Ainakin 21",
-        "Ainakin 41",
-        "Ainakin 11"
+        "17,1 prosenttia",
+        "15,6 prosenttia",
+        "12,4 prosenttia",
+        "21,3 prosenttia"
       ],
       "answer_index": 0,
-      "explanation": "Tel Avivissa tapahtuneissa väkivaltaisissa yhteenotoissa loukkaantui ainakin 31 poliisia."
+      "explanation": "Tuusniemen työttömyysaste nousi marraskuun lopussa 17,1 prosenttiin."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-27-eduskunnan-ukraina-ryhma-vaatii-paattavaisia-vastatoimia",
-      "article_title": "Eduskunnan Ukraina-ryhmä vaatii päättäväisiä vastatoimia Venäjän ohjuksen päätymisestä Suomen ilmatilaan",
-      "category": "Politiikka",
-      "question": "Mitkä kaksi kansanedustajaa vaativat eduskunnan Ukraina-ystävyysryhmän puolesta vastatoimia ohjusvälikohtauksen vuoksi?",
+      "article_id": "2026-12-28-yhdysvaltojen-isku-kuubaan-aiheutti-vain-vahaisia",
+      "article_title": "Yhdysvaltojen isku Kuubaan aiheutti vain vähäisiä heilahteluja öljyn hintoihin",
+      "category": "Kotimaa",
+      "question": "Kuinka suuri on Kuuban osuus maailman öljyntuotannosta asiantuntijan mukaan?",
       "options": [
-        "Antti Häkkänen ja Mika Kari",
-        "Alexander Stubb ja Pekka Haavisto",
-        "Aleksi Jäntti ja Oras Tynkkynen",
-        "Jussi Halla-aho ja Antti Lindtman"
+        "0,5 prosenttia",
+        "1,2 prosenttia",
+        "0,03 prosenttia",
+        "3,5 prosenttia"
       ],
       "answer_index": 2,
-      "explanation": "Ukraina-ystävyysryhmän puheenjohtajat Aleksi Jäntti ja Oras Tynkkynen vaativat tilanteeseen konkreettisia vastatoimia."
+      "explanation": "Kuuban osuus maailman öljyntuotannosta on vain 0,03 prosenttia."
     }
   ]
 }

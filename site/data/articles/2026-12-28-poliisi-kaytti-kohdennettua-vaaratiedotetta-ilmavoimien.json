@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-poliisi-kaytti-kohdennettua-vaaratiedotetta-ilmavoimien",
+  "title": "Poliisi käytti kohdennettua vaaratiedotetta Ilmavoimien pudottaman ohjuksen vuoksi",
+  "summary": "Oulun poliisilaitos lähetti joulupäivänä kohdennetun FI-Alert-vaaratiedotteen kaikkiin matkapuhelimiin, jotka sijaitsivat 10 kilometrin säteellä Ilmavoimien hävittäjän pudottaman ohjuksen putoamispaikasta. Ohjus putosi Pohjois-Pohjanmaan ja Keski-Suomen rajaseudulle noin 20 kilometrin päähän Pihtiputaan keskustasta. Tiedotteella haluttiin varoittaa lähialueen asukkaita mahdollisesta räjähdyksen äänestä, vaikka todellista vaaraa ei arvioitu olevan. Puolustusvoimat eristivät alueen aatonaatona ja purivat eristyksen sunnuntaina 27. joulukuuta. Vaaratiedote lähetettiin puhelinten lisäksi kohdennetusti radiossa.",
+  "created_at": "2026-12-28T16:12:26Z",
+  "date": "2026-12-28",
+  "time": "17:15",
+  "published_at": "2026-12-28T17:15:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-28_f14bb46a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-28",
+      "time": "17:15",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3291753771&src=rss",
+      "text": "Viestintäpäällikkö Tero Väyrynen Oulun poliisilaitokselta kertoo, että kohdennettu FI-Alert lähetettiin kaikkiin matkapuhelimiin, jotka olivat 10 kilometrin säteellä eristetystä alueesta.\n– Tiesimme, että todellista vaaraa ei ole, mutta halusimme kertoa asiasta lähiseutujen ihmisille, etteivät he ihmettelisi räjähdyksen ääntä, hän sanoo.\nIlmavoimien hävittäjä pudtti ohjuksen Pohjois-Pohjanmaan ja Keski-Suomen maakuntien rajaseudulle. Alueelta on noin 20 kilometriä Pihtiputaan keskustaan.\nOulun poliisilaitos lähetti FI-Alertin kaikkiin matkapuhelimiin kartan osoittamalla alueella:\nPuolustusvoimat eristi ohjuksen putoamispaikan aatonaattona. Eristys purettiin sunnuntaina 27. joulukuuta.\nVaaratiedote annettiin myös radiossa kohdennetusti Pohjois-Pohjanmaalla ja Keski-Suomessa eristetyn alueen lähiseudulla.\nVäyrynen kertoo, että Pohjois-Pohjanmaalla pelastuslaitos käytti ensimmäisen kerran FI-Alertia marraskuussa, kun Tyrnävällä paloi siemenperunatehdas.",
+      "original_title": "Poliisi käytti kohdennettua vaaratiedotetta joulupäivänä: puhelimet hälyttivät 10 kilometrin säteellä ohjuksesta (Yle)",
+      "file": "highfikeskisuomi_2026-12-28_f14bb46a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti poliisin toiminnasta, joka perustuu suoraan viestintäpäällikön kertomuksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti poliisin toiminnasta, joka perustuu suoraan viestintäpäällikön kertomuksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "MTV3",
+        "url": "https://en.wikipedia.org/wiki/MTV3"
+      },
+      {
+        "title": "Oulu child murders",
+        "url": "https://en.wikipedia.org/wiki/Oulu_child_murders"
+      },
+      {
+        "title": "EU-Alert",
+        "url": "https://en.wikipedia.org/wiki/EU-Alert"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "North Ostrobothnia",
+        "url": "https://en.wikipedia.org/wiki/North_Ostrobothnia"
+      },
+      {
+        "title": "Central Finland",
+        "url": "https://en.wikipedia.org/wiki/Central_Finland"
+      },
+      {
+        "title": "Kolkku",
+        "url": "https://en.wikipedia.org/wiki/Kolkku"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Oulun poliisilaitos lähetti kohdennetun FI-Alert-vaaratiedotteen puhelimiin 10 kilometrin säteellä ohjuksen putoamispaikasta.",
+        "Ilmavoimien hävittäjä pudotti ohjuksen Pohjois-Pohjanmaan ja Keski-Suomen maakuntien rajaseudulle noin 20 kilometrin päähän Pihtiputaan keskustasta.",
+        "Puolustusvoimat eristi ohjuksen putoamispaikan jouluaatona ja purki eristyksen sunnuntaina 27. joulukuuta.",
+        "Vaaratiedote lähetettiin kohdennetusti myös radiossa Pohjois-Pohjanmaan ja Keski-Suomen alueilla.",
+        "Pelastuslaitos käytti FI-Alertia ensimmäisen kerran marraskuussa Tyrnävän siemenperunatehtaan palon yhteydessä."
+      ],
+      "queries": [
+        "Oulun poliisilaitos FI-Alert ohjus",
+        "Ilmavoimien hävittäjä ohjus Pihtiputaa",
+        "Puolustusvoimat ohjuksen putoamispaikka jouluaatto",
+        "FI-Alert radiotiedote Pohjois-Pohjanmaa Keski-Suomi",
+        "FI-Alert Tyrnävän siemenperunatehtaan palo marraskuu"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Pyhäjärven ohjus Tämä artikkeli tai osio kertoo ajankohtaisesta tapahtumasta. Tiedot voivat muuttua nopeasti tai olla vanhentuneita."
+        },
+        {
+          "title": "Pyhäjärvellä alas ammuttu ohjus raivattiin onnistuneesti",
+          "url": "https://poliisi.fi/-/pyhajarvella-alas-ammuttu-ohjus-raivattiin-onnistuneesti",
+          "snippet": "3 days ago · Pyhäjärvellä alas ammuttu ohjus raivattiin onnistuneesti Puolustusvoimat räjäytti suunnitellusti alas ammutun ohjuksen. Räjäytys onnistui suunnitelmien mukaisesti ja siitä ei aiheutunut henkilö- tai omaisuusvahinkoja. Tekninen tutkinta alueella jatkuu edelleen, joten alueen eristys ja lentokielto ovat voimassa, kunnes toisin ilmoitetaan. Oulun poliisilaitos johtaa toimintaa alueella ..."
+        },
+        {
+          "title": "Pyhäjärven ohjus – nyt tuli Oulun poliisilta vakava varoitus",
+          "url": "https://www.como.fi/uutiset/pyhajarven-ohjus-nyt-tuli-oulun-poliisilta-vakava-varoitus/",
+          "snippet": "1 day ago · Pyhäjärven ohjus – nyt tuli Oulun poliisilta vakava varoitus Oulun poliisilaitos kehottaa olemaan koskematta Pyhäjärven ohjuksen osiin -niitä ei myöskään saa kerätä."
+        },
+        {
+          "title": "Oulun poliisilaitos - Poliisi",
+          "url": "https://poliisi.fi/oulun-poliisilaitos",
+          "snippet": "Toimimme 38 kunnan alueella Kainuun ja Pohjois-Pohjanmaan maakunnissa. Toimialueemme pinta-ala on noin 61 600 neliökilometriä, ja siellä asuu noin 488 000 ihmistä. Poliisilaitoksellamme on 14 poliisiasemaa. Pääpoliisiasemamme sijaitsee Oulussa Ruskonselässä."
+        },
+        {
+          "title": "Vaaratiedote: Venäläisohjus räjäytetty - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/5dd6ab74-0b9c-4c24-a036-cfe53f780f24",
+          "snippet": "3 days ago · Poliisin mukaan räjäytys onnistui suunnitelmien mukaisesti ja siitä ei aiheutunut henkilö- tai omaisuusvahinkoja. Tekninen tutkinta jatkuu alueella edelleen, joten alueen eristys ja lentokielto ovat voimassa, kunnes toisin ilmoitetaan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Oulun poliisilaitos johti toimintaa ja alueella oli eristys sekä suunniteltu räjäytys.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää eristyksen puretun 27. joulukuuta. Tuoreemmat lähteet (Lähde 2 ja 5) kuitenkin toteavat, että eristys ja lentokielto ovat edelleen voimassa teknisen tutkinnan jatkuessa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että kyseessä oli Venäläisohjus (Lähde 5) ja poliisin nimenomainen varoitus siitä, ettei ohjuksen osiin saa koskea tai kerätä niitä (Lähde 3).\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3 ja 5 ovat keskenään yhteneviä ja täydentävät toisiaan. Lähde 4 on yleistietoa poliisilaitoksesta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on osittain luotettava, mutta sen tiedot eristyksen purkamisesta ovat ristiriidassa tuoreempien raporttien kanssa. Artikkeli on myös puutteellinen, sillä se jättää mainitsematta ohjuksen alkuperän ja tärkeät turvaohjeet. Sitä ei voida pitää täysin ajan tasalla olevana tai kattavana tietolähteenä."
+    }
+  }
+}

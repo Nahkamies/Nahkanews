@@ -1,8 +1,444 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T15:09:51Z",
-  "count": 3128,
+  "generated_at": "2026-12-28T16:21:56Z",
+  "count": 3162,
   "articles": [
+    {
+      "id": "2026-12-28-epic-games-kieltaa-tekoalyn-kayton-fortniten-pelaamisessa",
+      "title": "Epic Games kieltää tekoälyn käytön Fortniten pelaamisessa",
+      "summary": "Epic Games on varoittanut Fortnite-pelaajia tekoälytyökalujen käytöstä, mikä voi johtaa tilin väliaikaiseen tai pysyvään pelikieltoon. Kielto liittyy erityisesti OpenAI:n hiljattain julkaisemaan Skydive-työkaluun, jota Twitch-striimaajat ovat hyödyntäneet pelatessaan. Vaikka Epic Games on kieltänyt tekoälyn käytön pelaamisessa, yhtiö on samalla korostanut hyödyntävänsä tekoälyä aktiivisesti omassa pelikehityksessään.",
+      "date": "2026-12-28",
+      "time": "18:00",
+      "published_at": "2026-12-28T18:00:00",
+      "created_at": "2026-12-28T16:03:01Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-naton-tutkavalvontakone-parantaa-suomen-ilmavalvontaa",
+      "title": "Naton tutkavalvontakone parantaa Suomen ilmavalvontaa erityisesti matalalla lentävien kohteiden havaitsemisessa",
+      "summary": "Naton AWACS-tutkavalvontakone siirtyy alkuvuodesta pohjoiselle alueelle, mikä helpottaa matalalla lentävien droonien ja ohjusten havaitsemista maapallon kaarevuuden aiheuttaman tutkakatveen vuoksi. Maanpuolustuskorkeakoulun everstiluutnantti Heikki Kankkion mukaan Pyhäjärvellä aatonaattona alas ammuttu Venäjän risteilyohjus olisi kuitenkin näkynyt myös Suomen omilla maatutkilla, koska se lensi poikkeuksellisen korkealla. Valvontakoneen siirto on ollut suunnitelmissa jo ennen ohjusvälikohtauksen tapahtumista.",
+      "date": "2026-12-28",
+      "time": "17:55",
+      "published_at": "2026-12-28T17:55:00",
+      "created_at": "2026-12-28T16:04:50Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-28-nato-sijoittaa-awacs-tutkavalvontakoneen-pohjoiselle",
+      "title": "Nato sijoittaa AWACS-tutkavalvontakoneen pohjoiselle alueelle tammikuussa",
+      "summary": "Nato vahvistaa itäisten ja pohjoisten alueiden turvallisuutta sijoittamalla tammikuussa alueelle E-3A Sentry AWACS -tutkavalvontakoneen. Päätös liittyy muun muassa Pyhäjärvellä alasammutun venäläisen H-101-risteilyohjuksen jälkipyykkiin. Boeing 707 -runkoon rakennettu aseistamaton kone kykenee valvomaan noin 312 000 neliökilometrin aluetta ja havaitsemaan kohteita jopa 520 kilometrin etäisyydeltä. Kone välittää reaaliaikaista tilannekuvaa maa-, meri- ja ilmavoimille sekä johtaa hävittäjien toimintaa. AWACS-koneet ovat Naton itsensä omistamaa ja operoimaa kalustoa.",
+      "date": "2026-12-28",
+      "time": "17:55",
+      "published_at": "2026-12-28T17:55:00",
+      "created_at": "2026-12-28T16:04:08Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-melania-trumpin-lastensairaalan-satuhetki-muuttui",
+      "title": "Melania Trumpin lastensairaalan satuhetki muuttui sosiaalisen median meemiksi",
+      "summary": "Yhdysvaltain presidentin puoliso Melania Trump viihdytti joulukuun alussa Washington D.C:n lastensairaalan potilaita lukemalla heille Michael Brownin Santa Mouse -satukirjan. Tilaisuudesta on tullut sosiaalisessa mediassa ilmiö, sillä Melanian puheesta on tehty TikTokissa suosittu Santa Mouse Remix -teknokappale, jolla irvaillaan hänen esiintymiselleen. Samanaikaisesti Melania Trump kiisti jyrkästi republikaanipoliitikko Thomas Massien esittämät todisteettomat väitteet hänen mahdollisista kytköksistään Jeffrey Epsteiniin liittyviin henkilöihin.",
+      "date": "2026-12-28",
+      "time": "17:55",
+      "published_at": "2026-12-28T17:55:00",
+      "created_at": "2026-12-28T16:03:35Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-suomalainen-himmeli-on-noussut-taiteeksi-ja",
+      "title": "Suomalainen himmeli on noussut taiteeksi ja valokoristeeksi Japanissa",
+      "summary": "Japanilaisessa Hannōn kaupungissa järjestetään Hanno Nordic Light -valotapahtuma, jossa muumien rinnalle on noussut suomalainen himmeli. Tapahtumassa ostoskatua, rautatieasemaa ja kaupungintaloa koristavat himmeliaiheiset valoteokset, ja Metsä Villagen satametrisellä kävelytieillä on esillä sata teosta helmikuuhun 2027 asti. Suomalainen himmelitaiteilija Eija Koski on toiminut perinteen lähettiläänä, ja Hokkaidolla toimiva Aurinko-niminen harrastajaryhmä valmistaa nykyään himmeleitä paikallisesti kasvatetusta vehnästä.",
+      "date": "2026-12-28",
+      "time": "17:52",
+      "published_at": "2026-12-28T17:52:00",
+      "created_at": "2026-12-28T16:05:28Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-norjassa-vankilassa-oleva-tommy-karf-jatkaa-nalkalakkoa",
+      "title": "Norjassa vankilassa oleva Tommy Karf jatkaa nälkälakkoa",
+      "summary": "Norjassa vangittu Tommy Karf on aloittanut nälkälakon 11. joulukuuta protestina sille, ettei hän saa olla yhteydessä perheeseensä. Oikeusavustaja Robert Slotte kertoo Karfin voinnin heikentyneen ja hänen laihtuneen, mutta Karf on ehtinyt tavata lääkärin. Tommy ja Karoliina Karf otettiin kiinni Norjassa 3. joulukuuta noin kahden ja puolen vuoden pakoilun jälkeen. Suomessa heitä epäillään lastensa törkeästä vapaudenriistosta, törkeästä pahoinpitelystä sekä törkeästä ihmiskaupasta, mutta molemmat kiistävät syytökset. Pariskunnan alaikäiset lapset on tuotu Suomeen.",
+      "date": "2026-12-28",
+      "time": "17:45",
+      "published_at": "2026-12-28T17:45:00",
+      "created_at": "2026-12-28T16:06:45Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-big-brother-kilpailijan-vedenjuomattomuus-heratti",
+      "title": "Big Brother -kilpailijan vedenjuomattomuus herätti keskustelua talon asukkaiden välillä",
+      "summary": "Big Brotherin uusi asukas, 26-vuotias turkulainen Ville-Markus, kertoi maanantai-iltapäivänä muille kilpailijoille, ettei hän juo koskaan vettä vaan suosii limuja. Kertomus herätti hämmästystä Chernon sekä 68-vuotiaan Iiriksen keskuudessa, ja Iiris varoitti Ville-Markusta ihon kuivumisesta ja solujen nesteytyksen tärkeydestä. Artikkelissa huomautetaan ravitsemusterapeutti Jasmiina Pöntisen näkemyksen mukaan, että nesteytyksen kannalta kaikki nesteet, kuten myös limut, täyttävät elimistön tarpeen, vaikka juomien terveellisyys vaihteleekin.",
+      "date": "2026-12-28",
+      "time": "17:45",
+      "published_at": "2026-12-28T17:45:00",
+      "created_at": "2026-12-28T16:06:06Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-mikko-savola-vaatii-droonipuolustuksen-kehittamista-ja",
+      "title": "Mikko Savola vaatii droonipuolustuksen kehittämistä ja itärajan valvontakyvyn vahvistamista",
+      "summary": "Puolustusvaliokunnan varapuheenjohtaja Mikko Savola (kesk.) kehuu viranomaisten toimintaa venäläisen risteilyohjuksen torjunnassa, mutta huomauttaa kalliiden Amraam-ohjusten käytön olevan kustannustehottomaa pienempien droonien torjunnassa. Savola vaatii Ukrainan kokemusten pohjalta droonipuolustuksen nopeaa kehittämistä, itärajan valvontakyvyn vahvistamista koko pituudeltaan sekä siviiliväestön hätätiedotusjärjestelmien tarkastelua. Lisäksi hän korostaa Suomen integroitumista Naton yhteiseen ilma- ja ohjuspuolustusjärjestelmään ensi vuoden aikana ja pitää tammikuussa pohjoiselle alueelle sijoitettavaa AWACS-tutkavalvontakonetta tervetulleena vahvistuksena.",
+      "date": "2026-12-28",
+      "time": "17:36",
+      "published_at": "2026-12-28T17:36:00",
+      "created_at": "2026-12-28T16:07:20Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka"
+      ],
+      "source_count": 1,
+      "opinion_label": "MIELIPIDE"
+    },
+    {
+      "id": "2026-12-28-nammo-kasvattaa-rajahdeainetuotantoaan-laukaan",
+      "title": "Nammo kasvattaa räjähdeainetuotantoaan Laukaan Vihtavuoressa",
+      "summary": "Lupa- ja valvontavirasto on myöntänyt Nammo Vihtavuori Oy:lle ympäristöluvan nitroselluloosan, ruudin ja B-massan tuotannon automatisointiin ja kasvattamiseen. Laajennus sisältää uusia tuotantitiloja ja rakennusten laajennuksia, ja maksimituotannon arvioidaan saavutettavan vuonna 2028. Samalla tuotannosta syntyvän jätteen määrän odotetaan kasvavan merkittävästi. Hankkeeseen on liittynyt huolia ympäristövalvonnasta, sillä Laukaan kunnan mukaan yhtiö ei ole toimittanut vesistötarkkailun tuloksia viime vuosina lainkaan. Myös pohjavesitarkkailun on todettu olevan puutteellista, minkä vuoksi lupaviranomainen vaatii yhtiötä päivittämään tarkkailuverkostonsa ja raportointinsa vastaamaan toiminnan laajentumista.",
+      "date": "2026-12-28",
+      "time": "17:35",
+      "published_at": "2026-12-28T17:35:00",
+      "created_at": "2026-12-28T16:08:25Z",
+      "category": "Keski-Suomi",
+      "source_names": [
+        "Keski-Suomi"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-iltalehti-julkaisi-lyhenteisiin-keskittyvan-tietovisan",
+      "title": "Iltalehti julkaisi lyhenteisiin keskittyvän tietovisan",
+      "summary": "Tietokilpailukirjailija Magnus Malin laati Iltalehdelle lyhenteitä testaavan tietovisan, jossa on seitsemän kysymystä ja yhteensä kymmenen pistettä. Visassa kysytään muun muassa suomalaisen kirjakustantamon nimeä, ja täydet pisteet vaativat vankkaa yleissivistystä.",
+      "date": "2026-12-28",
+      "time": "17:35",
+      "published_at": "2026-12-28T17:35:00",
+      "created_at": "2026-12-28T16:07:47Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-the-ghoulstars-yhtyeen-kiertuepaivakirja-keikka-seinajoen",
+      "title": "The Ghoulstars-yhtyeen kiertuepäiväkirja: Keikka Seinäjoen Rytmikorjaamolla",
+      "summary": "Markus ”Daddy Ghoul” Laakso kertoo bändin matkasta Kuopiosta Seinäjokeen 11.12.2026, jolloin yhtye esiintyi Rytmikorjaamolla lähes tuhannelle katsojalle. Matka kulki kuluneella Volkswagen Crafterilla, ja keikan aikana bändin soittoaika typistyi inhimillisen virheen vuoksi puoleen tuntiin, jolloin ohjelmistosta poistettiin cover-kappaleet. Yhtye juhli samalla The Dark Overlords of the Universe -debyyttialbuminsa nousemista Soundin kriitikoiden vuoden parhaiden kotimaisten äänitteiden joukkoon.",
+      "date": "2026-12-28",
+      "time": "17:34",
+      "published_at": "2026-12-28T17:34:00",
+      "created_at": "2026-12-28T16:09:00Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "MIELIPIDE"
+    },
+    {
+      "id": "2026-12-28-42-vuotias-mies-vangittu-kahdesta-murhan-yrityksesta",
+      "title": "42-vuotias mies vangittu kahdesta murhan yrityksestä Kouvolassa",
+      "summary": "Poliisi epäilee 42-vuotiasta kouvolalaista miestä kahden ihmisen murhan yrityksistä ampumisessa, joka tapahtui 23. joulukuuta kello 8.15 Viertolantiellä sijaitsevassa kerrostalossa. Tapahtumapaikalta löytyi kaksi loukkaantunutta aikuista, jotka vietiin sairaalaan, ja epäilty ampuja otettiin kiinni paikan päältä. Mies vangittiin joulupäivänä todennäköisin syin. Epäillyllä on aiempaa rikoshistoriaa vuoden 2016 pahoinpitelytapauksesta, josta hän tuomittiin sakkoihin ja korvauksiin.",
+      "date": "2026-12-28",
+      "time": "17:30",
+      "published_at": "2026-12-28T17:30:00",
+      "created_at": "2026-12-28T16:09:36Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-venalaiset-sotablogit-reagoivat-suomen-alueella-alas",
+      "title": "Venäläiset sotablogit reagoivat Suomen alueella alas ammuttuun venäläiseen risteilyohjukseen",
+      "summary": "Joulukuun 23. päivänä Suomen alueella alas ammuttu lentävä kohde herätti laajaa keskustelua Venäjän sotablogeissa, kuten Rybar- ja Kirill Fjodorovin kanavilla. Aluksi kohteesta arvailtiin ukrainalaislennokkia, mutta presidentti Alexander Stubbin joulupäivän tiedotteen ja Rajavartiolaitoksen kuvien jälkeen useat kanavat myönsivät kohteen olevan venäläinen H-101-risteilyohjus. Bloggaajat suhtautuivat skeptisesti ja ivallisesti Suomen ilmavoimien arvioon ohjuksen lentäneen kohti Haapajärven asevarastoa, kun taas Vojennyi Osvedomitel -kanava piti suuntaa sattumana tai seurausta vakavasta toimintahäiriöstä.",
+      "date": "2026-12-28",
+      "time": "17:25",
+      "published_at": "2026-12-28T17:25:00",
+      "created_at": "2026-12-28T16:11:20Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-yhdysvallat-on-iskenyt-kuubaan-ja-tilannetta-analysoidaan",
+      "title": "Yhdysvallat on iskenyt Kuubaan ja tilannetta analysoidaan",
+      "summary": "Yhdysvallat on toteuttanut iskuja Kuubaan, mikä on johtanut jännitteiden kiristymiseen maiden välillä. Presidentti Donald Trump on uhannut iskeä takaisin, mikäli Kuuba kostaa hyökkäykset. Tilanne on herättänyt huolta kansainvälisestä turvallisuudesta ja viestinnästä muiden suurvaltojen, kuten Venäjän, kanssa, ja Suomen ulkoministeriö on varoittanut Kuubaan matkustamisesta.",
+      "date": "2026-12-28",
+      "time": "17:25",
+      "published_at": "2026-12-28T17:25:00",
+      "created_at": "2026-12-28T16:10:45Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-28-venajan-tiedustelu-uhkaa-iskea-puolan-ja-romanian-tutka",
+      "title": "Venäjän tiedustelu uhkaa iskeä Puolan ja Romanian tutka-asemiin Naton hyökätessä",
+      "summary": "Venäjän ulkomaantiedustelupalvelu SVR on vastannut ankarasti Saksan suunnitelmiin asentaa TRL-4D LR -monitoimitutkia Puolaan ja Romaniaan Venäjän ohjusten ja droonien havaitsemiseksi. SVR väittää Saksan käyttävän liittolaisiaan ”ihmiskilpinä” ja uhkaa, että mikäli Nato aloittaa suoran aseellisen aggression Venäjää vastaan, ensimmäiset vastaiskut kohdistuvat näihin tutkajärjestelmiin Puolan ja Romanian alueella. Uhkaukset tulevat tilanteessa, jossa Puola ja Romania ovat raportoineet useista venäläisten ohjusten ja droonien tunkeutumisista ilmatilaansa, kuten marraskuussa Puolaan lentäneistä kolmesta H-101-risteilyohjuksesta.",
+      "date": "2026-12-28",
+      "time": "17:25",
+      "published_at": "2026-12-28T17:25:00",
+      "created_at": "2026-12-28T16:10:16Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-presidentti-stubb-ja-vladimir-putin-keskustelivat-suomen",
+      "title": "Presidentti Stubb ja Vladimir Putin keskustelivat Suomen ilmatilaan tunkeutuneesta ohjuksesta",
+      "summary": "Presidentti Alexander Stubb keskusteli 28.12.2026 Vladimir Putinin kanssa viime keskiviikkona Pohjois-Pohjanmaalla alas ammuttuna venäläisestä risteilyohjuksesta. Putinin aloitteesta käydyssä puhelussa Venäjän presidentti myönsi ohjuksen olleen venäläinen ja sen päätyneen Suomeen teknisen vian vuoksi. Stubb vaati Venäjältä täyttä selvitystä ja yhteistyötä tutkinnassa, painotti tapahtuman vaarallisuutta sekä totesi Suomen päättävän jatkotoimista kansallisesti sekä yhdessä EU- ja Nato-liittolaisten kanssa.",
+      "date": "2026-12-28",
+      "time": "17:24",
+      "published_at": "2026-12-28T17:24:00",
+      "created_at": "2026-12-28T16:11:51Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-poliisi-kaytti-kohdennettua-vaaratiedotetta-ilmavoimien",
+      "title": "Poliisi käytti kohdennettua vaaratiedotetta Ilmavoimien pudottaman ohjuksen vuoksi",
+      "summary": "Oulun poliisilaitos lähetti joulupäivänä kohdennetun FI-Alert-vaaratiedotteen kaikkiin matkapuhelimiin, jotka sijaitsivat 10 kilometrin säteellä Ilmavoimien hävittäjän pudottaman ohjuksen putoamispaikasta. Ohjus putosi Pohjois-Pohjanmaan ja Keski-Suomen rajaseudulle noin 20 kilometrin päähän Pihtiputaan keskustasta. Tiedotteella haluttiin varoittaa lähialueen asukkaita mahdollisesta räjähdyksen äänestä, vaikka todellista vaaraa ei arvioitu olevan. Puolustusvoimat eristivät alueen aatonaatona ja purivat eristyksen sunnuntaina 27. joulukuuta. Vaaratiedote lähetettiin puhelinten lisäksi kohdennetusti radiossa.",
+      "date": "2026-12-28",
+      "time": "17:15",
+      "published_at": "2026-12-28T17:15:00",
+      "created_at": "2026-12-28T16:12:26Z",
+      "category": "Keski-Suomi",
+      "source_names": [
+        "Keski-Suomi"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-sonyn-uusi-tietosuojakaytanto-sallii-playstation",
+      "title": "Sonyn uusi tietosuojakäytäntö sallii PlayStation-käyttäjien tietojen hyödyntämisen tekoälyn koulutuksessa",
+      "summary": "29. syyskuuta voimaan tullut päivitetty tietosuojakäytäntö antaa Sonylle oikeuden käyttää PlayStation-käyttäjien henkilötietoja, kuten pelitallenteita, ostohistoriaa ja viestien sisältöjä, tekoäly- ja koneoppimismallien kouluttamiseen. Sony ei tarjoa erillistä asetusta nimenomaan tekoälykäytön kieltämiseksi, mutta käyttäjät voivat rajoittaa tietojen keräämistä PS5:n yksityisyysasetuksista välttämättömimpiin tietoihin. Yhtiö on aiemmin hyödyntänyt tekoälyä pelien kehityksessä ja patentoinut siihen perustuvia toimintoja, mutta ei ole vahvistanut, onko käyttäjätietojen hyödyntäminen koulutuksessa jo alkanut.",
+      "date": "2026-12-28",
+      "time": "17:10",
+      "published_at": "2026-12-28T17:10:00",
+      "created_at": "2026-12-28T16:13:33Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-putin-myonsi-stubbille-venalaisen-ohjuksen-paatyneen",
+      "title": "Putin myönsi Stubbille venäläisen ohjuksen päätyneen Suomen ilmatilaan teknisen vian vuoksi",
+      "summary": "Presidentti Alexander Stubb ja Venäjän presidentti Vladimir Putin keskustelivat maanantaina Putinin aloitteesta 23. joulukuuta Pohjois-Pohjanmaalla alas ammuttua risteilyohjusta. Putin myönsi puhelussa, että kyseessä oli venäläinen ohjus, joka päätyi Suomen ilmatilaan teknisen vian vuoksi. Stubb painotti tapahtumien vaarallisuutta, vaati Venäjältä täyttä selvitystä ja viranomaisten yhteistyötä sekä totesi, ettei vastaavaa saa toistua. Suomi päättää jatkotoimista kansallisesti sekä yhdessä EU- ja Nato-liittolaisten kanssa ja jatkaa alueen valvontaa ja puolustamista.",
+      "date": "2026-12-28",
+      "time": "17:10",
+      "published_at": "2026-12-28T17:10:00",
+      "created_at": "2026-12-28T16:12:58Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka",
+        "Kotimaa"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-madeleine-mccannin-katoamistapauksessa-mahdollista",
+      "title": "Madeleine McCannin katoamistapauksessa mahdollista läpimurtoa saksalaisen epäillyn tiedon myötä",
+      "summary": "Vuosia jatkunut mysteeri kolmevuotiaan Madeleine McCannin katoamisesta loma-asunnolta saattaa saada ratkaisun uusien tietojen myötä. Huomiota ovat herättäneet erityisesti saksalaisen miehen liikkeet sekä yllättävä tunnustus, jotka antavat toivoa tapauksen selviämisestä.",
+      "date": "2026-12-28",
+      "time": "17:05",
+      "published_at": "2026-12-28T17:05:00",
+      "created_at": "2026-12-28T16:15:03Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-kuningatar-sonja-puhui-avoimesti-surustaan-kuningas",
+      "title": "Kuningatar Sonja puhui avoimesti surustaan kuningas Haraldin kuoleman jälkeen",
+      "summary": "Norjan kuningatar Sonja, 89, esiintyi yllättäen joulupäivänä NRK:n Året med kongefamilien -ohjelmassa ja kertoi poikkeuksellisen avoimesti puolisonsa kuoleman aiheuttamasta kaipuusta. Kuningas Harald kuoli 28. elokuuta 89-vuotiaana, vain päivää ennen pariskunnan 58. hääpäivää. Sonja vertasi puolison menettämistä seinän romahtamiseen ja kertoi erityisesti kaipaavansa yhteisiä keskusteluja, mutta löytävänsä lohtua siitä, että Haraldin kärsimykset ja sairauden aiheuttama elämänilon katoaminen päättyivät.",
+      "date": "2026-12-28",
+      "time": "17:05",
+      "published_at": "2026-12-28T17:05:00",
+      "created_at": "2026-12-28T16:14:39Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-bachelor-ohjelmasta-poistunut-elisa-kritisoi-arttu",
+      "title": "Bachelor-ohjelmasta poistunut Elisa kritisoi Arttu Kilpeläisen käytöstä ja aitoja motiiveja",
+      "summary": "Bachelor Suomi -ohjelmasta kuudennessa jaksossa poistunut Elisa kertoi Reality Check -podcastissa Arttu Kilpeläisen keskittyneen kuvauksissa epäolennaisiin asioihin, kuten murteen oikeaan käyttöön, tutustumisen sijaan. Elisa väitti myös, että ohjelman naiset epäilivät Kilpeläisen olevan mukana ensisijaisesti julkisuuden tavoittelun vuoksi. Elisa kritisoi entistä poliisia ja vaikuttajaa siitä, ettei tämä ollut avoin tutustumaan ihmisten sisimpään, vaikka Kilpeläinen oli väittänyt haluavansa siirtyä pois ulkonäkökeskeisyydestä.",
+      "date": "2026-12-28",
+      "time": "17:05",
+      "published_at": "2026-12-28T17:05:00",
+      "created_at": "2026-12-28T16:14:05Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-snowy-shaw-kritisoi-tekoalyn-yleistymista-musiikissa-ja",
+      "title": "Snowy Shaw kritisoi tekoälyn yleistymistä musiikissa ja tekijyyden hämärtymistä",
+      "summary": "Ruotsalainen multi-instrumentalisti Snowy Shaw on ilmaissut Krazy Train With Jasmin St. Claire -podcastissa joulupäivänä voimakasta huolta tekoälyn vaikutuksista musiikkialaan. Shaw kuvailee tekoälyä alan ”viimeiseksi naulaksi arkkuun” ja kritisoi erityisesti niitä, jotka julkaisevat tekoälyllä tuotettuja kappaleita ominaan ilman musiikillista osaamista. Vaikka hän myöntää tekoälyn olevan hyödyllinen työkalu ammattilaisille, hän korostaa tarvetta keskustella luovien alojen ammattilaisten toimeentulosta sekä siitä, missä raja ihmisen luovan panoksen ja koneen tuottaman sisällön välillä kulkee.",
+      "date": "2026-12-28",
+      "time": "17:02",
+      "published_at": "2026-12-28T17:02:00",
+      "created_at": "2026-12-28T16:16:10Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-ville-ahosen-paluusingle-heratti-suurta-kiinnostusta",
+      "title": "Ville Ahosen paluusingle herätti suurta kiinnostusta Rumban vuoden 2026 luetuimpien listalla",
+      "summary": "Ville Ahosen paluusinglettä käsittelevä uutinen sijoittui sijalle 20 Rumban vuoden 2026 luetuimpien artikkelien listauksessa. Ahosen paluukappale on uudelleen sanoitettu tulkinta Tim Buckleyn vuonna 1970 julkaistusta Song to the Siren -klassikosta. Rumban vuodenaikainen koostesijoitus perustuu lukijamääriin, mikä osoittaa artistin paluun herättäneen laajaa huomiota musiikkifanien keskuudessa.",
+      "date": "2026-12-28",
+      "time": "17:02",
+      "published_at": "2026-12-28T17:02:00",
+      "created_at": "2026-12-28T16:15:35Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-frank-ocean-julkaisi-riisutun-joululaulun-instagramissa",
+      "title": "Frank Ocean julkaisi riisutun joululaulun Instagramissa",
+      "summary": "Artisti Frank Ocean jakoi Instagramissa sunnuntaina 27. joulukuuta nimeämättömän, akustisen joululaulun, joka käsittelee yksinäisyyden pelkoa ja epävarmaa parisuhdetta. Kappale alkaa näyttelijä Taylor Russellin ääniviestillä, ja se on yksi Oceanin ensimmäisistä uusista musiikkiesityksistä vuosiin. Julkaisu ei ole virallinen single, eikä se vahvista aiemmin liikkuneita huhuja joulualbumista. Samaan aikaan Ocean ohjaa esikoiselokuvaansa Mexico Cityssä, jossa näyttelevät muun muassa David Jonsson ja Taylor Russell.",
+      "date": "2026-12-28",
+      "time": "17:01",
+      "published_at": "2026-12-28T17:01:00",
+      "created_at": "2026-12-28T16:17:29Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-rock-suomi-dokumenttisarja-on-palannut-yle-areenan",
+      "title": "Rock-Suomi-dokumenttisarja on palannut Yle Areenan valikoimaan",
+      "summary": "Vuonna 2010 julkaistu, Pekka Laineen juontama kymmenosainen Rock-Suomi-dokumenttisarja on palannut Yle Areenaan, ja palveluun on tällä hetkellä lisätty sarjan ensimmäinen jakso. Sarja tarkastelee suomalaisen populaarimusiikin ja rock-kulttuurin kehitystä laajasti käsitellen muun muassa suomirockia, metallia, hiphopia, poppia ja lyriikan merkitystä. Muiden jaksojen julkaisuaikataulua ei ole vielä vahvistettu, mutta sarja tarjoaa nyt mahdollisuuden tarkastella kotimaista musiikkihistoriaa sekä aikakuvana vuodelta 2010.",
+      "date": "2026-12-28",
+      "time": "17:01",
+      "published_at": "2026-12-28T17:01:00",
+      "created_at": "2026-12-28T16:16:47Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-steam-palvelussa-julkaistiin-ennatysmaara-peleja-ja",
+      "title": "Steam-palvelussa julkaistiin ennätysmäärä pelejä ja tekoälyn käyttö kehityksessä lisääntyy",
+      "summary": "Steam-kauppapaikalla on julkaistu kuluvan vuoden aikana yli 35 000 peliä, mikä tarkoittaa keskimäärin lähes 100 julkaisua vuorokaudessa. Julkaisumäärät ovat kasvaneet räjähdysmäisesti kymmenen vuoden takaisesta, jolloin pelejä julkaistiin yhteensä 4 645 kappaletta. Kasvun taustalla on muun muassa generatiivisen tekoälyn hyödyntäminen, jota noin 40 prosentissa uusista peleistä käytetään. Julkaisutahti odotetaan kiihtyvän entisestään ensi vuonna, sillä Valve on uudistanut pelien vahvistusprosessin; aiemmin yli kuukauden kestänyt prosessi voi nyt valmistua vain viidessä minuutissa.",
+      "date": "2026-12-28",
+      "time": "17:00",
+      "published_at": "2026-12-28T17:00:00",
+      "created_at": "2026-12-28T16:19:14Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-yhdysvallat-on-tehnyt-iskuja-kuubaan-mita-tutkija-pitaa",
+      "title": "Yhdysvallat on tehnyt iskuja Kuubaan, mitä tutkija pitää tarpeettomana ja heikentävänä kansainvälistä oikeutta",
+      "summary": "Presidentti Donald Trump ilmoitti Yhdysvaltojen iskeneen Kuuban pääkaupungin Havannan satamassa sijaitseviin drooni- ja ohjusvarastoihin kansallisen turvallisuuden nimissä. Ulkopoliittisen instituutin tutkijatohtori Eoin Micheál McNamara kritisoi iskuja STT:lle ja arvioi, ettei poliittisesti rappeutunut ja taloudellisesti heikko Kuuba muodosta uhkaa, joka oikeuttaisi ennakoivat iskut. McNamara näkee toiminnan keinona viestiä Trumpin vahvuudesta kongressin vaalitappion jälkeen ja vertaa sitä aiempiin täsmäiskuihin Iranissa ja Venezuelassa. Tutkija varoittaa, että tällaiset operaatiot heikentävät kansainvälistä oikeutta ja voivat rohkaista muita suurvaltoja, kuten Venäjää, jatkamaan omia sotiaan.",
+      "date": "2026-12-28",
+      "time": "17:00",
+      "published_at": "2026-12-28T17:00:00",
+      "created_at": "2026-12-28T16:18:41Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-28-steve-morse-pitaa-purpendicular-albumia-oman-deep-purple",
+      "title": "Steve Morse pitää Purpendicular-albumia oman Deep Purple -kautensa parhaana työnä",
+      "summary": "Vuosina 1994–2022 Deep Purplessa soittanut kitaristi Steve Morse nimeää vuoden 1996 Purpendicular-albumin oman aikansa huipuksi The Weekly Show With David J. Maloneyn haastattelussa. Morsen mukaan levyn vahvuus perustui ennakkoluulottomuuteen ja vapaaseen kokeilunhaluun, jota myös silloinen kosketinsoittaja Jon Lord tuki. Esimerkkinä tästä avoimuudesta Morse nostaa esiin kappaleen Sometimes I Feel Like Screaming, joka syntyi sattumalta ja muovattiin yhtyeelle sopivaksi. Morse pyrki tuomaan tuotantoon omia näkemyksiään ja amerikkalaisia vaikutteita rikkoakseen perinteisiä rajoja.",
+      "date": "2026-12-28",
+      "time": "17:00",
+      "published_at": "2026-12-28T17:00:00",
+      "created_at": "2026-12-28T16:18:04Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-28-big-brotherin-uusi-asukas-nooa-joutui-isoveljen",
       "title": "Big Brotherin uusi asukas Nooa joutui isoveljen huomautukseen pöydälle kiipeämisestä",
@@ -305,6 +741,21 @@
       "opinion_label": "UUTINEN"
     },
     {
+      "id": "2026-12-28-italialaisravintola-villa-severinon-taustayhtiota-haetaan",
+      "title": "Italialaisravintola Villa Severinon taustayhtiötä haetaan konkurssiin",
+      "summary": "Kampin kauppakeskuksessa toimivan italialaisravintola Villa Severinon taustayhtiötä Locanda Severino Oy:tä haetaan konkurssiin Helsingin käräjäoikeudessa. Konkurssihakemuksen on jättänyt Kamppi Center Holdings Oy 14. joulukuuta. Ravintolalla oli aiemmin toimipiste myös Helsinki Outletissa, mutta sen taustayhtiö Villa Severino Selema Oy merkittiin konkurssiin 27. marraskuuta ja toimipiste on jo sulkenut ovensa. Yhtiön edustajien mukaan Helsinki Outletin toimintaan vaikutti muun muassa vuonna 2025 tapahtunut vesivahinko. Kampin ravintola on ollut auki vuodesta 2024 lähtien ja se on verkkosivujensa mukaan edelleen normaalisti toiminnassa.",
+      "date": "2026-12-28",
+      "time": "15:35",
+      "published_at": "2026-12-28T15:35:00",
+      "created_at": "2026-12-28T16:19:48Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
       "id": "2026-12-28-yhdysvallat-teki-sotilaallisen-iskun-kuuban-paakaupunki-3",
       "title": "Yhdysvallat teki sotilaallisen iskun Kuuban pääkaupunki Havannaan",
       "summary": "Yhdysvallat teki 28. joulukuuta sotilaallisen iskun Kuuban pääkaupunki Havannaan, jossa presidentti Donald Trumpin mukaan tuhottiin armeijan rakennus ja laivaston telakka. Suomi–Kuuba-seuran puheenjohtaja Timo Seppälä pitää iskua kansainvälisen lain vastaisena ja arvioi tilanteen olevan arvaamaton. Kuuban yhteiskunta on jo ennestään kriisissä sähkökatkojen ja elintarvikepulan vuoksi, mitä on pahentanut Yhdysvaltojen kiristykset sekä Venezuelan öljytoimitusten tyrehtyminen tammikuussa Yhdysvaltojen operaation seurauksena.",
@@ -395,6 +846,21 @@
       "opinion_label": "UUTINEN"
     },
     {
+      "id": "2026-12-28-paihtynyt-mies-kiinni-anastetulla-autolla-siilinjarvella",
+      "title": "Päihtynyt mies kiinni anastetulla autolla Siilinjärvellä",
+      "summary": "Poliisi otti maanantaina puoli kahden aikoihin kiinni 1980-luvulla syntyneen miehen, joka oli ajanut anastetulla autolla Siilinjärvellä ja ollut vähällä törmätä Neste-huoltoaseman tankkausasemaan Tarinantiellä. Mies myönsi käyttäneensä huumausaineita ja lääkkeitä, ja auto oli anastettu aiemmin samana päivänä Sulkavantieltä. Autosta löytyi myös muita anastetuiksi epäiltyjä esineitä, kuten matkapuhelimia ja auton avaimia, joiden uskotaan olevan peräisin Jukolantien teollisuusalueelta. Poliisi pyytää alueen yrityksiä ilmoittamaan mahdollisista varkauksista ja etsii havaintoja miehen liikkeistä. Tapausta tutkitaan ainakin törkeänä rattijuopumuksena, moottorikulkuneuvon käyttövarkautena sekä kulkuneuvon kuljettamisena oikeudetta.",
+      "date": "2026-12-28",
+      "time": "15:19",
+      "published_at": "2026-12-28T15:19:00",
+      "created_at": "2026-12-28T16:20:24Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
       "id": "2026-12-28-mies-vangittu-murhan-yrityksesta-tullimiehen-paalle",
       "title": "Mies vangittu murhan yrityksestä tullimiehen päälle ajamisen jälkeen Turun satamassa",
       "summary": "67-vuotias mies vangittiin jouluaattona todennäköisin syin epäiltynä murhan yrityksestä. Tapaus tapahtui 21. joulukuuta kello 7.45 Turun sataman tarkastushallissa, kun mies yritti paeta autollaan ja ajoi tullimiehen päälle. Loukkaantunut tullimies toimitettiin sairaalaan, ja epäilty otettiin kiinni pian pakoyrityksen jälkeen satama-alueelta. Epäillyllä ei ole virallisia osoitetietoja Suomessa eikä rikostuomioita viimeisen kymmenen vuoden ajalta. Rikoskomisario Tuomas Järvenpään mukaan epäilty on pyrkinyt selvittämään tapahtumia kuulusteluissa, ja poliisi jatkaa tutkintaa kuulemalla silminnäkijöitä.",
@@ -468,6 +934,36 @@
       ],
       "source_count": 1,
       "opinion_label": "MIELIPIDE"
+    },
+    {
+      "id": "2026-12-28-poliisilla-oli-viisi-tehtavaa-pielavesi-keiteleen",
+      "title": "Poliisilla oli viisi tehtävää Pielavesi-Keiteleen alueella jouluviikonloppuna",
+      "summary": "Itä-Suomen poliisilaitoksen ylikonstaapeli Arto Tynkkynen kertoo, että poliisilla oli jouluviikonloppuna yhteensä viisi tehtävää Pielavesi-Keiteleen alueella. Tehtäviin kuului useita operaatioita Keiteleellä sekä liikenteenvalvontaa Pielavedellä.",
+      "date": "2026-12-28",
+      "time": "15:02",
+      "published_at": "2026-12-28T15:02:00",
+      "created_at": "2026-12-28T16:20:51Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-uudistunut-vesileppiksen-kylpyla-avaa-ovensa-yleisolle",
+      "title": "Uudistunut Vesileppiksen kylpylä avaa ovensa yleisölle",
+      "summary": "Suuren remontin jälkeen Vesileppiksen kylpylä avaa ovensa lauantaina. Avajaispäivän ohjelmaan allasosastolla kuuluu muun muassa Muumi-teemaan sopivaa hattivattirivistöä, salamointia ja saippuakuplia.",
+      "date": "2026-12-28",
+      "time": "15:00",
+      "published_at": "2026-12-28T15:00:00",
+      "created_at": "2026-12-28T16:21:15Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
     },
     {
       "id": "2026-12-28-liikunnan-opettajat-antavat-vinkkeja-lasten-ja-nuorten",
@@ -1184,6 +1680,21 @@
       "time": "12:32",
       "published_at": "2026-12-28T12:32:00",
       "created_at": "2026-12-28T11:03:47Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-eduskunnan-valiokunnat-kasittelivat-venajan",
+      "title": "Eduskunnan valiokunnat käsittelivät Venäjän risteilyohjuksen tunkeutumista Suomen ilmatilaan",
+      "summary": "Eduskunnan ulkoasiain-, puolustus- ja hallintovaliokunnat kokoontuivat maanantaina käsittelemään viime viikon alueloukkauksia, joissa Suomi torjui ilmatilaansa tunkeutuneen venäläisen risteilyohjuksen. Valiokuntien puheenjohtajat Heikki Autto ja Johannes Koskinen kertoivat viitteistä, joiden mukaan ohjus on voinut lähteä vahingossa väärään suuntaan kohti Suomea samalla kun suurempi joukko ohjuksia lähti kohti Kiovaa. Vaikka kyseessä olisi ollut tekninen virhe tai \"kohellus\", Venäjällä on objektiivinen vastuu tapahtuneesta rikoksellisesta ilmatilan loukkauksesta ja yleisvaaran aiheuttamisesta. Kokouksissa pohdittiin myös Puolustusvoimien oikeuksia FI-Alert-järjestelmän käyttöön kansalaisten varoittamiseksi vastaavissa tilanteissa.",
+      "date": "2026-12-28",
+      "time": "12:30",
+      "published_at": "2026-12-28T12:30:00",
+      "created_at": "2026-12-28T16:21:56Z",
       "category": "Politiikka",
       "source_names": [
         "Politiikka"
