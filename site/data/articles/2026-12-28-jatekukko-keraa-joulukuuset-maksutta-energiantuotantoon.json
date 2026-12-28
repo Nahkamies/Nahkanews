@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-jatekukko-keraa-joulukuuset-maksutta-energiantuotantoon",
+  "title": "Jätekukko kerää joulukuuset maksutta energiantuotantoon",
+  "summary": "Jätekukko noutaa joulukuuset maksutta kiinteistöiltä joulun jälkeen sekajätteen keräyksen yhteydessä. Kerätyt kuuset hyödynnetään energiantuotannossa.",
+  "created_at": "2026-12-28T05:12:27Z",
+  "date": "2026-12-28",
+  "time": "04:45",
+  "published_at": "2026-12-28T04:45:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_d8adb728.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "04:45",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3291603840&src=rss",
+      "text": "Jätekukko kerää joulukuuset maksutta – huomioi nämä ohjeet kuusta hävittäessäsi\nJätekukko kerää joulukuuset maksutta kiinteistöiltä joulun jälkeen. Kuuset kuljetetaan pois sekajätteen keräyksen yhteydessä ja hyödynnetään energiantuotannossa.\nVain tilaajille",
+      "original_title": "Jätekukko kerää joulukuuset maksutta – huomioi nämä ohjeet kuusta hävittäessäsi (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-28_d8adb728.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön ohjeita joulukuusien keräyksestä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää käytännön ohjeita joulukuusien keräyksestä."
+    },
+    "wikipedia": [
+      {
+        "title": "List of power stations in Finland",
+        "url": "https://en.wikipedia.org/wiki/List_of_power_stations_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jätekukko kerää joulukuuset maksutta kiinteistöiltä.",
+        "Kuuset kuljetetaan pois sekajätteen keräyksen yhteydessä.",
+        "Kerätyt kuuset hyödynnetään energiantuotannossa.",
+        "Palvelu on tarkoitettu vain tilaajille."
+      ],
+      "queries": [
+        "Jätekukko joulukuusien keräys",
+        "Jätekukko kuusten kuljetus sekajätteen yhteydessä",
+        "Jätekukko joulukuusien energiantuotanto",
+        "Jätekukko kuusien keräys tilaajille"
+      ],
+      "results": [
+        {
+          "title": "Jätekukko kerää joulukuuset maksutta – älä pakkaa kuusta ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10064450",
+          "snippet": "1 day ago · Kuuntelu epäonnistui. Päivitä sivu ja yritä uudelleen. Jätekukko hoitaa tänäkin vuonna joulukuusien maksuttoman keräyksen koko toimialueella. Keräys toteutetaan sekajätteen keräyksen yhteydessä. Yhtiön tiedotteessa kerrotaan, että kuuset toimitetaan hyödynnettäväksi ..."
+        },
+        {
+          "title": "Jätekukko kerää joulukuusia: joulukuusen voi jättää ...Joulukuusista energiaa - Jätekukko kerää kuuset maksuttaJätekukkoEnergiansäästölamppu - JätekukkoJätekukko alkaa kerätä joulukuusia | YleJätekukko kerää joulukuusia maksutta joulun jälkeen ...",
+          "url": "https://yle.fi/a/74-20010920",
+          "snippet": "Dec 30, 2022 · Jätekukko kerää tänäkin vuonna kotitalouksien joulukuuset pois koko toimialueellaan. Omakotiasukkaat voivat jättää kuuset jäteastian läheisyyteen, rivi- ja kerrostaloasukkaat oman talon jätekatoksen viereen. 5 hours ago · Jätekukko kerää joulukuuset maksutta sekajätteen keräyksen yhteydessä joulun jälkeen. Keräys alkaa joustavasti, kun kuusia alkaa näkyä jätepisteillä. Kuuset hyödynnetään energiantuotannossa. Asiakaspalvelussa, jätteenkuljetuksessa ja lajitteluasemilla lomaillaan "
+        },
+        {
+          "title": "Joulukuusista energiaa - Jätekukko kerää kuuset maksutta",
+          "url": "https://www.lieksanlehti.fi/paikalliset/10066093",
+          "snippet": "5 hours ago · Jätekukko kerää joulukuuset maksutta sekajätteen keräyksen yhteydessä joulun jälkeen. Keräys alkaa joustavasti, kun kuusia alkaa näkyä jätepisteillä. Kuuset hyödynnetään energiantuotannossa."
+        },
+        {
+          "title": "Energiansäästölamppu - Jätekukko",
+          "url": "https://www.jatekukko.fi/lajittelu-ja-neuvonta/lajittelun-abc/energiansaastolamppu.html",
+          "snippet": "Jätekukko neuvoo lähimmän jätepisteen ja auttaa lajittelemaan oikein! Vie energiansäästölamppu sähkölaitteiden keräykseen. Voit palauttaa vanhan sähkölaitteen myyjälle samalla kun ostat uuden. Pieniä sähkölaitteita vastaanotetaan maksutta ilman ostovelvoitetta suurissa päivittäistavarakaupoissa."
+        },
+        {
+          "title": "Jätekukko alkaa kerätä joulukuusia | Yle",
+          "url": "https://yle.fi/a/3-10581586",
+          "snippet": "Jan 7, 2019 · Jätekukko alkaa taas kerätä joulukuusia toimialueellaan. Omakotitaloasukkaat voivat jättää kuuset jäteastin läheisyyteen, rivi- ja kerrostaloasukkaat oman talonsa jätekatoksen viereen. Kuuset hyödynnetään energiaksi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2, 3 ja 5 tukevat väitteitä siitä, että Jätekukko kerää joulukuuset maksutta sekajätteen keräyksen yhteydessä ja hyödyntää ne energiantuotannossa.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin tiivistetty. Muut lähteet (2 ja 5) antavat tarkempia ohjeita sijoittelusta: omakotiasukkaat jättävät kuuset jäteastian läheisyyteen ja rivi-/kerrostaloasukkaat jätekatoksen viereen. Lisäksi mainitaan keräyksen alkavan joustavasti kuusien ilmestyessä jätepisteille.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 3 ja 5 ovat keskenään yhteneviä joulukuusien keräykseen liittyen. Lähde 4 käsittelee energiansäästölamppuja, eikä se liity aiheeseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, sillä sen sisältämät tiedot vastaavat muiden lähteiden tietoja. Se on kuitenkin vain lyhyt tiivistelmä, josta puuttuvat käytännön ohjeet kuusien sijoittelusta."
+    }
+  }
+}

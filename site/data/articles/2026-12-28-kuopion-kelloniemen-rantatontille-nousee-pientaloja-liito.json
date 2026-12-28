@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-kuopion-kelloniemen-rantatontille-nousee-pientaloja-liito",
+  "title": "Kuopion Kelloniemen rantatontille nousee pientaloja liito-oravien huomioimalla suunnittelulla",
+  "summary": "Ragent osakeyhtiö on hankkinut lähes kolmen hehtaarin kokoisen, pitkään myynnissä olleen rantatontin Kuopion Kelloniemestä Kallaveden rannalta. Entisen kauppapuutarhan paikalle rakennetaan yksilöllisiä omakotitaloja ja rivitaloja hyödyntäen 7 000 neliömetrin rakennusoikeutta. Myyntiprosessia hidasti vuonna 2022 tehty liito-oravahavainto, minkä vuoksi uusi omistaja suunnittelee aluetta yhteistyössä kaupungin kanssa varmistaakseen eläinten lisääntymis- ja levähdyspaikkojen säilymisen. Myyjänä toiminut perikunta on tyytyväinen siihen, että alueen hylätyt rakennukset puretaan ja tontti siistiytyy.",
+  "created_at": "2026-12-28T05:06:56Z",
+  "date": "2026-12-28",
+  "time": "06:25",
+  "published_at": "2026-12-28T06:25:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_74917853.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "06:25",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3291598221&src=rss",
+      "text": "Pitkään myynnissä ollut rantatontti on saanut uuden omistajan Kuopion Kelloniemessä. Paikalla toimi vuosikymmenien ajan puutarha-alan yritys.\nUusi omistaja Ragent osakeyhtiö aikoo rakentaa tontille asiakkailleen yksilöllisesti suunniteltuja omakoti- ja rivitaloja.\nVajaan kolmen hehtaarin kokoisen tontin myymisessä on ollut haasteita, koska alueella on havaittu liito-oravia.\nTontin myyntiä hoiti Suomen toimitila-asiantuntijat. Yrityksen toimitusjohtaja Jorma Muhojoki kertoo, että aikaa kului muun muassa sen selvittämiseen, kuinka liito-oravahavainto vaikuttaa tontin käyttöön.\n– Saimme tiedon liito-oravista kesken myyntineuvottelujen vuonna 2022.\nTontilla on rakennusoikeutta 7 000 neliömetriä.\nRagentin toimitusjohtaja Jani Makkonen kertoo, että liito-oravan lisääntymis- ja levähdyspaikat kulkuyhteyksineen otetaan huomioon alueen suunnittelussa yhteistyössä kaupungin kanssa.\nKauppapuutarha oli Olli Räsäsen lapsuudenkoti. Sen toiminta loppui 1990-luvulla.\nRäsänen kertoo, että tontilla oli useita rakennuksia, joista osa on nyt purettu. Vielä pystyssä olevassa omakotitalossa ei ole asunut kukaan 15 vuoteen. Tontille ei ole sähkö- ja vesiliittymiä.\nRäsänen edustaa tontin myynyttä perikuntaa. Perikunta on tyytyväinen, että huonokuntoiset ja ilkivallan kohteeksi joutuneet rakennukset puretaan ja alue siistiytyy uuden omistajan myötä.",
+      "original_title": "Jo lähes umpeenkasvanut rantatontti sai uuden omistajan Kuopiossa – Kallaveden rannalle nousee pientaloja (Yle)",
+      "file": "highfipohjoissavo_2026-12-28_74917853.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kiinteistökaupasta ja tulevasta rakennushankkeesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kiinteistökaupasta ja tulevasta rakennushankkeesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "List of TCP and UDP port numbers",
+        "url": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers"
+      },
+      {
+        "title": "Anno 1696",
+        "url": "https://en.wikipedia.org/wiki/Anno_1696"
+      },
+      {
+        "title": "Päivi Räsänen",
+        "url": "https://en.wikipedia.org/wiki/P%C3%A4ivi_R%C3%A4s%C3%A4nen"
+      },
+      {
+        "title": "Kallavesi",
+        "url": "https://en.wikipedia.org/wiki/Kallavesi"
+      },
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      },
+      {
+        "title": "Espoo",
+        "url": "https://en.wikipedia.org/wiki/Espoo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ragent osakeyhtiö on ostanut rantatontin Kuopion Kelloniemestä.",
+        "Tontin koko on vajaa kolme hehtaaria ja siellä on 7 000 neliömetrin rakennusoikeus.",
+        "Alueella on havaittu liito-oravia, mikä on vaikuttanut tontin myyntiprosessiin.",
+        "Tontilla on omakotitalo, jossa ei ole asuttu 15 vuoteen, eikä tontilla ole sähkö- ja vesiliittymiä.",
+        "Tontilla toiminut kauppapuutarhan toiminta loppui 1990-luvulla."
+      ],
+      "queries": [
+        "Ragent osakeyhtiö Kuopio Kelloniemi tontti",
+        "Kelloniemi Kuopio rakennusoikeus 7000 neliömetriä",
+        "Kelloniemi Kuopio liito-oravat rakentaminen",
+        "Ragent osakeyhtiö Kuopio rantatontti"
+      ],
+      "results": [
+        {
+          "title": "Unelmiesi omakotitalo | Ragent Oy",
+          "url": "https://www.ragent.fi/",
+          "snippet": "Ragent Oy tarjoaa nykyaikaisia ja tyylikkäitä asumisen ratkaisuja Siilinjärven ja Kuopion alueella. Katso myynnissä olevat omakotitalot sivuiltamme!"
+        },
+        {
+          "title": "Ragent - yritystiedot, päättäjät, taloustiedot | FinderTontit - Ragent OyJo lähes umpeenkasvanut rantatontti sai uuden omistajan ...Ragent Oy - Rekisteritiedot | Suomen Asiakastieto OyRagent Oy - yritystiedot, Y-tunnus ja päättäjätRagent Oy | Yritys- ja taloustiedot | Kauppalehti yrityshaku",
+          "url": "https://www.finder.fi/Rakennusliike/Ragent+Oy/Kuopio/yhteystiedot/3578695",
+          "snippet": "Ragent Oy on perustettu vuonna 2021. Se on osakeyhtiö, jonka kotipaikka on Kuopio, ja pääasiallinen toimiala Rakennusliike. Yhtiön Ragent Oy liikevaihto oli 1,99 miljoonaa ja tilikauden tulos 157 tuhatta. Liikevaihto nousi 104,2%. Liikevoittoprosentti oli 7,9%. Siilinjärven Haapämäen uudella II-vaiheen alueella sijaitseva etelään päin oleva ja metsään rajoittuva, suojaisa tontti. Uudelle alueelle on mahdollista aloittaa rakentaminen keväällä 2027. Toimimalla pian voit päästä uuteen uuteen kotiin"
+        },
+        {
+          "title": "Tontit - Ragent Oy",
+          "url": "https://www.ragent.fi/tontit",
+          "snippet": "Siilinjärven Haapämäen uudella II-vaiheen alueella sijaitseva etelään päin oleva ja metsään rajoittuva, suojaisa tontti. Uudelle alueelle on mahdollista aloittaa rakentaminen keväällä 2027. Toimimalla pian voit päästä uuteen uuteen kotiin jouluksi 2027!"
+        },
+        {
+          "title": "Jo lähes umpeenkasvanut rantatontti sai uuden omistajan ...",
+          "url": "https://yle.fi/a/74-20263887",
+          "snippet": "5 hours ago · Tontin myyntiä hidasti alueella tehty liito-oravahavainto. Kuuntele juttu 1:47 Pitkään myynnissä ollut rantatontti on saanut uuden omistajan Kuopion Kelloniemessä. Paikalla toimi vuosikymmenien ajan puutarha-alan yritys. Uusi omistaja Ragent osakeyhtiö aikoo rakentaa tontille asiakkailleen ..."
+        },
+        {
+          "title": "Ragent Oy - Rekisteritiedot | Suomen Asiakastieto Oy",
+          "url": "https://www.asiakastieto.fi/yritykset/fi/ragent-oy/32023987/rekisteritiedot",
+          "snippet": "Yrityksen Ragent Oy (3202398-7) yritystiedot, päättäjät, työntekijämäärä ja taloustiedot, kuten liikevaihto ja tulos."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähde 4 tukee lähes kaikkia artikkelin keskeisiä väitteitä: rantatontin sijaintia Kuopion Kelloniemessä, entistä puutarha-alan yritystä, uutta omistajaa (Ragent Oy), suunnitelmia pientalojen rakentamisesta sekä liito-oravahavainnon aiheuttamaa viivästystä myynnissä.\n\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa.\n\n3. **Puuttuvat tiedot:** Muut lähteet (1–3 ja 5) keskittyvät Ragent Oy:n yritystietoihin ja muihin kohteisiin (kuten Siilinjärven Haapämäkeen), joita alkuperäinen artikkeli ei mainitse. Alkuperäisessä artikkelissa on puolestaan paljon yksityiskohtia (kuten rakennusoikeus, Olli Räsänen ja tontin kunto), joita muista lähteistä ei löydy.\n\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä. Lähde 4 on selvästi sama uutinen tai sen tiivistelmä, kun taas lähteet 1, 2, 3 ja 5 ovat yritystietoja ja markkinointimateriaalia, jotka vahvistavat Ragent Oy:n toimialan ja sijainnin.\n\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen tiedot täsmäävät täysin uutislyhenteeseen (Lähde 4) ja yritystiedot (Lähde 2 ja 5) vahvistavat ostajan olevan toiminnassa oleva rakennusliike."
+    }
+  }
+}

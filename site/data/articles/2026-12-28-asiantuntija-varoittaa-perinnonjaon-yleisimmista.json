@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-asiantuntija-varoittaa-perinnonjaon-yleisimmista",
+  "title": "Asiantuntija varoittaa perinnönjaon yleisimmistä virheistä ja testamentin loukkaavista pykälöistä",
+  "summary": "Iltalehden artikkelissa asiantuntija Mirjami Saarinen analysoi perinnönjaon kriittisiä kohtia ja varoittaa testamentteihin liittyvistä virheistä, jotka voivat loukata perillisiä. Jutussa käsitellään muun muassa perillisten oikeutta erityiseen hyvitykseen sekä mahdollisia verotuksellisia ansoja ja lesken oikeuksia, joiden huomiotta jättäminen voi johtaa taloudellisiin menetyksiin tai oikeudellisiin kiistoihin.",
+  "created_at": "2026-12-28T05:08:06Z",
+  "date": "2026-12-28",
+  "time": "06:15",
+  "published_at": "2026-12-28T06:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_5abdd31b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "06:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291595702&src=rss",
+      "text": "Kotimaa Pahin virhe perinnönjaossa Testamenttiin liittyy pykälä, joka voi tulla monelle yllätyksenä. Harva tietää myöskään, että joku perillisistä voi saada erityistä hyvitystä. Asiantuntija sanoo, mikä on pahin virhe perinnönjaossa. Mirjami Saarinen Tänään klo 6:09 Lue myös Harva tietää, että perintöveroa ei ole pakko maksaa, kun lasku tulee – Verottaja ei mainosta tätä konstia Kotimaa26.12. 6:00 Moni tekee kohtalokkaan virheen, kun läheinen kuolee – Iso lasku uhkaa Kotimaa8.8. 9:00 Perinnössä piilee kauhea ansa – Seurauksena kaksinkertainen verotus Kotimaa13.7. 6:00 Olet pulassa, jos et tajua tätä lesken oikeutta – Edes testamentti ei auta: ”Selkeä laki” Kotimaa9.7. 10:00 Valtaosa suomalaisista saa kuusikymppisenä tililleen noin 15 000 euroa – Silloin moni tekee yhden ja saman typerän virheen Kotimaa2.4. 6:03",
+      "original_title": "Tämä on pahin virhe perinnönjaossa: ”Se selvästi loukkaa perillisiä” (Iltalehti)",
+      "file": "highfikotimaa_2026-12-28_5abdd31b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on asiantuntijaan perustuva informatiivinen uutisartikkeli, joka raportoi faktuaalisista oikeudellisista seikoista perinnönjaossa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on asiantuntijaan perustuva informatiivinen uutisartikkeli, joka raportoi faktuaalisista oikeudellisista seikoista perinnönjaossa."
+    },
+    "wikipedia": [
+      {
+        "title": "Se Wsi Testamenti",
+        "url": "https://en.wikipedia.org/wiki/Se_Wsi_Testamenti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Testamenttiin liittyy pykälä, joka voi tulla monelle yllätyksenä.",
+        "Joku perillisistä voi saada erityistä hyvitystä perinnönjaossa.",
+        "Perintöveroa ei ole pakko maksaa heti, kun lasku tulee.",
+        "Valtaosa suomalaisista saa kuusikymppisenä tililleen noin 15 000 euroa."
+      ],
+      "queries": [
+        "testamentin yllättävät pykälät perintöoikeus",
+        "erityinen hyvitys perinnönjaossa",
+        "perintöveron maksutapa ja maksuaika",
+        "suomalaisten 60-vuotiaiden saatavat 15 000 euroa"
+      ],
+      "results": [
+        {
+          "title": "TYÖHYVITYS - Hyvitys osakkaalle perittävän hyväksi tehdystä ...",
+          "url": "https://urtti.fi/tyohyvitys-hyvitys-osakkaalle-perittavan-hyvaksi-tehdysta-tyosta/",
+          "snippet": "Mar 27, 2026 · Työhyvitysvaatimus tulee usein vastaan perinnönjaossa. Työhyvityksen suorittamiselle on laissa säädetyt edellytykset, joihin kannattaa tutustua etukäteen. Hyvitys ei ole pesän velkaa, eikä saajalleen palkkaa, eikä sen saaminen ole itsestään selvää."
+        },
+        {
+          "title": "Hyvitys kuolinpesästä perittävän hyväksi tehdyn työn ...",
+          "url": "https://laki24.fi/perimysleski-hyvityskuolinpesasta/",
+          "snippet": "Hyvitystä on erikseen viimeistään perinnönjaossa vaadittava. Hyvitystä on oikeus vaatia enintään viideltä vuodelta, ei kuitenkaan työstä, joka on tehty aikaisemmin kuin kymmenen vuotta ennen perittävän kuolemaa. Hyvitys suoritetaan kertakaikkisena korvauksena."
+        },
+        {
+          "title": "Ennakkoperinnön huomioiminen perinnönjaossa - Minilex",
+          "url": "https://www.minilex.fi/a/ennakkoperinnön-huomioiminen-perinnönjaossa",
+          "snippet": "Ennakkoperintönä saatu omaisuus tulee perinnönjaossa arvostaa siihen arvoon, joka sillä oli, kun perillinen sen vastaanotti. Vastaanottohetken mukaisesta arvosta voidaan poiketa vain erityisten syiden takia."
+        },
+        {
+          "title": "KKO:1996:118 | 7.10.1996 | Ennakkopäätökset - Finlex",
+          "url": "https://finlex.fi/fi/oikeuskaytanto/korkein-oikeus/ennakkopaatokset/1996/118",
+          "snippet": "Sep 7, 1994 · Työhyvitys suoritetaan saajalleen perinnönjaossa kuolinpesän varoista. Kuolinpesän ja työhyvityksen saajana olevan perillisen välillä ei ole sellaista velkasuhdetta, että työhyvitystä voitaisiin pitää korkolain 1 §:n 1 momentissa tarkoitettuna rahavelkana, jolle olisi maksettava viivästyskorkoa."
+        },
+        {
+          "title": "Perillisen oikeus hyvitykseen - Minilex",
+          "url": "https://www.minilex.fi/a/perillisen-oikeus-hyvitykseen",
+          "snippet": "Hyvitystä on vaadittava viimeistään perinnönjaossa. Lakimies osaa parhaiten auttaa hyvitykseen liittyvissä asioissa ja kysymyksissä. Tämän vuoksi kannattaakin kääntyä ammattilaisen puoleen, mikäli hyvitykseen liittyvät seikat askarruttavat."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet 1, 2 ja 5 tukevat väittämää siitä, että perillinen voi saada erityistä hyvitystä (työhyvitys) perinnönjaossa.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa ei esitetä konkreettisia väitteitä, jotka olisivat ristiriidassa lähteiden kanssa, sillä teksti on luonteeltaan houkuttelutyylinen (clickbait) ja jättää yksityiskohdat lukion taakse.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse työhyvityksen tarkkoja ehtoja, kuten viiden vuoden vaatimusaikaa (Lähde 2) tai sitä, ettei kyseessä ole palkka tai pesän velka (Lähde 1). Se ei myöskään määrittele, mikä on mainittu \"pahin virhe\".\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat keskenään yhteneviä ja käsittelevät työhyvitystä. Lähde 3 käsittelee eri aihetta (ennakkoperintö), mutta ei ole ristiriidassa muiden kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava tiedonlähde**. Se on tyypillinen clickbait-teksti, joka käyttää dramaattisia ilmaisuja (\"pahin virhe\", \"kohtalokas virhe\", \"kauhea ansa\") herättääkseen huomiota, mutta ei tarjoa itse tekstissä mitään faktatietoa tai asiantuntijan perusteluja. Se toimii vain linkkilistana muihin artikkeleihin."
+    }
+  }
+}

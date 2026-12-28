@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-leppavirralla-kysytaan-mielipiteita-vesileppiksen",
+  "title": "Leppävirralla kysytään mielipiteitä Vesileppiksen hiihtotunnelin tulevaisuudesta",
+  "summary": "Leppävirralla pohditaan Vesileppiksen hiihtotunnelin käyttötarkoitusta, ja vaihtoehtoina on muun muassa tunnelin muuttaminen datakeskukseksi. Soisalon Seutu on julkaissut lukijakyselyn, jolla kartoitetaan asukkaiden mielipiteitä siitä, mitä maanalaiselle hiihtoareenalle tulisi tehdä.",
+  "created_at": "2026-12-28T05:13:53Z",
+  "date": "2026-12-28",
+  "time": "04:00",
+  "published_at": "2026-12-28T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_b1dbd321.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291593705&src=rss",
+      "text": "Kysely | Hiihtoputki vai datakeskus vai jotain ihan muuta? Kerro mielipiteesi\nLeppävirralla pohditaan Vesileppiksen hiihtotunnelin muuttamista datakeskukseksi. Soisalon Seutu kysyy nyt lukijoiltaan, mitä maanalaiselle hiihtoareenalle pitäisi tehdä. Vastaa kyselyyn ja kerro mielipiteesi!",
+      "original_title": "Kysely | Hiihtoputki vai datakeskus vai jotain ihan muuta? Kerro mielipiteesi (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-28_b1dbd321.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote, joka raportoi käynnissä olevasta kyselystä ja kehottaa lukijoita osallistumaan siihen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote, joka raportoi käynnissä olevasta kyselystä ja kehottaa lukijoita osallistumaan siihen."
+    },
+    "wikipedia": [
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      },
+      {
+        "title": "Nummela (Vihti)",
+        "url": "https://en.wikipedia.org/wiki/Nummela_(Vihti)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Leppävirralla pohditaan Vesileppiksen hiihtotunnelin muuttamista datakeskukseksi.",
+        "Soisalon Seutu on järjestänyt lukijoilleen kyselyn siitä, mitä maanalaiselle hiihtoareenalle pitäisi tehdä."
+      ],
+      "queries": [
+        "Vesileppiksen hiihtotunneli datakeskus",
+        "Soisalon Seutu kysely hiihtoareena Leppävirta"
+      ],
+      "results": [
+        {
+          "title": "Kysely | Hiihtoputki vai datakeskus vai jotain ihan muuta ...",
+          "url": "https://www.soisalonseutu.fi/incoming/10060457",
+          "snippet": "5 hours ago · Kysely | Hiihtoputki vai datakeskus vai jotain ihan muuta? Kerro mielipiteesi Voisiko datakeskus sijoittua näihin tiloihin? Antti Aho Leppävirralla pohditaan Vesileppiksen hiihtotunnelin muuttamista datakeskukseksi. Soisalon Seutu kysyy nyt lukijoiltaan, mitä maanalaiselle hiihtoareenalle pitäisi tehdä. Vastaa kyselyyn ja kerro ..."
+        },
+        {
+          "title": "Leppävirta - Soisalon Seutu",
+          "url": "https://www.soisalonseutu.fi/aihe/Leppävirta",
+          "snippet": "5 days ago · Yllätyssuunnitelma Leppävirralla: Datakeskus hiihtoputkeen? Leppävirta – täältä löydät kaikki aiheeseen liittyvät juttumme."
+        },
+        {
+          "title": "Soisalon Seutu - FacebookHiihtoareena - Visit LeppävirtaHiihtoputki Leppävirralla | Hiihtoareena – VesileppisSoisalon Ampumahiihtäjät | Leppävirta - FacebookSOISALON SEUTU - Updated November 2024 - Savonkatu 32 ... - Yelp",
+          "url": "https://www.facebook.com/soisalonseutu/",
+          "snippet": "23 hours ago · Soisalon Seudun seuraava paperilehti ilmestyy loppiaisen jälkeen. Uutiset eivät kuitenkaan pidä joululomaa, sillä verkkosisältöjä julkaistaan päivittäin myös pyhien aikana. Hiihtoladun pituus on noin 1,1 km, ja Areenan lämpötila vaihtelee –1- –5 ˚C vuodenajasta riippuen. Hiihtoareenasta löytyvät ladut perinteisen ja vapaan tyylin hiihtäjille. Siellä on mahdollista myös potkukelkkailla ja harrastaa ampumahiihtoa. Sport & Spa Hotel Vesileppis. Dec 6, 2026 · Hiihtoareena tuo lumen ha"
+        },
+        {
+          "title": "Hiihtoareena - Visit Leppävirta",
+          "url": "https://visitleppavirta.fi/fi/palvelu/hiihtoareena",
+          "snippet": "Hiihtoladun pituus on noin 1,1 km, ja Areenan lämpötila vaihtelee –1- –5 ˚C vuodenajasta riippuen. Hiihtoareenasta löytyvät ladut perinteisen ja vapaan tyylin hiihtäjille. Siellä on mahdollista myös potkukelkkailla ja harrastaa ampumahiihtoa. Sport & Spa Hotel Vesileppis."
+        },
+        {
+          "title": "Hiihtoputki Leppävirralla | Hiihtoareena – Vesileppis",
+          "url": "https://www.vesileppis.fi/hiihtoareena/",
+          "snippet": "Dec 6, 2026 · Hiihtoareena tuo lumen harjoitteluun silloin, kun ulkolatu ei ole vaihtoehto alkusyksystä. Seurat, joukkueet ja yksittäiset hiihtäjät voivat suunnitella harjoittelunsa oman aikataulunsa mukaan ilman riippuvuutta säästä tai luonnonlumesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat suoraan väittämää siitä, että Leppävirralla pohditaan Vesileppiksen hiihtotunnelin muuttamista datakeskukseksi ja että Soisalon Seutu on järjestänyt aiheesta kyselyn.\n2. **Ristiriidat:** Lähteiden välillä ei ole ristiriitoja.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt kyselykutsu. Muut lähteet (3, 4, 5) tarjoavat taustatietoa hiihtoareenasta: ladun pituus on noin 1,1 km, lämpötila –1...–5 °C ja se palvelee eri hiihtotyylejä sekä potkukelkkausta.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähteet 1 ja 2 keskittyvät ajankohtaiseen datakeskus-keskusteluun, kun taas lähteet 3–5 kuvaavat kohteen nykyistä käyttöä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä Soisalon Seudun julkaisemasta kyselystä, mikä vahvistuu muista verkkolähteistä.\n\n**Yhteenveto:** Artikkeli on faktuaalisesti oikein ja vastaa muiden lähteiden tietoja."
+    }
+  }
+}
