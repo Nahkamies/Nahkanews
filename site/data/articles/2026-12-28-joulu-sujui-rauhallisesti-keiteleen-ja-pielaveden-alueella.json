@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-joulu-sujui-rauhallisesti-keiteleen-ja-pielaveden-alueella",
+  "title": "Joulu sujui rauhallisesti Keiteleen ja Pielaveden alueella",
+  "summary": "Pelastuslaitoksen mukaan joulun seutu on kulkenut Keiteleellä ja Pielavedellä melko mallikkaasti. Alueen tieliikenne työllisti pelastuslaitosta jonkin verran, ja joulun aikana tapahtui myös ulosajoja.",
+  "created_at": "2026-12-28T13:13:45Z",
+  "date": "2026-12-28",
+  "time": "12:30",
+  "published_at": "2026-12-28T12:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_eba6743a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "12:30",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3291714753&src=rss",
+      "text": "Keiteleen ja Pielaveden alueella joulu sujui rauhallisesti, tieliikenne hiukan työllisti Ulosajoilta ei vältytty Keiteleen ja Pielaveden alueella joulun seutuun. Kuvituskuva. Mikko Makkonen Elisa Nuutinen Tänään 14:30 Joulun seutu on sujunut pelastuslaitoksen näkökulmasta Keiteleellä ja Pielavedellä melko mallikkaasti. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Keiteleen ja Pielaveden alueella joulu sujui rauhallisesti, tieliikenne hiukan työllisti (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-28_eba6743a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti pelastuslaitoksen toiminnasta joulun aikana.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti pelastuslaitoksen toiminnasta joulun aikana."
+    },
+    "wikipedia": [
+      {
+        "title": "Lake Keitele",
+        "url": "https://en.wikipedia.org/wiki/Lake_Keitele"
+      },
+      {
+        "title": "Pielavesi",
+        "url": "https://en.wikipedia.org/wiki/Pielavesi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Keiteleen ja Pielaveden alueella joulu sujui pelastuslaitoksen näkökulmasta melko mallikkaasti.",
+        "Tieliikenne työllisti pelastuslaitosta hiukan.",
+        "Alueella tapahtui ulosajoja joulun seutuun."
+      ],
+      "queries": [
+        "Keitele Pielavesi pelastuslaitos joulu raportti",
+        "Keitele Pielavesi tieliikenneonnettomuudet joulu",
+        "Keitele Pielavesi ulosajot joulun seutu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

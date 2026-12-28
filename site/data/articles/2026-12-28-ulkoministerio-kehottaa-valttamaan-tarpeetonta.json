@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-ulkoministerio-kehottaa-valttamaan-tarpeetonta",
+  "title": "Ulkoministeriö kehottaa välttämään tarpeetonta matkustamista Kuubaan turvallisuustilanteen heikentyessä",
+  "summary": "Suomen ulkoministeriö varoittaa maanantaina Kuuban heikentyneestä turvallisuustilanteesta ja kehottaa välttämään tarpeetonta matkustamista maahan. Tilanne on kiristynyt Yhdysvaltain tekemän täsmäiskun jälkeen Havannassa, ja EU:n lentoturvallisuusvirasto on kehottanut lentoyhtiöitä välttämään Kuuban ilmatilaa. Maassa kärsitään vakavasta energiakriisistä, joka aiheuttaa pitkiä sähkökatkoksia sekä häiriöitä tietoliikenteessä ja veden saatavuudessa. Matkustusilmoitusten perusteella Kuubassa on noin kymmenen suomalaista, mutta kenenkään ei tiedetä olevan tällä hetkellä avun tarpeessa.",
+  "created_at": "2026-12-28T13:08:42Z",
+  "date": "2026-12-28",
+  "time": "14:25",
+  "published_at": "2026-12-28T14:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_459047de.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "14:25",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3291712296&src=rss",
+      "text": "Ulkoministeriö kehottaa välttämään tarpeetonta matkustamista Kuubaan.\n– Turvallisuustilanne Kuubassa on heikentynyt, ja tilanteessa voi tapahtua nopeita muutoksia ilman ennakkovaroitusta, kertoo ulkoministeriö maanantaina aamupäivällä päivittämässään viestissä verkkosivuilla.\nAlueella on ulkoministeriön mukaan varauduttava häiriöihin lentoliikenteessä ja tietoliikenneyhteyksissä. Euroopan unionin lentoturvallisuusvirasto kehotti maanantaina lentoyhtiöitä välttämään Kuuban ilmatilassa liikkumista.\nSuomen ulkoministeriön mukaan Kuubassa on tällä hetkellä matkustusilmoitusten perusteella noin kymmenen suomalaista. Ulkoministeriö kertoi IS:lle, että sen tiedossa ei ole, että kukaan suomalaisista olisi parhaillaan avun tarpeessa.\nOn mahdollista, että Kuubassa on myös suomalaisia, jotka eivät ole tehneet ulkoministeriölle matkustusilmoitusta.\nYhdysvaltain presidentti Donald Trump kertoi maanantaina, että Yhdysvallat teki ”täsmäiskun” Kuuban Havannaan.\nTrump perusteli iskua turvallisuusuhalla Yhdysvalloille.\nMaiden välit ovat jo aiemmin kiristyneet, kun Yhdysvallat on kiristänyt kauppasaartoaan. Tammikuussa Trump asetti Kuuban öljysaartoon.\nKuuba onkin jo pidempään kärvistellyt energiapulan ja humanitäärisen kriisin partaalla.\n– Vakava energiakriisi näkyy pitkäkestoisina ja jatkuvina sähkökatkoksina. Paikoittain katkokset voivat kestää yli vuorokauden, kertoo myös ulkoministeriö verkkosivuillaan.\nLisäksi muun muassa juoksevan veden saatavuus on voinut keskeytyä, ja puhelin- ja internetyhteyksien häiriöt ovat voineet vaikeuttaa avunsaantia hätätilanteessa.",
+      "original_title": "Ulkoministeriöltä varoitus Kuubaan matkustamisesta (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-28_459047de.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ulkoministeriön varoituksesta sekä tilanteen taustoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ulkoministeriön varoituksesta sekä tilanteen taustoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Havana (disambiguation)",
+        "url": "https://en.wikipedia.org/wiki/Havana_(disambiguation)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ulkoministeriö kehottaa välttämään tarpeetonta matkustamista Kuubaan.",
+        "Euroopan unionin lentoturvallisuusvirasto kehotti lentoyhtiöitä välttämään Kuuban ilmatilassa liikkumista.",
+        "Kuubassa on matkustusilmoitusten perusteella noin kymmenen suomalaista.",
+        "Donald Trump ilmoitti Yhdysvaltojen tehneen täsmäiskun Kuuban Havannaan.",
+        "Donald Trump asetti Kuuban öljysaartoon tammikuussa."
+      ],
+      "queries": [
+        "Ulkoministeriö matkustusvaroitus Kuuba",
+        "EASA Cuba airspace warning",
+        "suomalaiset Kuubassa matkustusilmoitukset",
+        "Donald Trump US precision strike Havana Cuba",
+        "Donald Trump Cuba oil blockade January"
+      ],
+      "results": [
+        {
+          "title": "Kuuba: matkustustiedote - Ulkoministeriö",
+          "url": "https://um.fi/matkustustiedote/-/c/CU",
+          "snippet": "5 days ago · Kuubassa esiintyy hyttysten levittämiä virustauteja, kuten denguekuumetta ja chikungunyaa. Hyttysten pistoilta kannattaa suojautua peittävillä, vaaleilla vaatteilla ja käyttämällä hyttyskarkotteita ja -verkkoa."
+        },
+        {
+          "title": "matkustusilmoitus.fi - Etusivu",
+          "url": "https://matkustusilmoitus.fi/public_html?command=browse",
+          "snippet": "Matkustusilmoitus on palvelu, jossa ulkomaille matkustavat suomalaiset ja Suomessa pysyvästi asuvat ulkomaalaiset voivat antaa matka- ja yhteystietonsa ulkoministeriölle. Myös ulkomaille muuttavat tai jo ulkomailla asuvat suomalaiset voivat ilmoittaa yhteystietonsa palvelun kautta."
+        },
+        {
+          "title": "Matkustusilmoitus - Ulkoministeriö",
+          "url": "https://um.fi/matkustusilmoitus",
+          "snippet": "Ulkomaille ja erityisesti riskialttiille alueelle matkustavalle suosittelemme matkustusilmoituksen tekemistä matkustusilmoitus.fi-palvelussa. Kun teet matkustusilmoituksen, saamme sinuun yhteyden matkallasi, jos turvallisuustilanne niin vaatii."
+        },
+        {
+          "title": "Kuuba: matkustustiedote - Suomi ulkomailla: Kuuba",
+          "url": "https://finlandabroad.fi/web/cub/matkustustiedotteet",
+          "snippet": "Nov 3, 2026 · Tee matkustusilmoitus osoitteessa https://matkustusilmoitus.fi/ Kuuban poliittinen tilanne on vakaa ja Kuuba on suhteellisen turvallinen matkustuskohde. Kuuban yleiset hätänumerot: poliisi 106, ambulanssi 104, palokunta 105."
+        },
+        {
+          "title": "Etusivu - Suomi ulkomailla: Kuuba",
+          "url": "https://finlandabroad.fi/web/cub/etusivu",
+          "snippet": "5 days ago · Sen avulla ulkoministeriö voi saada sinuun yhteyden kriisin tai hätätilanteen sattuessa. Tee matkustusilmoitus. Ulkomailla hädässä olevien suomalaisten avustaminen. Ei viisumitiedusteluja, v iisumiasia ei ole päivystysasia. Puhelut tallennetaan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat ainoastaan yleistä tietoa matkustusilmoitusten tarkoituksesta ja niiden tekemisen suosituksesta.\n2. **Ristiriidassa olevat väittämät:** Artikkeli on jyrkässä ristiriidassa Lähdkeen 4 kanssa. Artikkeli väittää turvallisuustilanteen heikentyneen ja kehottaa välttämään matkustamista, kun taas Lähde 4 toteaa poliittisen tilanteen olevan vakaa ja maan olevan suhteellisen turvallinen kohde. Myöskään lähteet eivät vahvista väitteitä Yhdysvaltojen ”täsmäiskusta”, lentokieltojen tai energiakriisin aiheuttamista sähkökatkoksista.\n3. **Puuttuvat tiedot:** Lähteissä mainitaan terveysriskit (denguekuume, chikungunya) ja hätänumerot, joita artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään johdonmukaisia ja keskittyvät rutiininomaisiin matkustustiedotteisiin ja hallinnollisiin ohjeisiin.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se sisältää vakavia väitteitä sotilaallisista iskuista ja kriiseistä, joita viralliset lähteet eivät vahvista. Teksti vaikuttaa joko vanhentuneelta, virheelliseltä tai täysin keksityltä (hallusinaatio), sillä se ristii suoraan ulkoministeriön nykyisen tiedotteen kanssa."
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-baswaren-tietomurto-paljasti-hyvinvointialueiden-laskutus",
+  "title": "Baswaren tietomurto paljasti hyvinvointialueiden laskutus- ja toimittajatietoja",
+  "summary": "Ohjelmistoyhtiö Basware ilmoitti jouluaaton aattona joutuneensa tietomurron kohteeksi, mikä vaikuttaa useisiin kuntiin, yrityksiin ja hyvinvointialueisiin. Maanantaina julkistettujen tietojen mukaan ulkopuolisten haltuun on päätynyt ainakin Kanta-Hämeen ja Etelä-Karjalan hyvinvointialueiden laskutus- ja toimittajatietoja. Kanta-Hämeen alueen mukaan vuoto voi sisältää myös henkilötietoja sisältäviä laskujen kuvia ja liitteitä. Hyvinvointialueet selvittävät murron vaikutuksia, ja Etelä-Karjalan alue on varoittanut yhteistyökumppaneitaan mahdollisista huijauslaskuista ja tietojenkalastelusta.",
+  "created_at": "2026-12-28T13:11:20Z",
+  "date": "2026-12-28",
+  "time": "14:03",
+  "published_at": "2026-12-28T14:03:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-28_cf46cb14.txt",
+    "highfikotimaa_2026-12-28_680126b3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "14:03",
+      "url": "https://high.fi/rd.cfm?rid=1583&sid=3291706779&src=rss",
+      "text": "Kotimaa\n28.12.2026 12:03 ・ Päivitetty: 28.12.2026 12:03\nBaswaren tietomurrossa hyvinvointialueiden laskutus- ja toimittajatietoja päätyi ulkopuolisille\nAlustavien tietojen mukaan ohjelmistoyhtiö Baswareen kohdistuneen tietomurron yhteydessä ulkopuolisten haltuun on päätynyt ainakin Kanta-Hämeen ja Etelä-Karjalan hyvinvointialueiden laskutus- ja toimittajatietoja. Hyvinvointialueet kertoivat asiasta maanantaina.\nKanta-Hämeen hyvinvointialueen mukaan vuoto saattaa sisältää myös laskujen kuvia ja liitteitä, jotka sisältävät henkilötietoja. Vielä ei ole yksilöity, mitä hyvinvointialueen tietoja on mahdollisesti päätynyt ulkopuolisten haltuun.\nHyvinvointialueet kertovat jatkavansa murron vaikutusten selvittämistä. Etelä-Karjalan hyvinvointialue kehottaa yhteistyökumppaneitaan valppauteen mahdollisten tietojenkalasteluviestien ja huijauslaskujen varalta.\nSuomalainen yritysten laskuja käsittelevä Basware ilmoitti jouluaaton aattona joutuneensa tietomurron kohteeksi. Murto koskee monia yrityksiä, hyvinvointialueita ja kuntia.\nKommentit\nArtikkeleita voi kommentoida yhden vuorokauden ajan julkaisuhetkestä. Kirjoita asiallisesti ja muita kunnioittaen. Ylläpito pidättää oikeuden poistaa sopimattomat viestit ja estää kirjoittajaa kommentoimasta.",
+      "original_title": "Baswaren tietomurrossa hyvinvointialueiden laskutus- ja toimittajatietoja päätyi ulkopuolisille (Demokraatti.fi)",
+      "file": "highfikotimaa_2026-12-28_cf46cb14.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "14:03",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3291709157&src=rss",
+      "text": "Baswaren tietomurrossa ulkopuolisille päätyi laskutus- ja toimittajatietoja, hyvinvointialueet kertovat\nAlustavien tietojen mukaan ohjelmistoyhtiö Baswareen kohdistuneen tietomurron yhteydessä ulkopuolisten haltuun on päätynyt ainakin Kanta-Hämeen ja Etelä-Karjalan hyvinvointialueiden laskutus- ja toimittajatietoja. Hyvinvointialueet kertoivat asiasta maanantaina.\nKanta-Hämeen hyvinvointialueen mukaan vuoto saattaa sisältää myös laskujen kuvia ja liitteitä, jotka sisältävät henkilötietoja. Vielä ei ole yksilöity, mitä hyvinvointialueen tietoja on mahdollisesti päätynyt ulkopuolisten haltuun.\nHyvinvointialueet kertovat jatkavansa murron vaikutusten selvittämistä. Etelä-Karjalan hyvinvointialue kehottaa yhteistyökumppaneitaan valppauteen mahdollisten tietojenkalasteluviestien ja huijauslaskujen varalta.\nSuomalainen yritysten laskuja käsittelevä Basware ilmoitti jouluaaton aattona joutuneensa tietomurron kohteeksi. Murto koskee monia yrityksiä, hyvinvointialueita ja kuntia.",
+      "original_title": "Baswaren tietomurrossa ulkopuolisille päätyi laskutus- ja toimittajatietoja, hyvinvointialueet kertovat (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-28_680126b3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi tietomurrosta ja se perustuu suoraan lähteiden (hyvinvointialueet ja Basware) antamiin tietoihin ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi tietomurrosta ja se perustuu suoraan lähteiden (hyvinvointialueet ja Basware) antamiin tietoihin ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Basware",
+        "url": "https://en.wikipedia.org/wiki/Basware"
+      },
+      {
+        "title": "Extortion",
+        "url": "https://en.wikipedia.org/wiki/Extortion"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ohjelmistoyhtiö Basware on joutunut tietomurron kohteeksi.",
+        "Tietomurron seurauksena ulkopuolisten haltuun on päätynyt ainakin Kanta-Hämeen ja Etelä-Karjalan hyvinvointialueiden laskutus- ja toimittajatietoja.",
+        "Kanta-Hämeen hyvinvointialueen mukaan vuoto saattaa sisältää laskujen kuvia ja liitteitä, joissa on henkilötietoja.",
+        "Tietomurto koskee monia yrityksiä, hyvinvointialueita ja kuntia.",
+        "Basware ilmoitti tietomurrosta jouluaaton aattona."
+      ],
+      "queries": [
+        "Basware tietomurto",
+        "Basware Kanta-Häme Etelä-Karjala tietovuoto",
+        "Kanta-Hämeen hyvinvointialue tietomurto henkilötiedot",
+        "Basware tietomurto yritykset kunnat hyvinvointialueet",
+        "Basware tietomurto joulukuu 2024"
+      ],
+      "results": [
+        {
+          "title": "Hyvinvointialueen yleiset yhteystiedot - Etelä-Karjalan ...",
+          "url": "https://www.ekhva.fi/hyvinvointialue/hallinto/hyvinvointialueen-yhteystiedot/",
+          "snippet": "Dec 17, 2026 · Yhteystiedot-sivulta löydät kirjaamon yhteystiedot ja laskutustiedot. Etelä-Karjalan hyvinvointialueen henkilökunnan sähköpostiosoitteet ovat muotoa: etunimi.sukunimi (at)ekhva.fi."
+        },
+        {
+          "title": "Tietosuoja - Oma Häme",
+          "url": "https://omahame.fi/tietosuoja/",
+          "snippet": "Tietosuojaselosteilta voit lukea, mihin tarkoitukseen ja mitä henkilötietojasi Kanta-Hämeen hyvinvointialueella käsittelemme, ja kuinka voit käyttää tietosuojalainsäädännön mukaisia oikeuksiasi."
+        },
+        {
+          "title": "Ota meihin yhteyttä - info.basware.com",
+          "url": "https://info.basware.com/fi/puhu-meille",
+          "snippet": "Annan suostumukseni siihen, että Basware lähettää minulle markkinointiviestejä puhelimitse tai sähköisesti (sähköposti, WhatsApp). Viestintä voidaan räätälöidä aiemman asiointini perusteella. Voin peruuttaa suostumukseni milloin tahansa."
+        },
+        {
+          "title": "Mediatiedotteet arkistot - Etelä-Karjalan hyvinvointialue",
+          "url": "https://www.ekhva.fi/kategoria/mediatiedotteet/",
+          "snippet": "Dec 18, 2026 · Etelä-Karjalan hyvinvointialueen mediatiedotteet kokoava kategoria."
+        },
+        {
+          "title": "Tietomurto ohjelmistoyritykseen koskee myös hyvinvointialueen ...",
+          "url": "https://yle.fi/a/74-20264167",
+          "snippet": "13 hours ago · Tietomurto ohjelmistoyritykseen koskee myös hyvinvointialueen ja Imatran laskutustietoja – laajuudesta ei vielä tietoa Sekä Etelä-Karjalan hyvinvointialue että Imatran kaupunki jatkavat tapauksen selvittämistä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 5 tukee väitettä tietomurrosta, joka koskee ohjelmistoyritystä sekä Etelä-Karjalan hyvinvointialueen laskutustietoja.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista kaikkia yksityiskohtia (kuten Kanta-Hämeen osallisuutta tai tarkkaa päivämäärää).\n3. **Puutteet:** Lähde 5 mainitsee Imatran kaupungin olevan mukana tietomurrossa, mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat yleisiä infosivuja, jotka eivät liity tietomurtoon. Vain lähde 5 käsittelee itse tapahtumaa, ja se on linjassa artikkelin pääviestin kanssa.\n5. **Yleisarvio:** Artikkelia voidaan pitää **osittain luotettavana**, mutta varauksella. Vaikka pääteema (Baswaren tietomurto ja hyvinvointialueet) saa tukea lähteestä 5, suurin osa muista lähteistä on epärelevantteja. Lisäksi artikkelin päivämäärä (2026) viittaa tulevaisuuteen, mikä herättää kysymyksiä tekstin aitoudesta tai kyseessä on kuvitteellinen skenaario.\n\n**Huomio:** Alkuperäinen artikkeli näyttää olevan kopio kahdesta eri uutispalvelusta (Demokraatti ja Suomenmaa), mutta annetut \"muut lähteet\" eivät tarjoa riittävää faktapohjaa kaikkien yksityiskohtien varmistamiseen."
+    }
+  }
+}

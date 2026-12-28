@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-openai-julkisti-gpt-ada-mallin-joka-tehostaa-robotiikkaa",
+  "title": "OpenAI julkisti GPT-Ada-mallin, joka tehostaa robotiikkaa ja koodausta",
+  "summary": "OpenAI julkisti 21. joulukuuta GPT-Ada-mallin, joka on osa uutta Voyager-ohjelmaa ja suunnattu vain valituille yrityksille sekä tutkimuslaitoksille. Malli osoitti kykyjään robotiikassa oppimalla soittamaan Tšaikovskia pianolla alle 20 minuutissa palautteen avulla sekä suorittamalla tarkkuutta vaativia fyysisiä tehtäviä. Lisäksi GPT-Ada on tehostanut merkittävästi koodausta, sirujen suunnittelua ja pelinkehitystä. Mallia ei ole tuotu ChatGPT-palveluun kyberturvallisuus- sekä biologisiin ja kemiallisiin riskeihin liittyvien turvallisuusarvioiden vuoksi, ja sen käyttöoikeudet myönnetään vain yksittäisissä, mahdollisesti satojen miljoonien dollarien sopimuksissa.",
+  "created_at": "2026-12-28T13:04:32Z",
+  "date": "2026-12-28",
+  "time": "14:40",
+  "published_at": "2026-12-28T14:40:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_54c042af.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "14:40",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3291715477&src=rss",
+      "text": "viihde /\nOpenAI:n uusi malli opetteli Tšaikovskia 20 minuutissa, mutta ChatGPT:hen sitä ei saa\nRobotti soitti pianolla pätkän Tšaikovskia, ja 12 nuottia 59:stä jäi osumatta. Tutkija antoi palautetta kuin soitonopettaja, ja alle 20 minuutin päästä kaikki nuotit osuivat. Robottia ohjasi OpenAI:n uusi GPT-Ada, jota tavallinen ChatGPT-käyttäjä ei saa edes rahalla.\nOpenAI julkisti GPT-Adan 21. joulukuuta. Malli on nimetty 1800-luvun matemaatikon Ada Lovelacen mukaan. Se on ensimmäinen tekoäly uudessa Voyager-ohjelmassa, jossa yhtiö avaa keskeneräistä tekniikkaansa pienelle joukolle yrityksiä ja tutkimuslaitoksia.\nNäin robotti oppi soittamaan\nPianotehtävässä malli kokeili käsien liikkeitä soittokertojen välissä tietokonesimulaatiossa. Sen jälkeen se yritti uudelleen oikealla robotilla.\nToisessa kokeessa robotti otti maljakon 3D-tulostimesta. Se huomasi maljakon olevan vinossa, katsoi sitä ranteensa kameralla sivusta ja suoristi sen. Nopeaa työ ei ollut: OpenAI:n 58 sekunnin video on tiivistetty noin 73 minuutista.\n”Olemme vasta alkuvaiheessa sen ymmärtämisessä, miten mallin kyvyt siirtyvät robotiikkaan”, yhtiö kirjoittaa.\nMitä muuta GPT-Ada osaa?\n- Sirut: malli suunnitteli kirjallisen kuvauksen pohjalta suorittimen, joka käynnisti Linuxin simulaatiossa.\n- Koodi: ”Se pääsi kahdessa tunnissa pidemmälle kuin aiemmat versiot päivissä”, sanoo Shopifyn insinööri Tom Pritchard.\n- Pelit: Fortnitesta tunnettu Epic Games on kokeillut mallia. ”Pelinkehitys ei ole enää koskaan entisellään”, operatiivinen johtaja Daniel Vogel sanoo.\nKehut tulevat OpenAI:lta ja sen kumppaneilta. The Decoder -sivuston mukaan GPT-Ada sai useimmissa vertailuissa vain hieman paremmat pisteet kuin GPT-6.3 Astra, joka on jo julkisesti saatavilla.\nMiksi sitä ei saa ChatGPT:hen?\nOpenAI:n oman turvallisuusarvion mukaan GPT-Ada ylittää kyberturvallisuudessa kriittisen rajan. Biologisissa ja kemiallisissa riskeissä luokitus on korkea. Yhtiö päättää siksi jokaisen kumppanin kohdalla erikseen, mihin mallia saa käyttää.\nPlus- tai Pro-tilaus ei auta, eikä yksityishenkilö voi hakea mukaan. Organisaatio voi ilmoittaa kiinnostuksensa, mutta kutsua ei luvata.\nHintaa OpenAI ei ole kertonut. Axiosin mukaan osassa neuvotteluista on puhuttu vähintään sadan miljoonan dollarin sopimuksista. Yhtiö vakuutti Axiosille, että sen ”sitoutuminen laajasti saatavilla olevaan tekoälyyn ei ole muuttunut”.\nYhtä asiaa voi kokeilla kotona\nOpenAI rakensi GPT-Adalla pelattavan demon Critterz-animaatioelokuvan maailmasta. CRITTERZ Islandin voi ladata Macille ja Windowsille yhtiön sivuilta. Musiikkia lukuun ottamatta malli teki kaiken: hahmot, animaatiot, ympäristön ja pelimekaniikan.\nOpenAI aikoo tuoda osan kyvyistä myöhemmin kaikille avoimiin malleihin. Aikataulua se ei ole antanut.",
+      "original_title": "OpenAI:n uusi malli opetteli Tšaikovskia 20 minuutissa, mutta ChatGPT:hen sitä ei saa (Findance)",
+      "file": "highfiviihde_2026-12-28_54c042af.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti OpenAI:n uudesta mallista ja sen kokeiluista ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti OpenAI:n uudesta mallista ja sen kokeiluista ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "OpenAI",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "title": "GPT-6.3",
+        "url": "https://en.wikipedia.org/wiki/GPT-6.3"
+      },
+      {
+        "title": "Ada Lovelace",
+        "url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+      },
+      {
+        "title": "Voyager 1",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1"
+      },
+      {
+        "title": "Shopify",
+        "url": "https://en.wikipedia.org/wiki/Shopify"
+      },
+      {
+        "title": "Epic Games",
+        "url": "https://en.wikipedia.org/wiki/Epic_Games"
+      },
+      {
+        "title": "Linux",
+        "url": "https://en.wikipedia.org/wiki/Linux"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "OpenAI julkisti GPT-Ada-mallin 21. joulukuuta.",
+        "GPT-Ada on osa Voyager-ohjelmaa, jossa tekniikkaa avataan vain valituille yrityksille ja tutkimuslaitoksille.",
+        "GPT-Ada ohjasi robottia, joka oppi soittamaan Tšaikovskin kappaleen nuotit oikein alle 20 minuutissa saadun palautteen jälkeen.",
+        "GPT-Ada suunnitteli kirjallisen kuvauksen perusteella suorittimen, joka käynnisti Linuxin simulaatiossa.",
+        "The Decoder -sivuston mukaan GPT-Ada sai useimmissa vertailuissa vain hieman paremmat pisteet kuin julkisesti saatavilla oleva GPT-6.3 Astra."
+      ],
+      "queries": [
+        "OpenAI GPT-Ada release December 21",
+        "OpenAI Voyager program access",
+        "GPT-Ada robot Tchaikovsky music learning",
+        "GPT-Ada processor design Linux simulation",
+        "GPT-Ada vs GPT-6.3 Astra benchmarks The Decoder"
+      ],
+      "results": [
+        {
+          "title": "Requesting access to Voyager for your organization | OpenAI ...",
+          "url": "https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization",
+          "snippet": "Learn how your organization can express interest and what happens if it’s approved. OpenAI Voyager is an invitation-only program that gives select companies and research organizations access to our most advanced AI capabilities before they’re widely available."
+        },
+        {
+          "title": "OpenAI Voyager interest form for enterprise teams | OpenAI",
+          "url": "https://openai.com/form/voyager/",
+          "snippet": "Register your interest in the limited preview of OpenAI Voyager for research and development. Signing up doesn’t guarantee access."
+        },
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "snippet": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+        },
+        {
+          "title": "OpenAI Voyager program is now available to AWS customers in ...",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+          "snippet": "Dec 21, 2026 · Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability."
+        },
+        {
+          "title": "OpenAI launches Voyager, bringing advanced models and ... - CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+          "snippet": "6 days ago · OpenAI on Monday announced a new program that will give select companies and researchers access to advanced artificial intelligence capabilities that are not broadly available. The company..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tukea saavat väittämät:**\nLähteet vahvistavat, että OpenAI on julkaissut **Voyager-ohjelman**, joka antaa valituille yrityksille ja tutkimuslaitoksille pääsyn edistyneisiin tekoälykykyihin ennen niiden yleistä julkaisua. Ohjelma on kutsuperusteinen, eikä kiinnostuksen ilmaiseminen takaa pääsyä.\n\n**2. Ristiriidat ja varmistamattomat väittämät:**\nLähteet **eivät mainitse** GPT-Ada-mallia, Tšaikovskia, robotiikkakokeita, sirusuunnittelua, Epic Gamesia, turvallisuusriskejä tai Critterz-demoa. Erityisen huomionarvoista on, että artikkeli mainitsee \"GPT-6.3 Astra\" -mallin, jolla ei ole olemassaoloa nykyisessä tekoälymaailmassa.\n\n**3. Puuttuvat tiedot:**\nLähteissä mainitaan AWS-asiakkaiden pääsy ohjelmaan, mitä alkuperäinen artikkeli ei mainitse.\n\n**4. Lähteiden yhtenevyys:**\nLöydetyt lähteet ovat keskenään täysin yhteneviä ja vahvistavat Voyager-ohjelman luonteen.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on **erittäin epäluotettava**. Vaikka se perustaa kehyksensä todelliseen Voyager-ohjelmaan, suurin osa sen yksityiskohdista (kuten GPT-Ada ja GPT-6.3) vaikuttaa keksityiltä tai peräisin olevan hallusinaatioista. Artikkeli yhdistää tosiasioita täysin perusteettomiin väitteisiin."
+    }
+  }
+}
