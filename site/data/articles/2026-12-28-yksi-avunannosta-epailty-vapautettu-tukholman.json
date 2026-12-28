@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-yksi-avunannosta-epailty-vapautettu-tukholman",
+  "title": "Yksi avunannosta epäilty vapautettu Tukholman kaksoismurhatutkinnassa",
+  "summary": "Ruotsin poliisi on vapauttanut sunnuntaina otetun avunannosta epäillyn henkilön, kun epäilyt kumottiin. Tapaus liittyy Tukholman eteläosassa Tallkrogenissa sunnuntain vastaisena yönä tapahtuneeseen kaksoismurhaan, jossa äiti ja poika ammuttiin kuoliaaksi omakotitalossa. Poliisi on pidättänyt teosta epäiltyinä kaksi teini-ikäistä poikaa, ja tutkinnassa selvitetään, tapahtuiko rikoksia rikollisjärjestö Foxtrotin käskystä.",
+  "created_at": "2026-12-28T19:05:20Z",
+  "date": "2026-12-28",
+  "time": "20:25",
+  "published_at": "2026-12-28T20:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_6e2964bc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "20:25",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291802006&src=rss",
+      "text": "Yksi Tallkrogenin kaksoismurhan osallisuudesta epäilty on vapautettu, hänen asianajajansa kertoo Ruotsin televisiolle SVT:lle. Henkilö oli otettu kiinni epäiltynä avunannosta murhaan sunnuntaina, mutta epäilyt kumottiin.\nKaksi ihmistä ammuttiin kuoliaaksi omakotitalossa Tallkrogenissa Tukholman eteläosassa sunnuntain vastaisena yönä.\nPoliisi otti pian ampumisen jälkeen lähialueelta kiinni kaksi teosta epäiltyä henkilöä. He ovat edelleen pidätettyinä murhasta epäiltyinä.\nAftonbladet kertoi sunnuntaina, että poliisi oli pidättänyt epäiltynä kaksoismurhasta kaksi teini-ikäistä poikaa. Aftonbladetin tietojen mukaan surmatut olivat äiti ja hänen poikansa.\nSVT:n tietojen mukaan poliisi tutkii, tehtiinkö murhat rikollisjärjestö Foxtrotin käskystä.",
+      "original_title": "SVT: Ruotsin poliisi vapautti yhden avunannosta epäillyn Tukholman kaksoismurhaan liittyen (Yle)",
+      "file": "highfiulkomaat_2026-12-28_6e2964bc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi poliisin toiminnasta ja tapahtumien kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi poliisin toiminnasta ja tapahtumien kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "SVT",
+        "url": "https://en.wikipedia.org/wiki/SVT"
+      },
+      {
+        "title": "Tallkrogen",
+        "url": "https://en.wikipedia.org/wiki/Tallkrogen"
+      },
+      {
+        "title": "Stockholm",
+        "url": "https://en.wikipedia.org/wiki/Stockholm"
+      },
+      {
+        "title": "Aftonbladet",
+        "url": "https://en.wikipedia.org/wiki/Aftonbladet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yksi avunannosta epäilty henkilö on vapautettu Tukholman Tallkrogenin kaksoismurhaan liittyen.",
+        "Kaksi ihmistä ammuttiin kuoliaaksi omakotitalossa Tallkrogenissa Tukholman eteläosassa sunnuntain vastaisena yönä.",
+        "Poliisi on pidättänyt kaksi henkilöä epäiltyinä murhista.",
+        "Surmatut olivat äiti ja hänen poikansa.",
+        "Poliisi tutkii, tehtiinkö murhat rikollisjärjestö Foxtrotin käskystä."
+      ],
+      "queries": [
+        "Tallkrogen double murder suspect released",
+        "Tallkrogen Stockholm shooting double murder",
+        "Tallkrogen double murder arrests",
+        "Tallkrogen shooting mother and son killed",
+        "Foxtrot gang Tallkrogen double murder investigation"
+      ],
+      "results": [
+        {
+          "title": "Två döda i skjutning i Tallkrogen – tre personer anhållna",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+          "snippet": "1 day ago · Två personer har dött efter en skjutning vid en villa i södra Stockholm – ett av offren var anställd hos polisen, bekräftar rikspolischef Petra Lundh. – Vi tror inte att anställningen ..."
+        },
+        {
+          "title": "Dog patrol chased and arrested suspects after double murder ...",
+          "url": "https://swedenherald.com/article/third-person-arrested-in-tallkrogen-double-murder-case",
+          "snippet": "3 hours ago · The police are investigating possible links to gang crime after the double murder in Tallkrogen, Stockholm. The suspected shooters were arrested shortly after the crime by a dog patrol. The dog picked up a trail, and the handler literally ran after the two men, says Ola Österling, press spokesperson for the Stockholm Police."
+        },
+        {
+          "title": "En person släpps fri efter dödsskjutning i Tallkrogen - TV4",
+          "url": "https://www.tv4.se/artikel/5yIdi4dhlcH5lbPKoXBMrC/tredje-person-anhallen-foer-dubbelmordet-i-tallkrogen",
+          "snippet": "19 hours ago · Två personer sköts till döds i Tallkrogen i södra Stockholm. Tre personer blev anhållna i mordutredningen. Nu försätts en av dem på fri fot."
+        },
+        {
+          "title": "Tallkorgen i Stockholm ett dygn efter skjutningen: ”Chock”",
+          "url": "https://www.dn.se/sverige/tallkrogen-i-chock-efter-skjutningen-det-ska-inte-vara-sa-har/",
+          "snippet": "19 hours ago · Det misstänkta dubbelmordet i Tallkrogen skakar den annars lugna Stockholmsförorten. Boende i området beskriver chock, rädsla och sorg. – Det är ett samhällsproblem som måste lösas på ..."
+        },
+        {
+          "title": "27 december 03.17, Vapenlagen, Stockholm | Polisen",
+          "url": "https://polisen.se/aktuellt/handelser/2026/december/27/27-december-03.17-vapenlagen-stockholm/",
+          "snippet": "1 day ago · Larm om skjutning i Tallkrogen. 27 december 03.17, Vapenlagen, Stockholm Larm om skjutning i Tallkrogen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat kaksoismurhan Tallkrogenissa, kaksi epäiltyä ampujaa, yhden avunannosta epäillyn vapauttamisen sekä poliisin tutkivan yhteyksiä jengirikollisuuteen.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Aftonbladetin mukaan uhrien olleen äiti ja poika. Lähde 1 kuitenkin kertoo, että toinen uhreista oli poliisin työntekijä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että toinen uhreista oli poliisin työntekijä (Lähde 1) ja että epäillyt kiinniotettiin koirapartion avulla (Lähde 2).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtumien kulusta (paikka, uhrien määrä, pidätykset). Lähde 1 tuo esiin uhrin ammatin, jota muut eivät mainitse.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava ja seuraa uutisvirtaa, mutta se sisältää mahdollisen virheen tai vanhentuneen tiedon uhrien henkilöllisyydestä (äiti-poika vs. poliisin työntekijä). Suosittelen tarkistamaan uhritiedot virallisesta lähteestä."
+    }
+  }
+}

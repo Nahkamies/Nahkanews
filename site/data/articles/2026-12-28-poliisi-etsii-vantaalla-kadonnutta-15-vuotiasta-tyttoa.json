@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-poliisi-etsii-vantaalla-kadonnutta-15-vuotiasta-tyttoa",
+  "title": "Poliisi etsii Vantaalla kadonnutta 15-vuotiasta tyttöä",
+  "summary": "Poliisi etsii Vantaalla kadonnutta noin 15-vuotiasta tyttöä, joka nähtiin viimeksi Tikkurilan Jokiniemen alueella aamupäivällä noin kello 11.30. Kadonneella on lyhyet ja tummat hiukset, ja hän saattaa liikkua Jokiniemeä laajemmalla alueella. Havainnoista pyydetään ilmoittamaan hätäkeskukseen.",
+  "created_at": "2026-12-28T19:06:20Z",
+  "date": "2026-12-28",
+  "time": "20:20",
+  "published_at": "2026-12-28T20:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-28_6fc8843f.txt",
+    "highfikotimaa_2026-12-28_3a6d6045.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "20:20",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3291801414&src=rss",
+      "text": "Kotimaa\nOletko nähnyt tätä tyttöä?\nPoliisi etsii Vantaalla kadonnutta teini-ikäistä tyttöä.\nPoliisi etsii Vantaalla kadonnutta noin 15-vuotiasta tyttöä.\nHänet on nähty viimeksi Tikkurilan alueella Jokiniemessä aamupäivällä noin kello 11.30.\nKadonnut saattaa poliisin mukaan liikkua Jokiniemeä laajemmalla alueella.\nKadonneella tytöllä on lyhyet ja tummat hiukset. Hänen vaatetuksestaan ei ole tarkempaa tietoa.\nHavainnoista pyydetään ilmoittamaan hätäkeskukseen.",
+      "original_title": "Oletko nähnyt tätä tyttöä? (Iltalehti)",
+      "file": "highfikotimaa_2026-12-28_6fc8843f.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "20:10",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291798621&src=rss",
+      "text": "Poliisi etsii Vantaalla kadonnutta 15-vuotiasta tyttöä. Kadonnut nähtiin viimeksi Jokiniemessä noin kello 11.30.\nTytöllä on lyhyet ja tummat hiukset. Kadonnut saattaa poliisin mukaan liikkua Jokiniemeä laajemmalla alueella.\nPoliisi pyytää ilmoittamaan havainnoista hätäkeskukseen.",
+      "original_title": "Oletko nähnyt tätä 15-vuotiasta tyttöä? Kadonnut Vantaalla (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-28_3a6d6045.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää poliisin antamaa tiedotetta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää poliisin antamaa tiedotetta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Vantaa",
+        "url": "https://en.wikipedia.org/wiki/Vantaa"
+      },
+      {
+        "title": "Tikkurila",
+        "url": "https://en.wikipedia.org/wiki/Tikkurila"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi etsii Vantaalla kadonnutta noin 15-vuotiasta tyttöä.",
+        "Tyttö on nähty viimeksi Tikkurilan alueella Jokiniemessä noin kello 11.30.",
+        "Kadonneella tytöllä on lyhyet ja tummat hiukset.",
+        "Poliisin mukaan kadonnut saattaa liikkua Jokiniemeä laajemmalla alueella.",
+        "Havainnoista pyydetään ilmoittamaan hätäkeskukseen."
+      ],
+      "queries": [
+        "kadonnut 15-vuotias tyttö Vantaa",
+        "kadonnut tyttö Tikkurila Jokiniemi",
+        "Vantaa poliisi kadonnut tyttö haku"
+      ],
+      "results": [
+        {
+          "title": "Vantaalla kadonnut tyttö - Poliisi",
+          "url": "https://poliisi.fi/-/vantaalla-kadonnut-tytto-1",
+          "snippet": "19 hours ago · Vantaalla kadonnut tyttö Tyttö on nähty viimeksi noin kello 11.30 Klo 20.00: Poliisi etsii Vantaalla kadonnutta noin 15-vuotiasta tyttöä. Hänet on nähty viimeksi Jokiniemessä. Kadonneella on lyhyet tummat hiukset. Vaatetuksesta ei ole tarkempaa tietoa. Hän saattaa liikkua Jokiniemeä laajemmalla alueella. Tätä uutista päivitetään."
+        },
+        {
+          "title": "Oletko nähnyt tätä 15-vuotiasta tyttöä? Kadonnut Vantaalla",
+          "url": "https://www.is.fi/kotimaa/art-2000012506864.html",
+          "snippet": "19 hours ago · Poliisi etsii Vantaalla kadonnutta 15-vuotiasta tyttöä. Kadonnut nähtiin viimeksi Jokiniemessä noin kello 11.30. Tytöllä on lyhyet ja tummat hiukset. Kadonnut saattaa poliisin mukaan liikkua Jokiniemeä laajemmalla alueella. Poliisi pyytää ilmoittamaan havainnoista hätäkeskukseen ..."
+        },
+        {
+          "title": "Poliisi etsii Vantaalla kadonnutta noin 15-vuotiasta tyttöä ...",
+          "url": "https://tilannemedia.fi/poliisi-etsii-vantaalla-kadonnutta-noin-15-vuotiasta-tyttoa-viimeinen-havainto-jokiniemesta/",
+          "snippet": "19 hours ago · Vantaalla on kadonnut noin 15-vuotias tyttö, jonka löytämiseksi poliisi pyytää yleisöltä havaintoja."
+        },
+        {
+          "title": "Kadonnut 15-vuotias tyttö löytyi - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/1419f6be-4e6d-4e45-9671-a58ea9eeb28b",
+          "snippet": "Nov 25, 2025 · Tyttö oli kateissa yli viikon."
+        },
+        {
+          "title": "Poliisi etsii Vantaalla kadonnutta 15-vuotiasta tyttöä",
+          "url": "https://www.vantaansanomat.fi/paikalliset/10076974",
+          "snippet": "19 hours ago · Tyttö katosi Vantaan Jokiniemessä 28. joulukuuta. Itä-Uudenmaan poliisilaitos etsii Vantaalla noin 15-vuotiasta tyttöä. Tyttö nähtiin viimeksi maanantaina 28. joulukuuta noin kello 11.30 Jokiniemessä. Poliisin mukaan kadonneella on lyhyet tummat hiukset, mutta tarkempaa tietoa hänen vaatetuksestaan ei ole."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 1, 2, 3 ja 5 tukevat kaikki väitteitä tytön iästä (n. 15 v), katoamispaikasta (Vantaa, Jokiniemi), viimeisimmästä havaintoajankohdasta (klo 11.30), ulkonäöstä (lyhyet tummat hiukset) ja vaatetustiedon puutteesta.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja etsintäilmoituksen tietojen suhteen.\n3. **Puutteet:** Artikkelista puuttuu tarkka päivämäärä (28. joulukuuta, Lähde 5) ja tieto siitä, kuka etsintää johtaa (Itä-Uudenmaan poliisilaitos, Lähde 5). Merkittävin puute on ajantasaisuus: Lähde 4 kertoo tytön löytyneen, vaikka artikkeli on edelleen etsintäilmoitus.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 3 ja 5 ovat täysin yhteneviä etsintätietojen suhteen. Lähde 4 on uutinen tapahtuman päättymisestä, mikä on looginen jatkumo aiemmille lähteille.\n5. **Yleisarvio:** Artikkeli on luotettava kuvaus poliisin antamasta etsintäilmoituksesta. Se on kuitenkin vanhentunut, sillä uudemman tiedon mukaan tyttö on jo löytynyt."
+    }
+  }
+}
