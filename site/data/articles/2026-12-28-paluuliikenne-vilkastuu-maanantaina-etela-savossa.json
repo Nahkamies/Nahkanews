@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-paluuliikenne-vilkastuu-maanantaina-etela-savossa",
+  "title": "Paluuliikenne vilkastuu maanantaina Etelä-Savossa",
+  "summary": "Joulun jälkeinen paluuliikenne vilkastuu Etelä-Savossa maanantaina, ja Itä-Suomen poliisi valvoo liikennettä kohdennetusti valtateillä ja suurilla väylillä. Rikosylikonstaapeli Maiju Mäkelä kehottaa autoilijoita varautumaan vesisateen ja sumun aiheuttamaan heikkoon näkyvyyteen sekä varaamaan matkantekoon riittävästi aikaa. Joulupyhät sujuivat alueella pääosin rauhallisesti, vaikka poliisilla olisikin ollut joitakin perheväkivaltaan liittyviä tehtäviä ja yöelämä oli paikoin vilkasta.",
+  "created_at": "2026-12-28T10:06:59Z",
+  "date": "2026-12-28",
+  "time": "11:20",
+  "published_at": "2026-12-28T11:20:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfietelasavo_2026-12-28_ee080978.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-28",
+      "time": "11:20",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3291666748&src=rss",
+      "text": "Paluuliikenne vilkastuu tänään maanantaina päivän aikana. Itä-Suomen poliisista kerrotaan, että joulun jälkeinen liikenne alkoi eilen sunnuntaina. Viikonlopun liikenne sujui normaalisti Etelä-Savossa.\nItä-Suomen poliisilaitoksen rikosylikonstaapeli Maiju Mäkelä kertoo, että poliisi valvoo tänään liikennettä kohdennetusti valtateillä ja isommilla väylillä.\nMäkelän mukaan autoilijoiden tulisi varata aikaa ja malttia matkantekoon, sillä näkyvyys voi olla tänään heikkoa vesisateen ja sumun takia.\nRauhallinen joulu\nJoulun pyhät sujuivat Etelä-Savossa rauhallisesti, Mäkelä kertoo. Hänen mukaansa poliisilla oli joitakin perheväkivaltaan liittyviä tehtäviä.\nItä-Suomen poliisi tiedotti, että poliisilla oli joulupäivän ja tapaninpäivän öinä aiempia vuosia enemmän tehtäviä. Yöelämässä oli vilkasta useilla paikkakunnilla. Mäkelä kertoo, että Etelä-Savossa yöelämä sujui rauhallisesti.",
+      "original_title": "Paluuliikenne vilkastuu tänään Etelä-Savossa (Yle)",
+      "file": "highfietelasavo_2026-12-28_ee080978.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja perustuu suoraan poliisin antamiin tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja perustuu suoraan poliisin antamiin tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "New Valamo",
+        "url": "https://en.wikipedia.org/wiki/New_Valamo"
+      },
+      {
+        "title": "Maiju Hirvonen",
+        "url": "https://en.wikipedia.org/wiki/Maiju_Hirvonen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Paluuliikenne vilkastuu maanantaina päivän aikana.",
+        "Itä-Suomen poliisi valvoo maanantaina liikennettä kohdennetusti valtateillä ja isommilla väylillä.",
+        "Joulun pyhät sujuivat Etelä-Savossa rauhallisesti.",
+        "Poliisilla oli joulun pyhinä joitakin perheväkivaltaan liittyviä tehtäviä.",
+        "Itä-Suomen poliisilla oli joulupäivän ja tapaninpäivän öinä aiempia vuosia enemmän tehtäviä."
+      ],
+      "queries": [
+        "Paluuliikenne maanantai",
+        "Itä-Suomen poliisi liikennevalvonta valtatiet",
+        "Etelä-Savon poliisi joulun pyhät raportti",
+        "perheväkivalta Etelä-Savo joulun pyhät",
+        "Itä-Suomen poliisi tehtävien määrä joulupäivä tapaninpäivä"
+      ],
+      "results": [
+        {
+          "title": "Pääsiäisen paluuliikenne vilkkaimmillaan maanantaina | Ilkka ...",
+          "url": "https://ilkkapohjalainen.fi/paasiaisen-paluuliikenne-vilkkaimmillaan-maanantai/13437382",
+          "snippet": "Apr 5, 2026 · Pääsiäisen paluuliikenne on vilkkaimmillaan maanantaina puolen päivän jälkeen Kolmos-, Nelos- ja Viitostiellä, arvioitiin Fintrafficin tieliikennekeskuksesta STT:lle sunnuntaina."
+        },
+        {
+          "title": "Poliisi turvaa joulun meno- ja paluuliikennettä",
+          "url": "https://poliisi.fi/-/poliisi-turvaa-joulun-meno-ja-paluuliikennetta",
+          "snippet": "Dec 18, 2026 · Poliisi valvoo jälleen joulun meno- ja paluuliikennettä koko maassa. Joulun menoliikenteen odotetaan olevan Kaakkois-Suomessa vilkkaimmillaan 23. joulukuuta. Osa saattaa suunnistaa joululoman viettoon jo joulunpyhiä edeltävänä viikonloppuna. Paluuliikenne on ennusteiden mukaan vilkkaimmillaan 27. joulukuuta."
+        },
+        {
+          "title": "Joulun paluuliikenne huipussaan tapaninpäivänä kello 14 ...",
+          "url": "https://yle.fi/a/3-5472890",
+          "snippet": "Dec 26, 2011 · Joulun paluuliikenne on huipussaan maanantaina tapaninpäivänä kello 14 ja 19 välillä. Kova tuuli haittaa paluuliikennettä. Aukeilla tieosuuksilla tuulli voi heilauttaa ajoneuvoa. Matkapuhelinliikenne ja nettiyhteydet ovat vaikeuksissa tukiasemien shäkökatkojen takia. Autossa onkin syytä pitää radio auki ja virittää se YLE Radio Suomen taajudelle"
+        },
+        {
+          "title": "Paluuliikenne on kiireisin 2. pääsiäispäivänä | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/paluuliikenteen-pahimmat-tunnit-edessa-nain-paasiainen-on-sujunut/9320558",
+          "snippet": "Apr 6, 2026 · Pääsiäisen paluuliikenne alkoi osin jo sunnuntaina. Paluuliikenteen odotetaan olevan vilkkaimmillaan tänään 2. pääsiäispäivänä. Fintrafficin tieliikennekeskuksen ennusteiden mukaan ruuhkaisin aika liikenteessä ajoittuu 12 ja kello 20 välille. – Matkaan tulee lähteä vain hyvin levänneenä ja oikealla asenteella. Varaa ajomatkaan runsaasti aikaa, jolloin turhat ja vaaralliset ..."
+        },
+        {
+          "title": "Pääsiäisen paluuliikenne käynnissä – tässä ruuhkahuiput",
+          "url": "https://www.is.fi/kotimaa/art-2000011926057.html",
+          "snippet": "Apr 6, 2026 · Pääsiäisen paluuliikenne sujuu pääosin kelvollisessa, vuodenaikaan nähden normaalissa ajokelissä. – Keli on märkä, sää on pääosin sateinen. Koko maassa sataa vettä, pohjoisessa voi sataa paikoin lunta, Ilmatieteen laitoksen päivystävä meteorologi Eveliina Tuovinen sanoo. Mitenkään pysähdyksissä liikenne ei vaikuta olevan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Mikään lähteistä ei tue suoraan alkuperäisen artikkelin väitteitä, sillä lähteet käsittelevät eri vuosia (2011, 2026) tai eri pyhiä (pääsiäinen).\n2. **Ristiriidat:** Artikkelin ja lähteiden välillä ei ole suoria ristiriitoja, koska ne kuvaavat eri tilanteita. Lähde 3 mainitsee tapaninpäivän paluuliikenteen huipun, mikä on ajallisesti samankaltainen tilanne, mutta sääolosuhteet (tuuli vs. sumu) eroavat.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut tarkat kellonajat ruuhkahuipuille sekä Fintrafficin ennusteet.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä keskenään; ne ovat erillisiä uutisia eri vuosilta ja eri juhlapäiviltä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat ajallisesti täysin irrallisia artikkelista (esim. vuodet 2011 ja 2026). Artikkeli vaikuttaa olevan paikallinen uutinen, jolle ei ole tarjottu vastaavia ajankohtaisia vertailulähteitä. Luotettavuutta ei voida todentaa näillä lähteillä."
+    }
+  }
+}

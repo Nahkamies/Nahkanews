@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-asiantuntijat-pitavat-yhdysvaltojen-iskuja-kuubaan",
+  "title": "Asiantuntijat pitävät Yhdysvaltojen iskuja Kuubaan kansainvälisen oikeuden vastaisina",
+  "summary": "Tutkija Charly Salonius-Pasternak ja turvallisuuspolitiikan asiantuntija Henri Vanhanen arvioivat Yhdysvaltojen tekemiä iskuja Kuubaan laittomiksi, sillä Kuuba ei ole muodostanut välitöntä sotilaallista uhkaa, joka oikeuttaisi itsepuolustuksen. Trumpin mukaan iskut olivat rajoitettuja, mutta Vanhanen uskoo operaation taustalla olevan Trumpin sisäpoliittiset vaikeudet, republikaanien välivaalien tappiot sekä Kuuban heikko asema pakotteiden vuoksi.",
+  "created_at": "2026-12-28T10:08:59Z",
+  "date": "2026-12-28",
+  "time": "11:10",
+  "published_at": "2026-12-28T11:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_afcf8527.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "11:10",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3291664471&src=rss",
+      "text": "Kansainväliseen turvallisuuteen ja Yhdysvaltoihin perehtynyt tutkija Charly Salonius-Pasternak kommentoi Yhdysvaltojen Kuubaan tekemiä iskuja tiiviisti viestipalvelu X:ssä.\n– Iskut ovat Trumpin mukaan rajoitettuja ja ”tämä on tässä” niin kauan kuin Kuuba ei vastaa niihin. Laittomia iskut tietenkin olivat, kirjoittaa Salonius-Pasternak.\nTurvallisuuspolitiikan asiantuntija Henri Vanhanen arvioi X:ssä, että ”tämänhetkisten julkisten tietojen perusteella Kuuba ei ole muodostanut Yhdysvalloille sellaista välitöntä sotilaallista uhkaa, joka oikeuttaisi iskut itsepuolustuksena kansainvälisen oikeuden näkökulmasta”.\nVanhanen arvioi, että iskua selittävät muun muassa Trumpin sisäpoliittiset vaikeudet sekä republikaanien välivaalien tappiotulos, minkä takia Trump hakee ulkopoliittisia onnistumisia.\nLisäksi Kuuba on Vanhasen mukaan muun muassa pakotteiden takia heikossa asemassa, ja aiempi Venezuelan vallanvaihto on myös toiminut ennakkotapauksena ”suhteellisen rajan sotilaallisen operaation” avulla saavutettavista muutoksista.\nVanhanen on kokoomuksen eduskuntavaaliehdokas.",
+      "original_title": "Tutkija Yhdysvaltojen iskuista: ”Laittomia” (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-28_afcf8527.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti asiantuntijoiden julkisia kommentteja ja arvioita ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti asiantuntijoiden julkisia kommentteja ja arvioita ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvallat on tehnyt iskuja Kuubaan.",
+        "Donald Trump on todennut iskujen olevan rajoitettuja ja tilanteen pysyvän tällaisena, ellei Kuuba vastaa niihin.",
+        "Charly Salonius-Pasternak väittää iskujen olleen laittomia.",
+        "Henri Vanhanen arvioi, ettei Kuuba ole muodostanut Yhdysvalloille välitöntä sotilaallista uhkaa, joka oikeuttaisi iskut itsepuolustuksena.",
+        "Henri Vanhanen on Kokoomuksen eduskuntavaaliehdokas."
+      ],
+      "queries": [
+        "USA strikes Cuba",
+        "Donald Trump Cuba strikes statement",
+        "Charly Salonius-Pasternak Cuba strikes legality",
+        "Henri Vanhanen Cuba US military threat",
+        "Henri Vanhanen Kokoomus candidate"
+      ],
+      "results": [
+        {
+          "title": "2026 United States attack on Cuba - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Cuba_missile_strikes",
+          "snippet": "2 hours ago · The United States launched an attack targeting Cuban military facilities and naval shipyards in Havana Harbor, Havana, on December 28, 2026. [1] The attack was conducted by the US Southern Command. [2] According to social media posts by US President Donald Trump and US Secretary of Defense Pete Hegseth, the purpose of the attack was to destroy Cuba's offensive drone and missile capabilities ..."
+        },
+        {
+          "title": "U.S. military launches strikes against Cuba following weeks ...",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+          "snippet": "1 hour ago · The United States launched airstrikes against Cuba early Monday, following weeks of anticipated action from the Trump administration, U.S. officials told CBS News."
+        },
+        {
+          "title": "US launches ‘precision strike’ against Cuba, Trump says",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "snippet": "2 hours ago · Donald Trump has said the US military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success but warned ..."
+        },
+        {
+          "title": "Trump says US has launched strikes on Cuba | AP News",
+          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+          "snippet": "2 hours ago · President Donald Trump says that the U.S. launched military strikes on Cuba. That's a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans."
+        },
+        {
+          "title": "Cuba latest: Trump announces US strikes on Cuban drone and ...",
+          "url": "https://news.sky.com/story/cuba-latest-trump-announces-us-strikes-on-cuban-drone-and-missile-sites-13627798",
+          "snippet": "10 hours ago · Donald Trump says the US has launched \"a precision strike\" against Cuba to eliminate its offensive drone and missile programme. Follow the latest."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Yhdysvallat (Trumpin johdolla) on tehnyt iskuja Kuubaan ja että iskuilla on pyritty tuhoamaan Kuuban drooni- ja ohjusohjelma.\n2. **Ristiriidat:** Lähteissä ei mainita tutkijoita Salonius-Pasternakia tai Vanhasen analyyseja, eikä myöskään republikaanien välivaalituloksia. Nämä väittämät perustuvat artikkelin mukaan X-palvelun postauksiin, joita ulkoiset lähteet eivät vahvista.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat iskun tarkat kohteet (Havana Harborin sotilastilat ja telakat), iskun toteuttaja (US Southern Command) sekä tarkka ajankohta (28. joulukuuta 2026).\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne vahvistavat iskun tapahtuneen, Trumpin olevan taustalla ja tavoitteen liittyvän asejärjestelmiin.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain luotettava**, mutta painottuu vahvasti yksittäisten asiantuntijoiden mielipiteisiin ja tulkintoihin sosiaalisessa mediassa. Se jättää kertomatta keskeiset faktat iskun kohteista ja ajoituksesta, keskittyen sen sijaan poliittiseen analyysiin ja oikeudelliseen kyseenalaistamiseen."
+    }
+  }
+}

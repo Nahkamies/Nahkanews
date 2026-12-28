@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-tuusniemen-tyottomyysaste-nousi-marraskuun-lopussa-17-1",
+  "title": "Tuusniemen työttömyysaste nousi marraskuun lopussa 17,1 prosenttiin",
+  "summary": "Itä-Suomen elinvoimakeskuksen työllisyyskatsauksen mukaan Tuusniemen työttömyystilanne on ollut tammi-marraskuun aikana synkkä, ja kunnan työttömyysaste nousi marraskuun lopussa 17,1 prosenttiin. Samaan aikaan Rautavaaran työttömien määrä on pienentynyt.",
+  "created_at": "2026-12-28T10:11:12Z",
+  "date": "2026-12-28",
+  "time": "09:36",
+  "published_at": "2026-12-28T09:36:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_208e6f27.txt",
+    "highfipohjoissavo_2026-12-28_af68f014.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "09:36",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3291671588&src=rss",
+      "text": "Työttömien määrä Rautavaaralla pieneni\nTammi-marraskuun työttömyystilastot ovat erityisen synkät Tuusniemen kannalta. Sen työttömyysaste kimposi marraskuun lopussa peräti 17,1 prosenttiin, ilmenee Itä-Suomen elinvoimakeskuksen työllisyyskatsauksesta.\nVain tilaajille",
+      "original_title": "Työttömien määrä Rautavaaralla pieneni (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-28_208e6f27.txt"
+    },
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "09:35",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3291672662&src=rss",
+      "text": "Tuusniemen työttömyys räjähti yli 17 prosenttiin – Kaavilla suunta parempaan päin\nTammi-marraskuun työttömyystilastot ovat erityisen synkät Tuusniemen kannalta. Sen työttömyysaste kimposi marraskuun lopussa peräti 17,1 prosenttiin, ilmenee Itä-Suomen elinvoimakeskuksen työllisyyskatsauksesta.\nVain tilaajille",
+      "original_title": "Tuusniemen työttömyys räjähti yli 17 prosenttiin – Kaavilla suunta parempaan päin (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-28_af68f014.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat neutraalisti tilastollisia tietoja Itä-Suomen elinvoimakeskuksen työllisyyskatsauksesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat neutraalisti tilastollisia tietoja Itä-Suomen elinvoimakeskuksen työllisyyskatsauksesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Einojuhani Rautavaara",
+        "url": "https://en.wikipedia.org/wiki/Einojuhani_Rautavaara"
+      },
+      {
+        "title": "Tuusniemi",
+        "url": "https://en.wikipedia.org/wiki/Tuusniemi"
+      },
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tuusniemen työttömyysaste oli marraskuun lopussa 17,1 prosenttia.",
+        "Tiedot perustuvat Itä-Suomen elinvoimakeskuksen työllisyyskatsaukseen.",
+        "Tilastot kattavat ajanjakson tammikuusta marraskuuhun."
+      ],
+      "queries": [
+        "Tuusniemi työttömyysaste marraskuu",
+        "Itä-Suomen elinvoimakeskus työllisyyskatsaus",
+        "Tuusniemi työllisyystilastot tammikuu-marraskuu"
+      ],
+      "results": [
+        {
+          "title": "Työllisyyskatsaus Marraskuu 2026",
+          "url": "https://tyollisyyskatsaus.fi/graph/tkat/tkat.aspx?lang=fi",
+          "snippet": "Kuntien työllisyyspalveluissa oli marraskuun lopussa 331 500 työtöntä työnhakijaa, mikä on 12 700 (4 %) enemmän kuin vuotta aiemmin. Kokoaikaisesti lomautettujen määrä väheni edellisvuodesta 3 900:lla (-20 %). Laajan työttömyyden piirissä oli 406 500 työnhakijaa eli 12 900 (3 %) enemmän kuin vuosi sitten marraskuussa. Tiedot ilmenevät Työllisyys-, kehittämis- ja ..."
+        },
+        {
+          "title": "Tuusniemen työttömyys räjähti yli 17 prosenttiin – Kaavilla ...",
+          "url": "https://www.koillis-savo.fi/paikalliset/10075191",
+          "snippet": "10 hours ago · Tammi-marraskuun työttömyystilastot ovat erityisen synkät Tuusniemen kannalta. Sen työttömyysaste kimposi marraskuun lopussa peräti 17,1 prosenttiin, ilmenee Itä-Suomen elinvoimakeskuksen työllisyyskatsauksesta."
+        },
+        {
+          "title": "Työvoimatutkimus - Tilastokeskus",
+          "url": "https://stat.fi/fi/tilasto/tyti",
+          "snippet": "Nov 1, 2026 · Työvoimatutkimus-tilasto kuvaa 15–89-vuotiaan väestön työmarkkinoille osallistumista kuukausittain, neljännesvuosittain ja vuosittain. Tiedot kerätään otostutkimuksella. Kuukausi- ja neljännesvuositietoja julkaistaan 15–74-vuotiaiden ikäryhmästä. Tietosisältö perustuu EU:n asetukseen."
+        },
+        {
+          "title": "Työllisyys ja tilastot - Työmarkkinatori",
+          "url": "https://tyomarkkinatori.fi/tyollisyys-ja-tilastot",
+          "snippet": "6 days ago · Työllisyys ja tilastot -kokonaisuus sisältää kootusti KEHA-keskuksen julkaisemia arviointeja, selvityksiä, tutkimuksia sekä tilastoja ja raportteja."
+        },
+        {
+          "title": "Työllisyyskatsaus - KEHA-keskus",
+          "url": "https://www.keha-keskus.fi/tyollisyyskatsaus",
+          "snippet": "Työllisyyskatsaus on KEHA-keskuksen kuukausittain Työnvälitystilaston lukujen pohjalta laatima katsaus työttömyyden, avoimien työpaikkojen ja työvoimapoliittisten palveluiden viimeaikaisesta kehityksestä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Väite Tuusniemen työttömyysasteen noususta 17,1 prosenttiin marraskuun lopussa saa täyden tuen Lähteestä 2.\n2. **Ristiriidat:** Alkuperäisen artikkelin otsikko (\"Työttömien määrä Rautavaaralla pieneni\") on täysin ristiriidassa sen leipätekstin kanssa, joka käsittelee Tuusniemen työttömyyden kasvua. Tekstissä ei mainita Rautavaaraa lainkaan.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu kontekstia siitä, miten tilanne on kehittynyt aiemmin tai mitä \"kaavilla\" (mainittu toisessa otsikossa) tarkoitetaan suunnan korjaamiseksi.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat yhteneväisiä. Lähde 2 vahvistaa uutisen sisällön, ja lähteet 1, 4 ja 5 selittävät tilastojen taustan ja julkaisijan (KEHA-keskus/elinvoimakeskus).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava** ja huolimattomasti koostettu. Otsikko ja leipäteksti käsittelevät eri kuntia ja eri kehityssuuntia, mikä viittaa vakavaan toimitusvirheeseen (copy-paste-virhe). Itse lukuarvot Tuusniemen osalta vaikuttavat kuitenkin oikeilta muihin lähteisiin peilaten."
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-pariisin-joukkoliikenteen-lippujarjestelma-voi-aiheuttaa",
+  "title": "Pariisin joukkoliikenteen lippujärjestelmä voi aiheuttaa turisteille kalliita tarkastusmaksuja",
+  "summary": "Pariisissa lomailevat matkailijat voivat saada jopa 70 euron tarkastusmaksun, jos he käyttävät bussi- tai raitiovaunumatkalla metrolippua. Vaikka metrolippu (2,55 €) on kalliimpi kuin bussi- ja raitiovaunulippu (2,05 €), se ei tällä hetkellä kelpaa edullisemmissa kulkuvälineissä. Jos sakkoa ei makseta paikan päällä, summa voi nousta 180 euroon. Käytäntö muuttuu syyskuussa 2027, jolloin lipunlukulaitteiden päivitysten myötä metrolippu hyväksytään myös busseissa ja raitiovaunuissa.",
+  "created_at": "2026-12-28T10:10:34Z",
+  "date": "2026-12-28",
+  "time": "11:00",
+  "published_at": "2026-12-28T11:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_2c1f5e6a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3291662207&src=rss",
+      "text": "Pariisiin matkaavat huomio – tämä harmittomalta vaikuttava virhe tuo muhkean sakon\nRomanttisista maisemistaan, hurmaavista kahviloistaan ja maailmankuuluista nähtävyyksistään tunnettu Pariisi houkuttelee vuosittain miljoonia matkailijoita.\nRanskan pääkaupungissa lomailevien kannattaa kuitenkin olla tarkkana julkisilla liikennevälineillä matkustaessaan. Kaupungin hämmentävä lippujärjestelmä on nimittäin koitunut monen turistin kukkaron kohtaloksi.\nVerkkouutiset kertoo ranskalaisen Le Figaron tietoihin pohjautuen, että lukuisat matkailijat ovat saaneet tarkastusmaksun noustuaan bussiin tai raitiovaunuun metrolipulla.\nKalliimpi lippu ei kelpaakaan\nPariisin joukkoliikenteen lippujärjestelmä uudistettiin vuonna 2025. Bussi- ja raitiovaunulipun hinnaksi tuli 2,05 euroa, kun taas metro- ja lähijunalipusta joutuu pulittamaan 2,55 euroa.\nMoni turisti on erehtynyt luulemaan, että kalliimpi matkalippu kelpaisi myös edullisemmissa liikennevälineissä.\nNäin ei kuitenkaan ole, ja erehdyksestä saattaa rapsahtaa jopa 70 euron tarkastusmaksu. Mikäli summa jää suorittamatta paikan päällä ja sitä joudutaan perimään myöhemmin, lasku saattaa kohota peräti 180 euroon.\nJärjettömään käytäntöön tulossa muutos\nRunsaasti kritiikkiä herättäneeseen lippujärjestelmään on viimein luvassa helpotusta.\nSyyskuusta 2027 lähtien metrolippu kelpaa myös busseissa ja raitiovaunuissa, mikäli matkakortille ei ole ladattu erillistä bussi- ja raitiovaunulippua.\nUudistus edellyttää lipunlukulaitteiden päivittämistä, minkä vuoksi muutosta joudutaan odottamaan ensi syksyyn asti.\nSiihen saakka Pariisissa lomailevien kannattaa syynätä matkalippunsa tarkasti, jottei muutaman euron bussimatkalle kerry yllättäen lähes parinsadan euron hintalappua.\nLähde: Verkkouutiset",
+      "original_title": "Pariisiin matkaavat huomio – tämä harmittomalta vaikuttava virhe tuo muhkean sakon (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-28_2c1f5e6a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti välittää neutraalisti faktatietoa Pariisin lippujärjestelmän säännöistä ja tulevasta muutoksesta viitaten ulkopuolisiin lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti välittää neutraalisti faktatietoa Pariisin lippujärjestelmän säännöistä ja tulevasta muutoksesta viitaten ulkopuolisiin lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Pariisi",
+        "url": "https://en.wikipedia.org/wiki/Pariisi"
+      },
+      {
+        "title": "Le Figaro",
+        "url": "https://en.wikipedia.org/wiki/Le_Figaro"
+      },
+      {
+        "title": "National Coalition Party",
+        "url": "https://en.wikipedia.org/wiki/National_Coalition_Party"
+      },
+      {
+        "title": "Espoo",
+        "url": "https://en.wikipedia.org/wiki/Espoo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Matkailijat ovat saaneet tarkastusmaksuja käyttämällä metrolippua bussissa tai raitiovaunussa.",
+        "Bussi- ja raitiovaunulipun hinta on 2,05 euroa ja metro- ja lähijunalipun hinta 2,55 euroa.",
+        "Väärän lipun käytöstä voi seurata jopa 70 euron tarkastusmaksu.",
+        "Myöhemmin perittävä tarkastusmaksu voi nousta 180 euroon.",
+        "Syyskuusta 2027 alkaen metrolippu kelpaa myös busseissa ja raitiovaunuissa."
+      ],
+      "queries": [
+        "metrolippu bussissa raitiovaunussa tarkastusmaksu",
+        "bussi raitiovaunu metro lähijuna lippuhinnat",
+        "väärän lipun tarkastusmaksu hinta",
+        "myöhemmin perittävä tarkastusmaksu summa",
+        "metrolippu bussissa raitiovaunussa syyskuu 2027"
+      ],
+      "results": [
+        {
+          "title": "Tarkastusmaksu – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Tarkastusmaksu",
+          "snippet": "Tarkastusmaksu on joukkoliikenteessä perittävä maksu. Sen määrää lipuntarkastaja henkilölle, joka matkustaa kulkuvälineessä matkustusoikeudetta. [1] Oikeudettomuus voi tarkoittaa joko liputta matkustamista, leimaamatonta, vanhentunutta tai väärää lippua, matkustusalueen ylittämistä tai matkustamista toisen henkilön haltijakohtaisella lipulla. [2]"
+        },
+        {
+          "title": "Tarkastusmaksu | Liput ja hinnat | HSL.fi",
+          "url": "https://www.hsl.fi/liput-ja-hinnat/tarkastusmaksu",
+          "snippet": "HSL:n tarkastusmaksu on 100 euroa. Lipun pitää olla HSL-sovelluksessa, ennen kuin nouset kyytiin. Metromatkalle sinulla pitää olla lippu, kun siirryt maksualueelle."
+        },
+        {
+          "title": "Tarkastusmaksu | Liput ja hinnat | HSL.fi",
+          "url": "https://www.hsl.fi/liput-ja-hinnat/oikaisuvaatimus",
+          "snippet": "Bussissa, junassa ja raitiovaunussa lipun pitää olla voimassa ennen kyytiin nousua, metrossa ja lautalla jo ennen maksu- tai laiturialueelle siirtymistä. Maksu- tai laiturialue alkaa sinisten lukijoiden kohdalta. Sinulle voidaan määrätä tarkastusmaksu, jos lippu aktivoidaan vasta liikennevälineessä, metron maksualueella tai ..."
+        },
+        {
+          "title": "HSL:n tarkastusmaksu: 100 € ja lipun hinta – SuomiGuide",
+          "url": "https://suomiguide.fi/faq/safety-rules-and-fines/hsl-penalty-fare/",
+          "snippet": "Jos matkustat HSL:n busseissa, raitiovaunuissa, metrossa tai junissa ilman voimassa olevaa lippua, maksat 100 euron tarkastusmaksun ja kertalipun hinnan."
+        },
+        {
+          "title": "HSL:n tarkastusmaksu: 100 € ja kertalipun hinta – SuomiGuide",
+          "url": "https://suomiguide.fi/faq/city-transport-and-parking/how-much-is-the-penalty-fare-on-hsl-public-transport/",
+          "snippet": "Ilman voimassa olevaa lippua matkustavalta peritään HSL:n liikenteessä 100 €:n tarkastusmaksu ja kertalipun hinta. Jos ostat lipun HSL-sovelluksella, sen on oltava puhelimessa ennen kuin nouset bussiin, junaan tai ratikkaan tai menet metron laiturialueelle tai Suomenlinnan lauttalaiturille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Mikään artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Artikkelissa puhutaan Pariisin lippujärjestelmästä, sakoista (70–180 €) ja tulevista muutoksista vuosina 2025 ja 2027. Kaikki annetut lähteet (1–5) käsittelevät joko tarkastusmaksuja yleisesti tai nimenomaan Helsingin seudun liikenteen (HSL) maksuja (100 €). Lähteet eivät vahvista tai kumoa Pariisin tilannetta, mutta ne eivät liity aiheeseen.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse Pariisia, Le Figaroa tai Ranskan lippuhintoja, joista artikkeli kertoo.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne määrittelevät tarkastusmaksun yleisesti tai kertovat HSL:n säännöistä.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella, sillä lähteet eivät liity Pariisiin lainkaan. Lisäksi artikkelissa on looginen ristiriita: se väittää järjestelmän uudistuneen vuonna 2025, mutta puhuu samalla \"ensi syksyyn\" odottamisesta, mikä viittaa siihen, että teksti on joko kirjoitettu tulevaisuudessa tai sisältää päivämäärävirheitä."
+    }
+  }
+}
