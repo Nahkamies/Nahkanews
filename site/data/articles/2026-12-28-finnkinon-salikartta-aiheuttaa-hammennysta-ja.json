@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-finnkinon-salikartta-aiheuttaa-hammennysta-ja",
+  "title": "Finnkinon salikartta aiheuttaa hämmennystä ja virheellisiä paikkavarauksia",
+  "summary": "Osa Finnkinon asiakkaista on kertonut päätyneensä vahingossa elokuvateatterin eturiviin, vaikka he uskoivat varanneensa paikat takarivistä. Hämmennyksen syynä on elokuvateatteriketjun käyttämä salikartta, joka on johtanut useisiin varausvirheisiin.",
+  "created_at": "2026-12-28T17:07:33Z",
+  "date": "2026-12-28",
+  "time": "18:20",
+  "published_at": "2026-12-28T18:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_36f42250.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "18:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291771148&src=rss",
+      "text": "Kotimaa Finnkinon salikartta hämmentää – moni varaa väärän paikan Finnkinon salikartta saa osan ihmisistä hämmennyksiin. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi Sulje Useat asiakkaat kertovat päätyneensä vahingossa eturiviin, vaikka luulivat varanneensa paikat takarivistä. Videolla kerrotaan mistä kyse. Video: IS Sini Lukka 18:17 Lue lisää kirjoittajalta Sini Lukka Aiheeseen liittyvää Nuoret miehet saapuivat Finnkinoon jopa yli sadan euron päiväbudjetilla – olutta kului runsaasti Sikailu elokuvateatterissa suututtaa – Finnkino paljastaa keinon, josta moni ei tiedä Kaksi jättielokuvaa vyöryy Suomeen yhtä aikaa – Finnkino teki painokkaan päätöksen Seuraa ja lue artikkeliin liittyviä aiheita Sosiaalinen mediaFinnkinoISTVPystyvideoVideojuttu Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi",
+      "original_title": "Finnkinon salikartta hämmentää – moni varaa väärän paikan (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-28_36f42250.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti asiakkaiden kokemuksista ja faktapohjaisesta ongelmasta ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti asiakkaiden kokemuksista ja faktapohjaisesta ongelmasta ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnkino",
+        "url": "https://en.wikipedia.org/wiki/Finnkino"
+      },
+      {
+        "title": "List of people from Kerala",
+        "url": "https://en.wikipedia.org/wiki/List_of_people_from_Kerala"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Finnkinon salikartta aiheuttaa hämmennystä osalla käyttäjistä.",
+        "Useat asiakkaat kertovat varanneensa vahingossa paikkoja eturivistä luullessaan varaavansa paikkoja takarivistä."
+      ],
+      "queries": [
+        "Finnkino salikartta käyttäjäkokemukset",
+        "Finnkino paikkavaraukset eturivi takarivi ongelma"
+      ],
+      "results": [
+        {
+          "title": "Finnkinon salikartta hämmentää - moni varaa väärän paikan",
+          "url": "https://www.is.fi/kotimaa/art-2000012502221.html",
+          "snippet": "17 hours ago · Finnkinon salikartta saa osan ihmisistä hämmennyksiin. Finnkinon salikartta hämmentää – moni varaa väärän paikan Finnkinon salikartta saa osan ihmisistä hämmennyksiin."
+        },
+        {
+          "title": "Asiakaspalvelun yhteystiedot ja lomakkeet | Finnkino",
+          "url": "https://www.finnkino.fi/asiakaspalvelu/",
+          "snippet": "Tutustu Finnkinon elokuvateattereiden ohjelmistoihin sekä tuleviin ensi-iltoihin. Katso trailereita ja osta leffaliput."
+        },
+        {
+          "title": "Finnkino - Parhaat Elokuvat Suomessa",
+          "url": "https://www.finnkino.fi/",
+          "snippet": "Tutustu Finnkinon elokuvateattereiden ohjelmistoihin sekä tuleviin ensi-iltoihin. Katso trailereita ja osta leffaliput."
+        },
+        {
+          "title": "Finnkino",
+          "url": "https://www.finnkino.fi/myfinnkino-sign-in-sign-up/",
+          "snippet": "Tutustu Finnkinon elokuvateattereiden ohjelmistoihin sekä tuleviin ensi-iltoihin. Katso trailereita ja osta leffaliput."
+        },
+        {
+          "title": "Elokuvien ja lippujen hinnat | Finnkino",
+          "url": "https://www.finnkino.fi/info/hinnasto-elokuvien-hinnat/",
+          "snippet": "Tutustu Finnkinon elokuvateattereiden ohjelmistoihin sekä tuleviin ensi-iltoihin. Katso trailereita ja osta leffaliput."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 1 tukee suoraan väittämää siitä, että Finnkinon salikartta hämmentää ja monet varaavat väärän paikan.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Muut lähteet (2–5) ovat Finnkinon omia yleissivuja, eivätkä ne tarjoa lisätietoa tai tarkennuksia kyseiseen ongelmaan. Alkuperäisessä artikkelissa mainittua videota tai asiakkaiden kokemuksia eturivistä ei vahvisteta muissa lähteissä.\n4. **Lähteiden yhtenevyys:** Lähde 1 on linjassa artikkelin kanssa. Lähteet 2–5 ovat geneerisiä yrityssivuja, jotka eivät käsittele aihetta, joten ne eivät ole vertailukelpoisia uutisen osalta.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta uutisoinnilta, sillä se saa vahvistusta toisesta uutislähteestä (Lähde 1). On kuitenkin huomioitava, että tarjolla on vain yksi varsinainen uutislähde, eikä Finnkino itse ole kommentoinut asiaa annetuissa katkelmissa."
+    }
+  }
+}

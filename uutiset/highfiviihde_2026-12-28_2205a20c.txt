@@ -1,0 +1,23 @@
+Lähde: highfiviihde
+Päivä: 2026-12-28
+Kello: 18:25
+Linkki: https://high.fi/rd.cfm?rid=1048&sid=3291772038&src=rss
+Otsikko: Windows 11:n kuvagallerian käyttöliittymän kirjoitti pääosin tekoäly, kertoo Microsoft (Findance)
+
+viihde /
+Windows 11:n kuvagallerian käyttöliittymän kirjoitti pääosin tekoäly, kertoo Microsoft
+Jos Windows 11 -koneesi kuvagalleria näyttää uudelta, sen käyttöliittymä ei ole pääosin ihmisen kirjoittama. Microsoft on kertonut, että Valokuvat-sovelluksen galleria rakennettiin uusiksi tekoälyagenttien voimin.
+”Sen käyttöliittymän kirjoittivat pääosin tekoälyagentit”, Microsoftin tuote- ja kehityspäälliköt kirjoittavat yhtiön 22. joulukuuta julkaisemassa tekstissä.
+Seuraavana päivänä johtaja Jeff Teper kertoi X:ssä, että galleria on oletuksena sadoissa miljoonissa Windows 11 -tietokoneissa. Luku on Microsoftin oma. Tarkkaa prosenttia tekoälyn osuudesta koodissa yhtiö ei anna.
+Alku oli hackathon
+Uusi galleria sai alkunsa maaliskuussa järjestetystä hackathonista. Prototyyppiin kertyi viidessä viikossa 1 021 koodimuutosta, joista valtaosan tekivät agentit.
+Työ alkoi Anthropicin Claude Codella ja siirtyi toukokuussa Microsoftin omaan GitHub Copilotiin. Windowsin testaajat saivat gallerian lokakuussa, ja jakelu tavallisille käyttäjille valmistui 16. marraskuuta.
+Nopeus toi omat ongelmansa
+Kaikki ei mennyt putkeen. Varhaisissa versioissa pikkukuvat lakkasivat latautumasta kesken selaamisen. Koodimuutoksia tuli niin paljon, että ne alkoivat törmäillä toisiinsa, ja agentit palauttivat vikoja, jotka oli jo kertaalleen korjattu.
+Elokuussa yksi häiriö jätti pikkukuvat kokonaan tyhjiksi. Ominaisuuksien tekoa hidastettiin, jotta laatu saatiin kuntoon.
+”Kävi ilmi, että agenttien kirjoittaman koodin raja on se, kuinka nopeasti sen pystyy tarkistamaan”, tekijät toteavat.
+Mitä ihmisille jäi?
+Ihmiset päättävät, mitä tehdään, ja hyväksyvät valmiin työn. Siinä välissä agentit ottavat jonosta hyväksytyn vikailmoituksen, kirjoittavat korjauksen ja testaavat sen. Kuusi automaattista tarkastajaa käy koodin läpi ennen ihmistä.
+Galleriaa testataan noin 47 000 kuvan kokoelmalla. Lokakuun jälkeen käyttäjiltä on tullut noin 3 700 palautetta.
+Valokuvista on nyt kaksi puolta. Käynnistä-valikosta aukeava galleria on verkkotekniikalla tehty. Kun kuvaa kaksoisnapsauttaa resurssienhallinnassa, aukeaa erillinen katseluohjelma, joka on perinteinen Windows-sovellus.
+Seuraavaksi galleriaan on tulossa kuvien tuonti puhelimesta ja kamerasta sekä haku päivämäärän mukaan. Teperin mukaan agentteja käytetään myös OneDriven ja SharePointin kehityksessä.

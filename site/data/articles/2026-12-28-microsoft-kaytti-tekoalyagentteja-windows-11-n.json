@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-microsoft-kaytti-tekoalyagentteja-windows-11-n",
+  "title": "Microsoft käytti tekoälyagentteja Windows 11:n kuvagallerian käyttöliittymän rakentamiseen",
+  "summary": "Microsoft kertoi 22. joulukuuta, että Windows 11:n Valokuvat-sovelluksen galleria on rakennettu pääosin tekoälyagenttien kirjoittamalla koodilla. Projekti alkoi maaliskuun hackathonista, ja kehityksessä hyödynnettiin Anthropicin Claude Codea sekä GitHub Copilotia. Viiden viikon prototyyppivaiheessa tehtiin 1 021 koodimuutosta, joista valtaosa oli tekoälyn tuotantoa. Vaikka prosessi oli nopea, se aiheutti aluksi teknisiä ongelmia, kuten pikkukuvien lataushäiriöitä, mikä osoitti tarkistusprosessin olevan pullonkaula. Ihmiset ohjasivat työtä ja hyväksyivät lopputuloksen, kun taas kuusi automaattista tarkastajaa seuloi koodia ennen julkaisua. Galleria tuli testaajille lokakuussa ja tavallisille käyttäjille 16. marraskuuta, ja se on tällä hetkellä käytössä sadoissa miljoonissa tietokoneissa.",
+  "created_at": "2026-12-28T17:06:10Z",
+  "date": "2026-12-28",
+  "time": "18:25",
+  "published_at": "2026-12-28T18:25:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_2205a20c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "18:25",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3291772038&src=rss",
+      "text": "viihde /\nWindows 11:n kuvagallerian käyttöliittymän kirjoitti pääosin tekoäly, kertoo Microsoft\nJos Windows 11 -koneesi kuvagalleria näyttää uudelta, sen käyttöliittymä ei ole pääosin ihmisen kirjoittama. Microsoft on kertonut, että Valokuvat-sovelluksen galleria rakennettiin uusiksi tekoälyagenttien voimin.\n”Sen käyttöliittymän kirjoittivat pääosin tekoälyagentit”, Microsoftin tuote- ja kehityspäälliköt kirjoittavat yhtiön 22. joulukuuta julkaisemassa tekstissä.\nSeuraavana päivänä johtaja Jeff Teper kertoi X:ssä, että galleria on oletuksena sadoissa miljoonissa Windows 11 -tietokoneissa. Luku on Microsoftin oma. Tarkkaa prosenttia tekoälyn osuudesta koodissa yhtiö ei anna.\nAlku oli hackathon\nUusi galleria sai alkunsa maaliskuussa järjestetystä hackathonista. Prototyyppiin kertyi viidessä viikossa 1 021 koodimuutosta, joista valtaosan tekivät agentit.\nTyö alkoi Anthropicin Claude Codella ja siirtyi toukokuussa Microsoftin omaan GitHub Copilotiin. Windowsin testaajat saivat gallerian lokakuussa, ja jakelu tavallisille käyttäjille valmistui 16. marraskuuta.\nNopeus toi omat ongelmansa\nKaikki ei mennyt putkeen. Varhaisissa versioissa pikkukuvat lakkasivat latautumasta kesken selaamisen. Koodimuutoksia tuli niin paljon, että ne alkoivat törmäillä toisiinsa, ja agentit palauttivat vikoja, jotka oli jo kertaalleen korjattu.\nElokuussa yksi häiriö jätti pikkukuvat kokonaan tyhjiksi. Ominaisuuksien tekoa hidastettiin, jotta laatu saatiin kuntoon.\n”Kävi ilmi, että agenttien kirjoittaman koodin raja on se, kuinka nopeasti sen pystyy tarkistamaan”, tekijät toteavat.\nMitä ihmisille jäi?\nIhmiset päättävät, mitä tehdään, ja hyväksyvät valmiin työn. Siinä välissä agentit ottavat jonosta hyväksytyn vikailmoituksen, kirjoittavat korjauksen ja testaavat sen. Kuusi automaattista tarkastajaa käy koodin läpi ennen ihmistä.\nGalleriaa testataan noin 47 000 kuvan kokoelmalla. Lokakuun jälkeen käyttäjiltä on tullut noin 3 700 palautetta.\nValokuvista on nyt kaksi puolta. Käynnistä-valikosta aukeava galleria on verkkotekniikalla tehty. Kun kuvaa kaksoisnapsauttaa resurssienhallinnassa, aukeaa erillinen katseluohjelma, joka on perinteinen Windows-sovellus.\nSeuraavaksi galleriaan on tulossa kuvien tuonti puhelimesta ja kamerasta sekä haku päivämäärän mukaan. Teperin mukaan agentteja käytetään myös OneDriven ja SharePointin kehityksessä.",
+      "original_title": "Windows 11:n kuvagallerian käyttöliittymän kirjoitti pääosin tekoäly, kertoo Microsoft (Findance)",
+      "file": "highfiviihde_2026-12-28_2205a20c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Microsoftin julkaisemista tiedoista ja tapahtumien kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Microsoftin julkaisemista tiedoista ja tapahtumien kulusta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Windows 11",
+        "url": "https://en.wikipedia.org/wiki/Windows_11"
+      },
+      {
+        "title": "Microsoft",
+        "url": "https://en.wikipedia.org/wiki/Microsoft"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Windows 11:n Valokuvat-sovelluksen gallerian käyttöliittymän kirjoittivat pääosin tekoälyagentit.",
+        "Galleria on oletuksena sadoissa miljoonissa Windows 11 -tietokoneissa.",
+        "Prototyyppiin kertyi viidessä viikossa 1 021 koodimuutosta, joista valtaosan tekivät agentit.",
+        "Työssä käytettiin Anthropicin Claude Codea ja Microsoftin GitHub Copilotia.",
+        "Galleria julkaistiin tavallisille käyttäjille 16. marraskuuta."
+      ],
+      "queries": [
+        "Windows 11 Photos app gallery AI agents",
+        "Windows 11 Photos gallery distribution numbers",
+        "Windows 11 Photos gallery prototype code changes",
+        "Claude Code GitHub Copilot Windows 11 Photos",
+        "Windows 11 Photos gallery release November 16"
+      ],
+      "results": [
+        {
+          "title": "When agents write the code: Lessons from rebuilding Microsoft ...",
+          "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+          "snippet": "6 days ago · We rebuilt the Microsoft Photos app’s front end with AI agents. Here’s how that changed the way our team works—and how we made sure each change made the app better."
+        },
+        {
+          "title": "Windows 11 Photos App Was Rebuilt by AI Agents | gHacks",
+          "url": "https://www.ghacks.net/2026/12/25/windows-11-photos-gallery-ai-agents-microsoft/",
+          "snippet": "3 days ago · Windows 11 Photos got its new Gallery front end mostly from AI agents, Microsoft's Photos team says. The Gallery, which brings photos from the PC, OneDrive and iCloud together, became the default Photos experience on Windows 11 on November 16."
+        },
+        {
+          "title": "Microsoft used AI agents for Windows 11 Photos Gallery",
+          "url": "https://ecs.events/a/microsoft-used-ai-agents-for-windows-11-photos-gallery",
+          "snippet": "4 days ago · Neowin reported on 24 December 2026 that Microsoft has described how AI agents wrote most of the redesigned Gallery frontend in the Windows 11 Photos app. Microsoft says the existing data platform was kept, while the visible Gallery layer was rebuilt."
+        },
+        {
+          "title": "Meet the new Photos app on Windows 11",
+          "url": "https://blogs.windows.com/windowsexperience/2026/10/15/meet-the-new-photos-app-on-windows-11/",
+          "snippet": "Oct 15, 2026 · As we shared today, we’re excited to introduce new Photos experiences on Windows 11, with an all-new Gallery, a new native Editor, and a redesigned Viewer. This is a closer look at those new experiences, which are starting to roll out to Windows Insiders today."
+        },
+        {
+          "title": "Microsoft: AI Agents Wrote Windows 11 Photos Gallery",
+          "url": "https://ailerondaily.com/microsoft-says-ai-agents-primarily-wrote-the-front-end-of-windows-11s-photos-gallery-and-checking-the-code-became-the-bottleneck/",
+          "snippet": "3 days ago · Microsoft says the front end of the new Gallery in Windows 11's Photos app was written primarily by AI agents, first in Claude Code and then in GitHub Copilot. Agents kept bringing back fixed bugs, and people still give final approval."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n**1. Tuetut väittämät:**\nLähteet tukevat keskeiset väittämät: Windows 11:n Valokuvat-sovelluksen gallerian käyttöliittymä (front end) rakennettiin pääosin tekoälyagenttien avulla. Käytetyt työkalut (Claude Code ja GitHub Copilot), julkaisupäivämäärä (16. marraskuuta) sekä ihmisen rooli lopullisena hyväksyjänä mainitaan lähteissä. Myös maininta siitä, että agentit toivat jo korjattuja vikoja takaisin, löytyy lähteistä.\n\n**2. Ristiriidat:**\nRistiriitoja ei havaittu.\n\n**3. Puuttuvat tiedot:**\nAlkuperäinen artikkeli on erittäin yksityiskohtainen. Lähteet 2 ja 3 mainitsevat kuitenkin erikseen, että galleria yhdistää kuvat PC:ltä, OneDrive- ja iCloud-palveluista sekä että sovelluksen taustalla oleva dataplatform säilytettiin ennallaan, mitä alkuperäinen artikkeli ei tarkemmin avaa.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään yhteneviä ja vahvistavat saman tapahtumaketjun.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on **erittäin luotettava**. Se on tiivistelmä Microsoftin omasta raportoinnista ja vastaa täysin muiden lähteiden tietoja. Artikkeli on jopa yksityiskohtaisempi (esim. hackathonin kulku, testikuva-määrät ja tekninen ero katseluohjelman välillä) kuin lyhyet uutiskatkelmat."
+    }
+  }
+}
