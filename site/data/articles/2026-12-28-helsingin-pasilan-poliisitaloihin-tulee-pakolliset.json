@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-helsingin-pasilan-poliisitaloihin-tulee-pakolliset",
+  "title": "Helsingin Pasilan poliisitaloihin tulee pakolliset turvatarkastukset 1. tammikuuta alkaen",
+  "summary": "Helsingin poliisilaitos ottaa käyttöön pakolliset turvatarkastukset kaikille Pasilan poliisitalo 1:n ja 2:n asiakkaille 1. tammikuuta alkaen turvallisuuden varmistamiseksi. Muutos koskee sekä päivystystä, löytötavarapalvelua ja esitutkintaa että lupapalveluita. Lupa-asiat-toiminnon johtaja ylikomisario Jari Friman suosittelee asiakkaita saapumaan paikalle noin 10 minuuttia ennen varattua aikaa mahdollisten jonojen vuoksi.",
+  "created_at": "2026-12-28T15:03:24Z",
+  "date": "2026-12-28",
+  "time": "16:50",
+  "published_at": "2026-12-28T16:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_5211f397.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "16:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291748127&src=rss",
+      "text": "Helsingin Pasilan poliisitalo 1:n ja 2:n vierailijoiden on syytä varautua muutoksiin 1. tammikuuta alkaen. Jatkossa kaikille tehdään turvatarkastukset, poliisilaitos tiedottaa.\nTurvatarkastus tehdään kaikille asiakkaille, jotta taataan kaikkien turvallisuus poliisin asiakastiloissa.\nPoliisitalo 1:ssä ovat poliisin päivystys, löytötavarapalvelu ja rikosten esitutkinta, poliisitalo 2:ssa puolestaan lupapalvelut.\nMuutoksen takia asioimiseen kannattaa varata riittävästi aikaa. Kellonajasta ja päivästä riippuen turvatarkastukseen voi syntyä jonoa ja siinä voi vierähtää tovi.\n– Suosittelemme, että asiakkaat saapuvat noin 10 minuuttia ennen varaamaansa aikaa, sanoo Helsingin poliisilaitoksen Lupa-asiat-toiminnon johtaja ylikomisario Jari Friman poliisilaitoksen tiedotteessa.",
+      "original_title": "Helsingin pääpoliisiasemalla muutos – kaikille turva­tarkastukset (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-28_5211f397.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää tiedon käytännön muutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää tiedon käytännön muutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "ATLAS Network",
+        "url": "https://en.wikipedia.org/wiki/ATLAS_Network"
+      },
+      {
+        "title": "List of Finnish sportspeople",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_sportspeople"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Pasilan poliisitaloissa 1 ja 2 tehdään kaikille vierailijoille turvatarkastukset 1. tammikuuta alkaen.",
+        "Poliisitalo 1:ssä sijaitsevat poliisin päivystys, löytötavarapalvelu ja rikosten esitutkinta.",
+        "Poliisitalo 2:ssa sijaitsevat lupapalvelut.",
+        "Helsingin poliisilaitoksen Lupa-asiat-toiminnon johtaja on ylikomisario Jari Friman.",
+        "Poliisilaitos suosittelee asiakkaita saapumaan asioimaan noin 10 minuuttia ennen varattua aikaa."
+      ],
+      "queries": [
+        "Helsingin Pasilan poliisitalo turvatarkastukset 1.1.",
+        "Pasilan poliisitalo 1 palvelut",
+        "Pasilan poliisitalo 2 lupapalvelut",
+        "ylikomisario Jari Friman Helsingin poliisilaitos"
+      ],
+      "results": [
+        {
+          "title": "Helsingin pääpoliisiasema, Poliisitalo 1 | Palvelukartta",
+          "url": "https://palvelukartta.hel.fi/fi/unit/17848",
+          "snippet": "Palvelukuvauksen ohella löydät tietoa kunnan tarjoamista eri asiointikanavista. Osoite: Pasilanraitio 13. Katso sijainti kartalla."
+        },
+        {
+          "title": "Helsingin pääpoliisiasema, Poliisitalo 1 | FI",
+          "url": "https://suomiguide.fi/helsinki/valtion-virasto/helsingin-paapoliisiasema-poliisitalo-1/",
+          "snippet": "Oct 31, 2026 · Helsingin pääpoliisiasema, Poliisitalo 1 Pasilassa: poliisin päivystys, rikosilmoitukset, löytötavarat ja väliaikaiset passit. Katso aukioloajat ja kartta."
+        },
+        {
+          "title": "Pasilan poliisiasemalla aloitetaan asiakkaiden ...",
+          "url": "https://yle.fi/a/74-20264201",
+          "snippet": "15 hours ago · Kaikki poliisitalo 1:een tai 2:een tulevat poliisin asiakkaat turvatarkastetaan. Niissä sijaitsevat poliisin päivystys, löytötavarapalvelu, rikosten esitutkinta ja lupapalvelut. Turvatarkastuksilla on tarkoitus taata kaikkien turvallisuus poliisin asiakastiloissa."
+        },
+        {
+          "title": "Helsingin poliisilaitos, toimipisteet ja palvelut - Poliisi",
+          "url": "https://poliisi.fi/helsingin-poliisilaitos-toimipisteet",
+          "snippet": "Helsingin poliisiasema sijaitsee Pasilassa. Meillä voit jättää rikosilmoituksen, hakea passia, henkilökorttia ja muita lupia. Hätätapauksessa soita aina 112. Lue ohjeet ennen passin, henkilökortin tai muun luvan hakua tai rikosilmoituksen tekoa. Varaa palveluaika ennalta, milloin mahdollista."
+        },
+        {
+          "title": "Helsingin pääpoliisiasemalla aloitetaan kattavat ...",
+          "url": "https://poliisi.fi/-/helsingin-paapoliisiasemalla-aloitetaan-kattavat-turvatarkastukset-poliisin-asiakkaille-vuoden-2027-alusta-alkaen",
+          "snippet": "15 hours ago · Kaikki Pasilan pääpoliisiasemalle poliisitalo 1:een tai poliisitalo 2:een poliisin palveluihin tulevat asiakkaat turvatarkastetaan 1.1.2027 alkaen. Varaathan asiointiisi riittävästi aikaa, jotta turvatarkastus ehditään tehdä ennen mahdollista ajanvarausaikaasi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3 ja 5 tukevat väitteitä yleisistä turvatarkastuksista Pasilan poliisitaloissa 1 ja 2 turvallisuuden takaamiseksi. Myös palveluiden sijoittuminen (päivystys, löytötavarat, esitutkinta, lupapalvelut) on linjassa lähteiden 2 ja 3 kanssa.\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee muutoksen alkavan **1. tammikuuta** (vuotta ei mainittu), mutta Lähde 5 tarkentaa päivämääräksi **1.1.2027**.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee ylikomisario Jari Frimanin ja tarkan 10 minuutin suosituksen, joita ei löydy tiivistetyistä lähteistä. Toisaalta lähteet 2 ja 4 mainitsevat passit ja henkilökortit, joita artikkeli ei erikseen nimeä.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä palveluiden sisällön ja turvatarkastusten suhteen.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se perustuu poliisin tiedotteeseen ja sen tiedot täsmäävät lähteiden kanssa. Ainoa epäselvyys on vuosiluku, joka jää artikkelissa avoimeksi, mutta on lähteissä määritelty."
+    }
+  }
+}
