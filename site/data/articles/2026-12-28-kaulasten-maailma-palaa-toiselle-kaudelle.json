@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-kaulasten-maailma-palaa-toiselle-kaudelle",
+  "title": "Kaulasten maailma palaa toiselle kaudelle",
+  "summary": "TV5:llä ja HBO Maxilla esitettävän Kaulasten maailma -sarjan toisen kauden kuvaukset ovat alkaneet. Ohjelmassa seurataan Sampo Kaulasen siirtymistä kauppabisneksestä lomaresorttiin, ja Minttu Kaulanen lupaa uudella kaudella jatkaa rehellistä linjaansa näyttäen elämän kirjavuutta sekä onnistumisten että vaikeuksien kautta.",
+  "created_at": "2026-12-28T21:07:05Z",
+  "date": "2026-12-28",
+  "time": "21:53",
+  "published_at": "2026-12-28T21:53:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_b9b3eb20.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "21:53",
+      "url": "https://high.fi/rd.cfm?rid=1866&sid=3291835152&src=rss",
+      "text": "Kaulasten maailma, kausi 2 on kuvausten osalta käynnistynyt.\nÄkäslompolon kyläkauppakeisari Sampo Kaulanen myi kauppabisneksen ja sijoitti rahat lomaresorttiin. Järkee vai ei – onneksi meillä on asiasta todisteena Kaulasten maailma.\nMinttu Kaulanen lupaa somepostauksessaan uudesta kaudesta seuraavaa:\n”Tulen itse jatkamaan samalla rehellisellä linjalla kuin tähänkin asti. Huolimatta soraäänistä – aion olla edelleen minä; niin hyvässä kuin pahassa. Veikkaan, että tulevasta kaudesta tulee vielä edellistäkin kirjavampi.\nElämä ei ole pelkästään onnistumisia, naurua ja unelmien toteutumista. Se on luopumista, kipua, keskeneräisyyttä ja välillä koko oman maailman kyseenalaistamista. Sitä mä teen nyt”.\nKaulasten maailma TV5:llä ja HBO Maxilla.",
+      "original_title": "Kaulasten maailma jatkuu, Minttu Kaulanen lupaa ainakin yhden asian tulevasta kaudesta (Mesta)",
+      "file": "highfiviihde_2026-12-28_b9b3eb20.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tositelevision uuden kauden alkamisesta ja välittää Minttu Kaulasen somepostauksen tiedon.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tositelevision uuden kauden alkamisesta ja välittää Minttu Kaulasen somepostauksen tiedon."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Kaulasten maailma -sarjan toisen kauden kuvaukset ovat alkaneet.",
+        "Sampo Kaulanen on myynyt kauppabisneksensä ja sijoittanut varat lomaresorttiin.",
+        "Minttu Kaulanen on ilmoittanut somepostauksessaan jatkavansa samalla linjalla kuin aiemminkin.",
+        "Sarja esitetään TV5-kanavalla ja HBO Max -palvelussa."
+      ],
+      "queries": [
+        "Kaulasten maailma 2. kausi kuvaukset",
+        "Sampo Kaulanen lomaresortti sijoitus",
+        "Minttu Kaulanen somepostaus",
+        "Kaulasten maailma TV5 HBO Max"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

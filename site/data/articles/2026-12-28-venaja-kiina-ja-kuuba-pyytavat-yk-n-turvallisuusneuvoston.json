@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-venaja-kiina-ja-kuuba-pyytavat-yk-n-turvallisuusneuvoston",
+  "title": "Venäjä, Kiina ja Kuuba pyytävät YK:n turvallisuusneuvoston hätäkokousta Kuuban tilanteen vuoksi",
+  "summary": "Venäjä ja Kiina ovat pyytäneet YK:n turvallisuusneuvoston hätäkokousta Kuuban tilanteen vuoksi, ja myös Kuuba itse on tehnyt vastaavan pyynnön. Tilanne seuraa Yhdysvaltojen tekemää iskua, jonka jälkeen Kuuban presidentti Miguel Diaz-Canel totesi televisioidussa puheessaan, ettei maa hyökkää muiden valtioiden kimppuun, mutta ei luovu oikeudestaan puolustaa itseään.",
+  "created_at": "2026-12-28T21:06:47Z",
+  "date": "2026-12-28",
+  "time": "22:00",
+  "published_at": "2026-12-28T22:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_0b9dce64.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "22:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291826444&src=rss",
+      "text": "Syynä on Kuuban tilanne.\nVenäjä ja Kiina ovat pyytäneet YK:n turvallisuusneuvoston hätäkokousta Kuuban tilanteesta. Asiasta kertoo Venäjän YK-edustuston tiedottaja.\nMyös Kuuba on pyytänyt YK:n turvallisuusneuvoston hätäkokousta.\nLue myös: MTV:n kirjeenvaihtaja: \"Trump halusi ehtiä näyttää mahtivoimiaan\"\nKuuban presidentti Miguel Diaz-Canel on todennut, että Kuuba ei koskaan hyökkäisi Yhdysvaltoja eikä mitään muuta valtiota vastaan.\nHän kuitenkin lisäsi Yhdysvaltojen iskun jälkeen televisioidussa puheessaan, ettei Kuuba koskaan luovu suvereenista oikeudesta puolustaa itseään.",
+      "original_title": "Venäjä ja Kiina pyytävät YK:n turvallisuusneuvoston hätäkokousta koolle (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-28_0b9dce64.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tapahtumista, joka välittää tiedon suoraan lähteiden ja ilmoitusten kautta ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tapahtumista, joka välittää tiedon suoraan lähteiden ja ilmoitusten kautta ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Miguel Díaz-Canel",
+        "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä ja Kiina ovat pyytäneet YK:n turvallisuusneuvoston hätäkokousta Kuuban tilanteesta.",
+        "Kuuba on pyytänyt YK:n turvallisuusneuvoston hätäkokousta.",
+        "Kuuban presidentti Miguel Diaz-Canel on todennut, ettei Kuuba hyökkäisi Yhdysvaltoja tai mitään muuta valtiota vastaan.",
+        "Miguel Diaz-Canel on todennut, ettei Kuuba luovu oikeudestaan puolustaa itseään.",
+        "Yhdysvallat on tehnyt iskun Kuubaan."
+      ],
+      "queries": [
+        "Russia China UN Security Council Cuba emergency meeting",
+        "Cuba UN Security Council emergency meeting request",
+        "Miguel Diaz-Canel Cuba attack USA statement",
+        "Miguel Diaz-Canel Cuba right to self-defense",
+        "USA strike Cuba news"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
