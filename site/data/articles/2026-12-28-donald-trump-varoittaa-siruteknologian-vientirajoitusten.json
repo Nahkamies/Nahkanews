@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-donald-trump-varoittaa-siruteknologian-vientirajoitusten",
+  "title": "Donald Trump varoittaa siruteknologian vientirajoitusten voivan johtaa kolmanteen maailmansotaan",
+  "summary": "Yhdysvaltain presidentti Donald Trump on viestinyt republikaaniedustajille, että joulukuussa hyväksytyt siruteknologian vientirajoitukset voivat aiheuttaa kolmannen maailmansodan. Axios-median mukaan Trump väittää viestissään, että rajoitukset tekevät Kiinan hyökkäyksen Taiwaniin väistämättömäksi, ja hän on vaatinut asiasta hätäkokouksen kongressiedustajien kanssa. Viestissä Trump toteaa myös, että kaikki pitävät Taiwania osana Kiinaa.",
+  "created_at": "2026-12-28T06:03:26Z",
+  "date": "2026-12-28",
+  "time": "07:40",
+  "published_at": "2026-12-28T07:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_47883ba3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "07:40",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291615480&src=rss",
+      "text": "Yhdysvaltain kongressi hyväksyi joulukuussa aikaisemmin vientirajoitukset.\nYhdysvaltain kongressin hyväksymät siruteknologian vientirajoitukset voivat johtaa kolmanteen maailmansotaan, väittää Yhdysvaltain presidentti Donald Trump viestissään kongressin republikaaniedustajille.\nAsiasta kertoo viestin nähnyt yhdysvaltalaismedia Axios.\nVientirajoituksia koskevan lain voimaantulon jälkeen Kiinan hyökkäys Taiwaniin olisi Trumpin viestin mukaan väistämätöntä. Viestissä vaaditaan hätäkokouksen järjestämistä kongressiedustajien kanssa.\nAxiosin mukaan Trump kirjoittaa myös viestissään, että kaikki pitävät Taiwania osana Kiinaa.",
+      "original_title": "Axios: Trump väittää sirulain voivan johtaa kolmanteen maailman­sotaan (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-28_47883ba3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Axios-median välittämästä tiedosta Trumpin viestistä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Axios-median välittämästä tiedosta Trumpin viestistä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Axios",
+        "url": "https://en.wikipedia.org/wiki/Axios"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain kongressi hyväksyi joulukuussa siruteknologian vientirajoitukset.",
+        "Donald Trump on väittänyt viestissään republikaaniedustajille, että vientirajoitukset voivat johtaa kolmanteen maailmansotaan.",
+        "Trump on väittänyt viestissään, että Kiinan hyökkäys Taiwaniin on väistämätöntä lain voimaantulon jälkeen.",
+        "Trump on vaatinut viestissään hätäkokouksen järjestämistä kongressiedustajien kanssa.",
+        "Trump on kirjoittanut viestissään, että kaikki pitävät Taiwania osana Kiinaa."
+      ],
+      "queries": [
+        "US Congress chip technology export restrictions December",
+        "Donald Trump export restrictions World War III",
+        "Donald Trump China Taiwan attack export restrictions",
+        "Donald Trump emergency meeting US Congress",
+        "Donald Trump Taiwan part of China claim"
+      ],
+      "results": [
+        {
+          "title": "US Senate passes export-control legislation amid Nvidia ...",
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+          "snippet": "Dec 20, 2026 · The US Senate passed export-control legislation early on Sunday after pressure mounted on lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs Nvidia and ..."
+        },
+        {
+          "title": "Here’s what’s in the new bill limiting Nvidia chip sales to ...",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+          "snippet": "6 days ago · The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment."
+        },
+        {
+          "title": "US House unanimously passes export-control bill in emphatic ...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+          "snippet": "5 days ago · The Chinese commerce ministry later accused the US of seeking a short-term technology monopoly advantage by suppressing AI cooperation, saying the act would seriously disrupt international trade."
+        },
+        {
+          "title": "US House approves broad chips export-control legislation ...",
+          "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+          "snippet": "6 days ago · The US Senate unanimously passed the legislation early on Sunday to give Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling ..."
+        },
+        {
+          "title": "House unanimously sends chip export curbs to Trump",
+          "url": "https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279",
+          "snippet": "6 days ago · House unanimously sends chip export curbs to Trump The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Yhdysvaltain kongressi on hyväksynyt siruteknologian vientirajoituksia koskevan lain, jolla pyritään rajoittamaan Kiinan pääsyä kehittyneeseen teknologiaan.\n2. **Ristiriidat:** Lähteissä ei mainita Donald Trumpin väitteitä kolmannesta maailmansodasta, Taiwanin tilanteesta tai hätäkokouksen vaatimuksesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut yksityiskohdat, kuten sirujen paikannusvaatimukset, Nvidian ympärillä vellova skandaali sekä Kiinan kauppaministeriön vastalauseet teknologiamonopolista.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne raportoivat samasta lainsäädäntöprosessista ja sen tavoitteista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava tai vähintäänkin puutteellinen**. Vaikka lainsäädännön tausta pitää paikkansa, artikkelin keskeisimmät väitteet Trumpin viestistä ja maailmansodan uhasta eivät saa tukea annetuista lähteistä. On mahdollista, että artikkeli perustuu Axiosin raporttiin, jota ei ole mukana vertailulähteissä, mutta annettujen tietojen valossa väitteet jäävät vahvistamatta."
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-asuintalo-romahti-saksan-leverkusenissa",
+  "title": "Asuintalo romahti Saksan Leverkusenissa",
+  "summary": "Länsi-Saksan Leverkusenin Alkenrathin kaupunginosassa on yöllä romahtanut nelikerroksinen asuintalo Maria-Terwiel-Straßen varrella. Rakennuksessa oli 16 huoneistoa, joista kahdeksan sijaitsi romahtaneessa osassa, ja Bild-lehden mukaan kymmenen ihmistä on kateissa. Pelastustöitä vaikeuttaa raunioissa riehuva tulipalo. Turman syytä ei tiedetä, mutta WDR-radioyhtiön mukaan rakennuksessa on mahdollisesti tapahtunut räjähdys.",
+  "created_at": "2026-12-28T06:06:22Z",
+  "date": "2026-12-28",
+  "time": "07:10",
+  "published_at": "2026-12-28T07:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_ffdb5134.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "07:10",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291608063&src=rss",
+      "text": "Leverkusenissa, läntisessä Saksassa, on yöllä romahtanut asuinkerrostalo.\nAlueen yleisradioyhtiön WDR:n mukaan rakennuksessa oli 16 huoneistoa, joista kahdeksan sijaitsi romahtaneessa osassa.\nBild-lehden mukaan kymmenen talossa ollutta ihmistä on kateissa. Pelastustöitä vaikeuttaa raunioissa riehuva tulipalo.\nTurman syystä ei ole tarkkaa tietoa. Rakennuksessa oli mahdollisesti tapahtunut räjähdys, kertoo WDR.\nTurmapaikka sijaitsee Maria-Terwiel-Straßen varrella, Alkenrathin kaupunginosassa.",
+      "original_title": "Saksan Leverkusenissa romahti 4-kerroksinen asuintalo (Yle)",
+      "file": "highfiulkomaat_2026-12-28_ffdb5134.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu suoraan lähteisiin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu suoraan lähteisiin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Leverkusen",
+        "url": "https://en.wikipedia.org/wiki/Leverkusen"
+      },
+      {
+        "title": "WDR",
+        "url": "https://en.wikipedia.org/wiki/WDR"
+      },
+      {
+        "title": "Bild",
+        "url": "https://en.wikipedia.org/wiki/Bild"
+      },
+      {
+        "title": "Opladen station",
+        "url": "https://en.wikipedia.org/wiki/Opladen_station"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Saksan Leverkusenissa on romahtanut asuinkerrostalo.",
+        "Rakennuksessa oli 16 huoneistoa, joista kahdeksan sijaitsi romahtaneessa osassa.",
+        "Kymmenen talossa ollutta ihmistä on kateissa.",
+        "Raunioissa riehuu tulipalo.",
+        "Turmapaikka sijaitsee Maria-Terwiel-Straßen varrella Alkenrathin kaupunginosassa."
+      ],
+      "queries": [
+        "Leverkusen apartment building collapse",
+        "Leverkusen Alkenrath building collapse casualties",
+        "Maria-Terwiel-Straße Leverkusen fire collapse",
+        "Leverkusen apartment collapse missing persons"
+      ],
+      "results": [
+        {
+          "title": "Liveticker: Haus in Leverkusen eingestürzt - wdr.de",
+          "url": "https://www1.wdr.de/nrw/rheinland/leverkusen/alkenrath-leverkusen-explosion-haus-einsturz-100.html",
+          "snippet": "6 hours ago · Ein Mehrfamilienhaus in Leverkusen ist teilweise eingestürzt. Der Polizei wurden Explosionsgeräusche gemeldet. Alle Infos im Ticker."
+        },
+        {
+          "title": "Apartment building in Leverkusen partially collapsed",
+          "url": "https://www.europesays.com/news/175332/",
+          "snippet": "6 hours ago · At 3:33 a.m. early Monday morning, the partial collapse of an apartment building on Maria-Terwiel-Straße was reported to the police. There are several four-story residential buildings in the settlement. The fire brigade and police responded and initially evacuated two directly neighboring buildings and brought their residents to safety."
+        },
+        {
+          "title": "Residential Building Collapses in Germany—Fire Department ...",
+          "url": "https://www.bluewin.ch/en/news/residential-building-collapses-in-leverkusen-evacuations-underway-li.3729903",
+          "snippet": "An apartment building collapsed in Leverkusen early this morning. Evacuations were underway at the scene, a spokeswoman for the Cologne police told the dpa news agency."
+        },
+        {
+          "title": "Apartment building collapses in Leverkusen after reported ...",
+          "url": "https://www.poppress.de/en/apartment-building-collapses-in-leverkusen-after-reported-explosions-55434/",
+          "snippet": "6 hours ago · A four-storey apartment building collapsed in Leverkusen’s Alkenrath district early Monday, December 28, after residents reported a loud bang and possible explosions. Police received the emergency call at 3:33 a.m. The building was on Maria-Terwiel-Straße, according to local reporting."
+        },
+        {
+          "title": "Leverkusen: Mehrfamilienhaus eingestürzt – Feuerwehr geht von ...",
+          "url": "https://www.welt.de/vermischtes/article6b31ed1b5a25007e0a36db7d/leverkusen-mehrfamilienhaus-eingestuerzt-feuerwehr-geht-von-elf-vermissten-aus.html",
+          "snippet": "54 minutes ago · Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen sucht die Feuerwehr in den Trümmern nach verschütteten Menschen. „Zum jetzigen Zeitpunkt gehen wir von elf Vermissten aus“, teilte ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat asuintalon romahtaneen Leverkusenin Alkenrathissa Maria-Terwiel-Straßella. Myös tieto 4-kerroksisesta rakennuksesta, mahdollisesta räjähdyksestä ja pelastustöistä saa tukea.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää kymmenen ihmisen olevan kateissa (Bild), kun taas Lähde 5 (uudempi) puhuu 11 kateavasta. Muut lähteet eivät mainitse tulipaloa, vaikka artikkeli väittää sen vaikeuttavan töitä.\n3. **Puutteet:** Alkuperäisestä puuttuu tarkka kellonaika (3.33), päivämäärä (28. joulukuuta) sekä tieto naapurirakennusten evakuoinnista.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtumien kulusta ja sijainnista. Kateavien määrässä on pieni ero (10 vs 11), mikä voi johtua tiedon päivittymisestä.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava ja perustuu tunnettuihin lähteisiin (WDR, Bild). Tulipaloväite jää kuitenkin vahvistamatta muista lähteistä, ja kateavien määrä on päivittynyt. Artikkeli on tiivistelmä, josta puuttuu joitakin yksityiskohtia, mutta se välittää pääasian oikein."
+    }
+  }
+}

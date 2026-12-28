@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-ampumavalikohtaus-sikhitemppelissa-kaliforniassa",
+  "title": "Ampumavälikohtaus sikhitemppelissä Kaliforniassa loukkaantui useita ihmisiä",
+  "summary": "Kalifornian San Joaquinin piirikunnassa sijaitsevassa Gurdwara Sri Guru Hargobind Sahib ji -temppelissä tapahtui sunnuntai-iltana kello 17 jälkeen ampumavälikohtaus, jossa loukkaantui kuusi tai seitsemän henkilöä. Loukkaantuneet kuljetettiin sairaaloihin, mutta heidän tilastaan ei ole annettu tarkempia tietoja. San Joaquinin piirikunnan seriffin toimisto on ottanut yhteen epäiltyyn kiinni ja totesi teon vaikuttavan kohdennetulta, eikä laajemmalle yhteisölle ole välitöntä vaaraa. Viranomaiset tutkivat parhaillaan teon syytä ja mahdollisia muita osallisia.",
+  "created_at": "2026-12-28T06:06:46Z",
+  "date": "2026-12-28",
+  "time": "07:06",
+  "published_at": "2026-12-28T07:06:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_559e6c40.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "07:06",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3291611193&src=rss",
+      "text": "\"Väkivalta sikhitemppelissä: useita loukkaantuneita Kaliforniassa\"\nJulkaistu:\nKalifornian San Joaquinin piirikunnassa sijaitsevassa sikhitemppelissä sattui sunnuntai-iltana vakava ampumavälikohtaus, jossa useita ihmisiä loukkaantui. Viranomaistietojen mukaan ainakin kuusi, joidenkin lähteiden mukaan seitsemän henkilöä kuljetettiin paikallisiin sairaaloihin. Uhrien vammojen tarkkaa laatua tai tämänhetkistä tilaa ei ole vielä kerrottu.\nAmpuminen tapahtui hieman kello 17 jälkeen French Campissa Manthey Roadilla sijaitsevassa Gurdwara Sri Guru Hargobind Sahib ji -temppelissä. Alue on noin 120 kilometrin päässä San Franciscosta, ja French Campissa asuu väestönlaskentaviraston mukaan runsaat 3 000 ihmistä.\nSan Joaquinin piirikunnan seriffin toimisto vahvisti, että yksi epäilty on otettu kiinni. Viranomaiset selvittävät edelleen, oliko teossa mukana muita osallisia ja mikä johti väkivallantekoon. Seriffin edustajan mukaan tapaus vaikuttaa kohdennetulta, eikä laajemmalle yhteisölle arvioida olevan välitöntä vaaraa.\nTutkinta on alkuvaiheessa, ja viranomaiset ovat niukkoja lisätiedoista. Kalifornian tuleva kuvernööri Xavier Becerra ilmaisi sosiaalisessa mediassa tukensa uhreille ja sikhiyhteisölle ja muistutti, ettei kenenkään pitäisi joutua pelkäämään turvallisuutensa puolesta rukouspaikassa. Uutistilanne elää, ja lisätietoja odotetaan viranomaisilta.\n- Mass shooting at California Sikh temple leaves multiple hospitalized, suspect arrested New York Post\n- 6 hospitalized after shooting at Sikh temple in California: Sheriff ABC News\n- 6 hospitalized after shooting at California Sikh temple NBC News\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "\"Väkivalta sikhitemppelissä: useita loukkaantuneita Kaliforniassa\" (Uutiskooste)",
+      "file": "highfiulkomaat_2026-12-28_559e6c40.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen uutiskooste, joka raportoi tapahtuneesta ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen uutiskooste, joka raportoi tapahtuneesta ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Guru Nanak",
+        "url": "https://en.wikipedia.org/wiki/Guru_Nanak"
+      },
+      {
+        "title": "Xavier Becerra",
+        "url": "https://en.wikipedia.org/wiki/Xavier_Becerra"
+      },
+      {
+        "title": "New York Post",
+        "url": "https://en.wikipedia.org/wiki/New_York_Post"
+      },
+      {
+        "title": "ABC News (United States)",
+        "url": "https://en.wikipedia.org/wiki/ABC_News_(United_States)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ampumavälikohtaus tapahtui sunnuntai-iltana kello 17 jälkeen Gurdwara Sri Guru Hargobind Sahib ji -temppelissä French Campissa, Kaliforniassa.",
+        "Ainakin kuusi tai seitsemän henkilöä loukkaantui ja heidät kuljetettiin sairaaloihin.",
+        "San Joaquinin piirikunnan seriffin toimisto on ottanut kiinni yhden epäillyn.",
+        "Seriffin edustajan mukaan tapaus vaikuttaa kohdennetulta.",
+        "Xavier Becerra ilmaisi sosiaalisessa mediassa tukensa uhreille ja sikhiyhteisölle."
+      ],
+      "queries": [
+        "shooting Gurdwara Sri Guru Hargobind Sahib French Camp",
+        "shooting French Camp California Sikh temple injuries",
+        "San Joaquin County Sheriff French Camp shooting arrest",
+        "Xavier Becerra statement Gurdwara Sri Guru Hargobind Sahib"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

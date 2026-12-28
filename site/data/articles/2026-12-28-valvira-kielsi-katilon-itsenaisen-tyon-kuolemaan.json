@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-valvira-kielsi-katilon-itsenaisen-tyon-kuolemaan",
+  "title": "Valvira kielsi kätilön itsenäisen työn kuolemaan johtaneen kotisynnytyksen jälkeen",
+  "summary": "Vauva syntyi kuolleena kotisynnytyksessä, jossa pohjoissuomalainen kätilö laiminlyöi useita hoitosuosituksia. Ylen MOT-ohjelman mukaan vauvan sydänääniä ei kuunneltu synnyttäjän toiveesta useaan tuntiin, ja kätilö suositteli sairaalaan lähtöä vasta 35 minuuttia sen jälkeen, kun hän huomasi sydänäänten puuttuvan. Valvira on vuonna 2024 kielsi kätilöä työskentelemästä itsenäisesti, sillä hän oli hoitanut synnytyksiä jopa tunnin matkan päässä sairaalasta (suositus alle 20 min) ja käyttänyt virheellisiä elvytysmenetelmiä. Kätilö ei ole suostunut kommentoimaan asiaa.",
+  "created_at": "2026-12-28T06:02:23Z",
+  "date": "2026-12-28",
+  "time": "07:55",
+  "published_at": "2026-12-28T07:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_536ee0dc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "07:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291618403&src=rss",
+      "text": "Yle: Kätilö havaitsi hälyttävän asian kotisynnytyksessä – Ryhtyi toimiin vasta, kun oli liian myöhäistä\nVauva kuoli kotisynnytyksessä, jonka aikana vauvan sydänääniä ei synnyttäjän toiveesta kuunneltu useaan tuntiin, kertoo Yle MOT.\nYlen mukaan synnyttäjällä oli kotisynnytyksen aikana myös veristä vuotoa. Lopulta pohjoissuomalainen kätilö huomasi, että sydänäänet puuttuvat. Hän suositteli äidille sairaalaan lähtemistä vasta 35 minuuttia myöhemmin, vaikka hänen olisi pitänyt hälyttää ensihoito heti.\nVauva syntyi sairaalassa kuolleena.\nValvira kielsi vuonna 2024 kätilöä työskentelemästä itsenäisesti ilman valvontaa. Kätilö oli Ylen mukaan rikkonut useita kotisynnytyksiin liittyviä suosituksia.\nTHL:n suosituksen mukaan kotisynnytyksessä tulisi olla kaksi kätilöä ja sairaalaan pitäisi päästä alle 20 minuutissa. Valviran mukaan kätilö oli kuitenkin hoitanut synnytyksiä jopa tunnin matkan päässä sairaalasta.\nLisäksi osassa synnytyksistä vauvan sydänääniä ei kuunneltu lainkaan. Osa vauvoista syntyi heikkovointisina. Kätilö antoi ainakin kahdelle vastasyntyneelle suusta suuhun -tekohengitystä, joka ei ole tartuntariskin vuoksi oikea elvytystapa.\nYle soitti kätilölle, mutta hän ei suostunut kommentoimaan asiaa.",
+      "original_title": "Yle: Kätilö havaitsi hälyttävän asian koti­synnytyksessä – Ryhtyi toimiin vasta, kun oli liian myöhäistä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-28_536ee0dc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Ylen MOT-ohjelman tiedoista sekä Valviran päätöksistä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Ylen MOT-ohjelman tiedoista sekä Valviran päätöksistä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Corruption in Finland",
+        "url": "https://en.wikipedia.org/wiki/Corruption_in_Finland"
+      },
+      {
+        "title": "National Supervisory Authority for Welfare and Health (Finland)",
+        "url": "https://en.wikipedia.org/wiki/National_Supervisory_Authority_for_Welfare_and_Health_(Finland)"
+      },
+      {
+        "title": "THL Partners",
+        "url": "https://en.wikipedia.org/wiki/THL_Partners"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vauva kuoli kotisynnytyksessä, jossa sydänääniä ei kuunneltu useaan tuntiin synnyttäjän toiveesta.",
+        "Kätilö suositteli sairaalaan lähtemistä vasta 35 minuuttia sen jälkeen, kun hän huomasi sydänäänten puuttuvan.",
+        "Valvira kielsi kätilöä vuonna 2024 työskentelemästä itsenäisesti ilman valvontaa.",
+        "Kätilö oli hoitanut synnytyksiä jopa tunnin matkan päässä sairaalasta, vaikka THL suosittelee alle 20 minuutin matkaa.",
+        "Kätilö antoi ainakin kahdelle vastasyntyneelle suusta suuhun -tekohengitystä."
+      ],
+      "queries": [
+        "vauva kuoli kotisynnytyksessä sydänääniä ei kuunneltu",
+        "kätilö suositteli sairaalaan lähtöä sydänäänten puuttuessa",
+        "Valvira kätilö kielto itsenäinen työskentely 2024",
+        "THL kotisynnytyksen etäisyys suositus sairaalaan",
+        "kätilö vastasyntyneen suusta suuhun tekohengitys"
+      ],
+      "results": [
+        {
+          "title": "Kätilöopisto – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Kätilöopisto",
+          "snippet": "Synnytyksiä hoidettiin Helsingissä Vanhan klinikan erillisessä piharakennuksessa Snellmaninkadun varrella vuodesta 1833 alkaen. [4] Helsingin Synnytyslaitoksen eli kätilöopiston sairaalarakennusten suunnittelijoina vuosina 1874-1875 toimivat arkkitehdit Hampus Dalström ja Georg Wilenius. Alueella sijainneen lastensairaalan suunnitteli arkkitehti Magnus Schjerfbeck 1890-luvun lopulla. [5 ..."
+        },
+        {
+          "title": "Potilaan hoitopolku Mehiläisen sairaalassa - YouTubeÄidille ei saa puhua, tutkimuksista kieltäydytään – kätilöt ...Synnyttämään lähteminen - TerveyskirjastoHelsingin arvoalueella on muureilla suojattu kortteli, jonne ...Sikiön voinnin seuranta synnytyksen aikana - TerveyskirjastoKätilöopisto – Wikip",
+          "url": "https://www.youtube.com/watch?v=cCjHQGtqunU",
+          "snippet": "May 27, 2020 · Hoitopolku Mehiläisen sairaalassa kertoo, miten potilaan hoito etenee aina hoidon suunnittelusta toipumiseen saakka.Lue lisää: https://www.mehilainen.fi/sair... Nov 27, 2026 · Mikäli kotikätilö ei lähde mukaan sairaalaan, kivuissaan oleva synnyttäjä ei välttämättä pysty kertomaan kodin tapahtumista. – Juuri näissä tilanteissa, että tilanteet on pitkälle komplisoituneita tai vastasyntynyt on tosi huonovointinen, saa ristiriitaista informaatiota. May 8, 2024 · Saapuminen sairaalaan "
+        },
+        {
+          "title": "Äidille ei saa puhua, tutkimuksista kieltäydytään – kätilöt ...",
+          "url": "https://yle.fi/a/74-20259120",
+          "snippet": "Nov 27, 2026 · Mikäli kotikätilö ei lähde mukaan sairaalaan, kivuissaan oleva synnyttäjä ei välttämättä pysty kertomaan kodin tapahtumista. – Juuri näissä tilanteissa, että tilanteet on pitkälle komplisoituneita tai vastasyntynyt on tosi huonovointinen, saa ristiriitaista informaatiota."
+        },
+        {
+          "title": "Synnyttämään lähteminen - Terveyskirjasto",
+          "url": "https://www.terveyskirjasto.fi/osv00004",
+          "snippet": "May 8, 2024 · Saapuminen sairaalaan Sairaalassa kätilö ottaa synnyttäjän vastaan. Hän arvioi synnytyksen vaiheen ja haastattelee muun muassa supistusten tiheydestä, kestosta ja alkamisajankohdasta. Näitä tietoja voi alkaa kirjata itselle muistiin jo ennen sairaalaan lähtöä."
+        },
+        {
+          "title": "Sikiön voinnin seuranta synnytyksen aikana - Terveyskirjasto",
+          "url": "https://www.terveyskirjasto.fi/dlk01377",
+          "snippet": "Mar 7, 2024 · Samalla sikiön sydänäänten rekisteröimisen kanssa voidaan rekisteröidä supistuksia. Mikäli sairaalaan tullessa otettu tulo-KTG on normaali, sikiön vointia seurataan synnytyksen aikana tilanteen mukaan. Synnytyksen alkuvaiheessa seurannan ei tarvitse olla jatkuvaa, vaan esimerkiksi 20 minuutin seuranta kerran tunnissa riittää."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin konkreettisista väittämistä (kuten tietty tapaus, Valviran päätös tai kätilön toiminta) ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteissä ei ole tietoa, jotka olisivat suorassa ristiriidassa artikkelin kanssa, sillä lähteet eivät käsittele kyseistä tapausta.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse artikkelissa kuvattua kuolemantapausta, kätilöä, Valviran kieltoa tai THL:n kotisynnytyssuosituksia.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään epäyhteneviä, sillä ne ovat satunnaisia katkelmia eri aiheista (Wikipedia-historia, Mehiläisen hoitopolku, Terveyskirjaston yleisohjeet).\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Lähteet ovat täysin epäolennaisia suhteessa artikkelin sisältöön. Artikkeli viittaa Yleen ja MOT-ohjelmaan, mutta näitä alkuperäislähteitä ei ole annettu tarkistettavaksi. Tämän aineiston perusteella artikkelin luotettavuutta ei voida vahvistaa eikä kumota."
+    }
+  }
+}
