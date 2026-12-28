@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-playstation-5-konsolilla-voi-nyt-pyorittaa-windows-11",
+  "title": "PlayStation 5 -konsolilla voi nyt pyörittää Windows 11 -käyttöjärjestelmää",
+  "summary": "PSWloader-niminen avoimen lähdekoodin projekti mahdollistaa Windows 11:n natiivin käytön PlayStation 5 -konsolilla mukautetun UEFI-laiteohjelmiston avulla. Järjestelmä hyödyntää konsolin AMD Zen 2 -prosessoria ja grafiikkasuoritinta tukeen DirectX 11, DirectX 12 Ultimate, Vulkan ja OpenGL 4.6 -rajapintoja. Testauksissa on ajettu pelejä 1440p-resoluutiolla, mutta huijauksenestojärjestelmiä käyttävät pelit eivät välttämättä toimi. Joulukuun 20. päivän päivitys toi mukanaan DualSense-ohjaimen automaattisen parituksen ja työpöydän navigoinnin. Ratkaisu edellyttää jailbreakattua konsolia ja yhteensopivaa järjestelmäohjelmistoa, ja Windows voidaan asentaa joko USB-asemalle tai M.2 SSD -levylle.",
+  "created_at": "2026-12-28T18:05:55Z",
+  "date": "2026-12-28",
+  "time": "19:15",
+  "published_at": "2026-12-28T19:15:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-28_a9c59161.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-28",
+      "time": "19:15",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3291785852&src=rss",
+      "text": "PlayStation 5:llä voi nyt pyörittää Windows 11:ta\nModaaja sai PS5:n pyörittämään Windows 11 -käyttöjärjestelmää.\nPlayStation 5 -konsolilla voi nyt käyttää Windows 11 -käyttöjärjestelmää natiivisti. PSWloader-niminen avoimen lähdekoodin projekti käynnistää Microsoftin käyttöjärjestelmän suoraan konsolin laitteistolla mukautetun UEFI-laiteohjelmiston avulla, kertoo Videocardz.\nWindows tunnistaa konsolin AMD Zen 2 -prosessorin ja Oberon-grafiikkasuorittimen. PSWloader tukee DirectX 11:tä, DirectX 12 Ultimatea, Vulkania ja OpenGL 4.6:ta. Käyttäjä voi myös säätää konsolin 16 gigatavun jaetun muistin käyttöä sekä ottaa käyttöön kaikki 40 grafiikkasuorittimen laskentayksikköä tavallisessa PS5:ssä ja Slim-mallissa. PS5 Prolla tuettuna ovat kaikki 60 laskentayksikköä.\nMODDED WARFARE -kanava testasi järjestelmällä muun muassa Call of Duty: World at Waria ja R.E.P.O.-peliä 1440p-resoluutiolla. Pelit toimivat, mutta ruudunpäivitysnopeus vaihteli. Easy Anti-Cheatin, BattlEyen ja Vanguardin kaltaisia huijauksenestojärjestelmiä käyttävät pelit eivät kuitenkaan välttämättä käynnisty.\nJoulukuun 20. päivän päivitys toi mukanaan langattoman DualSense-ohjaimen automaattisen parituksen. Ohjaimella voi myös navigoida Windowsin työpöydällä.\nPSWloader edellyttää yhteensopivalla järjestelmäohjelmistolla varustettua jailbreakattua PS5-konsolia. Windowsin voi asentaa joko ulkoiselle USB-asemalle tai M.2 SSD -levylle.",
+      "original_title": "PlayStation 5:llä voi nyt pyörittää Windows 11:ta (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-28_a9c59161.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti teknisestä saavutuksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti teknisestä saavutuksesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "PlayStation 5",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_5"
+      },
+      {
+        "title": "Windows 11",
+        "url": "https://en.wikipedia.org/wiki/Windows_11"
+      },
+      {
+        "title": "Microsoft",
+        "url": "https://en.wikipedia.org/wiki/Microsoft"
+      },
+      {
+        "title": "Zen 2",
+        "url": "https://en.wikipedia.org/wiki/Zen_2"
+      },
+      {
+        "title": "Paradox Development Studio",
+        "url": "https://en.wikipedia.org/wiki/Paradox_Development_Studio"
+      },
+      {
+        "title": "Call of Duty: World at War",
+        "url": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_World_at_War"
+      },
+      {
+        "title": "DualShock",
+        "url": "https://en.wikipedia.org/wiki/DualShock"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "PlayStation 5 -konsolilla voi pyörittää Windows 11 -käyttöjärjestelmää natiivisti PSWloader-nimisen avoimen lähdekoodin projektin avulla.",
+        "PSWloader käyttää mukautettua UEFI-laiteohjelmistoa ja tukee DirectX 11:tä, DirectX 12 Ultimatea, Vulkania ja OpenGL 4.6:ta.",
+        "Järjestelmä mahdollistaa kaikkien grafiikkasuorittimen laskentayksiköiden käytön (40 kpl PS5- ja Slim-malleissa, 60 kpl PS5 Prossa).",
+        "Windowsin voi asentaa joko ulkoiselle USB-asemalle tai M.2 SSD -levylle, mutta se edellyttää jailbreakattua PS5-konsolia ja yhteensopivaa järjestelmäohjelmistoa.",
+        "Joulukuun 20. päivän päivitys toi tukeen langattoman DualSense-ohjaimen automaattisen parituksen ja mahdollisuuden navigoida työpöydällä."
+      ],
+      "queries": [
+        "PS5 Windows 11 PSWloader",
+        "PSWloader UEFI DirectX Vulkan OpenGL support",
+        "PS5 GPU compute units Windows 11",
+        "install Windows 11 PS5 jailbreak M.2 SSD",
+        "PSWloader DualSense wireless pairing update December 20"
+      ],
+      "results": [
+        {
+          "title": "GitHub - mr-Native/PSWloader: Native Windows 11 on PS5",
+          "url": "https://github.com/mr-Native/PSWloader",
+          "snippet": "Jan 4, 2022 · PSWloader boots a custom UEFI firmware on the PlayStation 5 so you can run stock Windows 11 directly on the console's hardware - no virtual machine, no modified Windows kernel. PatchGuard, Secure Boot, and TPM 2.0 stay turned on, and Windows Test Mode stays off."
+        },
+        {
+          "title": "Releases · mr-Native/PSWloader · GitHub",
+          "url": "https://github.com/mr-Native/PSWloader/releases",
+          "snippet": "Jan 4, 2011 · Native Windows 11 on PS5. Contribute to mr-Native/PSWloader development by creating an account on GitHub."
+        },
+        {
+          "title": "Someone got Windows 11 running natively on a PS5",
+          "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-ps5-pswloader-github-pc-gaming",
+          "snippet": "4 days ago · PSWloader is a free GitHub project that boots Windows 11 directly on a jailbroken PS5. You'll need specific firmware and Windows 11 Pro, and most anti-cheat games still won't run."
+        },
+        {
+          "title": "PS5 turned into Windows PC with AMD GPU game drivers and ...",
+          "url": "https://www.notebookcheck.net/PS5-turned-into-Windows-PC-with-AMD-GPU-game-drivers-and-DualSense-support.1488010.0.html",
+          "snippet": "4 days ago · A free GitHub project called PSWloader lets owners of jailbroken PlayStation 5 and PS5 Pro consoles install Windows 11 directly on Sony's hardware. There are a few catches, though, and..."
+        },
+        {
+          "title": "You can now run Windows 11 natively on PS5 using PSWloader",
+          "url": "https://windowsreport.com/you-can-now-run-windows-11-natively-on-a-jailbroken-ps5-using-pswloader/",
+          "snippet": "6 days ago · A new homebrew project called PSWloader has made it possible to run a full Windows 11 installation directly on Sony’s console. We’re not talking about streaming Windows from another PC or running it inside a virtual machine. The project boots regular Windows 11 installation on PS5."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että PSWloader mahdollistaa Windows 11:n natiivin ajamisen jailbreakatulla PS5-konsolilla (mukaan lukien PS5 Pro) ilman virtuaalikonetta. Myös maininta huijauksenestojärjestelmien (anti-cheat) aiheuttamista ongelmista saa tukea.\n2. **Ristiriidat:** Lähteissä ei ole mainintaa teknisistä yksityiskohdista, kuten DirectX-versioista, laskentayksiköiden määrästä (40/60), tiettyjen pelien (CoD, R.E.P.O.) testaamisesta tai DualSense-ohjaimen päivityksestä. Nämä tiedot löytyvät vain alkuperäisestä artikkelista.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse, että asennus vaatii nimenomaan Windows 11 Pro -version (Lähde 3).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne vahvistavat projektin olemassaolon, sen toimintaperiaatteen ja vaatimuksen jailbreakatusta konsolista.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava, sillä sen ydinväite on vahvistettu useissa lähteissä. Se sisältää kuitenkin paljon yksityiskohtaista teknistä tietoa ja testituloksia, joita ei voida varmistaa annetuista lyhyistä lähteistä, mutta jotka ovat tyypillisiä modaussivustojen raportoinnille."
+    }
+  }
+}
