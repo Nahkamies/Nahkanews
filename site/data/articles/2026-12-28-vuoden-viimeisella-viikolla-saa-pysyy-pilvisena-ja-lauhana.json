@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-vuoden-viimeisella-viikolla-saa-pysyy-pilvisena-ja-lauhana",
+  "title": "Vuoden viimeisellä viikolla sää pysyy pilvisenä ja lauhana",
+  "summary": "Vuoden viimeisellä viikolla Suomessa vallitsee pilvinen ja lauhkea sää. Maanantaina etelään leviää vesi- ja tihkusateita ja lämpötilat vaihtelevat +5 ja -5 asteen välillä. Tiistaina sateet siirtyvät pohjoisemmaksi, jolloin etelässä sataa vettä, keskiosissa räntää ja pohjoisessa lunta, samalla kun sää hieman kylmenee. Keskiviikko on suurimmassa osassa maata poutainen, vaikka Itä-Lapin ja Pohjois-Karjalan alueella voi tulla lumikuuroja.",
+  "created_at": "2026-12-28T04:02:42Z",
+  "date": "2026-12-28",
+  "time": "05:30",
+  "published_at": "2026-12-28T05:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_e80c1281.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "05:30",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291586439&src=rss",
+      "text": "Vuoden viimeinen viikko jatkaa edellisviikon mallilla. Sää on lauhaa ja pilvistä.\nMaanantaina etelään leviää päivän aikana hajanaisia vesi- ja tihkusateita , pohjoisessa on päivällä tilapäisesti poutaisempaa. Lämpötila vaihtelee etelän noin +5 ja pohjoisen noin -5 asteen välillä.\nTiistaina sateet hivuttautuvat pohjoisemmaksi. Päivä on pilvinen ja monin paikoin myös sateinen. Etelässä sataa vettä tai tihkua, maan keskiosassa tulee myös räntää ja pohjoisessa satelee paikoin lunta. Sää kylmenee hieman maanantain lukemista.\nKeskiviikko on näillä näkymin välipäivä sateiden osalta. Tiistain sateet väistyvät yön aikana koilliseen. Päivä on suuressa osassa Suomea poutainen. Lumikuuroja voi tulla lähinnä Pohjois-Karjalasta Itä-Lappiin yltävällä alueella. Yleisesti on pilvistä, mutta etelässä ja lounaassa aurinko voi pilkistää pilvien lomasta.",
+      "original_title": "Sää jatkuu edelleen pilvisenä ja lauhana (Yle)",
+      "file": "highfikotimaa_2026-12-28_e80c1281.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Keywords Studios",
+        "url": "https://en.wikipedia.org/wiki/Keywords_Studios"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Maanantaina lämpötila vaihtelee etelän noin +5 ja pohjoisen noin -5 asteen välillä.",
+        "Maanantaina etelään leviää päivän aikana hajanaisia vesi- ja tihkusateita.",
+        "Tiistaina etelässä sataa vettä tai tihkua, maan keskiosassa räntää ja pohjoisessa paikoin lunta.",
+        "Tiistain sää on maanantaita kylmempi.",
+        "Keskiviikkona on suuressa osassa Suomea poutaista, mutta Pohjois-Karjalasta Itä-Lappiin yltävällä alueella voi tulla lumikuuroja."
+      ],
+      "queries": [
+        "Suomen sääennuste maanantai",
+        "Suomen sääennuste tiistai",
+        "Suomen sääennuste keskiviikko",
+        "lumikuurot Pohjois-Karjala Itä-Lappi keskiviikko"
+      ],
+      "results": [
+        {
+          "title": "15 päivän sääennuste kohteelle Suomi | SpaceRef.com",
+          "url": "https://www.spaceref.com/sää/suomi/",
+          "snippet": "5 days ago · Sää kohteessa Suomi: 15 päivän sääennuste kohteelle Suomi. Lämpötila · Sademäärä · Tuuli. Sää muissa kaupungeissa."
+        },
+        {
+          "title": "Sääennusteet ja sadetutka – Yle",
+          "url": "https://yle.fi/saa",
+          "snippet": "2 days ago · Lauantai kello 20, pilvistä. Lämpötila +6, tuntuu kuin +1. Tuuli lounaasta 5,8 metriä sekunnissa. Lauantai kello 21, heikkoa sadetta. Lämpötila +5, tuntuu kuin +1. Tuuli lounaasta 6 metriä sekunnissa. Lauantai kello 22, heikkoa sadetta. Lämpötila +6, tuntuu kuin +1. Tuuli lounaasta 6,2 metriä sekunnissa. Lauantai kello 23, heikkoa sadetta."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Forecan meteorologi Joanna Rinne kertoo joulun ajan sääennusteen päivä päivältä – miltä näyttää joulun väri sinun luonasi? Julkaistu 21.12. Viikko on sateinen. Sää on epävakaista ja lauhaa. Aamulla on enimmäkseen poutaista ja pohjoisessa pilvipeite rakoilee."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Sää Helsinki - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/helsinki",
+          "snippet": "4 hours ago · Sää helsinki - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteistä ei löydy suoraa tukea artikkelin yksityiskohtaisille päiväkohtaisille ennusteille. Lähde 3 tukee yleisellä tasolla väitettä sään olevan lauhaa, epävakaata ja sateista.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, koska lähteet eivät tarjoa vastaavaa yksityiskohtaista aikajanaa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtainen ennuste, kun taas lähteet ovat pääosin yleisiä etusivuja tai lyhyitä katkelmia, jotka eivät sisällä tarkkaa sääennustetta maanantaista keskiviikkoon.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä siinä mielessä, että ne ovat sääpalveluita, mutta ne eivät tarjoa vertailukelpoista dataa artikkelin väitteille.\n5. **Yleisarvio:** Artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet 1, 2, 4 ja 5 ovat vain linkkejä tai lyhyitä havaintoja, eivätkä ne sisällä ennustetta kyseiselle ajanjaksolle. Vain lähde 3 antaa viitteitä lauhaan ja sateiseen säähän, mutta se ei riitä vahvistamaan artikkelin tarkkoja lämpötiloja tai sateiden liikkumista. Artikkeli vaikuttaa sääennusteelta, mutta sen faktapohja puuttuu toimitetuista lähteistä."
+    }
+  }
+}

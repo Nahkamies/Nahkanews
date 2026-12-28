@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-savon-voima-verkko-uusii-sahkomittareita-lapinlahden-ja",
+  "title": "Savon Voima Verkko uusii sähkömittareita Lapinlahden ja Varpaisjärven alueilla vuonna 2027",
+  "summary": "Savon Voima Verkko uusii sähkömittareita yhdeksän kunnan alueella vuonna 2027, ja vaihtoihin keskittyy erityisesti alkuvuosi. Lapinlahden ja Varpaisjärven alueiden vaihtoja suorittaa kumppaniyhtiö Omexom. Uusimisen taustalla ovat mittareiden päättynyt käyttöikä sekä 2G-verkon tuen loppuminen vuoden 2029 loppuun mennessä. Työt koskevat taloyhtiöitä, yrityskiinteistöjä sekä omakotitaloja.",
+  "created_at": "2026-12-28T04:04:16Z",
+  "date": "2026-12-28",
+  "time": "03:00",
+  "published_at": "2026-12-28T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_802462ae.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3291580555&src=rss",
+      "text": "Savon Voima Verkko uusii sähkömittareita Lapinlahdella\nSähkömittareiden vaihdon taustalla on niiden käyttöiän päättyminen sekä 2G-verkon tuen päättyminen vuoden 2029 loppuun mennessä.\nSavon Voima Verkko jatkaa sähkömittareiden uusimista vuonna 2027 yhdeksän kunnan alueella. Vaihtotyöt painottuvat alkuvuoteen, ja niiden käytännön toteutuksesta vastaavat kumppaniyhtiöt. Omexom suorittaa vaihtoja Varpaisjärven ja Lapinlahden alueella. Vuoden 2027 vaihtotyöt koskevat sekä taloyhtiöitä että yksittäisiä omakoti- ja yrityskiinteistöjä.\nVain tilaajille",
+      "original_title": "Savon Voima Verkko uusii sähkömittareita Lapinlahdella (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-28_802462ae.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote sähkömittareiden uusimisesta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote sähkömittareiden uusimisesta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Lapinlahti",
+        "url": "https://en.wikipedia.org/wiki/Lapinlahti"
+      },
+      {
+        "title": "3G",
+        "url": "https://en.wikipedia.org/wiki/3G"
+      },
+      {
+        "title": "Optical attached cable",
+        "url": "https://en.wikipedia.org/wiki/Optical_attached_cable"
+      },
+      {
+        "title": "Varpaisjärvi",
+        "url": "https://en.wikipedia.org/wiki/Varpaisj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Savon Voima Verkko uusii sähkömittareita Lapinlahdella.",
+        "Sähkömittareiden vaihdon syynä ovat mittareiden käyttöiän päättyminen ja 2G-verkon tuen päättyminen vuoden 2029 loppuun mennessä.",
+        "Savon Voima Verkko jatkaa sähkömittareiden uusimista vuonna 2027 yhdeksän kunnan alueella.",
+        "Omexom suorittaa mittarivaihdot Varpaisjärven ja Lapinlahden alueella.",
+        "Vuoden 2027 vaihtotyöt koskevat taloyhtiöitä, omakotitaloja ja yrityskiinteistöjä."
+      ],
+      "queries": [
+        "Savon Voima Verkko sähkömittarit Lapinlahti",
+        "2G-verkko sähkömittarit päättyminen 2029",
+        "Savon Voima Verkko mittarivaihdot 2027",
+        "Omexom sähkömittarit Varpaisjärvi Lapinlahti"
+      ],
+      "results": [
+        {
+          "title": "2G-verkkojen sulkeminen - Traficom",
+          "url": "https://www.traficom.fi/fi/viestintaverkot/2g-verkkojen-sulkeminen",
+          "snippet": "Teleyritysten velvollisuus ylläpitää 2G-verkkoja Suomessa päättyy vuoden 2029 lopussa. Sen jälkeen teleyritykset voivat sulkea 2G-verkkonsa."
+        },
+        {
+          "title": "2G-verkon alasajo 2029: näin IoT-laitteet toimivat jatkossa",
+          "url": "https://www.tele-tukku.fi/blog/tuoteuutiset-4/2g-verkkojen-alasajo-nain-varmistat-etta-mittarit-ja-etaluenta-toimivat-jatkossakin-102",
+          "snippet": "Oct 30, 2026 · 2G-verkot voidaan sulkea Suomessa vuoden 2029 jälkeen. Näin siirrät mittarit, hälytykset ja etäluennan LTE-M- ja NB-IoT-verkkoihin ajoissa."
+        },
+        {
+          "title": "2G-verkkojen ylläpitovelvollisuus päättyy vuoden 2029 lopussa ...",
+          "url": "https://uutiskirje.traficom.fi/viestinta/2g-verkkojen-yllapitovelvollisuus-paattyy-vuoden-2029-lopussa-mihin-kaikkeen-se-vaikuttaa.html",
+          "snippet": "Sep 30, 2026 · Teleyritysten velvollisuus ylläpitää 2G-verkkoja päättyy vuoden 2029 lopussa, minkä jälkeen verkkoja voidaan alkaa sulkea. Muutokseen kannattaa varautua ajoissa, sillä 2G-verkkoja hyödyntäviä laitteita ja palveluita on edelleen käytössä."
+        },
+        {
+          "title": "2G Suomessa: ylläpitovelvoite päättyy vuoden 2029 lopussa",
+          "url": "https://suomiguide.fi/faq/mobile-and-internet/when-will-2g-close-in-finland/",
+          "snippet": "Nov 12, 2026 · Teleyritysten velvoite ylläpitää 2G-verkkoja (GSM) päättyy vuoden 2029 lopussa. Sen jälkeen niitä voidaan alkaa sulkea."
+        },
+        {
+          "title": "2G-verkkojen sulkeminen - Elisa",
+          "url": "https://elisa.fi/2g/",
+          "snippet": "2G-verkot voidaan sulkea vuoden 2029 jälkeen, koska teleyritysten velvollisuus ylläpitää verkkoja päättyy vuoden 2029 lopussa. Elisan 2G-verkko palvelee asiakkaita ainakin vuoden 2029-loppuun asti, eikä tarkempaa päätöstä sulkemisesta ole tehty."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1–5 tukevat väittämää siitä, että 2G-verkkojen ylläpitovelvollisuus Suomessa päättyy vuoden 2029 lopussa, mikä on looginen peruste sähkömittareiden uusimiselle.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Muut lähteet eivät mainitse Savon Voima Verkkoa, Lapinlahden alueellisia vaihtoja, Omexomia tai vuoden 2027 aikataulua. Nämä ovat artikkelin erityistietoja, joita yleiset verkkolähteet eivät käsittele.\n4. **Yhtenevyys:** Lähteet 1–5 ovat täysin yhteneviä keskenään 2G-verkkojen aikataulun suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta. Sen yleinen tekninen peruste (2G-verkon alasajo) on vahvistettu useista riippumattomista ja virallisista lähteistä (Traficom, operaattorit). Artikkelin sisältämät paikalliset yksityiskohdat ovat tyypillistä uutisointia, jota ei ole tarkoitettu yleisiin tietopankkeihin, mutta ne eivät ole ristiriidassa tunnetun tiedon kanssa."
+    }
+  }
+}

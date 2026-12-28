@@ -1,8 +1,68 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T03:02:34Z",
-  "count": 2895,
+  "generated_at": "2026-12-28T04:04:17Z",
+  "count": 2900,
   "articles": [
+    {
+      "id": "2026-12-28-ruotsalaisen-lea-bankin-tietomurto-paljasti-suomalaisten",
+      "title": "Ruotsalaisen Lea Bankin tietomurto paljasti suomalaisten asiakkaiden henkilötunnuksia ja tilinumeroita",
+      "summary": "Ruotsalainen Lea Bank joutui tietomurron kohteeksi 8.–21. joulukuuta, jolloin ulkopuolisilla oli luvaton pääsy pankin asiakasportaaliin. Murron seurauksena myös suomalaisten asiakkaiden henkilötunnuksia, omia tilinumeroita sekä maksunsaajien tilinumeroita päätyi rikollisten haltuun. Pankki havaitsi tietomurron 21. joulukuuta ja ilmoitti asiakkaille jouluaatonaattona. Toimitusjohtaja Oddbjørn Berentsenin mukaan tileiltä ei nostettu rahaa, mutta varastettuja tietoja voidaan hyödyntää myöhemmin identiteettivarkauksissa ja huijauksissa. Tapauksesta on ilmoitettu Ruotsin finanssivalvonnalle ja tietosuojaviranomaiselle.",
+      "date": "2026-12-28",
+      "time": "05:42",
+      "published_at": "2026-12-28T05:42:00",
+      "created_at": "2026-12-28T04:02:10Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-28-vuoden-viimeisella-viikolla-saa-pysyy-pilvisena-ja-lauhana",
+      "title": "Vuoden viimeisellä viikolla sää pysyy pilvisenä ja lauhana",
+      "summary": "Vuoden viimeisellä viikolla Suomessa vallitsee pilvinen ja lauhkea sää. Maanantaina etelään leviää vesi- ja tihkusateita ja lämpötilat vaihtelevat +5 ja -5 asteen välillä. Tiistaina sateet siirtyvät pohjoisemmaksi, jolloin etelässä sataa vettä, keskiosissa räntää ja pohjoisessa lunta, samalla kun sää hieman kylmenee. Keskiviikko on suurimmassa osassa maata poutainen, vaikka Itä-Lapin ja Pohjois-Karjalan alueella voi tulla lumikuuroja.",
+      "date": "2026-12-28",
+      "time": "05:30",
+      "published_at": "2026-12-28T05:30:00",
+      "created_at": "2026-12-28T04:02:42Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-eduskunnan-valiokunnat-kasittelevat-pyhajarvella-alas",
+      "title": "Eduskunnan valiokunnat käsittelevät Pyhäjärvellä alas ammuttua venäläisohjusta",
+      "summary": "Eduskunnan puolustus- ja ulkoasiainvaliokunnat kokoontuvat käsittelemään jouluviikolla Pyhäjärvellä alas ammuttua venäläistä risteilyohjusta. Puolustusvaliokunnan puheenjohtaja Heikki Autto on kutsunut ohjuksen torjuntaa syvällä Suomen alueella vakavaksi tilanteeksi, vaikka Suomen valtiojohto on arvioinut, ettei ohjusta ole ammuttu maahan tahallisesti.",
+      "date": "2026-12-28",
+      "time": "05:15",
+      "published_at": "2026-12-28T05:15:00",
+      "created_at": "2026-12-28T04:03:12Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-dokumentti-pauli-mustajarvesta-kertoo-laulajan",
+      "title": "Dokumentti Pauli Mustajärvestä kertoo laulajan viimeisistä kuukausista ja syöpädiagnoosista",
+      "summary": "Yle Areenassa ja TV1:ssä julkaistava Dokumentti: Pauli Mustajärvi valottaa muusikon viimeisiä hetkiä ennen tapaninpäivänä 2025 tapahtunutta kuolemaa. Dokumentissa leski Tiina Mustajärvi kertoo, kuinka Pauli Mustajärven syöpädiagnoosi selvisi vasta 18. syyskuuta sen jälkeen, kun hänet oli aiemmin lähetetty kotiin särkylääkkeiden kanssa kuudella eri käynnillä. Sairaus johti muun muassa suunnitellun 7. marraskuuta 2026 Nokia-areenalla pidettävän 70-vuotisjuhlakonsertin peruuntumiseen, mitä Mustajärvi harmitteli erityisesti bändin ja tekniikan kannalta.",
+      "date": "2026-12-28",
+      "time": "05:05",
+      "published_at": "2026-12-28T05:05:00",
+      "created_at": "2026-12-28T04:03:47Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-28-usa-n-ja-kuuban-valit-kiristyvat-ja-karibian-maat",
       "title": "USA:n ja Kuuban välit kiristyvät ja Karibian maat tarjoutuvat välikädeksi",
@@ -44,6 +104,21 @@
       "category": "Ulkomaat",
       "source_names": [
         "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-savon-voima-verkko-uusii-sahkomittareita-lapinlahden-ja",
+      "title": "Savon Voima Verkko uusii sähkömittareita Lapinlahden ja Varpaisjärven alueilla vuonna 2027",
+      "summary": "Savon Voima Verkko uusii sähkömittareita yhdeksän kunnan alueella vuonna 2027, ja vaihtoihin keskittyy erityisesti alkuvuosi. Lapinlahden ja Varpaisjärven alueiden vaihtoja suorittaa kumppaniyhtiö Omexom. Uusimisen taustalla ovat mittareiden päättynyt käyttöikä sekä 2G-verkon tuen loppuminen vuoden 2029 loppuun mennessä. Työt koskevat taloyhtiöitä, yrityskiinteistöjä sekä omakotitaloja.",
+      "date": "2026-12-28",
+      "time": "03:00",
+      "published_at": "2026-12-28T03:00:00",
+      "created_at": "2026-12-28T04:04:16Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"

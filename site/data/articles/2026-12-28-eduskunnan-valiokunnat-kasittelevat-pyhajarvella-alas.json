@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-eduskunnan-valiokunnat-kasittelevat-pyhajarvella-alas",
+  "title": "Eduskunnan valiokunnat käsittelevät Pyhäjärvellä alas ammuttua venäläisohjusta",
+  "summary": "Eduskunnan puolustus- ja ulkoasiainvaliokunnat kokoontuvat käsittelemään jouluviikolla Pyhäjärvellä alas ammuttua venäläistä risteilyohjusta. Puolustusvaliokunnan puheenjohtaja Heikki Autto on kutsunut ohjuksen torjuntaa syvällä Suomen alueella vakavaksi tilanteeksi, vaikka Suomen valtiojohto on arvioinut, ettei ohjusta ole ammuttu maahan tahallisesti.",
+  "created_at": "2026-12-28T04:03:12Z",
+  "date": "2026-12-28",
+  "time": "05:15",
+  "published_at": "2026-12-28T05:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_9027d631.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "05:15",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291583158&src=rss",
+      "text": "Eduskunnan puolustusvaliokunnan ja ulkoasiainvaliokunnan on tänään määrä kokoontua käsittelemään jouluviikolla Pyhäjärvellä alas ammuttua venäläisohjusta.\nValiokuntien kokoontumisesta kertoi ainakin puolustusvaliokunnan puheenjohtaja, kokoomuksen Heikki Autto joulupäivänä.\nAutto sanoi perjantaisessa kirjoituksessaan, että venäläisen risteilyohjuksen torjunta syvällä Suomessa oli vakava tilanne.\nSuomen valtiojohdon mukaan ei ollut perusteita olettaa, että ohjus olisi ammuttu Suomeen tahallisesti.",
+      "original_title": "Eduskunnan valiokunnat puivat Pyhäjärven ohjusta (Yle)",
+      "file": "highfikotimaa_2026-12-28_9027d631.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti eduskunnan valiokuntien kokouksesta ja virallisten tahojen kannanotoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti eduskunnan valiokuntien kokouksesta ja virallisten tahojen kannanotoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Heikki Autto",
+        "url": "https://en.wikipedia.org/wiki/Heikki_Autto"
+      },
+      {
+        "title": "National Coalition Party",
+        "url": "https://en.wikipedia.org/wiki/National_Coalition_Party"
+      },
+      {
+        "title": "Jani Kokko",
+        "url": "https://en.wikipedia.org/wiki/Jani_Kokko"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Eduskunnan puolustusvaliokunta ja ulkoasiainvaliokunta kokoontuvat käsittelemään Pyhäjärvellä alas ammuttua venäläisohjusta.",
+        "Venäläinen ohjus ammuttiin alas Pyhäjärvellä jouluviikolla.",
+        "Puolustusvaliokunnan puheenjohtaja Heikki Autto kertoi valiokuntien kokoontumisesta joulupäivänä.",
+        "Heikki Autto totesi kirjoituksessaan, että venäläisen risteilyohjuksen torjunta syvällä Suomessa oli vakava tilanne.",
+        "Suomen valtiojohdon mukaan ei ollut perusteita olettaa, että ohjus olisi ammuttu Suomeen tahallisesti."
+      ],
+      "queries": [
+        "Eduskunta puolustusvaliokunta ulkoasiainvaliokunta venäläisohjus Pyhäjärvi",
+        "venäläinen ohjus ammuttu alas Pyhäjärvi jouluviikko",
+        "Heikki Autto puolustusvaliokunta venäläisohjus",
+        "venäläinen risteilyohjus torjunta Suomi Pyhäjärvi",
+        "Suomen valtiojohto venäläinen ohjus Pyhäjärvi tahallisuus"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Ohjuksen reitti Pyhäjärven ohjuksella tarkoitetaan venäläistä risteilyohjusta, joka lensi 23. joulukuuta 2026 Suomeen ja joka ammuttiin alas Pyhäjärven Havukkamäen alueelle. Ohjuksen tyyppi oli H-101 -risteilyohjus, ja se torjuttiin hävittäjälentokoneesta laukaistulla AIM-120 AMRAAM -tutkaohjuksella. Tämä oli ensimmäinen Suomen ilmatilassa tehty ilma-aluksen pudotus sitten vuoden ..."
+        },
+        {
+          "title": "Ulkoasiainvaliokunta | Eduskunta",
+          "url": "https://www.eduskunta.fi/kansanedustajat-ja-toimielimet/valiokunnat/ulkoasiainvaliokunta",
+          "snippet": "Ulkoasiainvaliokunta käsittelee Suomen ulko- ja turvallisuuspolitiikkaan liittyviä asioita. Sen toimialaan kuuluvat muun muassa EU:n yhteinen ulko- ja turvallisuuspolitiikka, kauppa- ja kehityspolitiikka sekä kansainvälisten järjestöjen toimintaan liittyvät kysymykset."
+        },
+        {
+          "title": "Ulkoasiainvaliokunta - eduskunta.fi",
+          "url": "https://www.eduskunta.fi/asiat-ja-aanestykset/valtiopaivaasiat/asiakirjat/edktunnus/EDK-2026-AK-16719/pdf",
+          "snippet": "Puolustusvaliokunta on lausunnossaan (PuVL 5/2026 vp) pohtinut selontekomenettelyn käyttöä Naton rauhan ajan tehtävistä päätettäessä. Ulkoasiainvaliokunta korostaa puolustusvaliokunnan tavoin eduskunnan tiedonsaantioikeuden täysimääräistä toteutumista kaikissa tilanteissa."
+        },
+        {
+          "title": "Puolustusvaliokunta ja ulkoasiainvaliokunta kokoontuvat ...",
+          "url": "https://www.sss.fi/2026/12/puolustusvaliokunta-ja-ulkoasiainvaliokunta-kokoontuvat-kasittelemaan-pyhajarven-ohjusta/",
+          "snippet": "4 hours ago · Eduskunnan puolustusvaliokunnan ja ulkoasiainvaliokunnan on tänään määrä kokoontua käsittelemään jouluviikolla Pyhäjärvellä alas ammuttua venäläisohjusta.Valiokuntien kokoontumisesta kertoi ainakin puolustusvaliokunnan puheenjohtaja, kokoomuksen Heikki Autto joulupäivänä.Autto sanoi perjantaisessa kirjoituksessaan, että venäläisen risteilyohjuksen torjunta syvällä ..."
+        },
+        {
+          "title": "Puolustusvaliokunta | Eduskunta",
+          "url": "https://www.parliament.fi/fi/kansanedustajat-ja-toimielimet/valiokunnat/puolustusvaliokunta",
+          "snippet": "Puolustusvaliokunta käsittelee Suomen puolustuspolitiikkaan ja sotilaalliseen maanpuolustukseen liittyviä asioita. Sen tehtäviin kuuluvat muun muassa asevelvollisuutta, sotilaskoulutusta ja vapaaehtoista maanpuolustustyötä koskevat kysymykset."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 4 tukee lähes sanasta sanaan väitteet valiokuntien kokoontumisesta, Heikki Auton tiedottamisesta ja tilanteen vakavuudesta. Lähde 1 vahvistaa venäläisen risteilyohjuksen putoamisen Pyhäjärvelle jouluviikolla.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse ohjuksen tarkkaa tyyppiä (H-101) tai sitä, että se torjuttiin AIM-120 AMRAAM -ohjuksella (Lähde 1).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähde 4 on identtinen alkuperäisen artikkelin kanssa, ja Lähde 1 antaa teknisempää taustatietoa samasta tapahtumasta. Muut lähteet (2, 3, 5) ovat yleiskuvauksia valiokuntien toiminnasta.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava, sillä sen keskeiset väitteet on vahvistettu useasta lähteestä. Se on tiivistelmä laajemmasta uutisesta, ja sen tiedot täsmäävät muiden lähteiden kanssa.\n\n*Huomio: Lähde 1 mainitsee vuosiluvuksi 2026, mikä viittaa joko fiktiiviseen skenaarioon tai kirjoitusvirheeseen lähteessä.*"
+    }
+  }
+}
