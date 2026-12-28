@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-f-securen-asiantuntija-kommentoi-tekoalyn-aiheuttamia",
+  "title": "F-Securen asiantuntija kommentoi tekoälyn aiheuttamia kyberuhkia ja mahdollisia katastrofeja",
+  "summary": "F-Securen kyberuhkatiedustelun päällikkö Laura Kankaala analysoi Mistä Puhutaan -ohjelmassa presidentti Alexander Stubbin varoituksia tekoälykatastrofista ja arvioi, miten tekoälyn nopea kehitys vaikuttaa internetin turvallisuuteen ja valmiuksiin kohdata uusia uhkia.",
+  "created_at": "2026-12-28T09:08:25Z",
+  "date": "2026-12-28",
+  "time": "10:35",
+  "published_at": "2026-12-28T10:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-28_02017496.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "10:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291655972&src=rss",
+      "text": "Hakkeri varoittaa: Internet ei ole valmis siihen, mitä on tulossa\nMikä tekoälyn kehityksessä saa jopa hakkerin huolestumaan? F-Securen kyberuhkatiedustelun päällikkö Laura Kankaala arvioi Mistä Puhutaan -ohjelmassa presidentti Alexander Stubbin varoitusta lähestyvästä tekoälykatastrofista.",
+      "original_title": "Hakkeri varoittaa: Internet ei ole valmis siihen, mitä on tulossa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-28_02017496.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti perustuu asiantuntijan arvioon ja tulkintaan ajankohtaisesta aiheesta ja presidentin varoituksesta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti perustuu asiantuntijan arvioon ja tulkintaan ajankohtaisesta aiheesta ja presidentin varoituksesta."
+    },
+    "wikipedia": [
+      {
+        "title": "F-Secure",
+        "url": "https://en.wikipedia.org/wiki/F-Secure"
+      },
+      {
+        "title": "Ziad Fazah",
+        "url": "https://en.wikipedia.org/wiki/Ziad_Fazah"
+      },
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Laura Kankaala on F-Securen kyberuhkatiedustelun päällikkö.",
+        "Laura Kankaala on esiintynyt Mistä Puhutaan -ohjelmassa.",
+        "Presidentti Alexander Stubb on varoittanut lähestyvästä tekoälykatastrofista."
+      ],
+      "queries": [
+        "Laura Kankaala F-Secure",
+        "Laura Kankaala Mistä Puhutaan",
+        "Alexander Stubb tekoälykatastrofi varoitus"
+      ],
+      "results": [
+        {
+          "title": "Laura Kankaala – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Laura_Kankaala",
+          "snippet": "Laura Kankaala Laura Kankaala on suomalainen tietoturva -asiantuntija ja ammattihakkeri. Hän on ammatissaan itseoppinut, mutta hän on opiskellut ammattikorkeakoulussa tietojenkäsittelyä. [1] Kankaala on työskennellyt tietoturvakonsulttina KPMG:llä ja F-Securella sekä tutkijana Detectifylla."
+        },
+        {
+          "title": "Laura Kankaala - Head of Threat Intelligence @ F-Secure ...Laura Kankaala – WikipediaLaura Kankaala - F-Secure | MWC BarcelonaLaura Kankaala, Head of Threat Intelligence, talks and ...Spotlight: Laura Kankaala, Threat Intelligence Lead at F ...Inside Scam Centers: The Dual Realities of Privilege and",
+          "url": "https://fi.linkedin.com/in/laura-kankaala",
+          "snippet": "Laura on F-Securen uhkatiedustelutiimin vetäjä, eettinen hakkeri ja kokenut kyberturvallisuustutkija. Hän on juontanut kyberturvallisuusaiheisia podcasteja sekä kirjoittanut digitaalisesta... Laura Kankaala Laura Kankaala on suomalainen tietoturva -asiantuntija ja ammattihakkeri. Hän on ammatissaan itseoppinut, mutta hän on opiskellut ammattikorkeakoulussa tietojenkäsittelyä. [1] Kankaala on työskennellyt tietoturvakonsulttina KPMG:llä ja F-Securella sekä tutkijana Detectifylla. Laura Kankaala i"
+        },
+        {
+          "title": "Laura Kankaala - F-Secure | MWC Barcelona",
+          "url": "https://www.mwcbarcelona.com/agenda/speakers/19681-laura-kankaala",
+          "snippet": "Laura Kankaala is a cyber security professional, author and podcaster. She works as a Head of Threat Intelligence at F-Secure, where she tracks cybercrime and emerging threats, including the new security risks AI brings."
+        },
+        {
+          "title": "Laura Kankaala, Head of Threat Intelligence, talks and ...",
+          "url": "https://www.youtube.com/playlist?list=PLhtU1tggCvGU4JPFcqv7cMcA2ipmGimNt",
+          "snippet": "Laura Kankaala is F-Secure's Head of Threat Intelligence. Her work is focused on discovering what threats people face when they live their lives increasingly more online - and how to make..."
+        },
+        {
+          "title": "Spotlight: Laura Kankaala, Threat Intelligence Lead at F ...",
+          "url": "https://shecancode.io/shecancode-spotlight-series-laura-kankaala-threat-intelligence-lead-f-secure/",
+          "snippet": "Laura Kankaala works as a threat intelligence lead for cybersecurity provider F-Secure. Her role involves analysing current threats and trends that circulate online and investigating cybercrime."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Laura Kankaala on F-Securen kyberuhkatiedustelun päällikkö (Head of Threat Intelligence) ja ammattihakkeri/tietoturva-asiantuntija. Lähde 3 mainitsee hänen seuraavan myös tekoälyn tuomia uusia tietoturvariskejä.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin kanssa, mutta ne eivät myöskään suoraan vahvista artikkelin mainitsemaa \"Mistä Puhutaan\" -ohjelmaa tai presidentti Stubbin varoitusta.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt tiivistelmä. Lähteet kertovat Kankaalan taustasta (itseoppinut, ammattikorkeakoulutausta, aiemmat työnantajat kuten KPMG ja Detectify) sekä hänen roolistaan podcasterina ja kirjailijana.\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat Kankaalan ammatillisen aseman ja työnkuvan.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta henkilötietojen osalta. Koska kyseessä on uutisnosto, se keskittyy ajankohtaiseen tapahtumaan (haastattelu), kun taas lähteet ovat profiilitekstejä. Artikkelin väitteet Kankaalan asiantuntemuksesta ja asemasta ovat täysin linjassa lähteiden kanssa."
+    }
+  }
+}

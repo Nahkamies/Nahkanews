@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-asuintalo-romahti-leverkusenissa-saksassa-yksi-kuollut-ja",
+  "title": "Asuintalo romahti Leverkusenissa Saksassa: yksi kuollut ja 11 ihmistä kateissa",
+  "summary": "Länsi-Saksassa Leverkusenissa sijaitseva nelikerroksinen asuintalo on romahtanut, mikä on johtanut yhden ihmisen kuolemaan ja 11 henkilön katoamiseen. Rakennuksessa on virallisesti kirjoilla 15 asukasta, joista kolme ei ollut paikalla onnettomuuden sattuessa. Romahduksen jälkeen syttynyt tulipalo on vaikeuttanut etsintä- ja raivaustöitä, ja lähialueen rakennukset on evakuoitu. Silminnäkijät ovat raportoineet mahdollisista räjähdysäänistä ennen sortumista, ja pelastustyöt jatkuvat raunioilla nosturien ja muiden pelastusvälineiden avulla.",
+  "created_at": "2026-12-28T09:08:53Z",
+  "date": "2026-12-28",
+  "time": "10:30",
+  "published_at": "2026-12-28T10:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_4d2ae1cf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "10:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291654594&src=rss",
+      "text": "Silminnäkijät kertovat kuulleensa mahdollisia räjähdysääniä ennen romahdusta.\nSaksassa ainakin yksi ihminen on kuollut ja 11 on kateissa nelikerroksisen asuintalon romahdettua Leverkusenissa maan länsiosassa, kertoo Bild-lehti.\nRakennuksessa on syttynyt myös tulipalo, joka on vaikeuttanut etsintä- ja raivaustöitä. Läheisiä rakennuksia on evakuoitu, ja sortumapaikan ympärille on eristetty laaja alue.\nKaupungin tiedottajan mukaan romahtaneessa talossa on virallisesti kirjoilla 15 ihmistä. Kolme heistä ei ollut paikalla romahduksen sattuessa, Bild kirjoittaa.\nSortuneen rakennuksen ympäriltä hinataan autoja pois, jotta pelastustyöntekijöille ja raivaustöissä käytettävälle nosturille saadaan lisää tilaa.\nAlueen asukkaat ovat kertoneet kuulleensa ennen romahdusta ääniä, jotka saattoivat olla räjähdyksiä.\nPelastustyöntekijät etsivät kadonneita romahtaneen asuintalon raunioista.DPA / Lehtikuva",
+      "original_title": "Asuintalo romahti Saksassa – 11 kateissa, videolla lohduton näky raunioilta (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-28_4d2ae1cf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutislähteisiin ja silminnäkijöiden havaintoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutislähteisiin ja silminnäkijöiden havaintoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Leverkusen",
+        "url": "https://en.wikipedia.org/wiki/Leverkusen"
+      },
+      {
+        "title": "Bild",
+        "url": "https://en.wikipedia.org/wiki/Bild"
+      },
+      {
+        "title": "DPA",
+        "url": "https://en.wikipedia.org/wiki/DPA"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nelikerroksinen asuintalo on romahtanut Leverkusenissa, Saksassa.",
+        "Ainakin yksi ihminen on kuollut ja 11 on kateissa.",
+        "Rakennuksessa on syttynyt tulipalo.",
+        "Talossa on virallisesti kirjoilla 15 ihmistä, joista kolme ei ollut paikalla romahduksen sattuessa.",
+        "Läheisiä rakennuksia on evakuoitu ja sortumapaikan ympärille on eristetty laaja alue."
+      ],
+      "queries": [
+        "residential building collapse Leverkusen Germany",
+        "Leverkusen building collapse casualties missing",
+        "Leverkusen residential building fire collapse",
+        "Leverkusen building collapse registered residents count",
+        "Leverkusen building collapse evacuation area"
+      ],
+      "results": [
+        {
+          "title": "One dead, four injured after apartment building collapses in ...",
+          "url": "https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/",
+          "snippet": "1 hour ago · One person was killed and four injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, public broadcaster WDR said, citing ..."
+        },
+        {
+          "title": "One dead, four injured after apartment building collapses in ...",
+          "url": "https://uk.news.yahoo.com/block-flats-collapses-germany-11-062335721.html",
+          "snippet": "9 hours ago · LEVERKUSEN, Germany, Dec 28 (Reuters) - One person was killed and four injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday, p..."
+        },
+        {
+          "title": "Liveticker: Explosion in Leverkusen, Haus eingestürzt",
+          "url": "https://www1.wdr.de/nrw/rheinland/leverkusen/alkenrath-leverkusen-explosion-haus-einsturz-100.html",
+          "snippet": "9 hours ago · Ein Haus in Leverkusen ist nach einer Explosion eingestürzt. Bisher gibt es vier Verletzte, eine tote Person. Alle Infos im Ticker."
+        },
+        {
+          "title": "Eleven people missing after residential building collapses in ...",
+          "url": "https://www.yahoo.com/news/world/articles/eleven-people-missing-apartment-building-063324166.html?fr=sycsrp_catchall",
+          "snippet": "9 hours ago · Firefighters are searching the rubble of a collapsed apartment building in the western German city of Leverkusen for people feared trapped inside. Eleven people are currently believed to be ..."
+        },
+        {
+          "title": "Germany: 11 missing after fatal apartment building collapse",
+          "url": "https://www.dw.com/en/germany-one-dead-11-missing-after-apartment-building-collapse/a-80303577",
+          "snippet": "8 minutes ago · Eleven people are missing after a four-story apartment building partially collapsed early on Monday in Leverkusen's Alkenrath district, the city's fire department said."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat tapahtumapaikan (Leverkusen), rakennuksen tyypin (asuintalo), kuolleiden määrän (1), kateissa olevien määrän (11), rakennuksen kerrosmäärän (4) sekä räjähdysäänet/syyn.\n2. **Ristiriidat:** Alkuperäinen artikkeli ei mainitse loukkaantuneita, kun taas lähteet 1, 2 ja 3 raportoivat neljä loukkaantunutta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto loukkaantuneista sekä tarkempi sijainti (Alkenrathin kaupunginosa, Lähde 5).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä. Ne täydentävät toisiaan: osa keskittyy uhrien määrään (1 kuollut, 4 loukkaantunutta) ja osa etsintöjen tilanteeseen (11 kateissa).\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava ja perustuu faktatiedossa muiden lähteiden kanssa samaan tapahtumaan. Se on kuitenkin hieman puutteellinen, sillä se jättää mainitsematta loukkaantuneet.\n\n**Huomio:** Alkuperäisen artikkelin lähdeviitteessä on sekavuutta (otsikossa mainitaan MTV Uutiset, mutta linkki viittaa high.fi-sivustolle), mikä on journalistisesti epäammattimaista, vaikka itse sisältö onkin pääosin oikein."
+    }
+  }
+}

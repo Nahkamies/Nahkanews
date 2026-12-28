@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-tilastokeskuksen-ennakkotiedot-kertovat-kaavin",
+  "title": "Tilastokeskuksen ennakkotiedot kertovat Kaavin, Rautavaaran ja Tuusniemen muuttoliikkeestä",
+  "summary": "Tilastokeskuksen tammi-marraskuun ennakkotietojen mukaan Kaavi oli muuttoliikkeessä seitsemän asukkaan ja Rautavaara kolmen asukkaan voitolla. Samaan aikaan Tuusniemen väestötappio kasvoi, ja kunta jäi muuttoliikkeessä yhdeksän asukkaan miinukselle.",
+  "created_at": "2026-12-28T09:18:50Z",
+  "date": "2026-12-28",
+  "time": "08:09",
+  "published_at": "2026-12-28T08:09:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_d70d732f.txt",
+    "highfipohjoissavo_2026-12-28_706b2109.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "08:09",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3291651463&src=rss",
+      "text": "Tuusniemen väestötappio tuplaantui – Kaavin miinus pieneni\nKaavi oli tammi-marraskuussa muuttoliikkeessä seitsemän asukkaan verran voitolla ja Rautavaarakin kolme, mutta Tuusniemi jäi tässäkin tilastossa yhdeksän asukasta miinukselle, ilmenee Tilastokeskuksen ennakkotiedoista.\nVain tilaajille",
+      "original_title": "Tuusniemen väestötappio tuplaantui – Kaavin miinus pieneni (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-28_d70d732f.txt"
+    },
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "08:09",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3291651611&src=rss",
+      "text": "Rautavaaran lapsimäärä nousi neljään\nKaavi oli tammi-marraskuussa muuttoliikkeessä seitsemän asukkaan verran voitolla ja Rautavaarakin kolme, mutta Tuusniemi jäi tässäkin tilastossa yhdeksän asukasta miinukselle, ilmenee Tilastokeskuksen ennakkotiedoista.\nVain tilaajille",
+      "original_title": "Rautavaaran lapsimäärä nousi neljään (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-28_706b2109.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat neutraalisti Tilastokeskuksen tilastotietoja väestömuutoksista ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat neutraalisti Tilastokeskuksen tilastotietoja väestömuutoksista ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tuusniemi",
+        "url": "https://en.wikipedia.org/wiki/Tuusniemi"
+      },
+      {
+        "title": "Kaavi art",
+        "url": "https://en.wikipedia.org/wiki/Kaavi_art"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaavi oli tammi-marraskuussa muuttoliikkeessä seitsemän asukkaan verran voitolla.",
+        "Rautavaara oli tammi-marraskuussa muuttoliikkeessä kolmen asukkaan verran voitolla.",
+        "Tuusniemi oli tammi-marraskuussa muuttoliikkeessä yhdeksän asukasta miinuksella."
+      ],
+      "queries": [
+        "Kaavi muuttoliike tammi-marraskuu",
+        "Rautavaara muuttoliike tammi-marraskuu",
+        "Tuusniemi muuttoliike tammi-marraskuu"
+      ],
+      "results": [
+        {
+          "title": "Muuttofirma Tamminen - Luotettava ja hyvä muuttopalvelu",
+          "url": "https://www.muuttotamminen.fi/muuttoliike/",
+          "snippet": "Muuttopalvelu Tamminen - Edullinen ja paras muuttoliike & muuttofirma sekä muuttolaatikot vuokraus!"
+        },
+        {
+          "title": "Etusivu - Rautavaaran kunta",
+          "url": "https://www.rautavaara.fi/",
+          "snippet": "Matkailijoille Yrittäjille Muuttajille #rautavaara Rautavaara yllättää – meillä voit kokea ainutlaatuisia ja mieleenpainuvia elämyksiä luonnon äärellä!"
+        },
+        {
+          "title": "Rautavaaran kunta | Rautavaara - Facebook",
+          "url": "https://www.facebook.com/Rautavaarankunta/",
+          "snippet": "19 hours ago · Kortit ovat osa Siskot ja Simot Ry:n kampanjaa, jossa myös Rautavaara oli mukana. Keräsimme marraskuun ajan joulukortteja ikäihmisille ja nyt oli vihdoin tullut aika jakaa ne tuomaan joulumieltä vanhuksille."
+        },
+        {
+          "title": "Kodin Ja Yrityksen Muutot | Muuttopalvelu Tamminen - Kerava ...",
+          "url": "https://www.muuttotamminen.fi/",
+          "snippet": "Muuttopalvelut kodin muutoille vaivattomasti. Tilaa elämäsi helpoin muutto muuttoalan ammattilaiselta. Muutamme vuoden jokaisena päivänä. Kysy myös kuolinpesien ja asuntojen tyhjennyspalveluita. Pyydä reilu tarjous! Yritysten, toimistojen ja varastojen muuttopalvelut suoritetaan suunnitellusti tuotannon keskeytyksen minimoimiseksi."
+        },
+        {
+          "title": "Hautaustoimisto Tammi - Vaivattomin tapa hoitaa hautajaiset",
+          "url": "https://hautaustoimistotammi.fi/",
+          "snippet": "Kivijalkaliikkeemme sijaitsee Helsingissä ja Mäntsälässä, mutta palvelemme asiakkaitamme etänä koko Uudenmaan ja Varsinais-Suomen alueella. Suoritamme myös kotikäyntejä. Hoida hautausjärjestelyt vaivattomasti ilman käyntiä toimistossa. Huolehdimme kaikista hautajaisiin liittyvistä järjestelyistä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin väitteiden kanssa.\n3. **Puuttuva tieto:** Alkuperäinen artikkeli keskittyy väestötilastoihin, kun taas lähteet käsittelevät muuttopalveluita, hautajaisia, kunnan markkinointia ja paikallista hyväntekeväisyyttä. Lähteet eivät tarjoa mitään artikkelin aiheeseen liittyvää lisätietoa.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne ovat täysin eri aihepiireistä (muuttopalvelut, kunnan tiedotus, hautauspalvelut).\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat epäolennaisia (irrelevantteja) suhteessa artikkelin väitteisiin, sillä ne eivät sisällä Tilastokeskuksen tietoja tai väestöluvutuksia. Artikkeli viittaa Tilastokeskukseen, mutta kyseistä lähdettä ei ole annettu tarkistettavaksi."
+    }
+  }
+}

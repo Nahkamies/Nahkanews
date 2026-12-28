@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-vesileppis-kylpylahotellin-vilkas-viikonloppu",
+  "title": "Vesileppis-kylpylähotellin vilkas viikonloppu Leppävirralla",
+  "summary": "Soisalon Seudun arkistojuttu kuvaa Leppävirran Vesileppis-kylpylähotellin ja sen ympäristön vilkkautta syyskuun toisena lauantaina. Alueella järjestettiin useita suuria tapahtumia: valtakunnallinen darts-tapahtuma toi paikalle yli 300 henkeä, Leavings-tribuuttibändin konsertti houkutteli ravintolaan noin 200 vierasta sekä jäähallin KalPan junioriturnaus ja LeKi-75:n kauden avausottelu keräsivät yhteensä noin 500 kävijää.",
+  "created_at": "2026-12-28T09:19:20Z",
+  "date": "2026-12-28",
+  "time": "08:00",
+  "published_at": "2026-12-28T08:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_d260e744.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "08:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291648846&src=rss",
+      "text": "Arkistosta | Yksi viikonloppu kertoo kaiken: näin Vesileppis pitää pyörät pyörimässä\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 17.9.\nSyyskuun toinen lauantai kylpylähotellin Vesileppiksessä. Valtakunnallinen darts-tapahtuma veti Leppävirralle yli 300 henkeä, illalla Leavings-tribuuttibändi houkutteli ravintolaan parisataa henkeä. Jäähallissa oli päivällä KalPan junioriturnaus, noin 500 henkeä, ja sen päälle LeKi-75:n kauden avausottelu.\nVain tilaajille",
+      "original_title": "Arkistosta | Yksi viikonloppu kertoo kaiken: näin Vesileppis pitää pyörät pyörimässä (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-28_d260e744.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ole pelkkä uutinen, vaan se käyttää kuvailevaa otetta ja tulkitsee yksittäisen viikonlopun tapahtumia osoituksena laajemmasta ilmiöstä (\"yksi viikonloppu kertoo kaiken\").",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ole pelkkä uutinen, vaan se käyttää kuvailevaa otetta ja tulkitsee yksittäisen viikonlopun tapahtumia osoituksena laajemmasta ilmiöstä (\"yksi viikonloppu kertoo kaiken\")."
+    },
+    "wikipedia": [
+      {
+        "title": "Indoor skiing",
+        "url": "https://en.wikipedia.org/wiki/Indoor_skiing"
+      },
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      },
+      {
+        "title": "Leevi and the Leavings",
+        "url": "https://en.wikipedia.org/wiki/Leevi_and_the_Leavings"
+      },
+      {
+        "title": "KalPa",
+        "url": "https://en.wikipedia.org/wiki/KalPa"
+      },
+      {
+        "title": "2. Divisioona",
+        "url": "https://en.wikipedia.org/wiki/2._Divisioona"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Valtakunnallinen darts-tapahtuma kylpylähotelli Vesileppiksessä veti yli 300 henkeä.",
+        "Leavings-tribuuttibändin esiintyminen houkutteli ravintolaan noin 200 henkeä.",
+        "KalPan junioriturnauksessa jäähallissa oli noin 500 henkeä.",
+        "LeKi-75 pelasi kauden avausottelunsa samana viikonloppuna."
+      ],
+      "queries": [
+        "darts-tapahtuma kylpylähotelli Vesileppiksen kävijämäärä",
+        "Leavings-tribuuttibändi esiintyminen ravintola",
+        "KalPan junioriturnaus kävijämäärä jäähalli",
+        "LeKi-75 kauden avausottelu"
+      ],
+      "results": [
+        {
+          "title": "Darts -kinkkukisat - Vesileppis",
+          "url": "https://www.vesileppis.fi/tapahtumat/darts-kinkkukisat/",
+          "snippet": "Vesileppiksen kylpylässä on 32 metrin vesiliukumäki, lastenallas ja huima Wibit-kiipeilyrata. Kuntoilijoille meiltä löytyy kuusiratainen 25 metrin kuntouintiallas, kylmävesiallas sekä hieronta-allas."
+        },
+        {
+          "title": "Tapahtumat alkaen 27.12 – 09.06.28 – Suomen Dartsliitto",
+          "url": "https://darts.fi/kalenteri/",
+          "snippet": "Dec 1, 2026 · Huomioithan, että erikoishintaisia huoneita on saatavilla rajoitettu määrä. Kisailu.Net linkki https://kisailu.net/tapahtuma/suomencup2027"
+        },
+        {
+          "title": "19.12. Darts -kinkkukisat - Leppävirta",
+          "url": "https://leppavirta.fi/tapahtuma/19-12-darts-kinkkukisat/",
+          "snippet": "Tiedot Päivämäärä: 19.12.2026 Aika: 12:00 Kotisivu: https://www.vesileppis.fi/tapahtumat/darts-kinkkukisat/"
+        },
+        {
+          "title": "SM DARTS A - Kylpylähotelli Peurunka - Suomen Dartsliitto",
+          "url": "https://darts.fi/a-sm-peurunka/",
+          "snippet": "Mar 14, 2025 · Dartsin A-SM-kilpailuihin pelattiin 14.–16. maaliskuuta 2025 Kylpylähotelli Peurungassa. Kilpiluihin osallistui 229 singeli pelaajaa. Pareihin osallistui 95 paria. Sunnuntain kriketin singeli sarjoihin osallistui 137 pelaajaa ja pareihin 84 paria. Tulokset löytyvät kisailu.net-järjestelmästä Perjantain viikkopistefinaali"
+        },
+        {
+          "title": "Dartsin supertähtiä jälleen Ouluhalliin – Lipunmyynti ...",
+          "url": "https://www.kaleva.fi/dartsin-supertahtia-jalleen-ouluhalliin-lipunmyynt/13809431",
+          "snippet": "Dec 15, 2026 · Ouluhallissa järjestetään jälleen darts-tapahtuma, jossa on mukana kansainvälisen tason huippunimiä. Oulu Darts Nightin ajankohta on lauantaina 29. toukokuuta 2027. Tapahtumassa on mukana kahdeksan heittäjää, joista neljä on jo varmistunut. Maailmanlistan kakkosena oleva hollantilainen Gian Van Veen saa kilpakumppaneikseen kolme kovan tason englantilaista: Ross Smith on ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Vesileppiksessä järjestetään darts-tapahtumia (Lähde 1 ja 3).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää julkaisevansa vuoden **2026** luetuimpia juttuja, mutta juttu on kirjoitettu menneessä aikamuodossa syyskuun tapahtumista. Tämä on looginen ristiriita, sillä syyskuu 2026 on tulevaisuudessa suhteessa tekstin julkaisuajankohtaan (tai teksti on kirjoitusvirheellinen).\n3. **Puutteet:** Lähteet eivät mainitse Leavings-tribuuttia, KalPan junioriturnausta tai LeKi-75:n ottelua. Ne keskittyvät vain darts-tapahtumiin ja hotellin palveluihin.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä siinä, että ne käsittelevät darts-kilpailuja eri paikoissa (Vesileppis, Peurunga, Oulu), mutta ne eivät tarjoa tietoa artikkelin kuvaamasta nimenomaisesta viikonlopusta.\n5. **Yleisarvio:** Artikkelia on vaikea pitää luotettavana tai ajankohtaisena. Siinä on selkeä aikajännitevirhe (vuosi 2026) ja se vaikuttaa paikalliselta uutiselta, jolle ei löydy riittävää tukea annetuista yleisistä tapahtumalistauksista. Teksti on todennäköisesti arkistomateriaalia, jonka päivämäärät ovat sekaisin."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-kiina-varoittaa-vastatoimista-yhdysvaltojen-siruviennin",
+  "title": "Kiina varoittaa vastatoimista Yhdysvaltojen siruviennin rajoituksia tiukentavan lain vuoksi",
+  "summary": "Yhdysvaltain kongressi on hyväksynyt lain, joka kieltää Nvidian Blackwell-sirujen myynnin Kiinaan, tiukentaa viennin valvontaa ja koventaa rangaistuksia. Vaikka presidentti Donald Trump kieltäytyi allekirjoittamasta lakia, se astuu voimaan automaattisesti 1. tammikuuta. Kiinan ulkoministeriö on tyrmännyt päätöksen ja todennut sen vahingoittavan maiden välisiä suhteita sekä rikkovan aiempaa yhteisymmärrystä. Tiedottaja Mao Ning ilmoitti maanantaina, että Kiina ryhtyy päättäväisiin vastatoimiin, mikäli laki pannaan toimeenpanoon.",
+  "created_at": "2026-12-28T09:15:25Z",
+  "date": "2026-12-28",
+  "time": "10:05",
+  "published_at": "2026-12-28T10:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-28_1d1f1c65.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-28",
+      "time": "10:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291648824&src=rss",
+      "text": "Kiinan ulkoministeriö on tyrmännyt Yhdysvalloissa etenevän sirulain.\nYhdysvalloissa kongressi on yksimielisesti hyväksynyt lain, joka kieltää sirujätti Nvidian Blackwell-sirujen myynnin Kiinaan, tiukentaa siruviennin valvontaa ja koventaa rangaistuksia rikkomuksista.\nYhdysvaltain presidentti Donald Trump on kieltäytynyt allekirjoittamasta lakia, mutta hän kuitenkin sallii sen etenemisen. Näin ollen laki astuu voimaan automaattisesti 1. tammikuuta.\nKiinan ulkoministeriö sanoo, että laki vahingoittaa vakavasti maiden välisiä suhteita.\nMinisteriön mukaan laki merkitsee ”vakavaa poikkeamista” maiden johtajien saavuttamasta yhteisymmärryksestä ja kauppajärjestelyistä.\n– Yhdysvallat ei saa edistää lakiesityksen hyväksymistä ja toimeenpanoa. Muuten Kiina ryhtyy varmasti päättäväisiin vastatoimiin, ministeriön tiedottaja Mao Ning sanoi säännöllisessä lehdistötilaisuudessa maanantaina.\nLähde: Reuters",
+      "original_title": "Kiina: USA:n sirulaki vahingoittaa vakavasti maiden suhteita (Yle)",
+      "file": "highfiulkomaat_2026-12-28_1d1f1c65.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista lakimuutoksista sekä Kiinan ulkoministeriön virallisesta reaktiosta ilman kirjoittajan omia tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista lakimuutoksista sekä Kiinan ulkoministeriön virallisesta reaktiosta ilman kirjoittajan omia tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "United States",
+        "url": "https://en.wikipedia.org/wiki/United_States"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain kongressi on hyväksynyt lain, joka kieltää Nvidian Blackwell-sirujen myynnin Kiinaan.",
+        "Laki tiukentaa siruviennin valvontaa ja koventaa rikkomuksista annettavia rangaistuksia.",
+        "Laki astuu voimaan automaattisesti 1. tammikuuta, vaikka presidentti Donald Trump kieltäytyi allekirjoittamasta sitä.",
+        "Kiinan ulkoministeriö on tyrmännyt lain ja todennut sen vahingoittavan maiden välisiä suhteita.",
+        "Kiinan ulkoministeriön tiedottaja Mao Ning on ilmoittanut Kiinan ryhtyvän vastatoimiin, mikäli laki viedään toimeenpanoon."
+      ],
+      "queries": [
+        "US Congress Nvidia Blackwell chip China ban",
+        "US chip export control law penalties",
+        "US chip ban January 1 Donald Trump",
+        "China Foreign Ministry response Nvidia chip ban",
+        "Mao Ning China countermeasures US chip law"
+      ],
+      "results": [
+        {
+          "title": "Export Controls Modernization Act of 2026 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026",
+          "snippet": "5 days ago · The Act also increases civil and criminal penalties for violations of export control regulations, with the maximum penalty being increased from $300,000 to $1.2 million. [7] The Act further restricts the export of semiconductor manufacturing equipment, with the BIS identifying key equipment and facilities in the listed countries."
+        },
+        {
+          "title": "Penalties | Bureau of Industry and Security",
+          "url": "https://media.bis.gov/enforcement/penalties",
+          "snippet": "Under the Export Control Reform Act of 2018 (50 USC §§ 4801-4852) (ECRA), criminal penalties can include up to 20 years of imprisonment and up to $1 million in fines per violation, or both."
+        },
+        {
+          "title": "Why are China and the EU unhappy about a US law to restrict ...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+          "snippet": "5 days ago · Passed by a vote of 331-0, the legislation requires exported chips to include location verification technology or other ways to ensure they are not improperly diverted. It would increase..."
+        },
+        {
+          "title": "Congress Passes the Export Controls Modernization Act of 2026 ...",
+          "url": "https://bocktradelaw.com/insights/export-controls-modernization-act-2026/",
+          "snippet": "Dec 21, 2026 · Congress passes the Export Controls Modernization Act of 2026: chip license requirements, remote access rules, equipment controls, and higher penalties."
+        },
+        {
+          "title": "US Congress Passes Sweeping Export Controls Modernization Act ...",
+          "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+          "snippet": "5 days ago · The Export Controls Modernization Act of 2026 would expand export restrictions, increase penalties, and introduce new requirements affecting exporters worldwide."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:**\nLähteet tukevat väitteitä siitä, että Yhdysvaltain kongressi on hyväksynyt lain (Export Controls Modernization Act of 2026), joka tiukentaa siruviennin valvontaa ja koventaa rangaistuksia rikkomuksista. Myös äänestyksen yksimielisyys (331–0) saa tukea.\n\n**2. Ristiriidat ja varmistamattomat väittämät:**\n*   **Nvidia Blackwell:** Mikään lähde ei mainitse erikseen Nvidian Blackwell-siruja.\n*   **Donald Trump:** Lähteissä ei mainita presidenttiä, hänen kieltäytymistään allekirjoituksesta tai lain automaattista voimaantuloa 1. tammikuuta.\n*   **Kiinan reaktio:** Lähteet eivät vahvista Kiinan ulkoministeriön tai Mao Ningin kommentteja.\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu maininta sijaintivarmennusteknologian vaatimuksesta (Lähde 3) sekä tarkat tiedot rangaistusten korotuksista (esim. 300 000 $\\rightarrow$ 1,2 milj. $) (Lähde 1).\n\n**4. Lähteiden yhtenevyys:**\nLähteet 1, 3, 4 ja 5 ovat keskenään yhteneviä ja kuvaavat samaa uutta lakia. Lähde 2 viittaa vanhempaan vuoden 2018 lakiin.\n\n**5. Yleisarvio:**\nArtikkeli on **epäluotettava**. Vaikka se perustuu todelliseen lakiesitykseen, se sisältää tarkentavia yksityiskohtia (Nvidia, Trump, Kiinan sitaatit), joita ei löydy vertailulähteistä. Teksti vaikuttaa yhdistelevän faktoja ja spekulaatiota tai vanhentunutta/virheellistä tietoa."
+    }
+  }
+}

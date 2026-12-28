@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-yhdysvaltain-porssien-joulupukkiralli-on-alkanut-nousulla",
+  "title": "Yhdysvaltain pörssien joulupukkiralli on alkanut nousulla kolmen vuoden tauon jälkeen",
+  "summary": "S&P 500 -indeksi aloitti perinteisen joulupukkirallin 0,7 prosentin nousulla jouluaatona, mikä katkaisee kolmen peräkkäisen vuoden laskusarjan. Joulupukkirallilla tarkoitetaan seitsemää kauppapäivää vuoden viittä viimeistä ja uuden vuoden kahta ensimmäistä, ja tällä kertaa jakso päättyy 5. tammikuuta. Tilastollisesti indeksi on noussut tällä jaksolla 58 kertaa 76:sta vuodesta 1950 lähtien. Ralli toteutuu, jos päätöskurssi on 5. tammikuuta lähtötason 7 378 pisteen yläpuolella. Seuraavaksi sijoittajat odottavat Yhdysvaltain keskuspankin joulukuun kokouksen pöytäkirjaa, joka voi vaikuttaa tammikuun korkopäätöksiin.",
+  "created_at": "2026-12-28T09:04:16Z",
+  "date": "2026-12-28",
+  "time": "10:50",
+  "published_at": "2026-12-28T10:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_b80721cd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "10:50",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3291659226&src=rss",
+      "text": "viihde /\nJoulupukkiralli jäi väliin kolme kertaa peräkkäin: nyt alku oli plussalla\nPörssikurssit nousevat usein vuodenvaihteessa niin varmasti, että ilmiölle on annettu nimi. Kolmena viime vuonna joulupukkiralli on kuitenkin jäänyt Yhdysvalloissa tulematta. Tällä kertaa S&P 500 -indeksi aloitti 0,7 prosentin nousulla.\nJoulupukkirallilla tarkoitetaan seitsemää kauppapäivää: vuoden viittä viimeistä ja uuden vuoden kahta ensimmäistä. Nyt laskenta alkoi jouluaatosta ja päättyy tiistaina 5. tammikuuta.\nVuodesta 1950 lähtien S&P 500 on noussut tällä jaksolla 58 kertaa 76:sta. Keskimääräinen nousu on ollut hieman yli prosentin, mikä on seitsemälle päivälle paljon.\nKolme hutia ei ollut käynyt ennen\nVuodenvaihteissa 2023-24, 2024-25 ja 2025-26 indeksi laski joka kerta. Pudotukset olivat pieniä, kaikki alle prosentin, mutta kolmea peräkkäistä ei ollut tilastossa aiemmin nähty.\n”Toivo ei ole strategia”, Carson Groupin päästrategi Ryan Detrick sanoi Yahoo Financelle.\nHutien jälkeen ei kuitenkaan tullut romahdusta. S&P 500 nousi vuonna 2024 noin 23 prosenttia ja vuonna 2025 noin 16 prosenttia.\nMistä nousu voisi johtua?\nIlmiön nimesi 1970-luvulla Yale Hirsch, joka julkaisi sijoittajien almanakkaa. Selitykseksi on tarjottu muun muassa juhlamieltä, vuodenvaihteen verojärjestelyjä ja sitä, että suuret sijoittajat ovat lomalla. Mitään niistä ei ole osoitettu ainoaksi syyksi.\nSalkunhoitaja Justin Bergner Gabelli Fundsista arveli CNBC:llä, että ”joulupukkiralli on voitu nähdä etuajassa”. Indeksi oli noussut jo ennen joulua joulukuun pohjiltaan.\nNäin seuraat laskua\n- Lähtötaso on 23. joulukuuta päätöskurssi, noin 7 378 pistettä.\n- Jouluaattona indeksi päätyi 7 430,93 pisteeseen, noin 52 pistettä lähtötason yläpuolelle.\n- Kauppa jatkuu maanantaina 28. joulukuuta kello 16.30 Suomen aikaa.\n- Ralli toteutuu, jos päätöskurssi on 5. tammikuuta yli 7 378 pistettä.\nMatkalla on ainakin yksi selvä koe. Yhdysvaltain keskuspankki julkaisee joulukuun kokouksensa pöytäkirjan keskiviikkona kello 21 Suomen aikaa, ja se voi muuttaa odotuksia tammikuun korkopäätöksestä.\nSeitsemän päivän tilasto on hauska seurattava, mutta huono sijoitussuunnitelma. Noin joka neljäs vuosi se on mennyt pieleen.",
+      "original_title": "Joulupukkiralli jäi väliin kolme kertaa peräkkäin: nyt alku oli plussalla (Findance)",
+      "file": "highfiviihde_2026-12-28_b80721cd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi nykyhetken kurssinoususta, vaan taustoittaa ilmiötä historiallisella datalla ja tuo mukaan asiantuntijoiden tulkintoja nousun syistä.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi nykyhetken kurssinoususta, vaan taustoittaa ilmiötä historiallisella datalla ja tuo mukaan asiantuntijoiden tulkintoja nousun syistä."
+    },
+    "wikipedia": [
+      {
+        "title": "S&P 500",
+        "url": "https://en.wikipedia.org/wiki/S%26P_500"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "S&P 500 -indeksi aloitti joulupukkirallin 0,7 prosentin nousulla.",
+        "Joulupukkiralli jäi Yhdysvalloissa väliin kolmena viime vuonna peräkkäin.",
+        "Vuodesta 1950 lähtien S&P 500 on noussut joulupukkirallin aikana 58 kertaa 76:sta.",
+        "S&P 500 nousi vuonna 2024 noin 23 prosenttia ja vuonna 2025 noin 16 prosenttia.",
+        "Joulupukkirallin lähtötaso 23. joulukuuta oli noin 7 378 pistettä ja jouluaatona 7 430,93 pistettä."
+      ],
+      "queries": [
+        "S&P 500 Santa Claus rally 2024",
+        "US stock market Santa Claus rally history",
+        "S&P 500 Santa Claus rally statistics since 1950",
+        "S&P 500 annual return 2024 2025",
+        "S&P 500 index value December 23 24 2024"
+      ],
+      "results": [
+        {
+          "title": "Santa Claus rally - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Santa_Claus_rally",
+          "snippet": "In 2024-2025, the S&P 500 completed a reverse Santa Claus rally by selling off during every business day between Christmas and New Year’s, a historic first for the index."
+        },
+        {
+          "title": "S&P 500 Santa Claus rally: what history says and where the ...",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/p-500-santa-claus-rally-203154609.html?fr=sycsrp_catchall",
+          "snippet": "Nov 3, 2026 · Investing.com -- The Santa Claus rally window is still seven weeks away. It covers the final five trading days of December plus the first two of January."
+        },
+        {
+          "title": "Santa Claus Rally: What It Is and Means for Investors",
+          "url": "https://www.investopedia.com/terms/s/santaclauseffect.asp",
+          "snippet": "Dec 16, 2026 · During the 2025–2026 Santa Claus rally period, the S&P 500 declined 0.11%, while the Dow Jones Industrial Average gained 1.1%. Different stock market indexes may experience different..."
+        },
+        {
+          "title": "S&P 500 Delivers Biggest Christmas Eve Rally Since 1974 - ForbesSanta Claus Rally: How Often It Happened, 1975 to 2026 ...What Happened To The Santa Claus Rally? - Forbes",
+          "url": "https://www.forbes.com/sites/dereksaul/2024/12/24/sp-500-delivers-biggest-christmas-eve-rally-in-50-years/",
+          "snippet": "Dec 24, 2024 · The Santa Claus stock market rally got off to a sizzling start Tuesday, as stocks leapt to their strongest Christmas Eve showing in five decades, stuffing the stockings of many investors. 2 days ago · The Santa Claus rally is the S&P 500’s move over the last five trading days of December and the first two of January. Calculated from daily closes, the index rose in 36 of the 51 windows from December 1975 to January 2026, averaging 0.92%. Dec 30, 2024 · After falling 1% on Friday, t"
+        },
+        {
+          "title": "Santa Claus Rally: How Often It Happened, 1975 to 2026 ...",
+          "url": "https://www.vistashares.com/santa-claus-rally-by-the-numbers/",
+          "snippet": "2 days ago · The Santa Claus rally is the S&P 500’s move over the last five trading days of December and the first two of January. Calculated from daily closes, the index rose in 36 of the 51 windows from December 1975 to January 2026, averaging 0.92%."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus artikkelista:\n\n**1. Tukea saavat väittämät:**\n* Joulupukkirallin määritelmä (viimeiset 5 kauppapäivää joulukuussa ja ensimmäiset 2 tammikuussa) on oikein.\n* Yale Hirschin nimenneen ilmiön ja yleiset selitykset (juhlamieli, verot) ovat linjassa yleistiedon kanssa.\n\n**2. Ristiriidat:**\n* **Kolme peräkkäistä huttia:** Artikkeli väittää indeksin laskeneen vuodenvaihteissa 2023–24, 2024–25 ja 2025–26. Lähde 4 kuitenkin kertoo, että jouluaattona 2024 oli vahvin nousu viiteen vuosikymmeneen, mikä sotii väitettä vastaan.\n* **Tilastot:** Artikkeli väittää nousuja 58/76 kertaa vuodesta 1950. Lähteet 4 ja 5 ilmoittavat nousuja 36/51 kertaa vuodesta 1975.\n\n**3. Puuttuvat tiedot:**\n* Lähteet mainitsevat, että eri indeksit voivat käyttäytyä eri tavoin (esim. Dow Jones nousi, kun S&P 500 laski 2025–26), mitä artikkeli ei mainitse.\n\n**4. Lähteiden yhteneväisyys:**\n* Lähteet ovat pääosin yhteneviä määritelmien ja tilastollisen keskiarvon (n. 0,9 %) suhteen.\n\n**5. Yleisarvio:**\nArtikkeli on **epäluotettava**. Se sisältää vakavia aikajännevirheitä ja ristiriitaisia väitteitä markkinoiden suunnasta (erityisesti vuodesta 2024 eteenpäin). Tekstissä esiintyy myös anachronismeja, sillä se puhuu tulevaisuuden vuosiluvuista (2025–26) menneinä faktoina."
+    }
+  }
+}
