@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-siilinjarven-vakiluku-kasvoi-tammimarraskuussa",
+  "title": "Siilinjärven väkiluku kasvoi tammi–marraskuussa",
+  "summary": "Siilinjärven väkiluku kasvoi tammi–marraskuun aikana ennakkotietojen mukaan 51 henkilöllä. Marraskuun lopussa kunnan asukasluku oli yhteensä 21 399 henkilöä.",
+  "created_at": "2026-12-28T12:12:52Z",
+  "date": "2026-12-28",
+  "time": "11:19",
+  "published_at": "2026-12-28T11:19:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_ad044d0f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "11:19",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3291696560&src=rss",
+      "text": "Siilinjärven väkiluku kasvoi jälleen tammi–marraskuussa\nSiilinjärven väkiluku jatkoi kasvuaan tammi–marraskuussa. Tuona aikana siilinjärveläisten määrä kasvoi ennakkotietojen mukaan 51 henkilöllä. Marraskuun lopussa Siilinjärven väkiluku oli 21 399 henkilöä.\nVain tilaajille",
+      "original_title": "Siilinjärven väkiluku kasvoi jälleen tammi–marraskuussa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-28_ad044d0f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tilastollista tietoa väkiluvun muutoksesta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tilastollista tietoa väkiluvun muutoksesta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Siilinjärven väkiluku kasvoi tammi–marraskuussa.",
+        "Siilinjärven väkiluku kasvoi kyseisellä ajanjaksolla 51 henkilöllä.",
+        "Siilinjärven väkiluku oli marraskuun lopussa 21 399 henkilöä."
+      ],
+      "queries": [
+        "Siilinjärven väkiluku tammi-marraskuu",
+        "Siilinjärven väkiluvun muutos 2024",
+        "Siilinjärven väkiluku marraskuun lopussa"
+      ],
+      "results": [
+        {
+          "title": "Siilinjärvi – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Siilinjärvi",
+          "snippet": "Siilinjärven pelastusasema sijaitsee Simonsalossa osoitteessa Sulkavantie 6 muutaman minuutin ajomatkan päässä Siilinjärven keskustasta. Asemalla on ympärivuorokautinen päivystys."
+        },
+        {
+          "title": "Siilinjärven väkiluku kasvoi jälleen tammi–marraskuussa",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10075656",
+          "snippet": "12 hours ago · Siilinjärven väkiluku jatkoi kasvuaan tammi–marraskuussa. Tuona aikana siilinjärveläisten määrä kasvoi ennakkotietojen mukaan 51 henkilöllä. Marraskuun lopussa Siilinjärven väkiluku oli 21 399 henkilöä."
+        },
+        {
+          "title": "Siilinjärvi (Pohjois-Savo): väkiluku ja tunnusluvut",
+          "url": "https://suomistat.com/pohjois-savo/siilinjarvi/",
+          "snippet": "EtusivuPohjois-SavoSiilinjärvi Kunta · Pohjois-Savo Siilinjärvi: väkiluku ja tilastot Siilinjärvi: väkiluku on 21 348 (2025), pinta-ala 401,0 km² ja väestötiheys 53,2 asukasta/km². Väkiluvultaan se on sijalla 48/308. Väkiluku on laskussa: −2,0 % vuosina 2015–2025. 21 348 asukasta 401,0 km² 53 as./km²"
+        },
+        {
+          "title": "Siilinjärven väkiluku kasvoi 31 henkilöllä tammi–helmikuussa",
+          "url": "https://www.uutis-jousi.fi/paikalliset/9325720",
+          "snippet": "Mar 24, 2026 · Pohjois-Savon väkiluku laski ennakkotietojen mukaan 258 hengellä tammi–helmikuussa 2026."
+        },
+        {
+          "title": "Tammi-huhtikuun 2026 väestönmuutosten ennakkotietojen mukaan ...",
+          "url": "https://foresavo.fi/tammi-huhtikuun-2026-vaestonmuutosten-ennakkotietojen-mukaan-pohjois-savossa-siilinjarven-ja-pielaveden-vakiluku-on-kasvanut-siilinjarvella-myos-luonnollinen-vaestonmuutos-oli-positiivinen/",
+          "snippet": "May 21, 2026 · Ylä-Savon seudulla väkiluku laski 240 henkeä, kun vuotta aiemmin laskua oli 116 henkeä. Syntyneiden määrä pysyi samana, mutta kuolleiden kasvoi 5 henkeä edelliseen vuoteen verrattuna."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 2 tukee artikkelin väitteitä täsmälleen: väkiluku kasvoi tammi–marraskuussa 51 henkilöllä ja oli marraskuun lopussa 21 399.\n2. **Ristiriidat:** Lähde 3 ilmoittaa väkiluvuksi 21 348 (vuosi 2025) ja toteaa väkiluvun olevan laskussa (-2,0 % 2015–2025). Tämä on ristiriidassa artikkelin kuvaaman lyhyen aikavälin kasvun kanssa, mutta voi johtua eri tilastointiajankohdista tai ennakkotietojen ja lopullisten lukujen erosta.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita pitkän aikavälin väestökehitystä (lasku) tai pinta-alaa, joita Lähde 3 käsittelee.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole täysin yhteneviä. Lähde 2 vahvistaa artikkelin, mutta Lähde 3 antaa eri kokonaisluvun ja trendin. Lähteet 4 ja 5 käsittelevät vuotta 2026, eivätkä ne liity suoraan tarkasteltavaan ajanjaksoon. Lähde 1 on epäolennainen (pelastusasema).\n5. **Yleisarvio:** Artikkeli on **luotettava** suhteessa Lähde 2:een, joka on todennäköisesti sama uutinen. Se raportoi lyhyen aikavälin ennakkotietoja, kun taas Lähde 3 raportoi laajempia tilastoja."
+    }
+  }
+}

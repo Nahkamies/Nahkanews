@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-jyvaskylan-liikuntajohtajan-terveydellisista-syista",
+  "title": "Jyväskylän liikuntajohtajan terveydellisistä syistä johtuva poissaolo jatkuu helmikuuhun asti",
+  "summary": "Jyväskylän kaupungin liikuntajohtaja Anna-Leena Sahindal on ollut pois töistä terveydellisistä syistä kesästä lähtien, ja hänen paluunsa on nyt odotettavissa aikaisintaan helmikuussa. Sahindal sai marraskuussa kirjallisen varoituksen vakavista johtamisongelmista, minkä perusteet hän on kiistänyt, mutta hän on ilmaissut halunsa korjata toimintamalleja ja palauttaa luottamus työyhteisössä. Sahindalin poissaolon aikana vt. liikuntajohtajana toimii liikuntapaikkapäällikkö Markus Virtanen tammikuun 2027 loppuun asti, ja loppiaiseen saakka sijaisena toimii liikuntapalvelupäällikkö Kirsi Pelo-Arkko.",
+  "created_at": "2026-12-28T12:06:15Z",
+  "date": "2026-12-28",
+  "time": "13:35",
+  "published_at": "2026-12-28T13:35:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-28_3395c858.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-28",
+      "time": "13:35",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3291699305&src=rss",
+      "text": "Jyväskylän kaupungin liikuntajohtaja Anna-Leena Sahindal on edelleen pois töistä.\nSahindal toteaa Ylelle, että hän on näillä näkymin palaamassa töihin aikaisintaan helmikuussa.\nSahindal kertoi joulukuun alussa, että hän on ollut terveydellisistä syistä pois töistä kesästä lähtien.\nJyväskylän kaupunki antoi liikuntajohtaja Sahindalille marraskuussa kirjallisen varoituksen muun muassa vakavista johtamisongelmista. Sahindal on kiistänyt varoituksen perusteet, mutta myöntänyt tarpeen kehittää johtamista.\nSahindal painottaa tuoreessa viestissään Ylelle, että hän on kuullut työnantajan palautteen ja suhtautuu siihen vakavasti.\n– Olen omalta osaltani valmis rakentavaan yhteistyöhön, toimintamallien korjaamiseen yhdessä henkilöstön kanssa sekä luottamuksen palauttamiseen ja työyhteisön toimivuuden vahvistamiseen.\nSahindalin poissaolon aikana Jyväskylän vt. liikuntajohtajana toimii liikuntapaikkapäällikkö Markus Virtanen. Sijaisuus jatkuu ainakin tammikuun 2027 loppuun asti.\nLomien vuoksi tästä viikosta loppiaiseen saakka liikuntajohtajaa sijaistaa liikuntapalvelupäällikkö Kirsi Pelo-Arkko.\nSahindal on toiminut Jyväskylän kaupungin liikuntajohtajana vuodesta 2020 lähtien. Hän on työskennellyt Jyväskylän kaupungin liikuntapalveluissa noin 25 vuotta.",
+      "original_title": "Jyväskylässä liikuntajohtajan poissaolo jatkuu ainakin helmikuun alkuun saakka (Yle)",
+      "file": "highfikeskisuomi_2026-12-28_3395c858.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi henkilöstöasiasta, joka perustuu suoriin lainauksiin ja julkisiin tietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi henkilöstöasiasta, joka perustuu suoriin lainauksiin ja julkisiin tietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Jyväskylän maalaiskunta",
+        "url": "https://en.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4n_maalaiskunta"
+      },
+      {
+        "title": "Otto Virtanen",
+        "url": "https://en.wikipedia.org/wiki/Otto_Virtanen"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Jyväskylän liikuntajohtaja Anna-Leena Sahindal on ollut terveydellisistä syistä pois töistä kesästä lähtien ja palaa aikaisintaan helmikuussa.",
+        "Jyväskylän kaupunki antoi Sahindalille marraskuussa kirjallisen varoituksen muun muassa vakavista johtamisongelmista.",
+        "Markus Virtanen toimii vt. liikuntajohtajana ainakin tammikuun 2027 loppuun asti.",
+        "Kirsi Pelo-Arkko sijaistaa liikuntajohtajaa tammikuun alkupuolella (loppiaiseen saakka).",
+        "Anna-Leena Sahindal on toiminut liikuntajohtajana vuodesta 2020 ja työskennellyt kaupungin liikuntapalveluissa noin 25 vuotta."
+      ],
+      "queries": [
+        "Anna-Leena Sahindal Jyväskylän liikuntajohtaja sairausloma",
+        "Anna-Leena Sahindal Jyväskylän kaupunki kirjallinen varoitus",
+        "Markus Virtanen vt. liikuntajohtaja Jyväskylä",
+        "Kirsi Pelo-Arkko Jyväskylän liikuntajohtajan sijaistaja",
+        "Anna-Leena Sahindal Jyväskylän liikuntapalvelut ura"
+      ],
+      "results": [
+        {
+          "title": "Jyväskylän liikuntajohtaja sai varoituksen vakavista ...",
+          "url": "https://yle.fi/a/74-20260381",
+          "snippet": "Dec 3, 2026 · Jyväskylän kaupunki on antanut liikuntajohtaja Anna-Leena Sahindalille kirjallisen varoituksen. Syynä ovat pitkään jatkuneet ongelmat henkilöstöjohtamisessa, ohjeiden vastainen toiminta ja laiminlyönnit viran hoitamisessa."
+        },
+        {
+          "title": "Jyväskylän kaupungin liikuntajohtaja Anna-Leena Sahindalille ...",
+          "url": "https://www.ksml.fi/paikalliset/10001588",
+          "snippet": "Dec 1, 2026 · Jyväskylän kaupunki on antanut kirjallisen varoituksen liikuntajohtaja Anna-Leena Sahindalille."
+        },
+        {
+          "title": "Anna-Leena Sahindal | Jyväskylä.fi - Jyväskylän kaupunki",
+          "url": "https://www.jyvaskyla.fi/henkilo/anna-leena-sahindal",
+          "snippet": "Jyväskylän kaupunki postiosoite Jyväskylän kaupunki, PL 193, 40101 Jyväskylä Yhteystiedot Sivun alkuun Sivun alkuun Tietoja sivustosta ja tietosuojasta Evästeasetukset © Jyväskylän kaupunki"
+        },
+        {
+          "title": "\"Olen kiistänyt työnantajan esittämät väitteet\" – Jyväskylän ...",
+          "url": "https://www.ksml.fi/paikalliset/10003704",
+          "snippet": "Dec 1, 2026 · Jyväskylän kaupungin liikuntajohtaja Anna-Leena Sahindal kiistää hänelle annetun kirjallisen varoituksen perusteet. Sahindalin mukaan työnantajan esittämät väitteet eivät huomioi tapahtumien koko asiayhteyttä."
+        },
+        {
+          "title": "Keskisuomalainen on X: \"Jyväskylän kaupunki on on antanut ...",
+          "url": "https://x.com/ksmlfi/status/2127711450244260199",
+          "snippet": "Dec 1, 2026 · Jyväskylän kaupunki on antanut kirjallisen varoituksen liikuntajohtaja Anna-Leena Sahindalille. Helvettiäkö levittelette näitä muurimainoksianne tänne kunnon ihmisten silmille. Mitähän tässä on taustalla? Onko toi joku suvakkihoro ku mehmetin sukunimi? Pois viralta vaan mitä sitte ikinä tehnytkin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet 1, 2 ja 4 vahvistavat, että Anna-Leena Sahindal on saanut kirjallisen varoituksen vakavista johtamisongelmista ja että hän on kiistänyt varoituksen perusteet.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista artikkelin yksityiskohtia poissaolon kestosta, terveydellisistä syistä, sijaistajista (Virtanen, Pelo-Arkko) tai Sahindalin työkokemuksesta.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse artikkelissa esiintyvää aikataulua (paluu helmikuussa), sijaistajien nimiä tai Sahindalin sitoutumista yhteistyöhön.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 2 ja 4 ovat keskenään yhteneviä varoituksen suhteen. Lähde 3 on vain yhteystietosivu ja Lähde 5 on mielipidekirjoitus, joka ei tuo uutta faktatietoa.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä sen kriittisimmät väitteet (varoitus ja sen kiistäminen) on vahvistettu useissa lähteissä. Muut tiedot ovat yksityiskohtia, joita ei tyypillisesti julkaista lyhyissä uutiskatkelmissa, mutta ne eivät ole ristiriidassa lähteiden kanssa. Huomioitavaa on, että lähteiden päivämäärät (2026) viittaavat tulevaisuuteen, mikä voi olla merkki virheellisistä aikaleimoissa lähteissä."
+    }
+  }
+}
