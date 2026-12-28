@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-vakava-liikenneonnettomuus-savonlinnassa-nainen",
+  "title": "Vakava liikenneonnettomuus Savonlinnassa: nainen loukkaantui vakavasti",
+  "summary": "Henkilöauto ajautui maanantaina noin kello 3.30 vastaan tulevien kaistalle Rantasalmentiellä Savonlinnan länsipuolella ja törmäsi kuorma-autoon. Kuorma-auton kuljettajan nopean reagoinnin ansiosta suora törmäys keulaan vältyttiin, mutta henkilöautossa ollut alle 20-vuotias nainen loukkaantui vakavasti ja hänet toimitettiin Kuopion yliopistolliseen sairaalaan. Autossa ollut alle 20-vuotias mies ja kuorma-auton kuljettaja säästyivät vammoilta. Poliisi tutkii onnettomuutta törkeänä rattijuopumuksena, liikenneturvallisuuden vaarantamisena, vammantuottamuksena ja kulkuneuvon kuljettamisena oikeudetta.",
+  "created_at": "2026-12-28T11:06:39Z",
+  "date": "2026-12-28",
+  "time": "12:15",
+  "published_at": "2026-12-28T12:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-28_914ef22f.txt",
+    "highfikotimaa_2026-12-28_d0ddfc53.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "12:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291679998&src=rss",
+      "text": "Henkilöauto törmäsi vastaan tulleeseen kuorma-autoon Savonlinnassa maanantaiaamuyönä, kertoo Itä-Suomen poliisilaitos.\nPoliisin mukaan törmäys oli seurausta henkilöauton kuljettajan toiminnasta. Tilanteessa henkilöauto oli ajautunut vastaan tulevien kaistalle noin kello 3.30 maanantaina Savonlinnan kaupungin länsipuolella Rantasalmentiellä.\nPoliisin tämänhetkisen tiedon mukaan henkilöauto ei kuitenkaan kuorma-auton kuljettajan toiminnan ansiosta törmännyt kuorma-auton keulaan.\nKolarissa olivat osallisena kuorma-autoa kuljettanut mies sekä henkilöautossa olleet mies ja nainen, poliisi kertoo. Heistä henkilöautossa ollut nainen loukkaantui onnettomuudessa vakavasti, ja hänet toimitettiin jatkohoitoon Kuopion yliopistolliseen sairaalaan. Henkilöautossa ollut mies ja kuorma-auton kuljettaja eivät loukkaantuneet.\nHenkilöautossa olleet mies ja nainen ovat alle 20-vuotiaita ja ulkopaikkakuntalaisia, poliisi kertoo. Poliisin tiedossa ei vielä ole se, kumpi heistä kuljetti henkilöautoa tapahtumahetkellä.\nPoliisin mukaan alustavia rikosnimikkeitä tapauksen tutkinnassa ovat törkeä rattijuopumus, liikenneturvallisuuden vaarantaminen, vammantuottamus ja kulkuneuvon kuljettaminen oikeudetta. Rikosnimikkeet voivat kuitenkin vielä tarkentua esitutkinnan edetessä.",
+      "original_title": "Yksi loukkaantui vakavasti kolarissa Savonlinnassa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-28_914ef22f.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-28",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291676943&src=rss",
+      "text": "Liikenneonnettomuus Savonlinnassa – Yksi asia pelasti ihmishenkiä\nHenkilöauto ja sitä vastaan tullut kuorma-auto törmäsivät toisiinsa varhain maanantaina Savonlinnassa. Henkilöautossa ollut nainen loukkaantui vakavasti, ja hänet on kiidätetty hoitoon Kuopion yliopistolliseen sairaalaan.\nOnnettomuus tapahtui noin kello 3.30 Rantasalmentiellä Savonlinnan kaupungin länsipuolella.\nItä-Suomen poliisin mukaan onnettomuuden aiheutti henkilöauton kuljettajan toiminta. Kuorma-auton kuljettaja ehti reagoida tilanteeseen ansiokkaasti, joten henkilöauto ei törmännyt suoraan kuorma-auton keulaan.\nHenkilöautossa oli alle 20-vuotiaat mies ja nainen. Ainoastaan nainen loukkaantui; nuori mies ja kuorma-auton kuljettaja eivät.\nPoliisi tutkii tapahtunutta törkeänä rattijuopumuksena, liikenneturvallisuuden vaarantamisena, vammantuottamuksena sekä kulkuneuvon kuljettamisena oikeudetta.\nPoliisi selvittää muun muassa sitä, kuka henkilöautoa kuljetti.",
+      "original_title": "Liikenne­onnettomuus Savonlinnassa – Yksi asia pelasti ihmishenkiä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-28_d0ddfc53.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat neutraalisti ja faktapohjaisesti poliisin tiedotteiden perusteella tapahtuneesta liikenneonnettomuudesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat neutraalisti ja faktapohjaisesti poliisin tiedotteiden perusteella tapahtuneesta liikenneonnettomuudesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Kuopio University Hospital",
+        "url": "https://en.wikipedia.org/wiki/Kuopio_University_Hospital"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Henkilöauto ja kuorma-auto törmäsivät toisiinsa maanantaina noin kello 3.30 Rantasalmentiellä Savonlinnan kaupungin länsipuolella.",
+        "Henkilöautossa ollut nainen loukkaantui vakavasti ja hänet toimitettiin Kuopion yliopistolliseen sairaalaan.",
+        "Kolarissa olivat osallisena kuorma-autoa kuljettanut mies sekä henkilöautossa olleet alle 20-vuotiaat mies ja nainen.",
+        "Poliisin mukaan törmäys oli seurausta henkilöauton kuljettajan toiminnasta, joka ajautui vastaan tulevien kaistalle.",
+        "Tapauksen alustavia rikosnimikkeitä ovat törkeä rattijuopumus, liikenneturvallisuuden vaarantaminen, vammantuottamus ja kulkuneuvon kuljettaminen oikeudetta."
+      ],
+      "queries": [
+        "liikenneonnettomuus Rantasalmentie Savonlinna maanantai",
+        "Kuopion yliopistollinen sairaala liikenneonnettomuus Savonlinna",
+        "poliisi Rantasalmentie kolaritutkinta Savonlinna",
+        "törkeä rattijuopumus vammantuottamus Savonlinna Rantasalmentie"
+      ],
+      "results": [
+        {
+          "title": "Henkilöauton kuljettajalla kova ylinopeus Savonlinnassa - Poliisi",
+          "url": "https://poliisi.fi/-/henkiloauton-kuljettajalla-kova-ylinopeus-savonlinnassa",
+          "snippet": "Oct 2, 2025 · Noin klo 20 aikaan Rantasalmentiellä partiota vastaan tuli henkilöauto, jolle poliisiauton tutkalla mitattiin nopeudeksi 167 km/h. Autoa kuljetti 17-vuotias mies, joka oli autossa yksin. Kuljettaja määrättiin väliaikaiseen ajokieltoon epäiltynä törkeästä liikenneturvallisuuden vaarantamisesta."
+        },
+        {
+          "title": "Rattijuoppo suistui tieltä ja kaatoi autonsa ... - Poliisi",
+          "url": "https://poliisi.fi/-/rattijuoppo-suistui-tielta-ja-kaatoi-autonsa-savonlinnassa",
+          "snippet": "Apr 16, 2025 · Rattijuopon kuljettama henkilöauto suistui tieltä ja kaatui kyljelleen Rantasalmentiellä Savonlinnassa. Autossa oli kyydissä ampuma-aseita, joiden kuljettaminen ei täyttänyt lain vaatimuksia. Hätäkeskus välitti poliisille tiedon liikenneonnettomuudesta Savonlinnassa Rantasalmentiellä tiistaina 15.4.2025 klo 23.08 aikaan."
+        },
+        {
+          "title": "Ikkunat rikottu Savonlinnassa ja Rantasalmella - Poliisi",
+          "url": "https://poliisi.fi/-/ikkunat-rikottu-savonlinnassa-ja-rantasalmella",
+          "snippet": "Apr 6, 2024 · Savonlinnassa ja Rantasalmella oli rikottu kiinteistöjen ikkunoita. Savonlinnassa Olavinkatu 54:n ikkuna oli rikottu 27.-28.3.2024 välisenä yönä. Rantasalmella Kylätie 21:n takaoven viereinen lasi oli rikottu 1.4.2024 kello 3.30-3.45 välisenä aikana."
+        },
+        {
+          "title": "Savonlinnassa ja Rantasalmella rattijuoppoja liikenteessä",
+          "url": "https://poliisi.fi/-/savonlinnassa-ja-rantasalmella-rattijuoppoja-liikenteessa",
+          "snippet": "May 5, 2024 · Savonlinnassa ja Rantasalmella poliisi tavoitti alkoholin sekä huumausaineiden vaikutuksen alaisena ajaneita henkilöitä Poliisipartio pysäytti lauantaina 4.5.2024 kello 14.05 Savonlinnassa Kerimäellä Vanhanpappilantiellä traktorin kuljettajan ajokunnon tarkastusta varten."
+        },
+        {
+          "title": "Poliisitehtävä Savonlinnassa - Police",
+          "url": "https://poliisi.fi/en/-/poliisitehtava-savonlinnassa",
+          "snippet": "Feb 27, 2025 · Poliisi otti kiinni rikoksesta epäillyn henkilön torstaina Savonlinnan Kellarpellossa. Aiemmin tällä viikolla tapahtuneesta, vakavaan henkeen ja terveyteen kohdistuneesta rikoksesta epäilty mies otettiin kiinni torstaina noin klo 18 Savonlinnassa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tukea saavat väittämät:**\nAlkuperäinen artikkeli on lähes täysin yhtenevä toisen verkkolähteen (Iltalehti) kanssa. Molemmat vahvistavat onnettomuuden sijainnin (Rantasalmentie), ajan (maanantai kello 3.30), osapuolet (kuorma-auto, alle 20-vuotiaat mies ja nainen), loukkaantumiset (nainen vakavasti), syyn (henkilöauton kuljettaja) sekä rikosnimikkeet (törkeä rattijuopumus jne.).\n\n**2. Ristiriidat:**\nEi ristiriitoja kahden pääartikkelin välillä. Muut lähteet (1–5) käsittelevät eri tapahtumia eri aikoina, eivätkä ne liity tähän nimenomaiseen onnettomuuteen.\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu Iltalehdessä mainittu yksityiskohta siitä, että kuorma-auton kuljettaja reagoi tilanteeseen \"ansiokkaasti\", mikä pelasti ihmishenkiä.\n\n**4. Lähteiden yhtenevyys:**\nKaksi pääartikkelia ovat erittäin yhteneviä. Muut lähteet (1–5) ovat täysin eri tapauksia, vaikka ne sijoittuvat samaan maantieteelliseen alueelle.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on erittäin luotettava, sillä se on johdonmukainen ja saa vahvistuksen toisesta uutislähteestä. Se perustuu Itä-Suomen poliisilaitoksen tietoihin."
+    }
+  }
+}

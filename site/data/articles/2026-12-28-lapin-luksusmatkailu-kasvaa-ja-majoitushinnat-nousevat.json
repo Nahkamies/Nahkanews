@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-lapin-luksusmatkailu-kasvaa-ja-majoitushinnat-nousevat",
+  "title": "Lapin luksusmatkailu kasvaa ja majoitushinnat nousevat tuhansiin euroihin",
+  "summary": "Lapin matkailualalle ennustetaan ennätyksellistä talvea, ja matkailijoiden kulutus on viimeisen vuoden aikana noussut miljardiin euroon. Erityisesti luksusmatkailun kasvu näkyy hinnoissa: kalleimpien majoituskohteiden vuorokausihinnat voivat nousta 3 000–4 000 euroon, ja Hilla Villasin mukaan keskimääräinen luksusloma maksaa noin 10 000 euroa. Rovaniemi säilyttää asemansa suosituimpana kohteena, mutta matkailijamäärät kasvavat myös Inarin, Saariselän, Kemi-Tornion ja Pelkosenniemen alueilla.",
+  "created_at": "2026-12-28T11:09:55Z",
+  "date": "2026-12-28",
+  "time": "12:00",
+  "published_at": "2026-12-28T12:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_ba6f7e94.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3291676532&src=rss",
+      "text": "Lapin lomahinnoissa ei ole enää tolkkua – yhdestä yöstä pulitetaan jopa 4 000 euroa\nLumisista maisemista, revontulista ja joulupukin tapaamisesta haaveilevat matkailijat ovat valmiita pulittamaan Lapin-lomastaan hurjia summia.\nKalleimpien majoituskohteiden vuorokausihinta saattaa nousta peräti 3 000–4 000 euroon.\nLapin matkailualalle ennustetaan jälleen ennätyksellistä talvea, uutisoi Verkkouutiset Kauppalehden tietoihin pohjautuen. Vilkkaasta sesongista kielivät niin myytyjen matkojen määrä kuin uudet lentoyhteydetkin.\nTuristit jättäneet Lappiin miljardin\nLapissa lomailleet matkailijat ovat käyttäneet viimeisten 12 kuukauden aikana yhteensä miljardi euroa majoitukseen, ravintoloihin, ostoksiin, liikkumiseen ja erilaisiin elämyksiin.\nTalvisesonki on Suomen matkailualalle erityisen tuottoisa, sillä Lapin halutuista elämyksistä ollaan valmiita maksamaan huomattavasti enemmän kuin kesäisistä aktiviteeteista.\nRovaniemi pitää edelleen pintansa Lapin suosituimpana matkailukohteena. Matkailijamäärät ovat kasvaneet myös Inarin ja Saariselän alueella, Kemi-Tornion seudulla sekä Pelkosenniemellä.\nLomamatkaan uppoaa helposti kymppitonni\nLuksushuviloita välittävän Hilla Villasin toimitusjohtajan Heikki Veijolan mukaan kaikkein arvokkaimmissa majoituskohteissa yhden yön hinta kohoaa jopa tuhansiin euroihin.\nVarakkaiden turistien rahankäyttö ei suinkaan jää pelkkään majoitukseen, sillä myös erilaisiin aktiviteetteihin ja elämyksiin uppoaa sievoisia summia.\nHilla Villasin perustajaosakkaan ja osakestrategin Jukka Oksaharjun mukaan kyse on keskimäärin 10 000 euron lomamatkoista.\nOksaharju näkeekin Lapin luksusmatkailussa merkittävän vientivaltin Suomelle.\nLähde: Verkkouutiset",
+      "original_title": "Lapin lomahinnoissa ei ole enää tolkkua – yhdestä yöstä pulitetaan jopa 4 000 euroa (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-28_ba6f7e94.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti matkailun hintakehityksestä ja tilastoista viitaten lähteisiin ja asiantuntijoiden kommentteihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti matkailun hintakehityksestä ja tilastoista viitaten lähteisiin ja asiantuntijoiden kommentteihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Lapland (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Lapland_(Finland)"
+      },
+      {
+        "title": "Rovaniemi",
+        "url": "https://en.wikipedia.org/wiki/Rovaniemi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kalleimpien majoituskohteiden vuorokausihinta voi olla 3 000–4 000 euroa.",
+        "Matkailijat ovat käyttäneet Lapissa viimeisten 12 kuukauden aikana yhteensä miljardi euroa.",
+        "Rovaniemi on Lapin suosituin matkailukohde.",
+        "Matkailijamäärät ovat kasvaneet Inarin ja Saariselän alueella, Kemi-Tornion seudulla sekä Pelkosenniemellä.",
+        "Luksusmatkailun lomamatkojen hinta on Jukka Oksaharjun mukaan keskimäärin 10 000 euroa."
+      ],
+      "queries": [
+        "Lapin kalleimpien majoituskohteiden vuorokausihinnat",
+        "Lapin matkailun kulutus viimeiset 12 kuukautta",
+        "Rovaniemi Lapin suosituin matkailukohde",
+        "matkailijamäärien kasvu Inari Saariselkä Kemi-Tornio Pelkosenniemi",
+        "Jukka Oksaharju luksusmatkailun lomamatkojen hinta"
+      ],
+      "results": [
+        {
+          "title": "Lapin lomahinnoissa ei ole enää tolkkua – yhdestä yöstä ...",
+          "url": "https://www.viikonloppu.com/lapin-lomahinnoissa-ei-ole-enaa-tolkkua-yhdesta-yosta-pulitetaan-jopa-4-000-euroa/",
+          "snippet": "11 hours ago · Lumisista maisemista, revontulista ja joulupukin tapaamisesta haaveilevat matkailijat ovat valmiita pulittamaan Lapin-lomastaan hurjia summia. Kalleimpien majoituskohteiden vuorokausihinta saattaa nousta peräti 3 000–4 000 euroon. Lapin matkailualalle ennustetaan jälleen ennätyksellistä talvea, uutisoi Verkkouutiset Kauppalehden tietoihin pohjautuen. Vilkkaasta sesongista kielivät niin ..."
+        },
+        {
+          "title": "Kaleva | Lapin majoituskohteiden vuorokausihinnat lähtevät ...",
+          "url": "https://www.instagram.com/reel/DdUF2UkjFxU/",
+          "snippet": "Katso Lapin majoitushintoja jutusta, linkki biossa. Toimittaja: Niina Niemelä Video: Jussi Leinonen Postaus julkaistu 15.9. klo 19.\"."
+        },
+        {
+          "title": "Lapin majoituskohteiden vuorokausihinnat lähtevät huimaan ...",
+          "url": "https://www.tiktok.com/@kaleva_fi/video/7685792667694927137",
+          "snippet": "Lapin majoituskohteiden vuorokausihinnat lähtevät huimaan nousuun loppuvuotta kohti. Vertasimme yrityksien tarjoamien majoituskohteiden hintoja Booking.com -sivustolla. Vertailussa huomioitiin vain yritysten tarjonnassa olevia kohteita."
+        },
+        {
+          "title": "Majoitushinnat ja varaukset - Koirametsä Suontaust",
+          "url": "https://suontaust.fi/majoitushinnat-ja-varaukset/",
+          "snippet": "Majoitusvuorokausi alkaa klo 15 ja päättyy kello 12. Majoittujat tuovat liinavaatteet itse ja hoitavat siivouksen, näitä palveluja ei ole varattavissa. Kun varaat mökin 1-6 henkilölle 1-6 vuorokaudeksi, voit tehdä varauksen suoraan varauskalenterin kautta. Suontausahon mökki, vuorokausihinnat 1.5.-31.8. Ma-pe 90 € / vrk Pe-su 100 ..."
+        },
+        {
+          "title": "Mökkihinnasto 2026–2027 - Tunturioravat",
+          "url": "https://tunturioravat.fi/hinnasto/",
+          "snippet": "Apr 18, 2026 · Tunturioravien hirsimajojen viikko- ja vuorokausihinnat."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee lähes sanasta sanaan väitteitä kalleimmista majoitusyinnoista (3 000–4 000 €/yö), ennustetusta ennätystalvesta sekä Verkkouutisten ja Kauppalehden roolista tiedonlähteinä.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta Lähde 4 osoittaa, että hinnat vaihtelevat rajusti (esim. 90–100 €/yö), mikä antaa kontekstia sille, että kalliit hinnat koskevat vain luksussegmenttiä.\n3. **Puutteet:** Muut lähteet eivät vahvista artikkelin väitteitä miljardin euron kulutuksesta, Rovaniemen tai muiden alueiden suosiosta tai Hilla Villasin henkilöiden (Veijola ja Oksaharju) kommentteja. Nämä tiedot löytyvät vain alkuperäisestä tekstistä.\n4. **Yhtenevyys:** Lähteet 1 ja 3 keskittyvät hintojen nousuun, kun taas lähteet 4 ja 5 ovat yksittäisten yritysten hinnastoja. Ne eivät ole ristiriidassa, vaan kuvaavat eri puolia markkinasta.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä sen pääväitteet on vahvistettu (Lähde 1). Se on kuitenkin luonteeltaan uutiskooste, joka nojaa vahvasti yhteen pääasialliseen lähteeseen (Verkkouutiset)."
+    }
+  }
+}
