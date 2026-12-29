@@ -1,0 +1,21 @@
+Lähde: highfiviihde
+Päivä: 2026-12-29
+Kello: 22:05
+Linkki: https://high.fi/rd.cfm?rid=1048&sid=3292174221&src=rss
+Otsikko: Hakkeri vei Googlen Gemini-mallien koodia jouluna: pitääkö käyttäjän huolestua? (Findance)
+
+viihde /
+Hakkeri vei Googlen Gemini-mallien koodia jouluna: pitääkö käyttäjän huolestua?
+Tuntematon hyökkääjä murtautui Googlen testiympäristöön aattona ja joulupäivänä. Mukaan lähti kahden uuden Gemini-mallin koodia. Googlen mukaan Geminin käyttäjien tiedot ovat turvassa, mutta yhtiö ei ole kertonut, varastettiinko myös mallien arvokkain osa.
+Google kertoi murrosta tiistaina. Hyökkääjä käytti hyväkseen haavoittuvuutta, joka liittyi yhtiön työntekijän tunnuksiin. Sen avulla hän pääsi erilliseen pilvipalvelussa toimivaan testiympäristöön ja kopioi Gemini 4 Hydrogen- ja Gemini 4 Carbon -mallien koodia.
+Käyttäjän tietoihin ei Googlen mukaan päästy
+Google ei ole löytänyt merkkejä siitä, että murtautuja olisi nähnyt asiakkaiden tai käyttäjien tietoja tai mallien koulutusaineistoa. Mallejakaan ei yhtiön mukaan ole peukaloitu, eikä sisäpiiriläisen osuudesta ole viitteitä. Palvelut toimivat normaalisti.
+Nykytiedon valossa Geminin käyttäjän ei tarvitse huolestua keskustelujensa vuotamisesta. Arvio perustuu yhtiön omaan selvitykseen, ja tutkinta jatkuu viranomaisten kanssa.
+Hydrogen on nopea arkimalli, jota käytetään muun muassa Googlen haussa. Carbon on Gemini 4 -sarjan tehokkain malli vaativiin tehtäviin.
+Avoin kysymys koskee mallien painoja
+Tekoälymallin koodi kertoo, miten malli on rakennettu. Painot ovat koulutuksessa syntyneitä lukuja, joiden varassa malli vastaa. Painot ja riittävän laskentatehon hankkinut voisi ajaa mallista omaa kopiotaan.
+Google ei heti vastannut Reutersin kysymykseen siitä, veikö hakkeri myös painot. Tietoturvayhtiö SentinelOnen tutkija Juan Andrés Guerrero-Saade pitää eroa ratkaisevana. Jos varas sai vain mallin käyttämiseen tarvittavaa ohjelmistoa, tapaus ”ei ole kovin huolestuttava”. Painoja hän kutsuu tekoälyalan kruununjalokiviksi.
+Google ei ole ainoa kohde
+Googlen mukaan sen ja muiden tekoäly-yhtiöiden malleja on yritetty viedä ja kopioida useaan otteeseen. ”Nopeasti liikkuvien vastustajien torjuminen vaatii yhteistä puolustusta, kun kohteena ovat johtavat tekoäly-yhtiöt”, kirjoittavat Googlen tietoturvajohtajat Heather Adkins ja Chris Betz.
+Ranskalainen Mistral kertoi vain kaksi päivää aiemmin omasta tietoturvaloukkauksestaan, joka tapahtui marraskuussa. Tapausten välillä ei tiedetä olevan yhteyttä.
+Hyökkääjän henkilöllisyys ei ole tiedossa. Google on sulkenut hänen pääsynsä testiympäristöön.

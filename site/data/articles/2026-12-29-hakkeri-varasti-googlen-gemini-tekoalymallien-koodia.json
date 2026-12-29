@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-hakkeri-varasti-googlen-gemini-tekoalymallien-koodia",
+  "title": "Hakkeri varasti Googlen Gemini-tekoälymallien koodia joulun pyhinä",
+  "summary": "Tuntematon hyökkääjä murtautui Googlen pilvipalvelun testiympäristöön jouluaattona ja joulupäivänä hyödyntäen työntekijän tunnuksia. Murron seurauksena Gemini 4 Hydrogen- ja Gemini 4 Carbon -mallien koodia kopioitiin, mutta Googlen mukaan käyttäjien tiedot, keskustelut ja koulutusaineistot ovat turvassa. Yhtiö ei ole vahvistanut, oliko hyökkääjä päässyt käsiksi mallien kriittisimpiin osiin eli painoihin, joiden avulla mallista voisi ajaa oman kopion. Tapaus on osa laajempaa tekoäly-yhtiöihin kohdistuvaa hyökkäystrendiä, ja Googlen tutkinta jatkuu viranomaisten kanssa.",
+  "created_at": "2026-12-29T21:07:02Z",
+  "date": "2026-12-29",
+  "time": "22:05",
+  "published_at": "2026-12-29T22:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-29_25fd769c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-29",
+      "time": "22:05",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3292174221&src=rss",
+      "text": "viihde /\nHakkeri vei Googlen Gemini-mallien koodia jouluna: pitääkö käyttäjän huolestua?\nTuntematon hyökkääjä murtautui Googlen testiympäristöön aattona ja joulupäivänä. Mukaan lähti kahden uuden Gemini-mallin koodia. Googlen mukaan Geminin käyttäjien tiedot ovat turvassa, mutta yhtiö ei ole kertonut, varastettiinko myös mallien arvokkain osa.\nGoogle kertoi murrosta tiistaina. Hyökkääjä käytti hyväkseen haavoittuvuutta, joka liittyi yhtiön työntekijän tunnuksiin. Sen avulla hän pääsi erilliseen pilvipalvelussa toimivaan testiympäristöön ja kopioi Gemini 4 Hydrogen- ja Gemini 4 Carbon -mallien koodia.\nKäyttäjän tietoihin ei Googlen mukaan päästy\nGoogle ei ole löytänyt merkkejä siitä, että murtautuja olisi nähnyt asiakkaiden tai käyttäjien tietoja tai mallien koulutusaineistoa. Mallejakaan ei yhtiön mukaan ole peukaloitu, eikä sisäpiiriläisen osuudesta ole viitteitä. Palvelut toimivat normaalisti.\nNykytiedon valossa Geminin käyttäjän ei tarvitse huolestua keskustelujensa vuotamisesta. Arvio perustuu yhtiön omaan selvitykseen, ja tutkinta jatkuu viranomaisten kanssa.\nHydrogen on nopea arkimalli, jota käytetään muun muassa Googlen haussa. Carbon on Gemini 4 -sarjan tehokkain malli vaativiin tehtäviin.\nAvoin kysymys koskee mallien painoja\nTekoälymallin koodi kertoo, miten malli on rakennettu. Painot ovat koulutuksessa syntyneitä lukuja, joiden varassa malli vastaa. Painot ja riittävän laskentatehon hankkinut voisi ajaa mallista omaa kopiotaan.\nGoogle ei heti vastannut Reutersin kysymykseen siitä, veikö hakkeri myös painot. Tietoturvayhtiö SentinelOnen tutkija Juan Andrés Guerrero-Saade pitää eroa ratkaisevana. Jos varas sai vain mallin käyttämiseen tarvittavaa ohjelmistoa, tapaus ”ei ole kovin huolestuttava”. Painoja hän kutsuu tekoälyalan kruununjalokiviksi.\nGoogle ei ole ainoa kohde\nGooglen mukaan sen ja muiden tekoäly-yhtiöiden malleja on yritetty viedä ja kopioida useaan otteeseen. ”Nopeasti liikkuvien vastustajien torjuminen vaatii yhteistä puolustusta, kun kohteena ovat johtavat tekoäly-yhtiöt”, kirjoittavat Googlen tietoturvajohtajat Heather Adkins ja Chris Betz.\nRanskalainen Mistral kertoi vain kaksi päivää aiemmin omasta tietoturvaloukkauksestaan, joka tapahtui marraskuussa. Tapausten välillä ei tiedetä olevan yhteyttä.\nHyökkääjän henkilöllisyys ei ole tiedossa. Google on sulkenut hänen pääsynsä testiympäristöön.",
+      "original_title": "Hakkeri vei Googlen Gemini-mallien koodia jouluna: pitääkö käyttäjän huolestua? (Findance)",
+      "file": "highfiviihde_2026-12-29_25fd769c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Artikkeli raportoi faktat murrosta, mutta sisältää asiantuntijan tulkintaa ja taustoittavaa analyysia koodin ja painojen välisestä merkityksestä.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Artikkeli raportoi faktat murrosta, mutta sisältää asiantuntijan tulkintaa ja taustoittavaa analyysia koodin ja painojen välisestä merkityksestä."
+    },
+    "wikipedia": [
+      {
+        "title": "Google",
+        "url": "https://en.wikipedia.org/wiki/Google"
+      },
+      {
+        "title": "Gemini",
+        "url": "https://en.wikipedia.org/wiki/Gemini"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tuntematon hyökkääjä murtautui Googlen testiympäristöön aattona ja joulupäivänä.",
+        "Hyökkääjä kopioi Gemini 4 Hydrogen- ja Gemini 4 Carbon -mallien koodia.",
+        "Hyökkääjä käytti hyväkseen haavoittuvuutta, joka liittyi Googlen työntekijän tunnuksiin.",
+        "Googlen mukaan asiakkaiden tai käyttäjien tietoihin tai mallien koulutusaineistoon ei päästy.",
+        "Google kertoi murrosta tiistaina."
+      ],
+      "queries": [
+        "Google test environment breach Christmas 2024",
+        "Gemini 4 Hydrogen Carbon code leak",
+        "Google employee credential vulnerability breach",
+        "Google Gemini 4 data breach impact",
+        "Google security breach announcement Tuesday"
+      ],
+      "results": [
+        {
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "snippet": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.Our security teams blocked the attacker's access to the testing ..."
+        },
+        {
+          "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "snippet": "The tech company said on Tuesday that a hacker broke into a testing environment hosting its Gemini models on Christmas Eve and Christmas Day."
+        },
+        {
+          "title": "Google Discloses Christmas Breach That Exposed Gemini 4 Model Code",
+          "url": "https://thetechnews.com/story/google-discloses-gemini-4-testing-environment-code-breach",
+          "snippet": "Google confirmed an attacker exploited an employee credential vulnerability on December 24 and 25 to exfiltrate code from Gemini 4 Hydrogen and Gemini 4 Carbon in a testing environment."
+        },
+        {
+          "title": "Google AI Model Code Stolen in Christmas Hack - Business Insider",
+          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12?op=1",
+          "snippet": "When all was quiet on Christmas Eve, Google says a hacker broke in and made away with some of its AI model code. The tech giant disclosed on Tuesday that the unknown intruder \"exploited a ..."
+        },
+        {
+          "title": "Google Confirms Gemini 4 Code Theft in Breach - Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/google-confirms-gemini-4-hydrogen-carbon-code-breach.html",
+          "snippet": "Alphabet confirms a holiday breach exposed Gemini 4 Hydrogen and Carbon code from a cloud test setup, with user data untouched."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\nLähteet tukevat lähes kaikkia keskeisiä väitteitä: hyökkäys tapahtui jouluaattona ja joulupäivänä, kohteena oli erillinen pilvipohjainen testiympäristö, hyökkääjä käytti työntekijän tunnuksia ja vei Gemini 4 Hydrogen- sekä Carbon-mallien koodia. Myös Googlen ilmoitus käyttäjätietojen turvallisuudesta ja tiedotus tiistaina vahvistuvat.\n\n**2. Ristiriidat:**\nRistiriitoja ei löytynyt.\n\n**3. Puuttuvat tiedot:**\nAlkuperäinen artikkeli on yksityiskohtaisempi kuin annetut katkelmat. Se mainitsee Reutersin kysymykset painoista, SentinelOne-tutkijan analyysin, Mistralin tietoturvaloukkauksen sekä Googlen tietoturvajohtajien nimet. Nämä eivät käy ilmi lyhyistä lähdekatkelmista, mutta eivät myöskään ole niiden kanssa ristiriidassa.\n\n**4. Lähteiden yhtenevyys:**\nKaikki viisi lähdettä ovat keskenään täysin yhteneviä tapahtumien kulun ja yksityiskohtien suhteen.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on **erittäin luotettava**. Se toistaa tarkasti lähteiden vahvistamat faktat ja täydentää uutista asiantuntijakommentoinnilla ja kontekstilla, jotka ovat tyypillisiä laajemmille uutisraporteille."
+    }
+  }
+}

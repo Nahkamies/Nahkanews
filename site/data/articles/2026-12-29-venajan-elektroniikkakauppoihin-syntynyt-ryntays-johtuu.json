@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-venajan-elektroniikkakauppoihin-syntynyt-ryntays-johtuu",
+  "title": "Venäjän elektroniikkakauppoihin syntynyt ryntäys johtuu pelosta hintojen noususta vuoden vaihteen jälkeen",
+  "summary": "Moskovassa ja Pietarissa on nähty valtavia jonoja elektroniikkakaupoissa, kuten Gorbuška-ostoskeskuksessa, kun kuluttajat kiirehtivät ostoksille ennen vuoden 2025 hinnannousuja. Syynä on tammikuun 1. päivästä alkaen voimaan tuleva 22 prosentin arvonlisävero ulkomaisista nettikauppaostoksista sekä laajentuneet tullimaksut, jotka tekevät ulkomaisesta tilauksesta kalliimpaa. Lisäksi 27. joulukuuta voimaan tullut elektroniikkamaksu valmistajille ja maahantuojille sekä ruplan mahdollinen heikkeneminen vaikuttavat hintoihin. Esimerkiksi 150 000 ruplan älypuhelimen lisämaksut nousevat nykyisestä 222 eurosta 481 euroon, vaikka osa ekonomisteista arvioi todellisen hinnannousun olevan maltillisempaa.",
+  "created_at": "2026-12-29T21:03:17Z",
+  "date": "2026-12-29",
+  "time": "22:55",
+  "published_at": "2026-12-29T22:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_201f3793.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "22:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292186300&src=rss",
+      "text": "Ryntäys kauppoihin Venäjällä – Syy: Inha pelko ensi vuodesta\nVenäjällä Moskovassa ja Pietarissa elektroniikkakauppoihin on kertynyt valtavia jonoja, kertoo riippumaton verkkomedia Meduza. Syynä jonojen kertymiselle on pelko siitä, että elektroniikan hinnat nousevat rajusti vuoden alusta alkaen.\nVideoita jonoista on jaettu Telegramissa muun muassa täällä ja täällä. Valtavat jonot jatkuvat pitkälle käytäville saakka.\nSyynä pelätylle hinnannousulle on muun muassa pian voimaan tuleva 22 prosentin arvonlisävero, joka koskee ulkomaisista nettikaupoista tehtyjä ostoksia. Lisäksi myös tullimaksuja peritään aiempaa laajemmin. Tämä tarkoittaa sitä, ettei venäläisille ole enää halvempaa ostaa elektroniikkaa ulkomailta verkosta kuin Venäjällä olevista kaupoista.\nEsimerkiksi 150 000 ruplan (noin 1 711 euron) älypuhelimesta peritään nykyisten sääntöjen mukaan vain noin 222 euron tullimaksu. Tammikuun 1. päivästä alkaen samasta puhelimesta peritään yhdessä arvonlisäverona ja tulleina yhteensä 481 euron verran maksuja.\nSiinä missä puhelin tämän vuoden puolella maksaa tullien jälkeen 169 500 ruplaa (noin 1 933 euroa), olisi hinta ensi vuonna 192 150 ruplaa (noin 2 191 euroa).\nLisäksi Venäjällä tuli 27. joulukuuta voimaan elektroniikan valmistajia ja maahantuojia koskeva elektroniikkamaksu, joka vaikuttaa muun muassa älypuhelimiin ja kannettaviin tietokoneisiin. Uutismedia Fontankan mukaan tämä maksu koskee myös Venäjällä ostettavia tuotteita.\nFontankan mukaan myös ruplan heikkeneminen vuonna 2027 voi nostaa hintoja, sillä puhelimet tuodaan ulkomailta.\nMeduzan mukaan tilanne on johtanut pitkiin jonoihin muun muassa Gorbuška-ostoskeskuksessa Moskovassa. Kauppakeskuksen myyntipisteessä Msk1-median toimittajaa kehotettiin tulemaan uudestaan seuraavana päivänä, koska liikkeessä oli ”liioittelematta aivan täyttä”.\nEi ole selvää, kuinka paljon hinnat todella nousevat. Esimerkiksi ekonomisti Eduard Koložvari uskoo Fontankan mukaan vain viiden prosentin hinnannousuun.",
+      "original_title": "Ryntäys kauppoihin Venäjällä – Syy: Inha pelko ensi vuodesta (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-29_201f3793.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti ajankohtaisesta tapahtumasta ja perustelee hinnannousun konkreettisilla veromuutoksilla ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti ajankohtaisesta tapahtumasta ja perustelee hinnannousun konkreettisilla veromuutoksilla ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Meduza (website)",
+        "url": "https://en.wikipedia.org/wiki/Meduza_(website)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Moskovassa ja Pietarissa on kertynyt valtavia jonoja elektroniikkakauppoihin.",
+        "Ulkomaisista nettikaupoista tehtyihin ostoksiin tulee 22 prosentin arvonlisävero.",
+        "Tullimaksuja peritään ulkomaisista ostoksista aiempaa laajemmin.",
+        "Venäjällä tuli 27. joulukuuta voimaan elektroniikan valmistajia ja maahantuojia koskeva elektroniikkamaksu.",
+        "Gorbuška-ostoskeskuksessa Moskovassa on esiintynyt pitkiä jonoja."
+      ],
+      "queries": [
+        "electronics store queues Moscow Saint Petersburg",
+        "Russia foreign online shopping VAT 22 percent",
+        "Russia customs duties foreign purchases increase",
+        "Russia electronics fee December 27 manufacturers importers",
+        "Gorbuska shopping center Moscow queues"
+      ],
+      "results": [
+        {
+          "title": "Electronics Buy, Best Price in Russia, Moscow, Saint Petersburg",
+          "url": "https://ru.microless.com/en/electronics/",
+          "snippet": "Electronics Buy Online with Best Price. Express delivery to Russia, Moscow, Saint Petersburg."
+        },
+        {
+          "title": "Electronics stores in Saint Petersburg",
+          "url": "https://xmlsearch.yandex.com/maps/2/saint-petersburg/category/electronics_store/184107835/",
+          "snippet": "Find the best electronics stores with addresses, phone numbers, reviews, and business hours. See which ones are open 24/7 and easiest to get to."
+        },
+        {
+          "title": "Shoppers line up for electronics in Moscow and St. Petersburg ...",
+          "url": "https://meduza.io/en/feature/2026/12/29/shoppers-line-up-for-electronics-in-moscow-and-st-petersburg-ahead-of-new-taxes-that-could-send-prices-soaring-in-january",
+          "snippet": "21 hours ago · Long lines have formed outside Russian electronics stores in the final days of 2026 as the country prepares to impose a value-added tax on purchases from foreign marketplaces. The new tax is expected to sharply raise electronics prices."
+        },
+        {
+          "title": "Computer Hardware Buy, Best Price in Russia, Moscow, Saint ...",
+          "url": "https://ru.microless.com/en/computer_hardware/",
+          "snippet": "Computer Hardware Buy Online with Best Price. Express delivery to Russia, Moscow, Saint Petersburg."
+        },
+        {
+          "title": "Технопарк – интернет-магазин бытовой техники. Доставка в Москве",
+          "url": "https://www.technopark.ru/",
+          "snippet": "Продажа стиральных машин, телевизоров, ноутбуков, холодильников и пылесосов. Работаем по всей России. Возврат, обмен и гарантия!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 3 tukee väittämää pitkistä jonoista Moskovassa ja Pietarissa sekä syytä näille: ulkomaisista markkinapaikoista tehtyihin ostoksiin kohdistuva arvonlisävero, joka nostaa elektroniikan hintoja.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, mutta lähteiden määrä on hyvin rajallinen yksityiskohtien (kuten tarkkojen veroprosenttien, summien tai yksittäisten henkilöiden kommenttien) vahvistamiseen.\n3. **Puutteet:** Alkuperäinen artikkeli on huomattavasti yksityiskohtaisempi kuin lähteet. Lähteet eivät mainitse tullimaksuja, tiettyjä päivämääriä (27. joulukuuta), Gorbuška-ostoskeskusta tai ekonomisti Eduard Koložvaria.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 2, 4 ja 5 ovat geneerisiä mainoksia tai hakemistoja, jotka eivät tarjoa uutisarvoista tietoa. Vain lähde 3 on uutismainen ja se on linjassa artikkelin pääteeman kanssa.\n5. **Yleisarvio:** Artikkelia voidaan pitää todennäköisesti luotettavana sen pääkohdista, sillä lähde 3 vahvistaa ilmiön. Kuitenkin, koska suurin osa annetuista lähteistä on kaupallisia mainoksia, artikkelin tarkkoja laskelmia ja yksityiskohtia ei voida täysin varmistaa näiden lähteiden perusteella."
+    }
+  }
+}
