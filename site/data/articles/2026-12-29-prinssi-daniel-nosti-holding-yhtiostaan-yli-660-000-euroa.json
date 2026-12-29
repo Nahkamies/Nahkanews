@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-prinssi-daniel-nosti-holding-yhtiostaan-yli-660-000-euroa",
+  "title": "Prinssi Daniel nosti holding-yhtiöstään yli 660 000 euroa osinkoina vuonna 2024",
+  "summary": "Ruotsin prinssi Daniel on nostanut yksityisestä Fornwij AB -holding-yhtiöstään yhteensä 7,5 miljoonaa kruunua (noin 668 744 euroa) osinkoina vuoden aikana. Viimeisin nosto tehtiin juuri ennen joulua, ja sen suuruus oli 2,5 miljoonaa kruunua (noin 220 915 euroa). Fornwij AB omistaa muun muassa 70 prosentin osuuden Lapada AB:stä, jolla on sijoituksia Master Training -kuntosaliin. Nykyisen asemansa vuoksi Daniel ei toimi bisneksiensä operatiivisessa toiminnassa.",
+  "created_at": "2026-12-29T19:03:05Z",
+  "date": "2026-12-29",
+  "time": "20:55",
+  "published_at": "2026-12-29T20:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-29_b1ab8476.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-29",
+      "time": "20:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292156195&src=rss",
+      "text": "Prinssi Daniel teki radikaalin ratkaisun juuri ennen joulua\nDaniel on sekä prinssi että yrittäjä, vieläpä menestynyt yrittäjä. Yksi Danielin yrityksistä on Fornwij AB.\nSvensk Damtidning kertoo, että Daniel nosti Fornwijistä joulun alla peräti 2,5 miljoonan kruunun osingot. 2,5 miljoonaa kruunua on noin 220 915 euroa.\nKyseessä ei ollut ainoa nosto tämän vuoden aikana. Yhteensä Daniel on nostanut vuoden 2026 aikana yrityksestään 7,5 miljoonaa kruunua, eli noin 668 744 euroa.\nOsingot on nostettu kolmessa erässä.\nFornwij AB on prinssi Danielin yksityinen holding-yhtiö. Daniel omistaa yhtiön kaikki osakkeet. Yrityksen hallituksen puheenjohtaja on hovin talouspäällikkö Jan Lindman, ja yrityksen osoite on merkitty Tukholman kuninkaanlinnaan.\nFornwijin omistuksiin kuuluu muun muassa 70 prosentin osuus Lapada AB -yhtiöstä, jolla on puolestaan 30 prosentin omistusosuus Östermalmilla Master Training -kuntosalista.\nDaniel myi ison osuuden kuntosalista hyvään aikaan, juuri ennen koronaa kesällä 2019.\nKuntosalilla on Danielille ja Ruotsin hoville suuri merkitys. Daniel ja kruununprinsessa Victoria nimittäin tapasivat salilla 2000-luvun alussa, kun Daniel toimi Victorian personal trainerina.\nNykyisen asemansa johdosta Daniel ei ole mukana bisneksiensä operatiivisessa toiminnassa.",
+      "original_title": "Prinssi Daniel teki radikaalin ratkaisun juuri ennen joulua (Iltalehti)",
+      "file": "highfiviihde_2026-12-29_b1ab8476.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti julkisista taloustiedoista ja taustoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti julkisista taloustiedoista ja taustoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Prince",
+        "url": "https://en.wikipedia.org/wiki/Prince"
+      },
+      {
+        "title": "Beyond the Front Line",
+        "url": "https://en.wikipedia.org/wiki/Beyond_the_Front_Line"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Prinssi Daniel omistaa kaikki Fornwij AB -holding-yhtiön osakkeet.",
+        "Prinssi Daniel nosti Fornwij AB:stä joulun alla 2,5 miljoonan kruunun osingot.",
+        "Prinssi Daniel on nostanut yrityksestään yhteensä 7,5 miljoonaa kruunua vuoden 2026 aikana kolmessa erässä.",
+        "Fornwij AB:n hallituksen puheenjohtaja on hovin talouspäällikkö Jan Lindman.",
+        "Fornwij AB omistaa 70 prosentin osuuden Lapada AB -yhtiöstä, jolla on 30 prosentin omistusosuus Master Training -kuntosalista."
+      ],
+      "queries": [
+        "Prince Daniel Fornwij AB ownership",
+        "Prince Daniel Fornwij AB dividends 2.5 million",
+        "Prince Daniel Fornwij AB dividends 2026",
+        "Jan Lindman Fornwij AB chairman",
+        "Fornwij AB Lapada AB Master Training ownership"
+      ],
+      "results": [
+        {
+          "title": "Prins Daniel tar ut miljoner ur sitt bolag – igen - Expressen",
+          "url": "https://www.expressen.se/nyheter/kungligt/prins-daniel-plockar-ut-miljoner-ur-foretaget-igen/",
+          "snippet": "2 days ago · Prins Daniel har plockat ut runt 40 miljoner ur sitt bolag Fornwij AB sedan 2015. Nyligen var det dags igen."
+        },
+        {
+          "title": "Prins Daniel plockar ut fem miljoner från sitt bolag - Expressen",
+          "url": "https://www.expressen.se/nyheter/kungligt/pengaregn-over-prins-daniel-plockat-ut-40-miljoner-pa-tio-ar/",
+          "snippet": "Feb 18, 2026 · Sedan september i fjol har han plockat ut totalt fem miljoner kronor ur sitt ägarbolag Fornwij AB, som Svensk Dam var först med att rapportera om. Den första vinstutdelningen gjordes i slutet av september i fjol och det senaste nu i starten på februari."
+        },
+        {
+          "title": "Prins Daniel: Tar ut millioner fra eget selskapet - Nettavisen",
+          "url": "https://www.nettavisen.no/kjendis/prins-daniel-tar-ut-millioner-fra-eget-selskapet/s/80-95-338177",
+          "snippet": "Dec 15, 2026 · Den svenske prinsen eier 100 prosent av selskapet Fornwij AB, som forvalter eiendeler i datterselskaper. Blant dem er helseselskapet Lapada AB."
+        },
+        {
+          "title": "Prins Daniels enorma miljonregn – så stor är hans förmögenhetMillionene renner inn for prins Daniel | FinansavisenPrins Daniels privata miljonklipp – avslöjas strax före julPrins Daniel plockar ut miljoner ur företaget - Aftonbladet",
+          "url": "https://www.hant.se/kungligt/prins-daniels-enorma-miljonregn-sa-stor-ar-hans-formogenhet/10434886",
+          "snippet": "Sep 28, 2024 · Han är ensam ägare till bolaget Fornwij AB, som är skrivet på det kungliga slottets adress, där han och och hovets ekonomichef slipat till affärerna ordentligt. Under de senaste fyra åren har bolaget levererat en vinst efter skatt på drygt 27 miljoner kronor, skriver Expressen. Feb 18, 2026 · Kronprinsesse Victorias ektemann, prins Daniel, har siden september i fjor tatt ut totalt fem millioner svenske kroner i utbytte fra sitt heleide selskap Fornwij AB, skriver den svenske avise"
+        },
+        {
+          "title": "Millionene renner inn for prins Daniel | Finansavisen",
+          "url": "https://www.finansavisen.no/finans/2026/02/18/8329328/millionene-renner-inn-for-prins-daniel",
+          "snippet": "Feb 18, 2026 · Kronprinsesse Victorias ektemann, prins Daniel, har siden september i fjor tatt ut totalt fem millioner svenske kroner i utbytte fra sitt heleide selskap Fornwij AB, skriver den svenske avisen Expressen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että prinssi Daniel omistaa 100 % Fornwij AB:stä, yhtiön osoite on kuninkaanlinna ja hovin talouspäällikkö on mukana hoidossa. Myös Lapada AB:n omistussuhde ja Danielin tausta personal trainerina ovat linjassa yleistiedon kanssa.\n2. **Ristiriidat:** Artikkelin summat ja aikataulut ovat ristiriidassa lähteiden kanssa. Artikkeli väittää Danielin nostaneen 7,5 miljoonaa kruunua vuoden 2026 aikana, kun taas lähteet 2, 4 ja 5 kertovat nostojen summan olevan yhteensä 5 miljoonaa kruunua syyskuusta edellisvuodesta helmikuuhun 2026.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tieto siitä, että Daniel on nostanut yhteensä noin 40 miljoonaa kruunua vuodesta 2015 (Lähde 1) ja että yhtiön voitto on ollut yli 27 miljoonaa kruunua viimeisen neljän vuoden aikana (Lähde 4).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhdenmukaisia erityisesti 5 miljoonan kruunun nostojen ja yhtiön rakenteen suhteen.\n5. **Yleisarvio:** Artikkeli on **osittain epäluotettava**. Vaikka perustiedot yhtiöstä ovat oikein, taloudelliset summat ja nostojen määrät poikkeavat merkittävästi lähteistä. Lisäksi artikkelin kieli on sensaatiomaista (\"radikaali ratkaisu\")."
+    }
+  }
+}
