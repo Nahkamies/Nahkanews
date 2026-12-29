@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-ukraina-tavoittelee-venajan-sotilaallisen-potentiaalin",
+  "title": "Ukraina tavoittelee Venäjän sotilaallisen potentiaalin nollaamista Krimillä ensi vuoden aikana",
+  "summary": "Ukrainan droonijoukkojen komentaja Robert Brovdi kertoo Kiovassa, että viime kuukausien iskut ovat merkittävästi heikentäneet Venäjän sotilaallista potentiaalia miehitetyssä Krimissä. Ukrainan tavoitteena on vähentää Venäjän toimintamahdollisuudet alueella nollaan ensi vuoden aikana. Brovdi totesi samalla, että SpaceX:n Starshield-palvelun rajoitukset ovat heikentäneet operaatioita, vaikka ne eivät olekaan suuri ongelma, ja kehotti Naton jäsenmaita vahvistamaan drooni- ja ilmapuolustusvalmiuksiaan.",
+  "created_at": "2026-12-29T15:04:12Z",
+  "date": "2026-12-29",
+  "time": "16:50",
+  "published_at": "2026-12-29T16:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_3b7d8979.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "16:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292095212&src=rss",
+      "text": "Ukraina kertoo heikentäneensä iskuillaan Venäjän joukkojen toimintamahdollisuuksia Krimillä.\nUkrainan viime kuukausina suorittamat iskut venäläisiä joukkoja vastaan ovat ”merkittävästi heikentäneet” Venäjän miehittämän Krimin sotilaallista potentiaalia.\nAsiasta kertoo Ukrainan droonijoukkojen komentaja Robert Brovdi. Komentajan mukaan iskujen tavoitteena on vähentää Venäjän sotilaallinen potentiaali Krimillä nollaan ensi vuoden aikana.\nAiheesta uutisoi uutistoimisto Reuters.\nLue myös: Elon Muskin yritys myönsi vihdoin tekonsa – Ukraina haluaa selityksen\nVenäjä: Kovia kokenut Putinin silmäterä taas auki\nKiovassa toimittajille puhunut Brovdi totesi, että rajoitukset, jotka koskevat Ukrainan oikeutta käyttää SpaceX:n Starshield-palvelua, eivät ole suuri ongelma.\nHänen mukaansa järjestelmän rajoitukset ovat kuitenkin heikentäneet operaatioita.\nBrovdi kehotti myös Naton jäsenmaita vahvistamaan ilmapuolustus- ja droonivalmiuksiaan.",
+      "original_title": "Ukraina haluaa Venäjän \"potentiaalin\" Krimillä nollaan (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-29_3b7d8979.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi Ukrainan droonijoukkojen komentajan julkisista kommenteista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi Ukrainan droonijoukkojen komentajan julkisista kommenteista."
+    },
+    "wikipedia": [
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Sky Krimi",
+        "url": "https://en.wikipedia.org/wiki/Sky_Krimi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainan iskut ovat merkittävästi heikentäneet Venäjän sotilaallista potentiaalia Krimillä.",
+        "Ukrainan droonijoukkojen komentaja Robert Brovdi tavoittelee Venäjän sotilaallisen potentiaalin vähentämistä Krimillä nollaan ensi vuoden aikana.",
+        "Robert Brovdi on puhunut aiheesta toimittajille Kiovassa.",
+        "Starshield-palvelun rajoitukset ovat heikentäneet Ukrainan operaatioita.",
+        "Robert Brovdi on kehottanut Naton jäsenmaita vahvistamaan ilmapuolustus- ja droonivalmiuksiaan."
+      ],
+      "queries": [
+        "Ukraine strikes Russian military potential Crimea",
+        "Robert Brovdi goal Russian military Crimea 2025",
+        "Robert Brovdi interview Kyiv",
+        "Starshield restrictions Ukraine operations",
+        "Robert Brovdi NATO air defense drone capabilities"
+      ],
+      "results": [
+        {
+          "title": "2026 Crimean Bridge attacks - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Crimean_Bridge_attacks",
+          "snippet": "The main alternative route for Russian military resupply to Crimea in mid-2026 was nicknamed the \"Highway of Death\" in the Ukrainian middle strike campaign, [43] which included, for example, frequent Ukrainian attacks on Highway M14."
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, Dec. 19, 2026 | ISW",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-19-2026/",
+          "snippet": "Ukraine's ongoing intermediate-range strike campaign has severely degraded Russian ground lines of communications (GLOCs) in southern occupied Ukraine that supply occupied Crimea via land and sea routes. Ukrainian Unmanned Systems Forces (USF) Commander Major Robert \"Magyar\" Brovdi stated on ..."
+        },
+        {
+          "title": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow ...",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
+          "snippet": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv."
+        },
+        {
+          "title": "Russia's Crimea crisis: How is Ukraine striking the Kerch Bridge again ...",
+          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+          "snippet": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea."
+        },
+        {
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic - BBC",
+          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
+          "snippet": "Ukraine's General Staff said it had \"completely halted\" rail traffic to occupied Crimea following further strikes over the weekend on a key bridge that connects the peninsula to Russia. Ukrainian ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet (erityisesti Lähde 2) tukevat väitettä, että Ukrainan iskut ovat heikentäneet Venäjän sotilaallista potentiaalia ja huoltoreittejä Krimillä sekä että komentaja Robert Brovdi on puhunut asiasta.\n2. **Ristiriidat:** Lähteissä ei mainita tavoitetta nollata potentiaali ensi vuoden aikana, eikä niissä viitata SpaceX:n Starshield-palveluun tai Naton valmiuksiin. Nämä kohdat jäävät vahvistamatta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi tieto iskuista, kuten Kertsin sillan (Kerch Bridge) merkitys ja rautatieliikenteen pysäyttäminen (Lähteet 3, 4 ja 5).\n4. **Lähteiden yhtenäisyys:** Lähteet ovat keskenään yhtenäisiä; ne kaikki kuvaavat Ukrainan strategisia iskuja Krimin huoltoreitteihin ja siltoihin.\n5. **Yleisarvio:** Artikkeli on osittain luotettava, sillä se perustuu tunnistettavaan henkilöön (Brovdi) ja yleiseen sotilaalliseen tilanteeseen. Kuitenkin suuri osa tekstistä (Starshield, NATO, aikataulu) puuttuu vertailulähteistä, mikä tekee artikkelista epävarman näiden yksityiskohtien osalta. Huomioitavaa on myös, että vertailulähteet (1 ja 2) viittaavat vuoteen 2026, mikä viittaa joko virheeseen lähteissä tai spekulatiiviseen sisältöön."
+    }
+  }
+}

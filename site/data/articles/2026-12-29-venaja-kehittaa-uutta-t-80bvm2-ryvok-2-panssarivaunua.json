@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-venaja-kehittaa-uutta-t-80bvm2-ryvok-2-panssarivaunua",
+  "title": "Venäjä kehittää uutta T-80BVM2 Ryvok-2-panssarivaunua",
+  "summary": "Sosiaalisessa mediassa julkaistu kuva paljastaa Venäjän testaaman uuden T-80BVM2 Ryvok-2-panssarivaunun, jossa yhdistyvät T-80-alusta ja T-90M-torni. Vaunuun on asennettu 1 400 hevosvoiman kaasuturbiinimoottori, joka mahdollistaa käytön jopa 40 asteen pakkasessa, mutta vaunun paino on noussut 46 tonnista 53 tonniin. Tshekkiläisen Armádní Zpravodaj -sivuston mukaan moottorin tehonlisäys ei välttämättä kompensoi painonnousua, ja kaasuturbiini lisää polttoaineen kulutusta. Vaunuun suunnitellaan myös Arena-M-suojausjärjestelmää droonien torjumiseksi Ukrainan rintamalla.",
+  "created_at": "2026-12-29T15:08:37Z",
+  "date": "2026-12-29",
+  "time": "16:35",
+  "published_at": "2026-12-29T16:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_983c6808.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "16:35",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292091486&src=rss",
+      "text": "Venäjän kehittämästä uudenlaisesta panssarivaunusta julkaistiin jouluaattona ensimmäinen kuva sosiaalisessa mediassa.\nAsiasta kertoo tshekkiläinen Armádní Zpravodaj -sivusto.\nUusi panssarivaunumalli T-80BVM2 Ryvok-2 on sivuston mukaan testausvaiheessa. Panssarivaunussa on yhdistetty T-80-panssarivaunun alusta T-90M:n torniin. Lisäksi siihen lisättiin tehokkaampi moottori.\nT-80 on Neuvostoliitossa 1970-luvulla käyttöön otettu panssarivaunu, joka tunnetaan etenkin kaasuturbiinimoottoristaan. T-90M on puolestaan nykyaikainen sarjatuotannossa oleva panssarivaunu.\nSosiaalisessa mediassa julkaistun kuvan kerrotaan olevan panssarivaunun testauksen alkuvaiheesta. Kuvan on jakanut muun muassa ukrainalainen panssarikaluston asiantuntija Andri Tarasenko.\nMediatietojen mukaan uuteen panssarivaunuun on asennettu 1 400 hevosvoiman kaasuturbiinimoottori. Samalla vaunun paino nousi 46 tonnista 53 tonniin. Tshekkiläissivuston laskelmien mukaan 150 lisähevosvoimaa ei todennäköisesti riitä kompensoimaan painonnousua.\nModernisoitu vaunu toimii sivuston mukaan erityisen hyvin arktisissa olosuhteissa. Sen moottori voidaan venäläisten mukaan käynnistää jopa 40 asteen pakkasessa. Samalla kaasuturbiini kuitenkin kuluttaa enemmän polttoainetta.\nKuvanottohetkellä panssarivaunussa ei ollut sivuston mukaan vielä kaikkia siihen suunniteltuja suojia. Yksi niistä on Arena-M-suojausjärjestelmä, jonka avulla pyritään torjumaan drooneja Ukrainan rintamalla.\nAsiasta uutisoi Suomessa ensimmäisenä Verkkouutiset.",
+      "original_title": "Venäjä kehitti uuden panssari­vaunun (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-29_983c6808.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uuden panssarivaunumallin julkistumisesta ja sen teknisistä ominaisuuksista viitaten ulkopuolisiin lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uuden panssarivaunumallin julkistumisesta ja sen teknisistä ominaisuuksista viitaten ulkopuolisiin lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "T-80",
+        "url": "https://en.wikipedia.org/wiki/T-80"
+      },
+      {
+        "title": "T-90",
+        "url": "https://en.wikipedia.org/wiki/T-90"
+      },
+      {
+        "title": "Liverpool Arena",
+        "url": "https://en.wikipedia.org/wiki/Liverpool_Arena"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä on kehittänyt T-80BVM2 Ryvok -panssarivaunun, joka on tällä hetkellä testausvaiheessa.",
+        "Vaunussa on yhdistetty T-80-alusta ja T-90M-torni.",
+        "Vaunuun on asennettu 1 400 hevosvoiman kaasuturbiinimoottori.",
+        "Vaunun paino on noussut 46 tonnista 53 tonniin.",
+        "Vaunuun on suunniteltu Arena-M-suojausjärjestelmä dronien torjumiseksi."
+      ],
+      "queries": [
+        "T-80BVM2 Ryvok tank specifications",
+        "T-80BVM2 Ryvok T-90M turret",
+        "T-80BVM2 Ryvok 1400 hp gas turbine engine",
+        "T-80BVM2 Ryvok weight 53 tons",
+        "T-80BVM2 Ryvok Arena-M protection system"
+      ],
+      "results": [
+        {
+          "title": "T-80 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/T-80",
+          "snippet": "The T-80 is a main battle tank (MBT) [11] that was designed and manufactured in the former Soviet Union and manufactured in Russia. The T-80 is based on the T-64, while incorporating features from the later T-72 and changing the engine to a gas turbine. When it entered service in 1976, it was the first production tank to be powered solely by turbine. [a] The chief designer of the T-80 was ..."
+        },
+        {
+          "title": "T-80BVM2 \"Ryvok-2\" - projectorlan.com",
+          "url": "https://www.projectorlan.com/articles/t80bvm2-ryvok-2.html",
+          "snippet": "The T-80BVM2 \"Ryvok-2\" (Т-80БВМ2 «Рывок-2») is a new Russian main battle tank that puts the unified fighting compartment of the T-90M, a welded turret designed by UKBTM (the Ural Design Bureau of Transport Machine-Building in Nizhny Tagil), on a T-80 chassis, together with a new 1,400 hp gas turbine and a number of other improvements [REPORTED]. \"Ryvok\" (рывок) means a dash or ..."
+        },
+        {
+          "title": "T-80 BVM Tank - GlobalSecurity.org",
+          "url": "https://www.globalsecurity.org/military/world/russia/t-80bvm-specs.htm",
+          "snippet": "T-80 BVM Tank Subscribe now at $300 a year The yearly subscription price rises to $365 on 01 January 2027. Subscribe Subscribe at $300 Lock in $300 Subscribe ×"
+        },
+        {
+          "title": "T-80BVM: Russia's gas-turbine main battle tank",
+          "url": "https://www.battlepolicy.com/t-80bvm/",
+          "snippet": "The T-80BVM is Russia's gas-turbine MBT, featuring Relikt ERA, a 125 mm gun with ATGM capability, and the highest power-to-weight ratio among Russian tanks."
+        },
+        {
+          "title": "New T-80BVM2 and T-90M2 tanks of the \"Breakthrough\" program",
+          "url": "https://en.topwar.ru/295884-novye-tanki-t-80bvm2-i-t-90m2-programmy-ryvok.html",
+          "snippet": "T-90M with Arena-M active protection system. More and more information is emerging about the new tanks of the Ryvok program. This article summarizes information from documents and images currently available in the public domain. Research and development work on the new tank, designated T-90M2 Ryvok-1, has been publicly disclosed."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitteitä T-80BVM2 Ryvok-2 -mallista, jossa yhdistyvät T-80-alusta ja T-90M-tyyppinen torni sekä 1 400 hv:n kaasuturbiini (Lähde 2). Myös T-80:n historia 1970-luvulta ja turbimoottori vahvistuvat (Lähde 1). Arena-M-järjestelmän yhteys Ryvok-ohjelmaan mainitaan (Lähde 5).\n2. **Ristiriidat:** Lähteissä ei ole mainintaa tarkasta painonnoususta (46 $\\rightarrow$ 53 t), moottorin käynnistymislämpötilasta (-40 °C) tai tshekkiläisen sivuston tekemistä laskelmista. Nämä tiedot ovat vain alkuperäisessä artikkelissa.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita Ryvok-ohjelman toisesta vaunusta, T-90M2 Ryvok-1:stä (Lähde 5).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähde 3 on vain maksumuuri ja Lähde 4 käsittelee vanhempaa BVM-mallia, mutta ne eivät ristiriidaa muiden kanssa.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava, sillä sen tekniset perustiedot täsmäävät erikoistuneisiin lähteisiin. Se sisältää kuitenkin yksityiskohtia (paino, lämpötilat), joita ei voida varmistaa annetuista lähteistä, vaan ne perustuvat todennäköisesti artikkelissa mainittuun tshekkiläiseen lähteeseen."
+    }
+  }
+}

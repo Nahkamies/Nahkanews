@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-korona-ja-influenssaepidemiat-ruuhkauttavat-tampereen",
+  "title": "Korona- ja influenssaepidemiat ruuhkauttavat Tampereen Acuta-päivystyksen",
+  "summary": "Pirkanmaan hyvinvointialue tiedottaa Tampereen Acuta-päivystyksen ruuhkautumisesta kiihtyneiden korona- ja influenssaepidemioiden vuoksi. Tays on lisännyt osastojen vuodepaikkoja ja ikääntyneiden palveluissa on järjestetty ylimääräisiä jatkohoitopaikkoja. Vastaava johtajaylilääkäri Sirpa Rainesalo kehottaa potilaita hakeutumaan kiireellisissä asioissa ensisijaisesti omille sote-asemilleen tai soittamaan päivystysapuun (116 117), jotta Acutan resurssit riittäisivät kaikkein kiireellisimmille potilaille. Sote-asemien kiirevastaanottojen toimintaa tehostetaan ruuhkahuipun ajaksi ja asukkaita muistutetaan noudattamaan hyvää käsi- ja yskimishygieniaa.",
+  "created_at": "2026-12-29T15:12:18Z",
+  "date": "2026-12-29",
+  "time": "16:15",
+  "published_at": "2026-12-29T16:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_05480e70.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292085949&src=rss",
+      "text": "Tampereella puhkesi koronaepidemia\nPirkanmaan hyvinvointialue tiedottaa Tampereen Acuta-päivystyksen ruuhkautumisesta.\nKoronavirus- ja influenssaepidemiat ovat kiihtyneet viime viikkoina, ja taudeista kärsiviä tulee päivystykseen sekä jonottamaan jatkohoitopaikkoja. Tays on jo lisännyt vuodepaikkoja osastoille. Niitä yritetään saada vielä lisää.\n– Myös ikääntyneiden palveluissa on järjestetty jo ennen joulua ylimääräisiä jatkohoitopaikkoja lyhytaikaisessa tai pitkäaikaisessa ympärivuorokautisessa hoidossa, ja paikkoja lisätään edelleen, vastaava johtajaylilääkäri Sirpa Rainesalo kertoo tiedotteessa.\nHyvinvointialue kehottaa ihmisiä menemään kiireellisissä terveysasioissa ensisiojaisesti omalle sote-asemalle tai kiirevastaanotolle. Rainesalon mukaan Acutan voimavarojen halutaan riittävän kaikkein kiireellisintä hoitoa tarvitseville.\nKiireellisissä terveysasioissa tulee olla yhteydessä ensisijaisesti omalle sote-asemalle arkisin kello 8–16. Torstaina 31. joulukuuta asemat menevät kiinni jo kello 15. Ellei potilas tiedä, minne hänen pitäisi hakeutua, tulee soittaa päivystysapuun numeroon 116 117. Numero on auki kellon ympäri.\n– Epidemia-aikana on erityisen tärkeää huolehtia hyvästä käsi- ja yskimishygieniasta, ylilääkäri Rainesalo sanoo.\nTampereella tehostetaan sosiaali- ja terveysasemien kiirevastaanottojen toimintaa ruuhkahuipun ajaksi.\nKoronavirus on jäänyt yhdeksi vakiintuneeksi flunssatyypiksi suomalaisten keskuuteen. THL:n virologi Niina Ikonen kertoi syyskuussa Iltalehdelle, että sen esiintyvyydessä ei tuolloin ollut havaittavissa yhtä selkeää vuosittaista kausiluontoisuutta kuin influenssaviruksella. THL:n tietojen mukaan viimeisin laajempi koronaepidemia ajoittui syksyyn 2023. Keväästä 2025 lähtien selkeitä epidemiahuippuja ei ole havaittu.",
+      "original_title": "Tampereella puhkesi koronaepidemia (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_05480e70.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää ajankohtaista tietoa terveydenhuollon tilanteesta ja ohjeita kansalaisille.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää ajankohtaista tietoa terveydenhuollon tilanteesta ja ohjeita kansalaisille."
+    },
+    "wikipedia": [
+      {
+        "title": "Tampere",
+        "url": "https://en.wikipedia.org/wiki/Tampere"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tampereen Acuta-päivystys on ruuhkautunut korona- ja influenssaepidemioiden kiihtymisen vuoksi.",
+        "Tays on lisännyt vuodepaikkoja osastoilleen.",
+        "Ikääntyneiden palveluissa on järjestetty ylimääräisiä jatkohoitopaikkoja ennen joulua ja niitä lisätään edelleen.",
+        "Tampereella tehostetaan sote-asemien kiirevastaanottojen toimintaa ruuhkahuipun ajaksi.",
+        "THL:n tietojen mukaan viimeisin laajempi koronaepidemia ajoittui syksyyn 2023."
+      ],
+      "queries": [
+        "Tampere Acuta-päivystys ruuhka korona influenssa",
+        "Tays lisätty vuodepaikat osastoille",
+        "Tampere ikääntyneiden palvelut jatkohoitopaikat",
+        "Tampere sote-asemat kiirevastaanottojen tehostaminen",
+        "THL koronaepidemia syksy 2023"
+      ],
+      "results": [
+        {
+          "title": "TAYSin Acutassa on pahat ruuhkat | Pirkanmaa | Yle",
+          "url": "https://yle.fi/a/74-20264378",
+          "snippet": "15 hours ago · TAYSin Acutassa on pahat ruuhkat Influenssa ja korona ovat reippaassa nousussa Pirkanmaalla. Tavallisen flunssan voi sairastaa kotona."
+        },
+        {
+          "title": "Tays Päivystys Acuta, Tays Keskussairaala - pirha.fi",
+          "url": "https://www.pirha.fi/toimipisteet/toimipistehakemisto/tays-paivystys-acuta-tays-keskussairaala",
+          "snippet": "Tays Keskussairaalan Päivystys Acutassa hoidamme sellaiset potilaat, joiden tutkimusta tai hoitoa ei pystytä turvallisesti siirtämään seuraavaan arkipäivään, joiden hoidon viivästyminen voi aiheuttaa pysyvää terveydellistä haittaa tai joiden henki on uhattuna."
+        },
+        {
+          "title": "Acuta ruuhkautui – näin Pirha ohjaa hoitoon - funtampere.fi",
+          "url": "https://funtampere.fi/2026/12/29/acuta-ruuhkautunut-pirha-ohjeet-hoitoon/",
+          "snippet": "15 hours ago · Influenssa, korona ja jatkohoitopaikkojen odotus ruuhkauttavat Acutaa. Pirha ohjeistaa ottamaan ensin yhteyttä sote-asemalle tai kiirevastaanotolle."
+        },
+        {
+          "title": "Acutassa ruuhkaa liukastumisten ja infektioiden vuoksi",
+          "url": "https://funtampere.fi/2026/12/17/acuta-ruuhka-liukastumiset-infektiot/",
+          "snippet": "Dec 17, 2026 · Talvikelit, influenssa, koronavirus ja vatsataudit kuormittavat Acutaa. Päivystyksen ruuhkamittarin on määrä palata käyttöön vuoden 2027 alussa."
+        },
+        {
+          "title": "Taysin päivystys Acuta on ruuhkautunut – ennen puoltapäivää ...",
+          "url": "https://www.aamulehti.fi/tampere/art-2000012508572.html",
+          "snippet": "15 hours ago · Taysin päivystys Acuta on ruuhkautunut – ennen puoltapäivää lähes 90 potilasta Sairaalaosastoille pyritään saamaan vielä lisää paikkoja, sanoo johtajaylilääkäri Pirkanmaan hyvinvointialueen tiedotteessa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1, 3 ja 5 tukevat väitteitä Acutan ruuhkautumisesta, koronan ja influenssan noususta sekä ohjeistusta hakeutua ensisijaisesti sote-asemille. Myös pyrkimys lisätä vuodepaikkoja ja Sirpa Rainesalon rooli tiedotteessa vahvistuvat.\n2. **Ristiriidat:** Artikkelin aikajanoissa on vakavia loogisia virheitä. Se mainitsee joulukuun 31. päivän ja viittaa kevääseen 2025, mutta Lähde 4 on päivätty joulukuulle 2026 ja mainitsee vuoden 2027 alun. Tämä viittaa siihen, että artikkeli tai lähteet sisältävät virheellisiä vuosilukuja.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Lähde 5:n maininta potilasmääristä (lähes 90 potilasta ennen puoltapäivää) sekä Lähde 4:n maininta liukastumisten ja vatsatautien vaikutuksesta ruuhkiin.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 3 ja 5 ovat hyvin yhteneviä ja kuvaavat samaa ajankohtaista tilannetta. Lähde 4 poikkeaa aikajanan suhteen merkittävästi muista.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava tiedon välittäjänä Pirhan ohjeistuksesta, mutta sen aikamääreiden (vuosilukujen) suhteen on oltava erittäin kriittinen, sillä ne ovat ristiriidassa keskenään ja epäloogisia."
+    }
+  }
+}

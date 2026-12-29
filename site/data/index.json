@@ -1,8 +1,399 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T14:17:29Z",
-  "count": 3488,
+  "generated_at": "2026-12-29T15:16:42Z",
+  "count": 3515,
   "articles": [
+    {
+      "id": "2026-12-29-kuorma-auto-tormasi-pysahdyksissa-olleen-sahkoauton",
+      "title": "Kuorma-auto törmäsi pysähdyksissä olleen sähköauton perään Muuramen Ysitiellä",
+      "summary": "Tiistaina kello 16 jälkeen Ysitiellä Muuramessa, Kultarannantien risteyksen kohdalla, tapahtui liikenneonnettomuus, jossa kuorma-auto törmäsi pysähdyksissä olleen sähköauton perään. Onnettomuudessa ei loukkaantunut kukaan; sähköautossa oli kolme henkilöä ja kuorma-autossa kuljettaja. Pelastuslaitos tutki paikalla sähköauton vaurioita, ja liikenne sujuu tällä hetkellä normaalisti ajoneuvojen siirryttyä tien sivuun.",
+      "date": "2026-12-29",
+      "time": "16:55",
+      "published_at": "2026-12-29T16:55:00",
+      "created_at": "2026-12-29T15:02:41Z",
+      "category": "Keski-Suomi",
+      "source_names": [
+        "Keski-Suomi"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-mikkelin-tornimaen-laskettelukausi-keskeytyi-plussakelin",
+      "title": "Mikkelin Tornimäen laskettelukausi keskeytyi plussakelin vuoksi kolmen päivän jälkeen",
+      "summary": "Mikkelissä sijaitseva Tornimäen laskettelukeskus joutui keskeyttämään tapaninpäivänä alkaneen kautensa maanantaina, koska lauha sää suli tykkilumen ja teki rinteistä turvattomat. Yrittäjä Heidi Kelhon mukaan päätös oli vaikea, sillä se pysäytti keskuksen lipputulot, mutta uusi avaaminen vaatii pakkasjakson, jota ennustetaan loppiaisen jälkeen. Suomen Hiihtokeskusyhdistys ry:n toiminnanjohtaja Harri Lindfors toteaa, että lämmin loppusyksy vaikeutti lumen tekemistä Etelä- ja Keski-Suomessa, vaikka tilanne on Pohjois-Suomessa ja Tahkovuorella hyvä. Keskusten tärkeimmät tulotulot odotetaan kuitenkin vielä tulevilta hiihtolomaviikoilta.",
+      "date": "2026-12-29",
+      "time": "16:50",
+      "published_at": "2026-12-29T16:50:00",
+      "created_at": "2026-12-29T15:05:18Z",
+      "category": "Etelä-Savo",
+      "source_names": [
+        "Etelä-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-venajan-entinen-varapuolustusministeri-timur-ivanov-2",
+      "title": "Venäjän entinen varapuolustusministeri Timur Ivanov tuomittu yli 13 vuodeksi vankeuteen",
+      "summary": "Venäjän entinen varapuolustusministeri ja Sergei Šoigun liittolaisena pidetty Timur Ivanov on tuomittu 13 vuoden ja kuuden kuukauden vankeuteen korruptiosta. Oikeuden mukaan Ivanov otti vastaan yli 1,4 miljardin ruplan arvoisia lahjuksia, ja tuomion myötä hän menettää virka-arvonsa sekä kunniamerkkinsä. Tuomio lisätään aiempaan 13 vuoden vankeustuomioon, ja Ivanovilta evättiin mahdollisuus palvella Ukrainassa. Myös liikemies Aleksander Fomin tuomittiin asiassa. Ivanovin pidätys vuonna 2024 käynnisti laajan puhdistuksen Venäjän sotilasjohdossa, ja hän on korkea-arvoisin sodan aikana pidätetty sotilasjohtaja.",
+      "date": "2026-12-29",
+      "time": "16:50",
+      "published_at": "2026-12-29T16:50:00",
+      "created_at": "2026-12-29T15:04:46Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-ukraina-tavoittelee-venajan-sotilaallisen-potentiaalin",
+      "title": "Ukraina tavoittelee Venäjän sotilaallisen potentiaalin nollaamista Krimillä ensi vuoden aikana",
+      "summary": "Ukrainan droonijoukkojen komentaja Robert Brovdi kertoo Kiovassa, että viime kuukausien iskut ovat merkittävästi heikentäneet Venäjän sotilaallista potentiaalia miehitetyssä Krimissä. Ukrainan tavoitteena on vähentää Venäjän toimintamahdollisuudet alueella nollaan ensi vuoden aikana. Brovdi totesi samalla, että SpaceX:n Starshield-palvelun rajoitukset ovat heikentäneet operaatioita, vaikka ne eivät olekaan suuri ongelma, ja kehotti Naton jäsenmaita vahvistamaan drooni- ja ilmapuolustusvalmiuksiaan.",
+      "date": "2026-12-29",
+      "time": "16:50",
+      "published_at": "2026-12-29T16:50:00",
+      "created_at": "2026-12-29T15:04:12Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-espanjan-kuningas-nimitti-alberto-nunez-feijoon",
+      "title": "Espanjan kuningas nimitti Alberto Nunez Feijoon muodostamaan uuden hallituksen",
+      "summary": "Espanjan kuningas Felipe VI on pyytänyt keskustaoikeistolaisen Kansanpuolueen (PP) johtajaa Alberto Nunez Feijoota muodostamaan hallituksen marraskuun parlamenttivaalien jälkeen. PP voitti vaalit 172 paikalla, mutta tarvitsee pääministeriyyteensä äärioikeistolaisen Vox-puolueen (52 paikkaa) tuen saavuttaakseen vaadittavan 176 paikan enemmistön. Pedro Sanchezin sosialistipuolue jäi vaaleissa tappiolle. Feijoon pääministeriäänestyksen tavoitellaan järjestettävän tammikuun toisella viikolla.",
+      "date": "2026-12-29",
+      "time": "16:50",
+      "published_at": "2026-12-29T16:50:00",
+      "created_at": "2026-12-29T15:03:42Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-big-brother-asukkaat-keskustelivat-tuulian-ulkonaosta-ja",
+      "title": "Big Brother -asukkaat keskustelivat Tuulian ulkonäöstä ja alusvaatteista selän takana",
+      "summary": "Big Brother -asukkaat Essi (37) ja Kristofer (28) keskustelivat tiistai-iltapäivällä kanssa-asukkaansa Tuulian rinnoista ja tämän rintaliivien määrästä tämän selän takana. Kristofer ihmetteli Tuulian tavaramäärää ja rintaliivien kokoa, mihin Essi vastasi vitsailulla. Keskustelu liittyi asukkaiden jakautumiseen eri vyöhykkeisiin, joissa yövyöhykkeen asukkaat valmistautuvat uuden vuoden juhlaseremoniaan.",
+      "date": "2026-12-29",
+      "time": "16:50",
+      "published_at": "2026-12-29T16:50:00",
+      "created_at": "2026-12-29T15:03:09Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-mazzy-star-yhtyeen-perustajajasen-suki-ewers-on-kuollut",
+      "title": "Mazzy Star -yhtyeen perustajajäsen Suki Ewers on kuollut 66-vuotiaana",
+      "summary": "Unipop-yhtye Mazzy Starin kosketinsoittaja, basisti ja kitaristi Susan ”Suki” Ewers on kuollut 27. joulukuuta 66-vuotiaana. Ewers oli mukana yhtyeen perustamisessa vuonna 1988 ja soitti kaikilla neljällä studioalbumilla sekä myöhemmillä paluukiertueilla. Uransa aikana hän toimi myös oman Anemone-yhtyeensä johtajana ja julkaisi sooloalbumin vuonna 2008. Ewersin kuoleman myötä laulaja Hope Sandoval on yhtyeen viimeinen elossa oleva alkuperäisjäsen, sillä rumpali Keith Mitchell kuoli vuonna 2017 ja kitaristi David Roback vuonna 2020.",
+      "date": "2026-12-29",
+      "time": "16:46",
+      "published_at": "2026-12-29T16:46:00",
+      "created_at": "2026-12-29T15:05:50Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-yrittaja-marko-lehtimaki-myy-luksuskotiaan-espoon",
+      "title": "Yrittäjä Marko Lehtimäki myy luksuskotiaan Espoon Saunalahdessa 2,84 miljoonalla eurolla",
+      "summary": "Donut Lab -yhtiön toimitusjohtaja ja sarjayrittäjä Marko Lehtimäki on pannut myyntiin Espoon Saunalahdessa sijaitsevan arvoasuntonsa 2 840 000 euron hintapyynnöllä. Vuonna 2004 rakennettu lähes 360 neliön kivitalo sijaitsee merenrantatontilla ja sisältää muun muassa elokuvateatterin, viinikellarin ja oman vesialueen. Lehtimäki ja hänen johtamansa Donut Lab ovat olleet julkisuudessa yhtiön esittämien väitteiden vuoksi niin sanotusta ihmeakusta, jota asiantuntijat ja ulkomainen media ovat kritisoineet. Lehtimäki tienasi viime vuonna 1,73 miljoonaa euroa pääomatuloja.",
+      "date": "2026-12-29",
+      "time": "16:45",
+      "published_at": "2026-12-29T16:45:00",
+      "created_at": "2026-12-29T15:06:49Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-king-crimson-julkaisi-uuden-version-debyyttialbuminsa",
+      "title": "King Crimson julkaisi uuden version debyyttialbuminsa nimikkokappaleesta",
+      "summary": "Progerock-yhtye King Crimson on julkaissut Stormy Mundy Selection -sarjan osana uuden version In the Court of the Crimson King -nimikkokappaleesta. Ääniteknikko Alex ”Stormy” Mundyn toteuttamassa versiossa yhdistyvät vuoden 2018 Lontoon Palladiumin konsertin taustat sekä vuoden 1969 alkuperäislevyn Greg Laken laulu sekä Ian McDonaldin huilu ja taustalaulu. Kappaleesta on julkaistu sekä lyhennetty versio YouTubessa että täyspitkä versio erillisessä palvelussa.",
+      "date": "2026-12-29",
+      "time": "16:45",
+      "published_at": "2026-12-29T16:45:00",
+      "created_at": "2026-12-29T15:06:17Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-suomen-ja-venajan-rajavaltuutetut-tapasivat-nuijamaalla",
+      "title": "Suomen ja Venäjän rajavaltuutetut tapasivat Nuijamaalla venäläisen ohjuksen putoamisesta",
+      "summary": "Suomen Rajavartiolaitoksen ja Venäjän rajavartiopalvelun edustajat tapasivat 29. joulukuuta 2026 Nuijamaalla keskustellakseen 23. joulukuuta Pyhäjärvelle pudonneesta venäläisestä H-101-risteilyohjuksesta. Tapaamisessa todettiin tapahtuman olleen rajajärjestyssopimuksen vastainen laiton rajan ylitys. Venäläiset pahoittelivat tapahtunutta ja selittivät ohjuksen harhautuneen reitiltään teknisen vian vuoksi, vaikka yritykset tuhota ohjus ennen Suomen alueelle pääsyä epäonnistuivat. Pietarin aluelennonjohto oli varoittanut Suomea etukäteen. Viranomaiset jatkavat tutkintaa ja tapaavat uudelleen tammikuun alkupuoliskolla.",
+      "date": "2026-12-29",
+      "time": "16:42",
+      "published_at": "2026-12-29T16:42:00",
+      "created_at": "2026-12-29T15:07:28Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa",
+        "Ulkomaat"
+      ],
+      "source_count": 3,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-teuvo-lehtolan-inari-kuva-arkiston-tuhansille-kasvoille",
+      "title": "Teuvo Lehtolan Inari-kuva-arkiston tuhansille kasvoille etsitään nimiä",
+      "summary": "Saamelaismuseo Siidassa järjestettiin 18. joulukuuta valokuvailta, jossa yleisö auttoi tunnistamaan valokuvaaja Teuvo Lehtolan 1950-luvulta 1990-luvulle asti ottamia kuvia. Lehtola toimi Inarin kirkonkylän valokuvaajana 40 vuotta, ja hänen jälkeensä jäi arviolta 10 000 kuvan arkisto, josta noin 7 500 on jo luetteloitu. Poika Jorma Lehtola koordinoi työtä, jonka tavoitteena on tunnistaa kuvissa esiintyvät ihmiset ja kuvauspaikat ennen kuvien mahdollista siirtoa Siidan kokoelmiin.",
+      "date": "2026-12-29",
+      "time": "16:35",
+      "published_at": "2026-12-29T16:35:00",
+      "created_at": "2026-12-29T15:09:10Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-venaja-kehittaa-uutta-t-80bvm2-ryvok-2-panssarivaunua",
+      "title": "Venäjä kehittää uutta T-80BVM2 Ryvok-2-panssarivaunua",
+      "summary": "Sosiaalisessa mediassa julkaistu kuva paljastaa Venäjän testaaman uuden T-80BVM2 Ryvok-2-panssarivaunun, jossa yhdistyvät T-80-alusta ja T-90M-torni. Vaunuun on asennettu 1 400 hevosvoiman kaasuturbiinimoottori, joka mahdollistaa käytön jopa 40 asteen pakkasessa, mutta vaunun paino on noussut 46 tonnista 53 tonniin. Tshekkiläisen Armádní Zpravodaj -sivuston mukaan moottorin tehonlisäys ei välttämättä kompensoi painonnousua, ja kaasuturbiini lisää polttoaineen kulutusta. Vaunuun suunnitellaan myös Arena-M-suojausjärjestelmää droonien torjumiseksi Ukrainan rintamalla.",
+      "date": "2026-12-29",
+      "time": "16:35",
+      "published_at": "2026-12-29T16:35:00",
+      "created_at": "2026-12-29T15:08:37Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-venajan-entinen-apulaispuolustusministeri-timur-ivanov",
+      "title": "Venäjän entinen apulaispuolustusministeri Timur Ivanov tuomittu yli 13 vuodeksi vankeuteen",
+      "summary": "Moskovan Simonovskin piirioikeus on tuominnut entisen apulaispuolustusministerin Timur Ivanovin 13 vuodeksi ja kolmeksi kuukaudeksi vankeuteen muun muassa yli 1,4 miljardin ruplan lahjusten vastaanottamisesta. Aiemman korruptiotuomion kanssa yhdistettynä lopullinen rangaistus on 13,5 vuotta. Ivanov pidätettiin huhtikuussa 2024, ja myöhemmin häntä epäiltiin myös varojen kavaltamisesta. Tapaus on osa laajempaa Venäjän puolustushallinnon korruptioskandaalien aaltoa, jossa on pidätetty yli kymmenen henkilöä, mukaan lukien kaksi muuta entistä apulaisministeriä.",
+      "date": "2026-12-29",
+      "time": "16:35",
+      "published_at": "2026-12-29T16:35:00",
+      "created_at": "2026-12-29T15:08:02Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-poliisi-varoittaa-iakkaiden-kohdistuvista-varkauksista",
+      "title": "Poliisi varoittaa iäkkäiden kohdistuvista varkauksista Lohjalla ja Karkkilassa",
+      "summary": "Poliisi on tutkinut kaksi iäkkäisiin kohdistunutta törkeää varkautta. Lohjalla tuntematon mies murtautui kivellä ikkunan läpi naisen kotiin joulupäivänä ja varasti rahaa, koruja sekä parfyymia; epäilty saatiin kiinni nopeasti. Karkkilassa taas mies tekeytyi kotihoitajaksi ja pääsi hyväuskoisen vanhuksen kotiin, josta hän varasti pankkikortteja ja koruja. Karkkilan tapauksen epäiltyä ei ole vielä tavoitettu, ja rikoskomisario Marjut Kronlund kehottaa omaisia muistuttamaan ikääntyneitä siitä, ettei ovea tule avata tuntemattomille.",
+      "date": "2026-12-29",
+      "time": "16:30",
+      "published_at": "2026-12-29T16:30:00",
+      "created_at": "2026-12-29T15:09:40Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-venaja-hylkaa-ukrainan-ehdotuksen-pysyvasta-tulitauosta",
+      "title": "Venäjä hylkää Ukrainan ehdotuksen pysyvästä tulitauosta",
+      "summary": "Venäjän ulkoministeri Sergei Lavrov torjui maanantaina Ukrainan ja Euroopan maiden toiveet tulitauon laajentamisesta tai pysyvästä rauhasta. Vaikka maat ovat Yhdysvaltain avustuksella sopineet kolmesta lyhyestä väliaikaisesta tulitauosta, joista seuraavat ovat 31.12.2026–2.1.2027 ja 6.–8.1.2027, Venäjä ei suostu pidempään taukoon. Presidentti Volodymyr Zelenskyi oli ehdottanut tulitauon laajentamista koko juhlapyhäkaudeksi tai kokonaan pysyväksi, mutta Lavrov perusteli kieltäytymistä sillä, että Ukraina voisi käyttää tauon joukkojensa uudelleenryhmittämiseen ja vahvistamiseen.",
+      "date": "2026-12-29",
+      "time": "16:25",
+      "published_at": "2026-12-29T16:25:00",
+      "created_at": "2026-12-29T15:11:11Z",
+      "category": "Ukraina",
+      "source_names": [
+        "Ukraina"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-melania-trumpin-lastensairaalassa-tapahtunut-lukuhetki",
+      "title": "Melania Trumpin lastensairaalassa tapahtunut lukuhetki nousi TikTok-trendiksi",
+      "summary": "Yhdysvaltain entisen ensimmäisen naisen Melania Trumpin 8. joulukuuta Washingtonin lastensairaalassa tekemä lukuhetki on noussut suureksi trendiksi TikTokissa. Trump luki lapsille Michael Brownin vuonna 1966 ilmestyvää Santa Mouse -lastenkirjaa, ja videon alkuosa, jossa hän kysyy lapsilta kirjan tuntemisesta, on leikattu lukuisiin videoihin ja miksattu musiikiksi. Useita miljoonia kertoja katsotut videot ovat saaneet laajaa huomiota myös kansainvälisessä mediassa, kuten Euronewsissa.",
+      "date": "2026-12-29",
+      "time": "16:25",
+      "published_at": "2026-12-29T16:25:00",
+      "created_at": "2026-12-29T15:10:38Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-politiikan-tutkija-mika-aaltola-on-saanut-toisen-lapsen",
+      "title": "Politiikan tutkija Mika Aaltola on saanut toisen lapsen",
+      "summary": "Kokoomuksen europarlamentaarikko ja politiikan tutkija Mika Aaltola on saanut puolisonsa Kirsin kanssa toisen lapsen, tyttären. Uutinen julkaistiin Instagramissa, jossa Aaltola kertoi esikoisen Geon saaneen odotetun pikkusiskon. Perhe on aiemmin kertonut kamppailustaan lapsettomuuden kanssa ennen huhtikuussa 2022 syntynyttä esikoista. Aaltola tunnetaan erityisesti Ulkopoliittisen instituutin entisenä johtajana ja Venäjän hyökkäyssodan asiantuntijana.",
+      "date": "2026-12-29",
+      "time": "16:25",
+      "published_at": "2026-12-29T16:25:00",
+      "created_at": "2026-12-29T15:10:09Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-korona-ja-influenssaepidemiat-ruuhkauttavat-tampereen",
+      "title": "Korona- ja influenssaepidemiat ruuhkauttavat Tampereen Acuta-päivystyksen",
+      "summary": "Pirkanmaan hyvinvointialue tiedottaa Tampereen Acuta-päivystyksen ruuhkautumisesta kiihtyneiden korona- ja influenssaepidemioiden vuoksi. Tays on lisännyt osastojen vuodepaikkoja ja ikääntyneiden palveluissa on järjestetty ylimääräisiä jatkohoitopaikkoja. Vastaava johtajaylilääkäri Sirpa Rainesalo kehottaa potilaita hakeutumaan kiireellisissä asioissa ensisijaisesti omille sote-asemilleen tai soittamaan päivystysapuun (116 117), jotta Acutan resurssit riittäisivät kaikkein kiireellisimmille potilaille. Sote-asemien kiirevastaanottojen toimintaa tehostetaan ruuhkahuipun ajaksi ja asukkaita muistutetaan noudattamaan hyvää käsi- ja yskimishygieniaa.",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "published_at": "2026-12-29T16:15:00",
+      "created_at": "2026-12-29T15:12:18Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-venalainen-risteilyohjus-ammuttiin-alas-suomessa-lahella",
+      "title": "Venäläinen risteilyohjus ammuttiin alas Suomessa lähellä Haapajärven kranaattitehdasta",
+      "summary": "Suomi ampui alas Venäjän H-101-risteilyohjuksen 23. joulukuuta, kun se oli 30 kilometrin päässä Haapajärvellä sijaitsevasta tärkeästä kranaattien tuotantolaitoksesta. Vladimir Putin väitti ohjuksen harhautuneen teknisen vian vuoksi, mutta asiantuntija Marko Eklund pitää mahdollisena, ettei kyse ollut vahingosta, sillä kohde valmistaa Ukrainan tarvitsemia 155 millimetrin kranaatteja. Ylen ja Dossier Centerin selvityksen mukaan ohjus saattoi olla osa Vologdasta Kiovaan suunnattua 36 ohjuksen iskua, josta kaksi ei päätynyt Ukrainaan.",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "published_at": "2026-12-29T16:15:00",
+      "created_at": "2026-12-29T15:11:44Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-29-mies-tuomittu-yhdeksaksi-vuodeksi-vankeuteen-pieksamaella",
+      "title": "Mies tuomittu yhdeksäksi vuodeksi vankeuteen Pieksämäellä tapahtuneesta taposta",
+      "summary": "Etelä-Savon käräjäoikeus tuomitsi tiistaina 55-vuotiaan Petri Ilmari Ikosen yhdeksään vuoteen vankeutta juhannuksena Pieksämäellä tapahtuneesta taposta ja törkeästä pahoinpitelystä. Ikonen tappoi yhden miehen puukottamalla ja pahoinpiteli toisen. Tuomittu kiisti syytteet ja vetosi hätävarjeluun, mutta oikeus katsoi, ettei uhrin kepillä huitominen oikeuttanut teräaseen käyttöä. Myös miehen vaimo sai puolen vuoden ehdollisen vankeustuomion kahdesta pahoinpitelystä, ja molemmat määrättiin maksamaan vahingonkorvauksia uhrin läheisille. Tuomio ei ole vielä lainvoimainen.",
+      "date": "2026-12-29",
+      "time": "16:10",
+      "published_at": "2026-12-29T16:10:00",
+      "created_at": "2026-12-29T15:14:28Z",
+      "category": "Etelä-Savo",
+      "source_names": [
+        "Etelä-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-sumiaisten-palvelut-uhattu-kunnantalon-mahdollisen",
+      "title": "Sumiaisten palvelut uhattu kunnantalon mahdollisen sulkemisen ja kyläkaupan kiinteistömyynnin vuoksi",
+      "summary": "Äänekosken Sumiaisissa jännitetään palveluiden tulevaisuudesta, kun kaupunki aikoo sulkea entisen kunnantalon Kuntalan ja muuttaa sen suureksi osaksi kuivasäilytystilaksi. Asukkaat vastustavat päätöstä ja kyseenalaistavat kaupungin 2,3 miljoonan euron peruskorjausarvion, sillä heidän mukaansa kustannukset olisivat noin 300 000 euroa. Sumialaiset ovat järjestäneet kokouksen ja kuntalaisaloitteita säilyttääkseen tärkeän kohtaamispaikan. Samalla kyläläiset huolestuivat kyläkauppa Voikukan kiinteistön myyntiilmoituksesta, vaikka kauppias Sini-Marja Tiainen vakuuttaa jatkavansa toimintaa ja myyvän vain rakennuksen.",
+      "date": "2026-12-29",
+      "time": "16:10",
+      "published_at": "2026-12-29T16:10:00",
+      "created_at": "2026-12-29T15:13:55Z",
+      "category": "Keski-Suomi",
+      "source_names": [
+        "Keski-Suomi"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-gta-6-nayttelija-bobby-moynihan-rikkoi-rockstar-gamesin",
+      "title": "GTA 6 -näyttelijä Bobby Moynihan rikkoi Rockstar Gamesin salassapitovelvollisuuden",
+      "summary": "Grand Theft Auto 6 -pelin Cal Hamptonin hahmona toimiva näyttelijä Bobby Moynihan kertoi Joint Venture -podcastissa saaneensa Rockstar Gamesilta nopean huomautuksen julkaistuaan itsestään kuvan motion capture -asussa. Vaikka Moynihan työskenteli pelin parissa kuusi vuotta ja julkaisi selfien vasta pelin ilmestymispäivänä, studio vaati kuvan poistamista vain viiden minuutin kuluttua sen julkaisusta tiukkojen salassapitovelvollisuuksien vuoksi.",
+      "date": "2026-12-29",
+      "time": "16:10",
+      "published_at": "2026-12-29T16:10:00",
+      "created_at": "2026-12-29T15:13:21Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-pekka-toveri-tulkitsee-vladimir-putinin-viestin-suomelle",
+      "title": "Pekka Toveri tulkitsee Vladimir Putinin viestin Suomelle hienovaraiseksi ydinaseuhkailuksi",
+      "summary": "Kokoomuksen europarlamentaarikko ja kenraalimajuri evp. Pekka Toveri sekä amerikkalainen ISW-ajatushautomo tulkitsevat Vladimir Putinin Suomelle osoittaman viestin tylyksi ja ohuesti verhoilluksi uhkailuksi. Vaikka Putinin sävy oli sovitteleva, hän mainitsi KH-101-risteilyohjuksen mahdollisuudesta kantaa ydinasetta, mikä Toverin mukaan on viesti Suomen Naton jäsenyyden seurauksista ja maan muuttumisesta vihamieliseksi valtioksi. Toveri huomauttaa myös, ettei Putin pyytänyt lehdistötilaisuudessaan suoraan anteeksi Suomelta, vaikka presidentti Alexander Stubb on asian näin kertonut.",
+      "date": "2026-12-29",
+      "time": "16:10",
+      "published_at": "2026-12-29T16:10:00",
+      "created_at": "2026-12-29T15:12:50Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-29-yhdysvaltojen-ilmaisku-kuubaan-aiheuttaa-poliittisen",
+      "title": "Yhdysvaltojen ilmaisku Kuubaan aiheuttaa poliittisen kriisin ja massiivisen tekoälyavusteisen informaatiosodan",
+      "summary": "Yhdysvaltojen tekemä ilmaisku Havannan sotilaskohteisiin on johtanut jännitteiden kiristymiseen ja laajamittaiseen väärän tiedon leviämiseen sosiaalisessa mediassa. Trumpin hallinto perusteli iskuja Kuuban drooni- ja ohjusohjelmalla, vaikka asiantuntijat kyseenalaistavat uhan todellisen mittakaavan. Hyökkäysten jälkeen verkkoon on ilmestynyt tekoälyllä luotuja väärennöksiä, joissa väitetään muun muassa presidentti Miguel Díaz-Canelin pidätystä. Díaz-Canel on tuominnut iskut perusteettomiksi ja vedonnut YK:hon, kun taas Venäjä ja Iran sekä osa Yhdysvaltojen poliitikoista ovat arvostelleet toimia. Tilanne on epävarma, sillä Washingtonissa kiistellään vallanvaihdon ajamisesta ja mahdollisista jatkotoimista.",
+      "date": "2026-12-29",
+      "time": "16:06",
+      "published_at": "2026-12-29T16:06:00",
+      "created_at": "2026-12-29T15:15:02Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-presidentti-stubb-ja-utva-saaneet-katsauksen-jouluaatona",
+      "title": "Presidentti Stubb ja UTVA saaneet katsauksen jouluaatona alasammutun venäläisohjuksen tutkinnasta",
+      "summary": "Presidentti Alexander Stubb ja valtioneuvoston ulko- ja turvallisuuspoliittinen ministerivaliokunta (UTVA) saivat maanantaina katsauksen viranomaistutkinnasta, joka koskee jouluaatona alasammuttua venäläistä risteilyohjusta. Stubb kertoi valiokunnalle puhelustaan Vladimir Putinin kanssa, jossa Venäjä myönsi vastuunsa tapauksesta ja vakuutti pyrkivänsä välttämään vastaavat tapahtumat jatkossa. Pääministeri Petteri Orpo totesi MTV:lle, ettei Putinin anteeksipyynnöllä ole merkitystä tutkinnassa. Valiokunta keskusteli kokouksessa myös Yhdysvaltojen Kuubaan kohdistamista sotilaallisista toimista.",
+      "date": "2026-12-29",
+      "time": "16:05",
+      "published_at": "2026-12-29T16:05:00",
+      "created_at": "2026-12-29T15:16:07Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-big-brother-suomen-ensimmainen-viikkotehtava-keskittyy",
+      "title": "Big Brother Suomen ensimmäinen viikkotehtävä keskittyy uudenvuodenjuhlien valmisteluihin",
+      "summary": "Sunnuntaina 27. joulukuuta alkanut Big Brother Suomi on aloittanut ensimmäisen viikkotehtävänsä, jossa 14 asukasta valmistautuu torstain uudenvuodenjuhliin. Asukkaat on jaettu kahteen ryhmään: yövyöhykkeeseen (Emma, Kristofer, Zinna, Tuulia, Luka, Essi ja Ari-Jussi) sekä päivävyöhykkeeseen (Nooa, Ville-Markus, Antti, Elsa, Cherno, Heidi ja Iris). Ryhmät valmistavat kuutta juhlaseremoniaa, jolloin yövyöhyke toimii lavasterakentajina öisin ja päivävyöhyke puvustajina päivisin. Ohjelman koostelähetykset alkavat 28. joulukuuta MTV Katsomo+-palvelussa.",
+      "date": "2026-12-29",
+      "time": "16:05",
+      "published_at": "2026-12-29T16:05:00",
+      "created_at": "2026-12-29T15:15:35Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-29-big-brother-asukkaat-keskustelivat-tuulian-rinnoista",
       "title": "Big Brother -asukkaat keskustelivat Tuulian rinnoista selän takana",
@@ -32,6 +423,21 @@
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-johnny-deppin-tahdittama-ebenezer-elokuva-saapuu-suomen",
+      "title": "Johnny Deppin tähdittämä Ebenezer-elokuva saapuu Suomen digipalveluihin tammikuussa",
+      "summary": "Ti Westin ohjaama joulufantasiaseikkailu Ebenezer: Saiturin joulu julkaistaan Suomen VOD-palveluissa tiistaina 12. tammikuuta, kun taas Yhdysvalloissa elokuva on jo saatavilla. Elokuvan hinnan odotetaan olevan Suomessa suunnilleen samaa luokkaa kuin USA:ssa, jossa myyntiversio maksaa 24,99 dollaria ja vuokraus 19,99 dollaria. Fyysiset 4K Blu-ray- ja Blu-ray-julkaisut ilmestyvät USA:ssa 9. maaliskuuta ja myöhemmin myös Suomeen. Vaikka elokuva ei saanut kriitikoiden kiitosta, se on menestynyt kaupallisesti: 38 miljoonan dollarin budjetilla tehty tuotanto on tuottanut maailmanlaajuisesti yli 150 miljoonaa dollaria.",
+      "date": "2026-12-29",
+      "time": "15:59",
+      "published_at": "2026-12-29T15:59:00",
+      "created_at": "2026-12-29T15:16:42Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
     },
     {
       "id": "2026-12-29-vihreat-vaativat-ilotulitteiden-myynnin-rajoittamista",

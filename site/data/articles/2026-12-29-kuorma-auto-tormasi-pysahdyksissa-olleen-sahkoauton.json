@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kuorma-auto-tormasi-pysahdyksissa-olleen-sahkoauton",
+  "title": "Kuorma-auto törmäsi pysähdyksissä olleen sähköauton perään Muuramen Ysitiellä",
+  "summary": "Tiistaina kello 16 jälkeen Ysitiellä Muuramessa, Kultarannantien risteyksen kohdalla, tapahtui liikenneonnettomuus, jossa kuorma-auto törmäsi pysähdyksissä olleen sähköauton perään. Onnettomuudessa ei loukkaantunut kukaan; sähköautossa oli kolme henkilöä ja kuorma-autossa kuljettaja. Pelastuslaitos tutki paikalla sähköauton vaurioita, ja liikenne sujuu tällä hetkellä normaalisti ajoneuvojen siirryttyä tien sivuun.",
+  "created_at": "2026-12-29T15:02:41Z",
+  "date": "2026-12-29",
+  "time": "16:55",
+  "published_at": "2026-12-29T16:55:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-29_ad09186f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-29",
+      "time": "16:55",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3292096258&src=rss",
+      "text": "Ysitiellä Muuramessa tapahtui tiistaina kello 16 jälkeen liikenneonnettomuus.\nFintrafficin tieliikennekeskuksen mukaan onnettomuus sattui Muuramen teollisuusalueen ja Muuramen välisellä tieosuudella.\nKeski-Suomen pelastuslaitokselta päivystävä palomestari Tinja Hännikäinen kertoo, että onnettomuudessa kuorma-auto törmäsi Kultarannantien risteyksen paikkeilla pysähdyksissä olleen henkilöauton perään.\nKukaan ei Hännikäisen mukaan loukkaantunut onnettomuudessa.\nHenkilöautossa oli onnettomuuden tapahtuessa kolme ihmistä ja kuorma-autossa vain kuljettaja.\n– En osaa sanoa, miksi henkilöauto oli ollut pysähdyksissä. Kyseessä oli sähköauto ja sen vaurioita on paikalla tutkittu, totesi Hännikäinen vähän kello 16.30 jälkeen.\nLiikenne sujuu onnettomuuspaikan ohi normaalisti, sillä onnettomuusajoneuvot on saatu siirrettyä tien sivuun.",
+      "original_title": "Kuorma-auto törmäsi pysähdyksissä olleen sähköauton perään Ysitiellä Muuramessa (Yle)",
+      "file": "highfikeskisuomi_2026-12-29_ad09186f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja perustuu suoraan viranomaistietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja perustuu suoraan viranomaistietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      },
+      {
+        "title": "Muurame",
+        "url": "https://en.wikipedia.org/wiki/Muurame"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ysitiellä Muuramessa tapahtui tiistaina kello 16 jälkeen liikenneonnettomuus.",
+        "Onnettomuus sattui Muuramen teollisuusalueen ja Muuramen välisellä tieosuudella Kultarannantien risteyksen paikkeilla.",
+        "Kuorma-auto törmäsi pysähdyksissä olleen sähköauton perään.",
+        "Onnettomuudessa ei loukkaantunut kukaan.",
+        "Sähköautossa oli onnettomuuden tapahtuessa kolme ihmistä ja kuorma-autossa kuljettaja."
+      ],
+      "queries": [
+        "liikenneonnettomuus Muurame Kultarannantie tiistai",
+        "kuorma-auto sähköauto kolari Muurame"
+      ],
+      "results": [
+        {
+          "title": "Kuorma-auto törmäsi pysähdyksissä olleen sähköauton perään ...",
+          "url": "https://yle.fi/a/74-20264388",
+          "snippet": "15 hours ago · Keski-Suomen pelastuslaitokselta päivystävä palomestari Tinja Hännikäinen kertoo, että onnettomuudessa kuorma-auto törmäsi Kultarannantien risteyksen paikkeilla pysähdyksissä olleen henkilöauton perään. Kukaan ei Hännikäisen mukaan loukkaantunut onnettomuudessa."
+        },
+        {
+          "title": "Sähkökuorma-autovalikoimamme - Volvo Trucks",
+          "url": "https://www.volvotrucks.fi/fi-fi/trucks/electric.html",
+          "snippet": "Autamme valitsemaan oikean sähkökuorma-auton, huolehtimaan latauksesta ja toimintasäteestä sekä varmistamaan toimitukset. Toimimme kokonaisvaltaisena kumppaninasi. Volvo Trucks jatkaa sähkökuorma-autojen rajojen koettelemista."
+        },
+        {
+          "title": "Sähköautot - Muuramen Auto",
+          "url": "https://www.muuramenauto.fi/sahkoautot-tesla-jyvaskyla/",
+          "snippet": "Muuramen Auto tarjoaa huolletut, varustelultaan monipuoliset ja laadukkaat sähkö- ja hybridivaihtoautot Muuramessa, n. 15km päässä Jyväskylästä. Voit valita ajoneuvon joko valmiista vaihtoautovalikoimastamme, tai voimme myös maahantuoda tilauksesta haluamasi ajoneuvon."
+        },
+        {
+          "title": "Kuorma-Autoilija Kari Juhani Turkkila - Muurame - Maa ...",
+          "url": "https://www.fonecta.fi/profiili/kuorma-autoilija-kari-juhani-turkkila/870699",
+          "snippet": "Jan 17, 1996 · Etsitkö yrityksen Kuorma-Autoilija Kari Juhani Turkkila tarkempia tietoja. Yrityksen toimipiste on paikkakunnalla Muurame. Yritys toimii toimialalla Maa-aineskuljetukset."
+        },
+        {
+          "title": "KUORMA-AUTOILIJA LAHTINEN ARI - Saarikontie 9, Muurame ... - Yelp",
+          "url": "https://www.yelp.com/biz/kuorma-autoilija-lahtinen-ari-muurame",
+          "snippet": "Kuorma-Autoilija Lahtinen Ari in Muurame, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in Muurame and beyond."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 1 tukee väitteitä onnettomuuden sijainnista (Kultarannantien risteys), osapuolista (kuorma-auto ja pysähdyksissä ollut henkilöauto) sekä siitä, ettei kukaan loukkaantunut.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Muut lähteet eivät tuo uutta tietoa onnettomuudesta. Lähteet 2–5 ovat täysin epäolennaisia (mainoksia ja yritystietoja), eivätkä ne liity kyseiseen tapahtumaan.\n4. **Yhtenevyys:** Ainoa relevantti lähde (Lähde 1) on täysin yhtenevä artikkelin kanssa. Muut lähteet eivät käsittele samaa aihetta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se perustuu pelastuslaitoksen viralliseen tietoon, ja keskeiset faktat on vahvistettu toisessa uutislähteessä. Artikkeli on yksityiskohtainen ja johdonmukainen."
+    }
+  }
+}
