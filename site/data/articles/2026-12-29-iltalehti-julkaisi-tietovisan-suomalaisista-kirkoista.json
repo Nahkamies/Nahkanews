@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-iltalehti-julkaisi-tietovisan-suomalaisista-kirkoista",
+  "title": "Iltalehti julkaisi tietovisan suomalaisista kirkoista",
+  "summary": "Iltalehti on julkaissut tietovisan, jolla lukijat voivat testata tuntemustaan Suomen kirkoista ja niiden yksityiskohdista. Visassa kysytään muun muassa tunnetuista kirkkorakennuksista sekä 1970-luvulla kohua herättäneistä kattomaalauksista. Artikkelissa mainitaan, että Suomessa on lehtitietojen mukaan yli 800 kirkkoa, mikä tarkoittaa keskimäärin yli kahta kirkkoa jokaista kuntaa kohden.",
+  "created_at": "2026-12-29T16:10:53Z",
+  "date": "2026-12-29",
+  "time": "17:20",
+  "published_at": "2026-12-29T17:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_685348d7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "17:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292102489&src=rss",
+      "text": "Kotimaa\nTunnistatko suomalaisia kirkkoja? 10/10-tulos vaatii todellista tuntemusta\nTestaa tietämyksesi Suomen kirkoista.\nLähes jokaisesta Suomen pitäjästä löytyy kirkko. Lehtitietojen mukaan Suomessa on yli 800 kirkkoa, mikä tarkoittaa, että kirkkoja on yli kaksi kappaletta jokaista Suomen kuntaa kohden.\nTunnistatko kuvista Suomen kuuluisimpia kirkkoja tai niiden yksityiskohtia? Osaatko sanoa minkä kirkon kattomaalauksista nousi kohu 70-luvulla, mutta nykyään maalaukset ovat nähtävyys?\nLisää Iltalehden testejä ja visoja löydät täältä.",
+      "original_title": "Tunnistatko suomalaisia kirkkoja? 10/10-tulos vaatii todellista tuntemusta (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_685348d7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen johdanto tietovisaan, eikä se sisällä mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen johdanto tietovisaan, eikä se sisällä mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Rovaniemi Church",
+        "url": "https://en.wikipedia.org/wiki/Rovaniemi_Church"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomessa on lehtitietojen mukaan yli 800 kirkkoa.",
+        "Suomessa on yli kaksi kirkkoa jokaista kuntaa kohden."
+      ],
+      "queries": [
+        "kirkkojen määrä Suomessa",
+        "kirkkojen määrä per kunta Suomi"
+      ],
+      "results": [
+        {
+          "title": "Kristinusko Suomessa – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Kristinusko_Suomessa",
+          "snippet": "Vuonna 2050 kirkkoon kuuluvien osuuden ennustetaan olevan Suomessa 37 prosenttia. Määrää vähentää se, että suuret kirkolle uskolliset ikäluokat kuolevat pois ja kirkossa kastaminen vähenee."
+        },
+        {
+          "title": "Uskonto Suomessa – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Uskonto_Suomessa",
+          "snippet": "Toiseksi suurin kirkko on Suomen ortodoksinen kirkko, joka ilmoitti vuonna 2024 yli 55 000 jäsentä eli 1,1 prosenttia väestöstä."
+        },
+        {
+          "title": "Tilastotietoja - Katolinen kirkko Suomessa",
+          "url": "https://katolinen.fi/tietoa-kirkosta/kirkko-suomessa/tilastotietoja/",
+          "snippet": "Seurakuntien jäsenmäärä on kehittynyt seuraavasti välillä 1.1.2016–1.1.2024: Hiippakunnan jäsenrekisteri, jota hoidetaan seurakunnittain, uudistuu 2024–2025."
+        },
+        {
+          "title": "Tilastotietoa - Evl.fi",
+          "url": "https://evl.fi/tietoa-meista/perustietoa-kirkosta/tilastotietoa/",
+          "snippet": "Lähes 3,6 miljoonaa suomalaista kuului evankelis-luterilaiseen kirkkoon vuonna 2023. Prosentuaalisesti kirkon jäsenyys on 63,5 %:lla suomalaisista. Myös kirkon jäseneksi kastettujen lasten määrä, kirkollisten avioliittojen määrä sekä hautaan siunattujen määrä tilastoidaan."
+        },
+        {
+          "title": "Kirkolla edelleen lähes kolme ja puoli miljoonaa jäsentä ...",
+          "url": "https://www.seurakuntalainen.fi/uutiset/kirkolla-edelleen-lahes-kolme-ja-puoli-miljoonaa-jasenta-kirkkoon-liittyvien-maara-kasvussa/",
+          "snippet": "Feb 5, 2026 · Kirkkoon liittyneiden määrä jatkaa nousuaan jo useamman vuoden aikana. Suurin liittyneiden ikäryhmä oli 30–39-vuotiaat, jotka muodostivat 29 % kaikista liittyneistä. Rippikoulun kautta liittyneiden määrä jatkoi myös vuonna 2025 voimakasta kasvuaan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä (kirkkojen määrä, kunnat tai kattomaalaukset) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa kirkkorakennusten määrästä, joten suoria ristiriitoja ei voida todeta.\n3. **Puutteet:** Alkuperäinen artikkeli on viihdetesti, kun taas lähteet keskittyvät kirkkojen jäsenmääriin, demografiseen kehitykseen ja eri kirkkokuntien tilastoihin. Alkuperäisestä artikkelista puuttuu kaikki lähteiden mainitsema tilastollinen tieto uskonnoista Suomessa.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääosin yhteneviä ja täydentäviä; ne käsittelevät eri kirkkokuntien (evankelis-luterilainen, ortodoksinen, katolinen) jäsenmääriä ja trendejä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida arvioida annettujen lähteiden perusteella, sillä ne käsittelevät täysin eri aihetta (rakennukset vs. jäsenmäärät). Artikkeli on luonteeltaan kevyt visatyyppinen teksti, ei tilastollinen raportti. Annetut lähteet ovat hyödyttömiä tämän nimenomaisen artikkelin faktantarkistuksessa."
+    }
+  }
+}

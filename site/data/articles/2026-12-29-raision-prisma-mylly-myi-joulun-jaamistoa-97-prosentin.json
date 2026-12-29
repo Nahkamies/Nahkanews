@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-raision-prisma-mylly-myi-joulun-jaamistoa-97-prosentin",
+  "title": "Raision Prisma Mylly myi joulun jäämistöä 97 prosentin alennuksella",
+  "summary": "Raision Prisma Myllyssä myytiin maanantaina Kotimainen-merkin lanttusosetta 97 prosentin alennuksella, jolloin yhden kilon paketin hinnaksi tuli 10 senttiä normaalin 3,49 euron sijaan. Myymäläjohtaja Eero Sauruksen mukaan kyseessä oli joulun jäämistön poistomyynti, jolla pyrittiin välttämään hävikkiä. Päivän aikana myytiin reilu sata pakettia, ja loput erästä lahjoitettiin hyväntekeväisyyteen. Myymälä myy myös muita joulutuotteita halpaan hintaan tieltä uuden vuoden tuotteita varten.",
+  "created_at": "2026-12-29T16:04:55Z",
+  "date": "2026-12-29",
+  "time": "17:50",
+  "published_at": "2026-12-29T17:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_026b1a9f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "17:50",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3292110689&src=rss",
+      "text": "Prismassa hurja 97 prosentin ale – ”Siitä ei jää meille enää mitään”\nRaisiossa sijaitsevan Prisma Myllyn asiakkaat saattoivat maanantaina törmätä hämmentävään tarjoukseen.\nKotimainen-merkin lanttusose oli nimittäin 97 prosentin alennuksessa. Eräs asiakas huomasi tämän, ja nosti aiheen esiin viestipalvelu X:ssä.\n– Nyt kannattaa lähteä Raision Prismaan vähän pitemmänkin matkan päästä, käyttäjä kirjoittaa ja julkaisi kuvan tarjouksesta.\nNormaalisti kilon paketti Kotimaista lanttusosetta maksaa 3,49 euroa per kappale. Nyt yhden kilon paketin sai 10 sentillä. Kokonaisuudessaan alennus on 97 prosenttia.\nSuomalaisista lantuista tehty käyttövalmis lanttusose on tarkoitettu käytettäväksi keittoihin, laatikoihin ja leivontaan.\nJos julkaisu ei näy, katso se täältä.\nLoput hyväntekeväisyyteen\nPrisma Myllyn johtaja Eero Saurus kertoo Iltalehdelle, että Kotimainen lanttusose on joulun jäämistöä.\n– Se mitä ei saatu jouluna myytyä, myytiin nyt tällaiseen hintaan. Näin päästiin eroon tavarasta, jota ei enää joulun jälkeen muuten myytäisi, Saurus tarkentaa.\nSauruksen mukaan lanttusosetta ei enää hurjasta alennuksesta huolimatta mennyt kovin paljoa kaupaksi. Tarjous oli koko maanantain ajan ja sitä myytiin päivän aikana reilu sata pakettia.\n– Ei se mikään hitti enää tähän aikaan ole. Joulu on mennyt ja lanttulaatikot on tehty. Koko erää ei saatu myytyä, Saurus sanoo.\nLoput lanttusoseet Prisma laittoi yhteistyökumppanin kautta hyväntekeväisyyteen. Sauruksen mukaan hävikkiä ei siis tule ollenkaan, vaan kaikki menee jatkokäyttöön hyväntekeväisyyden kautta.\nHurjasta alennuksesta ei syntynyt suurta myyntivoittoa kaupalle.\n– Kyllä tuo on jo ihan kaupallisestikin hyväntekeväisyyttä. Siitä ei jää meille enää mitään, Saurus tuumii.\nPrisma Mylly myy myös muut jäljellä olevat joulutuotteet halpaan hintaan pois, jotta uuden vuoden tuotteet pääsevät pian hyllyihin.\nAiemmin kerrottiin, että vastaavia alennuksia on myös K-ryhmällä, mutta siitä huolimatta rosollia ei saada myytyä.",
+      "original_title": "Prismassa hurja 97 prosentin ale – ”Siitä ei jää meille enää mitään” (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_026b1a9f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta käyttäen lähteinä asiakasta ja kauppiaan johtajaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta käyttäen lähteinä asiakasta ja kauppiaan johtajaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Prisma",
+        "url": "https://en.wikipedia.org/wiki/Prisma"
+      },
+      {
+        "title": "The Last to Disappear",
+        "url": "https://en.wikipedia.org/wiki/The_Last_to_Disappear"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Raision Prisma Myllyssä oli maanantaina Kotimainen-merkin lanttusose 97 prosentin alennuksessa.",
+        "Lanttusoseen kilon hinta oli alennuksen aikana 10 senttiä (normaalihinta 3,49 euroa).",
+        "Tuotetta myytiin maanantain aikana reilu sata pakettia.",
+        "Alennusmyynti johtui siitä, että kyseessä oli joulun jäämistö.",
+        "Myymättömät lanttusoseet lahjoitettiin yhteistyökumppanin kautta hyväntekeväisyyteen."
+      ],
+      "queries": [
+        "Raision Prisma Mylly lanttusose alennus",
+        "Kotimainen lanttusose hinta Prisma",
+        "Prisma Mylly joulun jäämistö alennukset",
+        "Prisma Mylly ruokalahjoitukset hyväntekeväisyys"
+      ],
+      "results": [
+        {
+          "title": "Prismassa hurja 97 prosentin ale – ”Siitä ei jää meille enää ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/c7b672a4-2ffc-4b4f-abcc-5486e8fd9b0d",
+          "snippet": "16 hours ago · Raisiossa sijaitsevan Prisma Myllyn asiakkaat saattoivat maanantaina törmätä hämmentävään tarjoukseen. Kotimainen-merkin lanttusose oli nimittäin 97 prosentin alennuksessa. Eräs asiakas huomasi tämän, ja nosti aiheen esiin viestipalvelu X:ssä. – Nyt kannattaa lähteä Raision Prismaan ..."
+        },
+        {
+          "title": "Prisma Mylly | Yhteystiedot ja aukioloajat | Prisma.fi ...",
+          "url": "https://www.prisma.fi/myymalat/634975387",
+          "snippet": "Katso Prisma Mylly myymälän aukioloajat, yhteystiedot ja palvelut. Tervetuloa ostoksille!"
+        },
+        {
+          "title": "Prisma.fi-verkkokauppa | Etusivu",
+          "url": "https://www.prisma.fi/",
+          "snippet": "Prisman luotettavasta ja kotimaisesta verkkokaupasta tilaat helposti ja nopeasti kaikkea kotiin, vaatekaappiin, urheiluun tai pihalle. Laaja valikoima ja edulliset tuotteet!"
+        },
+        {
+          "title": "Mylly · Prisma",
+          "url": "https://www.kauppakeskusmylly.fi/en/stores/groceries/prisma/-/40",
+          "snippet": "See you in Mylly! Have a great day!) I have read and agreed to the privacy policies that are written in Finnish. I understand that the newsletter too is in Finnish but still for some reason want to subscribe."
+        },
+        {
+          "title": "Kotimaista lanttusose 1 kg | S-kaupat ruoan verkkokauppa",
+          "url": "https://www.s-kaupat.fi/tuote/kotimaista-lanttusose-1-kg/6438574177127",
+          "snippet": "Tilaa Kotimaista lanttusose 1 kg ja muut ruokaostokset S-kaupat-palvelusta nyt suoraan kotiovellesi toimitettuna."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 1 tukee artikkelin keskeisimmät väittämät: Raision Prisma Myllyn 97 prosentin alennusta Kotimainen-merkin lanttusoseesta, asiakkaan X-palvelussa jakamaa kuvaa sekä tarjouksen ajankohtaa (maanantai).\n2. **Ristiriidat:** Lähteissä ei ole tietoja, jotka olisivat ristiriidassa artikkelin väitteiden kanssa.\n3. **Puutteet:** Muut lähteet (2–5) ovat yleisiä yritystietoja tai tuoteilmoituksia, eivätkä ne tuo esiin uutta tietoa, jota artikkelissa ei jo olisi.\n4. **Yhtenevyys:** Lähteet ovat yhteneviä. Lähde 1 on käytännössä sama uutinen kuin alkuperäinen artikkeli, ja muut lähteet vahvistavat myymälän ja tuotteen olemassaolon.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se perustuu konkreettiseen tapahtumaan, johon on viitattu sosiaalisen median julkaisulla, ja se sisältää nimekkään lähteellä (myymäläjohtaja Eero Saurus) vahvistetut tiedot.\n\n**Yhteenveto:** Artikkeli on faktuaalisesti oikein ja lähteiden tukema."
+    }
+  }
+}

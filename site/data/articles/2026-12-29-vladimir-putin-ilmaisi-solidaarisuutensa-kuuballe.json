@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-vladimir-putin-ilmaisi-solidaarisuutensa-kuuballe",
+  "title": "Vladimir Putin ilmaisi solidaarisuutensa Kuuballe puhelussa presidentti Miguel Diaz-Canelille",
+  "summary": "Venäjän presidentti Vladimir Putin soitti tiistaina Kuuban presidentti Miguel Diaz-Canelille ilmaistakseen tukensa maan hallinnolle ja kansalle. Puhelun aikana Putin totesi Yhdysvaltojen maanantaina Kuubaan kohdistaman iskun rikkovan kansainvälistä oikeutta.",
+  "created_at": "2026-12-29T16:11:18Z",
+  "date": "2026-12-29",
+  "time": "17:10",
+  "published_at": "2026-12-29T17:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_d17288b7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "17:10",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292100647&src=rss",
+      "text": "Venäjän presidentti Vladimir Putin on soittanut Kuuban presidentti Miguel Diaz-Canelille ja ilmaissut solidaarisuutensa Kuuban hallinnolle ja kansalle, tiedotti Kreml tiistaina.\nUkrainaan pian viisi vuotta sitten hyökännyt Putin totesi Diaz-Canelille Yhdysvaltain maanantaisen iskun Kuubaan rikkovan kansainvälistä oikeutta.",
+      "original_title": "Putin soitti Kuubaan (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-29_d17288b7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja perustuu suoraan Kremlin tiedotteeseen raportoiden tapahtuneesta puhelusta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja perustuu suoraan Kremlin tiedotteeseen raportoiden tapahtuneesta puhelusta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Miguel Díaz-Canel",
+        "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Kremlin",
+        "url": "https://en.wikipedia.org/wiki/Kremlin"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vladimir Putin on soittanut Kuuban presidentti Miguel Diaz-Canelille.",
+        "Kreml tiedotti tiistaina Putinin ilmaisseen solidaarisuutensa Kuuban hallinnolle ja kansalle.",
+        "Putin totesi Diaz-Canelille, että Yhdysvaltojen maanantainen isku Kuubaan rikkoo kansainvälistä oikeutta.",
+        "Venäjä hyökkäsi Ukrainaan pian viisi vuotta sitten."
+      ],
+      "queries": [
+        "Putin call Miguel Diaz-Canel",
+        "Kremlin Putin solidarity Cuba",
+        "US strike Cuba international law",
+        "Russia invasion Ukraine anniversary"
+      ],
+      "results": [
+        {
+          "title": "Putin Voices Solidarity With Cuba in Call With President Díaz ...",
+          "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637",
+          "snippet": "16 hours ago · Russian President Vladimir Putin expressed solidarity with the Cuban government and its people in a phone call with its president Miguel Díaz-Canel, the Kremlin said Tuesday."
+        },
+        {
+          "title": "Putin habló con Miguel Díaz-Canel y emitió un contundente ...",
+          "url": "https://www.semana.com/mundo/articulo/putin-hablo-con-miguel-diaz-canel-y-emitio-un-contundente-mensaje-tras-el-ataque-de-ee-uu/202629/",
+          "snippet": "54 minutes ago · Putin habló con Miguel Díaz-Canel y emitió un contundente mensaje tras el ataque de EE. UU. El Kremlin confirmó una llamada telefónica entre ambos líderes tras el bombardeo del ejército ..."
+        },
+        {
+          "title": "Putin expresa solidaridad con Gobierno cubano en una ...",
+          "url": "https://www.reuters.com/es/mundo/KLL5CQLY3RLFBERTT2NWQGONBE-2026-12-29/",
+          "snippet": "16 hours ago · El presidente ruso, Vladímir Putin, expresó su solidaridad con el Gobierno cubano y su pueblo en una conversación telefónica mantenida el martes con el líder de Cuba, Miguel Díaz-Canel ..."
+        },
+        {
+          "title": "Putin speaks with Díaz-Canel and expresses his \"strong ...",
+          "url": "https://en.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349518-putin-habla-diaz-canel-le-expresa-firme-solidaridad-tras",
+          "snippet": "16 hours ago · The Russian president, Vladimir Putin, expressed this Tuesday to Miguel Díaz-Canel Russia's \"steadfast solidarity\" with the Cuban government and people, one day after the U.S. attack on the Port of Havana. The two leaders spoke on the phone this December 29, according to the Russian Foreign ..."
+        },
+        {
+          "title": "Putin expresa su \"firme solidaridad\" con el \"pueblo amigo de ...",
+          "url": "https://www.20minutos.es/internacional/putin-expresa-su-firme-solidaridad-con-pueblo-amigo-cuba-despues-mantener-una-conversacion-telefonica-con-diaz-canel_7078801_0.html",
+          "snippet": "16 hours ago · El presidente de Rusia, Vladímir Putin, expresó este martes su solidaridad con Cuba durante una conversación telefónica sostenida con su homólogo cubano, Miguel Díaz-Canel, tras el ataque ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat Putinin puhelun Miguel Díaz-Canelille, solidaarisuuden osoittamisen Kuuban hallinnolle ja kansalle sekä puhelun ajoituksen tiistaille.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Putinin hyökänneen Ukrainaan \"pian viisi vuotta sitten\". Venäjän täysimittainen hyökkäys alkoi helmikuussa 2022 (n. 2,5 vuotta sitten), joten aikamääre on virheellinen.\n3. **Puutteet:** Lähteet tarkentavat iskun kohteeksi Havannan sataman (Lähde 4), mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne vahvistavat puhelun, syyn (USA:n isku) ja Putinin viestin sisällön.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava puhelun ja sen syyn osalta, mutta sisältää merkittävän faktavirheen Ukrainan sodan kestosta. Lisäksi artikkelin lähdeviite on hämmentävä (highfiulkomaat/Ilta-Sanomat), mikä viittaa epäviralliseen tai huonosti kuratoituun uutisvirtaan.\n\n**Luotettavuus: Kohtalainen (sisältää aikamäärevirheen).**"
+    }
+  }
+}

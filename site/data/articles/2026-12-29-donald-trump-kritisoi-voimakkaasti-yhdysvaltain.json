@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-donald-trump-kritisoi-voimakkaasti-yhdysvaltain",
+  "title": "Donald Trump kritisoi voimakkaasti Yhdysvaltain keskuspankkia korkopäätösten vuoksi",
+  "summary": "Yhdysvaltain presidentti Donald Trump on kutsunut keskuspankki Federal Reserveä maan vaarallisimmaksi viholliseksi Truth Social -palvelussa. Trump on suuttunut siitä, ettei keskuspankki ole suostunut laskemaan ohjauskorkoja hänen vaatimuksistaan, vaan päätti päinvastoin nostaa korkoa 9. joulukuuta ja vihjasi nostojen jatkuvan. Trumpin mukaan korkea korkotaso tuhoaa maan varallisuuden ja estää talouskasvun, ja hän vaatii Yhdysvalloilta maailman matalinta korkotasoa. Trump kritisoi myös valtion korkomenojen kasvua, joka on ohittanut puolustusmenot. Keskuspankkien itsenäisyys on länsimaissa keskeinen taloudellinen peruspilari, minkä vuoksi Trumpin julkinen painostus on herättänyt kritiikkiä.",
+  "created_at": "2026-12-29T16:08:41Z",
+  "date": "2026-12-29",
+  "time": "17:30",
+  "published_at": "2026-12-29T17:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_a9626a11.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "17:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292105453&src=rss",
+      "text": "Donald Trump inhoaa korkoja. Keskuspankki ei vain taivu hänen tahtoonsa.\nYhdysvaltain presidentti Donald Trump on julistanut maalleen uuden arkkivihollisen: Yhdysvaltain keskuspankin.\n– Maamme suurin ja vaarallisin vihollinen ei ole Kiina, Venäjä tai kukaan muu vaan keskuspankki Federal Reserve, Trump kommentoi omistamassaan Truth-somepalvelussa.\nTrump on suuttunut keskuspankki Fedille, sillä se ei ole suostunut laskemaan ohjauskorkoja, vaikka Trump on näin useita kertoja vaatinut.\nPäinvastoin keskuspankki päätti 9. joulukuuta nostaa keskeistä ohjauskorkoa ja vihjasi jo aiemmin aloitettujen koronnostojen jatkuvan.\nEnnen joulukuun koronnostoa Trump lähetti keskuspankin johtokunnan jäsenille harvinaisen kirjeen, jossa hän teki korkotahtoaan selväksi.\nTrumpin harmiksi keskuspankki ei tuolloinkaan taipunut hänen tahtoonsa.\nLue lisää: Keskuspankki teki odotetun – Trump kiehuu\nTrumpin tuoreen näkemyksen mukaan Fed tuhoaa Yhdysvaltojen varallisuuden eikä anna ”upean talousmoottorin, joka on rakennettu kahden viime vuoden aikana, tehdä sitä työtä, johon se on tarkoitettu\".\nTrumpin mukaan tästä seuraa \"hyvin pahoja asioita\", jotka tapahtuvat nopeasti. Presidentti kirjoittaa, että Yhdysvalloilla tulisi olla matalin korko koko maailmassa.\nPäivityksessään Trump harmittelee myös Yhdysvaltain valtion korkomenojen suurta määrää. Summa on jo suurempi kuin esimerkiksi maan puolustusmenot.\nTrumpin keskuspankkihöyryämistä voidaan pitää erittäin epäsopivana, sillä varsinkin länsimaissa keskuspankkien itsenäinen asema on yksi koko talouselämän keskeisistä peruspilareista.",
+      "original_title": "Trump löysi uuden mörön yllättävästä suunnasta: \"Ei Kiina, Venäjä vaan...\" (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-29_a9626a11.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti raportoi faktat Trumpin kommenteista, mutta sisältää toimittajan tulkintaa ja arvottavaa tekstiä Trumpin käytöksen epäsopivuudesta suhteessa keskuspankkien itsenäisyyteen.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti raportoi faktat Trumpin kommenteista, mutta sisältää toimittajan tulkintaa ja arvottavaa tekstiä Trumpin käytöksen epäsopivuudesta suhteessa keskuspankkien itsenäisyyteen."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Federal Reserve",
+        "url": "https://en.wikipedia.org/wiki/Federal_Reserve"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Truth Social",
+        "url": "https://en.wikipedia.org/wiki/Truth_Social"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump on väittänyt Truth Social -palvelussa, että Yhdysvaltain keskuspankki Federal Reserve on maan suurin ja vaarallisin vihollinen.",
+        "Federal Reserve päätti 9. joulukuuta nostaa keskeistä ohjauskorkoa.",
+        "Donald Trump on vaatinut keskuspankkia laskemaan ohjauskorkoja.",
+        "Donald Trump on lähettänyt keskuspankin johtokunnan jäsenille kirjeen, jossa hän ilmaisi tahtonsa korkojen suhteen.",
+        "Yhdysvaltain valtion korkomenot ovat suuremmat kuin maan puolustusmenot."
+      ],
+      "queries": [
+        "Donald Trump Federal Reserve \"biggest and most dangerous enemy",
+        "Federal Reserve interest rate hike December 9",
+        "Donald Trump demand Federal Reserve lower interest rates",
+        "Donald Trump letter Federal Reserve board interest rates",
+        "US government interest payments vs defense spending"
+      ],
+      "results": [
+        {
+          "title": "Trump says Federal Reserve is the 'biggest and most dangerous ...",
+          "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725",
+          "snippet": "1 day ago · President Donald Trump called the Federal Reserve the \"most dangerous enemy\" of the United States, describing the central bank as a larger threat than countries often considered U.S. adversaries, such as China or Russia. The public comments marked heated criticism of the Fed, even by Trump's ..."
+        },
+        {
+          "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous ...",
+          "url": "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html?fr=sycsrp_catchall",
+          "snippet": "23 hours ago · President Trump renewed his criticism of the Federal Reserve over high US borrowing costs, calling the central bank the US's \"biggest and most dangerous enemy.\" \"Interest Expense is our Number One ..."
+        },
+        {
+          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S ...",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "snippet": "1 day ago · U.S. President Donald Trump has called the Federal Reserve the country's \"most dangerous enemy,\" as he renewed his demands for lower interest rates."
+        },
+        {
+          "title": "Trump calls Federal Reserve the 'biggest' enemy of the US ...",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-calls-federal-biggest-enemy-092318802.html?fr=sycsrp_catchall",
+          "snippet": "1 day ago · US President Donald Trump said on Sunday that the Federal Reserve was the country's \"most dangerous enemy,\" once again urging the US central bank to lower interest rates."
+        },
+        {
+          "title": "President Donald Trump Just Labeled the Federal Reserve as ...",
+          "url": "https://www.fool.com/investing/2026/12/28/president-donald-trump-just-labeled-the-federal-reserve-as-the-country-s-most-dangerous-enemy-but-fed-chair-kevin-warsh-has-bigger-problems-to-deal-with/",
+          "snippet": "21 hours ago · President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With Trump has butted heads with the ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väittämää siitä, että Trump on kutsunut Federal Reserveä Yhdysvaltojen \"vaarallisimmaksi viholliseksi\" (suuremmaksi kuin Kiina tai Venäjä) ja vaatinut korkojen laskua. Myös huoli korkomenoista mainitaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli viittaa joulukuun 9. päivän koronnostoon ja kirjeeseen johtokunnalle, mikä viittaa historiallisiin tapahtumiin Trumpin ensimmäiseltä kaudelta. Tuoreet lähteet (1–5) taas kertovat näiden kommenttien olevan \"tuoreita\" (1 vrk sitten), mikä viittaa nykyhetkeen.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita Kevin Warshia, johon Lähde 5 viittaa.\n4. **Yhtenevyys:** Lähteet 1–5 ovat keskenään täysin yhteneviä: ne raportoivat Trumpin tuoreesta Truth Social -päivityksestä ja kritiikistä korkotasoa kohtaan.\n5. **Yleisarvio:** Artikkeli on osittain luotettava, mutta hämmentävä. Se yhdistää Trumpin nykyiset kommentit (Truth Social) ja vanhat tapahtumat (joulukuun koronnostot) ikään kuin ne tapahtuisivat nyt. Artikkeli vaikuttaa olevan joko vanha teksti, johon on lisätty uusi alku, tai kirjoittaja on sekoittanut eri aikakausien tapahtumat."
+    }
+  }
+}
