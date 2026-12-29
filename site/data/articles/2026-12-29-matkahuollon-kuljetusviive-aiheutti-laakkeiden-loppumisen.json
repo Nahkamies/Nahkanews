@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-matkahuollon-kuljetusviive-aiheutti-laakkeiden-loppumisen",
+  "title": "Matkahuollon kuljetusviive aiheutti lääkkeiden loppumisen potilaalta Kouvolan Inkeroisissa",
+  "summary": "Päivittäistä erityislupavalmistetta tarvitseva nainen joutui pienentämään lääkeannostaan ja olemaan kokonaan ilman lääkitystä sunnuntaina, kun Porvoosta lähetetty lääkepaketti kulki poikkeuksellisen pitkän reitin Vantaan, Tampereen, Lappeenrannan ja Lahden kautta. Lääkäin 16. joulukuuta lähetetty paketti saapui Inkeroisiin vasta maanantaina 21. joulukuuta. Matkahuollon pakettipalveluiden johtaja Kati Nevalainen totesi kyseessä olleen yksittäistapaus, mutta korosti, että toimitus tapahtui kolmen arkipäivän lupauksen mukaisesti.",
+  "created_at": "2026-12-29T12:12:46Z",
+  "date": "2026-12-29",
+  "time": "13:10",
+  "published_at": "2026-12-29T13:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_111563ac.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "13:10",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292041259&src=rss",
+      "text": "Päivittäistä lääkehoitoa tarvitsevan naisen lääkkeet ehtivät loppua pakettitoimituksen viivästymisen seurauksena Kouvolan Inkeroisissa, kertoo Kouvolan Sanomat.\nNainen kertoo tarvitsevansa päivittäin erityisluvalla saamaansa lääkevalmistetta. Koska kyse on erityislupavalmisteesta, ei lääkettä saa apteekista noin vain, vaan apteekin täytyy tilata se erikseen. Toimitusajat voivat olla pitkiä.\nNainen kertoo soittaneensa lääkärilleen keskiviikkona 16. joulukuuta. Lääkäri laittoi lääkelähetyksen matkaan Porvoosta Matkahuollon pakettiautomaatin kautta, jotta nainen pärjäisi ainakin joulun yli. Lääkkeiden oli määrä saapua Inkeroisiin parissa päivässä.\nVielä keskiviikkona lähetys ei liikkunut. Sitten se siirtyi Porvoosta Vantaalle, nainen kertoo KS:lle. Perjantain vastaisena yönä lääkepaketti kuljetettiin Tampereelle, josta se siirrettiin illalla Lappeenrantaan.\nLauantaiaamuna lääkkeet olivat jatkaneet matkaansa Lahteen. Maanantaiaamuna 21. joulukuuta nainen sai ilmoituksen lääkelähetyksen lähdöstä kohti Inkeroisia, jonne se saapui yhden jälkeen iltapäivällä.\nNainen sanoo joutuneensa pienentämään päivittäistä lääkeannostaan, jotta lääke ei loppuisi ennen toimituksen saapumista. Sunnuntain nainen joutui pärjäämään kokonaan ilman lääkitystään.\nMatkahuollon pakettipalveluiden johtaja Kati Nevalainen sanoo KS:lle, että kyseessä on ollut yksittäistapaus, jossa paketti on ohjautunut poikkeavalle reitille, mikä on pidentänyt toimitusaikaa.\nNevalainen huomauttaa, että paketti toimitettiin Matkahuollon toimitusaikalupauksen mukaisesti kolmessa arkipäivässä.",
+      "original_title": "KS: Naisen tärkeät lääkkeet joutuivat erikoiseen paketti­rumbaan (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-29_111563ac.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta sekä sisältää vastapuolen kommentin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta sekä sisältää vastapuolen kommentin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Matkahuolto",
+        "url": "https://en.wikipedia.org/wiki/Matkahuolto"
+      },
+      {
+        "title": "Ingrian Finns",
+        "url": "https://en.wikipedia.org/wiki/Ingrian_Finns"
+      },
+      {
+        "title": "Kouvolan Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Kouvolan_Sanomat"
+      },
+      {
+        "title": "Iconcrash",
+        "url": "https://en.wikipedia.org/wiki/Iconcrash"
+      },
+      {
+        "title": "Porvoo",
+        "url": "https://en.wikipedia.org/wiki/Porvoo"
+      },
+      {
+        "title": "Vantaa",
+        "url": "https://en.wikipedia.org/wiki/Vantaa"
+      },
+      {
+        "title": "Tampere",
+        "url": "https://en.wikipedia.org/wiki/Tampere"
+      },
+      {
+        "title": "Lappeenranta",
+        "url": "https://en.wikipedia.org/wiki/Lappeenranta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nainen tarvitsee päivittäin erityisluvalla saatavaa lääkevalmistetta.",
+        "Lääkäri lähetti lääkkeet Porvoosta Matkahuollon pakettiautomaatin kautta keskiviikkona 16. joulukuuta.",
+        "Lääkepaketti kulki reittiä Porvoo–Vantaa–Tampere–Lappeenranta–Lahti ennen saapumistaan Inkeroisiin maanantaina 21. joulukuuta.",
+        "Nainen joutui pienentämään lääkeannostaan ja oli sunnuntaina kokonaan ilman lääkitystä.",
+        "Matkahuollon pakettipalveluiden johtaja Kati Nevalainen toteaa paketin ohjautuneen poikkeavalle reitille, mutta toimituksen toteutuneen kolmen arkipäivän lupauksen mukaisesti."
+      ],
+      "queries": [
+        "Matkahuolto lääkepaketti viivästys Inkeroinen",
+        "Matkahuolto pakettiautomaatti toimitusaika lääkkeet",
+        "Kati Nevalainen Matkahuolto pakettipalvelut"
+      ],
+      "results": [
+        {
+          "title": "Lähetä paketti helposti Suomessa | Matkahuolto",
+          "url": "https://www.matkahuolto.fi/paketit/paketit-kotimaahan",
+          "snippet": "Ilmoitamme vastaanottajalle Matkahuolto Paketit -sovelluksen ilmoituksella, tekstiviestillä tai sähköpostilla, kun paketti on noudettavissa. Vastaanottaja saa paketin noutopisteistä noutokoodin avulla."
+        },
+        {
+          "title": "Etusivu - Matkahuolto",
+          "url": "https://paketit.matkahuolto.fi/",
+          "snippet": "Dec 15, 2026 · Vältä paketstrofi verkkokaupan kassalla, valitse toimitustavaksi Matkahuolto ja kerää pisteet kotiin. Paketit-äpin käyttäjänä voit nyt lunastaa ansaitsemillasi pisteillä myös alennuskoodeja suosittuihin verkkokauppoihin ja säästää seuraavasta ostoksestasi."
+        },
+        {
+          "title": "Etsi lähin toimipiste - Matkahuolto",
+          "url": "https://www.matkahuolto.fi/jattopiste",
+          "snippet": "Linja-autoliikenteen aikataulut, pakettipalvelut yrityksille ja yksityisille. Matkahuollosta matkat ja paketit helposti joka puolelle Suomea."
+        },
+        {
+          "title": "Asiakaspalvelu henkilöasiakkaille | Matkahuolto",
+          "url": "https://paketit.matkahuolto.fi/asiakaspalvelu",
+          "snippet": "Matkahuollon asiakastuki auttaa paketteihin ja matkalippuihin liittyvissä pulmatilanteissa arkisin ja viikonloppuisin."
+        },
+        {
+          "title": "Matkahuolto Reittiopas",
+          "url": "https://reittiopas.matkahuolto.fi/",
+          "snippet": "Reittihaku tehdään automaattisesti kun lähtöpaikka ja määränpää on asetettu. Haun parametrien muuttaminen laukaisee uuden reittihaun. Navigoi hakukenttiin tab-näppäimellä. Minne mennään?"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki lähteistä:** Mikään annetuista lähteistä ei tue artikkelin konkreettisia väittämistä (tapausta, henkilöitä tai tapahtumaketjua). Lähteet ovat Matkahuollon yleisiä palvelukuvauksia ja markkinointitekstejä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele kyseistä tapausta.\n3. **Puuttuvat tiedot:** Artikkelissa mainitut yksityiskohdat (kuten Kati Nevalaisen kommentit tai lääkkeiden reitti) eivät esiinny lähteissä. Lähteet kertovat vain yleisistä palveluista, kuten sovelluksesta ja asiakaspalvelusta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki ovat Matkahuollon virallisia verkkosivujen osioita, jotka kuvaavat yrityksen toimintaa.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella, sillä lähteet ovat yleisluontoisia eikä niissä ole uutisarvoista tietoa. Artikkeli itsessään viittaa lähteekseen Kouvolan Sanomat ja Ilta-Sanomat, mutta näitä alkuperäisiä uutislähteitä ei ole annettu tarkistettavaksi. Annetuilla lähteillä ei voida siis todentaa artikkelin luotettavuutta."
+    }
+  }
+}

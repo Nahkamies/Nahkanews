@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-helsingin-poliisi-on-saanut-kymmenia-ilmoituksia",
+  "title": "Helsingin poliisi on saanut kymmeniä ilmoituksia vaarallisesta ilotulitteiden käytöstä",
+  "summary": "Helsingin poliisi on tiistaina raportoinut saaneensa yli 50 ilmoitusta nuorten häiritsevästä ja vaarallisesta ilotulitteiden ampumisesta asuinalueilla, joissa rakennuksia ja autoja on ammuttu kohti. Vaikka myynti alkoi 27. joulukuuta, ampuminen on sallittua vain uutenavuotena rajoitettuina kellonaikoina. Poliisi muistuttaa, että muina aikoina käyttö on lainvastaista ja voi johtaa sakkoihin, vahingonkorvauksiin tai rikosvastuuseen, erityisesti jos ilotulitteita on luovutettu alaikäisille.",
+  "created_at": "2026-12-29T12:14:41Z",
+  "date": "2026-12-29",
+  "time": "12:51",
+  "published_at": "2026-12-29T12:51:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_7133531e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "12:51",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3292040850&src=rss",
+      "text": "Helsingissä on räjäytelty jo kasapäin ilotulitteita\nPoliisi on saanut Helsingissä jo yli 50 ilmoitusta nuorten vaarallisesta tai häiritsevästä ilotulitteiden ampumisesta, kertoi Helsingin poliisi tiistaina.\nHätäkeskukseen tulleiden ilmoitusten mukaan ilotulitteita on ammuttu asuinalueilla muun muassa autoja ja rakennuksia kohti.\nIlotulitteita on myyty 27. joulukuuta alkaen. Niiden ampuminen on kuitenkin sallittua vasta uutenavuotena rajoitettuina kellonaikoina. Poliisi muistuttaa, että muina aikoina ilotulitteiden käyttö ilman erillistä ilmoitusta on lainvastaista.\nIlotulitteiden väärinkäytöstä voi tulla rangaistukseksi sakkoja. Lisäksi voi joutua maksamaan vahingonkorvauksia, jos ilotulite aiheuttaa vahinkoa omaisuudelle tai toiselle ihmiselle. Rikosvastuuseen voi myös joutua, jos luovuttaa ilotulitteita alaikäiselle.",
+      "original_title": "Helsingissä on räjäytelty jo kasapäin ilotulitteita (Suomenmaa)",
+      "file": "highfikotimaa_2026-12-29_7133531e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti poliisin antamista tiedoista ja voimassa olevasta lainsäädännöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti poliisin antamista tiedoista ja voimassa olevasta lainsäädännöstä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "List of school attacks in Finland",
+        "url": "https://en.wikipedia.org/wiki/List_of_school_attacks_in_Finland"
+      },
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin poliisi on saanut yli 50 ilmoitusta nuorten vaarallisesta tai häiritsevästä ilotulitteiden ampumisesta.",
+        "Ilotulitteita on ammuttu asuinalueilla autoja ja rakennuksia kohti.",
+        "Ilotulitteita on myyty 27. joulukuuta alkaen.",
+        "Ilotulitteiden ampuminen on sallittua vain uutenavuotena rajoitettuina kellonaikoina.",
+        "Ilotulitteiden käyttö ilman erillistä ilmoitusta sallittujen aikojen ulkopuolella on lainvastaista."
+      ],
+      "queries": [
+        "Helsingin poliisi nuorten ilotulitteet ilmoitukset",
+        "ilotulitteiden ampuminen asuinalueilla Helsinki",
+        "ilotulitteiden myyntiaika Suomi 2023",
+        "ilotulitteiden sallitut kellonajat uutenavuotena",
+        "ilotulitteiden käyttö lainvastaisuus Suomi"
+      ],
+      "results": [
+        {
+          "title": "Ilotulitteiden käyttö - Turvallisuus- ja kemikaalivirasto (Tukes)",
+          "url": "https://tukes.fi/koti-ja-vapaa-aika/ilotulitteet",
+          "snippet": "Ilotulitteiden käyttöä asutusalueiden keskellä tulisi siis välttää. Sopivia paikkoja ovat syrjemmällä olevat aukeiden reunamat, kuten pellot, erilaiset kentät, isot tyhjänä olevat pysäköintialueet, vesialueet ja vastaavat alueet, jossa ilotulitteet voidaan suunnata turvalliseen suuntaan."
+        },
+        {
+          "title": "Helsingissä useita ilotulitteisiin liittyviä tehtäviä - Poliisi",
+          "url": "https://poliisi.fi/-/helsingissa-useita-ilotulitteisiin-liittyvia-tehtavia",
+          "snippet": "12 hours ago · Helsingissä ilotulitteiden ampuminen on kiellettyä ydinkeskustan alueella sekä useilla toreilla, aukioilla ja ostoskeskuksen alueilla eri kaupunginosissa. Ilotulitusraketteja väärin käyttävä voi syyllistyä esimerkiksi järjestysrikkomukseen, varomattomaan käsittelyyn tai räjähdesäännösten rikkomiseen."
+        },
+        {
+          "title": "Helsingissä on jo räjäytelty kasapäin ilotulitteita | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/helsingissa-on-jo-rajaytelty-kasapain-ilotulitteita-osa-rakennuksia-ja-autoja-kohti/9440572",
+          "snippet": "12 hours ago · Poliisi on saanut Helsingissä jo yli 50 ilmoitusta nuorten vaarallisesta tai häiritsevästä ilotulitteiden ampumisesta, kertoo Helsingin poliisi. Hätäkeskukseen tulleiden ilmoitusten mukaan ilotulitteita on ammuttu asuinalueilla muun muassa autoja ja rakennuksia kohti. Ilotulitteita on myyty 27. joulukuuta alkaen. Niiden ampuminen on kuitenkin sallittua vasta uutenavuotena rajoitettuina ..."
+        },
+        {
+          "title": "Poliisilla ollut kymmeniä tehtäviä Helsingissä, kun nuoret ...",
+          "url": "https://yle.fi/a/74-20264330",
+          "snippet": "12 hours ago · Parin viime vuorokauden aikana poliisilla on ollut Helsingissä yli 50 tehtävää, joissa kansalaiset ovat ilmoittaneet nuorten vaarallisesta tai häiritsevästä ilotulitteiden ampumisesta. Hätäkeskukseen tulleiden ilmoitusten mukaan ilotulitusraketteja on ammuttu asuinalueilla esimerkiksi autoja ja rakennuksia kohti."
+        },
+        {
+          "title": "Helsingissä poliisilla jo nyt useita ilotulitteisiin ...",
+          "url": "https://rikosuutiset.fi/helsingissa-poliisilla-jo-nyt-useita-ilotulitteisiin-liittyvia-tehtavia/",
+          "snippet": "12 hours ago · Helsinki. Viimeisten parin vuorokauden aikana poliisilla on ollut eri puolilla Helsinkiä yli 50 tehtävää, joissa kansalaiset ovat ilmoittaneet nuorten vaarallisesta tai häiritsevästä ilotulitteiden…"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 3, 4 ja 5 tukevat täysin väitteitä yli 50 ilmoituksesta, nuorten vaarallisesta ampumisesta asuinalueilla sekä kohteina olleista autoista ja rakennuksista. Lähde 3 vahvistaa myös myyntipäivämäärän (27.12.) ja sääntöjen.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat poliisin tarkemmat tiedot (Lähde 2) siitä, että ampuminen on kiellettyä erityisesti ydinkeskustassa, toreilla ja ostoskeskusten alueilla. Myös tarkemmat rikosnimikkeet (esim. varomaton käsittely) puuttuvat.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. UutisLähteet (3, 4, 5) toistavat saman poliisin tiedon, ja viranomaislähteet (Tukes, Poliisi) antavat yleistä ja täydentävää tietoa säännöistä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se perustuu suoraan poliisin tiedotteisiin, ja sen tiedot on vahvistettu useista riippumattomista uutislähteistä."
+    }
+  }
+}

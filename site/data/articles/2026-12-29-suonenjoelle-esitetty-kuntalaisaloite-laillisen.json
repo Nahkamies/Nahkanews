@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-suonenjoelle-esitetty-kuntalaisaloite-laillisen",
+  "title": "Suonenjoelle esitetty kuntalaisaloite laillisen graffitiseinän perustamisesta",
+  "summary": "Oikeusministeriön Kuntalaisaloite.fi-palvelussa on julkaistu aloite, jossa pyydetään Suonenjoen kaupunkia selvittämään mahdollisuutta perustaa kaupungin alueelle kaikille avoin ja laillinen graffitiseinä.",
+  "created_at": "2026-12-29T12:16:02Z",
+  "date": "2026-12-29",
+  "time": "11:25",
+  "published_at": "2026-12-29T11:25:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_e742ed80.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "11:25",
+      "url": "https://high.fi/rd.cfm?rid=1234&sid=3292047763&src=rss",
+      "text": "Kuntalaisaloitteessa esitetään graffitiseinän perustamista Suonenjoelle\nOikeusministeriön Kuntalaisaloite.fi-verkkopalvelussa on julkaistu kuntalaisaloite, jossa esitetään, että Suonenjoen kaupunki selvittäisi mahdollisuutta perustaa kaupungin alueelle kaikille avoin ja laillinen graffitiseinä.\nVain tilaajille",
+      "original_title": "Kuntalaisaloitteessa esitetään graffitiseinän perustamista Suonenjoelle (Sisä-Savo)",
+      "file": "highfipohjoissavo_2026-12-29_e742ed80.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta eli kuntalaisaloitteen julkaisemisesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta eli kuntalaisaloitteen julkaisemisesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Suonenjoki",
+        "url": "https://en.wikipedia.org/wiki/Suonenjoki"
+      },
+      {
+        "title": "Ministry of Justice (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Ministry_of_Justice_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuntalaisaloite.fi-verkkopalvelussa on julkaistu kuntalaisaloite koskien Suonenjoen kaupunkia.",
+        "Aloitteessa esitetään, että Suonenjoen kaupunki selvittäisi mahdollisuutta perustaa kaupungin alueelle laillinen graffitiseinä.",
+        "Aloitteessa esitetään, että graffitiseinän tulisi olla kaikille avoin."
+      ],
+      "queries": [
+        "Suonenki kuntalaisaloite graffitiseinä",
+        "Suonenki kaupunki laillinen graffitiseinä"
+      ],
+      "results": [
+        {
+          "title": "Laillisen graffitiseinän perustaminen Suonenjoelle ...",
+          "url": "https://www.kuntalaisaloite.fi/sv/initiativ/50779",
+          "snippet": "Esitän, että Suonenjoen kaupunki selvittää mahdollisuutta perustaa kaupungin alueelle kaikille avoin, laillinen graffitiseinä. Ensisijaisena vaihtoehtona olisi ottaa käyttöön jokin olemassa oleva alikulkutunneli tai muu soveltuva seinäpinta."
+        },
+        {
+          "title": "Kuntalaisaloite - Suonenjoki",
+          "url": "https://suonenjoki.fi/kaupunki-ja-hallinto/osallistu-ja-vaikuta/kuntalaisaloite/",
+          "snippet": "Suonenjoen kaupunki on ottanut käyttöön www.kuntalaisaloite.fi -palvelun, jonka kautta kuntalaiset voivat tehdä sähköisesti kuntalaisaloitteita. Kuntalaisloitteen käsittelee se kunnan viranomainen, jolla on toimivalta tehdä päätöksiä aloitteen tarkoittamassa asiassa."
+        },
+        {
+          "title": "Nuorisolle graffitiseinä, tielle katuvalot – kuntalaisaloite ...",
+          "url": "https://www.kaleva.fi/nuorisolle-graffitiseina-tielle-katuvalot-kuntalai/11482156",
+          "snippet": "Jan 17, 2025 · Viisikymppisiä ensi vuonna juhliva kuntalaisaloite on oululaisille selvästi tärkeä vaikuttamisen väline, jota on opittu käyttämään niin pienissä kuin suurissa asioissa."
+        },
+        {
+          "title": "Graffitiseinä Launosiiin - Kuntalaisaloitepalvelu",
+          "url": "https://www.kuntalaisaloite.fi/fi/aloite/30855",
+          "snippet": "Laillinen graffitiseinä Launosiin. Graffiti seinä voisi sijaita tämän hetkisen nuorisotilan \"syvennyksessä\" koulun luona, tai esimerkiksi uudessa hiekan säilytyspaikassa vanhan juna-aseman edessä."
+        },
+        {
+          "title": "Turenkiin laillinen graffitiseinä - Kuntalaisaloitepalvelu",
+          "url": "https://www.kuntalaisaloite.fi/fi/aloite/27382",
+          "snippet": "Graffitien teko on hyvä harrastus kaiken ikäisille, ongelma on vain se että turengissa kaikki graffitin teko on laitonta. Graffitiseinä antaisi mahdollisuuden ihmisille tehdä graffiteja laillisesti."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteiden 1 ja 2 perusteella väite on totta: Suonenjoella on tehty kuntalaisaloite laillisen graffitiseinän perustamiseksi Kuntalaisaloite.fi-palvelun kautta.\n2. **Ristiriidat:** Ei havaittu.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Lähteessä 1 esitettyä konkreettista ehdotusta käyttää alikulkutunneliä tai muuta soveltuvaa seinäpintaa.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 tukevat toisiaan ja alkuperäistä artikkelia. Lähteet 3, 4 ja 5 käsittelevät eri paikkakuntia (Oulu, Launos, Turenki) eivätkä liity Suonenjoen tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivis ja faktuaalinen raportti, joka vastaa täysin asiaan liittyviä lähteitä.\n\n**Huomio:** Alkuperäisessä artikkelissa mainitaan \"Oikeusministeriön Kuntalaisaloite.fi-verkkopalvelu\". Vaikka palvelu on valtakunnallinen, se on kunnan käytössä, mikä on linjassa Lähteen 2 kanssa."
+    }
+  }
+}
