@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-yla-savon-vakiluku-vaheni-yli-600-asukkaalla-tana-vuonna",
+  "title": "Ylä-Savon väkiluku väheni yli 600 asukkaalla tänä vuonna",
+  "summary": "Ylä-Savon seutukunnan väkiluku on laskenut kuluvan vuoden aikana yli 600 asukkaalla, ja monissa kunnissa väestötappio kasvoi erityisesti kesän aikana. Vaikka väestökato jatkuu, se näyttää olevan pienempää kuin useina edellisvuosina, mutta tilanteessa on huomattavia eroja eri kuntien välillä.",
+  "created_at": "2026-12-29T00:03:16Z",
+  "date": "2026-12-28",
+  "time": "23:35",
+  "published_at": "2026-12-28T23:35:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-28_04dd971c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-28",
+      "time": "23:35",
+      "url": "https://high.fi/rd.cfm?rid=1236&sid=3291879659&src=rss",
+      "text": "Ylä-Savon väkiluku laski, mutta myönteisiäkin merkkejä näkyy\nMonessa kunnassa väestötappio kasvoi selvästi kesän aikana.\nYlä-Savon seutukunnan väkiluku on vähentynyt tänä vuonna yli 600 asukkaalla, mutta väestökato näyttää jäävän pienemmäksi kuin useina aiempina vuosina. Kuntien välillä on kuitenkin huomattavia eroja.\nVain tilaajille",
+      "original_title": "Ylä-Savon väkiluku laski, mutta myönteisiäkin merkkejä näkyy (Miilu)",
+      "file": "highfipohjoissavo_2026-12-28_04dd971c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tilastollisia tosiasioita väkiluvun muutoksista neutraalilla ja faktapohjaisella tyylillä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tilastollisia tosiasioita väkiluvun muutoksista neutraalilla ja faktapohjaisella tyylillä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Ylä-Savon seutukunnan väkiluku on vähentynyt tänä vuonna yli 600 asukkaalla.",
+        "Väestökato on pienempi kuin useina aiempina vuosina.",
+        "Monessa kunnassa väestötappio kasvoi kesän aikana selvästi.",
+        "Kuntien välillä on huomattavia eroja väestökehityksessä."
+      ],
+      "queries": [
+        "Ylä-Savon seutukunta väkiluku 2024",
+        "Ylä-Savon seutukunta väestökato vertailu",
+        "Ylä-Savon kunnat väestötappio kesä 2024",
+        "Ylä-Savon kunnat väestökehitys erot"
+      ],
+      "results": [
+        {
+          "title": "Ylä-Savon seutukunta – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Ylä-Savon_seutukunta",
+          "snippet": "Seutukunnan asukasluku on 49 578 (2024). Iisalmi on Ylä-Savon suurin kaupunki ja Ylä-Savon keskus. [2][3][4] Seuraavassa kuvaajassa on esitetty seutukunnan väestönkehitys viiden vuoden välein vuodesta 1980 lähtien. Käytetty aluejako on 1.1.2017 tilanteen mukainen. Lähde: Tilastokeskus. [5]"
+        },
+        {
+          "title": "Övre Savolax ekonomiska region – Wikipedia",
+          "url": "https://sv.wikipedia.org/wiki/Övre_Savolax_ekonomiska_region",
+          "snippet": "Övre Savolax ekonomiska region (finska: Ylä-Savon seutukunta) är en av de ekonomiska regionerna i landskapet Norra Savolax i Finland. Folkmängden i regionen uppgick den 31 december 2025 till 48 874 invånare. [1]"
+        },
+        {
+          "title": "Sisä-Savon seutukunta – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Sisä-Savon_seutukunta",
+          "snippet": "Sisä-Savon seutukunta on yksi Suomen seutukunnista. Se sijaitsee Pohjois-Savon maakunnassa. Siihen kuuluu neljä kuntaa, ja Euroopan unionin alueluokitus järjestelmässä sen LAU 1 (NUTS 4) -numero on 115. Seuraavassa kuvaajassa on esitetty seutukunnan väestönkehitys viiden vuoden välein vuodesta 1980 lähtien."
+        },
+        {
+          "title": "Northeast Savo - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Northeast_Savo",
+          "snippet": "Northeast Savo or North Eastern Savonia (Finnish: Koillis-Savon seutukunta) is a sub-region of Finland. It is an administrative subdivision of the region of North Savo."
+        },
+        {
+          "title": "Ylä-Savon väkiluku laski, mutta myönteisiäkin merkkejä näkyy",
+          "url": "https://www.iisalmensanomat.fi/paikalliset/10069561",
+          "snippet": "5 days ago · Ylä-Savon seutukunnan väkiluku on vähentynyt tänä vuonna yli 600 asukkaalla, mutta väestökato näyttää jäävän pienemmäksi kuin useina aiempina vuosina. Kuntien välillä on kuitenkin huomattavia eroja."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 5 on identtinen alkuperäisen artikkelin tekstin kanssa, mikä tukee väittämää väkiluvun laskusta (yli 600 asukasta) ja väestökadon hidastumisesta.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, mutta Lähde 2 antaa väkiluvuksi 48 874 (päivämäärällä 31.12.2025, mikä on todennäköisesti kirjoitusvirhe lähteessä).\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt uutinen, kun taas Wikipedia-lähteet (1 ja 2) tarjoavat yleisempää taustatietoa, kuten kokonaisväkiluvun ja suurimman kaupungin (Iisalmi).\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat pääpiirteissään yhteneviä, vaikka väkiluvuissa on pientä eroa. Lähteet 3 ja 4 käsittelevät eri seutukuntia (Sisä-Savo ja Koillis-Savo), eivätkä ne liity Ylä-Savon väestökehitykseen.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä se toistuu sanasta sanaan toisessa lähteessä (Lähde 5). Se on kuitenkin hyvin suppea, ja tarkemman analyysin tekeminen vaatisi tilaajasisällön lukemista tai Tilastokeskuksen datan tarkistamista."
+    }
+  }
+}

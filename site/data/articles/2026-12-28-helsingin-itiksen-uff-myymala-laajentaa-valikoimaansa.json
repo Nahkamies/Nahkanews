@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-helsingin-itiksen-uff-myymala-laajentaa-valikoimaansa",
+  "title": "Helsingin Itiksen UFF-myymälä laajentaa valikoimaansa vintagevaatteilla tammikuussa",
+  "summary": "Helsingin Itiksen UFF-myymälä lisää tarjontaansa vintagevaatteet 7. tammikuuta kello 16 alkaen. Uusi valikoima tulee myymälään nykyisen käytettyjen vaatteiden tarjonnan rinnalle.",
+  "created_at": "2026-12-29T00:03:59Z",
+  "date": "2026-12-28",
+  "time": "20:35",
+  "published_at": "2026-12-28T20:35:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-28_be37a11c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-28",
+      "time": "20:35",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3291804565&src=rss",
+      "text": "Helsingin Itiksen UFF-myymälä lisää valikoimaansa vintagevaatteet 7. tammikuuta.\nKuuntele juttu\nUFF laajentaa Helsingin Itiksen myymälän tarjontaa vintagevaatteisiin 7. tammikuuta. Myymälässä vintagevaatteet tulevat muun käytettyjen vaatteiden tarjonnan rinnalle, UFF kertoo tiedotteessaan.\nUusi valikoima on saatavilla 7. tammikuuta kello 16 alkaen.",
+      "original_title": "Itiksen UFF-myymälässä tapahtuu muutos – tarjonta laajenee tammikuussa (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-28_be37a11c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja perustuu suoraan tiedotteeseen ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja perustuu suoraan tiedotteeseen ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "UFF",
+        "url": "https://en.wikipedia.org/wiki/UFF"
+      },
+      {
+        "title": "Itis",
+        "url": "https://en.wikipedia.org/wiki/Itis"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Itiksen UFF-myymälä lisää valikoimaansa vintagevaatteet.",
+        "Vintagevaatteiden myynti alkaa 7. tammikuuta.",
+        "Vintagevaatteet tulevat myymälään muiden käytettyjen vaatteiden rinnalle.",
+        "Uusi valikoima on saatavilla 7. tammikuuta kello 16 alkaen."
+      ],
+      "queries": [
+        "UFF Itis vintagevaatteet",
+        "UFF Itis vintagevaatteiden myynti 7. tammikuuta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
