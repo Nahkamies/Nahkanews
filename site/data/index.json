@@ -1,8 +1,338 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T09:14:27Z",
-  "count": 3379,
+  "generated_at": "2026-12-29T10:14:59Z",
+  "count": 3403,
   "articles": [
+    {
+      "id": "2026-12-29-dj-steve-aoki-jarjesti-matkustajalle",
+      "title": "DJ Steve Aoki järjesti matkustajalle syntymäpäiväyllätyksen heittämällä täytekakun tämän kasvoille lennolla",
+      "summary": "Maailmankuulu DJ Steve Aoki toteutti tavaramerkikseen kuuluneen kakkutempauksen lentokoneessa Maria-nimisen naismatkustajan syntymäpäivän kunniaksi. Lentohenkilökunnan avustuksella järjestetty yllätys tapahtui koneen välikeittiössä, ja syntymäpäiväsankari oli videoiden perusteella riemuissaan tempauksesta. Aoki on tunnettu täytekakkujen paiskaamisesta yleisöön keikoillaan vuodesta 2011 lähtien.",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "published_at": "2026-12-29T12:00:00",
+      "created_at": "2026-12-29T10:02:32Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-italialainen-le-muse-orkesteri-esittaa-ennio-morriconen",
+      "title": "Italialainen Le Muse -orkesteri esittää Ennio Morriconen musiikkia Suomessa ensi kesänä",
+      "summary": "Italialainen Le Muse -orkesteri vierailee Suomessa ensi kesänä The Music of Ennio Morricone -konserttien kanssa 7. elokuuta Savonlinnan Olavinlinnassa ja 8. elokuuta Tampere-talossa. Ohjelmisto kattaa Morriconen uran eri vaiheista, mukaan lukien spagettiwesternit, Cinema Paradison sekä Oscar-palkitun The Hateful Eightin musiikin. Vierailevana solistina esiintyy sopraano Susanna Rigacci, joka teki yhteistyötä Morriconen kanssa lähes 20 vuotta. Lipunmyynti alkoi 29. joulukuuta, ja lippujen hinnat vaihtelevat 49,90 ja 89,90 euron välillä.",
+      "date": "2026-12-29",
+      "time": "11:58",
+      "published_at": "2026-12-29T11:58:00",
+      "created_at": "2026-12-29T10:03:05Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-incremental-pelien-maara-kasvaa-voimakkaasti-steam",
+      "title": "Incremental-pelien määrä kasvaa voimakkaasti Steam-palvelussa",
+      "summary": "Automatonin selvityksen mukaan vuonna 2026 Steamissa julkaistiin yli 35 000 uutta peliä, joista noin joka kymmenes (3 543 kpl) edustaa incremental-genreä. Määrä on kasvanut 2,7-kertaiseksi edellisvuoteen verrattuna, mikä johtuu osittain Steamin tekemästä tunnisteiden yhdistämisestä sekä lyhyempien pelien yleistymisestä. Myös party game- ja job simulator -pelien julkaisumäärät kasvoivat huomattavasti, kun taas perinteiset RPG- ja FPS-pelit kasvoivat hitaammin. Kasvun taustalla vaikuttavat mahdollisesti myös generatiivinen tekoäly ja indie-pelien madaltunut kehityskynnys.",
+      "date": "2026-12-29",
+      "time": "11:48",
+      "published_at": "2026-12-29T11:48:00",
+      "created_at": "2026-12-29T10:03:37Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-elintarkea-laakepaketti-kiersi-neljan-kaupungin-kautta",
+      "title": "Elintärkeä lääkepaketti kiersi neljän kaupungin kautta ennen perillemenoa Kouvolaan",
+      "summary": "Päivittäistä erityislupalääkitystä tarvitseva nainen joutui joulukuussa odottamaan lääkkeitään, kun Helsingistä 16.12. lähetetty paketti kulki epätavallisen reitin Vantaan, Tampereen, Lappeenrannan ja Lahden kautta. Paketti saapui perille Kouvolaan vasta 21.12., minkä vuoksi nainen joutui pienentämään lääkeannostaan selviytyäkseen viivästyksen aikana. Matkahuollon pakettipalveluiden johtaja Kati Nevalainen totesi kyseessä olleen yksittäinen poikkeama, ei jouluruuhka, ja ilmoitti toimituslupauksen toteutuneen.",
+      "date": "2026-12-29",
+      "time": "11:45",
+      "published_at": "2026-12-29T11:45:00",
+      "created_at": "2026-12-29T10:04:06Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-the-economist-arvioi-venajan-ohjustapauksen-suomessa",
+      "title": "The Economist arvioi Venäjän ohjustapauksen Suomessa kostona Ukrainan tukemisesta",
+      "summary": "Brittilehti The Economist rinnastaa joulun alla Suomen ilmatilaan tunkeutuneen venäläisen H-101-risteilyohjuksen Serbian Prva Iskran räjähdetehtaan räjähdyksiin, pitäen molempia Venäjän kostona Ukrainan tukemisesta. Vaikka Vladimir Putin ilmoitti presidentti Alexander Stubbille ohjuksen päätyneen Suomeen teknisen vian vuoksi, lehti epäilee tahallisuutta ohjuksen epätavallisen lentokorkeuden ja hitaan vauhdin perusteella. Economist arvioi, että operaatioilla on ollut poliittisia ja sotilaallisia motiiveja, kuten länsimaiden reagointikyvyn testaaminen ja tiedustelutietojen kerääminen. Lehden mukaan Venäjän röyhkeämmät \"harmaan alueen hyökkäykset\" ja sabotaasiyritykset Euroopassa kertovat lännen pakote- ja tukipolitiikan tehokkuudesta.",
+      "date": "2026-12-29",
+      "time": "11:40",
+      "published_at": "2026-12-29T11:40:00",
+      "created_at": "2026-12-29T10:05:12Z",
+      "category": "Ukraina",
+      "source_names": [
+        "Ukraina"
+      ],
+      "source_count": 1,
+      "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-29-yhdysvallat-teki-tasmaiskun-kuubaan-ja-aiheutti",
+      "title": "Yhdysvallat teki täsmäiskun Kuubaan ja aiheutti kansainvälisen kiistan",
+      "summary": "Yhdysvallat teki maanantaina täsmäiskun Kuuban pääkaupunki Havannassa, jossa tuhoutuivat sotilaskohde ja telakka. Presidentti Donald Trump ilmoitti, ettei tilanne jää tähän, mutta isku on jakanut kansainvälisen yhteisön: Kolumbian ja Argentiinan presidentit tukevat toimia, kun taas Meksiko, Brasilia ja Kiina tuomitsevat hyökkäyksen. Britannia kieltäytyi tukemasta iskuja todisteiden puutteen vuoksi, ja ulkoministeri Ed Miliband on vaatinut diplomatian käyttöä. YK:n turvallisuusneuvosto kokoontuu hätäistuntoon asian käsittelemiseksi.",
+      "date": "2026-12-29",
+      "time": "11:40",
+      "published_at": "2026-12-29T11:40:00",
+      "created_at": "2026-12-29T10:04:38Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 3,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-kymmenet-kuolivat-kuorma-auton-kaatuessa-nigeriassa",
+      "title": "Kymmenet kuolivat kuorma-auton kaatuessa Nigeriassa",
+      "summary": "Nigeriassa tapahtuneessa liikenneonnettomuudessa kuoli vähintään 41 ihmistä ja yli 70 loukkaantui, kun yli sataa ihmistä kuljettanut kuorma-auto kaatui Lapain ja Lambatan välisellä tieosuudella maan keskiosassa. Nigerian liikenneturvallisuusvirasto (FRSC) vahvisti tapauksen tiistaina. Liikenneonnettomuudet ovat yleisiä maassa; viime vuonna niissä kuoli lähes 5 300 ihmistä ja syyskuun loppuun mennessä kuluvan vuoden aikana jo lähes 4 000.",
+      "date": "2026-12-29",
+      "time": "11:36",
+      "published_at": "2026-12-29T11:36:00",
+      "created_at": "2026-12-29T10:05:40Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-suomen-ja-venajan-rajavaltuutetut-tapaavat-pyhajarvelle",
+      "title": "Suomen ja Venäjän rajavaltuutetut tapaavat Pyhäjärvelle päätyneen ohjuksen tiimoilta",
+      "summary": "Suomen ja Venäjän rajavaltuutetut tapaavat tiistaina, todennäköisesti Suomen puolella rajaa, selvittääkseen Parikkalassa tapahtunutta ilmatilaloukkausta. Tapaaminen seuraa presidentti Alexander Stubbin ja Vladimir Putinin välistä puhelua, jossa Putin pyysi anteeksi Suomeen päätyneen ohjuksen ja selitti sen teknisellä vikalla. Suomi hakee nyt lisätietoja Venäjältä, vaikka viranomaisilla on jo tarkkaa tietoa ohjuksen laukaisupaikasta ja lentoreitistä. Presidentti Stubb on korostanut tapahtuman vaarallisuutta ja Venäjän vastuuta, ja Suomi päättää jatkotoimista kansallisesti sekä yhdessä EU- ja Nato-liittolaisten kanssa.",
+      "date": "2026-12-29",
+      "time": "11:30",
+      "published_at": "2026-12-29T11:30:00",
+      "created_at": "2026-12-29T10:07:22Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-netflix-muokkasi-david-fincherin-elokuvan-kiisteltya",
+      "title": "Netflix muokkasi David Fincherin elokuvan kiisteltyä kohtausta poistamalla siitä kaksi henkilöä",
+      "summary": "David Fincherin elokuvan The Further Mis-Adventures of Cliff Booth mustavalkoisesta lännenkohtauksesta on poistettu kaksi vaunuissa istuvaa miestä Netflix-versiossa, joka julkaistiin 23. joulukuuta. Teatteriversiossa marraskuussa nähty otos herätti laajaa kritiikkiä ja epäilyjä huonolaatuisesta tekoälykäytöstä, vaikka Netflix tai Fincher eivät ole vahvistaneet muutoksen syytä. Fincher on kertonut elokuvan valmistuneen vain 48 tuntia ennen ensi-iltaa ja lupannut viimeistellä keskeneräisiä kohtia suoratoistojulkaisua varten. Ohjaaja on myöntänyt käyttäneensä tekoälyä muualla elokuvassa esimerkiksi puheen siistimiseen ja Brad Pittin peruukin parantamiseen.",
+      "date": "2026-12-29",
+      "time": "11:30",
+      "published_at": "2026-12-29T11:30:00",
+      "created_at": "2026-12-29T10:06:49Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-thaimaa-perii-ulkomaisilta-turisteilta-uuden",
+      "title": "Thaimaa perii ulkomaisilta turisteilta uuden maahantulomaksun vuoden 2027 jälkipuoliskosta alkaen",
+      "summary": "Thaimaan hallitus hyväksyi 15. joulukuuta lakimuutoksen, jonka myötä maahan saapuvilta turisteilta peritään 450 bahtin (noin 13 euroa) maahantulomaksu. Maksu koskee lentäen, maalla ja meriteitse saapuvia matkailijoita, ja sen odotetaan astuvan voimaan vuoden 2027 jälkipuoliskolla. Maksusta vapautetaan alle kaksivuotiaat lapset sekä tietyt muut ryhmät, ja 30 vuorokauden sisällä tapahtuva uudelleenpaluu ei aiheuta uutta maksua. Hallitus arvioi uudistuksen tuovan yli 400 miljoonaa euroa vuodessa, ja varoja käytetään matkailupalveluiden kehittämiseen sekä vakuutukseen, jolla vähennetään julkisen talouden kustannuksia matkailijoiden sairaanhoidosta.",
+      "date": "2026-12-29",
+      "time": "11:30",
+      "published_at": "2026-12-29T11:30:00",
+      "created_at": "2026-12-29T10:06:14Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-nayttelija-marlin-boots-southerland-on-kuollut-80",
+      "title": "Näyttelijä Marlin ”Boots” Southerland on kuollut 80-vuotiaana",
+      "summary": "Yhdysvaltalainen näyttelijä Marlin ”Boots” Southerland on kuollut rauhallisesti joulupäivänä 80 vuoden ikäisenä. Southerland tunnettiin erityisesti Yellowstone-sarjan Wade Morrow’n roolista sekä elokuvista Sicario ja Menetetty maa, ja hän toimi uransa aikana myös stunt-esiintyjänä ja kuskina. Hänen tyttärensä Tara vahvisti kuoleman Facebookissa ja kertoi, että Southerlandin veli Joe oli kuollut vain päivää aiemmin.",
+      "date": "2026-12-29",
+      "time": "11:25",
+      "published_at": "2026-12-29T11:25:00",
+      "created_at": "2026-12-29T10:07:54Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-dyyni-osa-kolme-rikkoo-imax-ennatyksia-ja-tienaa",
+      "title": "Dyyni: Osa kolme rikkoo Imax-ennätyksiä ja tienaa maailmanlaajuisesti 349 miljoonaa dollaria",
+      "summary": "Denis Villeneuve’n ohjaama Dyyni: Osa kolme on saavuttanut merkittäviä lipputuloja erityisesti Imax-saleissa, joissa se tienasi 116 miljoonaa dollaria ja ylitti 100 miljoonan rajan vain kymmenessä päivässä. Noin 270 miljoonan dollarin tuotantobudjetilla teos on trilogian kallein osa, ja sen kokonaislipputulot kaikissa formaateissa ovat nousseet maailmanlaajuisesti noin 349 miljoonaan dollariin. Vaikka elokuva on menestynyt taloudellisesti ja saanut kiitosta teknisestä sekä visuaalisesta toteutuksestaan, Muropaketin arvostelu antoi teokselle vain 2,5 tähteä kritisoiden sen tarinaa liian köykäksi.",
+      "date": "2026-12-29",
+      "time": "11:16",
+      "published_at": "2026-12-29T11:16:00",
+      "created_at": "2026-12-29T10:08:25Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-poliisi-etsii-lokakuussa-paakaupunkiseudulla-kadonnutta",
+      "title": "Poliisi etsii lokakuussa pääkaupunkiseudulla kadonnutta 28-vuotiasta miestä",
+      "summary": "Helsingin poliisi pyytää havaintoja 28-vuotiaasta miehestä, joka on nähty viimeksi lokakuussa pääkaupunkiseudulla. Kadonnut on noin 180 senttimetriä pitkä, ruumiinrakenteeltaan hoikka ja hänellä on lyhyet hiukset. Poliisin mukaan mies voi liikkua missä päin Suomea tahansa. Havaintoja otetaan vastaan sähköpostitse (kadonneet.helsinki@poliisi.fi) tai puhelimitse, tekstiviestillä ja WhatsAppilla numerossa 046 922 4651.",
+      "date": "2026-12-29",
+      "time": "11:15",
+      "published_at": "2026-12-29T11:15:00",
+      "created_at": "2026-12-29T10:08:53Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-kuningas-haakon-kehuu-tytar-ingrid-alexandran-kykya",
+      "title": "Kuningas Haakon kehuu tytär Ingrid Alexandran kykyä kohdata uusi rooli kruununprinsessana",
+      "summary": "Kuningas Haakon on NRK:n ohjelmassa kertonut olevansa ylpeä tyttärensä Ingrid Alexandrasta, joka nousi Norjan kruununprinsessaksi elokuussa kuningas Haraldin kuoleman jälkeen. 22-vuotias prinsessa on tasapainottanut uudet kuninkaalliset tehtävänsä ja Oslon yliopiston opintonsa haastavassa vuodessa, johon kuuluivat myös isoisän ja iso-tätin Astridin kuolemat sekä äiti Mette-Maritin vakava sairaus ja keuhkosiirto. Kuningas Haakon korostaa tyttärensä olleen tärkeä tuki perheelle, mutta muistuttaa samalla opintojen ja nuoren ihmisen elämän merkityksestä.",
+      "date": "2026-12-29",
+      "time": "11:14",
+      "published_at": "2026-12-29T11:14:00",
+      "created_at": "2026-12-29T10:09:27Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-ajatuspaja-isw-tulkitsee-putinin-maininnan-ydinkarjista",
+      "title": "Ajatuspaja ISW tulkitsee Putinin maininnan ydinkärjistä verhotuksi uhkaukseksi Suomelle",
+      "summary": "Institute for the Study of War (ISW) ja virolaisen ICDS-tutkimuslaitoksen johtaja Kristi Raik tulkitsevat Venäjän presidentti Vladimir Putinin puhelun presidentti Alexander Stubbin kanssa ja sitä seuranneen lehdistötilaisuuden verhotuksi uhkaukseksi. Putin muistutti puhelun jälkeen, että Suomeen päätynyt risteilyohjus kykenee kantamaan ydinkärkeä, vaikka kyseisessä tapauksessa näin ei ollut. Putin väitti ohjuksen päätyneen Suomeen teknisen vian vuoksi, mutta ISW ja Raik kyseenalaistavat väitteen vahingosta ja toteavat, ettei Putin pyytänyt välikohtausta anteeksi, vaan lupasi Venäjän varmistavan, ettei vastaavaa tapahdu uudelleen.",
+      "date": "2026-12-29",
+      "time": "11:10",
+      "published_at": "2026-12-29T11:10:00",
+      "created_at": "2026-12-29T10:10:29Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-big-brother-asukas-heidi-sai-tiedon-lapsenlapsen",
+      "title": "Big Brother -asukas Heidi sai tiedon lapsenlapsen syntymästä päiväkirjahuoneessa",
+      "summary": "Big Brother Suomi -ohjelman asukas, 44-vuotias Heidi, sai maanantaina poikkeuksellisesti uutisen ulkomaailmasta päiväkirjahuoneessa. Heidi kertoi myöhemmin muille asukkaille tulleensa isovanhemmiksi pojan syntymän myötä. Heidi asuu perheensä kanssa Syrissä, Keski-Pohjanmaan Lestijärvellä, ja hänellä on seitsemän lasta. Hän kertoi käsitelleensä tilanteen tyttärensä kanssa etukäteen ja olevansa onnellinen siitä, että kaikki ovat terveitä.",
+      "date": "2026-12-29",
+      "time": "11:10",
+      "published_at": "2026-12-29T11:10:00",
+      "created_at": "2026-12-29T10:09:55Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-helsingin-yliopisto-tuo-lemmikeille-omat",
+      "title": "Helsingin yliopisto tuo lemmikeille omat nimipäiväkalenterit ensi vuonna",
+      "summary": "Helsingin yliopisto on laatinut kissoille, koirille ja hevosille omat nimipäiväkalenterinsa, jotka tulevat käyttöön tammikuun alussa. Kalentereihin on lisätty yhteensä 176 uutta nimeä: 60 kissan, 56 koiran ja 60 hevosen nimeä. Esimerkiksi kissoista nimipäivän saavat Elsa, Nipsu ja Papu, koirista Lysti, Manta ja Unna sekä hevosista Cheek, Ihmeniilo ja Termiitti.",
+      "date": "2026-12-29",
+      "time": "11:05",
+      "published_at": "2026-12-29T11:05:00",
+      "created_at": "2026-12-29T10:10:58Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-poptahti-pink-ja-carey-hart-viettivat-joulun-yhdessa-eron",
+      "title": "Poptähti Pink ja Carey Hart viettivät joulun yhdessä eron jälkeen",
+      "summary": "Yhdysvaltalainen laulaja Pink ja hänen aviomiehensä Carey Hart viettivät joulun yhdessä lastensa, 15-vuotiaan Willow Sagen ja Jameson Moonin, kanssa, vaikka Pink oli jättänyt avioerohakemuksen 8. joulukuuta. Pariskunta, joka avioitui vuonna 2006, on pyrkinyt hoitamaan eron rauhallisesti ja säilyttämään lasten arkirutiinit sekä perinteet mahdollisimman ennallaan. People-lehden mukaan vanhemmat haluavat asettaa lastensa hyvinvoinnin etusijalle ja jatkaa sovinnollista yhteistyötä vanhemmuudessa myös tulevaisuudessa.",
+      "date": "2026-12-29",
+      "time": "11:04",
+      "published_at": "2026-12-29T11:04:00",
+      "created_at": "2026-12-29T10:11:51Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-sudet-tappoivat-koiran-kotipihalla-huittisissa",
+      "title": "Sudet tappoivat koiran kotipihalla Huittisissa",
+      "summary": "Huittisissa asuvan Outi Rantalaisen kymmenvuotias, noin 17-kiloinen australiankelpie Niisku joutui susilauman uhriksi omalla kotipihallaan maanantaina päiväsaikaan. Sudet nappasivat koiran nopeasti ja kuljettivat sen pellolle, josta se myöhemmin löytyi kuolleena. Rantalainen on havainnut alueella viime aikoina enemmän susia, ja hän kertoo olevansa nyt erityisen huolissaan perheensä pienten lasten turvallisuudesta. Susilaumasta on tehty karkotuspäätös, mutta omistajan mukaan se ei palauta turvallisuudentunnetta.",
+      "date": "2026-12-29",
+      "time": "11:00",
+      "published_at": "2026-12-29T11:00:00",
+      "created_at": "2026-12-29T10:13:48Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-britannia-ei-tue-yhdysvaltain-sotilaallista-iskua-kuubaan",
+      "title": "Britannia ei tue Yhdysvaltain sotilaallista iskua Kuubaan",
+      "summary": "Britannian ulkoministeri Ed Miliband on ilmoittanut, ettei Britannia tue Yhdysvaltain tekemää sotilaallista iskua Kuubaan, koska isku ei ole ollut kansainvälisen lain nojalla oikeutettu. Miliband korosti, ettei Britannia ollut osallisena iskussa ja että maan näkemys Kuuban tilanteesta on poikennut Yhdysvaltojen näkemyksestä jo pitkään. Hän peräänkuuluttaa diplomatiaa, neuvotteluja ja jännityksen lieventämistä, sillä Kuuban ongelmia ei voida ratkaista sotilaallisesti.",
+      "date": "2026-12-29",
+      "time": "11:00",
+      "published_at": "2026-12-29T11:00:00",
+      "created_at": "2026-12-29T10:13:19Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-kotikonsti-viemarinhajujen-ehkaisemiseksi-pitkan",
+      "title": "Kotikonsti viemärinhajujen ehkäisemiseksi pitkän poissaolon aikana",
+      "summary": "Italialainen Skuola-sivusto on esitellyt niksin, jossa tiskialtaan viemäriaukko peitetään talouspaperilla ja ylösalaisin käännetyllä lasilla veden haihtumisen hidastamiseksi ja viemärinhajujen estämiseksi lomamatkan aikana. Suomalaiset LVI-asiantuntijat eivät kuitenkaan suosittele menetelmää, vaan kehottavat mieluummin pyytämään tuttavaa laskemaan vettä altaisiin ja lattiakaivoihin poissaolon aikana. Lisäksi asiantuntijat varoittavat vanhasta tavasta kaataa viemäriin ruokaöljyä, sillä rasva voi aiheuttaa tukoksia.",
+      "date": "2026-12-29",
+      "time": "11:00",
+      "published_at": "2026-12-29T11:00:00",
+      "created_at": "2026-12-29T10:12:51Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-isoi-juttui-podcast-paattyy",
+      "title": "Isoi juttui -podcast päättyy",
+      "summary": "Aleksi Rantamaan, Lloyd Libison ja Jesse Rauhamon juontama Isoi juttui -podcast on päättynyt. Rantamaa kertoi päätöksestä Instagramissa ja totesi sähköpostitse, että uudet projektit kutsuvat. Podcastin ensimmäinen jakso ilmestyi tammikuussa 2024, ja ohjelmassa kolmikko on käsitellyt viikoittain monenlaisia aiheita.",
+      "date": "2026-12-29",
+      "time": "11:00",
+      "published_at": "2026-12-29T11:00:00",
+      "created_at": "2026-12-29T10:12:22Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-29-poliisi-etsii-pahoinpitelyn-uhria-leppavaaran-sellon",
       "title": "Poliisi etsii pahoinpitelyn uhria Leppävaaran Sellon raitiovaunupysäkiltä",
@@ -229,6 +559,21 @@
       "opinion_label": "UUTINEN"
     },
     {
+      "id": "2026-12-29-uudenmaa-ja-helsinki-voittivat-veikkauksen-peleissa",
+      "title": "Uudenmaa ja Helsinki voittivat Veikkauksen peleissä vuoden 2026 suurimmat summat",
+      "summary": "Uudenmaan maakuntaan osui vuonna 2026 yhteensä 203 vähintään 20 000 euron suurvoittoa, joiden kokonaisarvo oli lähes 102,5 miljoonaa euroa. Tämä vastaa yli 40 prosenttia koko Suomen suurvoittosummasta. Vuoden suurimman yksittäisen voiton, 74 104 784 euron Eurojackpot-potin, sai helsinkiläinen nainen tammikuussa. Helsinkiin osui heinäkuussa myös 8,05 miljoonan euron lottovoitto. Muista Uudenmaan kunnista miljoonaraja ylittivät Kirkkonummi, Porvoo ja Vihti. Täysi-ikäiseen väestöön suhteutettuna Uudenmaan voittosumma oli 70 euroa asukasta kohden, mikä sijoittui valtakunnallisessa vertailussa neljänneksi Kainuun jälkeen.",
+      "date": "2026-12-29",
+      "time": "10:05",
+      "published_at": "2026-12-29T10:05:00",
+      "created_at": "2026-12-29T10:14:22Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
       "id": "2026-12-29-tekninen-vika-kaansi-finnairin-helsingista-tarttoon",
       "title": "Tekninen vika käänsi Finnairin Helsingistä Tarttoon olleen lennon takaisin",
       "summary": "Finnairin lento AY1045 Helsingistä Viron Tarttoon joutui kääntymään takaisin Helsinki-Vantaalle tiistain vastaisena yönä, vaikka kone oli jo saapunut määränpäähänsä liepeille. Syynä oli tekninen vika, joka ei vaarantanut turvallisuutta, mutta vaati huoltoa, jota ei ollut saatavilla Tarton lentoasemalla. Kone laskeutui Helsinkiin noin kello 02.00, ja lennolla olleet 36 matkustajaa majoitettiin hotelliin. Matkustajat pääsevät seuraavalla lennolla Tarttoon tiistaina kello 13.00.",
@@ -266,6 +611,21 @@
       "time": "10:01",
       "published_at": "2026-12-29T10:01:00",
       "created_at": "2026-12-29T09:11:35Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-rajahtamattomat-ilotulitteet-ja-suojalasien-puute",
+      "title": "Räjähtämättömät ilotulitteet ja suojalasien puute aiheuttavat silmävammoja uudenvuodenvaihteessa",
+      "summary": "HUSin silmätautien päivystys varoittaa ilotulitteiden aiheuttamista silmävammoista, joita syntyi vuosien 2025 ja 2026 vaihteessa seitsemän tapausta Suomessa. Kaikki vammautuneet olivat vähintään 18-vuotiaita, eikä kukaan heistä käyttänyt suojalaseja. Vammoja saivat sekä sytyttäjät että sivustakatsojat räjähdysten, putoavien ilotulitteiden tai kipinäsuihkujen seurauksena. Erityinen riski lapsille ja nuorille on uudenvuodenpäivänä maastoon jääneet räjähtämättömät ilotulitteet, minkä vuoksi lasten valvonta on tärkeää vielä vuoden ensimmäisenä päivänä. Ylilääkäri Tero Kivelän mukaan suojalasien yleistyminen on vähentänyt vaikeiden vammojen määrää tällä vuosikymmenellä.",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "published_at": "2026-12-29T10:00:00",
+      "created_at": "2026-12-29T10:14:59Z",
       "category": "Viihde",
       "source_names": [
         "Viihde"

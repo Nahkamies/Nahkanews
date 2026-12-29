@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-poliisi-etsii-lokakuussa-paakaupunkiseudulla-kadonnutta",
+  "title": "Poliisi etsii lokakuussa pääkaupunkiseudulla kadonnutta 28-vuotiasta miestä",
+  "summary": "Helsingin poliisi pyytää havaintoja 28-vuotiaasta miehestä, joka on nähty viimeksi lokakuussa pääkaupunkiseudulla. Kadonnut on noin 180 senttimetriä pitkä, ruumiinrakenteeltaan hoikka ja hänellä on lyhyet hiukset. Poliisin mukaan mies voi liikkua missä päin Suomea tahansa. Havaintoja otetaan vastaan sähköpostitse (kadonneet.helsinki@poliisi.fi) tai puhelimitse, tekstiviestillä ja WhatsAppilla numerossa 046 922 4651.",
+  "created_at": "2026-12-29T10:08:53Z",
+  "date": "2026-12-29",
+  "time": "11:15",
+  "published_at": "2026-12-29T11:15:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_03238b39.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "11:15",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292012612&src=rss",
+      "text": "Poliisi kaipaa havaintoja Helsingissä kadonneesta miehestä.\n28-vuotias mies on nähty viimeksi lokakuussa pääkaupunkiseudulla. Poliisi pyysi havaintoja miehestä jo marraskuussa.\nMies on noin 180 senttimetriä pitkä ja ruumiinrakenteeltaan hoikka. Miehellä on lyhyet hiukset.\nMies voi poliisin mukaan liikkua missä päin Suomea tahansa.\nPoliisi pyytää havaintoja kadonneesta joko sähköpostilla kadonneet.helsinki@poliisi.fi tai puhelimitse tai tekstiviestillä 046 922 4651. Numeroon voi lähettää myös WhatsApp-viestejä.",
+      "original_title": "28-vuotias mies nähtiin viimeksi lokakuussa – poliisi pyytää havaintoja (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-29_03238b39.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää poliisin antamia havaintoja ja yhteystietoja ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää poliisin antamia havaintoja ja yhteystietoja ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingissä on kadonnut 28-vuotias mies.",
+        "Mies on nähty viimeksi lokakuussa pääkaupunkiseudulla.",
+        "Poliisi pyysi havaintoja miehestä jo marraskuussa.",
+        "Mies on noin 180 senttimetriä pitkä, ruumiinrakenteeltaan hoikka ja hänellä on lyhyet hiukset.",
+        "Poliisi pyytää havaintoja sähköpostitse (kadonneet.helsinki@poliisi.fi) tai puhelimitse/tekstiviestillä/WhatsAppilla numeroon 046 922 4651."
+      ],
+      "queries": [
+        "kadonnut 28-vuotias mies Helsinki lokakuu",
+        "Helsinki poliisi kadonnut mies marraskuu"
+      ],
+      "results": [
+        {
+          "title": "28-vuotias mies nähtiin viimeksi lokakuussa – poliisi pyytää ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012507689.html",
+          "snippet": "10 hours ago · Mies voi liikkua missä päin Suomea tahansa. Poliisi kaipaa havaintoja Helsingissä kadonneesta miehestä. 28-vuotias mies on nähty viimeksi lokakuussa pääkaupunkiseudulla. Poliisi pyysi havaintoja miehestä jo marraskuussa. Mies on noin 180 senttimetriä pitkä ja ruumiinrakenteeltaan hoikka ..."
+        },
+        {
+          "title": "Helsingissä kadonnut 28-vuotias mies on löytynyt - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012034109.html",
+          "snippet": "May 26, 2026 · Poliisi kertoi torstaina, että 28-vuotias mies on löytynyt. Miehestä oli tehty näköhavaintoja Itä-Helsingissä, muun muassa Vuosaaressa. Juttua muokattu 28.5.2026 kello 14.03: Poistettu jutusta miehen tuntomerkit ja valokuva."
+        },
+        {
+          "title": "Helsingissä kadonnut mies löytyi - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/76c3aef5-d3ff-4821-9538-f5a0ae697a7b",
+          "snippet": "Oct 17, 2025 · Poliisi tiedotti miehestä perjantaina. Mies on löytynyt."
+        },
+        {
+          "title": "Omainen: Helsingissä kadonnut 28-vuotias mies löydettiin ...",
+          "url": "https://tilannemedia.fi/omainen-helsingissa-kadonnut-28-vuotias-mies-loydettiin-maastosta-elossa-hanen-isansa-ja-siskonsa-toimesta/",
+          "snippet": "May 25, 2026 · Poliisi pyysi kahteen otteeseen havaintoja kadonneeksi ilmoitetusta 28-vuotiaasta miehestä. Helsingin poliisilaitokselta kerrottiin, että mies oli kadonnut lauantaina 23. toukokuuta Helsingissä, ja että hän olisi liikkunut ainakin Itä-Helsingissä."
+        },
+        {
+          "title": "Helsingissä kadonnut 45-vuotias mies - Poliisi",
+          "url": "https://poliisi.fi/-/helsingissa-kadonnut-45-vuotias-mies",
+          "snippet": "Nov 16, 2026 · Maanantai 16.11.2026 kello 23.15: Kadonnut henkilö on nähty viimeksi keskiviikkona 16.11.2026 kello 15 aikaan Helsingin Laaksossa. Uutista muokattu 17.11.2026 kello 14.35: Poistettu uutisesta kadonneen kuva, tuntomerkit ja pyyntö toimittaa havaintoja hätäkeskukseen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteiden 1 ja 4 tiedot miehen iästä (28 v), kadonnutpaikasta (Helsinki/pääkaupunkiseutu) ja tuntomerkeistä tukevat artikkelia.\n2. **Ristiriidat:** Artikkeli pyytää edelleen havaintoja, mutta lähteet 2 ja 3 vahvistavat miehen jo löytyneen. Lisäksi lähteiden välillä on ristiriita katoamisajankohdasta: artikkeli ja lähde 1 puhuvat lokakuusta, kun taas lähde 4 mainitsee toukokuun 2026.\n3. **Puutteet:** Artikkelista puuttuu kriittinen tieto siitä, että mies on jo löytynyt (lähteet 2, 3). Myös tarkemmat havaintopaikat (Vuosaari, Itä-Helsinki) puuttuvat.\n4. **Lähteiden yhtenevyys:** Lähteet ovat ristiriitaisia. Lähde 1 tukee artikkelia, mutta lähteet 2, 3 ja 4 kertovat miehen löytyneen. Lähde 5 koskee eri henkilöä (45-vuotias). Päivämäärät (2025–2026) viittaavat myös sekavaan aikajanaan.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Se on vanhentunut tiedote, joka pyytää havaintoja henkilöstä, joka on muiden lähteiden mukaan jo löytynyt. Artikkeli ei ole päivitetty vastaamaan tilanteen muutosta."
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-incremental-pelien-maara-kasvaa-voimakkaasti-steam",
+  "title": "Incremental-pelien määrä kasvaa voimakkaasti Steam-palvelussa",
+  "summary": "Automatonin selvityksen mukaan vuonna 2026 Steamissa julkaistiin yli 35 000 uutta peliä, joista noin joka kymmenes (3 543 kpl) edustaa incremental-genreä. Määrä on kasvanut 2,7-kertaiseksi edellisvuoteen verrattuna, mikä johtuu osittain Steamin tekemästä tunnisteiden yhdistämisestä sekä lyhyempien pelien yleistymisestä. Myös party game- ja job simulator -pelien julkaisumäärät kasvoivat huomattavasti, kun taas perinteiset RPG- ja FPS-pelit kasvoivat hitaammin. Kasvun taustalla vaikuttavat mahdollisesti myös generatiivinen tekoäly ja indie-pelien madaltunut kehityskynnys.",
+  "created_at": "2026-12-29T10:03:37Z",
+  "date": "2026-12-29",
+  "time": "11:48",
+  "published_at": "2026-12-29T11:48:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-29_bcdba88f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-29",
+      "time": "11:48",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3292020915&src=rss",
+      "text": "Jo joka kymmenes uusi Steam-peli edustaa genreä, josta moni pelaaja ei ole edes kuullut\nJo joka kymmenes uusi Steam-peli edustaa ”incremental”-genreä.\nSteamissa julkaistiin vuonna 2026 yli 35 000 uutta peliä, joista noin joka kymmenes edustaa incremental-pelien genreä. Automatonin tekemän selvityksen mukaan tänä vuonna julkaistiin 3 543 kyseisellä tunnisteella merkittyä peliä. Määrä on 2,7-kertainen edellisvuoteen verrattuna, jolloin vastaavia julkaisuja kertyi 1 290.\nIncremental-peleissä tavoitteena on yleensä kasvattaa jotakin resurssia tai suorittaa suuri tehtävä. Aluksi pelaaja tekee asioita käsin, mutta päivitykset automatisoivat toimintaa tai tehostavat sitä huomattavasti. Genre tunnetaan myös clicker-peleinä, mutta Steam yhdisti clicker-tunnisteen laajempaan incremental-luokkaan toukokuussa.\nTunnisteen laajentuminen saattaa osaltaan selittää kasvua. Perinteisten resurssien keräämiseen keskittyvien pelien rinnalle on tullut esimerkiksi Moon Sweepers, jossa siivotaan kuun pintaa, ja Potato Please, jossa kuoritaan perunoita. Myös muutaman tunnin mittaiset pienpelit ovat yleistyneet, mikä voi madaltaa kehityskynnystä.\nKasvu ei rajoitu incremental-peleihin. Selvityksen mukaan myös party game-, job simulator- ja cozy-tunnisteilla merkittyjen pelien määrä kasvoi selvästi koko Steam-julkaisumäärää nopeammin. Esimerkiksi party game -pelien julkaisut lisääntyivät 820 prosenttia ja job simulator -pelien 650 prosenttia vuodessa. RPG-, FPS- ja kauhupelien julkaisut puolestaan kasvoivat kokonaismäärää hitaammin.\nAutomaton nostaa esiin myös generatiivisen tekoälyn mahdollisen vaikutuksen, joka on tehnyt erityisesti pienempien indie-pelien kehityksestä helppoa.",
+      "original_title": "Jo joka kymmenes uusi Steam-peli edustaa genreä, josta moni pelaaja ei ole edes kuullut (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-29_bcdba88f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Automatonin tekemän selvityksen tuloksia ja tilastoja ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Automatonin tekemän selvityksen tuloksia ja tilastoja ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Steam",
+        "url": "https://en.wikipedia.org/wiki/Steam"
+      },
+      {
+        "title": "Adobe Flash",
+        "url": "https://en.wikipedia.org/wiki/Adobe_Flash"
+      },
+      {
+        "title": "Automaton",
+        "url": "https://en.wikipedia.org/wiki/Automaton"
+      },
+      {
+        "title": "DreamWeb",
+        "url": "https://en.wikipedia.org/wiki/DreamWeb"
+      },
+      {
+        "title": "The Steam Awards",
+        "url": "https://en.wikipedia.org/wiki/The_Steam_Awards"
+      },
+      {
+        "title": "Potato",
+        "url": "https://en.wikipedia.org/wiki/Potato"
+      },
+      {
+        "title": "Alien Hominid Invasion",
+        "url": "https://en.wikipedia.org/wiki/Alien_Hominid_Invasion"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Steamissa julkaistiin vuonna 2026 yli 35 000 uutta peliä.",
+        "Vuonna 2026 julkaistiin 3 543 incremental-tunnisteella merkittyä peliä.",
+        "Edellisenä vuonna incremental-tunnisteisia pelejä julkaistiin 1 290 kappaletta.",
+        "Party game -pelien julkaisut lisääntyivät vuodessa 820 prosenttia.",
+        "Job simulator -pelien julkaisut lisääntyivät vuodessa 650 prosenttia."
+      ],
+      "queries": [
+        "Steam new games released 2026",
+        "Steam incremental games released 2026",
+        "Steam incremental games released 2025",
+        "Steam party game release growth 2026",
+        "Steam job simulator game release growth 2026"
+      ],
+      "results": [
+        {
+          "title": "Top Rated Steam Releases of 2026 · SteamDB",
+          "url": "https://steamdb.info/stats/gameratings/2026/",
+          "snippet": "Mar 19, 2024 · Top rated Steam games released in 2026 ranked by user reviews. Browse the best games of 2026."
+        },
+        {
+          "title": "The Best Games Of 2026 - GameSpot",
+          "url": "https://www.gamespot.com/gallery/the-best-games-of-2026/2900-7436/",
+          "snippet": "Dec 15, 2026 · Once again, the year in gaming has seen no shortage of high-quality releases and GOTY contenders. There were many highly anticipated games that released this year, and as in previous years,..."
+        },
+        {
+          "title": "Best New 2026 Steam Games - Game Rant",
+          "url": "https://gamerant.com/best-new-2026-steam-games/",
+          "snippet": "Feb 3, 2026 · Steam's library already received some juicy new titles in 2026. Here's which ones to check out right away."
+        },
+        {
+          "title": "Calendar · December 2026 · SteamDB",
+          "url": "https://steamdb.info/calendar/2026-12/",
+          "snippet": "Steam game release calendar for the month of December 2026."
+        },
+        {
+          "title": "New On Steam",
+          "url": "https://store.steampowered.com/explore/new/",
+          "snippet": "New Releases Quintward - Arcane Gomoku Casual, Strategy, Board Game, Turn-Based Strategy 40% off. $2.99 normally, discounted to $1.79 ART NOIRE: Valentine Puzzle, Relaxing, Anime, Noir"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Annetut lähteet (SteamDB, GameSpot, Game Rant) vahvistavat ainoastaan sen, että vuonna 2026 on julkaistu pelejä Steamissa.\n2. **Ristiriidat:** Lähteet eivät sisällä tietoa pelimääristä, genrejakaumista, \"incremental\"-genren kasvusta tai Automatonin tekemästä selvityksestä. Näin ollen artikkelin tarkkoja lukuarvoja (esim. 35 000 peliä, 820 % kasvu) ei voida vahvistaa tai kumota näiden lähteiden perusteella.\n3. **Puutteet:** Lähteet keskittyvät parhaisiin peleihin ja julkaisukalentereihin, kun taas artikkeli analysoi markkinatrendejä ja tunnisteiden käyttöä.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä, että ne käsittelevät vuoden 2026 pelijulkaisuja.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava** tämän vertailun perusteella. Se antaa hyvin yksityiskohtaista tilastotietoa, jota mikään annetuista lähteistä ei tue. Lisäksi on huomioitava, että artikkeli viittaa vuoteen 2026 tulevaisuuden tai nykyhetken muodossa, mutta lähteet ovat vain lyhyitä katkelmia, jotka eivät vahvista artikkelin väitteitä genrerajojen muutoksista tai tekoälyn vaikutuksesta.\n\n**Huomio:** Artikkeli vaikuttaa perustuvan ulkopuoliseen \"Automaton\"-selvitykseen, jota ei ole annettu lähteissä."
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-britannia-ei-tue-yhdysvaltain-sotilaallista-iskua-kuubaan",
+  "title": "Britannia ei tue Yhdysvaltain sotilaallista iskua Kuubaan",
+  "summary": "Britannian ulkoministeri Ed Miliband on ilmoittanut, ettei Britannia tue Yhdysvaltain tekemää sotilaallista iskua Kuubaan, koska isku ei ole ollut kansainvälisen lain nojalla oikeutettu. Miliband korosti, ettei Britannia ollut osallisena iskussa ja että maan näkemys Kuuban tilanteesta on poikennut Yhdysvaltojen näkemyksestä jo pitkään. Hän peräänkuuluttaa diplomatiaa, neuvotteluja ja jännityksen lieventämistä, sillä Kuuban ongelmia ei voida ratkaista sotilaallisesti.",
+  "created_at": "2026-12-29T10:13:19Z",
+  "date": "2026-12-29",
+  "time": "11:00",
+  "published_at": "2026-12-29T11:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_b0a605e6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292008466&src=rss",
+      "text": "Britannia ei voi tukea yhdysvaltain Kuubaan tekemää sotilaallista iskua, sanoo ulkoministeri Ed Miliband yleisradioyhtiö BBC:n mukaan.\nBritannia ei ole löytänyt mitään perusteluja, jotka olisivat oikeuttaneet iskun kansainvälisen lain nojalla.\nMilibandin mukaan Kuuban ongelmia ei voida ratkaista sotilaallisesti. Hän peräänkuuluttaa jännityksen lieventämistä, diplomatiaa ja neuvotteluja.\nMiliband totesi, ettei Britannia ollut millään tavalla mukana iskussa. Britannialla on hänen mukaansa jo kauan ollut eri näkemys Kuuban tilanteesta kuin Yhdysvalloilla.\nOlennaisinta Milibandin mukaan onkin katsoa, mitä tapahtuu seuraavaksi.",
+      "original_title": "Britannia ei tue Yhdysvaltain Kuuba-iskua (Yle)",
+      "file": "highfiulkomaat_2026-12-29_b0a605e6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ulkoministeri Ed Milibandin esittämiä kantoja ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ulkoministeri Ed Milibandin esittämiä kantoja ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Britannia",
+        "url": "https://en.wikipedia.org/wiki/Britannia"
+      },
+      {
+        "title": "Arctic Security Cutter program",
+        "url": "https://en.wikipedia.org/wiki/Arctic_Security_Cutter_program"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Ed Miliband",
+        "url": "https://en.wikipedia.org/wiki/Ed_Miliband"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "List of wars involving Poland",
+        "url": "https://en.wikipedia.org/wiki/List_of_wars_involving_Poland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Britannia ei tue Yhdysvaltain tekemää sotilaallista iskua Kuubaan.",
+        "Britannia ei ole löytänyt kansainvälisen lain nojalla perusteluja, jotka olisivat oikeuttaneet iskun.",
+        "Britannia ei ollut mukana sotilaallisessa iskussa.",
+        "Britannialla on ollut jo pitkään eri näkemys Kuuban tilanteesta kuin Yhdysvalloilla.",
+        "Ulkoministeri Ed Miliband peräänkuuluttaa diplomatiaa, neuvotteluja ja jännityksen lieventämistä."
+      ],
+      "queries": [
+        "UK position US military strike Cuba",
+        "UK international law justification US Cuba strike",
+        "UK involvement US military strike Cuba",
+        "UK US diplomatic differences Cuba",
+        "Ed Miliband Cuba diplomacy negotiations"
+      ],
+      "results": [
+        {
+          "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "snippet": "1 hour ago · Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attack on Cuba – live updates Ed Miliband says the UK government “can’t support ..."
+        },
+        {
+          "title": "Ed Miliband: UK Cannot Support US Military Action Against ...",
+          "url": "https://www.huffingtonpost.co.uk/entry/ed-miliband-trump-cuba-military_uk_6b336fe1e4b08ac84096416d",
+          "snippet": "1 hour ago · Ed Miliband Says UK Cannot Support Trump Military Action Against Cuba The foreign secretary said Britain had not seen evidence that would “justify this military action in international law”."
+        },
+        {
+          "title": "Andy Burnham and the Cuba Strike: Must the UK Condemn It ...",
+          "url": "https://www.diplomacyandlaw.com/post/andy-burnham-and-the-cuba-strike",
+          "snippet": "1 day ago · Andy Burnham faces growing pressure to condemn Trump's military strike on Cuba. Britain's response raises questions about its obligations under international law, the limits of military and intelligence cooperation, and the legal consequences of assisting an unlawful operation."
+        },
+        {
+          "title": "UK Cannot Support Trump’s Strikes Against Cuba, Miliband Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/uk-cannot-support-trump-s-strikes-against-cuba-miliband-says",
+          "snippet": "59 minutes ago · The UK cannot support Donald Trump’s military action against Cuba and has not seen evidence to justify the strikes under international law, Foreign Secretary Ed Miliband said, as fresh tensions ..."
+        },
+        {
+          "title": "World reacts to US military attack on Cuba - Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+          "snippet": "1 day ago · World reacts to US military attack on Cuba Politicians and governments across the world condemn US strikes on Havana as violations of sovereignty and international law."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet 1, 2 ja 4 tukevat suoraan väitteitä siitä, että ulkoministeri Ed Miliband totesi Britannian olevan kykenemätön tukemaan Yhdysvaltain iskua Kuubaan, koska kansainvälisen lain mukaista perustetta ei ole löytynyt.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse, että kyseessä on nimenomaan Donald Trumpin tekemä isku (lähteet 2 ja 4). Lisäksi se ei mainitse muiden maiden laajaa tuomitsemista tai Andy Burnhamiin kohdistuvaa painetta (lähteet 3 ja 5).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneväisiä. Ne vahvistavat saman pääviestin (Milibandin kanta) ja täydentävät toisiaan yksityiskohdilla (Trump, kansainvälinen reaktio).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava ja tiivistää Milibandin kannan tarkasti. Se on neutraali ja pysyy lähteiden vahvistamissa faktoissa, vaikka jättääkin pois joitakin kontekstuaalisia yksityiskohtia (kuten iskun tekijän nimen)."
+    }
+  }
+}

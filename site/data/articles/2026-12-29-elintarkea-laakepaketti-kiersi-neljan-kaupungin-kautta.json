@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-elintarkea-laakepaketti-kiersi-neljan-kaupungin-kautta",
+  "title": "Elintärkeä lääkepaketti kiersi neljän kaupungin kautta ennen perillemenoa Kouvolaan",
+  "summary": "Päivittäistä erityislupalääkitystä tarvitseva nainen joutui joulukuussa odottamaan lääkkeitään, kun Helsingistä 16.12. lähetetty paketti kulki epätavallisen reitin Vantaan, Tampereen, Lappeenrannan ja Lahden kautta. Paketti saapui perille Kouvolaan vasta 21.12., minkä vuoksi nainen joutui pienentämään lääkeannostaan selviytyäkseen viivästyksen aikana. Matkahuollon pakettipalveluiden johtaja Kati Nevalainen totesi kyseessä olleen yksittäinen poikkeama, ei jouluruuhka, ja ilmoitti toimituslupauksen toteutuneen.",
+  "created_at": "2026-12-29T10:04:06Z",
+  "date": "2026-12-29",
+  "time": "11:45",
+  "published_at": "2026-12-29T11:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_e6a0e40d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "11:45",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292019466&src=rss",
+      "text": "KS: Nainen joutui tukalaan tilanteeseen – Elintärkeä lääkepaketti kiersi neljän kaupungin kautta\nPäivittäistä lääkehoitoa tarvitseva nainen joutui ennen joulua keskelle pakettikaaosta, uutisoi Kouvolan Sanomat. Hänen elintärkeät lääkkeensä kulkivat erikoisen reitin, minkä vuoksi paketti saapui odotettua myöhemmin.\nJuttu perustuu KS:n mukaan naisen näkemyksiin ja Matkahuollon sovelluksen tietoihin.\nKyseessä oli erityislupalääkevalmiste, jota ei saa noin vain apteekista.\nNainen oli sopinut lääkärin kanssa, että tämä lähettää lääkkeet joulun ajaksi.\nLääkäri lähetti ne Helsingistä Porvooseen 16. joulukuuta. Arvioitu saapumisaika oli 18. joulukuuta.\nLähtöpäivinä paketti ei kuitenkaan liikkunut mihinkään. Sitten se liikkui Vantaalle, Tampereelle, Lappeenrantaan ja lopulta Lahteen. Vasta maanantaina 21. joulukuuta paketti saapui perille Kouvolaan.\nNainen kertoo, että hän joutui pienentämään päivittäistä lääkeannostaan selvitäkseen lääkkeiden saapumiseen asti.\nMatkahuollon pakettipalveluiden johtajan Kati Nevalaisen mukaan kyseessä oli yksittäinen poikkeama, ei jouluruuhka. Matkahuollon toimitusaika paketeille on 1–3 arkipäivää, eli Matkahuollon toimituslupaus toteutui.",
+      "original_title": "KS: Nainen joutui tukalaan tilanteeseen – Elintärkeä lääkepaketti kiersi neljän kaupungin kautta (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_e6a0e40d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti yksittäisestä tapahtumasta ja sisältää sekä asianosaisen että yrityksen näkemykset ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti yksittäisestä tapahtumasta ja sisältää sekä asianosaisen että yrityksen näkemykset ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kouvolan Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Kouvolan_Sanomat"
+      },
+      {
+        "title": "Matkahuolto",
+        "url": "https://en.wikipedia.org/wiki/Matkahuolto"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lääkäri lähetti erityislupalääkevalmisteen Helsingistä Porvooseen 16. joulukuuta.",
+        "Paketti kulki Vantaan, Tampereen, Lappeenrannan ja Lahden kautta ennen saapumistaan Kouvolaan 21. joulukuuta.",
+        "Paketin arvioitu saapumisaika oli 18. joulukuuta.",
+        "Nainen joutui pienentämään päivittäistä lääkeannostaan paketin viivästymisen vuoksi.",
+        "Matkahuollon toimitusaika paketeille on 1–3 arkipäivää."
+      ],
+      "queries": [
+        "Matkahuolto lääkepaketti viivästys Porvoo Kouvola",
+        "Matkahuolto paketin toimitusaika arkipäivää",
+        "lääkeannoksen pienentäminen toimitusviivästyksen vuoksi"
+      ],
+      "results": [
+        {
+          "title": "Lähetä paketti helposti Suomessa | Matkahuolto",
+          "url": "https://www.matkahuolto.fi/paketit/paketit-kotimaahan",
+          "snippet": "Matkahuollon kautta lähetät helposti ja edullisesti kaikenkokoiset paketit kotimaahan. Matkahuolto Paketit -sovelluksesta tai verkkokaupastamme ostettujen kotimaan pakettien hinnat alkaen 5,80 €."
+        },
+        {
+          "title": "Matkahuolto pakettipiste Archives - R-kioskiR-kioski",
+          "url": "https://www.r-kioski.fi/kioskit/valikoima/matkahuolto-pakettipiste/",
+          "snippet": "DHL Express palvelupiste Hodarit HSL-matkakortit Matkahuolto pakettipiste Paistotuotteet Paninit Postin automaatti Postnord pakettipiste Wolt-piste"
+        },
+        {
+          "title": "Etsi lähin toimipiste - Matkahuolto",
+          "url": "https://www.matkahuolto.fi/jattopiste",
+          "snippet": "Linja-autoliikenteen aikataulut, pakettipalvelut yrityksille ja yksityisille. Matkahuollosta matkat ja paketit helposti joka puolelle Suomea."
+        },
+        {
+          "title": "Pakettiautomaatit ja pakettipisteet Suomessa | Matkahuolto",
+          "url": "https://www.matkahuolto.fi/paketit/palvelupisteverkosto",
+          "snippet": "Löydä lähin Matkahuollon pakettiautomaatti tai pakettipiste helposti. Laaja verkosto kattaa koko Suomen - lähetä, nouda ja palauta paketit sujuvasti."
+        },
+        {
+          "title": "Palvelupisteet - Matkahuolto",
+          "url": "https://www.matkahuolto.fi/palvelupisteet",
+          "snippet": "Matkahuollon palvelupisteverkosto palvelee laajasti joka puolella Suomea, käytössäsi on lähes 2300 palvelupistettä sekä 1000 automaattia. Hae sinua lähin palvelupiste palvelupistehausta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet vahvistavat ainoastaan sen, että Matkahuolto tarjoaa pakettipalveluita ympäri Suomen.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, jotka olisivat ristiriidassa artikkelin väitteiden kanssa.\n3. **Puutteet:** Annetut lähteet ovat Matkahuollon yleisiä palvelukuvauksia. Ne eivät sisällä mitään tietoa artikkelissa mainitusta yksittäisestä lääkepakettitapauksesta, reiteistä, henkilöistä (Kati Nevalainen) tai toimitusaikojen toteutumisesta tässä nimenomaisessa tilanteessa.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki kuvaavat Matkahuollon yleistä pakettiverkostoa ja palveluita.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa tai kumota annettujen lähteiden perusteella. Lähteet ovat yleisluontoisia markkinointisivuja, kun taas artikkeli on uutisraportti yksittäisestä tapahtumasta. Artikkeli viittaa lähteekseen Kouvolan Sanomiin, jota ei ole mukana vertailussa. Tämän vuoksi artikkelin luotettavuutta ei voida näillä lähteillä arvioida, mutta se ei myöskään vaikuta lähteiden perusteella perusteettomalta."
+    }
+  }
+}
