@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-artikkeli-kasittelee-yhdysvaltojen-kuolemanselleissa",
+  "title": "Artikkeli käsittelee Yhdysvaltojen kuolemanselleissä olevia naisia ja heidän tekemiään rikoksia",
+  "summary": "Jutussa esitellään Yhdysvaltojen vankiloissa teloitustaan odottavia 38 naista ja heidän tekemiään vakavia rikoksia, kuten tapaus, jossa 10-vuotias tyttö sai julman rangaistuksen ottaessaan mehujään kysymättä lupaa. Tytön ruumis löytyi myöhemmin autotallista pienestä muovilaatikosta, ja tapaus nostaa esiin kysymyksiä myös kuolemanselleissä mahdollisesti istuvista syyttömistä.",
+  "created_at": "2026-12-29T17:07:47Z",
+  "date": "2026-12-29",
+  "time": "18:05",
+  "published_at": "2026-12-29T18:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_e6afe2ad.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292114423&src=rss",
+      "text": "Christa Pike ei ole ainoa nainen, joka odottaa teloitustaan USA:n vankiloissa. Heitä on yhteensä 38, ja tämä juttu paljastaa heidän kammottavat tekonsa. Osa tapauksista herättää tosin kysymyksen: istuuko kuolemanselleissä myös syyttömiä?\nSe oli todella kuuma kesäpäivä. Helle kärvisti lämpötilan lähes 40 asteeseen.\n10-vuotias tyttö otti mehujään kysymättä erikseen lupaa. Häntä rangaistiin siitä käsittömättömällä julmuudella. Pieni ruumis löytyi lopulta 80x36x30 sentin kokoisesta muovilaatikosta autotallin perältä. Sinne hänet oli kuulemma ”unohdettu”.",
+      "original_title": "10-vuotias tyttö halusi mehu­jään – sai rangaistuksen, jonka julmuutta ei voi käsittää: ruumis ”unohdettiin” muovi­laatikkoon (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-29_e6afe2ad.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi rikostapauksesta ja vankilatilanteesta käyttäen dramaattista kieltä, mutta sen tarkoituksena on välittää uutistapahtumia faktapohjaisesti.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi rikostapauksesta ja vankilatilanteesta käyttäen dramaattista kieltä, mutta sen tarkoituksena on välittää uutistapahtumia faktapohjaisesti."
+    },
+    "wikipedia": [
+      {
+        "title": "Christa Pike",
+        "url": "https://en.wikipedia.org/wiki/Christa_Pike"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "USA:n vankiloissa on yhteensä 38 naista, jotka odottavat teloitustaan.",
+        "Christa Pike on yksi USA:n vankiloissa teloitustaan odottavista naisista.",
+        "10-vuotias tyttö kuoli saatuaan rangaistuksen mehujään ottamisesta.",
+        "Tytön ruumis löytyi autotallista 80x36x30 sentin kokoisesta muovilaatikosta."
+      ],
+      "queries": [
+        "number of women on death row USA",
+        "Christa Pike death row",
+        "10 year old girl death juice box punishment",
+        "girl found in plastic bin garage death"
+      ],
+      "results": [
+        {
+          "title": "List of women on death row in the United States - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_women_on_death_row_in_the_United_States",
+          "snippet": "This is a list of women on death row in the United States. The number of death row inmates fluctuates daily with new convictions, appellate decisions overturning conviction or sentence alone, commutations, or deaths (through execution or otherwise). [1] Due to this fluctuation as well as lag and inconsistencies in inmate reporting procedures across jurisdictions, the information in this ..."
+        },
+        {
+          "title": "List of death row inmates in the United States - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_death_row_inmates_in_the_United_States",
+          "snippet": "List of death row inmates in the United States As of October 1, 2026, there were 1,977 death row inmates in the United States, including 46 women. [1] The number of death row inmates changes frequently with new convictions, appellate decisions overturning conviction or sentence alone, commutations, or deaths (through execution or otherwise). [2]"
+        },
+        {
+          "title": "Women - Death Penalty Information Center",
+          "url": "https://deathpenaltyinfo.org/death-row/women",
+          "snippet": "DPI Podcast: Discussions With DPIC Women and the Death Penalty, with Professor Mary Atwell DPI Analysis: Case Summaries of Executed Women Current List of Women on Death Row As of November 5, 2026, the Cornell Center on the Death Penalty Worldwide reports there are 38 women on death rows across the United States with active death sentences."
+        },
+        {
+          "title": "Women on Death Row: Numbers, Conditions, and Appeals",
+          "url": "https://legalhelp.us/women-on-death-row-numbers-conditions-and-appeals/",
+          "snippet": "Oct 24, 2026 · Learn how women on death row are sentenced and confined in the U.S., from how cases reach capital punishment to prison conditions, appeals, and clemency."
+        },
+        {
+          "title": "Size of Death Row by Year - Death Penalty Information Center",
+          "url": "https://deathpenaltyinfo.org/death-row/overview/size-of-death-row-by-year",
+          "snippet": "The size of death row in the United States has declined every year since 2001. As of January 2026, 2,004 men and women are facing active death…"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Väite naisten määrästä kuolemanselleillä (38) saa tukea Lähteestä 3.\n2. **Ristiriidat:** Lähde 2 mainitsee naisia olevan 46, kun taas Lähde 3 sanoo 38. Alkuperäinen artikkeli nojaa jälkimmäiseen.\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy dramaattiseen yksittäiseen rikostapaukseen (10-vuotiaan tyttö ja mehujää), mutta **mikään annetuista lähteistä ei vahvista tai mainitse tätä tapausta**. Lähteet ovat tilastollisia listauksia, eivät rikosuutisia.\n4. **Lähteiden yhtenevyys:** Lähteet ovat osittain ristiriidassa naisten tarkasta määrästä (38 vs 46), mikä selittyy eri raportointiajankohdilla ja lähteillä.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Se yhdistää yleisiä tilastoja shokkiarvoiseen, yksityiskohtaiseen rikostapaukseen, jolle ei löydy tukea annetuista lähteistä. Teksti vaikuttaa klikkiotsikoidulta \"clickbait\"-sisällöltä, jossa tilastotiedot on käytetty vain kehyksenä dramaattiselle tarinalle. Lisäksi lähteiden päivämäärät (vuosi 2026) viittaavat joko virheisiin tai tulevaisuuteen, mikä herättää kysymyksiä datan oikeellisuudesta."
+    }
+  }
+}

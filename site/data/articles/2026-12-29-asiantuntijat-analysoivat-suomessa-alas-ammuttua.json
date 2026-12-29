@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-asiantuntijat-analysoivat-suomessa-alas-ammuttua",
+  "title": "Asiantuntijat analysoivat Suomessa alas ammuttua venäläistä ohjusta",
+  "summary": "Helsingin Sanomien haastattelemat ilmasodan asiantuntijat everstiluutnantit Heikki Kankkio ja Esa Kelloniemi toteavat, että jouluaatonaatona Parikkalan kautta Suomeen tunkeutunut venäläinen ohjus lensi epätavallisen korkealla ja hitaasti. Ohjus suuntasi kohti Haapajärven Puolustusvoimien varikkoa, mutta sen lentoreitti ei vastannut tyypillistä hyökkäystapaa. Asiantuntijoiden mukaan julkisten tietojen perusteella on mahdollista, että ohjukseen liittyi tekninen vika. Venäjän presidentti Vladimir Putin on myöntänyt kyseessä olleen H-101-risteilyohjus, joka ajautui Suomeen vian vuoksi, ja Putin on pyytänyt tapahtunutta anteeksi presidentti Alexander Stubbilta.",
+  "created_at": "2026-12-29T17:08:21Z",
+  "date": "2026-12-29",
+  "time": "18:05",
+  "published_at": "2026-12-29T18:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_ec2522d0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "18:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292113696&src=rss",
+      "text": "Asiantuntijat HS:lle: Suomessa alas ammuttu ohjus käyttäytyi oudosti\nHelsingin Sanomien haastattelemat ilmasodan asiantuntijat katsovat, että jouluaatonaattona Suomessa alas ammuttu venäläinen ohjus lensi oudosti.\n– Se ohjus ei käyttäytynyt siten kuin ohjus käyttäytyy, Ilmasotaopin pääopettaja everstiluutnantti Heikki Kankkio sanoo.\nKankkio ja ilmatorjunta-asiantuntija, everstiluutnantti Esa Kelloniemi pohjaavat arvionsa julkisiin tietoihin ohjuksen matkasta.\nJulkisten tietojen mukaan Parikkalan kohdalta rajan ylittänyt ohjus lensi suoraan kohti Haapajärvellä sijaitsevaa Puolustusvoimien varikkoa.\nJos varikko olisi ollut kohde, ohjus olisi lentänyt sitä kohti lyhyintä reittiä ja matalalla, jotta se olisi ollut hankalasti tutkalla havaittavissa, Kelloniemi kertoo HS:lle.\nKankkion mukaan ohjus lensi kuitenkin suoraa linjaa huomattavasti tavanomaista korkeammalla ja hitaammin.\nAsiantuntijat pitävät julkisten tietojen perusteella mahdollisena, että ohjuksessa todella oli tekninen vika, kuten Venäjä väittää.\nVenäjän presidentti Vladimir Putin myönsi maanantaina, että Pohjois-Pohjanmaalla alas ammuttu ohjus oli venäläinen H-101-risteilyohjus. Putin painotti, että se ajautui Suomen ilmatilaan teknisen vian vuoksi.\nTasavallan presidentti Alexander Stubb kertoi, että maanantaisessa puhelinkeskustelussa Putin oli pyytänyt tapahtunutta anteeksi.\nTiedotustilaisuudessaan Stubb väisti kysymykset siitä, uskoiko hän Putinin selitystä teknisestä viasta.",
+      "original_title": "Asiantuntijat HS:lle: Suomessa alas ammuttu ohjus käyttäytyi oudosti (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_ec2522d0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti asiantuntijoiden näkemyksiä ja virallisia puheenvuoroja ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti asiantuntijoiden näkemyksiä ja virallisia puheenvuoroja ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäläinen ohjus ammuttiin alas Suomessa jouluaatonaatona.",
+        "Ohjus ylitti rajan Parikkalan kohdalta ja lensi kohti Haapajärvellä sijaitsevaa Puolustusvoimien varikkoa.",
+        "Vladimir Putin myönsi, että kyseessä oli venäläinen H-101-risteilyohjus.",
+        "Vladimir Putin väitti ohjuksen ajautuneen Suomen ilmatilaan teknisen vian vuoksi.",
+        "Alexander Stubb kertoi Putinin pyytäneen tapahtunutta anteeksi puhelinkeskustelussa."
+      ],
+      "queries": [
+        "venäläinen ohjus alas Suomessa jouluaatona",
+        "ohjus Parikkala Haapajärvi Puolustusvoimien varikko",
+        "Vladimir Putin H-101 risteilyohjus Suomi",
+        "H-101 ohjus tekninen vika Suomen ilmatila",
+        "Alexander Stubb Vladimir Putin puhelu anteeksipyyntö"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Ohjuksen reitti Pyhäjärven ohjuksella tarkoitetaan venäläistä risteilyohjusta, joka lensi 23. joulukuuta 2026 Suomeen ja joka ammuttiin alas Pyhäjärven Havukkamäen alueelle. Ohjuksen tyyppi oli H-101 -risteilyohjus, ja se torjuttiin hävittäjälentokoneesta laukaistulla AIM-120 AMRAAM -tutkaohjuksella. Venäjän presidentti Vladimir Putin myönsi tasavallan presidentti Alexander ..."
+        },
+        {
+          "title": "Suomessa ammuttu alas venäläinen ohjus | Yle Uutiset erikoislähetys",
+          "url": "https://areena.yle.fi/1-76080626",
+          "snippet": "Suomessa ammuttiin alas venäläinen risteilyohjus jouluaaton aattona. Yle Uutisten erikoislähetys summaa, mitä tapahtuneesta nyt tiedetään ja analysoi tuoreimmat käänteet asiantuntijoiden sekä Ylen toimittajien ja kirjeenvaihtajien voimin. Juontajana Nina Rahkola."
+        },
+        {
+          "title": "Tällainen Suomessa alas ammuttu ohjus KH-101 on",
+          "url": "https://www.mtvuutiset.fi/artikkeli/tallainen-suomessa-alas-ammuttu-ohjus-kh-101-on/9439470",
+          "snippet": "Joidenkin yhdysvaltalaislähteiden mukaan ohjus tunnetaan sen alttiudesta vioille. Naton nimitys ohjukselle on AS-23 \"Kodiak\". 1:19 Presidentti Stubb: Alas ammutu kohde oli oli erittäin todennäköisesti venäläinen risteilyohjus, KH-101. Lue myös: Stubb: Kohde erittäin todennäköisesti venäläinen risteilyohjus Uutinen päivittyy."
+        },
+        {
+          "title": "Stubb: Putin pyysi Suomelta anteeksi Venäjältä tullutta ohjusta",
+          "url": "https://yle.fi/a/74-20263911",
+          "snippet": "Putin sanoi puhelussa, että alas ammuttu ohjus oli venäläinen ja että se päätyi Suomen ilmatilaan teknisen vian vuoksi. Stubb kertoi, että Putin on pyytänyt Suomelta anteeksi. Venäjä varoitti Suomea lähestyvästä kohteesta. Ohjus tuli itärajan yli Parikkalan kohdalta ja oli matkalla suoraan kohti asevarastoa Haapajärvellä."
+        },
+        {
+          "title": "Venäläinen ohjus Suomessa - tarkista kotivarasi | Kriisiturva",
+          "url": "https://kriisiturva.fi/blogi/venalainen-ohjus-suomessa",
+          "snippet": "Venäläinen ohjus ammuttiin alas Pyhäjärvellä. Lue, mitä tapauksesta tiedetään ja miten voit varautua häiriötilanteisiin kotona."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat ohjuksen olleen venäläinen H-101/KH-101-risteilyohjus, sen lentäneen Parikkalan yli kohti Haapajärven varikkoa ja sen tulleen alasammutuksi jouluaatonaattona. Myös Putinin myöntämys teknisestä viasta ja anteeksipyyntö presidentti Stubbilta löytyvät lähteistä.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa. Asiantuntijoiden (Kankkio ja Kelloniemi) analyysit ohjuksen \"oudosta\" käytöksestä eivät esiinny tiivistetyissä lähteissä, mutta ne eivät myöskään ole niiden vastaisia.\n3. **Puuttuvat tiedot:** Lähteet mainitsevat tarkemman alasammutuspaikan (Pyhäjärven Havukkamäki) sekä sen, että ohjus torjuttiin hävittäjäkoneesta laukaistulla AIM-120 AMRAAM -ohjuksella.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä keskeisten faktojen (ohjustyyppi, reitti, Putinin reaktio) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se perustuu tunnettuihin uutisvirtoihin (HS, Stubb, Putin), ja sen sisältämät faktat täsmäävät muiden lähteiden kanssa. Asiantuntijoiden kommentit täydentävät uutista analyysilla, jota ei muissa lyhyissä katkelmissa ole, mutta jotka eivät ole epäuskottavia."
+    }
+  }
+}

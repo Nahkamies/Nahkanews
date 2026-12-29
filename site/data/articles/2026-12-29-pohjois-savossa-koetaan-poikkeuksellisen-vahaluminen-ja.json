@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-pohjois-savossa-koetaan-poikkeuksellisen-vahaluminen-ja",
+  "title": "Pohjois-Savossa koetaan poikkeuksellisen vähäluminen ja lauha vuodenvaihteen sää",
+  "summary": "Pohjois-Savossa eletään yhtä mittaushistorian vähälumisimmista vuodenvaihteista, ja sään ennustetaan pysyvän pilvisenä ja lauhana. Esimerkiksi Maaningan mittausasemalla lumen syvyys oli maanantaina iltapäivällä vain kaksi senttimetriä. Aila ja Disa Kamula pohtivat tilanteen yhteyttä ilmastonmuutokseen ja korostavat kulutuksen vähentämisen sekä ilmastotalkoiden aloittamisen tärkeyttä.",
+  "created_at": "2026-12-29T17:10:03Z",
+  "date": "2026-12-29",
+  "time": "16:00",
+  "published_at": "2026-12-29T16:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_d3b854cf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "16:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292113785&src=rss",
+      "text": "Uusivuosi ei tuo talvea tullessaan – pilvinen ja lauha sää jatkuu Aila Kamula ja Disa Kamula pohtivat lämpimien talvien ja ilmastonmuutoksen yhteyttä. Heidän mielestään kulutus pitäisi laittaa kuriin ja aloittaa ilmastotalkoot. Jussi Pohjavirta Eetu Kokkinen Tänään 18:00 Pohjois-Savossa eletään yhtä mittaushistorian vähälumisimmista vuodenvaihteista. Maaningan mittausasemalla oli maanantaina iltapäivällä vain kaksi senttimetriä lunta. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Uusivuosi ei tuo talvea tullessaan – pilvinen ja lauha sää jatkuu (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-29_d3b854cf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti yhdistää faktapohjaisen sääraportoinnin asiantuntijoiden tai henkilöiden tulkintoihin ja pohdintoihin ilmastonmuutoksesta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti yhdistää faktapohjaisen sääraportoinnin asiantuntijoiden tai henkilöiden tulkintoihin ja pohdintoihin ilmastonmuutoksesta."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savossa eletään yhtä mittaushistorian vähälumisimmista vuodenvaihteista.",
+        "Maaningan mittausasemalla oli maanantaina iltapäivällä kaksi senttimetriä lunta."
+      ],
+      "queries": [
+        "Pohjois-Savo lumimäärä vuodenvaihte 2023 2024",
+        "Maaningan mittausasema lumisyvyys maanantai"
+      ],
+      "results": [
+        {
+          "title": "PDF Pohjois-Savon ilmastotiekartan seurantaraportti 2024",
+          "url": "https://hiilineutraalipohjoissavo.fi/app/uploads/2024/11/PS_ilmastotiekartta_seurantaraportti_2024.pdf",
+          "snippet": "Ilmastonmuutokseen sopeutumisen indikaattoreita on edelleen haastava valita, niitä tullaan kehittmään uudessa Pohjois-Savon ilmastotyön koordinointihankkeessa Hiilineutraali Pohjois-Savo - vastuullisesti ja vaikuttavasti (HIPOVA) 2024-2026."
+        },
+        {
+          "title": "PDF Pohjois-savon Tilanne- Ja Kehityskuva",
+          "url": "https://www.pohjois-savo.fi/media/2-aluekehitys-ja-ohjelmatyo/tilanne-kehityskuva/pohjois-savon-tilanne-ja-kehityskuva-2024.pdf",
+          "snippet": "1. VÄESTÖKEHITYS Pohjois-Savon väkiluku on kääntynyt nousuun ja ennakkotietojen mukaan se on kasvanut vuonna 2023 noin 500 hengellä. Väestö kasvaa Kuopion seudulla (+1 500 henkeä). Muiden seutukuntien väkiluku on edelleen laskussa (kokonaismuutos -1 000 henkeä). Väkiluvun kasvu johtuu lisääntyneestä maahanmuutosta. Vuonna 2022 nettomaahanmuutto kasvoi 54 % ja vuonna 2023 lähes ..."
+        },
+        {
+          "title": "PDF Pohjois-Savon ilmastotiekartan seurantaraportti 2024",
+          "url": "https://hiilineutraalipohjoissavo.fi/app/uploads/2026/06/PohjoisSavon-ilmastotiekartan-seurantaraportti-2026-liitteineen-1.pdf",
+          "snippet": "Alkusanat Pohjois-Savon ilmastotiekartta valmistui keväällä 2021 ja sitä päivitettiin vuonna 2023. Tiekartan 17 valitulle toimenpiteelle tehtiin vaikuttavuuden arviointi vuonna 2025. Seurantaraportti kertoo, kuinka maakunnan ilmasto- ja kiertotaloustyö etenee sekä nostaa esiin ajankohtaisia ja konkreettisia esimerkkejä eri puolilta Pohjois-Savoa."
+        },
+        {
+          "title": "PDF Alueellinen riskiarvio 2023 Pohjois-Savo - TUOVI",
+          "url": "https://sisainenturvallisuus.fi/documents/8347581/8542516/Pohjois-Savon+alueellinen+riskiarvio+2023.pdf/e5b5221b-43a2-2fc1-f1e2-87046be73e54/Pohjois-Savon+alueellinen+riskiarvio+2023.pdf?version=1.0",
+          "snippet": "Prosessin lopputuloksena Pohjois-Savon varautumisvelvolliset toimijat laativat hyvinvointialueen johdolla säännöllisesti päivitettävän Pohjois-Savon alueellinen riskiarvio -asiakirjan alueen toimijoille varautumisen yhteistoiminnan ja valmiussuunnittelun pohjaksi."
+        },
+        {
+          "title": "Miten meillä menee - Pohjois-Savon tilanne- ja kehityskuva 2024",
+          "url": "https://www.pohjois-savo.fi/viestinta/uutiset/miten-meilla-menee-pohjois-savon-tilanne-ja-kehityskuva-2024.html",
+          "snippet": "Pohjois-Savon liitto on koonnut yhteistyössä ELY-keskuksen ja hyvinvointialueen kanssa työ- ja elinkeinoministeriön toimeksiannosta Pohjois-Savon tilanne- ja kehityskuvan. Dokumentti tarjoaa monipuolisen ja tiiviin kokonaiskuvan Pohjois-Savon toteutuneesta kehityksestä ja näköpiirissä olevista kehitykseen vaikuttavista tekijöistä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki lähteistä:** Yksikään annetuista lähteistä ei tue artikkelin väitteitä säästä, lumimääristä tai Aila ja Disa Kamulan mielipiteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin säähavaintojen kanssa.\n3. **Puuttuvat tiedot:** Lähteet keskittyvät hallinnollisiin raportteihin (väestökehitys, riskiarviot, ilmastotiekartta), kun taas artikkeli on paikallinen uutinen säästä ja yksittäisten henkilöiden näkemyksistä. Lähteet mainitsevat laajempia strategioita (esim. HIPOVA-hanke), joita artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne ovat virallisia alueellisia raportteja Pohjois-Savosta.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella, koska lähteet ja artikkeli käsittelevät täysin eri asioita (strateginen suunnittelu vs. päivittäinen sääuutinen). Artikkeli vaikuttaa tyypilliseltä paikalliselta uutiselta, mutta sen faktuaalinen oikeellisuus jää tässä vertailussa todistamatta."
+    }
+  }
+}
