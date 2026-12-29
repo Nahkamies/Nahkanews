@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-matkustajakone-syoksyi-maahan-nigeriassa-nelja-kuollut-ja",
+  "title": "Matkustajakone syöksyi maahan Nigeriassa – neljä kuollut ja yksi selvinnyt",
+  "summary": "Maanantai-iltana Nigeriassa tapahtuneessa onnettomuudessa XE Jet -yhtiön Embraer 145 -matkustajakone syöksyi maahan lähestyessään Owerrin lentokenttää Imonin osavaltiossa. Kone oli lähtenyt pääkaupunki Abujasta, ja viidestä matkustajasta neljä sai surmansa. Yksi ihminen selvisi hengissä ja hänet on kuljetettu sairaalahoitoon. Ilmailuministeri Festus Keyamon mukaan yhteys koneeseen katkesi sen saatua laskeutumisluvan. Hylky löytyi Afiogun kylän läheltä, ja turman syytä ei ole vielä tiedossa.",
+  "created_at": "2026-12-29T07:03:58Z",
+  "date": "2026-12-29",
+  "time": "08:40",
+  "published_at": "2026-12-29T08:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_3d7043d0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "08:40",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3291974896&src=rss",
+      "text": "yksi ihminen on selvinnyt hengissä Nigeriassa maanantai-iltana tapahtuneesta lentokoneen maahansyöksystä, uutisoi muun muassa AP.\nNigerian ilmailuministeriön mukaan viittä ihmistä kuljettanut Embraer 145 -matkustajakone syöksyi maahan lähestyessään lentokenttää maan kaakkoisosissa Imon osavaltiossa sijaitsevassa Owerrissa. Kone oli lähtenyt matkaan pääkaupunki Abujasta.\nKoneessa olleet neljä muuta ihmistä saivat surmansa. Hengissä selvinnyt kuljetettiin sairaalahoitoon.\nPaikallisen The Punch -sanomalehden mukaan ilmailusta vastaava ministeri Festus Keyamo kertoi koneen saaneen jo laskeutumisluvan Owerrin kentälle, kun yhteys siihen katkesi.\nNoin 50-paikkaisen matkustajakoneen hylky löytyi myöhemmin läheisen Afiogun kylän läheltä. Kone kuului sekä kaupallisia reittilentoja että yksityisiä tilauslentoja järjestävälle XE Jet -yritykselle.\nTurman syystä ei ole toistaiseksi tietoa. The Punch julkaisi X:ssä videon koneen putoamispaikalla syttyneestä tulipalosta.",
+      "original_title": "Matkustajakone syöksyi maahan Nigeriassa – yksi selvisi hengissä (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-29_3d7043d0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti onnettomuudesta, joka perustuu viranomaistietoihin ja uutistoimistoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti onnettomuudesta, joka perustuu viranomaistietoihin ja uutistoimistoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Nigeria",
+        "url": "https://en.wikipedia.org/wiki/Nigeria"
+      },
+      {
+        "title": "Embraer ERJ family",
+        "url": "https://en.wikipedia.org/wiki/Embraer_ERJ_family"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nigeriassa tapahtuneessa lentokoneonnettomuudessa yksi ihminen selvisi hengissä ja neljä kuoli.",
+        "Onnettomuus tapahtui maanantai-iltana Imonin osavaltiossa sijaitsevassa Owerrissä, kun kone lähestyi lentokenttää.",
+        "Kyseessä oli XE Jet -yrityksen Embraer 145 -matkustajakone, joka oli lähtenyt pääkaupunki Abujasta.",
+        "Koneen hylky löytyi Afiogun kylän läheltä.",
+        "Ilmailuministeri Festus Keyamo mukaan yhteys koneeseen katkesi sen saatua laskeutumisluvan."
+      ],
+      "queries": [
+        "XE Jet plane crash Owerri Nigeria",
+        "XE Jet Embraer 145 Abuja Owerri accident",
+        "plane crash Afiogun village Imo State",
+        "Festus Keyamo XE Jet plane crash statement"
+      ],
+      "results": [
+        {
+          "title": "XE Jet Embraer ERJ-145 crashes in Owerri with five people on ...",
+          "url": "https://www.aviacionline.com/english/accidents-and-incidents/xe-jet-embraer-erj-145-crashes-in-owerri-with-five-people-on-board-what-we-know_a6b3317515854ea63b16a7a98",
+          "snippet": "7 hours ago · XE Jet Embraer ERJ-145 crashes in Owerri with five people on board: what we know Nigeria's airports authority reported four dead and one survivor. The aircraft lost contact after being cleared to land. martes 29 de diciembre de 2026 00:00"
+        },
+        {
+          "title": "Jet Crash Near Owerri Airport Kills Four - riotimesonline.com",
+          "url": "https://www.riotimesonline.com/owerri-jet-crash-xejet-four-dead-december-2026/",
+          "snippet": "7 hours ago · The aircraft was an Embraer ERJ-145, a 50-seat regional jet built by Embraer of Brazil, operated by XEJet, a Nigerian airline. It was flying from the capital, Abuja, to Owerri, the capital of Imo State in south-east Nigeria, and FAAN said the flight was to pick up passengers."
+        },
+        {
+          "title": "Owerri Plane Crash: XEJet ERJ-145 Goes Down, Four Dead",
+          "url": "https://aviationnepal.com/owerri-plane-crash-xejet-erj-145/",
+          "snippet": "7 hours ago · Owerri plane crash: an XEJet Embraer ERJ-145, 5N-BZN, came down near Owerri, Nigeria, on 28 December with five aboard. FAAN reports four dead, one survivor. An Embraer ERJ-145 regional jet operated by Nigerian airline XEJet crashed near Owerri, in Nigeria’s Imo State, at about 9:53 pm local time on Monday, 28 December 2026."
+        },
+        {
+          "title": "XEJet ERJ-145 5N-BZN Crash Near Owerri | AeroCorner",
+          "url": "https://aerocorner.com/news/xejet-5n-bzn-erj-145-owerri-crash/",
+          "snippet": "5 hours ago · An XEJet Embraer ERJ-145, registration 5N-BZN, crashed near Owerri in Nigeria’s Imo State at about 9:53 p.m. local time on Monday, December 28, 2026, with five people on board. At least one person was killed and one was rescued alive, according to Nigeria’s aviation minister, Festus Keyamo. The jet had flown from Abuja and came down at Afiogu Village while on approach to the runway, the ..."
+        },
+        {
+          "title": "XEJet breaks silence on fatal Owerri plane crash, addresses ...",
+          "url": "https://pmnewsnigeria.com/2026/12/29/xejet-breaks-silence-on-fatal-owerri-plane-crash-addresses-identities-of-five-aboard/",
+          "snippet": "7 hours ago · It is too early to say what caused the accident, the statement read. XEJet, the operator of the Embraer ERJ-145 aircraft that crashed near Owerri airport in Imo State on Monday night, has said it is too early to establish the cause of the accident, which reportedly claimed four lives. The airline ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet tukevat lähes kaikkia artikkelin väitteitä: konemalli (Embraer 145), lentoyhtiö (XE Jet), reitti (Abuja–Owerri), sijainti (Imon osavaltio, Afiogun kylä), uhrien määrä (4 kuollutta, 1 selviytyjä), laskeutumislupa ja yhteyskatkos sekä ministeri Festus Keyamon rooli.\n\n**2. Ristiriidat:** Ei merkittäviä ristiriitoja. Lähde 4 mainitsee \"ainakin yhden kuolleen\", mutta muut lähteet ja alkuperäinen artikkeli vahvistavat neljä kuollutta.\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu koneen rekisteritunnus (5N-BZN) ja tarkka onnettomuusaika (noin klo 21.53 paikallista aikaa), jotka mainitaan lähteissä 3 ja 4.\n\n**4. Lähteiden yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat toisensa.\n\n**5. Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä lähteiden tiedoista, eikä se sisällä virheellisiä väitteitä. Se on raportoinut tapahtumat tarkasti ja neutraalisti."
+    }
+  }
+}

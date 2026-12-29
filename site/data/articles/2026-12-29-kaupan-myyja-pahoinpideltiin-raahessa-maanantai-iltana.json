@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kaupan-myyja-pahoinpideltiin-raahessa-maanantai-iltana",
+  "title": "Kaupan myyjä pahoinpideltiin Raahessa maanantai-iltana",
+  "summary": "Pohjois-Pohjanmaan poliisilaitos sai maanantai-iltana kello 20.30 ilmoituksen Raahessa tapahtuneesta pahoinpitelystä, jossa kauppaan tullut henkilö käytti väkivaltaa myyjää kohtaan. Myyjä ei saanut vakavia vammoja, ja poliisi otti epäillyn kiinni kaupan pihalta. Epäiltyä tutkitaan pahoinpitelyn lisäksi haitanteosta virkamiehelle sekä virkamiehen väkivaltaisesta vastustamisesta.",
+  "created_at": "2026-12-29T07:07:09Z",
+  "date": "2026-12-29",
+  "time": "08:10",
+  "published_at": "2026-12-29T08:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_f02c511f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "08:10",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291967428&src=rss",
+      "text": "Kotimaa\nKaupan myyjä pahoinpideltiin\nPoliisi sai asiasta ilmoituksen maanantai-iltana puoli yhdeksän aikaan.\nKaupan myyjä pahoinpideltiin Raahessa, kertoo Pohjois-Pohjanmaan poliisilaitos. Poliisi sai asiasta ilmoituksen maanantai-iltana puoli yhdeksän aikaan.\nKauppaan tullut ihminen käytti väkivaltaa kaupan työntekijää kohtaan. Myyjä ei saanut tapahtumassa vakavia vammoja. Poliisi otti epäillyn kiinni kaupan pihalta.\nPoliisi epäilee kiinniotettua myyjään kohdistuneen pahoinpitelyn lisäksi haitanteosta virkamiehelle ja virkamiehen väkivaltaisesta vastustamisesta.",
+      "original_title": "Kaupan myyjä pahoin­pideltiin (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_f02c511f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja perustuu pelkästään poliisin antamiin faktatietoihin tapahtumasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja perustuu pelkästään poliisin antamiin faktatietoihin tapahtumasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaupan myyjä pahoinpideltiin Raahessa.",
+        "Poliisi sai ilmoituksen tapahtumasta maanantai-iltana kello 20.30.",
+        "Myyjä ei saanut tapahtumassa vakavia vammoja.",
+        "Poliisi otti epäillyn kiinni kaupan pihalta.",
+        "Poliisi epäilee kiinniotettua pahoinpitelyn, haitanteon virkamiehelle ja virkamiehen väkivaltaisen vastustamisen tekemisestä."
+      ],
+      "queries": [
+        "pahoinpitely Raahe kaupan myyjä",
+        "Raahe poliisi kiinniotto kaupan piha",
+        "pahoinpitely haitanteon virkamiehelle Raahe"
+      ],
+      "results": [
+        {
+          "title": "Kauppaliikkeen myyjä pahoinpideltiin Raahessa - Poliisi",
+          "url": "https://poliisi.fi/-/kauppaliikkeen-myyja-pahoinpideltiin-raahessa",
+          "snippet": "Kauppaliikkeen myyjä pahoinpideltiin Raahessa Rikoksesta epäilty otettiin kiinni kaupan pihalta. Poliisi sai ilmoituksen klo 21.30 Raahessa tapahtuneesta kauppaliikkeen myyjän pahoinpitelystä. Kauppaan tullut henkilö oli käyttänyt väkivaltaa yhtä henkilökuntaan kuulunutta kohtaan. Myyjä ei saanut tapahtumassa vakavia vammoja. Poliisi otti epäillyn kiinni kaupan pihalta ..."
+        },
+        {
+          "title": "Myyjä pahoinpideltiin kaupassa Raahessa | Pohjois-Pohjanmaa | Yle",
+          "url": "https://yle.fi/a/74-20264268",
+          "snippet": "Myyjä pahoinpideltiin raahelaisessa kaupassa maanantai-iltana. Poliisin mukaan kauppaan tullut henkilö käytti väkivaltaa yhtä henkilökuntaan kuulunutta myyjää kohtaan. Myyjä ei poliisin tietojen mukaan saanut tapahtumassa vakavia vammoja. Poliisi otti pahoinpitelystä epäillyn henkilön kiinni kaupan pihalta."
+        },
+        {
+          "title": "Kaupan myyjä joutui pahoinpidellyksi Raahessa | Kaleva",
+          "url": "https://www.kaleva.fi/kaupan-myyja-joutui-pahoinpidellyksi-raahessa/13829627",
+          "snippet": "Raahelaisessa kaupassa tapahtui pahoinpitely maanantai-iltana, kertoo Oulun poliisilaitos. Kauppaan oli tullut henkilö, joka käytti väkivaltaa yhtä kaupan myyjää kohtaan. Poliisin mukaan myyjä ei saanut tilanteessa vakavia vammoja. Ilmoitus pahoinpitelystä tuli poliisille puoli kymmenen aikaan illalla."
+        },
+        {
+          "title": "Kaupan myyjä pahoinpideltiin Raahessa - Poliisi otti epäillyn kiinni ...",
+          "url": "https://tilannemedia.fi/kaupan-myyja-pahoinpideltiin-raahessa-poliisi-otti-epaillyn-kiinni-kaupan-pihalta/",
+          "snippet": "Myyjä selvisi tilanteesta ilman vakavia vammoja. Samasta maakunnasta Liikekeskukseen yritettiin murtautua rakennustelineen osalla Oulussa - Oven lasi kesti murtautujan iskut 28.12.2026 15.22 Poliisi otti rikoksesta epäillyn henkilön kiinni kaupan pihalta."
+        },
+        {
+          "title": "Myyjä pahoinpideltiin Raahessa | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/myyja-pahoinpideltiin-raahessa/9440470",
+          "snippet": "Myyjä ei saanut tapahtumassa vakavia vammoja. Poliisi sai ilmoituksen tapahtuneesta maanantaina kello 21.30. Poliisi otti epäillyn kiinni kaupan pihalta. Kiinniotettua epäillään myyjään kohdistuneen pahoinpitelyn lisäksi haitanteosta virkamiehelle ja virkamiehen väkivaltaisesta vastustamisesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä pahoinpitelystä Raahessa, myyjän vähäisistä vammoista, epäillyn kiinniotosta kaupan pihalta sekä epäillyn muista rikoksista (haitanteko ja virkamiehen vastustaminen, Lähde 5).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää ilmoituksen tulleen puoli yhdeksältä (20.30). Lähteet 1 ja 5 ilmoittavat kellonajaksi 21.30 ja Lähde 3 \"puoli kymmenen\" (21.30).\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tarkkaa kellonaikaa numeromuodossa, mutta se on muuten kattava.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Kellonajassa on pieni ristiriita (Lähde 3 vs. 1 ja 5), mutta kaikki vahvistavat tapahtumapaikan, uhrin ja kiinnioton.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava, lukuun ottamatta kellonaikaa, joka poikkeaa useimmista lähteistä yhdellä tunnilla. Muut tiedot täsmäävät poliisin ja uutismedian raportointiin."
+    }
+  }
+}

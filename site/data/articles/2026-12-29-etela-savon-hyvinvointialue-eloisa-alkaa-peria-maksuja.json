@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-etela-savon-hyvinvointialue-eloisa-alkaa-peria-maksuja",
+  "title": "Etelä-Savon hyvinvointialue Eloisa alkaa periä maksuja vainajien kylmäsäilytyksestä",
+  "summary": "Etelä-Savon hyvinvointialue Eloisa ottaa maaliskuusta alkaen käyttöön maksut vainajien kylmäsäilytyksestä, jotta hautaukset ja tuhkaukset vauhtuisivat. Esimerkiksi Mikkelin keskussairaalan patologian osastolla säilytys maksaa kymmenen euroa vuorokaudelta, ja maksu alkaa siitä hetkestä, kun kuolintodistus ja hautauslupa on kirjoitettu ja vastuu siirtyy omaisille. Palvelujohtaja Jussi Aarnion mukaan keskimääräinen säilytysaika on kolme viikkoa, mutta pisimmillään vainajia on säilytetty alueella yli kaksi kuukautta. Samankaltaisiin maksuihin on jo siirrytty Etelä-Karjalan ja Pirkanmaan hyvinvointialueilla.",
+  "created_at": "2026-12-29T07:05:03Z",
+  "date": "2026-12-29",
+  "time": "08:35",
+  "published_at": "2026-12-29T08:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_ca274278.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "08:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291973243&src=rss",
+      "text": "LS: Vainajia säilytetty jopa yli kaksi kuukautta kylmätiloissa Mikkelissä – Nyt tulee maksu\nEtelä-Savon hyvinvointialue Eloisa alkaa periä maksuja vainajien kylmäsäilytyksestä alueensa eri toimipisteissä. Asiasta uutisoi Länsi-Savo.\nEsimerkiksi Mikkelin keskussairaalan patologian osastolla säilytys maksaa kymmenen euroa vuorokaudelta. Maksua aletaan periä maaliskuusta alkaen.\nMaksut tulevat voimaan sen jälkeen kun kuolintodistus ja hautauslupa on kirjoitettu, toisin sanottuna silloin kun vainaja siirtyy terveydenhuollolta omaisille.\nEsimerkiksi Etelä-Karjalan ja Pirkanmaan hyvinvointialueilla maksuihin on siirrytty jo tänä vuonna. Hinnoista hyvinvointialueet ovat voineet päättää itse.\nMaksuilla halutaan vauhdittaa vainajien hautaamista tai tuhkaamista.\nVainajien pitkät säilytysajat ovat puhuttaneet muuallakin Suomessa, kun Yle uutisoi vainajien säilyttämisestä Porin Satasairaalassa jopa kuukausia.\nEloisan palvelujohtaja Jussi Aarnio kertoo Länsi-Savolle, että Mikkelissä säilytysajat ovat pidentyneet muutamilla päivillä, enintään viikolla.\nAarnion mukaan pisimmillään vainajia on säilytetty Etelä-Savon hyvinvointialueella jopa yli kaksi kuukautta. Keskimääräinen säilytysaika on kolme viikkoa.",
+      "original_title": "LS: Vainajia säilytetty jopa yli kaksi kuukautta kylmätiloissa Mikkelissä – Nyt tulee maksu (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_ca274278.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi hyvinvointialueen uudesta maksupäätöksestä ja säilytysajoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi hyvinvointialueen uudesta maksupäätöksestä ja säilytysajoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Eloise",
+        "url": "https://en.wikipedia.org/wiki/Eloise"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Etelä-Savon hyvinvointialue Eloisa alkaa periä maksuja vainajien kylmäsäilytyksestä maaliskuusta alkaen.",
+        "Mikkelin keskussairaalan patologian osastolla säilytys maksaa kymmenen euroa vuorokaudelta.",
+        "Etelä-Karjalan ja Pirkanmaan hyvinvointialueet ovat siirtyneet vastaaviin maksuihin tämän vuoden aikana.",
+        "Etelä-Savon hyvinvointialueella vainajia on säilytetty pisimmillään yli kaksi kuukautta.",
+        "Vainajien keskimääräinen säilytysaika Etelä-Savon hyvinvointialueella on kolme viikkoa."
+      ],
+      "queries": [
+        "Eloisa hyvinvointialue vainajien kylmäsäilytys maksut",
+        "Mikkelin keskussairaala patologia säilytysmaksu",
+        "Etelä-Karjala Pirkanmaa vainajien säilytysmaksut",
+        "Etelä-Savon hyvinvointialue vainajien säilytysaika"
+      ],
+      "results": [
+        {
+          "title": "Eloisa - Etelä-Savon hyvinvointialue Eloisa",
+          "url": "https://etelasavonha.fi/",
+          "snippet": "Etelä- Savon hyvinvointialue Eloisa noudattaa vaalirauhaa vuoden 2027 eduskuntavaalien aikana. Voit käyttää OmaEloisa - asiointipalvelua joko tietokoneen selaimella tai lataamalla OmaEloisa- mobiilisovelluksen joko puhelimeen tai tabletille. Millasta apua etsit?"
+        },
+        {
+          "title": "Etelä-savon hyvinvointialue - Eloisa",
+          "url": "https://etelasavonha.fi/eloisa/organisaatio-ja-toimielimet/tietoa-hyvinvointialueesta/",
+          "snippet": "Jan 1, 2023 · Järjestämme sosiaali- ja terveydenhuollon palvelut sekä pelastustoimen palvelut Etelä-Savon 11 kunnan alueella."
+        },
+        {
+          "title": "Ministeriö myönsi Etelä-Savon hyvinvointialueelle lisäaikaa ...",
+          "url": "https://yle.fi/a/74-20245823",
+          "snippet": "Sep 11, 2026 · Etelä-Savon hyvinvointialue Eloisa on saanut valtiovarainministeriöltä hakemansa lisäajan alijäämien kattamiseen. Päätöksen myötä Eloisan lisäaika jatkuu vuoden 2029 loppuun saakka."
+        },
+        {
+          "title": "Etelä-Savon hyvinvointitarjotin",
+          "url": "https://hyvinvointitarjotin.etelasavonha.fi/",
+          "snippet": "Kuinka voit? Kaipaatko tukea tai apua hyvinvointiisi? Etelä-Savon hyvinvointitarjottimen avulla voit pitää parempaa huolta itsestäsi."
+        },
+        {
+          "title": "LS: Vainajia säilytetty jopa yli kaksi kuukautta ... - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/992d5da3-3b4c-4342-ae6e-cef0dac8a317",
+          "snippet": "7 hours ago · Etelä-Savon hyvinvointialue Eloisa alkaa periä maksuja vainajien kylmäsäilytyksestä alueensa eri toimipisteissä. Asiasta uutisoi Länsi-Savo. Esimerkiksi Mikkelin keskussairaalan patologian osastolla säilytys maksaa kymmenen euroa vuorokaudelta. Maksua aletaan periä maaliskuusta alkaen ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 5 tukee artikkelin keskeisimpiä väitteitä: Etelä-Savon hyvinvointialue Eloisa alkaa periä maksuja vainajien kylmäsäilytyksestä, Mikkelin keskussairaalan hinta on 10 €/vrk ja maksut alkavat maaliskuusta.\n2. **Ristiriidat:** Lähteissä ei ole tietoja, jotka olisivat ristiriidassa artikkelin väitteiden kanssa.\n3. **Puutteet:** Lähde 5 on vain lyhyt katkelma, joten se ei vahvista artikkelin yksityiskohtia, kuten vertailua muihin hyvinvointialueisiin, Ylen uutista Porista tai Jussi Aarnion kommentteja säilytysajoista.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat yleistä tietoa Eloisasta tai talousasioista eivätkä liity aiheeseen. Lähde 5 on suoraan yhtenevä alkuperäisen artikkelin kanssa.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta. Sen ydinsisältö on vahvistettu lähteessä 5, joka viittaa alkuperäisenä lähteenä Länsi-Savo-lehteen. Muut lähteet eivät tarjoa aiheeseen liittyvää tietoa, mutta eivät myöskään kumoa artikkelin väitteitä."
+    }
+  }
+}
