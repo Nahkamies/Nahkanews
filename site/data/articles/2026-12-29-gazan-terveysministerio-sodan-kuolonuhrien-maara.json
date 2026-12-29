@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-gazan-terveysministerio-sodan-kuolonuhrien-maara",
+  "title": "Gazan terveysministeriö: Sodan kuolonuhrien määrä palestiinalaisalueilla on noussut 75 000:een",
+  "summary": "Hamasin alaisuudessa toimiva Gazan terveysministeriö ilmoitti maanantaina, että Israelin sotilasoperaatioiden seurauksena palestiinalaisalueilla on kuollut jo 75 000 ihmistä. YK pitää ministeriön lukuja luotettavina, mutta riippumaton varmentaminen on vaikeaa rajoitusten vuoksi. Luku sisältää vain suorat sotilasoperaatioiden uhrit, eikä se huomioi sairauksista, nälästä tai rakennusten sortumisista johtuvia kuolemia. Siviilipuolustusviraston mukaan tuhansia ihmisiä on edelleen kateissa raunioiden alla kalustopulan vuoksi. Sota alkoi 7. lokakuuta 2023 Hamasin tekemästä terrori-iskusta, jossa kuoli yli 1 200 ihmistä.",
+  "created_at": "2026-12-29T02:02:09Z",
+  "date": "2026-12-29",
+  "time": "03:45",
+  "published_at": "2026-12-29T03:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_10187912.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "03:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3291906656&src=rss",
+      "text": "Jo 75 000 ihmistä on kuollut palestiinalaisalueilla Gazan sodan aikana, äärijärjestö Hamasin alaisuudessa toimiva Gazan terveysministeriö kertoi maanantaina. Ministeriö vastaa kuolonuhrien laskemisesta Gazan kaistalla, ja YK pitää sen antamia lukuja luotettavina. Tiedotusvälineiden liikkumista koskevat rajoitukset estävät uutistoimisto AFP:tä varmentamasta lukuja riippumattomasti.\nTerveysministeriön edustaja Zaher al-Wahidi sanoi AFP:lle, että kuolemantapaukset liittyivät ”kaikki suoraan Israelin sodan aikana toteuttamiin sotilasoperaatioihin”. Hänen mukaansa luvussa ei ole mukana kuolemantapauksia, jotka johtuivat kylmästä, aliravitsemuksesta, sairauksista, ankarista sääolosuhteista tai rakennusten sortumisesta.\nTuhojen laajuus ja vaikeudet päästä monille alueille tekevät kattavien uhrilukujen määrittämisestä haastavaa. Hamasin hallinnon alaisuudessa pelastuspalveluna toimivan siviilipuolustusviraston mukaan tuhansia ihmisiä on yhä kateissa. Virasto kertoo, ettei sillä ole raunioiden raivaamiseen tarvittavia työkaluja eikä raskasta kalustoa.\nGazan sota käynnistyi Hamasin tehtyä yli 1 200 ihmisen hengen vaatineen terrori-iskun Israeliin 7. lokakuuta 2023.\nLähde: AFP",
+      "original_title": "Gazan sodan kuolonuhreja on nyt palestiinalaisalueilla 75 000 (Yle)",
+      "file": "highfiulkomaat_2026-12-29_10187912.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka välittää tiedot suoraan lähteistä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka välittää tiedot suoraan lähteistä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Gaza Strip",
+        "url": "https://en.wikipedia.org/wiki/Gaza_Strip"
+      },
+      {
+        "title": "Hamas",
+        "url": "https://en.wikipedia.org/wiki/Hamas"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "YK",
+        "url": "https://en.wikipedia.org/wiki/YK"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      },
+      {
+        "title": "Anas Al-Sharif",
+        "url": "https://en.wikipedia.org/wiki/Anas_Al-Sharif"
+      },
+      {
+        "title": "Hussein al-Taee",
+        "url": "https://en.wikipedia.org/wiki/Hussein_al-Taee"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Palestiinalaisalueilla on kuollut 75 000 ihmistä Gazan sodan aikana Gazan terveysministeriön mukaan.",
+        "Gazan terveysministeriön mukaan kuolemantapaukset liittyvät suoraan Israelin sotilasoperaatioihin.",
+        "Gazan siviilipuolustusviraston mukaan tuhansia ihmisiä on edelleen kateissa.",
+        "Hamasin terrori-isku Israeliin 7. lokakuuta 2023 vaati yli 1 200 ihmisen hengen.",
+        "YK pitää Gazan terveysministeriön antamia uhrilukuja luotettavina."
+      ],
+      "queries": [
+        "Gaza death toll Gaza Ministry of Health",
+        "Israel military operations Gaza casualties",
+        "Gaza Civil Defense missing persons",
+        "Hamas October 7 2023 attack death toll",
+        "UN Gaza Ministry of Health casualty data reliability"
+      ],
+      "results": [
+        {
+          "title": "Rafah paramedic massacre - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rafah_paramedic_massacre",
+          "snippet": "The United Nations humanitarian agency in Gaza, Palestine Red Crescent and Gazan civil defense denounced the investigation report; [29] the Palestine Red Crescent characterized it as \"full of lies\". [28]"
+        },
+        {
+          "title": "Missing Persons in Gaza: Statistics | Ministry of Justice",
+          "url": "https://moj.pna.ps/national-team-missing-persons/en/national-team-missing-persons-statistics.html",
+          "snippet": "Key dates October 2023 Mass displacement in Gaza; reports of missing persons rise sharply November 2025 Civil Defence teams begin large-scale recovery from beneath destroyed buildings 27 January 2026 Council of Ministers establishes the National Team 2026 Concept Note sets out the Team's operational framework and six subcommittees; Memorandum of Understanding signed with the Committee on ..."
+        },
+        {
+          "title": "Missing Persons in Gaza and the National Response",
+          "url": "https://moj.pna.ps/national-team-missing-persons/en/national-team-missing-persons.html",
+          "snippet": "Determining the fate of missing and forcibly disappeared persons in Gaza remains an immense humanitarian challenge. Ongoing destruction, vast quantities of rubble, damaged burial sites, limited forensic and DNA identification capacity, communication disruptions, restricted access to affected areas, and uncertainty surrounding detention have all complicated efforts to locate, recover, identify ..."
+        },
+        {
+          "title": "Gaza: The unresolved fate of thousands still missing",
+          "url": "https://www.thecanary.co/global/world-analysis/2026/08/06/gaza-missing/",
+          "snippet": "We estimate that around 8000 people are still missing under collapsed buildings across the Gaza Strip. Recovering them requires an enormous effort from Civil Defense teams."
+        },
+        {
+          "title": "Gaza Civil Defense: 112 Martyrs Recovered and 8,000 Missing",
+          "url": "https://alquds.com/en/posts/252723-gaza-civil-defense-112-martyrs-recovered-lack-of-resources-hinders-access-to",
+          "snippet": "The spokesperson for Gaza's Civil Defense revealed the recovery of 112 bodies of martyrs over 17 days, emphasizing that the lack of equipment and fuel impedes"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 3, 4 ja 5 tukevat väitettä tuhansien ihmisten olevan yhä kateissa raunioiden alla sekä siviilipuolustuksen kärsimää kaluston ja polttoaineen puutetta. Myös raunioiden raivaamisen haastavuus (Lähde 3) on linjassa artikkelin kanssa.\n2. **Ristiriidat:** Lähteissä ei mainita 75 000 kuolonuhria. Alkuperäinen artikkeli väittää luvun olevan terveysministeriön antama, mutta annetut lähteet eivät vahvista tätä nimenomaista lukua.\n3. **Puutteet:** Lähteet 1 ja 2 viittaavat laajempiin tutkimusraportteihin, oikeusministeriön toimintaan ja kansalliseen tiimiin kadonneiden etsimiseksi, joita alkuperäisessä artikkelissa ei mainita.\n4. **Yhtenevyys:** Lähteet 3, 4 ja 5 ovat keskenään yhteneviä kadonneiden määrän (n. 8 000) ja pelastustöiden vaikeuden suhteen. Lähde 1 käsittelee eri aihetta (tutkimusraportin kritiikkiä).\n5. **Yleisarvio:** Artikkeli on osittain luotettava kuvaamaan humanitaarista tilannetta ja kadonneiden ongelmaa. Kuitenkin kriittisin tieto – 75 000 kuolonuhria – jää annetuilla lähteillä vahvistamatta, mikä tekee luvun luotettavuudesta epävarman tässä vertailussa.\n\n*Huomio: Lähde 2 sisältää mahdollisesti virheellisiä vuosilukuja (2025/2026).*"
+    }
+  }
+}

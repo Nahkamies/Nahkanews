@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-liv-esittaa-oscar-palkitun-piiat-elokuvan-tiistaina",
+  "title": "Liv esittää Oscar-palkitun Piiat-elokuvan tiistaina",
+  "summary": "Liv-kanava esittää tiistaina klo 21 Kathryn Stockettin romaaniin perustuvan draamaelokuvan Piiat, joka sijoittuu 1960-luvun rasismin täyttämään Mississippiin ja kuvaa mustien kotiapulaisten sekä valkoisten isäntäväen välisiä suhteita. Neljällä Oscarilla huomioitu elokuva seuraa toimittajaksi pyrkivän Eugenia Phelanin (Emma Stone) ja kotiapulainen Aibileenin (Viola Davis) välistä yhteistyötä. Vaikka elokuva oli menestys ja toi Octavia Spencerille naissivuosa-Oscarin, pääosaa näytellyt Viola Davis on myöhemmin kertonut katuvansa rooliaan, koska hän koki tarinan keskittyneen liikaa valkoisen päähenkilön näkökulmaan kotiapulaisten aidon äänen kustannuksella.",
+  "created_at": "2026-12-29T02:03:03Z",
+  "date": "2026-12-29",
+  "time": "00:55",
+  "published_at": "2026-12-29T00:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-29_d7299539.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-29",
+      "time": "00:55",
+      "url": "https://high.fi/rd.cfm?rid=1866&sid=3291901172&src=rss",
+      "text": "Liv esittää tiistaina klo 21. neljällä Oscarilla huomioidun draaman, joka kertoo mustien naispalvelijoiden ja heidän valkoihoisen isäntäväen väleistä 60-luvun alun rasismin täyttämässä Mississippissä.\nElokuva toi naissivuosa-Oscarin ja -Golden Globen Octavia Spencerille. Elokuva perustuu Kathryn Stockettin menestysromaaniin. Stockettin romaani hylättiin kustantamoissa peräti 60 kertaa ennen kuin se lopulta julkaistiin vuonna 2009 ja nousi maailmanlaajuiseksi myyntimenestykseksi\nPiiat oli Stockettin ensimmäinen romaani. Hän sopi elokuvaoikeudet jo ennen kirjan julkaisua.Tarinan keskiössä on toimittajan urasta haaveileva Eugenia Phelan (Emma Stone), joka haluaa terävän kynänsä avulla ajaa afrikkalais-amerikkalaisen palvelusväen asiaa.\nHän palkkaa apulaiseksi Viola Davisin esittämän Aibileen, joka on menettänyt ainokaisensa, mutta vuodattaa an muiden lapsille.\nPääosaa näytellyt Viola Davis on myöhemmin kertonut New York Timesin haastattelussa katuvansa rooliaan. Hän koki jälkikäteen, ettei elokuva antanut tarpeeksi aitoa ääntä itse kotiapulaisille, vaan tarina kerrottiin liikaa valkoisen päähenkilön näkökulmasta",
+      "original_title": "Tänään TV:ssä vuoden 2009 menestyselokuva – päätähti katui rooliaan (Mesta)",
+      "file": "highfiviihde_2026-12-29_d7299539.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen televisio-ohjelmainfo, joka raportoi elokuvan sisällöstä ja näyttelijän aiemmin esittämästä mielipiteestä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen televisio-ohjelmainfo, joka raportoi elokuvan sisällöstä ja näyttelijän aiemmin esittämästä mielipiteestä."
+    },
+    "wikipedia": [
+      {
+        "title": "Imatra Society",
+        "url": "https://en.wikipedia.org/wiki/Imatra_Society"
+      },
+      {
+        "title": "Octavia Spencer",
+        "url": "https://en.wikipedia.org/wiki/Octavia_Spencer"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liv-kanava esittää tiistaina klo 21 elokuvan, joka on saanut neljä Oscar-ehdokkuutta.",
+        "Octavia Spencer voitti elokuvasta Oscar- ja Golden Globe -palkinnon parhaasta naissivuroolista.",
+        "Elokuva perustuu Kathryn Stockettin vuonna 2009 julkaistuun Piiat-romaaniin.",
+        "Stockettin romaani hylättiin 60 kertaa ennen julkaisua.",
+        "Viola Davis on kertonut New York Timesin haastattelussa katuvansa rooliaan."
+      ],
+      "queries": [
+        "Liv-kanava elokuva tiistai klo 21",
+        "Octavia Spencer Oscar Golden Globe naissivurooli",
+        "Kathryn Stockett Piiat romaani 2009",
+        "Kathryn Stockett The Handmaid's Tale hylkäykset",
+        "Viola Davis New York Times katuu rooliaan"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
