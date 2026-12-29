@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-uudenvuoden-saa-tuo-sateita-ja-lauhaa-lampotiloja-maan",
+  "title": "Uudenvuoden sää tuo sateita ja lauhaa lämpötiloja maan etelä- ja keskiosiin",
+  "summary": "Vuosi vaihtuu sateisissa merkeissä, kun tiistaina etelässä sataa vettä ja sisämaassa lunta. Keskiviikkona etelä- ja länsirannikolla on aurinkoista, kun taas itäisessä sisämaassa sataa lunta. Uudenvuodenaatona torstaina lounaisvirtaus tuo sateita ja lauhaa ilmaa etelään ja keskiosiin, jolloin etelässä sataa vettä ja keskiosissa lunta. Lapissa on aluksi poutaa ja pikkupakkasta, mutta lumisateet leviävät pohjoiseen torstai-illaksi.",
+  "created_at": "2026-12-29T04:04:30Z",
+  "date": "2026-12-29",
+  "time": "05:35",
+  "published_at": "2026-12-29T05:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_eb50af30.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "05:35",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291933011&src=rss",
+      "text": "Vuosi vaihtuu sateisissa merkeissä etenkin maan etelä- ja keskiosissa.\nTiistaina maan eteläosissa sataa ajoittain vettä, kaakossa ja sisämaassa myös lunta.\nMaan keskiosissa sataa ajoittain räntää tai lunta ja Lapissa on enimmäkseen pilvipoutaa.\nEtelässä pysytään lämpöasteissa ja maan keskiosissa liikutaan nollan molemmin puolin. Lapissa on pikkupakkasta.\nKeskiviikkona nähdään pitkästä aikaa myös auringonpaistetta, kertoo meteorologi Anne Borgström.\nAurinko näyttäytyy etenkin etelä- ja länsirannikolla. Sisämaassa, itäpainotteisesti, sataa lunta.\nTorstaina eli uudenvuodenaattona lounaisvirtaus tuo sateita ja lauhaa ilmaa laajalle alueelle maan etelä- ja keskiosiin. Etelässä ja länsirannikolla lämpenee ja sade tulee vetenä.\nMaan keskiosissa sataa lunta. Lapissa on päivällä poutaa, mutta illaksi pohjoiseen leviää lumisateita.",
+      "original_title": "Uuttavuotta juhlitaan monin paikoin märissä tunnelmissa (Yle)",
+      "file": "highfikotimaa_2026-12-29_eb50af30.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää meteorologin antamaa tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää meteorologin antamaa tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Claes Borgström",
+        "url": "https://en.wikipedia.org/wiki/Claes_Borgstr%C3%B6m"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tiistaina maan eteläosissa sataa ajoittain vettä, kaakossa ja sisämaassa lunta.",
+        "Tiistaina maan keskiosissa sataa ajoittain räntää tai lunta ja Lapissa on enimmäkseen pilvipoutaa.",
+        "Tiistaina etelässä on lämpöasteita, keskiosissa nollan molemmin puolin ja Lapissa pikkupakkasta.",
+        "Keskiviikkona aurinko paistaa etenkin etelä- ja länsirannikolla, kun taas sisämaassa sataa itäpainotteisesti lunta.",
+        "Torstaina etelässä ja länsirannikolla lämpenee ja sataa vettä, keskiosissa sataa lunta ja Lapissa sataa lunta illalla."
+      ],
+      "queries": [
+        "Suomen sääennuste tiistai",
+        "Suomen sääennuste keskiviikko",
+        "Suomen sääennuste torstai"
+      ],
+      "results": [
+        {
+          "title": "Sääennusteet ja sadetutka – Yle",
+          "url": "https://yle.fi/saa",
+          "snippet": "1 day ago · Tiistai kello 1, pilvistä. Lämpötila +4, tuntuu kuin −1. Tuuli etelästä 5,9 metriä sekunnissa. Tiistai kello 2, pilvistä. Lämpötila +4, tuntuu kuin −1. Tuuli etelästä 6,1 metriä sekunnissa. Tiistai kello 3, heikkoa sadetta. Lämpötila +3, tuntuu kuin −2. Tuuli etelästä 6,3 metriä sekunnissa. Tiistai kello 4, heikkoa sadetta."
+        },
+        {
+          "title": "15 päivän sääennuste kohteelle Suomi | SpaceRef.com",
+          "url": "https://www.spaceref.com/sää/suomi/",
+          "snippet": "1 day ago · Sää kohteessa Suomi: 15 päivän sääennuste kohteelle Suomi. Lämpötila · Sademäärä · Tuuli. Sää muissa kaupungeissa."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Tiistaina sää on enimmäkseen pilvinen ja suuressa osassa maata sataa ajoittain vettä, räntää tai lunta. Lounaan ja kaakon välinen tuuli on heikkoa tai kohtalaista. Päivälämpötila on enimmäkseen -3...+3, Pohjois-Lapissa -1...-10 astetta. Lue lisää… Heikkoa tai kohtalaista kaakosta lounaaseen kääntyvää tuulta."
+        },
+        {
+          "title": "Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/ilm",
+          "snippet": "Sää ilm - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 4 tukee väitettä tiistain sateista (vesi, räntä, lumi) ja lämpötiloista, jotka liikkuvat nollan molemmin puolin (etelässä +3, Lapissa pakkasta). Lähde 1 vahvistaa tiistain heikon sateen etelässä.\n2. **Ristiriidat:** Varsinaisia ristiriitoja ei löydy, mutta lähteet ovat liian suppeita vahvistamaan yksityiskohtia keskiviikosta tai torstain lounaisvirtauksesta.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtainen ennuste. Muut lähteet ovat joko yleissivuja (Lähdet 2, 3, 5) tai sisältävät vain lyhyitä katkelmia tiistain säästä, joten ne eivät mainitse meteorologi Anne Borgströmiä tai tarkempaa uuden vuoden aattona vallitsevaa säätä.\n4. **Yhtenevyys:** Lähteet 1 ja 4 ovat yhteneviä tiistain sään osalta. Muut lähteet ovat vain linkkejä palveluihin eivätkä tarjoa vertailukelpoista dataa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta sääennusteelta, sillä sen tiistain tiedot täsmäävät Forecan ja Ylen tietojen kanssa. Koska kyseessä on ennuste, tarkka toteutuminen riippuu säätyypistä, mutta tiedot ovat linjassa virallisten sääpalveluiden kanssa."
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-uutissuomalaisen-kysely-lahes-puolet-suomalaisista",
+  "title": "Uutissuomalaisen kysely: Lähes puolet suomalaisista haluaisi SDP:n seuraavaan hallitukseen",
+  "summary": "Joulukuun alkupuolella toteutetussa IRO Researchin verkkokyselyssä 48 prosenttia 1 000 vastaajasta nimesi SDP:n puolueeksi, jonka he haluaisivat seuraavaan hallitukseen. Seuraavaksi eniten mainintoja saivat keskusta, vasemmistoliitto ja vihreät, kun taas nykyisistä hallituspuolueista kokoomuksen (27 %) ja perussuomalaisten (23 %) kannatus oli selvästi matalampaa. Tutkimuksessa havaittiin myös sukupuolten välinen ero: miehet haluavat kokoomuksen ja perussuomalaiset hallitukseen selvästi useammin kuin naiset. Eduskuntavaalit järjestetään ensi huhtikuussa.",
+  "created_at": "2026-12-29T04:06:08Z",
+  "date": "2026-12-29",
+  "time": "05:05",
+  "published_at": "2026-12-29T05:05:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-29_d47c0593.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-29",
+      "time": "05:05",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3291925936&src=rss",
+      "text": "Suomalaiset haluaisivat seuraavaan hallitukseen nykyisiä oppositiopuolueita, selviää Uutissuomalaisen teettämästä kyselystä.\nVastaajilta kysyttiin, mitkä kolme puoluetta he ainakin haluaisivat seuraavaan hallitukseen. SDP:n nimesi 48 prosenttia vastaajista. Seuraavaksi eniten mainintoja saivat keskusta, vasemmistoliitto ja vihreät.\nNykyisistä hallituspuolueista kokoomuksen haluaisi seuraavaan hallitukseen 27 prosenttia ja perussuomalaiset 23 prosenttia vastaajista. Miehistä selvästi useampi kuin naisista haluaisi kokoomuksen tai perussuomalaiset hallitukseen.\nGallup-tutkimuksen teki Uutissuomalaisen pyynnöstä IRO Research. Joulukuun alkupuolella toteutettuun verkkokyselyyn vastasi 1 000 suomalaista. Kokonaistuloksen virhemarginaali on 3,1 prosenttiyksikköä suuntaansa.\nEduskuntavaalit järjestetään ensi huhtikuussa.",
+      "original_title": "USU-gallup: Lähes puolet suomalaisista haluaisi demarit seuraavaan hallitukseen (Yle)",
+      "file": "highfipolitiikka_2026-12-29_d47c0593.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kyselytutkimuksen tuloksia ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kyselytutkimuksen tuloksia ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "SDP",
+        "url": "https://en.wikipedia.org/wiki/SDP"
+      },
+      {
+        "title": "Centre Party (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Centre_Party_(Finland)"
+      },
+      {
+        "title": "Left Alliance (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Left_Alliance_(Finland)"
+      },
+      {
+        "title": "Green League",
+        "url": "https://en.wikipedia.org/wiki/Green_League"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SDP:n haluaisi seuraavaan hallitukseen 48 prosenttia vastaajista.",
+        "Kokoomuksen haluaisi seuraavaan hallitukseen 27 prosenttia ja perussuomalaisten 23 prosenttia vastaajista.",
+        "IRO Research toteutti Uutissuomalaisen pyynnöstä joulukuun alkupuolella verkkokyselyn, johon vastasi 1 000 suomalaista.",
+        "Kyselyn kokonaistuloksen virhemarginaali on 3,1 prosenttiyksikköä suuntaansa.",
+        "Eduskuntavaalit järjestetään ensi huhtikuussa."
+      ],
+      "queries": [
+        "SDP hallituskannatus kysely",
+        "Kokoomus ja Perussuomalaiset hallituskannatus",
+        "IRO Research Uutissuomalainen kysely joulukuu",
+        "IRO Research kysely virhemarginaali",
+        "Suomen eduskuntavaalit huhtikuu"
+      ],
+      "results": [
+        {
+          "title": "MTV:n kyselyssä SDP:n piiripäättäjien mieluisimmat hallituskumppanit ...",
+          "url": "https://www.mtv.fi/lyhyet/c240fe527fd7e2988ce9/video-mtv-n-kyselyssa-sdp-n-piiripaattajien-mieluisimmat-hallituskumppanit-erottuivat-selvasti",
+          "snippet": "MTV:n kyselyssä SDP:n piiripäättäjien mieluisimmat hallituskumppanit erottuivat selvästi , 1 min 46 s MTV:n kyselyssä SDP:n piiripäättäjien mieluisimmat hallituskumppanit erottuivat selvästi."
+        },
+        {
+          "title": "Ylen kannatusmittaus: SDP:n kannatus rapistuu, keskustan nousee",
+          "url": "https://yle.fi/a/74-20260209",
+          "snippet": "Ylen kannatusmittaus: SDP:n kannatus rapistuu, keskustan nousee jopa \"vähän urbaanimmilla seuduilla\" SDP jatkaa suosituimpana, mutta etumatka muihin puolueisiin kapenee vaalien lähestyessä. Kokoomuksen useita kuukausia jatkunut alamäki pysähtyi."
+        },
+        {
+          "title": "Ylen kyselytutkimus: Hallituspuolueiden kannatus laskussa, SDP ...",
+          "url": "https://www.ku.fi/artikkeli/4932849-ylen-kyselytutkimus-hallituspuolueiden-kannatus-laskussa-sdp-selkeasti-suosituin",
+          "snippet": "SDP on kasvattanut etumatkaansa kokoomukseen suosituimpana puolueena. Asia käy ilmi Ylen ja Taloustutkimuksen tänään julkaistusta mielipidekyselystä. Vasemmistoliiton kannatus on notkahtanut hieman alaspäin, mutta on edelleen eduskuntavaaleja korkeamalla tasolla."
+        },
+        {
+          "title": "Ylen kysely: Juuri kukaan ei halua nykyisen hallituksen jatkavan ...",
+          "url": "https://yle.fi/a/74-20241807",
+          "snippet": "Juuri kukaan ei halua nykyisen hallituksen jatkavan. Ylen kyselyssä vain kaksi prosenttia vastaajista kannattaa nykyisen hallituspohjan jatkamista ensi kevään eduskuntavaalien jälkeen. Edes hallituspuolueiden omat kannattajat eivät toivo jatkoa nykyiselle kokoomuksen, perussuomalaisten, RKP:n ja kristillisdemokraattien hallituspohjalle. SDP:n johtama punavihreä hallitus saa eniten ..."
+        },
+        {
+          "title": "Kysely: Sdp halutuin hallituspuolue, kokoomus toinen",
+          "url": "https://www.is.fi/kotimaa/art-2000005276030.html",
+          "snippet": "Sdp on halutuin hallituspuolue, käy ilmi Kunnallisalan kehittämissäätiön (KAKS) kyselystä. Sdp:n haluaisi hallitukseen 43 prosenttia vastanneista. Toiseksi suosituin on kokoomus 41 prosentin kannatuksella, seuraavina keskusta (37) ja vihreät (35)."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue suoraan alkuperäisen artikkelin väitteitä, sillä ne viittaavat eri kyselyihin (MTV, Yle, KAKS). Lähde 5 tukee yleistä trendiä SDP:n haluttuna hallituspuolueena, mutta prosenttiluvut eroavat.\n2. **Ristiriidat:** Lähde 5 on ristiriidassa lukujen suhteen: siinä kokoomus on toiseksi halutuin (41 %), kun taas alkuperäisessä artikkelissa se on huomattavasti alempana (27 %).\n3. **Puutteet:** Alkuperäisessä artikkelissä ei mainita RKP:ta tai kristillisdemokraatteja, jotka esiintyvät lähteessä 4.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä, koska ne raportoivat eri tutkimuksista. Ne kuitenkin heijastavat eri näkökulmia puolueiden kannatukseen ja hallitushalukkuuteen.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Artikkeli viittaa Uutissuomalaisen ja IRO Researchin tutkimukseen, jota ei ole mukana vertailulähteissä. Koska lähteet koskevat eri kyselyitä, artikkelin väitteet voivat olla oikeita kyseisessä tutkimuksessa, mutta ne eivät saa tukea tästä aineistosta. Luotettavuus on tässä kontekstissa *tarkistamaton*."
+    }
+  }
+}
