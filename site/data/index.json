@@ -1,8 +1,263 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T19:10:27Z",
-  "count": 3592,
+  "generated_at": "2026-12-29T20:09:48Z",
+  "count": 3609,
   "articles": [
+    {
+      "id": "2026-12-29-fbi-tutkii-googlen-gemini-tekoalymallien-koodivarkautta",
+      "title": "FBI tutkii Googlen Gemini-tekoälymallien koodivarkautta",
+      "summary": "Viime viikolla tapahtuneessa tietomurrossa hyökkääjä varasti Googlen Gemini 4 Hydrogen- ja Carbon -tekoälymallien koodia pilvipohjaisesta testausympäristöstä hyödyntämällä työntekijän tunnistetietoihin liittyvää haavoittuvuutta. Yhdysvaltain FBI tutkii tapausta, mutta Googlen mukaan ei ole näyttöä siitä, että hyökkääjä olisi päässyt käsiksi käyttäjä-, asiakas- tai koulutustietoihin.",
+      "date": "2026-12-29",
+      "time": "21:55",
+      "published_at": "2026-12-29T21:55:00",
+      "created_at": "2026-12-29T20:02:13Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-espoolainen-voitti-eurojackpot-arvonnassa-lahes-180-000",
+      "title": "Espoolainen voitti Eurojackpot-arvonnassa lähes 180 000 euroa",
+      "summary": "Tiistain Eurojackpot-arvonnassa espoolainen nettipelaaja voitti viidellä oikealla numerolla 179 951,60 euroa. Arvonnassa ei löytynyt täysosumia, mutta Norjassa ja Saksassa voitettiin 5+1-tuloksilla hieman yli 1,1 miljoonaa euroa. Viisi oikein -voittoja osui yhteensä seitsemälle pelaajalle Suomen lisäksi Saksassa, Alankomaissa, Tanskassa, Norjassa ja Espanjassa. Oikea rivi oli 6, 7, 21, 35, 47 ja tähtinumerot 4 sekä 12.",
+      "date": "2026-12-29",
+      "time": "21:50",
+      "published_at": "2026-12-29T21:50:00",
+      "created_at": "2026-12-29T20:03:34Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-venaja-uhkaa-iskea-puolaan-ja-romaniaan-naton-ja-venajan",
+      "title": "Venäjä uhkaa iskeä Puolaan ja Romaniaan Naton ja Venäjän välisessä sodassa",
+      "summary": "Venäjän ulkomaantiedustelupalvelu SVR on ilmoittanut, että Puola ja Romania olisivat ensimmäisiä kohteita, mikäli Venäjä ajautuisi sotatoimiin Naton kanssa. Uhkauksen taustalla ovat suunnitelmat sijoittaa kyseisiin maihin saksalais-israelilaisia TRL-4D LR -tutkajärjestelmiä, joiden tarkoituksena on vahvistaa Euroopan kykyä havaita Venäjän ballistisia ohjuksia ja vähentää riippuvuutta Yhdysvaltain satelliiteista. Venäjää ärsyttää erityisesti se, että tutkien keräämät tiedot jaettaisiin Naton lisäksi myös Ukrainalle. Järjestelyllä pyritään suojaamaan Ukrainaa ja vähentämään riskejä, sillä tutkien sijoittaminen suoraan Ukrainaan olisi niiden koon ja heikon liikuteltavuuden vuoksi riskialtista. Asiantuntijat pitävät Venäjän uhkauksia pelottelutaktiikkana, jolla pyritään vaikuttamaan Ukrainaa tukevien maiden päätöksentekoon ja luomaan eripuraa Nato-liittolaisten välille.",
+      "date": "2026-12-29",
+      "time": "21:50",
+      "published_at": "2026-12-29T21:50:00",
+      "created_at": "2026-12-29T20:03:05Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-tukholman-kuninkaanlinnan-puolitankoon-noussut-lippu-oli",
+      "title": "Tukholman kuninkaanlinnan puolitankoon noussut lippu oli vahinko",
+      "summary": "Tukholman kuninkaanlinnalla herätettiin maanantaina huolta, kun lippu oli nostettu puolitankoon, mikä viittaa yleensä kuninkaallisen kuolemaan tai valtakunnalliseen suruaikaan. Ruotsin hovi kuitenkin selvensi Svensk Damtidning -lehdelle, ettei kyse ollut suruliputuksesta vaan vahingosta, joka johtui kuninkaallisen vartijan kohtaamista ongelmista lipun nostamisen yhteydessä.",
+      "date": "2026-12-29",
+      "time": "21:50",
+      "published_at": "2026-12-29T21:50:00",
+      "created_at": "2026-12-29T20:02:30Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-tanskan-kansallismuseo-palkkasi-parantajan-karkottamaan",
+      "title": "Tanskan kansallismuseo palkkasi parantajan karkottamaan pahoja henkiä tiloista",
+      "summary": "Kööpenhaminassa sijaitseva Tanskan kansallismuseo palkkasi noin 215 euron hintaan parantajan karkottamaan pahoja henkiä, kun työntekijät alkoivat epäillä kummituksia useiden vastoinkäymisten, kuten rikkoutuneen vitriinin ja tapaturmien seurauksena. Museon johtaja Rane Willerslev hyväksyi toimenpiteen, mikä on herättänyt kritiikkiä ja kaupunginvaltuutettu Niels Peder Ravnin kutsumaa absurdiksi reaktiota, vaikka museon apulaisjohtaja Henriette Dudek Povlsen vakuuttaa kyseessä olevan poikkeustapaus.",
+      "date": "2026-12-29",
+      "time": "21:45",
+      "published_at": "2026-12-29T21:45:00",
+      "created_at": "2026-12-29T20:04:06Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-vladimir-putin-pyysi-anteeksi-suomeen-paatyneen",
+      "title": "Vladimir Putin pyysi anteeksi Suomeen päätyneen risteilyohjuksen puhelussa presidentti Alexander Stubbille",
+      "summary": "Venäjän presidentti Vladimir Putin soitti maanantaina poikkeuksellisen puhelun presidentti Alexander Stubbille ja myönsi Venäjän vastuun viime viikolla Suomeen päätyneestä risteilyohjuksesta. Puolustusvaliokunnan jäsenet pitävät yhteydenottoa erittäin epätavallisena, mutta suhtautuvat siihen varauksella. Valiokunnan varapuheenjohtaja Mikko Savola totesi luottamusensa Venäjään olevan olematonta ja spekuloi puhelun ajoituksella sekä mahdollisella pyrkimyksellä hämmentää Eurooppaa. Puheenjohtaja Heikki Autto korosti, ettei yksittäinen ele muuta Suomen turvallisuustilannetta eikä se korvaa tapahtuman perinpohjaista tutkintaa.",
+      "date": "2026-12-29",
+      "time": "21:40",
+      "published_at": "2026-12-29T21:40:00",
+      "created_at": "2026-12-29T20:05:00Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-kummelin-panomies-sketsista-julkaistaan-aikuisviihdeversio",
+      "title": "Kummelin Panomies-sketsistä julkaistaan aikuisviihdeversio",
+      "summary": "Aikuisviihdetähti Mr Lothar eli Anssi Viskari julkaisee videon, joka perustuu Kummelin vuoden 1994 Panomies-sketsiin. Alkuperäisessä sketsissä Timo Kahilainen näytteli reteää poikamiestä, ja Kahilainen suhtautuu nykyiseen aikuisviihdeversioon positiivisesti todeten Suomen olevan vapaa maa. Viskarin video ei ole ensimmäinen sketsistä tehty uusi versio, sillä Seksikäs-Suklaa ja Farbod Mehrabkhani tekivät vastaavan version aiemmin tänä vuonna.",
+      "date": "2026-12-29",
+      "time": "21:40",
+      "published_at": "2026-12-29T21:40:00",
+      "created_at": "2026-12-29T20:04:37Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-vaasassa-poliisia-puukottanut-mies-tuomittu-murhan",
+      "title": "Vaasassa poliisia puukottanut mies tuomittu murhan yrityksestä",
+      "summary": "26-vuotias mies tuomittiin murhan yrityksestä, virkamiehen väkivaltaisesta vastustamisesta ja huumausainerikoksesta tapahtumista, jotka sattuivat Vaasassa 12. heinäkuuta 2025. Poliisi oli mennyt miehen asunnolle selvittämään vahingontekoa, mutta tilanne kärjistyi, kun mies hyökkäsi mattoveitsellä vanhemman konstaapelin kimppuun. Isku kohdistui kaulaan, mutta osui konstaapelin olkavarteen, aiheuttaen vakavan hermovaurion ja toimintakyvyttömyyden ranteeseen ja sormiin. Käräjäoikeus katsoi miehen toimineen alentuneesti syyntakeisena, mutta totesi iskun olleen hengenvaarallinen.",
+      "date": "2026-12-29",
+      "time": "21:35",
+      "published_at": "2026-12-29T21:35:00",
+      "created_at": "2026-12-29T20:05:35Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-max-koiranpentu-on-herattanyt-huomiota-vatikaanissa",
+      "title": "Max-koiranpentu on herättänyt huomiota Vatikaanissa",
+      "summary": "Vatikaaniin on saapunut kuuden kuukauden ikäinen kiinanpystykorva Max, joka oli nimettömän lahjoittajan antama lahja paavi Leo XIV:lle. Vaikka koira on nähty paavin ajoneuvossa, se ei ole paavin oma lemmikki vaan paavin taloudenhoitajien hoidossa oleva eläin. Vatican News vahvisti Maxin olevan Vatikaanissa jo ennen paavin Perun-matkaa ja totesi, ettei koiran läsnäolo muuta Vatikaanin kiinteistöissä voimassa olevia lemmikkieläinrajoituksia.",
+      "date": "2026-12-29",
+      "time": "21:20",
+      "published_at": "2026-12-29T21:20:00",
+      "created_at": "2026-12-29T20:05:53Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-italialainen-le-muse-orkesteri-tuo-ennio-morriconen",
+      "title": "Italialainen Le Muse -orkesteri tuo Ennio Morriconen musiikin Suomeen elokuussa 2027",
+      "summary": "Italialainen Le Muse -orkesteri palaa Suomeen esittämään The Music of Ennio Morricone -konserttia elokuussa 2027. Esitykset järjestetään lauantaina 7. elokuuta Savonlinnan Olavinlinnassa ja sunnuntaina 8. elokuuta Tampere-talossa. Konserttien solistina esiintyy Susanna Rigaccia, joka teki yhteistyötä Morriconen kanssa lähes kahdenkymmenen vuoden ajan. Ohjelmistoon kuuluu säveltäjän tunnetuimpia teoksia 1960-luvulta aina Oscar-palkittuun The Hateful Eight -elokuvaan asti. Kapellimestari Andrea Albertinin johtama esitys täydennetään valokuvilla, elokuvakatkelmilla ja tarinoilla.",
+      "date": "2026-12-29",
+      "time": "21:17",
+      "published_at": "2026-12-29T21:17:00",
+      "created_at": "2026-12-29T20:06:25Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-ice-age-6-kiehumispiste-tulee-teattereihin-helmikuussa",
+      "title": "Ice Age 6: Kiehumispiste tulee teattereihin helmikuussa 2027 ja jäänäyttely avattu Kittilään",
+      "summary": "Ice Age 6: Kiehumispiste -elokuva saapuu teattereihin helmikuun alussa 2027 (ensi-illaksi merkitty 3. tai 5. helmikuuta). Elokuvassa tuttu eläinlauma palaa Kadonneeseen maailmaan suojelemaan dinosauruksen munaa, ja Scrat kohtaa uuden vastustajan, Jurassic Scratin. Elokuvan kunniaksi Lapland Hotels SnowVillage avasi Kittilässä joulupäivänä yhteistyössä Disneyn kanssa jäänäyttelyn, jossa on lumitaiteilija Krists Zarinsin veistoksia. Näyttely keräsi ensimmäisinä kolmena päivänään 5 272 kävijää ja on avoinna 4.4.2027 asti.",
+      "date": "2026-12-29",
+      "time": "21:16",
+      "published_at": "2026-12-29T21:16:00",
+      "created_at": "2026-12-29T20:06:57Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-benjamin-netanjahu-kieltaytyy-muuttamasta-pois-israelin",
+      "title": "Benjamin Netanjahu kieltäytyy muuttamasta pois Israelin pääministerin virka-asunnosta",
+      "summary": "Israelin oppositiojohtaja Benjamin Netanjahu ei ole luovuttanut pääministerin virka-asuntoa 10. tammikuuta mennessä kuten oli sovittu, vaan hän vedoaa yksityiskotinsa turvajärjestelyjen viivästymiseen. Tämän seurauksena nykyinen pääministeri Gadi Eisenkot yöpyy hotellissa Jerusalemissa. Tilanne heijastaa kasvavia jännitteitä Netanjahun ja Eisenkotin hallituksen välillä; Netanjahu on kutsunut uutta hallitusta vilpilliseksi ja johtaa liikettä, joka pyrkii kaatamaan sen. Netanjahu on aiemminkin viivyttänyt lähtöään virka-asunnosta vuonna 2021.",
+      "date": "2026-12-29",
+      "time": "21:15",
+      "published_at": "2026-12-29T21:15:00",
+      "created_at": "2026-12-29T20:07:54Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-metallica-oli-viihdepostin-useimmin-otsikoissa-esiintynyt",
+      "title": "Metallica oli Viihdepostin useimmin otsikoissa esiintynyt artisti vuonna 2026",
+      "summary": "Viihdeposti analysoi vuoden 2026 julkaisemia 1 298 artikkelia, ja tulosten mukaan Metallica oli useimmin otsikoissa mainittu yhtye 16 kerralla. Bändin näkyvyys keskittyi elokuun jälkeiseen aikaan ja erityisesti Las Vegasin Sphere-areenan 24 konsertin sarjaan, jossa harvinaiset kappalevalinnat ja visuaalisuus herättivät laajaa huomiota. Toista sijaa jakoivat Iron Maiden ja Nightwish, kun taas yksittäisistä muusikoista eniten mainintoja sai Black Sabbathin kitaristi Tony Iommi.",
+      "date": "2026-12-29",
+      "time": "21:15",
+      "published_at": "2026-12-29T21:15:00",
+      "created_at": "2026-12-29T20:07:32Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-nelja-kuollut-kerrostalon-romahduttaneessa-rajahdyksessa",
+      "title": "Neljä kuollut kerrostalon romahduttaneessa räjähdyksessä Saksassa – asukasta epäillään",
+      "summary": "Saksan Leverkusenissa maanantaina tapahtuneen nelikerroksisen talon romahduksen seurauksena on kuollut neljä ihmistä, ja neljä on edelleen kateissa. Rakennuksessa uskotaan olleen onnettomuushetkellä 16 ihmistä. Poliisi ja syyttäjänvirasto epäilevät 56-vuotiasta saksalaismiehen aiheuttaneen romahduksen räjähdyksellä; mies on tällä hetkellä sairaalassa keinotekoisessa koomassa. Tutkinnassa selvitetään mahdollisia ihmissuhteisiin liittyviä motiiveja, ja yhden kuolleiden kerrotaan olevan epäillyn entinen avopuoliso. Rakennuksen yläosassa on raportoitu tulipaloa ennen räjähdystä, ja poliisi sai ensimmäiset hälytykset ennen kello 04.00 paikallista aikaa.",
+      "date": "2026-12-29",
+      "time": "21:10",
+      "published_at": "2026-12-29T21:10:00",
+      "created_at": "2026-12-29T20:08:17Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-kiina-varoittaa-mongoliaa-uuden-tiibetinbuddhalaisen",
+      "title": "Kiina varoittaa Mongoliaa uuden tiibetinbuddhalaisen hengellisen johtajan nimityksen jälkeen",
+      "summary": "Mongolian tiibetinbuddhalaiset vihkivät tiistaina Ulaanbaatarissa 11-vuotiaan A. Altannarin eli Bogd Greenin valtauskonnon 10. hengelliseksi johtajaksi. Nimityksen hyväksyi 91-vuotias dalai-lama, mikä sai Kiinan ulkoministeriön tiedottajan Mao Ningin vaatimaan Mongoliaa vastustamaan dalai-laman kaltaisten \"ulkoisten voimien\" vaikutusyrityksiä. Kiinan hallitus pitää dalai-lamaa separatistina, ja maa on aiemminkin painostanut Mongoliaa diplomaattisesti dalai-laman toimintaan liittyen.",
+      "date": "2026-12-29",
+      "time": "21:05",
+      "published_at": "2026-12-29T21:05:00",
+      "created_at": "2026-12-29T20:09:12Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-presidentti-stubb-puolustaa-vladimir-putinille",
+      "title": "Presidentti Stubb puolustaa Vladimir Putinille soittamaansa puhelua SVT:n haastattelussa",
+      "summary": "Tasavallan presidentti Alexander Stubb myönsi Ruotsin yleisradion SVT:lle, että hänen olisi pitänyt tiedottaa liittolaisille aiemmin 27. lokakuuta tapahtuneesta puhelusta Venäjän presidentti Vladimir Putinille. Puhelun tekivät Stubb ja Norjan pääministeri Jonas Gahr Støre Suomen ja Norjan asioiden hoitamiseksi, mutta toiminta herätti närkästystä liittolaismaissa, kuten Tanskassa. Stubb korosti kuitenkin puheyhteyden säilyttämisen tärkeyttä ja kyseenalaisti, onko Yhdysvaltojen nykyinen ulko- ja turvallisuuspolitiikka Venäjää ja Ukrainaa kohtaan Euroopan etujen mukaista.",
+      "date": "2026-12-29",
+      "time": "21:05",
+      "published_at": "2026-12-29T21:05:00",
+      "created_at": "2026-12-29T20:08:39Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-robert-eggersin-werwulf-elokuva-aiheuttaa-katsojien",
+      "title": "Robert Eggersin Werwulf-elokuva aiheuttaa katsojien pakoja teattereista raadollisuutensa vuoksi",
+      "summary": "Joulupäivänä ilmestynyt Robert Eggersin ohjaama Werwulf-kauhuelokuva on herättänyt keskustelua äärimmäisestä graafisuudestaan, mikä on saanut katsojia poistumaan elokuvateattereista kesken näytöksen. 1300-luvulle sijoittuva elokuva, jonka pääosissa nähdään Aaron Taylor-Johnson, Lily-Rose Depp ja Willem Dafoe, sisältää kuvauksia väkivallasta, raiskauksista, lasten kaltoinkohtelusta sekä muista ällöttävistä elementeistä. Vaikka kriitikot ja Rotten Tomatoes -sivuston 78 prosentin positiivinen arvio kehuvat elokuvan teknistä toteutusta, teosta on kuvattu tukahduttavan synkäksi ja häiritseväksi.",
+      "date": "2026-12-29",
+      "time": "21:00",
+      "published_at": "2026-12-29T21:00:00",
+      "created_at": "2026-12-29T20:09:48Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-29-the-angry-birds-movie-3-n-avausviikonloppu-jai-joulun",
       "title": "The Angry Birds Movie 3:n avausviikonloppu jäi joulun suurhittojen varjoon",

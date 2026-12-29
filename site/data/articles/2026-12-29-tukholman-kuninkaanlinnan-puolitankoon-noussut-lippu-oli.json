@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-tukholman-kuninkaanlinnan-puolitankoon-noussut-lippu-oli",
+  "title": "Tukholman kuninkaanlinnan puolitankoon noussut lippu oli vahinko",
+  "summary": "Tukholman kuninkaanlinnalla herätettiin maanantaina huolta, kun lippu oli nostettu puolitankoon, mikä viittaa yleensä kuninkaallisen kuolemaan tai valtakunnalliseen suruaikaan. Ruotsin hovi kuitenkin selvensi Svensk Damtidning -lehdelle, ettei kyse ollut suruliputuksesta vaan vahingosta, joka johtui kuninkaallisen vartijan kohtaamista ongelmista lipun nostamisen yhteydessä.",
+  "created_at": "2026-12-29T20:02:30Z",
+  "date": "2026-12-29",
+  "time": "21:50",
+  "published_at": "2026-12-29T21:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-29_07a6d21b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-29",
+      "time": "21:50",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3292170948&src=rss",
+      "text": "Tukholman kuninkaanlinnalla nähtiin maanantaina jotain huolestuttavaa, kun lippu oli nostettu liehumaan puolitankoon, kertoo Svensk Damtidning.\nNäky oli huolestuttava, sillä Tukholman kuninkaanlinnassa lippu on puolitangossa tavallisesti vain, jos joku kuninkaallinen on kuollut tai jos maassa on suruaika. Esimerkiksi Norjan kuningas Haraldin kuolemaa suruliputettiin elokuussa.\nMonien sydän lienee hypännyt näyn vuoksi kurkkuun, mutta kuninkaallisfanien onneksi hovista kerrotaan Svensk Damtidningille, ettei syytä huoleen kuitenkaan ole.\nKyse oli vahingosta.\n– Kuninkaallinen vartija nosti lippua, mutta lipun kanssa ilmeni ongelmia, tiedotetaan hovista lehdelle.",
+      "original_title": "”Suruliputus” kuninkaanlinnalla – hovi selittää (Ilta-Sanomat)",
+      "file": "highfiviihde_2026-12-29_07a6d21b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tapahtuneesta väärinkäsityksestä ja välittää hovin antaman faktapohjaisen selityksen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tapahtuneesta väärinkäsityksestä ja välittää hovin antaman faktapohjaisen selityksen."
+    },
+    "wikipedia": [
+      {
+        "title": "Svensk Damtidning",
+        "url": "https://en.wikipedia.org/wiki/Svensk_Damtidning"
+      },
+      {
+        "title": "Paavo Haavikko",
+        "url": "https://en.wikipedia.org/wiki/Paavo_Haavikko"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tukholman kuninkaanlinnalla oli maanantaina lippu puolitangossa.",
+        "Svensk Damtidning raportoi tapahtumasta.",
+        "Hovista kerrottiin Svensk Damtidningille, ettei puolitangossa oleva lippu johtunut kuolemasta tai suruaikasta.",
+        "Hovin mukaan kyseessä oli vahinko.",
+        "Hovin mukaan kuninkaallisen vartijan nostamaan lippuun liittyi ongelmia."
+      ],
+      "queries": [
+        "Tukholman kuninkaanlinna lippu puolitangossa maanantai",
+        "Svensk Damtidning Stockholm Royal Palace flag",
+        "Ruotsin hovi lippu puolitangossa vahinko",
+        "Royal Guard Stockholm flag issue"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

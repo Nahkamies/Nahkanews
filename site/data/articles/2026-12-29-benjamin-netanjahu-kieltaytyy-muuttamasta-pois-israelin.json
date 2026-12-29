@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-benjamin-netanjahu-kieltaytyy-muuttamasta-pois-israelin",
+  "title": "Benjamin Netanjahu kieltäytyy muuttamasta pois Israelin pääministerin virka-asunnosta",
+  "summary": "Israelin oppositiojohtaja Benjamin Netanjahu ei ole luovuttanut pääministerin virka-asuntoa 10. tammikuuta mennessä kuten oli sovittu, vaan hän vedoaa yksityiskotinsa turvajärjestelyjen viivästymiseen. Tämän seurauksena nykyinen pääministeri Gadi Eisenkot yöpyy hotellissa Jerusalemissa. Tilanne heijastaa kasvavia jännitteitä Netanjahun ja Eisenkotin hallituksen välillä; Netanjahu on kutsunut uutta hallitusta vilpilliseksi ja johtaa liikettä, joka pyrkii kaatamaan sen. Netanjahu on aiemminkin viivyttänyt lähtöään virka-asunnosta vuonna 2021.",
+  "created_at": "2026-12-29T20:07:54Z",
+  "date": "2026-12-29",
+  "time": "21:15",
+  "published_at": "2026-12-29T21:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_15633b0a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "21:15",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292161392&src=rss",
+      "text": "Israelin oppositiojohtaja Benjamin Netanjahu ei suostu muuttamaan pois pääministerin virka-asunnosta turvallisuussyihin vedoten. Tämän vuoksi Israelin pääministeri Gadi Eisenkot yöpyy hotellissa Jerusalemissa.\nAsiasta uutisoivat muun muassa yhdysvaltalainen CBS News ja israelilainen televisiokanava i24 News.\nIsraelilaiskanavan mukaan Netanjahu oli sitoutunut luovuttamaan pääministerin virka-asunnon avaimet viimeistään 10. tammikuuta. Mediatietojen mukaan Netanjahu ei pysty pitämään aikataulusta kiinni.\nNetanjahun kanslia kertoi tiistaina, että hänen pitäisi saada asua nykyisessä virka-asunnossaan, kunnes hänen kaupungissa sijaitsevan yksityiskotinsa turvallisuutta parantavat työt on saatu päätökseen.\n– Turvajärjestelyjen toteuttaminen viivästyy pääministerin kanslian sisäisten prosessien vuoksi, joihin Netanjahun perhe ei voi vaikuttaa, Netanjahun kanslia sanoi.\nNetanjahu ei ole kertonut, milloin työt yksityiskodissa voisivat valmistua.\nKanslian mukaan vastaa hänen yksityiskotiensa turvajärjestelyjen parantamisesta vastaa Shin Bet -turvallisuuspalvelu.\nNetanjahu on yllyttänyt mellakoijat kaduille\nNetanjahun pyyntö jatkaa asumista pääministerin virka-asunnossa tulee tilanteessa, jossa hänen ja Eisenkotin johtaman uuden hallituksen väliset jännitteet ovat kasvaneet.\nLikud-puoluetta edustava Netanjahu on kutsunut uutta hallitusta vilpilliseksi, koska se tukeutuu arabipuolueiden kannatukseen. Hän johtaa kasvavaa protestiliikettä, joka pyrkii kaatamaan Eisenkotin hallituksen.\nNetanjahu sanoi viime viikolla, ettei hän voinut osallistua hallituksen vastaisiin mielenosoituksiin Tel Avivissa, koska pelkäsi Iranin voivan yrittää ottaa hänet kohteekseen.\nTämä ei ole ensimmäinen kerta, kun Netanjahu on viivyttänyt lähtöään pääministerin virka-asunnosta menetettyään vallan. Vuonna 2021 Netanjahu ja hänen perheensä jäivät virka-asuntoon viikoiksi sen jälkeen, kun Naftali Bennett oli noussut pääministeriksi hänen tilalleen.",
+      "original_title": "Netanjahu ei suostu muuttamaan pois Israelin pääministerin virka-asunnosta (Yle)",
+      "file": "highfiulkomaat_2026-12-29_15633b0a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta viitaten useisiin eri lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tapahtumasta viitaten useisiin eri lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Benjamin Netanyahu",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+      },
+      {
+        "title": "Gadi Eisenkot",
+        "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Benjamin Netanjahu ei ole muuttanut pois pääministerin virka-asunnosta.",
+        "Gadi Eisenkot yöpyy hotellissa Jerusalemissa.",
+        "Netanjahu oli sitoutunut luovuttamaan virka-asunnon avaimet viimeistään 10. tammikuuta.",
+        "Netanjahun kanslian mukaan Shin Bet vastaa hänen yksityiskotiensa turvajärjestelyjen parantamisesta.",
+        "Netanjahu on kutsunut Gadi Eisenkotin johtamaa hallitusta vilpilliseksi."
+      ],
+      "queries": [
+        "Benjamin Netanyahu prime minister residence status",
+        "Gadi Eisenkot hotel Jerusalem",
+        "Benjamin Netanyahu residence keys January 10",
+        "Shin Bet Netanyahu private home security",
+        "Benjamin Netanyahu Gadi Eisenkot government claims"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

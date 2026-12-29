@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-presidentti-stubb-puolustaa-vladimir-putinille",
+  "title": "Presidentti Stubb puolustaa Vladimir Putinille soittamaansa puhelua SVT:n haastattelussa",
+  "summary": "Tasavallan presidentti Alexander Stubb myönsi Ruotsin yleisradion SVT:lle, että hänen olisi pitänyt tiedottaa liittolaisille aiemmin 27. lokakuuta tapahtuneesta puhelusta Venäjän presidentti Vladimir Putinille. Puhelun tekivät Stubb ja Norjan pääministeri Jonas Gahr Støre Suomen ja Norjan asioiden hoitamiseksi, mutta toiminta herätti närkästystä liittolaismaissa, kuten Tanskassa. Stubb korosti kuitenkin puheyhteyden säilyttämisen tärkeyttä ja kyseenalaisti, onko Yhdysvaltojen nykyinen ulko- ja turvallisuuspolitiikka Venäjää ja Ukrainaa kohtaan Euroopan etujen mukaista.",
+  "created_at": "2026-12-29T20:08:39Z",
+  "date": "2026-12-29",
+  "time": "21:05",
+  "published_at": "2026-12-29T21:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_d36357d1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "21:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292159107&src=rss",
+      "text": "Tasavallan presidentti kommentoi närkästystä herättänyttä Putin-puheluaan. Stubbin mukaan Euroopan on toimittava.\nTasavallan presidentti Alexander Stubb myöntää Ruotsin yleisradion SVT:n haastattelussa, että hänen olisi pitänyt kertoa liittolaisille aiemmin puhelusta Venäjän presidentille Vladimir Putinille.\nStubb ja Norjan pääministeri Jonas Gahr Støre soittivat Putinille 27. lokakuuta. Stubb ja Støre puhuivat Putinille Suomen ja Norjan asialla, eivät koko Euroopan.\nTästä huolimatta Stubbin \"sooloilu\" herätti närkästystä liittolaismaissa, ja esimerkiksi Tanska teki eriävän mielipiteensä selväksi.\nLue myös: Ruotsin pääministerikin yllättyi Norjan ja Suomen Putin-puhelusta: \"Alhaiset odotukset tällaiselle\"\nNyt SVT:n haastattelussa Stubb kuitenkin korostaa puhelun olleen tärkeä, sillä puheyhteyksien katkaiseminen Putinin kanssa eri ole lopettanut sotaa, ja tilanteen ratkaiseminen vaatii muita keinoja.\n– Meidän on kysyttävä, onko Yhdysvaltojen ulko- ja turvallisuuspolitiikka suhteessa Venäjään ja Ukrainaan tällä hetkellä meidän etumme mukaista?\n– Jos vastaus on edes hieman ei, meidän on toimittava, Stubb sanoo SVT:lle.",
+      "original_title": "Stubb puolustaa Putin puhelua SVT:lle: \"Meidän on toimittava\" (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-29_d36357d1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti presidentin haastattelun sisällöstä ja tapahtuneista faktoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti presidentin haastattelun sisällöstä ja tapahtuneista faktoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Jonas Gahr Støre",
+        "url": "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re"
+      },
+      {
+        "title": "SVT",
+        "url": "https://en.wikipedia.org/wiki/SVT"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Alexander Stubb ja Norjan pääministeri Jonas Gahr Støre soittivat Vladimir Putinille 27. lokakuuta.",
+        "Puhelu koski Suomen ja Norjan asioita.",
+        "Alexander Stubb myönsi SVT:n haastattelussa, että hänen olisi pitänyt kertoa liittolaisille puhelusta aiemmin.",
+        "Tanska ilmaisi eriävän mielipiteensä puhelusta.",
+        "Ruotsin pääministeri yllättyi puhelusta."
+      ],
+      "queries": [
+        "Alexander Stubb Jonas Gahr Støre Vladimir Putin call October 27",
+        "Stubb Støre Putin call Finland Norway issues",
+        "Alexander Stubb SVT interview Putin call allies",
+        "Denmark reaction Alexander Stubb Putin call",
+        "Sweden Prime Minister reaction Stubb Putin call"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
