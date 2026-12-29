@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T00:05:41Z",
-  "count": 3249,
+  "generated_at": "2026-12-29T01:03:19Z",
+  "count": 3253,
   "articles": [
+    {
+      "id": "2026-12-29-suomen-ja-venajan-rajaviranomaiset-keskustelevat-suomeen",
+      "title": "Suomen ja Venäjän rajaviranomaiset keskustelevat Suomeen päätyneestä risteilyohjuksesta",
+      "summary": "Suomen ja Venäjän rajaviranomaiset tapaavat tänään keskustelemaan joulun alla Suomen alueelle päätyneestä ja Pohjois-Pohjanmaalla alas ammutusta risteilyohjuksesta. Presidentit Alexander Stubb ja Vladimir Putin keskustelivat asiasta puhelimessa eilen, ja Putin myönsi ohjuksen olevan venäläinen sekä päätyneen Suomeen teknisen vian vuoksi. Poliisi tutkii tapausta törkeänä yleisvaaran tuottamuksena, ja ohjuksen teknisen tutkinnan odotetaan kestävän pitkään.",
+      "date": "2026-12-29",
+      "time": "02:30",
+      "published_at": "2026-12-29T02:30:00",
+      "created_at": "2026-12-29T01:02:17Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-fingerpori-sarjakuva-29-12-2026",
+      "title": "Fingerpori-sarjakuva 29.12.2026",
+      "summary": "Annettu lähdemateriaali sisältää ainoastaan teknistä kuvatiedoston koodia ja metatietoja, eikä varsinaista uutistekstiä tai sarjakuvan sisältöä ole saatavilla. Kyseessä on viittaus Fingerpori-sarjakuvaan päivämäärällä 29. joulukuuta 2026.",
+      "date": "2026-12-29",
+      "time": "02:30",
+      "published_at": "2026-12-29T02:30:00",
+      "created_at": "2026-12-29T01:01:53Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-29-euroopan-paakaupungeissa-osoitettiin-mielta-yhdysvaltain",
       "title": "Euroopan pääkaupungeissa osoitettiin mieltä Yhdysvaltain tekemää iskua Kuubaan vastaan",
@@ -709,6 +739,21 @@
         "Ulkomaat"
       ],
       "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-putin-pyysi-presidentti-stubbilta-anteeksi-venajan",
+      "title": "Putin pyysi presidentti Stubbilta anteeksi Venäjän ohjuksen aiheuttaman ilmatilaloukkausen",
+      "summary": "Presidentti Alexander Stubb ja Venäjän presidentti Vladimir Putin kävivät maanantaina 45 minuutin mittaisen puhelun, jossa Putin pyysi anteeksi joulun aatonaattona tapahtuneen risteilyohjuksen ilmatilaloukkausen Pohjois-Pohjanmaalla. Putin myönsi ohjuksen olleen venäläinen ja väitti sen päätyneen Suomeen teknisen vian vuoksi, vakuuttaen ettei vastaavaa tapahdu uudestaan. Stubb totesi tapahtumien olleen vaarallisia ja vaati Venäjältä täyttä selvitystä sekä yhteistyötä tutkinnassa. Suomi päättää jatkotoimista kansallisesti sekä yhdessä EU- ja Nato-liittolaisten kanssa ja vahvistaa samalla ilma- ja ohjuspuolustustaan.",
+      "date": "2026-12-28",
+      "time": "20:12",
+      "published_at": "2026-12-28T20:12:00",
+      "created_at": "2026-12-29T01:02:53Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka"
+      ],
+      "source_count": 2,
       "opinion_label": "UUTINEN"
     },
     {
@@ -2859,6 +2904,21 @@
       "category": "Viihde",
       "source_names": [
         "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-28-useat-entiset-puoluejohtajat-pyrkivat-takaisin",
+      "title": "Useat entiset puoluejohtajat pyrkivät takaisin eduskuntaan huhtikuun vaaleissa",
+      "summary": "Huhtikuun eduskuntavaaleissa useat entiset puoluejohtajat tavoittelevat paikkaa Arkadianmäellä. SDP:stä ehdolle asettuu entinen pääministeri Antti Rinne, joka vaihtaa vaalipiirikseen Helsingin keskittyen työttömyyden ja köyhyyden torjuntaan, kun taas entinen puheenjohtaja Jutta Urpilainen ilmoittaa päätöksestään 4. tammikuuta. Vihreistä ehdokkuudestaan ovat ilmoittaneet entiset puheenjohtajat Anni Sinnemäki ja Ville Niinistö, ja Vasemmistoliitosta paluuta koettaa vuosina 2009–2016 puoluetta johtanut Paavo Arhinmäki.",
+      "date": "2026-12-28",
+      "time": "13:09",
+      "published_at": "2026-12-28T13:09:00",
+      "created_at": "2026-12-29T01:03:19Z",
+      "category": "Politiikka",
+      "source_names": [
+        "Politiikka"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"
