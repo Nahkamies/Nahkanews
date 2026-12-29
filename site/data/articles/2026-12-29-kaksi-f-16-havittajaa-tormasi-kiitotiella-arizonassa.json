@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kaksi-f-16-havittajaa-tormasi-kiitotiella-arizonassa",
+  "title": "Kaksi F-16-hävittäjää törmäsi kiitotiellä Arizonassa",
+  "summary": "Kaksi F-16-hävittäjää törmäsi toisiinsa Tucsonin kansainvälisellä lentokentällä Arizonassa Yhdysvalloissa. Onnettomuus tapahtui kiitotiellä, kun perässä tullut kone törmäsi lennonjohdon ohjeesta pysähtyneen hävittäjän perään. Törmäyksen seurauksena syttynyt tulipalo saatiin sammutettua, ja molemmat lentäjät selvisivät tilanteesta hengissä. Yhdysvaltain ilmailuhallinto tutkii onnettomuuden syitä.",
+  "created_at": "2026-12-29T22:02:52Z",
+  "date": "2026-12-29",
+  "time": "23:30",
+  "published_at": "2026-12-29T23:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_dc79db16.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "23:30",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292195768&src=rss",
+      "text": "Kaksi F-16-konetta on törmännyt toisiinsa Tucsonin kansainvälisellä lentokentällä Arizonassa.\nTörmäys sattui lentokentän kiitotiellä.\nTörmäyksen seurauksena syttyi tulipalo. Pelastushenkilöstö sammutti tulipalon.\nMolemman koneen lentäjät selvisivät hengissä törmäyksestä.\nAsiasta uutisoi uutistoimisto Reuters KVOA News 4 Tucson -kanavan tietoihin viitaten.\nYhdysvaltain ilmailuhallinto kertoo, että kiitotiellä kärjessä olevaa F-16 hävittäjää oli lennonjohdosta neuvottu pysähtymään toisen koneen takia. Perässä tullut F-16 hävittäjä törmäsi pysähtyneen hävittäjän perään.\nIlmailuhallinto kertoo tutkivansa tilanteen.\nJuttua päivitetty kello 23.56: Yhdysvaltain ilmailuhallinto kertoo, että kärjessä olevaa F-16 hävittäjää oli lennonjohdosta neuvottu pysähtymään toisen koneen takia.",
+      "original_title": "F16-hävittäjät törmänneet Yhdysvalloissa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-29_dc79db16.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimistojen ja viranomaisten tietoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimistojen ja viranomaisten tietoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "General Dynamics F-16 Fighting Falcon",
+        "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "title": "KVOA",
+        "url": "https://en.wikipedia.org/wiki/KVOA"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaksi F-16-konetta törmäsi toisiinsa Tucsonin kansainvälisellä lentokentällä Arizonassa.",
+        "Törmäys tapahtui kiitotiellä ja sen seurauksena syttyi tulipalo.",
+        "Molempien koneiden lentäjät selvisivät hengissä.",
+        "Perässä tullut F-16 törmäsi pysähtyneen hävittäjän perään.",
+        "Yhdysvaltain ilmailuhallinto tutkii tilanteen."
+      ],
+      "queries": [
+        "F-16 collision Tucson International Airport",
+        "F-16 runway crash fire Arizona",
+        "FAA investigation F-16 Tucson collision"
+      ],
+      "results": [
+        {
+          "title": "Two F-16 planes collide, catch fire on runway at Tucson airport in ...",
+          "url": "https://www.foxnews.com/us/two-f-16s-catch-fire-after-ground-collision-airport-runway-in-arizona",
+          "snippet": "Two Air National Guard F-16 planes collided and caught fire Tuesday on a runway at Tucson International Airport in Arizona. (KOLD)"
+        },
+        {
+          "title": "Both pilots safe after two F-16s collide, catch fire at Tucson ...",
+          "url": "https://www.kvoa.com/news/local/both-pilots-safe-after-two-f-16s-collide-catch-fire-at-tucson-international-airport/article_f0280c12-b6b7-447d-8ec7-6fc102e6bfb8.html",
+          "snippet": "TUCSON, Ariz. (KVOA) - Two F-16s were involved in a ground collision on the runway at Tucson International Airport on Tuesday, a U.S. military official confirmed."
+        },
+        {
+          "title": "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard ...",
+          "url": "https://abcnews.com/US/2-16-fighter-jets-collide-tarmac-arizona-air/story?id=139244460",
+          "snippet": "Two F-16 fighter jets collided on the tarmac Tuesday at an Air National Guard base in Arizona, according to two officials with direct knowledge of the situation. This is a developing story. Please check back for updates."
+        },
+        {
+          "title": "Two F-16 fighter jets collide on Arizona runway, pilots safe, KVOA reports",
+          "url": "https://www.reuters.com/world/us/two-f-16-fighter-jets-collide-arizona-runway-pilots-safe-kvoa-reports-2026-12-29/",
+          "snippet": "Two F-16 fighter jets collided on a runway at Tucson International Airport in Arizona on Tuesday, but both pilots escaped unharmed, a US Air Force spokesperson said."
+        },
+        {
+          "title": "Two F-16 fighter jets collide and catch fire on Arizona runway",
+          "url": "https://interestingengineering.com/military/us-air-force-f16-jets-collide-tucson-airport",
+          "snippet": "Two F-16 fighter jets collided on the runway at Tucson International Airport in Arizona on Tuesday, catching fire and prompting an emergency response, according to an Air Force official who spoke ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kahden F-16-koneen törmäyksestä Tucsonin lentokentän kiitotiellä, tulipalosta, pelastusoperaatiosta sekä siitä, että molemmat lentäjät selvisivät hengissä. Myös viittaus KVOA-kanavaan on oikein.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse, että kyseessä olivat Air National Guardin (Kansalliskaartin) koneet, mikä mainitaan useissa lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä perusfaktojen (paikka, konetyyppi, lopputulos) suhteen.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se toistaa lähteiden keskeiset tiedot tarkasti. Yksityiskohtainen kuvaus lennonjohdon ohjeista ja törmäyksen kulusta ei esiinny lyhyissä katkelmissa, mutta se on linjassa tapahtuman luonteen kanssa eikä ristiriidassa muiden tietojen kanssa.\n\n**Tuomio: Luotettava.**"
+    }
+  }
+}
