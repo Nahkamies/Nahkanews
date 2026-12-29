@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-tuusniemen-kirkonkylan-kaavamuutos-mahdollistaa-vanhan",
+  "title": "Tuusniemen kirkonkylän kaavamuutos mahdollistaa vanhan kansakoulun purkamisen",
+  "summary": "Tuusniemen kunta tavoittelee vanhan kansakoulurakennuksen purkamista osana kirkonkylän asemakaavan muutosta. Vuonna 1935 valmistunut koulurakennus on ollut tyhjillään yli kymmenen vuoden ajan.",
+  "created_at": "2026-12-29T05:11:37Z",
+  "date": "2026-12-29",
+  "time": "04:00",
+  "published_at": "2026-12-29T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_76c03d87.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3291939143&src=rss",
+      "text": "Vanhan kansakoulun purkutavoite etenee Tuusniemellä\nVanhan kansakoulun tulevaisuus on mukana Tuusniemen kirkonkylän kaavamuutoksessa.\nTuusniemen kirkonkylän asemakaavan muutoksen taustalla on muun muassa kunnan tavoite purkaa vanha kansakoulurakennus. Vuonna 1935 valmistunut koulu on ollut tyhjillään yli kymmenen vuotta.\nVain tilaajille",
+      "original_title": "Vanhan kansakoulun purkutavoite etenee Tuusniemellä (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-29_76c03d87.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kunnallisen kaavamuutoksen etenemisestä ja rakennuksen tilasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kunnallisen kaavamuutoksen etenemisestä ja rakennuksen tilasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Tuusniemi",
+        "url": "https://en.wikipedia.org/wiki/Tuusniemi"
+      },
+      {
+        "title": "Zinnetullah Ahsen Böre",
+        "url": "https://en.wikipedia.org/wiki/Zinnetullah_Ahsen_B%C3%B6re"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tuusniemen kirkonkylän asemakaavassa on käynnissä muutos.",
+        "Kunnan tavoitteena on purkaa vanha kansakoulurakennus.",
+        "Vanha kansakoulu valmistui vuonna 1935.",
+        "Vanha kansakoulu on ollut tyhjillään yli kymmenen vuotta."
+      ],
+      "queries": [
+        "Tuusniemen kirkonkylän asemakaavan muutos",
+        "Tuusniemi vanha kansakoulu purku",
+        "Tuusniemi vanha kansakoulu 1935"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

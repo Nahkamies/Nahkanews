@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-pulkonkosken-koulun-lakkauttaminen-pidentaa",
+  "title": "Pulkonkosken koulun lakkauttaminen pidentää ekaluokkalaisen koulumatkaa 32 kilometriin",
+  "summary": "Pulkonkosken koulun lakkauttamisen seurauksena Länsi-Maaningalla asuvan 7-vuotiaan Ukko Räsäsen koulumatka on pidentynyt 32 kilometriin. Matka kestää lähes kaksi ja puoli tuntia, mikä herättää kysymyksiä koulumatkojen sallitusta pituudesta ja keston kohtuullisuudesta.",
+  "created_at": "2026-12-29T05:12:01Z",
+  "date": "2026-12-29",
+  "time": "04:00",
+  "published_at": "2026-12-29T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_1e2d9edc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3291938950&src=rss",
+      "text": "7-vuotiaan Ukko Räsäsen koulumatka kestää melkein kaksi ja puoli tuntia – se kolkuttelee laittoman rajaa\nPulkonkosken koulun lakkauttamisen myötä Länsi-Maaningalla asuvan ekaluokkalaisen koulumatka piteni 32:een kilometriin.\nJulkaisemme vuodenvaihteessa vuoden 2026 luetuimpia ja kiinnostavimpia juttuja. Tämä juttu on julkaistu Uutis-Jousessa alun perin 19.8.2026.\nVain tilaajille",
+      "original_title": "7-vuotiaan Ukko Räsäsen koulumatka kestää melkein kaksi ja puoli tuntia – se kolkuttelee laittoman rajaa (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-29_1e2d9edc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli raportoi faktapohjaisesti yksittäisestä tapauksesta ja koulumatkan pituudesta koulun lakkauttamisen seurauksena.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli raportoi faktapohjaisesti yksittäisestä tapauksesta ja koulumatkan pituudesta koulun lakkauttamisen seurauksena."
+    },
+    "wikipedia": [
+      {
+        "title": "2018 World Junior Ice Hockey Championships",
+        "url": "https://en.wikipedia.org/wiki/2018_World_Junior_Ice_Hockey_Championships"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukko Räsäsen koulumatka kestää melkein kaksi ja puoli tuntia.",
+        "Pulkonkosken koulu on lakkautettu.",
+        "Ukko Räsänen asuu Länsi-Maaningalla ja on ekaluokkalainen.",
+        "Ukko Räsäsen koulumatka on pidentynyt 32 kilometriin."
+      ],
+      "queries": [
+        "Ukko Räsänen koulumatka",
+        "Pulkonkosken koulu lakkauttaminen",
+        "Länsi-Maaninga koulumatkat ekaluokkalaiset"
+      ],
+      "results": [
+        {
+          "title": "7-vuotiaan Ukko Räsäsen koulumatka kestää melkein kaksi ja puoli tuntia ...",
+          "url": "https://www.uutis-jousi.fi/paikalliset/10064620",
+          "snippet": "7-vuotiaan Ukko Räsäsen koulumatka kestää melkein kaksi ja puoli tuntia - se kolkuttelee laittoman rajaa \"Aamulla väsyttää\", sanoo Ukko Räsänen, joka hyppää aamulla taksiin jo ennen puolta kahdeksaa."
+        },
+        {
+          "title": "Ukon koulumatka hipoo lain maksimia | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/ekaluokkalaisen-ukon-7-koulumatkat-kestavat-yli-kaksi-tuntia-paivassa-ei-ole-kivaa/9384316",
+          "snippet": "Ekaluokkalainen Ukko Räsänen aloitti koulutiensä Maaninganjärven koulussa, jonne matka taittuu taksilla ja bussilla. - Siellä bussissa ei ole niin kivaa, kun siellä pitää koko ajan istua. Hän joutuu vaihtamaan kulkuvälinettä kesken matkan, mikä huolestuttaa hänen äitiään Hanna Tolvasta."
+        },
+        {
+          "title": "Maikkari - Ekaluokkalainen Ukko Räsänen aloitti... | Facebook",
+          "url": "https://www.facebook.com/maikkari/posts/ekaluokkalainen-ukko-räsänen-aloitti-koulutiensä-maaninganjärven-koulussa-jonne-/1577972777707942/",
+          "snippet": "Ekaluokkalainen Ukko Räsänen aloitti koulutiensä Maaninganjärven koulussa, jonne matka taittuu taksilla ja bussilla. Koulumatkat kestävät yli kaksi tuntia päivässä. Katso Ukon haastattelu:..."
+        },
+        {
+          "title": "MTV: 7-vuotiaan Ukon koulumatka on järkyttävä - Äiti huolissaan",
+          "url": "https://www.iltalehti.fi/kotimaa/a/8984c440-a5bb-4810-b6d8-1dcd0f22a305",
+          "snippet": "Ekaluokkalaisen Ukko Räsäsen, 7, koulumatkat kestävät yli kaksi tuntia päivässä, kertoo MTV Uutiset. Kyläkoulun sulkeminen Kuopion Maaningalla tarkoittaa oppilaille aiempaa pidempiä koulumatkoja. Ekaluokkalaisen Räsäsen koulumatka taittuu taksilla ja bussilla."
+        },
+        {
+          "title": "Uutis-Jousi - Maaninkalainen Ukko Räsänen hyppää aamulla... | Facebook",
+          "url": "https://www.facebook.com/ujousi/posts/maaninkalainen-ukko-räsänen-hyppää-aamulla-taksiin-jo-ennen-puolta-kahdeksaa-tak/1699147588878158/",
+          "snippet": "Maaninkalainen Ukko Räsänen hyppää aamulla taksiin jo ennen puolta kahdeksaa. Taksista Räsänen vaihtaa vielä linja-autoon, ennen kuin hän on perillä koulussa. Lue juttu:..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä 7-vuotiaan Ukko Räsäsen pitkästä koulumatkasta (yli kaksi tuntia) ja siitä, että matka kolkuttelee lain rajaa. Myös kyläkoulun sulkeminen Maaningalla mainitaan.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa mainittu matkan pituus (32 km) ja tarkka kesto (melkein 2,5 tuntia) eivät käy ilmi lyhyistä katkelmista, mutta ne eivät ole suorassa ristiriidassa muiden lähteiden \"yli kahden tunnin\" kanssa. Huomionarvoista on artikkelin päivämäärä (19.8.2026), joka on tulevaisuudessa.\n3. **Puutteet:** Alkuperäisestä tekstistä puuttuvat lähteissä mainitut yksityiskohdat: matkan toteutuminen taksilla ja bussilla, koulun nimi (Maaninganjärven koulu) sekä äiti Hanna Tolvan huoli.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne kuvaavat samaa tilannetta, henkilöä ja matkustustapaa.\n5. **Yleisarvio:** Artikkeli vaikuttaa sisällöllisesti luotettavalta ja perustuvan tosiasioihin, mutta sen julkaisupäivämäärä (vuosi 2026) on joko kirjoitusvirhe tai viittaa fiktiiviseen/tulevaisuuteen sijoittuvaan kontekstiin, mikä heikentää teknistä luotettavuutta."
+    }
+  }
+}

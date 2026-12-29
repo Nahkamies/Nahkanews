@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-yla-savon-seurakuntayhtyman-yhteinen-kirkkovaltuusto",
+  "title": "Ylä-Savon seurakuntayhtymän yhteinen kirkkovaltuusto päätti kokouspalkkioiden korotuksesta",
+  "summary": "Ylä-Savon seurakuntayhtymässä otetaan käyttöön ensimmäinen yhtenäinen luottamushenkilöiden palkkio-ohje valtuustoaloitteen pohjalta. Ohjeessa määritellään kokous- ja muut palkkiot sekä perusteet ansionmenetysten, hoivakustannusten ja matkakulujen korvaamiselle. Päätös kokouspalkkioiden korotuksesta hyväksyttiin, vaikka valtuusto jakautui äänestyksessä vahvasti.",
+  "created_at": "2026-12-29T05:11:15Z",
+  "date": "2026-12-29",
+  "time": "04:09",
+  "published_at": "2026-12-29T04:09:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_9cf51906.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "04:09",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3291941797&src=rss",
+      "text": "Yhteinen kirkkovaltuusto päätti kokouspalkkioiden korotuksesta – Äänestyksessä valtuusto jakautui vahvasti\nYlä-Savon seurakuntayhtymässä otetaan käyttöön ensimmäinen yhtenäinen luottamushenkilöiden palkkio-ohje valtuustoaloitteen pohjalta. Ohjeessa on määritelty kokouspalkkiot ja muut palkkiot sekä ansionmenetysten, hoivakustannusten ja matkakulujen korvaamisen perusteet.\nVain tilaajille",
+      "original_title": "Yhteinen kirkkovaltuusto päätti kokouspalkkioiden korotuksesta – Äänestyksessä valtuusto jakautui vahvasti (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2026-12-29_9cf51906.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kirkkovaltuuston tekemästä päätöksestä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kirkkovaltuuston tekemästä päätöksestä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Municipalities of Finland",
+        "url": "https://en.wikipedia.org/wiki/Municipalities_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhteinen kirkkovaltuusto on päättänyt korottaa kokouspalkkioita.",
+        "Ylä-Savon seurakuntayhtymässä otetaan käyttöön ensimmäinen yhtenäinen luottamushenkilöiden palkkio-ohje.",
+        "Palkkio-ohje on perustettu valtuustoaloitteen pohjalta.",
+        "Ohjeessa on määritelty kokouspalkkiot, muut palkkiot sekä korvausten perusteet ansionmenetyksille, hoivakustannuksille ja matkakuluille.",
+        "Äänestys kokouspalkkioiden korotuksesta jakoi valtuuston vahvasti."
+      ],
+      "queries": [
+        "Yhteinen kirkkovaltuusto kokouspalkkioiden korotus",
+        "Ylä-Savon seurakuntayhtymä luottamushenkilöiden palkkio-ohje",
+        "Ylä-Savon seurakuntayhtymä valtuustoaloite palkkiot",
+        "Ylä-Savon seurakuntayhtymä kokouspalkkiot ja korvaukset",
+        "Ylä-Savon seurakuntayhtymä valtuusto äänestys palkkionkorotukset"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

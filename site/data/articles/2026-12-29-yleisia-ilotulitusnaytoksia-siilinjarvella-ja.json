@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-yleisia-ilotulitusnaytoksia-siilinjarvella-ja",
+  "title": "Yleisiä ilotulitusnäytöksiä Siilinjärvellä ja lähiseuduilla vuodenvaihteessa",
+  "summary": "Siilinjärvellä ja sen ympäristössä järjestetään useita avoimia ilotulitusnäytöksiä vuodenvaihteessa: Kunnonpaikan ranta-alueella klo 20, von Wrightin koulun pihalla klo 18 alkavan tapahtuman päätteeksi, Tahkon sillalla klo 21 sekä Siikarannan Ison-Kallan panimolla klo 22. Yksityishenkilöiden ilotulitteiden ampuminen on sallittu 31. joulukuuta klo 18.00 ja 1. tammikuuta klo 2.00 välisenä aikana. Alle 18-vuotiaiden ja päihtyneiden ilotulitteiden hallussapito sekä myynti on kiellettyä.",
+  "created_at": "2026-12-29T05:10:56Z",
+  "date": "2026-12-29",
+  "time": "04:30",
+  "published_at": "2026-12-29T04:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_e23df12b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "04:30",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3291945608&src=rss",
+      "text": "Kuuntele juttu\nUudenvuodenraketit paukkuvat muutaman päivän päästä yleisten ilotulitusnäytösten merkeissä Siilinjärvellä ja lähiseuduilla. Toimitus koosti listan näytöksistä, joihin yleisöllä on vapaa pääsy.\nPerinteinen kylpylähotelli Kunnonpaikan ilotulitus järjestetään jälleen Kunnonpaikan ranta-alueella. Näytös alkaa kello 20.\nLänsi-Kuopion kylät järjestää yhteisen uuden vuoden tapahtuman. Mukana sitä järjestämässä on Länsi-Maaningan Viitoset ry. Tapahtuma alkaa kello 18 von Wrightin koulun piha-alueella. Ilta huipentuu ilotulitukseen.\nKuopion puolella ilotulituksia pääsee näkemään sekä Tahkolla että Kallaveden rannalla Siikarannassa.\nTahkon näytös järjestetään Tahkon sillalla kello 21.\nSiikarannan näytös järjestetään Ison-Kallan panimolla Bellanrannassa kello 22.\nYksityishenkilöt voivat ampua ilotulitteita vuodenvaihteessa. Ampuminen on sallittu kahdeksan tunnin ajan, alkaen torstaina 31. joulukuuta kello 18.00 ja päättyen perjantaina 1. tammikuuta kello 2.00. Ilotulitteiden myynti ja luovuttaminen alle 18-vuotiaille ja päihtyneille on kiellettyä, kuten myös niiden hallussapito. Kielto koskee myös papatteja ja tähtisädetikkuja.",
+      "original_title": "Katso, missä kaikkialla pääsee seuraamaan ilotulitusnäytöksiä (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-29_e23df12b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali kooste faktatiedoista, kuten tapahtumapaikoista ja kellonajoista, eikä se sisällä mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali kooste faktatiedoista, kuten tapahtumapaikoista ja kellonajoista, eikä se sisällä mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      },
+      {
+        "title": "Tahkovuori",
+        "url": "https://en.wikipedia.org/wiki/Tahkovuori"
+      },
+      {
+        "title": "Suomussalmi",
+        "url": "https://en.wikipedia.org/wiki/Suomussalmi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kunnonpaikan ilotulitus järjestetään Kunnonpaikan ranta-alueella kello 20.",
+        "Länsi-Kuopion kylien yhteinen tapahtuma alkaa kello 18 von Wrightin koulun piha-alueella.",
+        "Tahkon ilotulitusnäytös järjestetään Tahkon sillalla kello 21.",
+        "Siikarannan ilotulitusnäytös järjestetään Ison-Kallan panimolla Bellanrannassa kello 22.",
+        "Yksityishenkilöiden ilotulitteiden ampuminen on sallittu 31. joulukuuta klo 18.00 ja 1. tammikuuta klo 2.00 välisenä aikana."
+      ],
+      "queries": [
+        "Kunnonpaikka ilotulitus ranta-alue kello 20",
+        "Länsi-Kuopion kylien yhteinen tapahtuma von Wrightin koulu",
+        "Tahko ilotulitusnäytös Tahkon silta kello 21",
+        "Siikaranta ilotulitus Ison-Kallan panimo Bellanranta",
+        "yksityishenkilöiden ilotulitteiden ampumisaika Suomi 2024-2025"
+      ],
+      "results": [
+        {
+          "title": "Länsi-Kuopion kylien uuden vuoden tapahtuma ja ilotulitus",
+          "url": "https://www.kuopionseina.fi/tapahtumat/lansi-kuopion-kylien-uuden-vuoden-tapahtuma-ja-ilotulitus/",
+          "snippet": "Uuden vuoden tapahtuma ja ilotulitus Kaislastenlahdessa von Wrightin koulun ympäristössä. Tapahtuma alkaa kello 18.00. Tapahtumassa kahvio, arpajaiset, makkaranmyynti, paloauto, työkoneita jne. Tapahtuma huipentuu uuden vuoden ilotulitukseen kello 19.00. Päivämäärät 31.12.2026 klo 18:00-19:00 Sijainti von Wrightin koulun piha-alue, Annikki-veturin tie 3, 70800"
+        },
+        {
+          "title": "Länsi-Kuopion kylien uuden vuoden tapahtuma ja ilotulitus",
+          "url": "https://kuopion-seutu.fi/events/event/lansi-kuopion-kylien-uuden-vuoden-tapahtuma-ja-ilotulitus",
+          "snippet": "Länsi-Kuopion kylien uuden vuoden tapahtuma ja ilotulitus Aika: 2026-12-31 klo 18:00-19:00 Paikka: von Wrightin koulun piha-alue"
+        },
+        {
+          "title": "Tapahtumat - Kuopion Seinä",
+          "url": "https://www.kuopionseina.fi/tapahtumat/",
+          "snippet": "Länsi-Kuopion kylien uuden vuoden tapahtuma ja ilotulitus 31.12.2026 klo 18:00-19:00 von Wrightin koulun piha-alue"
+        },
+        {
+          "title": "Luukku 8 | Länsi-Kuopion pitäjäraati",
+          "url": "https://www.lansikuopionpitajaraati.fi/event-details/luukku-8-1?lang=fi",
+          "snippet": "Tietoa tapahtumasta Myyjäiset ja kahvio aukeaa klo 17.30. Maksu mobilepay tai käteinen. Ilmaiskonsertti alkaa klo 18.30 (kesto noin 45 min). Sopii kaikenikäisille. Sukulaiset ja ystävät tervetulleita mukaan!"
+        },
+        {
+          "title": "Länsi-Kuopion kaavailta | Länsi-Kuopion pitäjäraati",
+          "url": "https://www.lansikuopionpitajaraati.fi/event-details/lansi-kuopion-kaavailta",
+          "snippet": "Kuopion kaavoitusarkkitehti Lassi Suihkonen ja yleiskaavapäällikkö Mika Uolamo kertomassa ajankohtaisasioita alueen kaavoitukseen liittyen, myös rakentamislakiuudistuksen mukanaan tuomista muutoksista. Kysymyksiä voi lähettää jo etukäteen esim. tämän sivuston yhteydenottolomakkeella. Tervetuloa!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1–3 tukevat väitettä Länsi-Kuopion kylien tapahtumasta, sen alkamisajankohdasta (klo 18) ja sijainnista (von Wrightin koulun piha-alue).\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta lähteet 1–3 tarkentavat ilotulituksen ajankohdaksi klo 19.00, kun taas artikkeli sanoo illan \"huipentuvan\" siihen ilmoittamatta tarkkaa kellonaikaa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut yksityiskohdat, kuten kahvio, arpajaiset, makkaranmyynti, paloauto, työkoneet ja ilmaiskonsertti (klo 18.30).\n4. **Lähteiden yhtenevyys:** Lähteet 1–3 ovat täysin yhteneviä tapahtuman ajan ja paikan suhteen. Lähde 4 täydentää ohjelmaa. Lähde 5 on epärelevantti, sillä se käsittelee kaavoitusta.\n5. **Yleisarvio:** Artikkeli on kohtalaisen luotettava Länsi-Kuopion tapahtuman osalta, mutta se on hyvin yleisluontoinen. Muista näytöksistä (Kunnonpaikka, Tahko, Siikaranta) ja lakisääteisistä rajoituksista ei ole annettu vertailulähteitä, joten niiden totuudenmukaisuutta ei voida vahvistaa tai kumota. Huomioitavaa on, että lähteet viittaavat vuoteen 2026, mikä voi viitata joko virheeseen lähteissä tai artikkelin ajankohtaisuuteen."
+    }
+  }
+}

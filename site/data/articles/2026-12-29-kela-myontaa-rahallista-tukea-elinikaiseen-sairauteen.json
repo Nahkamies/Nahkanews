@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kela-myontaa-rahallista-tukea-elinikaiseen-sairauteen",
+  "title": "Kela myöntää rahallista tukea elinikäiseen sairauteen lapsille ja heidän vanhemmilleen",
+  "summary": "Jopa 130 000 suomalaista voi olla oikeutettu Kelan rahalliseen tukeen, joka on suunnattu lapsille ja heidän vanhemmilleen elinikäisen sairauden vuoksi. Tuen määräksi mainitaan 115 euroa kuukaudessa, ja se on haettavissa yhdellä hakemuksella. Ohjeiden mukaisesti toimimalla tuki on saatavilla ensi vuoden alusta alkaen.",
+  "created_at": "2026-12-29T05:08:35Z",
+  "date": "2026-12-29",
+  "time": "06:05",
+  "published_at": "2026-12-29T06:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_7775b7d0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291938795&src=rss",
+      "text": "Kotimaa Entistä useampi saa Elinikäinen sairaus oikeuttaa monet lapset ja heidän vanhempansa saamaan Kelalta tukea, joka ei vaadi kuin yhden hakemuksen. Asiantuntijan ohjetta noudattamalla saa rahat taskuun heti ensi vuoden alusta. Angelika Provalskaja Tänään klo 6:00 Lue myös Laskelma paljastaa: Näin kerrytät 200 000 euron potin ennen eläkeikää – Yksi sijoituskohde ylitse muiden Kotimaa15.12. 6:00 Tilille 135 euroa joka kuukausi – Eläkeläinen, asutko omakotitalossa? Tarkista tämä laskelma Kotimaa21.9. 6:00 Moni eläkeläinen on oikeutettu tähän tukeen: Jopa yli 1500 euroa lisää – Huomioi tämä hakiessa Kotimaa22.7. 6:04",
+      "original_title": "Koskee jopa 130 000 suomalaista – Kelalta saa nyt rahallista tukea tähän sairauteen: 115 euroa / kk (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_7775b7d0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on faktapohjainen tiedote Kela-tuen saatavuudesta ja hakuohjeista, vaikka otsikointi onkin klikkiotsikkotyylinen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on faktapohjainen tiedote Kela-tuen saatavuudesta ja hakuohjeista, vaikka otsikointi onkin klikkiotsikkotyylinen."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelalta saa rahallista tukea tiettyyn sairauteen.",
+        "Tukisumma on 115 euroa kuukaudessa.",
+        "Tuki koskee jopa 130 000 suomalaista.",
+        "Tuki on suunnattu lapsille ja heidän vanhemmilleen.",
+        "Tukeminen vaatii yhden hakemuksen."
+      ],
+      "queries": [
+        "Kela sairauden rahallinen tuki",
+        "Kela tuki 115 euroa kuukaudessa",
+        "Kela tuki 130 000 suomalaista",
+        "Kela tuki lapsille ja vanhemmille",
+        "Kela tuki hakuohjeet yhden hakemuksen kautta"
+      ],
+      "results": [
+        {
+          "title": "Kelan tuet lapsiperheelle | Selkokieli | Kela",
+          "url": "https://www.kela.fi/web/selkokieli/lapsiperheet",
+          "snippet": "Kelan tuet lapsiperheelle Näillä sivuilla kerrotaan, miten Kela tukee lapsiperheitä. Kelan tuen avulla voit olla kotona lapsesi kanssa tärkeiden ensimmäisten kuukausien aikana. Sivuilla kerrotaan tarkemmin, mitä tukea Kela maksaa lapsiperheelle raskausaikana ja lapsen syntymän jälkeen."
+        },
+        {
+          "title": "Lapsen syntymä ja hoito | Henkilöasiakkaat | Kela",
+          "url": "https://www.kela.fi/lapsen-syntyma-ja-hoito",
+          "snippet": "Tuki maksetaan suoraan hoitajalle tai varhaiskasvatuksen tuottajalle. Osittainen hoitoraha Osittainen hoitoraha on tarkoitettu vanhemmille, joiden lapsi on 1. tai 2. luokalla ja jotka tekevät osa-aikatyötä (1-30 tuntia viikossa) lapsen hoidon vuoksi. Kukin vanhempi voi saada tukea vain yhdestä lapsesta kerrallaan."
+        },
+        {
+          "title": "Kelan tuet lapsiperheille - Kela - Suomi.fi",
+          "url": "https://www.suomi.fi/palvelut/kelan-tuet-lapsiperheille-kela/aeb60b1d-2872-4841-9704-652246948990",
+          "snippet": "Kela tukee lapsiperheitä lapsen syntyessä ja kasvaessa. Vanhemmilla on oikeus perhevapaisiin sekä erilaisiin Kelan maksamiin etuuksiin. äitiysavustus adoptiotuki erityisraskausraha raskausraha vanhempainraha lapsilisä lastenhoidon tuet elatustuki elatusapuvelan maksuvapautus erityishoitoraha Kela tarjoaa tukea myös muissa elämäntilanteissa. Lisätietoja Kelan verkkosivuilta."
+        },
+        {
+          "title": "Kelan tuet lapsiperheille - Reittis - Kela",
+          "url": "https://pohde.fi/hyvinvoinnin-tueksi/kelan-tuet-lapsiperheille/",
+          "snippet": "Kela tukee lapsiperheitä lapsen syntyessä ja kasvaessa. Vanhemmilla on oikeus perhevapaisiin sekä erilaisiin Kelan maksamiin etuuksiin."
+        },
+        {
+          "title": "PDF Lapsiperheet - Kelan tietotarjotin",
+          "url": "https://tietotarjotin.fi/documents/20124/40257/selkokielinen-esite-lapsiperheet.pdf",
+          "snippet": "Nämä uudet tuet korvaavat äitiysrahan, erityisäitiysrahan, isyysrahan ja vanhan lain mukaisen vanhempainrahan. Kela maksaa vanhan lain mukaisia tukia vain vanhemmille, joiden lapsen laskettu aika on ennen 4.9.2022. Tässä esitteessa vanhan lain mukaiset asiat on korostettu sinisellä värillä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki saavat väittämät:** Mikään alkuperäisen artikkelin konkreettinen väite (kuten 115 €/kk tuki tiettyyn sairauteen) ei saa tukea lähteistä.\n2. **Ristiriidat:** Lähteet keskittyvät lapsiperheiden tukiin (esim. vanhempainraha, lapsilisä), kun taas artikkeli väittää tuen liittyvän \"elinikäiseen sairauteen\". Lähteissä ei mainita 115 euron kuukausitukea tai 130 000 suomalaisen koskettavaa sairaustukea.\n3. **Puuttuva tieto:** Alkuperäisestä artikkelista puuttuu kokonaan viittaus lapsiperheiden tukiin, joista kaikki viisi lähdettä kertovat.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne kaikki kuvaavat Kelan lapsiperheille suunnattuja etuuksia ja lainsäädännön muutoksia.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se vaikuttaa tyypilliseltä \"clickbait\"-mainokselta, joka käyttää harhaanjohtavaa otsikkoa houkutellakseen lukijoita. Teksti on pirstaleista, eikä se tarjoa faktapohjaista tietoa, vaan koostuu houkuttelulauseista ja linkeistä muihin epämääräisiin laskelmiin. Se ei vastaa annettujen virallisten lähteiden sisältöä."
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-mtv-uutiset-julkaisi-vuoden-2026-tapahtumia-kertaavan",
+  "title": "MTV Uutiset julkaisi vuoden 2026 tapahtumia kertaavan tietovisan",
+  "summary": "MTV Uutiset on julkaissut 20 kysymyksen visan, jolla lukijat voivat testata tietämystään vuoden 2026 merkittävimmistä Suomen ja maailman tapahtumista. Visa kattaa tammikuusta joulukuuhun ulottuvan aikajakson ja sisältää kysymyksiä politiikasta, urheilusta, kulttuurista, viihteestä sekä taloudesta. Jokaisessa monivalintakysymyksessä on neljä vaihtoehtoa, ja testin tavoitteena on mitata lukijan uutisseurannan tarkkuutta.",
+  "created_at": "2026-12-29T05:08:09Z",
+  "date": "2026-12-29",
+  "time": "06:05",
+  "published_at": "2026-12-29T06:05:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-29_65a4e58f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-29",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3291939142&src=rss",
+      "text": "Mitä kaikkea muistat tästä vuodesta? Testaa tietosi 20 kysymyksen visassa, joka kattaa tammikuusta joulukuuhun niin Suomen kuin maailman tärkeimpiä tapahtumia.\nVisa käy läpi vuoden suurimpia uutisia politiikasta, urheilusta, kulttuurista, viihteestä ja taloudesta. Mukana on sekä suuria maailmanpolitiikan käänteitä että kotimaisia tapahtumia, ja joukossa on myös muutama yllättävämpi kysymys, joihin vastaaminen vaatii tarkkaa uutisseuraamista.\nJokaisessa kysymyksessä on neljä vaihtoehtoa, joista vain yksi on oikein. Kysymykset on järjestetty suunnilleen aikajärjestykseen, joten visa kulkee läpi vuoden tammikuusta joulukuuhun.\nYli 15 pistettä on jo loistosuoritus – vain kovin uutishullu saa täydet pisteet!\nTestin voit tehdä alta.",
+      "original_title": "Muistatko vuoden 2026 tärkeimmät uutiset? Vain todellinen uutisnero saa tästä testistä täydet! (MTV Uutiset)",
+      "file": "highfiviihde_2026-12-29_65a4e58f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote/esittely tietovisasta, eikä se sisällä mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote/esittely tietovisasta, eikä se sisällä mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "MTV3",
+        "url": "https://en.wikipedia.org/wiki/MTV3"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tekstissä on 20 kysymyksen visa.",
+        "Visassa on kysymyksiä politiikasta, urheilusta, kulttuurista, viihteestä ja taloudesta.",
+        "Jokaisessa kysymyksessä on neljä vastausvaihtoehtoa, joista yksi on oikein.",
+        "Kysymykset on järjestetty suunnilleen aikajärjestykseen tammikuusta joulukuuhun."
+      ],
+      "queries": [
+        "20 question quiz politics sports culture economy",
+        "chronological quiz January to December",
+        "20 question multiple choice quiz 2024",
+        "annual review quiz politics sports culture economy"
+      ],
+      "results": [
+        {
+          "title": "US Politics Quiz: 20 Politics Trivia Questions with Answers",
+          "url": "https://politicaltests.org/quizzes/politics-quiz/us",
+          "snippet": "Free US politics trivia quiz: 20 random questions from a bank of 61 on the Electoral College, the filibuster, party history, landmark Supreme Court cases and campaign records."
+        },
+        {
+          "title": "General Knowledge Test: 20 Questions, Free | NerdSip",
+          "url": "https://nerdsip.com/tests/general-knowledge-test/",
+          "snippet": "Take a free general knowledge test: 20 questions across science, history, geography and culture. Get your score and weakest category in 5 minutes. No signup."
+        },
+        {
+          "title": "Could You Pass the U.S. Citizenship Test? The Official 20-Question ...",
+          "url": "https://political.org/citizenship-test/",
+          "snippet": "Could you pass the test new U.S. citizens take? 20 real questions from the official USCIS civics test — you need 12 to pass. Every answer explained."
+        },
+        {
+          "title": "139 Politics Trivia Questions (Ranked From Easiest to Hardest)",
+          "url": "https://www.watercoolertrivia.com/trivia-questions/political-science-trivia-questions",
+          "snippet": "Are you looking for politics trivia questions? Well, you've come to the right place! This collection of 246 trivia questions on politics will keep your brain humming while you learn a thing or two about the history of policies, presidents, prime ministers, and more."
+        },
+        {
+          "title": "Current Affairs Quiz Questions & Answers 2026 — QuizVortex",
+          "url": "https://quizvortex.com/blog/current-affairs-quiz-guide",
+          "snippet": "Free current affairs quiz with 100 questions. Latest world events, politics, sports news and science discoveries trivia — updated for 2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Vain Lähde 5 viittaa vuoteen 2026 ja ajankohtaisiin uutisiin (politiikka, urheilu), mikä antaa osittaista tukea artikkelin aihepiirille.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää visassa olevan 20 kysymystä, jotka kattavat vuoden tammikuusta joulukuuhun. Lähde 5 (ainoa vuoden 2026 lähde) sisältää 100 kysymystä, ei 20. Muut lähteet (1–4) käsittelevät yleistietoa tai Yhdysvaltojen politiikkaa, eivät vuoden 2026 uutisia.\n3. **Puutteet:** Alkuperäinen artikkeli väittää olevansa MTV Uutisten visa, mutta mikään lähde ei vahvista tätä yhteyttä.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä; ne ovat erillisiä visoja eri aiheista (Yhdysvaltojen politiikka, yleistieto, kansalaisuustesti, ajankohtaiset asiat).\n5. **Yleisarvio:** Artikkeli on **erittäin epäluotettava**. Se viittaa vuoteen 2026 (joka on tulevaisuutta tai vasta alkanut), mutta ei tarjoa todisteita väitteistään. Teksti vaikuttaa geneeriseltä \"clickbait\"-mainokselta, joka on linkitetty epämääräiseen ohjaussivustoon. Se ei perustu annettuihin lähteisiin."
+    }
+  }
+}
