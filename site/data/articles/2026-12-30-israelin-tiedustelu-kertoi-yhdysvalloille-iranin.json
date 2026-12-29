@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-israelin-tiedustelu-kertoi-yhdysvalloille-iranin",
+  "title": "Israelin tiedustelu kertoi Yhdysvalloille Iranin toimittaneen hyökkäysdrooneja Kuubaan",
+  "summary": "Israelin tiedustelu ilmoitti viime vuoden kesällä Yhdysvalloille Iranin toimittaneen Kuubaan hyökkäysdrooneja, joiden kohteena olisi voinut olla Donald Trumpin Mar-a-Lago-kartano Floridassa. Vaikka Yhdysvaltain ulkoministeriön raportti vahvistaa Kuuban hankkinut drooneja Iranista, Yhdysvaltain omat tiedustelupalvelut eivät ole kyenneet vahvistamaan Israelin tietoja. Reutersin mukaan on epäselvää, vaikuttivatko nämä tiedot Trumpin päätökseen iskeä Kuuban väitettyyn droonitehtaaseen, ja asiantuntijoiden mukaan iskujen jälkeen julkaistut kuvat eivät osoita droonien olleen Iranin tuotantoa tai vakava uhka Yhdysvalloille.",
+  "created_at": "2026-12-29T23:02:59Z",
+  "date": "2026-12-30",
+  "time": "00:35",
+  "published_at": "2026-12-30T00:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_8664ab01.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "00:35",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292210593&src=rss",
+      "text": "Israelin tiedustelu kertoi viime vuoden kesällä Yhdysvalloille, että Iran olisi toimittanut hyökkäysdrooneja Kuubaan. Asiasta kertoo uutistoimisto Reuters asiasta perillä oleviin lähteisiinsä vedoten.\nIsraelin tiedustelutietojen mukaan yksi Kuubaan toimitettujen droonien kohteista olisi voinut olla Yhdysvaltain presidentin Donald Trumpin Mar-a-Lago-kartano Floridassa.\nReutersin lähteiden mukaan Israelin tiedoille ei ole saatu vahvistusta yhdysvaltalaistiedustelun omassa selvityksessä. Yhdysvaltalaisilla tiedustelupalveluilla oli tiedossa, että Kuuba pyrki hankkimaan teknologiaa Iranista, mutta droonien toimituksia Kuubaan ei ole kyetty osoittamaan, lähteet kertoivat.\nYhdysvaltain ulkoministeriön tänä vuonna julkaisemassa Kuuba-raportissa todettiin, että tiedusteluraporttien perusteella Kuuba on hankkinut hyökkäysdrooneja Iranista. Ministeriön raportissa ei tarkenneta kyseisten tiedustelutietojen alkuperää.\nEi tietoa, vaikuttiko iskupäätökseen\nReuters ei ole pystynyt vahvistamaan, oliko Israelin jakamilla tiedustelutiedoilla osuutta Trumpin päätöksessä iskeä Kuuban väitettyyn droonitehtaaseen.\nTrump on perustellut iskuja sillä, että drooneilla olisi voinut hyökätä Yhdysvaltoihin.\nMaanantain iskun jälkeen Trump myös totesi, että Kuuban lennokkiohjelma saa tukea Yhdysvalloille vihamielisiltä valtioilta, mutta ei tarkentanut, mitä valtioita hän tarkoitti.\nUseat asiantuntijat ovat arvioineet, että Yhdysvaltojen iskun jälkeen jaetuissa kuvissa näkyvät Kuuban väitetyt droonit eivät olleet vakavasti otettava uhka Yhdysvalloille. Kuvien droonit eivät ole myöskään Iranin tuotantoa.\nLähde: Reuters",
+      "original_title": "Reuters: Israelilaistiedustelu kertoi USA:lle Iranin toimittaneen drooneja Kuubaan (Yle)",
+      "file": "highfiulkomaat_2026-12-30_8664ab01.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Reutersin välittämistä tiedoista ja eri osapuolten näkemyksistä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Reutersin välittämistä tiedoista ja eri osapuolten näkemyksistä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Israelin tiedustelu kertoi Yhdysvalloille viime vuoden kesällä Iranin toimittaneen hyökkäysdrooneja Kuubaan.",
+        "Yhdysvaltain ulkoministeriön tämän vuoden Kuuba-raportissa todetaan Kuuban hankkinuneen hyökkäysdrooneja Iranista.",
+        "Yhdysvaltain tiedustelupalvelut eivät ole kyenneet vahvistamaan droonien toimituksia Kuubaan.",
+        "Donald Trump on iskenyt Kuuban väitettyyn droonitehtaaseen perustuen uhkaan Yhdysvaltoihin kohdistuvista hyökkäyksistä.",
+        "Asiantuntijoiden mukaan iskun jälkeen julkaistuissa kuvissa näkyvät droonit eivät ole Iranin tuotantoa."
+      ],
+      "queries": [
+        "Israel intelligence Iran attack drones Cuba",
+        "US State Department Cuba report Iran drones",
+        "US intelligence Iran drone shipments Cuba",
+        "Donald Trump strike Cuba drone factory",
+        "Cuba drone factory strike images Iran production"
+      ],
+      "results": [
+        {
+          "title": "Israeli intel alleges Iranian attack drones in Cuba ...",
+          "url": "https://gulfnews.com/world/mena/israeli-intel-alleges-iranian-attack-drones-in-cuba-potential-threat-to-us-mainland-1.500800025",
+          "snippet": "3 minutes ago · In 2025 on Israeli intelligence alleging that Iran had supplied Cuba with attack drones potentially capable of striking US territory, including Trump's Mar-a-Lago residence in Florida."
+        },
+        {
+          "title": "Trump was briefed on Israeli intelligence asserting a Cuba ...",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/",
+          "snippet": "25 minutes ago · US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to ..."
+        },
+        {
+          "title": "Exclusive-Trump Was Briefed on Israeli Intelligence Asserting ...",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-29/exclusive-trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say",
+          "snippet": "23 hours ago · Dec 29 (Reuters) - US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the ..."
+        },
+        {
+          "title": "Israeli intelligence informed US that Iran delivered drones ...",
+          "url": "https://www.jpost.com/israel-news/article-919751",
+          "snippet": "23 hours ago · US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to ..."
+        },
+        {
+          "title": "Trump was briefed on Israeli intelligence asserting Cuba had ...",
+          "url": "https://www.arabnews.com/middle-east/trump-was-briefed-on-israeli-intelligence-asserting-cuba-had-received-drones-from-iran-sources-3018227",
+          "snippet": "23 hours ago · WASHINGTON: US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Israelin tiedustelu kertoi Trumpille viime vuonna Iranin toimittaneen hyökkäysdrooneja Kuubaan ja että kohteena olisi voinut olla Mar-a-Lago.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin kanssa, mutta ne ovat vain lyhyitä katkelmia, jotka eivät vahvista tai kumoa artikkelin yksityiskohtia (kuten Yhdysvaltain ulkoministeriön raporttia tai asiantuntijoiden arvioita kuvista).\n3. **Puutteet:** Annetut lähteet ovat vain uutisen alkuja, joten ne eivät sisällä artikkelissa mainittuja yksityiskohtia iskuista, droonitehtaasta tai tiedustelutietojen vahvistamatta jäämisestä.\n4. **Yhtenevyys:** Lähteet 1–5 ovat täysin yhteneviä keskenään; ne vaikuttavat olevan eri julkaisuja samasta Reutersin alkuperäisestä uutisesta.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta. Se perustuu Reutersin raportointiin, ja sen keskeisimmät väitteet täsmäävät annettuihin lähteisiin. Artikkeli on yksityiskohtaisempi kuin katkelmat, mutta se noudattaa uutistoimiston raportointia.\n\n**Huomio:** Lähteiden aikaleimat (esim. \"In 2025\") viittaavat siihen, että kyseessä on joko tulevaisuuteen sijoittuva skenaario tai virheellinen päiväys lähteissä, mutta tekstisisältö on johdonmukaista."
+    }
+  }
+}

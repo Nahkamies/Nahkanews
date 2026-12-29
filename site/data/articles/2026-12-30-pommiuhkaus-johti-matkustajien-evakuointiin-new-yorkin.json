@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-pommiuhkaus-johti-matkustajien-evakuointiin-new-yorkin",
+  "title": "Pommiuhkaus johti matkustajien evakuointiin New Yorkin LaGuardian lentoasemalla",
+  "summary": "Frontier Airlines -lentoyhtiön koneen matkustajat evakuoitiin tiistaina New Yorkin LaGuardian lentoasemalla pommiuhkauksen vuoksi. Lennon henkilökunta ilmoitti mahdollisesta pommista, minkä seurauksena paikallisviranomaiset tarkastavat koneen räjähdyslaitteiden varalta. Reutersin mukaan pommiuhkausta pidetään kuitenkin epäuskottavana.",
+  "created_at": "2026-12-29T23:01:58Z",
+  "date": "2026-12-30",
+  "time": "00:45",
+  "published_at": "2026-12-30T00:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_33025cc6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "00:45",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292213738&src=rss",
+      "text": "Yhdysvalloissa tapahtui tiistaina vaaratilanne, kun lentokoneen matkustajat evakuoitiin koneesta pommiuhkauksen vuoksi, kertoo uutistoimisto Reuters.\nKyseessä oli Frontier Airlines -lentoyhtiön kone. Lennon henkilökunta ilmoitti, että koneessa on mahdollisesti pommi. Kone on LaGuardian lentoasemalla New Yorkissa.\nMatkustajia evakuoidaan koneesta, ja itse kone tarkistetaan mahdollisten räjähdyslaitteiden varalta, paikallisviranomaiset kertovat. Itse pommiuhkausta pidetään kuitenkin epäuskottavana, Reuters kirjoittaa.\nUutinen päivittyy.",
+      "original_title": "Pommiuhkaus lennolla Yhdysvalloissa – matkustajat evakuoidaan (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-30_33025cc6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Frontier Airlines",
+        "url": "https://en.wikipedia.org/wiki/Frontier_Airlines"
+      },
+      {
+        "title": "New York City",
+        "url": "https://en.wikipedia.org/wiki/New_York_City"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvalloissa evakuoitiin tiistaina lentokoneen matkustajat pommiuhkauksen vuoksi.",
+        "Kyseessä oli Frontier Airlines -lentoyhtiön kone.",
+        "Kone sijaitsi LaGuardian lentoasemalla New Yorkissa.",
+        "Paikallisviranomaiset tarkastavat koneen mahdollisten räjähdyslaitteiden varalta.",
+        "Pommiuhkausta pidetään epäuskottavana."
+      ],
+      "queries": [
+        "Frontier Airlines bomb threat LaGuardia Airport",
+        "LaGuardia Airport plane evacuation Tuesday",
+        "Frontier Airlines New York bomb threat investigation"
+      ],
+      "results": [
+        {
+          "title": "Frontier Airlines flight cleared in New York after bomb threat | AP News",
+          "url": "https://apnews.com/article/laguardia-frontier-airlines-plane-bomb-threat-911e54152498aafd6fdcf0a9f3a74e2f",
+          "snippet": "NEW YORK (AP) — Firefighters and police searched a Frontier Airlines plane when it landed at LaGuardia Airport in New York on Tuesday afternoon because the pilot told the tower, \"Somebody from Detroit had called in a possible bomb — five to six bombs on board our aircraft.\" A recording posted on the ATC app showed the pilot said Frontier Airlines didn't believe the threat to Flight ..."
+        },
+        {
+          "title": "Frontier 2652: No Bomb Found at LaGuardia, Officials Say",
+          "url": "https://www.thecontrail.org/frontier-2652-detroit-laguardia-reported-bomb-threat-dec-2026/",
+          "snippet": "Bomb Threat on LaGuardia Flight Was Non-Credible, Frontier Says The Port Authority says no device was found after Frontier 2652 and passengers' bags were swept at LaGuardia. The incident is under investigation."
+        },
+        {
+          "title": "Investigation at LaGuardia Airport after possible bomb threat - NBC New ...",
+          "url": "https://www.nbcnewyork.com/news/local/officials-investigate-possible-bomb-threat-on-frontier-airlines-plane-at-laguardia-airport/6589621/",
+          "snippet": "Officials investigate possible bomb threat on Frontier Airlines plane at LaGuardia Airport The Frontier Airlines flight was met by local law enforcement upon landing at LaGuardia on Tuesday afternoon."
+        },
+        {
+          "title": "Emergency Crews Respond to Frontier Flight at LaGuardia Airport ...",
+          "url": "https://people.com/frontier-flight-bomb-threat-laguardia-12428631",
+          "snippet": "A Frontier Airlines plane from Michigan was forced to taxi to a remote area of New York City's LaGuardia Airport after a possible bomb was reported on the aircraft. A Port Authority spokesperson ..."
+        },
+        {
+          "title": "Frontier plane makes urgent landing at NYC's LaGuardia after active ...",
+          "url": "https://nypost.com/2026/12/29/us-news/frontier-plane-makes-urgent-landing-at-nycs-laguardia-after-active-bomb-threat/",
+          "snippet": "Frontier Airlines Flight 2652 from Detroit landed safely at NYC's LaGuardia Airport after a bomb threat, which authorities deemed noncredible."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että tiistaina New Yorkin LaGuardian lentoasemalla evakuoitiin Frontier Airlinesin kone pommiuhkauksen vuoksi. Myös tieto uhkauksen epäuskottavuudesta ja koneen tarkastuksesta on lähteissä.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tieto lennon numerosta (2652), lähtöpaikasta (Detroit/Michigan) sekä tarkempi tieto uhkauksen sisällöstä (viittaus 5–6 pommiin).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä. Kaikki vahvistavat tapahtumapaikan, lentoyhtiön, ajankohdan ja sen, ettei räjähdyslaitteita löytynyt.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistetty versio uutisesta, joka noudattaa faktallisesti muiden lähteiden tietoja, vaikka se jättääkin pois joitakin yksityiskohtia."
+    }
+  }
+}

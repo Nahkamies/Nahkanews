@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kaksi-f-16-havittajaa-tormasi-kiitotiella-arizonassa",
+  "title": "Kaksi F-16-hävittäjää törmäsi kiitotiellä Arizonassa",
+  "summary": "Tiistaina kaksi Arizonan kansalliskaartin 162. lennoston F-16-hävittäjää törmäsi toisiinsa Tucsonin kansainvälisellä lentokentällä. Molemmat lentäjät pelastautuivat onnettomuudessa, ja heidän terveydentilaansa tutkitaan. Pelastusyksiköt sammuttivat törmäyksen aiheuttamat tulipalot, ja kuvien perusteella koneiden peräosat vaurioituivat. Onnettomuuden syytä tai tarkempia vahinkoja ei ole vielä tiedossa, eikä lentäjien kansallisuudesta ole kerrottu.",
+  "created_at": "2026-12-29T23:05:07Z",
+  "date": "2026-12-30",
+  "time": "00:00",
+  "published_at": "2026-12-30T00:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_de04d6a6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "00:00",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292203155&src=rss",
+      "text": "Kaksi F-16-hävittäjää törmäsi toisiinsa kiitotiellä Tucsonin kansainvälisellä lentokentällä Arizonassa tiistaina, kertoi Yhdysvaltain asevoimien edustaja paikalliselle KVOA-kanavalle.\nMolempien koneiden lentäjät pelastautuivat. Lentäjien terveydentilaa tutkitaan.\nPaikalla hälytetyt pelastusyksiköt sammuttivat törmäyksen seurauksena syttyneet tulipalot.\nKolaroinnin syy tai hävittäjälentokoneiden kärsimät vahingot eivät ole toistaiseksi tiedossa. Fox Newsin julkaisemien kuvien perusteella ainakin koneiden peräosat ovat vaurioituneet, mutta koneet ovat renkaidensa varassa eikä isompia tulipaloja näy.\nHävittäjät kuuluvat Arizonan kansalliskaartin 162. lennostoon. Lennosto kouluttaa myös ulkomaalaisia F-16-lentäjiä. Turmakoneiden lentäjien kansallisuudesta ei ole kerrottu.",
+      "original_title": "Kaksi F-16-­hävittäjää törmäsi toisiinsa kiitotiellä Arizonassa (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-30_de04d6a6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "General Dynamics F-16 Fighting Falcon",
+        "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaksi F-16-hävittäjää törmäsi toisiinsa kiitotiellä Tucsonin kansainvälisellä lentokentällä Arizonassa tiistaina.",
+        "Molempien koneiden lentäjät pelastautuivat.",
+        "Pelastusyksiköt sammuttivat törmäyksen seurauksena syttyneet tulipalot.",
+        "Hävittäjät kuuluvat Arizonan kansallikaartin 162. lennostoon.",
+        "Fox Newsin kuvien perusteella koneiden peräosat ovat vaurioituneet."
+      ],
+      "queries": [
+        "F-16 collision Tucson International Airport Arizona",
+        "Arizona Air National Guard 162nd Fighter Wing F-16 crash",
+        "Tucson airport F-16 collision pilot status"
+      ],
+      "results": [
+        {
+          "title": "2 F-16 fighter jets assigned to Arizona Air National Guard ...",
+          "url": "https://abcnews.com/US/2-16-fighter-jets-collide-tarmac-arizona-air/story?id=139244460",
+          "snippet": "23 hours ago · The aircraft are assigned to the 162nd Wing, a spokesperson for the Arizona National Guard said. The unit is based at Morris Air National Guard Base adjacent to Tucson International Airport. Law enforcement officials are shown at the scene after two F-16 fighter jets collided at an airport in Tucson, Arizona, Dec. 29, 2026."
+        },
+        {
+          "title": "Two Air National Guard fighter jets collide in TucsonTwo Air ...",
+          "url": "https://www.usatoday.com/story/news/nation/2026/12/29/air-national-guard-jets-collide-in-tucson/93414997007/",
+          "snippet": "49 minutes ago · Two Arizona Air National Guard F-16 jets collided on a taxiway Tuesday afternoon, causing a fire and a plume of smoke that could be seen across Tucson. The crash occurred at about 1 p.m., said Ed ..."
+        },
+        {
+          "title": "Watch: Fiery F-16 crash on Tucson runway forces both pilots ...",
+          "url": "https://www.fox10phoenix.com/news/watch-fiery-f-16-crash-tucson-runway-forces-both-pilots-eject",
+          "snippet": "23 hours ago · BREAKING: Two Arizona Air National Guard F-16 fighter jets collided and caught fire on the ground at Tucson International Airport on Tuesday."
+        },
+        {
+          "title": "Two Arizona Air National Guard fighter jets collide on Tucson ...",
+          "url": "https://www.reuters.com/world/us/two-f-16-fighter-jets-collide-arizona-runway-pilots-safe-kvoa-reports-2026-12-29/",
+          "snippet": "27 minutes ago · Two F-16 fighter jets collided on the taxiway at Tucson International Airport in Arizona on Tuesday, but both pilots escaped with no apparent injuries, a US Air Force spokesperson said."
+        },
+        {
+          "title": "Arizona fighter jets collide at Tucson International Airport",
+          "url": "https://nypost.com/2026/12/29/us-news/arizona-fighter-jets-collide-at-tucson-international-airport/",
+          "snippet": "1 hour ago · The aircraft belonged to the 162nd Wing, an Arizona National Guard spokesperson t old 12 News. The unit is based at Morris Air National Guard Base adjacent to Tucson International Airport."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kahden F-16-hävittäjän törmäyksestä Tucsonissa tiistaina, lentäjien pelastumisesta, tulipalosta sekä koneiden kuulumisesta Arizonan kansalliskaartin 162. lennostoon.\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee törmäyksen tapahtuneen *kiitotiellä* (runway), kun taas lähteet 2 ja 4 tarkentavat sen tapahtuneen *rullaustielle* (taxiway).\n3. **Puutteet:** Lähteet mainitsevat onnettomuuden kellonajan (noin klo 13.00) ja sen, että savupatsas näkyi laajasti Tucsonin alueella. Alkuperäisessä artikkelissa mainittu tieto ulkomaisten lentäjien kouluttamisesta ei esiinny annetuissa lähteissä, mutta se on yleistieto kyseisestä lennostosta.\n4. **Yhtenevyys:** Lähteet ovat keskenään hyvin yhteneviä tapahtumien kulun ja yksityiskohtien suhteen.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se välittää pääkohdat oikein ja nojaa virallisiin lähteisiin. Ainoa merkittävä epätarkkuus on tekninen ero kiititien ja rullaustien välillä."
+    }
+  }
+}
