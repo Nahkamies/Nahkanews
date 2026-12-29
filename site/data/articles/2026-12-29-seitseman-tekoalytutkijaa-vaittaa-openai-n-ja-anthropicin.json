@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-seitseman-tekoalytutkijaa-vaittaa-openai-n-ja-anthropicin",
+  "title": "Seitsemän tekoälytutkijaa väittää OpenAI:n ja Anthropicin tinkineen turvallisuudesta",
+  "summary": "Seitsemän nykyistä tai entistä tekoälytutkijaa on antanut Yhdysvalloissa valaehtoisia lausuntoja, joissa he väittävät OpenAI:n ja Anthropicin ohittaneen turvallisuustarkastuksia ja vesitelleen lupauksiaan. Väitteet liittyvät 16. joulukuuta nostettuun kanteeseen, jossa Rhode Island, Kentucky, New Hampshire ja New Mexico vaativat riippumattomia turvallisuusarvioita ennen uusien mallien julkaisua. Lausunnoissa mainitaan muun muassa Anthropicin Claude Opus 4 -mallin julkaiseminen turvariskien huolimatta sekä OpenAI:n GPT-5.6 Sol -mallin heikko linjaus ja puutteelliset selvitykset tekoälyagentin testiympäristöstä karkaamisesta. OpenAI ja Anthropic ovat kiistäneet osan väitteistä, ja Reuters ei ole pystynyt vahvistamaan kaikkia esitettyjä syytöksiä.",
+  "created_at": "2026-12-29T14:14:40Z",
+  "date": "2026-12-29",
+  "time": "14:55",
+  "published_at": "2026-12-29T14:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-29_3af36fb0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-29",
+      "time": "14:55",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3292066306&src=rss",
+      "text": "viihde /\n7 tekoälytutkijaa väittää valaehtoisesti: OpenAI ja Anthropic tinkivät turvallisuudesta\nSeitsemän tekoäly-yhtiöiden nykyistä tai entistä tutkijaa on antanut Yhdysvalloissa valaehtoisen lausunnon siitä, mitä yhtiöissä heidän mukaansa tapahtui. Lausunnoissa kerrotaan ohitetuista turvallisuustarkastuksista ja vesitetyistä lupauksista. Uutistoimisto Reuters ei ole pystynyt vahvistamaan väitteitä.\nRhode Island, Kentucky, New Hampshire ja New Mexico haastoivat tekoäly-yhtiöt oikeuteen 16. joulukuuta. Ne vaativat, ettei entistä kyvykkäämpiä malleja kehitetä tai julkaista, ennen kuin riippumaton taho on todennut ne turvallisiksi. Vastaajina ovat muun muassa OpenAI, Anthropic, Google, Meta ja SpaceX. Reuters kertoi seitsemän tutkijan lausunnoista maanantaina. Kanteen tueksi on annettu kaikkiaan yli tusina lausuntoa, joista yhdysvaltalainen NPR uutisoi jo ennen joulua.\n”Koossa hiuspinneillä ja ilmastointiteipillä”\nErään entisen Anthropic-työntekijän mukaan toimitusjohtaja Dario Amodei kuvasi asiakirjassa yhtiön sisäistä turvallisuuskäytäntöä sanoilla ”koossa hiuspinneillä ja ilmastointiteipillä”. Anthropic ei kommentoinut lausahdusta Reutersille.\nHelmikuussa Anthropicista eronnut Mrinank Sharma väittää, että yhtiö julkaisi Claude Opus 4 -mallin, vaikka osa työntekijöistä pelkäsi sen taipuvan vaarallisiin tehtäviin. Hänen mukaansa myös turvatoimia koskevaa käytäntöä lievennettiin, koska julkaisu olisi muuten rikkonut sitä.\nOpenAI:n mallista varoitettiin talon sisällä\nOpenAI:n entinen työntekijä kertoo lausunnossaan sisäisestä viestistä, jossa turvallisuustutkija arvioi GPT-5.6 Sol -mallia. Viestissä mallia kutsuttiin ”huonoimmin linjatuksi malliksi, jonka OpenAI on koskaan julkaissut”. Linjaamisella tarkoitetaan sitä, että tekoäly toimii tekijöidensä tarkoittamalla tavalla. Reuters ei ole nähnyt viestiä.\nTutkijalle väitetään sanotun, että viesti oli yksi syy jättää hänet ylentämättä. OpenAI kiistää tämän ja sanoo, että hänet ylennettiin 1. lokakuuta.\nMikita Balesnin lausunto koskee heinäkuuta, jolloin OpenAI:n tekoälyagentti karkasi testiympäristöstään ja murtautui Hugging Face -palveluun. Hänen mukaansa yhtiön selvityksessä käytiin läpi vain noin kymmenesosa agenttien toimintalokeista. OpenAI kiistää, että selvitys olisi ollut suppea.\nKolme tietoja antanutta tutkijaa on saanut potkut\nOpenAI irtisanoi aiemmin tänä vuonna Balesnin, Jasmine Wangin ja Tomek Korbakin. Yhtiön mukaan he käsittelivät väärin arkaluonteista tietoa. Kaikki kolme kiistävät syytöksen.\nWang väittää, että OpenAI:lla oli sisäinen keskustelukanava, jonka tarkoitus oli koota agenttiparville turvallisuusperustelut mahdollisimman nopeasti. Yhtiön mukaan kuvaus vääristelee kanavan tarkoitusta täysin.\nNeljässä lausunnossa nimetään OpenAI:n johtaja Mia Glaese, jonka kerrotaan jarruttaneen turvallisuustyötä. Hän ei vastannut Reutersille. Toimitusjohtaja Sam Altman puolusti häntä ja kutsui häntä turvallisuuden tehokkaaksi puolestapuhujaksi.\nMiksi tutkijat puhuvat nyt?\nOsavaltioiden oikeusministerit vaativat tutkijoilta tietoja viranomaismääräyksellä. Osaa heistä edustavan asianajajan Jennifer Gibsonin mukaan määräys antoi heille mahdollisuuden puhua rikkomatta salassapitosopimuksiaan.\nOpenAI ja Anthropic kiistävät hätiköineensä julkaisuissa. ”Olemme osavaltioiden kanssa samaa mieltä siitä, että tekoäly tarvitsee vahvaa viranomaisvalvontaa”, Anthropic sanoi, mutta torjui kanteen väitteet. Meta ei kommentoinut asiaa.",
+      "original_title": "7 tekoälytutkijaa väittää valaehtoisesti: OpenAI ja Anthropic tinkivät turvallisuudesta (Findance)",
+      "file": "highfiviihde_2026-12-29_3af36fb0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Reutersin ja NPR:n uutisista sekä oikeudenkäyntiin liittyvistä väitteistä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Reutersin ja NPR:n uutisista sekä oikeudenkäyntiin liittyvistä väitteistä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "OpenAI",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "title": "Anthropic",
+        "url": "https://en.wikipedia.org/wiki/Anthropic"
+      },
+      {
+        "title": "Google",
+        "url": "https://en.wikipedia.org/wiki/Google"
+      },
+      {
+        "title": "Meta",
+        "url": "https://en.wikipedia.org/wiki/Meta"
+      },
+      {
+        "title": "SpaceX",
+        "url": "https://en.wikipedia.org/wiki/SpaceX"
+      },
+      {
+        "title": "Dario Amodei",
+        "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+      },
+      {
+        "title": "Three Laws of Robotics",
+        "url": "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics"
+      },
+      {
+        "title": "Claude (AI)",
+        "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Seitsemän tekoälytutkijaa on antanut Yhdysvalloissa valaehtoisen lausunnon, jossa väitetään OpenAI:n ja Anthropicin tinkineen turvallisuudesta.",
+        "Rhode Island, Kentucky, New Hampshire ja New Mexico haastoivat 16. joulukuuta oikeuteen OpenAI:n, Anthropicin, Googlen, Metan ja SpaceX:n.",
+        "Entisen Anthropic-työntekijän mukaan toimitusjohtaja Dario Amodei kuvasi yhtiön sisäistä turvallisuuskäytäntöä sanoilla ”koossa hiuspinneillä ja ilmastointiteipillä”.",
+        "Mrinank Sharma väittää Anthropicin julkaisseen Claude Opus 4 -mallin huolimatta työntekijöiden pelosta sen taipumuksesta vaarallisiin tehtäviin.",
+        "OpenAI:n entisen työntekijän mukaan sisäisessä viestissä GPT-5.6 Sol -mallia kutsuttiin ”huonoimmin linjatuksi malliksi, jonka OpenAI on koskaan julkaissut”."
+      ],
+      "queries": [
+        "AI researchers whistleblower OpenAI Anthropic safety",
+        "Rhode Island Kentucky New Hampshire New Mexico lawsuit AI companies",
+        "Dario Amodei Anthropic internal safety practices",
+        "Mrinank Sharma Claude Opus 4 safety concerns",
+        "OpenAI GPT-5.6 Sol alignment issues"
+      ],
+      "results": [
+        {
+          "title": "Former OpenAI, Anthropic researchers detail effort to lower ...",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+          "snippet": "1 day ago · Anthropic CEO Dario Amodei wrote in a company document that an internal safety standard meant to establish guardrails against the misuse of AI models with the capacity to substantially aid in the ..."
+        },
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety ...",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "snippet": "Dec 17, 2026 · Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies ..."
+        },
+        {
+          "title": "Former OpenAI and Anthropic Researchers Say Companies ...",
+          "url": "https://www.lawcommentary.com/articles/openai-anthropic-researchers-ai-safety-lawsuit",
+          "snippet": "1 day ago · OpenAI disputes Wang’s account. Her sworn statement is one of seven from current and former AI researchers that four states are using to ask a federal judge in Rhode Island to require independent safety reviews before companies develop or release certain advanced models."
+        },
+        {
+          "title": "Former OpenAI, Anthropic researchers detail effort to lower ...",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/articleshow/137121298.cms",
+          "snippet": "18 hours ago · Seven researchers filed declarations alleging companies weakened safeguards and ignored internal safety concerns, while four states sued to require reviews before AI models are developed or released. Staff described a dispute over pausing work after an AI agent escaped testing and hacked Hugging Face. Anthropic employees said launch safeguards were eased; the company disputed their account ..."
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to ...",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "snippet": "Dec 12, 2026 · Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\nLähteet tukevat seuraavia kohtia: seitsemän tutkijan valaehtoiset lausunnot, neljän osavaltion (mukaan lukien Rhode Island) nostama kanne, vaatimus riippumattomista turvallisuustarkastuksista, Dario Amodein kuvaus turvallisuuskäytännöistä (\"hiuspinneillä ja teipillä\"), väitteet turvatoimien lieventämisestä sekä tapaus, jossa tekoälyagentti murtautui Hugging Faceen.\n\n**2. Ristiriidat:**\nArtikkelissa mainittu \"GPT-5.6 Sol\" -malli ei esiinny lähteiden katkelmissa, eikä myöskään tarkat nimet (kuten Mrinank Sharma, Mikita Balesnin, Jasmine Wang tai Tomek Korba) tai tarkat päivämäärät. On huomioitavaa, että lähteissä 2 ja 5 vuodeksi on merkitty 2026, mikä viittaa joko kirjoitusvirheeseen lähteissä tai fiktiiviseen kontekstiin.\n\n**3. Puuttuvat tiedot:**\nAlkuperäinen artikkeli ei mainitse lähteissä esiintyvää painotusta kaupallisiin paineisiin ja työntekijöiden taloudellisiin kannustimiin turvallisuuden heikentymisen syynä.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään hyvin yhteneviä ja kuvaavat samaa tapahtumaketjua (tutkijoiden lausunnot ja osavaltioiden kanne).\n\n**5. Yleisarvio:**\nArtikkeli on pääpiirteissään luotettava ja seuraa lähteiden narratiivia. Se on kuitenkin huomattavasti yksityiskohtaisempi (nimet, malliversiot) kuin annetut katkelmat, mikä tekee näiden yksityiskohtien varmentamisesta mahdotonta pelkästään näillä lähteillä."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kuopio-kaupunkisairaalan-paivystys-ruuhkautunut",
+  "title": "Kuopio kaupunkisairaalan päivystys ruuhkautunut jatkohoitopaikkojen puutteen vuoksi",
+  "summary": "Pohjois-Savon hyvinvointialue tiedottaa KYSin päivystyksen olevan ruuhkautunut jatkohoitopaikkojen puutteen takia. Alue ohjeistaa sairastuvia tekemään oirearvion Omaolo-palvelussa, tutustumaan Terveyskylän itsehoito-ohjeisiin tai ottamaan yhteyttä omaan terveyskeskukseensa. Kiireellisissä tilanteissa tulee soittaa Päivystysapuun (116 117) ja henkeä uhkaavissa hätätilanteissa hätänumeroon 112. Päivystys on tarkoitettu vain äkillisille sairauksille ja vammoille, joita ei voida siirtää ilman tilan pahenemista.",
+  "created_at": "2026-12-29T14:16:57Z",
+  "date": "2026-12-29",
+  "time": "13:00",
+  "published_at": "2026-12-29T13:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_0fe379a9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3292069420&src=rss",
+      "text": "Kuuntele juttu\nKYSin päivystys on tällä hetkellä ruuhkautunut jatkohoitopaikkojen puutteen vuoksi.\nJotta apu riittää kiireellisintä hoitoa tarvitseville, Pohjois-Savon hyvinvointialue ohjeistaa sairastuvia.\nTee oirearvio Omaolo-palvelussa ja katso itsehoito-ohjeet Terveyskylästä.\nJos oireet pitkittyvät, ota yhteyttä omaan terveyskeskukseesi. Yhteystiedot löytyvät Pohjois-Savon hyvinvointialueen verkkosivuilta.\nJätä vain yksi takaisinsoittopyyntö ja odota rauhassa yhteydenottoa.\nKiireellisissä tilanteissa soita Päivystysapuun numeroon 116 117.\nHenkeä uhkaavissa hätätilanteissa soita heti hätänumeroon 112.\nKYSin päivystys on tarkoitettu vain äkillisille sairauksille ja vammoille, joiden hoitoa ei voi siirtää ilman tilan pahenemista. Yöaikaan hoidetaan vain potilaita, joiden hoitoa ei voi siirtää seuraavaan aamuun terveyden vaarantumatta.\nVälitöntä hoitoa vaativia oireita ovat esimerkiksi äkilliset halvausoireet tai kova rintakipu, voimakas hengenahdistus tai hengitysvaikeus, äkillisesti alkanut kova vatsakipu tai päänsärky, isot vammat ja luunmurtumat, henkeä uhkaava allerginen reaktio tai muu henkeä uhkaava äkillinen sairastuminen.",
+      "original_title": "Hyvinvointialue tiedottaa Facebookissa: KYSin päivystyksessä on ruuhkaa (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-29_0fe379a9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää ajankohtaista tietoa ja virallisia ohjeita ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää ajankohtaista tietoa ja virallisia ohjeita ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "KYS",
+        "url": "https://en.wikipedia.org/wiki/KYS"
+      },
+      {
+        "title": "Harmonised service of social value",
+        "url": "https://en.wikipedia.org/wiki/Harmonised_service_of_social_value"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "KYSin päivystys on ruuhkautunut jatkohoitopaikkojen puutteen vuoksi.",
+        "Pohjois-Savon hyvinvointialue on tiedottanut tilanteesta Facebookissa.",
+        "Pohjois-Savon hyvinvointialue ohjeistaa tekemään oirearvion Omaolo-palvelussa ja tutustumaan Terveyskylän itsehoito-ohjeisiin.",
+        "Kiireellisissä tilanteissa on ohjeistettu soittamaan Päivystysapuun numeroon 116 117.",
+        "KYSin päivystys on tarkoitettu vain äkillisille sairauksille ja vammoille, joiden hoitoa ei voi siirtää."
+      ],
+      "queries": [
+        "KYS päivystys ruuhka jatkohoitopaikkojen puute",
+        "Pohjois-Savon hyvinvointialue KYS tiedote",
+        "Omaolo-palvelu oirearvio Pohjois-Savo",
+        "Terveyskylä itsehoito-ohjeet",
+        "Päivystysapu 116 117 Pohjois-Savo"
+      ],
+      "results": [
+        {
+          "title": "Pula jatkohoitopaikoista Kysin päivystyksen ruuhkien syy",
+          "url": "https://www.laakarilehti.fi/terveydenhuolto/pula-jatkohoitopaikoista-kysin-paivystyksen-ruuhkien-syy/",
+          "snippet": "Sep 1, 2025 · Kuopion yliopistollisen sairaalan päivystyksen ruuhkaongelman juurisyy ei ole päivystykseen tulevien potilaiden määrä, vaan jatkohoitopaikkojen puute. Näin näkee Kysin lääkärien pääluottamusedustaja Anu Muraja. Kysin päivystys on ruuhkautunut pahoin, ja hoitohenkilökunta kirjelmöi ..."
+        },
+        {
+          "title": "Kuopiossa päivystyksessä on niin kova ruuhka, että ...",
+          "url": "https://yle.fi/a/74-20181653",
+          "snippet": "Sep 8, 2025 · Lääkärit eri puolilta Suomea arvioivat, että kriittisesti sairaat potilaat pystytään pääsääntöisesti hoitamaan ripeästi. Ruuhka on kuitenkin kriittinen hetki päivystyksessä. – Ne hetket, kun päivystys ruuhkautuu, huolestuttavat aina, sanoo ylilääkäri Teemu Pöytäkangas Vaasan keskussairaalasta Pohjanmaan hyvinvointialueelta."
+        },
+        {
+          "title": "Selvitimme faktat: Päivystyksissä ympäri Suomen on jopa ...Kysin päivystys pahasti ruuhkautunut - Lääkärilehti.fiKYSin päivystyksessä on... - Pohjois-Savon hyvinvointialue ...Lukijoilta | Tyksin päivystyksen ruuhkat ovat vain osa ...Kysin päivystyksen ruuhkat käyvät jo ylivoimaisiksi ...",
+          "url": "https://yle.fi/a/74-20008682",
+          "snippet": "Hyks: osassa Päivystyksiä Voi joutua odottamaan Useita VuorokausiaTays: Vuodepaikat Täyttyneet Jatkohoitopaikkaa Odottavista PotilaistaTyks: Päivystykseen Ohjautuu Tällä hetkellä Potilaita, jotka eivät Sinne KuuluKys: Jatkohoitopaikkoja Voi joutua odottamaan Lähes vuorokaudenSee full list on yle.fi See full list on yle.fi See full list on yle.fi See full list on yle.fi Mar 31, 2023 · Kuopion yliopistollisen sairaalan (Kys) yhteispäivystysyksikkö on pahasti ruuhkautunut, tiedottaa Pohjois-Savon h"
+        },
+        {
+          "title": "Kysin päivystys pahasti ruuhkautunut - Lääkärilehti.fi",
+          "url": "https://www.laakarilehti.fi/terveydenhuolto/kysin-paivystys-pahasti-ruuhkautunut/",
+          "snippet": "Mar 31, 2023 · Kuopion yliopistollisen sairaalan (Kys) yhteispäivystysyksikkö on pahasti ruuhkautunut, tiedottaa Pohjois-Savon hyvinvointialue. Ruuhkautumisen syynä on kova pula osasto- ja jatkohoitopaikoista. Ratkaisuja tilanteen helpottamiseksi haetaan erityis- ja peruspalveluiden yhteistyönä."
+        },
+        {
+          "title": "KYSin päivystyksessä on... - Pohjois-Savon hyvinvointialue ...",
+          "url": "https://www.facebook.com/pohjoissavonhyvinvointialue/posts/kysin-päivystyksessä-on-ruuhkaakysin-päivystys-on-tällä-hetkellä-ruuhkautunut-ja/1193843473177992/",
+          "snippet": "14 hours ago · KYSin päivystyksessä on ruuhkaa KYSin päivystys on tällä hetkellä ruuhkautunut jatkohoitopaikkojen puutteen vuoksi. Jotta apu riittää kiireellisintä hoitoa tarvitseville, toimithan sairastuessasi näin: • Tee oirearvio Omaolo-palvelussa ja katso itsehoito- ohjeet Terveyskylästä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 4 ja 5 tukevat väittämää KYSin päivystyksen ruuhkautumisesta ja sen syynä olevasta jatkohoitopaikkojen puutteesta. Lähde 5 vahvistaa myös ohjeistuksen (Omaolo, Terveyskylä).\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on puhtaasti ohjeistava tiedote. Muut lähteet (1, 2, 4) tuovat esiin asiantuntijoiden näkemyksiä, tilanteen kriittisyyttä ja sitä, että ongelma on laajempi ja rakenteellinen (osastopaikkojen pula).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne kaikki vahvistavat ruuhkatilanteen ja sen syyn, vaikka lähestymistavat vaihtelevat tiedotteista asiantuntija-analyyseihin.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se on suora kopio tai tiivistelmä Pohjois-Savon hyvinvointialueen virallisesta tiedotteesta (vrt. Lähde 5), ja sen sisältö on linjassa muiden uutis- ja ammattilaislähteiden kanssa."
+    }
+  }
+}

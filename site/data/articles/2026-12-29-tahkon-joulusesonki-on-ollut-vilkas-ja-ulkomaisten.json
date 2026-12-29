@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-tahkon-joulusesonki-on-ollut-vilkas-ja-ulkomaisten",
+  "title": "Tahkon joulusesonki on ollut vilkas ja ulkomaisten matkailijoiden määrä on kasvanut",
+  "summary": "Tahkon laskettelukeskuksessa joulusesonki on sujunut vilkkaasti, ja myös ulkomaisten matkailijoiden määrä on kasvussa. Majoituspalvelut ovat kysyttyjä ja uusi vuosi on lähes täyteen varattu, eikä heikko luonnonlumitilanne ole rajoittanut rinneväen määrää.",
+  "created_at": "2026-12-29T14:16:26Z",
+  "date": "2026-12-29",
+  "time": "13:00",
+  "published_at": "2026-12-29T13:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_254fb359.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3292069460&src=rss",
+      "text": "Joulusesonki on sujunut Tahkolla vilkkaasti – myös ulkomaisten matkailijoiden määrä kasvussa\nMajoituspalveluilla pyyhkii hyvin Tahkolla ja esimerkiksi uusi vuosi on melko täyteen buukattu. Huono luonnonlumitilanne ei osaltaan ole rajoittanut rinneväkeä.\nJoulu ja vuodenvaihde ovat laskettelukeskuksissa talviloman ja pääsiäisen ohella ykkössesonkia. Ihmismassat suuntaavat tuolloin rinteisiin ja viettämään vapaitaan lasketellen ja esimerkiksi mökkimajoituksessa juhlien.\nVain tilaajille",
+      "original_title": "Joulusesonki on sujunut Tahkolla vilkkaasti – myös ulkomaisten matkailijoiden määrä kasvussa (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-29_254fb359.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Tahkon joulusesongin tilanteesta ja matkailijamääristä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Tahkon joulusesongin tilanteesta ja matkailijamääristä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tahkovuori",
+        "url": "https://en.wikipedia.org/wiki/Tahkovuori"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tahkon majoituspalveluiden kysyntä on ollut suurta joulusesongin aikana.",
+        "Tahkon majoitukset on varattu lähes täyteen uuden vuoden ajaksi.",
+        "Luonnonlumitilanteen huonous ei ole rajoittanut rinneväen määrää.",
+        "Ulkomaisten matkailijoiden määrä Tahkolla on kasvussa."
+      ],
+      "queries": [
+        "Tahko majoitus kysyntä joulusesonki",
+        "Tahko majoitusten varaustilanne uusi vuosi",
+        "Tahko rinneväen määrä lumitilanne",
+        "Tahko ulkomaisten matkailijoiden määrä kasvu"
+      ],
+      "results": [
+        {
+          "title": "Joulu | Tahko",
+          "url": "https://www.tahko.com/ideat-ja-inspiraatio/joulu/",
+          "snippet": "Vietä joulu Tahkolla omalla tavallasi. Tunnelmallista majoitusta, joulun makuja, talvisia aktiviteetteja ja vuoren verran aikaa yhdessä."
+        },
+        {
+          "title": "Joulu Tahkolla - Tahko Spa Hotel",
+          "url": "https://tahkospa.fi/joulutahkolla/",
+          "snippet": "Vietä rentouttava joulu Tahkolla, talven ihmemaassa! Upea luonto, aktiviteetit ja rentoutuminen – niistä on Tahkon joulu tehty. Herkuttele Ravintola Riemun joulubuffetissa, nauti Tahko Span elämyksistä, viihdy rinteissä ja hemmottele itseäsi Tahkon upeissa kylpylöissä. Tahko tarjoaa rajattomasti mahdollisuuksia unohtumattomaan jouluun!"
+        },
+        {
+          "title": "Majoitus - Tahko",
+          "url": "https://www.tahko.com/majoitus/",
+          "snippet": "Varaa majoitus lähes 9000 vuodepaikan joukosta. Mökit, huvilat, hotellit, huoneistot, parhaat majoitustarjoukset ja lomavinkit."
+        },
+        {
+          "title": "Mitä jouluohjelmat Tahkolla tarjoavat lapsiperheille 2026?",
+          "url": "https://www.goldenresort.fi/mita-jouluohjelmat-tahkolla-tarjoavat-lapsiperheille-2026/",
+          "snippet": "Nov 8, 2026 · Milloin joulusesonki Tahkolla alkaa ja milloin kannattaa varata? Tahkon joulusesonki alkaa käytännössä jo marraskuun puolivälissä, kun laskettelurinteet avautuvat. Vuonna 2026 Tahkon laskettelukausi käynnistyy 13. marraskuuta, joten talvinen tunnelma on täydessä vauhdissa hyvissä ajoin ennen joulua."
+        },
+        {
+          "title": "Joulu Break Sokos Hotel Tahkolla - sokoshotels.fi",
+          "url": "https://www.sokoshotels.fi/hotellit/kuopio/break-sokos-hotel-tahko/joulu-tahkolla",
+          "snippet": "BREAK SOKOS HOTEL TAHKO Alk. 390€/hlö/3vrk/2hh S-Etukortilla Hintaan sisältyy: majoitus kahden hengen huoneessa runsas ja herkullinen buffetaamiainen jouluaaton ja joulupäivän buffetit aikuisille Rooftop Span vapaa käyttö Teethän joulun pöytävaraukset ennakkoon suoraan hotellin vastaanottoon reception.tahkovuori@sokoshotels.fi HUOM!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Tahkolla on monipuolisia majoitusvaihtoehtoja (mökit, hotellit) ja että joulu on merkittävä sesonki, jolloin tarjotaan erilaisia aktiviteetteja ja palveluita.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa.\n3. **Puuttuvat tiedot:** Mikään annetuista lähteistä ei vahvista artikkelin konkreettisia väitteitä matkailijamäärien kasvusta, ulkomaalaisten määrästä, uuden vuoden varausasteesta tai luonnonlumitilanteen vaikutuksesta. Lähteet ovat pääosin markkinointimateriaalia, eivät tilastollisia raportteja.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kaikki markkinoivat Tahkon joulutarjontaa ja majoitusta.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat yleisiä mainos- ja varaussivuja, kun taas artikkeli sisältää ajankohtaisia uutisarvoisia väitteitä (matkailijamäärät, lumitilanne). Artikkeli vaikuttaa uutiselta, mutta lähteet ovat markkinointia, joten ne eivät sovellu sen faktantarkistukseen. Luotettavuutta ei voida vahvistaa, mutta ristiriitoja ei myöskään löytynyt."
+    }
+  }
+}

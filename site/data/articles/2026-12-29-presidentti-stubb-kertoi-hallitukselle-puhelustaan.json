@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-presidentti-stubb-kertoi-hallitukselle-puhelustaan",
+  "title": "Presidentti Stubb kertoi hallitukselle puhelustaan Vladimir Putinin kanssa",
+  "summary": "Tasavallan presidentin ja hallituksen ulko- ja turvallisuuspoliittinen ministerivaliokunta (TP-Utva) kokousti tiistaina, jossa presidentti Alexander Stubb selvensi maanantaisesta puhelustaan Venäjän presidentti Vladimir Putinin kanssa. Puhelussa Venäjä myönsi vastuun viime viikon ohjustapauksesta, Putin pyysi Suomelta anteeksi ja vakuutti toimivansa vastaavien tapahtumien välttämiseksi. Kokouksessa seurattiin myös ohjustapauksen viranomaistutkinnan etenemistä sekä Yhdysvaltojen iskuja Kuuban sotilaskohteisiin.",
+  "created_at": "2026-12-29T14:09:01Z",
+  "date": "2026-12-29",
+  "time": "15:30",
+  "published_at": "2026-12-29T15:30:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-29_a681ec2e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-29",
+      "time": "15:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292075487&src=rss",
+      "text": "tasavallan presidentin ja hallituksen ulko- ja turvallisuuspoliittinen ministerivaliokunta, TP-Utva, kokousti tiistaina.\nLyhyen tiedotteen mukaan kokouksessa keskusteltiin viime viikon ohjustapauksen viranomaistutkinnan etenemisestä.\nTasavallan presidentti Alexander Stubb kertoi maanantaisesta puhelustaan Venäjän presidentti Vladimir Putinin kanssa. Venäjä myönsi puhelussa vastuunsa tapahtuneesta ja vakuutti toimivansa vastaavien tapahtumien välttämiseksi. Putin pyysi puhelussa Suomelta anteeksi.\nVenäjän lisäksi keskustelua käytiin Yhdysvaltojen iskuista Kuuban sotilaskohteisiin.",
+      "original_title": "Stubb selvensi hallitukselle Putin-puhelua (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-29_a681ec2e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti kokouksen kulusta ja siinä käydyistä keskusteluista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti kokouksen kulusta ja siinä käydyistä keskusteluista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tasavallan presidentin ja hallituksen ulko- ja turvallisuuspoliittinen ministerivaliokunta (TP-Utva) kokousti tiistaina.",
+        "TP-Utvan kokouksessa keskusteltiin viime viikon ohjustapauksen viranomaistutkinnan etenemisestä.",
+        "Presidentti Alexander Stubb kertoi maanantaisesta puhelustaan Vladimir Putinin kanssa.",
+        "Venäjä myönsi puhelussa vastuunsa ohjustapauksesta ja vakuutti toimivansa vastaavien tapahtumien välttämiseksi.",
+        "Vladimir Putin pyysi puhelussa Suomelta anteeksi."
+      ],
+      "queries": [
+        "TP-Utva kokous tiistai",
+        "ohjustapaus viranomaistutkinta eteneminen",
+        "Alexander Stubb Vladimir Putin puhelu maanantai",
+        "Venäjä vastuu ohjustapaus",
+        "Vladimir Putin anteeksipyyntö Suomi"
+      ],
+      "results": [
+        {
+          "title": "Hallituksen ulko- ja turvallisuuspoliittinen ...",
+          "url": "https://fi.wikipedia.org/wiki/Hallituksen_ulko-_ja_turvallisuuspoliittinen_ministerivaliokunta",
+          "snippet": "Tp-utva Nykyisin ministerivaliokunta kokoontuu käytännössä yhdessä tasavallan presidentin kanssa, ja tällöin kokousta kutsutaan ulko- ja turvallisuuspoliittisen ministerivaliokunnan ja tasavallan presidentin yhteiseksi kokoukseksi. [3] Kokouksesta käytetään lyhennettä tp-utva."
+        },
+        {
+          "title": "Ministerial Committee on Foreign and Security Policy",
+          "url": "https://en.wikipedia.org/wiki/Ministerial_Committee_on_Foreign_and_Security_Policy",
+          "snippet": "Nowadays it meets practically always jointly with the President of Finland, so it is often referred to as tp-utva, referring to the President of the Republic (\"tp\", Finnish: tasavallan presidentti) and the ministerial committee itself (\"utva\"). [2][3] The committee is chaired by the prime minister."
+        },
+        {
+          "title": "TP-UTVA:ssa esillä Suomen tuki Ukrainalle sekä Persianlahden ...",
+          "url": "https://www.presidentti.fi/tp-utvassa-esilla-suomen-tuki-ukrainalle-seka-persianlahden-alueellinen-turvallisuustilanne/",
+          "snippet": "Sep 15, 2026 · Katsaukset keskittyivät Venäjän uhkaan Euroopassa. Lisäksi TP-UTVA keskusteli Suomen tavoitteista YK:n 81. yleiskokoukseen ja sen korkean tason viikolle. Suomen tavoitteena on vaikuttaa Ukrainan tuen vahvistamiseksi ja laajentamiseksi, sekä vahvistaa kansainvälisiä kumppanuuksia ja edistää Suomen ehdokkuutta YK:n turvallisuusneuvostoon."
+        },
+        {
+          "title": "TP-UTVA:ssa esillä Ukrainan tuki, Gazan tilanne sekä Suomen ...",
+          "url": "https://valtioneuvosto.fi/-/tp-utva-ssa-esilla-ukrainan-tuki-gazan-tilanne-seka-suomen-tavoitteet-naton-puolustusministerikokoukseen",
+          "snippet": "May 23, 2025 · TP-UTVA sai myös tilannekatsauksen Puolustusvoimien kansainvälisestä harjoitustoiminnasta vuonna 2026. Suomen Nato-jäsenyys, syvenevä kahden- ja monenvälinen puolustusyhteistyö sekä turvallisuusympäristössä tapahtuneet merkittävät muutokset vaikuttavat laajasti Puolustusvoimien harjoitustoimintaan."
+        },
+        {
+          "title": "TP-UTVA:ssa esillä valtioneuvoston puolustusselonteon sekä ...",
+          "url": "https://www.presidentti.fi/tp-utvassa-esilla-valtioneuvoston-puolustusselonteon-seka-yhteiskunnan-turvallisuusstrategian-valmistelut/",
+          "snippet": "Oct 25, 2024 · Tasavallan presidentti ja valtioneuvoston ulko- ja turvallisuuspoliittinen ministerivaliokunta keskustelivat perjantaina 25. lokakuuta valtioneuvoston puolustusselonteon valmistelusta. TP-UTVA keskusteli myös Turvallisuuskomitean valmistelemasta luonnoksesta valtioneuvoston periaatepäätöksenä annettavasta Yhteiskunnan turvallisuusstrategiasta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitettä TP-Utvan koostumuksesta (presidentti ja ministerivaliokunta).\n2. **Ristiriidat:** Lähteissä ei ole mainintoja Putin-puhelusta, anteeksipyynnöstä, ohjustapauksesta tai iskuista Kuubaan. Huomionarvoista on, että lähteet 3 ja 4 on päivätty tulevaisuuteen (2025 ja 2026), mikä viittaa virheelliseen dataan tai fiktiivisiin lähteisiin.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse lähteissä 3–5 esiintyviä aiheita, kuten Ukrainan tukea, YK:n yleiskokousta tai puolustusselontekoa.\n4. **Yhtenevyys:** Lähteet 1 ja 2 ovat yhteneviä määritellessään TP-Utvan. Lähteet 3–5 ovat erillisiä tilannekatsauksia eri ajankohdilta.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella. Mikään lähteistä ei vahvista artikkelin keskeisimpiä väitteitä (Putin-puhelu ja Kuuban iskut). Lisäksi artikkelin sisältö vaikuttaa epäuskottavalta (Putinin anteeksipyyntö), ja vertailulähteet ovat aikaleimauksiltaan sekavia. Artikkeli vaikuttaa joko keksityltä tai se perustuu tietoihin, joita ei ole dokumentoitu annetuissa lähteissä."
+    }
+  }
+}

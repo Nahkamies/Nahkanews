@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kahden-henkiloauton-nokkakolari-sulki-nelostien",
+  "title": "Kahden henkilöauton nokkakolari sulki Nelostien Saariselällä tiistaina",
+  "summary": "Tiistaina Saariselällä, Laanilan eteläpuolella, tapahtunut kahden henkilöauton nokkakolari sulki Nelostien liikenteeltä yli tunnin ajaksi. Lapin pelastuslaitos joutui purkamaan toisen ajoneuvon rakenteita saadakseen potilaan ensihoitoon, ja onnettomuuden osalliset kuljetettiin Lapin keskussairaalaan Rovaniemelle. Tie avattiin uudelleen liikenteelle noin kello 15.45.",
+  "created_at": "2026-12-29T14:13:28Z",
+  "date": "2026-12-29",
+  "time": "15:00",
+  "published_at": "2026-12-29T15:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_860085c0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "15:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292067205&src=rss",
+      "text": "Kotimaa\nKahden henkilöauton nokkakolari Nelostiellä\nNokkakolari sulki liikenteen Nelostiellä yli tunnin ajaksi.\nSaariselällä, Laanilan eteläpuolella sattui kahden henkilöauton nokkakolari tiistaina, tiedottaa Lapin pelastuslaitos. Nelostie oli suljettuna liikenteeltä pelastustöiden ajan.\nPelastuslaitos purki toisen ajoneuvon rakenteita saadakseen potilaan ensihoitoon. Osalliset kuljetettiin Lapin keskussairaalaan Rovaniemelle.\nNelostie avattiin uudelleen noin kello 15.45.",
+      "original_title": "Nelostie poikki (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_860085c0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta onnettomuudesta pelastuslaitoksen tiedotteen perusteella.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi tapahtuneesta onnettomuudesta pelastuslaitoksen tiedotteen perusteella."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish national road 4",
+        "url": "https://en.wikipedia.org/wiki/Finnish_national_road_4"
+      },
+      {
+        "title": "Saariselkä",
+        "url": "https://en.wikipedia.org/wiki/Saariselk%C3%A4"
+      },
+      {
+        "title": "Rovaniemi",
+        "url": "https://en.wikipedia.org/wiki/Rovaniemi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kahden henkilöauton nokkakolari tapahtui tiistaina Nelotiellä Saariselällä, Laanilan eteläpuolella.",
+        "Nelostie oli suljettuna liikenteeltä pelastustöiden ajan yli tunnin.",
+        "Pelastuslaitos purki toisen ajoneuvon rakenteita potilaan pelastamiseksi.",
+        "Onnettomuuden osalliset kuljetettiin Lapin keskussairaalaan Rovaniemelle.",
+        "Nelostie avattiin uudelleen noin kello 15.45."
+      ],
+      "queries": [
+        "liikenneonnettomuus Nelotie Saariselkä tiistai",
+        "Nelotie Saariselkä tie suljettu pelastustyöt",
+        "Lapin keskussairaala onnettomuus Saariselkä"
+      ],
+      "results": [
+        {
+          "title": "Nelostie suljettu Inarissa – Saariselällä nokkakolari | Lapin ...",
+          "url": "https://www.lapinkansa.fi/nelostie-suljettu-inarissa-saariselalla-nokkakolar/13830465",
+          "snippet": "14 hours ago · Valtatie 4 on suljettu Inarissa liikenneonnettomuuden vuoksi. Saariselällä Laanilan eteläpuolella on tapahtunut nokkakolari."
+        },
+        {
+          "title": "Nelostie oli Inarissa puolitoista tuntia poikki onnettomuuden ...",
+          "url": "https://yle.fi/a/74-20260746",
+          "snippet": "Dec 4, 2026 · Nelostie suljettiin raivaustöiden ajaksi Ukonjärven ja Karhunpesäkiven välillä. Suljetun kohdan ympäri ei voitu järjestää kiertotietä. Tie oli lopulta suljettuna noin puolitoista tuntia, kunnes pelastuslaitos sai hinattua ajoneuvon pois. Onnettomuus ei aiheuttanut loukkaantumisia tai suuria aineellisia vahinkoja."
+        },
+        {
+          "title": "Tie 3 on suljettu Peltomäen ja Luovan välillä onnettomuuden ...",
+          "url": "https://yle.fi/a/74-20258578",
+          "snippet": "Nov 23, 2026 · Tie 3 on suljettu Peltomäen ja Luovan välillä onnettomuuden takia Kurikassa Onnettomuuspaikan pelastus- ja raivaustyöt on käynnissä. Kiertotie on käytössä."
+        },
+        {
+          "title": "Liikennetilanne ja ajokeli nyt – kelikamerat Suomessa | TieTutka",
+          "url": "https://tietutka.com/",
+          "snippet": "Suomen liikennetiedotteet, tietyöt, ajokeli tieosuuksittain 0–12 h, tienpinnan lämpötilat ja kelikamerat yhdellä sivulla. Valitse tie tai reitti ja vertaa lähtöaikoja."
+        },
+        {
+          "title": "Nelostie suljettu onnettomuuden vuoksi – IH: Postin ajoneuvo ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/177a08d1-46c1-4f2d-847b-3a38133fed6a",
+          "snippet": "Nov 22, 2024 · Kotimaa Nelostie suljettu onnettomuuden vuoksi – IH: Postin ajoneuvoyhdistelmä kaatunut Tie on suljettu onnettomuuden takia välillä Vahteristo–Lusin liittymä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitettä nokkakolarista Saariselällä Laanilan eteläpuolella sekä tien sulkeutumisesta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää osallisten kuljetetun sairaalaan ja pelastuslaitoksen purkaneen rakenteita potilaan pelastamiseksi. Lähde 2 kuitenkin toteaa nimenomaan, ettei onnettomuus aiheuttanut loukkaantumisia.\n3. **Puutteet:** Lähde 2 tarkentaa sulkeuman sijainnin (Ukonjärven ja Karhunpesäkiven välillä) ja keston (puolitoista tuntia), mitä alkuperäisessä tekstissä ei mainita tarkasti.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 käsittelevät samaa tapahtumaa ja ovat pääpiirteissään yhteneviä, vaikka Lähde 2 on yksityiskohtaisempi. Lähteet 3, 4 ja 5 käsittelevät eri onnettomuuksia tai yleistä liikennetilannetta, eivätkä ne liity tähän tapaukseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain epäluotettava**. Vaikka onnettomuuden perusfaktat täsmäävät, kriittinen ristiriita loukkaantumisten suhteen (sairaalaan kuljetus vs. ei loukkaantumisia) heikentää artikkelin uskottavuutta merkittävästi."
+    }
+  }
+}
