@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kuopion-yliopistollisen-sairaalan-paivystys-ruuhkautunut-2",
+  "title": "Kuopion yliopistollisen sairaalan päivystys ruuhkautunut jatkohoitopaikkojen puutteen vuoksi",
+  "summary": "Pohjois-Savon hyvinvointialue tiedotti tiistaina KYSin päivystyksen ruuhkautumisesta, joka johtuu jatkohoitopaikkojen puutteesta. Päivystys on tarkoitettu vain kiireellisille, äkillisille sairauksille ja vammoille, ja yöaikaan hoidetaan vain potilaita, joiden tila ei kestä seuraavaan aamuun. Hyvinvointialue ohjaa potilaita tekemään oirearvion Omaolo-palvelussa, tutustumaan Terveyskylän itsehoito-ohjeisiin tai ottamaan yhteyttä omaan terveyskeskukseensa. Kiireellisissä tapauksissa tulee soittaa Päivystysapuun (116 117) ja henkeä uhkaavissa hätätilanteissa hätänumeroon 112. Sairauslomatodistuksia kehotetaan hakemaan työterveyshuollosta tai terveyskeskuksesta.",
+  "created_at": "2026-12-29T13:08:51Z",
+  "date": "2026-12-29",
+  "time": "10:26",
+  "published_at": "2026-12-29T10:26:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_02ab9328.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "10:26",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3292058048&src=rss",
+      "text": "Pohjois-Savon hyvinvointialue muistuttaa, että päivystys on kiireellisintä hoitoa tarvitseville potilaille.\nKuuntele juttu\nKuopion yliopistollisen sairaalan päivystys on ruuhkautunut. Pohjois-Savon hyvinvointialue kertoi asiasta tiistaina Facebookissa.\nKYSin päivystyksen ruuhkautuminen johtuu jatkohoitopaikkojen puutteesta.\nHyvinvointialue neuvoo tekemään oirearvion Omaolo-palvelussa ja katsomaan itsehoito-ohjeet Terveyskylästä. Jos oireet pitkittyvät, pyydetään ottamaan yhteyttä omaan terveyskeskukseen. Terveyskeskusten yhteystiedot löytyvät hyvinvointialueen verkkosivuilta.\nAsiakkaita pyydetään myös jättämään vain yksi takaisinsoittopyyntö ja odottamaan yhteydenottoa.\nKiireellisissä tapauksissa pyydetään soittamaan Päivystysapuun numeroon 116 117. Henkeä uhkaavissa hätätilanteissa on soitettava välittömästi hätänumeroon 112.\nKYSin päivystys on tarkoitettu vain äkillisille sairauksille ja vammoille, joiden hoitoa ei voida siirtää ilman tilanteen pahenemista. Yöaikaan hoidetaan vain potilaita, joiden hoitoa ei voi siirtää seuraavaan aamuun terveyden vaarantumatta,\nVälitöntä hoitoa vaativia oireita ovat muun muassa äkilliset halvausoireet, kova rintakipu, voimakas hengenahdistus tai hengitysvaikeus, äkillisesti alkanut kova vatsakipu tai päänsärky, isot vammat ja luunmurtumat, henkeä uhkaava allerginen reaktio tai muu henkeä uhkaava äkillinen sairastuminen.\nHyvinvointialue muistuttaa, että sairauslomatodistukset on haettava työterveyshuollosta tai omasta terveyskeskuksesta.",
+      "original_title": "KYSin päivystyksessä on ruuhkaa – toimi näin (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-29_02ab9328.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää ajankohtaista tietoa ja ohjeita viranomaisen viestinnän perusteella.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää ajankohtaista tietoa ja ohjeita viranomaisen viestinnän perusteella."
+    },
+    "wikipedia": [
+      {
+        "title": "Kuopio University Hospital",
+        "url": "https://en.wikipedia.org/wiki/Kuopio_University_Hospital"
+      },
+      {
+        "title": "Harmonised service of social value",
+        "url": "https://en.wikipedia.org/wiki/Harmonised_service_of_social_value"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion yliopistollisen sairaalan päivystys on ruuhkautunut.",
+        "Pohjois-Savon hyvinvointialue kertoi päivystyksen ruuhkautumisesta tiistaina Facebookissa.",
+        "KYSin päivystyksen ruuhkautuminen johtuu jatkohoitopaikkojen puutteesta.",
+        "KYSin päivystys on tarkoitettu vain äkillisille sairauksille ja vammoille, joiden hoitoa ei voida siirtää tilanteen pahenematta.",
+        "Yöaikaan KYSin päivystyksessä hoidetaan vain potilaita, joiden hoitoa ei voi siirtää seuraavaan aamuun terveyden vaarantumatta."
+      ],
+      "queries": [
+        "Kuopio University Hospital emergency department congestion",
+        "Pohjois-Savo wellbeing services KYS emergency Facebook",
+        "KYS emergency department lack of follow-up care places",
+        "KYS emergency department patient criteria"
+      ],
+      "results": [
+        {
+          "title": "Kuopio International - ️ Attention! Emergency ... - Facebook",
+          "url": "https://www.facebook.com/KuopioInternational/photos/️-attention-emergency-reception-in-kuopio-university-hospital-kys-is-heavily-ove/539605748352474/",
+          "snippet": "Emergency reception in Kuopio University Hospital KYS is heavily overcrowded. Emergency reception serves in the evenings and at weekends also patients of health centers."
+        },
+        {
+          "title": "Emergency department crowding: an overview of reviews ...",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974385/",
+          "snippet": "We aimed to synthesize the current literature of the causes, harms, and measures of crowding in emergency departments around the world. The review is guided by the current PRIOR statement, and involved Pubmed, Medline, and Embase searches for eligible systematic reviews."
+        },
+        {
+          "title": "Emergency department and hospital crowding: causes ...",
+          "url": "https://www.ceemjournal.org/journal/view.php?doi=10.15441/ceem.18.022",
+          "snippet": "Jul 12, 2019 · What is new in the current study This paper discusses the causes of emergency department overcrowding, provides a brief overview of the drastic consequences, and discusses possible cures that have been successfully implemented."
+        },
+        {
+          "title": "Kuopio University Hospital (KUH) - Pshyvinvointialue",
+          "url": "https://pshyvinvointialue.fi/en/our-services/kuopio-university-hospital-kuh/",
+          "snippet": "Find out what to do if you need urgent medical care. Explore our maternity services, find practical information about giving birth and learn more about our family rooms. Find out where to park, how much it costs and what you need to know about parking."
+        },
+        {
+          "title": "Overcrowding in Emergency Department: Causes, Consequences ...",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9498666/",
+          "snippet": "In this review, the main causes and consequences involving this phenomenon were collected, including the effect caused by the SARS-CoV-2 virus in recent years."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee väitettä KYSin päivystyksen ruuhkautumisesta.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa.\n3. **Puutteet:** Muut lähteet eivät vahvista artikkelin yksityiskohtaisia ohjeita (Omaolo, Terveyskylä, 116 117) tai syytä (jatkohoitopaikkojen puute). Lähde 1 mainitsee lisäksi, että päivystys palvelee iltaisin ja viikonloppuisin myös terveyskeskusten potilaita.\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3 ja 5 ovat yleisiä akateemisia katsauksia päivystysruuhkista maailmanlaajuisesti, eivätkä ne liity KYSiin. Lähde 1 ja 4 liittyvät KYSiin, mutta käsittelevät eri asioita.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta paikalliselta uutiselta. Vaikka useimmat annetut lähteet ovat epäolennaisia (yleistutkimuksia), Lähde 1 vahvistaa pääasian (ruuhka). Artikkelin yksityiskohtaiset ohjeet ovat tyypillisiä hyvinvointialueen viestinnälle, vaikka niitä ei tässä lähdeaineistossa erikseen vahvistettu.\n\n**Huomio:** Lähteet 2, 3 ja 5 eivät ole relevantteja tämän uutisen faktantarkistuksen kannalta."
+    }
+  }
+}

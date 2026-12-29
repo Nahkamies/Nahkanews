@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-mtv-n-uutisankkurit-repesivat-nauruun-sanasekoilun",
+  "title": "MTV:n uutisankkurit repesivät nauruun sanasekoilun seurauksena suorassa lähetyksessä",
+  "summary": "MTV:n Kymmenen uutisten suorassa lähetyksessä maanantai-iltana uutisankkuri Jesse Kamras takelteli sanomaan sanan ”chihuahua” kertoessaan Mexico Cityn joulupukiksi pukeutuneista koirista. Sanasekoilu sai sekä Kamrasin että hänen kollegansa Kirsi Alm-Siiran purskahtamaan nauruun, ja tilanne jatkui huvittavalla keskustelulla uutispätkän jälkeen. Artikkelissa mainittiin myös aiempi vastaava kömmähdys, jossa meteorologi Pekka Pouta sekoitti jouluaaton ja juhannusaaton Huomenta Suomen säälähetyksessä.",
+  "created_at": "2026-12-29T13:05:35Z",
+  "date": "2026-12-29",
+  "time": "14:20",
+  "published_at": "2026-12-29T14:20:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-29_3ed3a21f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-29",
+      "time": "14:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292057533&src=rss",
+      "text": "MTV:n uutislähetyksessä huvittava tilanne: Uutisankkurit repesivät nauruun\nMTV:n Kymmenen uutisten suorassa lähetyksessä nähtiin hämmentävä tilanne maanantai-iltana.\nLähetyksen loppukevennyksessä uutisankkuri Jesse Kamras oli kertomassa jouluasuihin pukeutuneista chihuahuoista Mexico Cityn keskustassa.\n– Yli 120 joulupukiksi, tontuiksi ja muiksi joulun hahmoiksi pukeutunutta chihuhahuaahuhahuaa marssi kaupungin keskustassa, Kamras lausui ja nauroi sanojen takeltelulleen.\nKamrasin sanasekoilu sai myös hänen uutisankkurikollegansa Kirsi Alm-Siiran purskahtamaan nauruun. Kamras jatkoi uutisen kertomista, mutta välillä uutisklipin taustalla kuului hänen hihittelyään. Uutispätkän jälkeen Kamras ja Alm-Siira vielä hetken naureskelivat tilanteelle.\n– Sanotaanko 1 700 kertaa se chihuhahuhahu? Sano se, Kamras pyysi huvittuneena kollegaltaan.\n– Oliks se chihuahua? Chihuahua! No niin, näin se menee, kokeilkaa vaikka, Alm-Siira sanoi hymyillen lopuksi.\nMTV:n suorissa lähetyksissä on ennenkin nähty erilaisia kömmähdyksiä. Esimerkiksi hiljattain MTV:n meteorologi Pekka Pouta sekoili sanoissaan Huomenta Suomen säälähetyksessä, kun hän oli kertomassa jouluaaton säästä.\n– Keskiviikko: täältä saapuu sadealue etelään ja sen jämät ovat juhannusaattona tässä... heh, juhannus, jouluaattona tässä Suomen päällä, Pouta sanoi samalla hieman naureskellen virheelleen.",
+      "original_title": "MTV:n uutis­lähetyksessä huvittava tilanne: Uutisankkurit repesivät nauruun (Iltalehti)",
+      "file": "highfiviihde_2026-12-29_3ed3a21f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta tilanteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta tilanteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "MTV",
+        "url": "https://en.wikipedia.org/wiki/MTV"
+      },
+      {
+        "title": "Kymmenen uutiset",
+        "url": "https://en.wikipedia.org/wiki/Kymmenen_uutiset"
+      },
+      {
+        "title": "Masked Singer Suomi",
+        "url": "https://en.wikipedia.org/wiki/Masked_Singer_Suomi"
+      },
+      {
+        "title": "Mexico City",
+        "url": "https://en.wikipedia.org/wiki/Mexico_City"
+      },
+      {
+        "title": "Suurmestari",
+        "url": "https://en.wikipedia.org/wiki/Suurmestari"
+      },
+      {
+        "title": "Huomenta Suomi",
+        "url": "https://en.wikipedia.org/wiki/Huomenta_Suomi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "MTV:n Kymmenen uutisten suorassa lähetyksessä maanantai-iltana uutisankkurit Jesse Kamras ja Kirsi Alm-Siira nauroivat Kamrasin sanasekoilulle.",
+        "Jesse Kamras kertoi uutisessa yli 120 jouluasuihin pukeutuneesta chihuahuasta Mexico Cityn keskustassa.",
+        "Meteorologi Pekka Pouta sekoili sanoissaan Huomenta Suomen sääraportissa kertoessaan jouluaaton säästä.",
+        "Pekka Pouta sanoi erehdyksessä jouluaaton sääennusteen yhteydessä sanan \"juhannusaattona\"."
+      ],
+      "queries": [
+        "Jesse Kamras Kirsi Alm-Siira MTV uutiset nauru",
+        "Mexico City chihuahua Christmas costumes",
+        "Pekka Pouta Huomenta Suomi sääraportti moka",
+        "Pekka Pouta juhannusaatona sääennuste"
+      ],
+      "results": [
+        {
+          "title": "MTV:n uutislähetyksessä huvittava tilanne: Uutisankkurit ...",
+          "url": "https://www.iltalehti.fi/tv-ja-leffat/a/a269c7a5-18b0-4701-8749-2dcd07fa7aa4",
+          "snippet": "13 hours ago · MTV:n Kymmenen uutisten suorassa lähetyksessä nähtiin hämmentävä tilanne maanantai-iltana. Lähetyksen loppukevennyksessä uutisankkuri Jesse Kamras oli kertomassa jouluasuihin pukeutuneista chihuahuoista Mexico Cityn keskustassa. – Yli 120 joulupukiksi, tontuiksi ja muiksi joulun hahmoiksi ..."
+        },
+        {
+          "title": "Kirsi Alm-Siira | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/aihe/kirsi-alm-siira/2890094",
+          "snippet": "Tuoreimmat uutiset ja ajankohtaiset artikkelit aiheesta Kirsi Alm-Siira. Klikkaa MTV Uutisten sivuilla ja lue uusimmat kirjoitukset!"
+        },
+        {
+          "title": "Jesse Kamras: Ylen kisastudiosta MTV:n ankkuriksi",
+          "url": "https://kuopiouutiset.fi/jesse-kamras/",
+          "snippet": "Apr 13, 2026 · Jesse Kamras on MTV Uutisten uutisankkuri ja juontaja, jonka moni tunnistaa Huomenta Suomen arkiaamuista ja Kymmenen uutisten ankkuripöydän takaa. Ennen MTV:tä hän työskenteli pitkään Yleisradiossa sekä suomen- että ruotsinkielisissä ohjelmissa."
+        },
+        {
+          "title": "MTV3 24.3.2010 - uutistenlukija putoaa tuoliltaan kesken ...Linnan juhlat - Jakso 2, Kausi 1 - MTV Katsomo",
+          "url": "https://www.youtube.com/watch?v=dFTYB62k8yM",
+          "snippet": "Mar 24, 2010 · MTV3:n uutislähetys 24.3.2010: uutisankkuri Kirsi Alm-Siira rojahtaa kesken uutislähetyksen tuoliltaan ja repeää nauramaan. Linnan juhlien parhaat palat, mielenkiintoisimmat haastattelut ja näyttävimmät puvut. Juhlavieraita haastattelemassa ja tunnelmia välittämässä Kirsi Alm-Siira, Jesse Kamras ja Maria Nykänen."
+        },
+        {
+          "title": "Linnan juhlat - Jakso 2, Kausi 1 - MTV Katsomo",
+          "url": "https://www.mtv.fi/video/1a246ccaa646b454a492/linnan-juhlat-tahtihetket",
+          "snippet": "Linnan juhlien parhaat palat, mielenkiintoisimmat haastattelut ja näyttävimmät puvut. Juhlavieraita haastattelemassa ja tunnelmia välittämässä Kirsi Alm-Siira, Jesse Kamras ja Maria Nykänen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 1 tukee lähes sanasta sanaan artikkelin kuvauksen Jesse Kamrasin ja Kirsi Alm-Siiran välisestä nauru-tilanteesta Mexico Cityn chihuahua-uutisen yhteydessä. Lähteet 3, 4 ja 5 vahvistavat henkilöiden roolit MTV:n ankkureina.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutokset:** Muissa lähteissä ei mainita Pekka Poutaan liittyvää sääennustevirhettä, joten sitä ei voida vahvistaa tai kumota annettujen lähteiden perusteella.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähde 1 on selvästi alkuperäisen artikkelin esikuva tai sama uutinen. Muut lähteet ovat taustatietoa henkilöistä ja aiemmista tapahtumista.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Sen pääasiallinen väite on täysin linjassa lähteen 1 kanssa, ja mainitut henkilöt ja heidän asemansa MTV:llä on vahvistettu muissa lähteissä. Poutaan liittyvä lisähuomio on todennäköisesti peräisin alkuperäisestä uutislähteestä (Iltalehti), jota ei ole täydellisesti kopioitu vertailulähteisiin."
+    }
+  }
+}

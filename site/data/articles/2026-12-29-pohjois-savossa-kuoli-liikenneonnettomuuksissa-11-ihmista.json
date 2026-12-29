@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-pohjois-savossa-kuoli-liikenneonnettomuuksissa-11-ihmista",
+  "title": "Pohjois-Savossa kuoli liikenneonnettomuuksissa 11 ihmistä tänä vuonna",
+  "summary": "Pohjois-Savon liikennekuolemien määrä on pysynyt samana kuin edellisenä vuonna, ja tänä vuonna on menehtynyt 11 ihmistä. Kuolemien taustasyinä ovat olleet päihteet, mielenterveysongelmat sekä ajovirheet.",
+  "created_at": "2026-12-29T13:07:32Z",
+  "date": "2026-12-29",
+  "time": "12:00",
+  "published_at": "2026-12-29T12:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_f692874a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292054052&src=rss",
+      "text": "Näin kuolonkolarit jakautuivat Pohjois-Savossa tänä vuonna – Päihteet, mielenterveys ja ajovirheet taustasyinä\nPohjois-Savossa kuoli liikenneonnettomuuksissa tänä vuonna yksitoista ihmistä. Se on täsmälleen sama määrä kuin viime vuonna.\nVain tilaajille",
+      "original_title": "Näin kuolonkolarit jakautuivat Pohjois-Savossa tänä vuonna – Päihteet, mielenterveys ja ajovirheet taustasyinä (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-29_f692874a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tilastollista tietoa kuolemantapausten määrästä ja niiden syistä neutraalisti ja faktapohjaisesti.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tilastollista tietoa kuolemantapausten määrästä ja niiden syistä neutraalisti ja faktapohjaisesti."
+    },
+    "wikipedia": [
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      },
+      {
+        "title": "Alviina Alametsä",
+        "url": "https://en.wikipedia.org/wiki/Alviina_Alamets%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pohjois-Savossa kuoli liikenneonnettomuuksissa tänä vuonna yksitoista ihmistä.",
+        "Liikenneonnettomuuksissa kuolleiden määrä Pohjois-Savossa on tänä vuonna sama kuin viime vuonna."
+      ],
+      "queries": [
+        "liikenneonnettomuuksissa kuolleet Pohjois-Savo 2024",
+        "Pohjois-Savo liikenneonnettomuuksien kuolleisuus vertailu 2023 2024"
+      ],
+      "results": [
+        {
+          "title": "Itä-Suomen liikenneturvallisuuskatsaus 2024 (Pohjois-Savo, Pohjois ...",
+          "url": "https://www.sttinfo.fi/tiedote/70800754/ita-suomen-liikenneturvallisuuskatsaus-2024-pohjois-savo-pohjois-karjala-etela-savo?lang=fi",
+          "snippet": "Pohjois-Savon ELY-keskus Itä-Suomen tieliikenteessä menehtyi vuonna 2024 yhteensä 25 henkilöä. Liikennekuolemista 12 tapahtui Etelä-Savossa, kolme Pohjois-Karjalassa ja kymmenen Pohjois-Savossa. Kuolleiden määrä kasvoi viidellä vuoteen 2023 verrattuna. Loukkaantuneita oli Tilastokeskuksen mukaan marraskuun loppuun mennessä 324."
+        },
+        {
+          "title": "Jo kymmenen ihmistä menehtynyt liikenneonnettomuuksissa tänä vuonna ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/7974774",
+          "snippet": "Jo kymmenen ihmistä menehtynyt liikenneonnettomuuksissa tänä vuonna Pohjois- Savossa Kuopiossa tammikuussa kuoli yksi ihminen nokkakolarissa Suonenjoentiellä."
+        },
+        {
+          "title": "OTI-Päihderaportti 2024 - Liikennevakuutuskeskus",
+          "url": "https://www.lvk.fi/document/551159/00D93F3E8A11D4285C3D28CD9BEE7DE17FD1C71DFA770EE4647E0D06C64859D4",
+          "snippet": "OTI 2024 17 18 19 20 21 2023 Polkupyöräilijät amissa liikenneonnettomuuksissa kuolleet jalankulkijat ja polkupyöräilijät. tuttamissa liikenneonnettomuuksissa kuolleet ialankulkiiat ia polkupväräili- 016 2017 2018 2019 2020 2021 2022 Kuolleet yhteensä 0 0 0 1 0 2 0 10 0 1 0 0 3 2 0 7 0 1 0 1 3 4 0 17"
+        },
+        {
+          "title": "Liikennekuolemat: Vuosi 2024 on tähän mennessä ollut lasten ja nuorten ...",
+          "url": "https://autotoday.fi/liikennekuolemat-vuosi-2024-on-tahan-mennessa-ollut-lasten-ja-nuorten-osalta-edellista-synkempi/",
+          "snippet": "Vuosi 2024 on tähän mennessä ollut lasten ja nuorten osalta edellistä synkempi. Tammi-elokuussa 2024 tieliikenneonnettomuuksissa menehtyi 11 jalankulkijaa ja 12 polkupyöräilijää."
+        },
+        {
+          "title": "Tieliikenteessä kuolleet ja loukkaantuneet maakunnittain",
+          "url": "https://tieto.traficom.fi/fi/tilastot/tieliikenteessa-kuolleet-ja-loukkaantuneet-maakunnittain",
+          "snippet": "Sivulla esitetään tilastoja ja karttoja tieliikenteessä kuolleiden ja loukkaantuneiden määrästä maakunnittain absoluuttisina lukuina ja suhteessa maakunnan väestöön. Tilastoa päivitetään kerran vuodessa. Tiedon tuottamisesta vastaa Liikenne- ja viestintävirasto Traficom."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tukea saavat väittämät:** Mikään väittämä ei saa täyttä tukea lähteistä. Lähde 2 mainitsee kymmenen kuoleman, mikä on lähellä artikkelin lukua 11.\n2. **Ristiriidat:** Artikkeli väittää kuolleiden määräksi 11 ja toteaa määrän olevan sama kuin viime vuonna. Lähde 1 kuitenkin ilmoittaa kuolleiden määräksi Pohjois-Savossa 10 ja toteaa kuolleiden määrän kasvaneen Itä-Suomessa vuoteen 2023 verrattuna.\n3. **Puuttuvat tiedot:** Artikkeli mainitsee päihteet, mielenterveyden ja ajovirheet syinä, mutta mikään annetuista lähteistä ei vahvista näitä syitä tai anna niistä yksityiskohtia. Lähde 1 mainitsee myös loukkaantuneiden määrän (324), jota artikkelissa ei käsitellä.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat yhteneviä Pohjois-Savon kuolleiden määrän (10) suhteen. Muut lähteet (3, 4, 5) käsittelevät eri aiheita tai yleistilastoja eivätkä anna vertailukelpoista tietoa Pohjois-Savon vuoden 2024 kuolinkolaritilastoista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Sen lukuarvot ovat ristiriidassa virallisen tuntuisen katsauksen (Lähde 1) kanssa, eikä sen väittämiä syistä voida varmistaa annetuista lähteistä."
+    }
+  }
+}
