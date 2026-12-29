@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-astronautit-vaihtoivat-onnistuneesti-kansainvalisen",
+  "title": "Astronautit vaihtoivat onnistuneesti kansainvälisen avaruusaseman ISS:n jäähdytyspumpun",
+  "summary": "Kansainvälisen avaruusaseman ISS astronautit vaihtoivat onnistuneesti rikkoutuneen jäähdytyspumpun kolmannella avaruuskävelyllä. Pumppu oli rikkoutunut 21. joulukuuta, ja Nasa vahvisti tiistaina, että uusi moduuli toimii nyt oikein. Kyseessä oli aseman historian 289. avaruuskävely, jolla on rakennettu, parannettu tai korjattu asemalla.",
+  "created_at": "2026-12-29T18:03:55Z",
+  "date": "2026-12-29",
+  "time": "19:50",
+  "published_at": "2026-12-29T19:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_f7fbde2d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "19:50",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292139744&src=rss",
+      "text": "Astronautit vaihtoivat onnistuneesti kansainvälisen avaruusaseman ISS:n jäähdytyspumpun, kertoo Yhdysvaltain avaruushallinto Nasa.\nHoustonin lennonjohto kertoi tiistaina astronauteille, että heidän vaihtamansa jäähdytyspumppu toimii.\nYhdysvaltain avaruushallinto kertoi astronauttien tekevän avaruuskävelyn pumpun vaihdon vuoksi kolmannen kerran.\nAvaruusaseman toisen jäähdytysjärjestelmän pumppu rikkoutui 21. joulukuuta. Astronautit olivat jo tehneet kaksi avaruuskävelyä pumpun korjaamiseksi, mutta Nasan mukaan vaihtopumppumoduulin asennus vaati vielä kolmannen käynnin aseman ulkopuolella.\nKyseessä oli 289. avaruuskävely, jolla on rakennettu, parannettu tai korjattu Kansainvälistä avaruusasemaa.\nLähde: AFP, Reuters",
+      "original_title": "Astronautit vaihtoivat kansainvälisen avaruusaseman jäähdytyspumpun (Yle)",
+      "file": "highfiulkomaat_2026-12-29_f7fbde2d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumasta ja se perustuu suoraan uutistoimistojen lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumasta ja se perustuu suoraan uutistoimistojen lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "International Space Station",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+      },
+      {
+        "title": "NASA",
+        "url": "https://en.wikipedia.org/wiki/NASA"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Astronautit vaihtoivat Kansainvälisen avaruusaseman (ISS) jäähdytyspumpun.",
+        "Houstonin lennonjohto vahvisti tiistaina, että vaihdettu jäähdytyspumppu toimii.",
+        "Pumpun vaihto vaati yhteensä kolme avaruuskävelyä.",
+        "Avaruusaseman toisen jäähdytysjärjestelmän pumppu rikkoutui 21. joulukuuta.",
+        "Kyseessä oli 289. ISS:n rakentamiseen, parantamiseen tai korjaamiseen käytetty avaruuskävely."
+      ],
+      "queries": [
+        "ISS cooling pump replacement",
+        "Houston mission control ISS cooling pump status",
+        "ISS cooling pump replacement spacewalks",
+        "ISS cooling system pump failure December 21",
+        "289th ISS spacewalk construction repair"
+      ],
+      "results": [
+        {
+          "title": "NASA Troubleshooting Space Station Thermal System Issue",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+          "snippet": "Dec 22, 2026 · At approximately 8:30 a.m. CST Monday, the affected loop, known as cooling Loop B, unexpectedly shut down. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally."
+        },
+        {
+          "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+          "snippet": "5 days ago · NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:22 a.m. EST outside the International Space Station to begin replacing a failed pump module on one of the space station’s external cooling loops. Live coverage is streaming on multiple platforms. Learn where to watch online:"
+        },
+        {
+          "title": "NASA Investigates ISS Cooling System Failure After Pump ...",
+          "url": "https://www.techtimes.com/articles/332869/20261222/nasa-investigates-iss-cooling-system-failure-after-pump-malfunction.htm",
+          "snippet": "Dec 22, 2026 · NASA confirmed that Cooling Loop B stopped operating, prompting flight controllers to reduce the station's cooling demands and transfer additional loads to the remaining functional system...."
+        },
+        {
+          "title": "NASA Sets Spacewalks to Fix Failed ISS Cooling Loop",
+          "url": "https://nasawatch.com/2026/12/23/nasa-spacewalks-iss-cooling-loop-pump/",
+          "snippet": "6 days ago · The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. The advisory says restoring both loops provides “critical redundancy for safe operations.”"
+        },
+        {
+          "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling ...",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+          "snippet": "5 days ago · Efforts by Mission Control to restart the B-side ammonia coolant pump were unsuccessful, which led to the decision to schedule the spacewalks to replace the hardware. \"Restoring both loops..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että ISS:n jäähdytysjärjestelmän pumppu (Loop B) rikkoutui ja NASA järjesti avaruuskävelyjä sen vaihtamiseksi.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää pumpun vaihdon tapahtuneen onnistuneesti ja Houstonin vahvistaneen toimivuuden. Verkkolähteet (Lähde 2 ja 5) ovat kuitenkin tuoreempia (5–6 päivää sitten) ja kuvaavat vasta prosessin alkua tai suunnittelua, eivät lopputulosta. Lisäksi artikkelin mainitsema päivämäärä 21. joulukuuta on lähteiden (22. joulukuuta) mukaan hieman eri.\n3. **Puuttuvat tiedot:** Lähteissä mainitaan tarkemmat yksityiskohdat, kuten kyseessä olevan ammoniakkipumpun, Loop B:n, sekä osallistuvat astronautit (Anil Menon ja Joshua Kutryk).\n4. **Lähteiden yhteneväisyys:** Verkkolähteet ovat keskenään johdonmukaisia ja tukevat toisiaan tapahtumien kulusta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava tai ennakoiva**. Se esittää pumpun vaihdon jo valmistuneena ja onnistuneena, kun taas tuoreimmat lähteet kertovat operaation olevan vielä käynnissä tai vasta alkamassa. Artikkeli saattaa perustua väärinymmärrettyyn tiedotteeseen tai se on kirjoitettu ennen prosessin todellista päättymistä."
+    }
+  }
+}

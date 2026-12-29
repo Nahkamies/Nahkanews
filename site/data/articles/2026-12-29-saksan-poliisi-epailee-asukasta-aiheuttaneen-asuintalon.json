@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-saksan-poliisi-epailee-asukasta-aiheuttaneen-asuintalon",
+  "title": "Saksan poliisi epäilee asukasta aiheuttaneen asuintalon romahduksen Leverkusenissa",
+  "summary": "Länsi-Saksan Leverkusenissa tapahtunut nelikerroksisen asuintalon räjähdys ja romahdus maanantaiaamuna on vaatinut vähintään kaksi ihmishenkeä, ja kuusi henkilöä on edelleen kadoksissa. Poliisi epäilee 56-vuotiasta asukasta räjähdyksen aiheuttaneeksi; mies on tällä hetkellä vakavasti loukkaantuneena sairaalassa. Tutkinnassa hyödynnetään takavarikoituja elektronisia laitteita sekä videokuvaa, jossa näkyy tulen hehkua ennen romahdusta. Satojen pelastajien työtä raunioilla vaikeuttaa asbesti, ja kaupungin pormestari Stefan Hebbel on määrännyt suruliputuksen.",
+  "created_at": "2026-12-29T18:10:44Z",
+  "date": "2026-12-29",
+  "time": "19:05",
+  "published_at": "2026-12-29T19:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_9102f35c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "19:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292128852&src=rss",
+      "text": "Saksan poliisi epäilee, että nelikerroksisen asuintalon asukas saattoi aiheuttaa räjähdyksen, jonka jälkeen talo romahti Leverkusenissa Länsi-Saksassa. Poliisi kertoi epäilystä tiistaina.\nAinakin kaksi ihmistä kuoli varhain maanantaina tapahtuneessa räjähdyksessä ja romahduksessa. Pelastajat etsivät yhä kuutta kadonnutta raunioista. Kolme ihmistä pelastettiin ja vietiin sairaalaan, ja yksi pääsi raunioista omin avuin.\nRomahduksen syytä tutkitaan. Paikallisten asukkaiden mukaan ennen romahdusta kuului räjähdys.\nKölnin poliisi epäilee, että yksi talon asukkaista oli osallisena tapahtumiin. Epäilty on 56-vuotias mies, joka loukkaantui romahduksessa vakavasti. Hän on sairaalassa, eikä häntä ole vielä voitu kuulustella.\nPoliisi on tutkinut hänen ajoneuvonsa ja ottanut talteen matkapuhelimen ja tabletin, joiden uskotaan kuuluvan hänelle. Tutkijat käyvät läpi myös videokuvaa, jossa talon sisällä kerrotaan näkyvän tulen hehkua hieman ennen romahdusta.\nPelastustyöt jatkuivat tiistaina satojen työntekijöiden voimin. Raunioista löytynyt asbesti vaikeuttaa työtä ja pakottaa pelastajat käyttämään suojamaskeja\nReinin varrella Kölnin ja Düsseldorfin välissä sijaitsevan Leverkusenin pormestari Stefan Hebbel on määrännyt suruliputuksen.\nLähde: AFP",
+      "original_title": "Saksan poliisi epäilee asukkaan aiheuttaneen taloromahduksen (Yle)",
+      "file": "highfiulkomaat_2026-12-29_9102f35c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimisto AFP:n tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimisto AFP:n tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Leverkusen",
+        "url": "https://en.wikipedia.org/wiki/Leverkusen"
+      },
+      {
+        "title": "Stefan Zweig",
+        "url": "https://en.wikipedia.org/wiki/Stefan_Zweig"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Leverkusenissa tapahtunut räjähdys aiheutti nelikerroksisen asuintalon romahduksen maanantaina.",
+        "Räjähdyksessä ja romahduksessa kuoli ainakin kaksi ihmistä.",
+        "Poliisi epäilee 56-vuotiasta miestä, talon asukasta, räjähdyksen aiheuttaneeksi.",
+        "Poliisi on ottanut talteen epäillyn ajoneuvon, matkapuhelimen ja tabletin.",
+        "Pelastustyötä vaikeuttaa raunioista löytynyt asbesti."
+      ],
+      "queries": [
+        "Leverkusen explosion residential building collapse Monday",
+        "Leverkusen explosion death toll",
+        "Leverkusen explosion suspect 56-year-old man",
+        "Leverkusen explosion police evidence vehicle phone tablet",
+        "Leverkusen building collapse asbestos rescue operations"
+      ],
+      "results": [
+        {
+          "title": "Hauseinsturz Leverkusen: Ermittlungen gegen 56-Jährigen",
+          "url": "https://www1.wdr.de/nrw/hauseinsturz-leverkusen-alkenrath-explosion-ursache-100.html",
+          "snippet": "18 hours ago · In Leverkusen werden in dem eingestürzten Haus noch sechs Bewohner vermisst. Gegen einen 56-Jährigen wird ermittelt."
+        },
+        {
+          "title": "Authorities suspect 56-year-old man in Leverkusen apartment ...",
+          "url": "https://today.rtl.lu/news/world/authorities-suspect-56-year-old-man-in-leverkusen-apartment-disaster-2072170650",
+          "snippet": "18 hours ago · Emergency teams in Leverkusen, Germany, are continuing their search for survivors after a four-storey apartment building collapsed overnight, with investigators focusing on a 56-year-old man as the possible perpetrator."
+        },
+        {
+          "title": "German police suspect deliberate blast after deadly building ...",
+          "url": "https://www.yahoo.com/news/world/articles/german-rescuers-race-six-rubble-072203436.html?fr=sycsrp_catchall",
+          "snippet": "1 hour ago · LEVERKUSEN, Germany, Dec 29 () - An explosion that brought down a residential building in the western German city of Leverkusen, killing two people and leaving six missing, may have been ..."
+        },
+        {
+          "title": "German police suspect deliberate blast after deadly building ...",
+          "url": "https://www.reuters.com/business/media-telecom/german-rescuers-race-find-six-rubble-collapsed-building-2026-12-29/",
+          "snippet": "1 hour ago · An explosion that brought down a residential building in the western German city of Leverkusen, killing two people and leaving six missing, may have been deliberately caused by a resident ..."
+        },
+        {
+          "title": "Explosion à Leverkusen : un Allemand de 56 ans suspecté d ...",
+          "url": "https://www.20min.ch/fr/story/allemagne-effondrement-d-un-immeuble-un-suspect-identifie-103693794",
+          "snippet": "18 hours ago · L'homme, un Allemand de 56 ans, soupçonné d'avoir provoqué l'explosion à l'origine de l'écroulement du bâtiment, se trouve actuellement à l'hôpital."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat nelikerroksisen talon romahduksen Leverkusenissa, räjähdyksen, kaksi kuollutta, kuusi kadonnutta sekä epäillyn 56-vuotiaan miehen, joka on sairaalassa.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin annetut katkelmat. Se mainitsee tarkemmin pelastetut henkilöt, takavarikoidut laitteet, videokuvan tulen hehkusta, asbestin ja pormestarin suruliputuksen. Nämä tiedot eivät esiinny lyhyissä katkelmissa, mutta eivät myöskään ole niiden vastaisia.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään täysin yhteneväisiä keskeisten faktojen (paikka, uhrit, epäilty) suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtainen uutinen, jonka pääkohdat on vahvistettu useista eri kielisistä lähteistä. Se on todennäköisesti kooste laajemmasta AFP-uutisesta, josta muut lähteet ovat poiminut vain tiivistelmät."
+    }
+  }
+}
