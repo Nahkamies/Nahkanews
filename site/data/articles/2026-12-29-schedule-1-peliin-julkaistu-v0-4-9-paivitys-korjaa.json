@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-schedule-1-peliin-julkaistu-v0-4-9-paivitys-korjaa",
+  "title": "Schedule 1 -peliin julkaistu v0.4.9-päivitys korjaa teknisiä virheitä ja tuo visuaalisia parannuksia",
+  "summary": "TVGS on julkaissut huumeidenmyyntiä simuloivan Schedule 1 -pelin v0.4.9-päivityksen, joka on pelin viimeinen korjauspäivitys vuonna 2026. Päivitys korjaa useita muistivuotoja, jotka vaikuttivat pitkiin pelisessioihin, sekä muuttaa ulkonaliikkumiskielon jälkeistä respawn-mekaniikkaa siten, että pelaajat ilmestyvät nyt lähimpään omaan kiinteistöönsä. Lisäksi päivitys tuo peliin merkittäviä grafiikkaparannuksia, kuten uuden ympäristövalaistuksen ja 3D-malleja sekä jouluisen teeman päävalikkoon. Vuoden 2027 suunnitelmissa on keskittyä kartan laajentamiseen ja uusien pelimekaniikkojen lisäämiseen. Maaliskuussa 2025 Steam Early Accessissa julkaistu peli on ollut kaupallinen menestys ja laajentunut vuoden 2026 aikana myös Xbox-alustoille.",
+  "created_at": "2026-12-29T09:12:43Z",
+  "date": "2026-12-29",
+  "time": "08:55",
+  "published_at": "2026-12-29T08:55:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-29_211f2e9b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-29",
+      "time": "08:55",
+      "url": "https://high.fi/rd.cfm?rid=1051&sid=3292008200&src=rss",
+      "text": "TVGS on julkaissut Schedule 1:n v0.4.9-päivityksen, joka on huumeidenmyyntiä simuloivan pelin viimeinen vuoden 2026 korjauspäivitys, ja sen vähemmän silmiinpistävät muutokset merkitsevät pitkille pelisessioille enemmän kuin otsikon visuaaliset parannukset. Koko changelogin, jonka Game Rant on litteroinut, mukaan päivitys korjaa useita muistivuotoja, jotka kasvoivat sitä pidempää, mitä pidempään peli oli jätetty päälle, mukana myös respawn-muutos ulkonaliikkumiskielolle ja sesonkisisältöä.\nMuistivuodot ja ulkonaliikkumiskiellon respawnit korjattu\nTVGS kertoo korjanneensa useita muistivuotoja, jotka saivat pelin muistinkäytön kasvamaan pelisessioiden aikana, korjaus jota pitkät PC-sessiot huomaavat eniten. Myös ulkonaliikkumiskielon jälkeiset respawnit ovat muuttuneet: ulkonaliikkumisessa kiinni jääneet pelaajat ilmaantuvat nyt lähimpään omistamaansa kiinteistöön eivätkä sen kiinteistön kohdalle, jossa he viimeksi kävivät, mikä voi säästää pitkän kävelymatkan kotiin.\nPäivitys v0.4.9 lisää myös jouluisen pääteeman ja joulukoristeet päävalikkoon, joten sesonkikoreudet pitäisi olla pelaajien nähtävissä jo lomakaudella.\nVisuaalinen työ on otsikkotason muutosten kärjessä\nPäivityksen otsikkoominaisuudet ovat grafiikkaparannuksia: screen-space-reflektiot, laadukkaampi ambient occlusion -tila (GTAO), sumuvarjot, uusi sisätilojen ympäristövalaistus, auringon ja kuun sumuhajonta sekä joukko uusia 3D-malleja pelin maailmaan.\nTVGS kirjoitti päivitysmuistiinpanoissaan, että vuosi 2026 oli ollut Schedule 1:n kohdalla vähemmän glamouria tarjoavaa, tasaista huoltotyötä, joka on kattanut \"ohjaintuen, lokalisoinnin, optimoinnin, refaktoroinnin jne.\" Vuodelle 2027 suunnitelma kääntyy kohti \"kartan laajentamista ja uusien NPC:iden, kiinteistöjen, liikkeiden ja pelimekaniikan ominaisuuksien lisäämistä\".\nSchedule 1 julkaistiin Steam Early Accessissa maaliskuussa 2025 ja se nousi huippuunsa 459 075 yhtäaikaisen Steam-pelaajan lukemassa julkaisujuoksunsa aikana tuottaen yli 125 miljoonaa dollaria ensimmäisen kolmen kuukauden aikana. TVGS, joka kasvoi yksinkehittäjä Tyleristä pieneksi tiimiksi, toi pelin myös Xbox Series X|S:lle ja Xbox Game Passiin vuoden 2026 aikana. Steam-sivu kertoo edelleen, että Early Access kestää \"arviolta 2–3 vuotta\", joten täyttä 1.0-julkaisua ei ole vielä ajoitettu.",
+      "original_title": "Schedule 1:n v0.4.9-päivitys korjaa muistivuodot ja ulkonaliikkumiskielon jälkeiset respawnaukset (Gamereactor / Pelit)",
+      "file": "highfilifestyle_2026-12-29_211f2e9b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti pelipäivityksen sisällöstä ja kehittäjän tiedotteesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti pelipäivityksen sisällöstä ja kehittäjän tiedotteesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Schedule 1",
+        "url": "https://en.wikipedia.org/wiki/Schedule_1"
+      },
+      {
+        "title": "Schedule I (video game)",
+        "url": "https://en.wikipedia.org/wiki/Schedule_I_(video_game)"
+      },
+      {
+        "title": "Game Rant",
+        "url": "https://en.wikipedia.org/wiki/Game_Rant"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "TVGS on julkaissut Schedule 1 -pelin v0.4.9-päivityksen.",
+        "Päivitys korjaa useita muistivuotoja, jotka kasvattivat pelin muistinkäyttöä pelisessioiden aikana.",
+        "Ulkonaliikkumiskielon jälkeinen respawn on muutettu siten, että pelaajat ilmaantuvat nyt lähimpään omistamaansa kiinteistöön.",
+        "Päivitys lisää peliin grafiikkaparannuksia, kuten screen-space-reflektiot, GTAO-ambient occlusionin ja uuden sisätilojen ympäristövalaistuksen.",
+        "Päivitys lisää päävalikkoon jouluisen pääteeman ja joulukoristeet."
+      ],
+      "queries": [
+        "TVGS Schedule 1 v0.4.9 update",
+        "Schedule 1 game memory leak fixes",
+        "Schedule 1 game respawn mechanics update",
+        "Schedule 1 v0.4.9 graphics improvements",
+        "Schedule 1 game Christmas theme update"
+      ],
+      "results": [
+        {
+          "title": "Schedule 1 Gets Huge Visual Upgrade Update After Nearly Two Years",
+          "url": "https://gamerant.com/schedule-1-visual-upgrade-update-patch-notes/",
+          "snippet": "TVGS has released the full patch notes for Schedule 1 's v0.4.9 update, which is the final update of the year for the game. The headline features here are some big visual upgrades, including the ..."
+        },
+        {
+          "title": "v0.4.9: Visual Upgrade · Schedule I update for 27 December 2026",
+          "url": "https://steamdb.info/patchnotes/27661134/",
+          "snippet": "Hey everyone,Merry Christmas and Happy New Year! In this final update for 2026 we're bringing some visual improvements to the game. We've implemented several new graphical features and replaced a few art assets to make Schedule I prettier and more…"
+        },
+        {
+          "title": "Schedule 1 v0.4.9 update: visual overhaul and 2027 plans",
+          "url": "https://gamerhub.co.uk/schedule-1-v0-4-9-visual-upgrade-xbox/",
+          "snippet": "TVGS has shipped Schedule 1's v0.4.9 update, the final patch of 2026. As first reported by Game Rant, it arrives after the game's recent debut on Xbox Series X|S and arrival on Xbox Game Pass."
+        },
+        {
+          "title": "Schedule I Patches and Updates · SteamDB",
+          "url": "https://steamdb.info/app/3164500/patchnotes/",
+          "snippet": "Curated patch notes for Schedule I on Steam. Updates and changelogs."
+        },
+        {
+          "title": "Schedule I - Steam Community",
+          "url": "https://steamcommunity.com/app/3164500/allnews/",
+          "snippet": "In other news, TVGS has brought on a new technical artist, Roald, who created nearly all of the art for this update. He's hugely talented and is going to be essential in getting Schedule I looking and running as well as possible."
+        }
+      ],
+      "comparison": "Vertailu epäonnistui."
+    }
+  }
+}

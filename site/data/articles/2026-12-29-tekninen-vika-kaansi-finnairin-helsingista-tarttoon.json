@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-tekninen-vika-kaansi-finnairin-helsingista-tarttoon",
+  "title": "Tekninen vika käänsi Finnairin Helsingistä Tarttoon olleen lennon takaisin",
+  "summary": "Finnairin lento AY1045 Helsingistä Viron Tarttoon joutui kääntymään takaisin Helsinki-Vantaalle tiistain vastaisena yönä, vaikka kone oli jo saapunut määränpäähänsä liepeille. Syynä oli tekninen vika, joka ei vaarantanut turvallisuutta, mutta vaati huoltoa, jota ei ollut saatavilla Tarton lentoasemalla. Kone laskeutui Helsinkiin noin kello 02.00, ja lennolla olleet 36 matkustajaa majoitettiin hotelliin. Matkustajat pääsevät seuraavalla lennolla Tarttoon tiistaina kello 13.00.",
+  "created_at": "2026-12-29T09:11:04Z",
+  "date": "2026-12-29",
+  "time": "10:05",
+  "published_at": "2026-12-29T10:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-29_6d19e5e3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-29",
+      "time": "10:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3291994733&src=rss",
+      "text": "Finnairin lento kääntyi takaisin, vaikka kone oli melkein perillä\nFinnairin lento AY1045 Helsingistä Viron Tarttoon joutui kääntymään takaisin, vaikka lento oli saapunut Tarton lentoaseman liepeille tiistain vastaisena yönä.\nRiikka Rytilahti Finnairin viestinnästä selventää, että tilanne aiheutui koneessa havaitusta teknisestä viasta.\n– Vika vaati huoltoa, mutta se ei vaarantanut turvallisuutta, Rytilahti sanoo.\nFinnair ei tarkenna, minkälainen tekninen vika oli kyseessä.\n– Helsinki-Vantaalla oli paras mahdollisuus huoltaa kone. Samanlaisia mahdollisuuksia ei ole Tarton kentällä. Siksi tehtiin päätös käännyttää lento takaisin, Rytilahti selventää.\nLento laskeutui lopulta takaisin Helsinki-Vantaalle noin kello kahden jälkeen aamuyöllä.\nLennolla oli kyydissä 36 matkustajaa. Finnair majoitti matkustajat hotellissa. He pääsevät seuraavalle Tarttoon lähtevälle lennolle tiistaina kello 13.\nAsiasta uutisoi ensimmäisenä Ilta-Sanomat.\nLentoliikennettä Suomen ja Viron välillä on haitannut vuodesta 2022 lähtien GPS-häirintä, joka johtuu Venäjän Ukrainassa käymästä hyökkäyssodasta. Iltalehti on uutisoinut useista tapauksista, joissa Finnair on joutunut viivästyttämään tai perumaan lentoja GPS-häirinnän takia.",
+      "original_title": "Finnairin lento kääntyi takaisin, vaikka kone oli melkein perillä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-29_6d19e5e3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä tapahtumasta tukeutuen lentoyhtiön viralliseen viestintään.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä tapahtumasta tukeutuen lentoyhtiön viralliseen viestintään."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnair",
+        "url": "https://en.wikipedia.org/wiki/Finnair"
+      },
+      {
+        "title": "Helsinki Airport",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Airport"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Finnairin lento AY1045 Helsingistä Tarttoon kääntyi takaisin Helsinkiin tiistain vastaisena yönä.",
+        "Lennon kääntymisen syynä oli koneessa havaittu tekninen vika.",
+        "Lento laskeutui Helsinki-Vantaalle noin kello 02.00 aamuyöllä.",
+        "Lennolla oli kyydissä 36 matkustajaa.",
+        "Finnair majoitti matkustajat hotelliin ja siirsi heidät tiistain klo 13 lennolle."
+      ],
+      "queries": [
+        "Finnair AY1045 Helsinki Tartu return flight",
+        "Finnair AY1045 technical fault",
+        "Finnair flight AY1045 Helsinki-Vantaa landing time"
+      ],
+      "results": [
+        {
+          "title": "Finnair AY1045 flight tracking and history | Flightradar24",
+          "url": "https://www.flightradar24.com/data/flights/ay1045",
+          "snippet": "AY1045 is a flight operated by Finnair (AY) (FIN). In the last seven days, it was flown from Helsinki (HEL) to Tartu (TAY) with an average flight time of 42min, typically arriving 15 minutes late."
+        },
+        {
+          "title": "AY1045 (FIN1045) Finnair Flight Tracking and History 07-May-2026 (HEL ...",
+          "url": "https://www.flightaware.com/live/flight/FIN1045/history/20260506/2102Z/EFHK/EETU",
+          "snippet": "Flight status, tracking, and historical data for Finnair 1045 (AY1045/FIN1045) 07-May-2026 (HEL / EFHK-TAY / EETU) including scheduled, estimated, and actual departure and arrival times."
+        },
+        {
+          "title": "AY1045 Flight Status Finnair: Helsinki to Tartu (FIN1045) - Airportia",
+          "url": "https://www.airportia.com/flights/ay1045/helsinki/tartu/",
+          "snippet": "Finnair AY1045 Helsinki (HEL) to Tartu (TAY): flies Mon, Tue, Wed, scheduled 50 min. Live status, delays and compensation."
+        },
+        {
+          "title": "AY1045 Finnair Flight Status & Tracker | Helsinki - Tartu",
+          "url": "https://www.flightinformation.com/AY1045-HEL-TAY",
+          "snippet": "Live status, history, and tracking for AY1045 (Finnair) from Helsinki to Tartu. See delays, gates, terminal history, aircraft type, and recent flights."
+        },
+        {
+          "title": "AY1045 Flight Status · Helsinki → Tartu - Aviability",
+          "url": "https://aviability.com/en/flight/ay1045-finnair/hel-tay",
+          "snippet": "AY1045 Helsinki - Tartu Flight status for Finnair flight AY1045 from Helsinki to Tartu For today's Finnair flight AY1045, the published schedule lists departure from Helsinki (HEL), Terminal 2, at 00:20 and arrival at Tartu (TAY) at 01:10. The planned duration is 50 min, and the scheduled aircraft type is ATR 72. Codeshare flights: AF4630 ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tuki:** Lähteet vahvistavat, että Finnair operoi lentoa AY1045 reitillä Helsinki–Tartu (Lähteet 1–5).\n2. **Ristiriidat:** Lähteissä ei ole tietoa kyseisestä välikohtauksesta, teknisestä viasta, kääntymisestä takaisin tai matkustajien majoituksesta. Mitään väitettä ei voida siis vahvistaa tai kumota annettujen lähteiden perusteella.\n3. **Puutteet:** Alkuperäinen artikkeli kertoo yksityiskohtaisen uutistapahtuman, kun taas lähteet ovat vain yleisiä lentoseurantasivustoja, jotka listaavat reittitiedot ja aikataulut.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki vahvistavat lennon numeron, reitin ja operoijan.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden avulla. Lähteet ovat teknisiä tietokantoja, eivät uutisartikkeleita, joten ne eivät sisällä tietoa yksittäisistä poikkeustilanteista. Artikkeli viittaa kuitenkin Iltalehteen ja Ilta-Sanomiin, jotka ovat perinteisiä uutislähteitä, mutta niitä ei ole tässä vertailussa mukana.\n\n**Johtopäätös:** Annetut lähteet eivät riitä artikkelin luotettavuuden arvioimiseen, sillä ne eivät käsittele uutisen aihetta."
+    }
+  }
+}

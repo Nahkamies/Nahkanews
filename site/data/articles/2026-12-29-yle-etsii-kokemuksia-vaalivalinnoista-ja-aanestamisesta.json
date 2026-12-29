@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-yle-etsii-kokemuksia-vaalivalinnoista-ja-aanestamisesta",
+  "title": "Yle etsii kokemuksia vaalivalinnoista ja äänestämisestä vaikuttavista sosiaalisista tekijöistä",
+  "summary": "Yle hakee haastateltavia ja kokemuksia siitä, keskustellaanko perheissä ja ystäväpiireissä vaalivalinnoista vai vaietaanko niistä. Taustana on Helsingin yliopiston väitöstutkimus, jonka mukaan läheisillä on merkittävä rooli ehdokkaan valinnassa, erityisesti jos ehdokas on tuttu tai äänestäjä samaistuu vahvasti puolueeseen. Pyyntö liittyy tuleviin 18. huhtikuuta 2027 järjestettäviin eduskuntavaaleihin ja vaalisalaisuuden merkitykseen yksilön valinnoissa.",
+  "created_at": "2026-12-29T09:06:14Z",
+  "date": "2026-12-29",
+  "time": "10:40",
+  "published_at": "2026-12-29T10:40:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-29_b0a69e2c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-29",
+      "time": "10:40",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292004511&src=rss",
+      "text": "Eduskuntavaalit järjestetään sunnuntaina 18. huhtikuuta 2027.\nLäheiset nousevat merkittävään rooliin vaaliehdokkaan valinnassa, kertoo Helsingin yliopiston väitöstutkimus. Ehdokasvalinta on helppoa erityisesti, jos ehdokas on äänestäjälle henkilökohtaisesti tai perheen kautta tuttu tai jos äänestäjä samaistuu vahvasti puolueeseen.\nKaikissa vaaleissa on kuitenkin vaalisalaisuus. Se tarkoittaa, että äänestäjän ei tarvitse kertoa valinnastaan muille, jos ei halua.\nKerrotko muille, ketä äänestät vaaleissa? Onko äänestysvalinnoista vaiettu perheessäsi tai kaveripiirissäsi?\nKerro kokemuksestasi meille alla olevalla lomakkeella. Etsimme haastateltavaa.\nOlemme sinuun yhteydessä, jos haluaisimme kuulla asiasta tarkemmin tai käyttää kommenttejasi jutussa. Yle ei julkaise tietoja ilman lupaasi. Tietoja käsitellään vain journalistisessa tarkoituksessa.",
+      "original_title": "Vaietaanko suvussasi tai ystäväpiirissäsi vaaleista ja äänestämisestä? Kerro kokemuksistasi (Yle)",
+      "file": "highfipolitiikka_2026-12-29_b0a69e2c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote ja haastattelukutsu, joka perustuu faktatietoon ja pyytää lukijoilta kokemuksia.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote ja haastattelukutsu, joka perustuu faktatietoon ja pyytää lukijoilta kokemuksia."
+    },
+    "wikipedia": [
+      {
+        "title": "Satakunta (parliamentary electoral district)",
+        "url": "https://en.wikipedia.org/wiki/Satakunta_(parliamentary_electoral_district)"
+      },
+      {
+        "title": "University of Helsinki",
+        "url": "https://en.wikipedia.org/wiki/University_of_Helsinki"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Eduskuntavaalit järjestetään sunnuntaina 18. huhtikuuta 2027.",
+        "Helsingin yliopiston väitöstutkimuksen mukaan läheisillä on merkittävä rooli vaaliehdokkaan valinnassa.",
+        "Ehdokasvalinta on helpompaa, jos ehdokas on äänestäjälle henkilökohtaisesti tai perheen kautta tuttu.",
+        "Ehdokasvalinta on helpompaa, jos äänestäjä samaistuu vahvasti puolueeseen.",
+        "Kaikissa vaaleissa on vaalisalaisuus."
+      ],
+      "queries": [
+        "Eduskuntavaalit 18. huhtikuuta 2027",
+        "Helsingin yliopisto väitöstutkimus vaaliehdokkaan valinta",
+        "henkilökohtaiset suhteet vaaliehdokkaan valintaan",
+        "puoluesamaistuminen ja ehdokasvalinta",
+        "vaalisalaisuus Suomen vaaleissa"
+      ],
+      "results": [
+        {
+          "title": "Eduskuntavaalit 2027 - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Eduskuntavaalit_2027",
+          "snippet": "Suomen 40. eduskuntavaalit on tarkoitus järjestää 18. huhtikuuta 2027. [1] Eduskuntavaaleissa 2027 valitaan 200 kansanedustajaa eduskuntaan vaalikaudelle 2027-2031. Kansanedustajista 199 valitaan Manner-Suomesta ja yksi Ahvenanmaalta."
+        },
+        {
+          "title": "2027 Finnish parliamentary election - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election",
+          "snippet": "Parliamentary elections will be held in Finland on 18 April 2027 to elect members of parliament for the 2027-2031 term. [1][2] It will be the first parliamentary election in Finland since the country acceded to NATO on 4 April 2023, ending 75 years of military non-alignment for the country. [3]"
+        },
+        {
+          "title": "Eduskuntavaalit 2027: Katso vaalipäivä, ennakkoäänestyksen ajat ja ...",
+          "url": "https://yle.fi/a/74-20249267",
+          "snippet": "Eduskuntavaalit 2027: Katso vaalipäivä, ennakkoäänestyksen ajat ja ohjeet äänestämiseen Eduskuntavaalit järjestetään sunnuntaina 18. huhtikuuta 2027. Kokosimme tärkeimmät tiedot aikataulusta, äänestämisestä ja siitä, miten kansanedustajat valitaan."
+        },
+        {
+          "title": "Eduskuntavaalit 2027",
+          "url": "https://eduskuntavaalit2027.com/",
+          "snippet": "Eduskuntavaalit 2027 Vaalipäivä sunnuntaina 18.4.2027 · ennakkoäänestys 7.-13.4.2027 · lähteet ja menetelmä Eduskuntavaalit pidetään sunnuntaina 18. huhtikuuta 2027 — jäljellä 111 päivää 5 tuntia 26 minuuttia"
+        },
+        {
+          "title": "Eduskuntavaalit 2027 | Yle.fi | Uutiset, urheilu, ilmiöt",
+          "url": "https://yle.fi/t/18-364954/fi",
+          "snippet": "Ylen uutiset aiheesta \"Eduskuntavaalit 2027\" nopeasti ja luotettavasti."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1, 2, 3 ja 4 tukevat väitettä, että eduskuntavaalit järjestetään sunnuntaina 18. huhtikuuta 2027.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin väitteiden kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet mainitsevat tarkempia yksityiskohtia, kuten valittavien kansanedustajien määrän (200), vaalikauden keston (2027–2031), ennakkoäänestyksen ajankohdan sekä sen, että nämä ovat ensimmäiset vaalit NATO-jäsenyyden jälkeen.\n4. **Lähteiden yhtenevyys:** Lähteet ovat täysin yhteneviä vaalipäivän suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava siinä osin, mitä lähteet pystyvät vahvistamaan (vaalipäivä). Artikkelin keskeiset väitteet Helsingin yliopiston väitöstutkimuksesta ja vaalisalaisuudesta ovat yleistietoa tai viittauksia tutkimukseen, joita annetut lyhyet lähteet eivät käsittele, mutta ne eivät myöskään kumoa niitä. Artikkeli on luonteeltaan Ylen haastattelukysely, ei uutisanalyysi."
+    }
+  }
+}

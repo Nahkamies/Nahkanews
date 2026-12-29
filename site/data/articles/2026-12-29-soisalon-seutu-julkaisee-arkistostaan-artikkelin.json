@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-soisalon-seutu-julkaisee-arkistostaan-artikkelin",
+  "title": "Soisalon Seutu julkaisee arkistostaan artikkelin Leppävirran lounaspaikoista",
+  "summary": "Soisalon Seutu on julkaissut uudelleen vuoden 2026 luetuimpien juttujensa joukossa 30. tammikuuta alun perin ilmestyneen artikkelin, jossa tarkastellaan Leppävirran lounasvaihtoehtoja ja lounaspaikkojen täyttymistä aamupäivisin.",
+  "created_at": "2026-12-29T09:14:26Z",
+  "date": "2026-12-29",
+  "time": "08:00",
+  "published_at": "2026-12-29T08:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_04d0f66f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "08:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3291994901&src=rss",
+      "text": "Arkistosta | Kello on puoli yksitoista – Missä Leppävirralla syödään lounasta?\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 30. tammikuuta.\nHyvä ruoka lähellä työpaikkaa. Tässä on painavin peruste lounaspaikan valintaan Leppävirralla. Aamupäivällä puoli yhdentoista maissa alkavat Leppävirran lounaspaikat täyttyä.\nVain tilaajille",
+      "original_title": "Arkistosta | Kello on puoli yksitoista – Missä Leppävirralla syödään lounasta? (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-29_04d0f66f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kirjoitettu subjektiivisella, kerronnallisella tyylillä ja se muistuttaa paikallislehden kolumnia tai kevytartikkelia.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kirjoitettu subjektiivisella, kerronnallisella tyylillä ja se muistuttaa paikallislehden kolumnia tai kevytartikkelia."
+    },
+    "wikipedia": [
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Soisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan.",
+        "Artikkeli on julkaistu ensimmäistä kertaa 30. tammikuuta."
+      ],
+      "queries": [
+        "Soisalon Seutu luetuimmat jutut 2026",
+        "Soisalon Seutu artikkeli 30. tammikuuta"
+      ],
+      "results": [
+        {
+          "title": "Uusimmat - Soisalon Seutu",
+          "url": "https://www.soisalonseutu.fi/uusimmat/sivu/2",
+          "snippet": "Dec 17, 2026 · Tietolan remontti olisi maksanut lähes neljä miljoonaa – nyt valmistellaan myyntiä 17.12.2026 14:00"
+        },
+        {
+          "title": "Soisalon Seutu - FacebookePress - Sanomalehdet - Soisalon SeutuSoisalon Seudun ilmestymispäivät - Soisalon Seutu - Oma MediaYksi juttu nousi ylivoimaisesti yli muiden – nämä olivat ...Tuoreita juttuja luettavaksesi - Soisalon Seutu - Oma Media",
+          "url": "https://www.facebook.com/soisalonseutu/",
+          "snippet": "1 day ago · Soisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 11. lokakuuta. Uusi omistaja suunnittelee Sorsakosken Pankkikallioon remontteja, lyhytvuokrausta ja pakettiautomaatin perustamista Timo Kasanen and Tapio Miettinen 2 Sep 1, 2026 · Soisalon Seutu Joulukuu 2026 Ti 22.12.2026 Ti 15.12.2026 Ti 8.12.2026 Ti 1.12.2026 Soisalon Seutu ilmestyy tiistaisin. ti 29.12. ti 5.1. ti 30.3. ti 7.12. ti 28.12. to 1.4. to 9.12. Muutokset mahd"
+        },
+        {
+          "title": "ePress - Sanomalehdet - Soisalon Seutu",
+          "url": "https://www.epress.fi/archive?title_id=1988",
+          "snippet": "Sep 1, 2026 · Soisalon Seutu Joulukuu 2026 Ti 22.12.2026 Ti 15.12.2026 Ti 8.12.2026 Ti 1.12.2026"
+        },
+        {
+          "title": "Soisalon Seudun ilmestymispäivät - Soisalon Seutu - Oma Media",
+          "url": "https://oma.media.fi/soisalon-seutu/ilmestymispaivat/",
+          "snippet": "Soisalon Seutu ilmestyy tiistaisin. ti 29.12. ti 5.1. ti 30.3. ti 7.12. ti 28.12. to 1.4. to 9.12. Muutokset mahdollisia."
+        },
+        {
+          "title": "Tuoreita juttuja luettavaksesi - Soisalon Seutu - Oma Media",
+          "url": "https://oma.media.fi/soisalon-seutu/verkkopalvelu/",
+          "snippet": "Kaikista ajankohtaisimmat ja kiinnostavimmat jutut löydät suoraan verkkopalvelumme etusivulta. Eri aihealueet ovat kasattuna omiin lohkoihinsa, jolloin löydät helposti juuri sinua kiinnostavat uutiset."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteistä ei löydy tukea artikkelin väitteille Leppävirran lounaspaikoista. Lähde 2 vahvistaa kuitenkin yleisesti, että *Soisalon Seutu* julkaisee uudelleen vuoden 2026 luetuimpia juttujaan.\n2. **Ristiriidat:** Artikkelissa väitetään jutun julkaistuneen ensimmäisen kerran 30. tammikuuta, kun taas Lähde 2 mainitsee vastaavan uudelleenjulkaisukonseptin yhteydessä päivämäärän 11. lokakuuta (tosin kyseessä on eri aiheinen juttu).\n3. **Puutteet:** Alkuperäinen artikkeli on vain lyhyt katkelma (\"Vain tilaajille\"), joten se ei sisällä varsinaista sisältöä lounaspaikoista, jota muissa lähteissäkään ei mainita.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat keskenään johdonmukaisia; ne käsittelevät *Soisalon Seudun* julkaisupäiviä, uutisvirtaa ja yksittäisiä paikallisuutisia vuodelta 2026.\n5. **Yleisarvio:** Artikkelia on mahdotonta arvioida luotettavaksi tai epäluotettavaksi sisällöllisesti, koska se on vain maksumuurin takainen esittelyteksti. Huomionarvoista on, että teksti viittaa vuoteen 2026, mikä viittaa joko tulevaisuuteen tai virheeseen päivämäärissä.\n\n**Johtopäätös:** Lähteet eivät vahvista artikkelin väitteitä lounaspaikoista, mutta tukevat lehden tapaa julkaista arkistojuttuja."
+    }
+  }
+}
