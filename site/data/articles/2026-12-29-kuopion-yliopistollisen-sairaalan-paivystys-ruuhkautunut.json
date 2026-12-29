@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-kuopion-yliopistollisen-sairaalan-paivystys-ruuhkautunut",
+  "title": "Kuopion yliopistollisen sairaalan päivystys ruuhkautunut jatkohoitopaikkojen puutteen vuoksi",
+  "summary": "Kuopion yliopistollisen sairaalan (KYS) päivystys on ruuhkautunut jatkohoitopaikkojen puutteen vuoksi, ja Pohjois-Savon hyvinvointialue pyytää potilaita hakeutumaan päivystykseen vain äkillisten ja kiireellisten sairauksien tai vammojen vuoksi. Sairastuneita kehotetaan käyttämään Omaolo-palvelun oirearviota, Terveyskylän itsehoito-ohjeita tai ottamaan yhteyttä omaan terveyskeskukseensa. Kiireellisissä tapauksissa tulee soittaa päivystysapuun (116 117) ja henkeä uhkaavissa hätätilanteissa hätänumeroon 112. Yöaikaan hoidetaan vain potilaita, joiden hoitoa ei voida siirtää seuraavaan aamuun terveyden vaarantumatta.",
+  "created_at": "2026-12-29T11:03:07Z",
+  "date": "2026-12-29",
+  "time": "12:45",
+  "published_at": "2026-12-29T12:45:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_795839e2.txt",
+    "highfipohjoissavo_2026-12-29_dde6fc2e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "12:45",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3292034445&src=rss",
+      "text": "Kuopion yliopistollisen sairaalan päivystys on ruuhkautunut. KYS kertoo, että syynä on pula jatkohoitopaikoista.\nJotta apu riittäisi kiireellisintä hoitoa tarvitseville, sairastuneita pyydetään tekemään oirearvio Omaolo-palvelussa ja katsomaan itsehoito-ohjeet verkkopalvelu Terveyskylästä.\nOireiden pitkittyessä voi ottaa yhteyttä omaan terveyskeskukseen. Yhteystiedot löytyvät Pohjois-Savon hyvinvointialueen verkkosivuilta.\nNeuvona on jättää vain yksi takaisinsoittopyyntö ja odottaa rauhassa yhteydenottoa. Kiireellisissä tapauksissa pitää soittaa päivystysavun numeroon 116 117 ja henkeä uhkaavassa hätätilanteessa 112.\nKYSin päivystys on tarkoitettu vain äkillisille sairauksille ja vammoille, joiden hoitoa ei voi siirtää ilman tilan pahenemista.",
+      "original_title": "Kuopion yliopistollisen sairaalan päivystys on ruuhkautunut (Yle)",
+      "file": "highfipohjoissavo_2026-12-29_795839e2.txt"
+    },
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "10:26",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292030886&src=rss",
+      "text": "Pohjois-Savon hyvinvointialue muistuttaa, että päivystys on kiireellisintä hoitoa tarvitseville potilaille.\nKuuntele juttu\nKuopion yliopistollisen sairaalan päivystys on ruuhkautunut. Pohjois-Savon hyvinvointialue kertoi asiasta tiistaina Facebookissa.\nKYSin päivystyksen ruuhkautuminen johtuu jatkohoitopaikkojen puutteesta.\nHyvinvointialue neuvoo tekemään oirearvion Omaolo-palvelussa ja katsomaan itsehoito-ohjeet Terveyskylästä. Jos oireet pitkittyvät, pyydetään ottamaan yhteyttä omaan terveyskeskukseen. Terveyskeskusten yhteystiedot löytyvät hyvinvointialueen verkkosivuilta.\nAsiakkaita pyydetään myös jättämään vain yksi takaisinsoittopyyntö ja odottamaan yhteydenottoa.\nKiireellisissä tapauksissa pyydetään soittamaan Päivystysapuun numeroon 116 177. Henkeä uhkaavissa hätätilanteissa on soitettava välittömästi hätänumeroon 112.\nKYSin päivystys on tarkoitettu vain äkillisille sairauksille ja vammoille, joiden hoitoa ei voida siirtää ilman tilanteen pahenemista. Yöaikaan hoidetaan vain potilaita, joiden hoitoa ei voi siirtää seuraavaan aamuun terveyden vaarantumatta,\nVälitöntä hoitoa vaativia oireita ovat muun muassa äkilliset halvausoireet, kova rintakipu, voimakas hengenahdistus tai hengitysvaikeus, äkillisesti alkanut kova vatsakipu tai päänsärky, isot vammat ja luunmurtumat, henkeä uhkaava allerginen reaktio tai muu henkeä uhkaava äkillinen sairastuminen.\nHyvinvointialue muistuttaa, että sairauslomatodistukset on haettava työterveyshuollosta tai omasta terveyskeskuksesta.",
+      "original_title": "KYSin päivystyksessä on ruuhkaa – toimi näin (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-29_dde6fc2e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit välittävät neutraalisti ja faktapohjaisesti ajankohtaista tietoa sairaalan tilanteesta ja antavat virallisia toimintaohjeita ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit välittävät neutraalisti ja faktapohjaisesti ajankohtaista tietoa sairaalan tilanteesta ja antavat virallisia toimintaohjeita ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kuopio University Hospital",
+        "url": "https://en.wikipedia.org/wiki/Kuopio_University_Hospital"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion yliopistollisen sairaalan (KYS) päivystys on ruuhkautunut.",
+        "Päivystyksen ruuhkautumisen syynä on pula jatkohoitopaikoista.",
+        "Pohjois-Savon hyvinvointialue tiedotti ruuhkautumisesta tiistaina Facebookissa.",
+        "Potilaita pyydetään käyttämään oirearvioon Omaolo-palvelua ja itsehoito-ohjeisiin Terveyskylää.",
+        "Kiireellisissä tapauksissa ohjeena on soittaa päivystysapuun numeroon 116 117."
+      ],
+      "queries": [
+        "KYS päivystys ruuhkautuminen",
+        "Kuopion yliopistollinen sairaala jatkohoitopaikkojen pula",
+        "Pohjois-Savon hyvinvointialue päivystys tiedote",
+        "Omaolo-palvelu oirearvio",
+        "Terveyskylä itsehoito-ohjeet"
+      ],
+      "results": [
+        {
+          "title": "Kuopion yliopistollisen sairaalan päivystys on ruuhkautunut",
+          "url": "https://yle.fi/a/74-20264322",
+          "snippet": "11 hours ago · Kuopion yliopistollisen sairaalan päivystys on ruuhkautunut. KYS kertoo, että syynä on pula jatkohoitopaikoista. Jotta apu riittäisi kiireellisintä hoitoa tarvitseville, sairastuneita pyydetään tekemään oirearvio Omaolo-palvelussa ja katsomaan itsehoito-ohjeet verkkopalvelu Terveyskylästä."
+        },
+        {
+          "title": "Kysin päivystys pahasti ruuhkautunut - Lääkärilehti",
+          "url": "https://www.laakarilehti.fi/terveydenhuolto/kysin-paivystys-pahasti-ruuhkautunut/",
+          "snippet": "Mar 31, 2023 · Kuopion yliopistollisen sairaalan (Kys) yhteispäivystysyksikkö on pahasti ruuhkautunut, tiedottaa Pohjois-Savon hyvinvointialue. Ruuhkautumisen syynä on kova pula osasto- ja jatkohoitopaikoista. Ratkaisuja tilanteen helpottamiseksi haetaan erityis- ja peruspalveluiden yhteistyönä."
+        },
+        {
+          "title": "KYSin päivystyksessä on ruuhkaa – toimi näin | Paikalliset ...",
+          "url": "https://www.iisalmensanomat.fi/paikalliset/10078209",
+          "snippet": "11 hours ago · KYSin päivystyksessä on ruuhkaa – toimi näin Kuopion yliopistollisen sairaalan päivystyksessä on ruuhkaa. Juuso Jonninen Pohjois-Savon hyvinvointialue muistuttaa, että päivystys on kiireellisintä hoitoa tarvitseville potilaille."
+        },
+        {
+          "title": "KYSin päivystyksessä on... - Pohjois-Savon hyvinvointialue ...",
+          "url": "https://www.facebook.com/pohjoissavonhyvinvointialue/posts/kysin-päivystyksessä-on-ruuhkaakysin-päivystys-on-tällä-hetkellä-ruuhkautunut-ja/1193843473177992/",
+          "snippet": "11 hours ago · KYSin päivystyksessä on ruuhkaa KYSin päivystys on tällä hetkellä ruuhkautunut jatkohoitopaikkojen puutteen vuoksi. Jotta apu riittää kiireellisintä hoitoa tarvitseville, toimithan sairastuessasi näin: • Tee oirearvio Omaolo-palvelussa ja katso itsehoito- ohjeet Terveyskylästä."
+        },
+        {
+          "title": "”Selviämme päivä kerrallaan” – Nyt kajahti iso hätähuuto ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/6d86ec3d-e7f0-4905-a40a-033b11652d87",
+          "snippet": "Aug 22, 2025 · Kuopion yliopistollisen sairaalan eli Kysin päivystys on ruuhkautunut niin pahasti, että hoitohenkilökunta pelkää potilasturvallisuuden pettävän."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Kaikki alkuperäisen artikkelin väittämät saavat vahvan tuen lähteistä. Ruuhkautuminen, syynä oleva jatkohoitopaikkojen pula, ohjeet Omaolo- ja Terveyskylä-palveluiden käyttöön, terveyskeskusten yhteystiedot, takaisinsoittopyyntö sekä hätänumerot (116 117 ja 112) mainitaan lähteissä.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat Soisalon Seudun mainitsemat tarkemmat esimerkit välitöntä hoitoa vaativista oireista (esim. halvausoireet, rintakipu), yöaikaan koskeva rajoitus sekä muistutus sairauslomatodistusten hakemisesta työterveyteen tai terveyskeskukseen. Lääkärilehti mainitsee myös ratkaisujen etsimisen erityis- ja peruspalveluiden yhteistyönä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Lähde 5 on sävyltään dramaattisempi ja korostaa potilasturvallisuuden vaarantumista, kun taas muut ovat informatiivisia tiedotteita.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistetty versio virallisista ohjeista ja tiedotteista, eikä se sisällä virheellistä tietoa."
+    }
+  }
+}
