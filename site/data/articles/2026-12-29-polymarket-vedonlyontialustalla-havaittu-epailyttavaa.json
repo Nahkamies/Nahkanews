@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-polymarket-vedonlyontialustalla-havaittu-epailyttavaa",
+  "title": "Polymarket-vedonlyöntialustalla havaittu epäilyttävää toimintaa ennen Yhdysvaltojen iskuja Kuubaan",
+  "summary": "Analytiikkayhtiö Betint on paljastanut, että Polymarket-ennustemarkkina-alustalla lyötiin poikkeuksellisen oikea-aikaisia vetoja juuri ennen Yhdysvaltojen maanantaisia iskuja Kuubaan. Selvityksen mukaan 61 vastikään luodulla tilillä lyötiin yhteensä noin 17 000 dollarilla vetoja, joista osa sijoitettiin vain tunteja ennen presidentti Donald Trumpin ilmoitusta iskuista. Vedot tuottivat haltijoilleen yhteensä noin 143 000 dollaria. Betint epäilee kaupankäynnissä hyödynnetyn kansallista turvallisuutta koskevia salaisuuksia ja vaatii asiaa tutkittavaksi. Yhdysvaltain puolustusministeriö ei kommentoi tutkimusta, eikä Polymarket ole vastannut Reutersin pyyntöihin.",
+  "created_at": "2026-12-29T08:03:54Z",
+  "date": "2026-12-29",
+  "time": "09:45",
+  "published_at": "2026-12-29T09:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-29_94672753.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-29",
+      "time": "09:45",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3291990691&src=rss",
+      "text": "Polymarket-yhtiön vedonlyöntialustalla lyötiin ilmeisen oikea-aikaisia ja tuottoisia vetoja ennen Yhdysvaltojen maanantaisia iskuja Kuubaan. Tuoreen selvityksen mukaan vedot lyötiin kymmenillä vastikään luoduilla käyttäjätileillä.\nSelvityksen on tehnyt analytiikkayhtiö Betint, ja siitä uutisoi Reuters. Epäilyttävältä vaikuttavat vedot lyötiin Polymarketin Yhdysvaltain ulkopuolella toimivalla ennustemarkkina-alustalla.\nAnalytiikkayhtiön mukaan 61 vastikään luodulla Polymarket-tilillä lyötiin vetoa Yhdysvaltain iskusta Kuubaan. Monilla tileillä lyötiin ensimmäinen ja ainoa veto tunnin kuluessa tilin luomisesta.\nYksi tili luotiin alle kaksi tuntia ennen iskua. Tilillä lyötiin yksi 1 127 dollarin veto vain hieman yli tunti ennen kuin Yhdysvaltain presidentti Donald Trump ilmoitti iskusta.\n– Arviomme mukaan selvityksessämme analysoitu vedonlyöntikäyttäytyminen vastaa kaupankäyntiä, jossa hyödynnetään kansallista turvallisuutta koskevia salaisuuksia. Asia pitäisi tutkia mahdollisimman perusteellisesti, yhtiö kirjoitti blogikirjoituksessaan.\nBetintin mukaan 61 tilillä lyötiin yhteensä noin 17 000 dollarilla vetoa Yhdysvaltain hyökkäyksestä Kuubaan. Varhain maanantaina tilien haltijat olivat saamassa yhteensä noin 143 000 dollaria. Yhtiön mukaan monet kotiuttivat rahansa odottamatta, että Polymarket vahvistaisi vedonlyönnin lopputuloksen.\nPolymarketin kaltaisilla ennustemarkkinoilla voi lyödä vetoa melkein mistä vain, kuten valtioiden käynnistämistä sotilasoperaatioista.\nJos tiedot mahdollisesti epäilyttävästä kaupankäynnistä vahvistetaan, kyseessä olisi jälleen yksi tapaus, jossa ennustemarkkinoiden käyttäjät näyttävät lyöneen vetoa sotilassalaisuuksien perusteella.\nAiemmin vastaavia tapauksia on epäilty esimerkiksi Iranin sodan ja Yhdysvaltain Venezuelassa toteuttaman presidentti Nicolas Maduron sieppauksen yhteydessä.\nPolymarketin edustajat eivät heti vastanneet Reutersin kommenttipyyntöihin. Aiemmin yhtiö on korostanut laajoja toimiaan sisäpiirikaupan havaitsemiseksi ja ehkäisemiseksi. Yhtiö kertoo esimerkiksi estävänsä yhdysvaltalaisilta pääsyn Yhdysvaltain ulkopuolella toimivalle sääntelemättömälle alustalleen, jolla maanantain vedot lyötiin.\nYhdysvaltain puolustusministeriö ilmoitti, ettei se kommentoi ulkopuolisten organisaatioiden tekemiä tutkimuksia.",
+      "original_title": "Raportti: Vedonlyönti­alustalla epäilyttävää toimintaa juuri ennen USA:n iskuja Kuubaan (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-29_94672753.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Betint-yhtiön selvityksestä ja Reutersin uutisesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Betint-yhtiön selvityksestä ja Reutersin uutisesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Polymarket",
+        "url": "https://en.wikipedia.org/wiki/Polymarket"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Analytiikkayhtiö Betint on tehnyt selvityksen, jonka mukaan Polymarket-alustalla lyötiin vetoa Yhdysvaltojen iskuista Kuubaan.",
+        "61 vastikään luodulla tilillä lyötiin yhteensä noin 17 000 dollarilla vetoa kyseisistä iskuista.",
+        "Yksi tili luotiin alle kaksi tuntia ennen iskua, ja sillä lyötiin 1 127 dollarin veto hieman yli tunti ennen presidentti Donald Trumpin ilmoitusta.",
+        "Vedonlyöntitilien haltijat olivat saamassa yhteensä noin 143 000 dollaria maanantaiaamuna.",
+        "Monet vedonlyöjät kotiuttivat varansa ennen kuin Polymarket vahvisti vedonlyönnin lopputuloksen."
+      ],
+      "queries": [
+        "Betint Polymarket US strikes Cuba report",
+        "Polymarket 61 accounts Cuba strike bets",
+        "Polymarket bet Donald Trump Cuba strike timing",
+        "Polymarket Cuba strike payouts amount",
+        "Polymarket Cuba strike fund withdrawals"
+      ],
+      "results": [
+        {
+          "title": "Polymarket bets placed before US strikes on Cuba, report says",
+          "url": "https://www.reuters.com/legal/government/polymarket-bets-preceded-cuba-strikes-report-says-2026-12-28/",
+          "snippet": "1 day ago · Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of US military strikes on Cuba in the early hours of ..."
+        },
+        {
+          "title": "Suspicious Polymarket bets precede U.S. attack on Cuba",
+          "url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
+          "snippet": "10 hours ago · Dozens of newly created Polymarket accounts placed winning bets on the U.S. striking Cuba in the days and hours leading up to Monday’s military action against the island nation, according to a ..."
+        },
+        {
+          "title": "Polymarket Bets Preceded Cuba Strikes, Report Says",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-28/polymarket-bets-preceded-cuba-strikes-report-says",
+          "snippet": "1 day ago · According to the analytics firm BETINT, 61 newly created Polymarket accounts placed bets on a US strike against Cuba, with many making their first and only wagers within an hour of ..."
+        },
+        {
+          "title": "Polymarket bets placed before U.S. strikes on Cuba, report ...",
+          "url": "https://www.thehindu.com/sci-tech/technology/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/article71867350.ece",
+          "snippet": "3 hours ago · According to BETINT, 61 newly created Polymarket accounts placed bets on a U.S. strike against Cuba, with many making their first and only wagers within an hour of creating their accounts."
+        },
+        {
+          "title": "Dozens of Suspicious Polymarket Bets Preceded Cuba Strikes ...",
+          "url": "https://futurism.com/future-society/polymarket-bets-preceded-cuba-strikes-report-says",
+          "snippet": "11 hours ago · In BETINT’s report, it found that 61 fresh Polymarket accounts made bets on a US strike on Cuba right before it happened, with many of them making their first and only bets within an hour of ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat keskeiset väitteet: Betint-yhtiön tekemä selvitys, 61 vastikään luotua Polymarket-tiliä, oikea-aikaiset ja tuottoisat vedot ennen USA:n iskuja Kuubaan sekä se, että monet vedot lyötiin tunnin kuluessa tilin luomisesta.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puuttuvat tiedot:** Annetut lyhyet katkelmat eivät vahvista yksityiskohtia, kuten tarkkaa 1 127 dollarin vetoa, 17 000 dollarin kokonaissummaa, 143 000 dollarin voittoa, viittauksia Iranin sotaan tai Maduron sieppaukseen, eivätkä puolustusministeriön tai Polymarketin kommentit. Nämä tiedot saattavat kuitenkin löytyä Reutersin laajemmasta uutisesta, johon artikkeli viittaa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat täysin yhteneviä keskenään; ne raportoivat samasta Betintin selvityksestä ja samoista luvuista (61 tiliä).\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se on yksityiskohtainen ja sen pääväitteet on vahvistettu useista riippumattomista lähteistä. Se noudattaa uutisoinnin periaatteita viittaamalla lähteisiin (Betint, Reuters) ja pyytämällä kommentteja osapuolilta."
+    }
+  }
+}

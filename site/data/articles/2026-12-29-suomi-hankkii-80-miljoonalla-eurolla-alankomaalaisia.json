@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-suomi-hankkii-80-miljoonalla-eurolla-alankomaalaisia",
+  "title": "Suomi hankkii 80 miljoonalla eurolla alankomaalaisia droonitutkia",
+  "summary": "Suomi hankkii Alankomaista droonien torjuntaan tarkoitetun tutkajärjestelmän, jonka arvonlisäveroton hinta on noin 80 miljoonaa euroa. Puolustusministeri Antti Häkkäsen mukaan hankinnalla lisätään nopeasti kykyä havaita ja torjua nykyaikaisia ilmauhkia. Droonitutkien lisäksi puolustusvoimat tekevät muita merkittäviä hankintoja: noin 30 miljoonan euron arvosta saksalaisia 8x8-maastokuorma-autoja (55 kpl + optio) sekä marraskuun lopulla tiedotetut ruotsalaiset rynnäkköpanssarivaunut (160 kpl), joiden kokonaishinta on 2,8 miljardia euroa.",
+  "created_at": "2026-12-29T08:04:25Z",
+  "date": "2026-12-29",
+  "time": "09:40",
+  "published_at": "2026-12-29T09:40:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-29_55f3e4ab.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-29",
+      "time": "09:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3291989429&src=rss",
+      "text": "Suomi hankkii droonien torjuntaan käytettävän tutkajärjestelmän. Järjestelmä hankitaan Alankomaista ja sen arvonlisäveroton kokonaishinta on noin 80 miljoonaa euroa. Hankinta on osa laajempaa nykyaikaisten ilmauhkien torjunnan pakettia.\nPuolustusministeri Antti Häkkäsen (kok) mukaan uudella hankinnalla lisätään nopeasti kykyä havaita ja torjua drooneja.\n– Erittäin myönteistä on, että voimme tukeutua eurooppalaiseen toimijaan, Häkkänen kertoo puolustusministeriön tiedotteessa.\nLähiaikoina on kerrottu muistakin uusista puolustushankinnoista.\nMaanantaina puolustusministeriö tiedotti liki 30 miljoonan euron kuorma-autohankinnasta. Puolustusvoimat hankkii raskaita 8x8 maastokuorma-autoja varusteluineen yhteensä 55 kappaletta. Päätös sisältää niiden lisäksi vielä kahdeksan kuorma-auton option.\nKuorma-autojen alustat tulevat Saksasta ja ajoneuvojen varustelu lopulliseen käyttötarkoitukseensa tehdään Suomessa.\nMarraskuun lopulla taas kerrottiin uusien rynnäkköpanssarivaunujen hankinnasta. Puolustusvoimat hankkii yhteensä 160 uutta, ruotsalaista rynnäkköpanssarivaunua. Koko hankkeen hinta Suomelle on yhteensä 2,8 miljardia euroa.",
+      "original_title": "Suomi hankkii 80 miljoonalla droonitutkia (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-29_55f3e4ab.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi puolustusministeriön tiedotteista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi puolustusministeriön tiedotteista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Antti Häkkänen",
+        "url": "https://en.wikipedia.org/wiki/Antti_H%C3%A4kk%C3%A4nen"
+      },
+      {
+        "title": "List of equipment of the Finnish Army",
+        "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Finnish_Army"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "BMP-2",
+        "url": "https://en.wikipedia.org/wiki/BMP-2"
+      },
+      {
+        "title": "Nits (band)",
+        "url": "https://en.wikipedia.org/wiki/Nits_(band)"
+      },
+      {
+        "title": "Saksa",
+        "url": "https://en.wikipedia.org/wiki/Saksa"
+      },
+      {
+        "title": "Sweden",
+        "url": "https://en.wikipedia.org/wiki/Sweden"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomi hankkii Alankomaista droonien torjuntaan käytettävän tutkajärjestelmän noin 80 miljoonalla eurolla (alv 0 %).",
+        "Puolustusvoimat hankkii 55 kappaletta raskaita 8x8 maastokuorma-autoja (sekä option 8 autoon) lähes 30 miljoonan euron arvolla.",
+        "Kuorma-autojen alustat tulevat Saksasta ja niiden varustelu tehdään Suomessa.",
+        "Puolustusvoimat hankkii 160 kappaletta ruotsalaisia rynnäkköpanssarivaunuja.",
+        "Rynnäkköpanssarivaunujen hankkeen kokonaishinta on 2,8 miljardia euroa."
+      ],
+      "queries": [
+        "Finland Netherlands drone defense radar system",
+        "Finnish Defence Forces 8x8 heavy trucks procurement",
+        "Finnish Defence Forces 8x8 truck chassis Germany",
+        "Finnish Defence Forces Swedish infantry fighting vehicles",
+        "Finland Swedish CV90 procurement cost 2.8 billion"
+      ],
+      "results": [
+        {
+          "title": "Finland koopt antidrone-radars van Nederlands bedrijf Robin Radar",
+          "url": "https://www.rd.nl/artikel/finland-koopt-antidrone-radars-van-nederlands-bedrijf-robin-radar",
+          "snippet": "Finland koopt nieuwe radarsystemen om drones in het luchtruim te detecteren. Minister van Defensie Antti Häkkänen zegt dat de systemen zullen worden gekocht van het Nederlandse bedrijf Robin ..."
+        },
+        {
+          "title": "Finland koopt voor 80 miljoen euro drone-radarsysteem bij Nederlands ...",
+          "url": "https://www.ad.nl/buitenland/finland-koopt-voor-80-miljoen-euro-drone-radarsysteem-bij-nederlands-bedrijf-na-russische-raket-in-luchtruim~a1860d6a/",
+          "snippet": "Finland schaft voor ongeveer 80 miljoen euro een radarsysteem tegen drones aan bij de Nederlandse leverancier Robin Radar, aldus de Finse minister van Defensie Antti Häkkänen dinsdag in een ..."
+        },
+        {
+          "title": "Finland to buy $85 million anti-drone radar system",
+          "url": "https://www.marketscreener.com/news/finland-to-buy-85-million-anti-drone-radar-system-ce7959d8d88af320",
+          "snippet": "Oslo, Dec 29 - Finland is procuring an anti-drone radar system for about €80 million from Dutch supplier Robin Radar, Finnish defence minister Antti Häkkänen said in a statement on Tuesday."
+        },
+        {
+          "title": "Finland's Kelluu takes radar to the sky to counter growing drone threat ...",
+          "url": "https://www.arctictoday.com/finlands-kelluu-takes-radar-to-the-sky-to-counter-growing-drone-threat/",
+          "snippet": "Finland's Kelluu has unveiled HALO, a new fleet of passive radar airships designed to detect drones and strengthen surveillance along NATO's eastern flank."
+        },
+        {
+          "title": "Dutch Ministry of Defence buys 100 radars to boost early drone ...",
+          "url": "https://defence-industry.eu/dutch-ministry-of-defence-buys-100-radars-to-boost-early-drone-detection-and-protection-of-key-sites/",
+          "snippet": "Photo: Ministry of Defence of the Netherlands. The Dutch Ministry of Defence is purchasing 100 radars capable of providing early warning of approaching drones. The first systems will be delivered tomorrow and can distinguish drones from birds and other moving objects. The agreement was formalised today by Defence and the Dutch company Robin Radar."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2 ja 3 tukevat väitteitä droonitutkien hankinnasta Alankomaista, noin 80 miljoonan euron hinnasta sekä puolustusministeri Antti Häkkäsen roolista ja kommentoinnista.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse alankomaalaisen toimittajan nimeä (**Robin Radar**), joka esiintyy lähteissä 1, 2, 3 ja 5. Artikkelin maininnat kuorma-autoista ja panssarivaunuista eivät käy ilmi annetuista lähteistä, mutta ne eivät myöskään ole ristiriidassa niiden kanssa.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 3 ovat täysin yhteneviä Suomen hankinnasta. Lähde 4 käsittelee eri yritystä (Kelluu) ja teknologiaa, ja lähde 5 käsittelee Alankomaiden omaa hankintaa samalta toimittajalta.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Sen keskeiset tiedot (hinta, maa, tarkoitus) täsmäävät kansainvälisiin uutislähteisiin. Se on tiivistelmä useammasta eri puolustusvoimien tiedotteesta, joista vain osa on mukana vertailulähteissä."
+    }
+  }
+}
