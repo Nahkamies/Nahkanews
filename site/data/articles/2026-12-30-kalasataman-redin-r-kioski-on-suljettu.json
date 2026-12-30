@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kalasataman-redin-r-kioski-on-suljettu",
+  "title": "Kalasataman Redin R-kioski on suljettu",
+  "summary": "Redin kauppakeskuksen ainoa R-kioski suljettiin 23. joulukuuta ilman ennakkoilmoitusta, ja lähin vastaava palvelu löytyy nyt Sörnäisten metroasemalta. Sulkemisen uskotaan liittyvän asiakasvirtojen vähenemiseen, jota saattavat kiihdyttää vuosina 2026–2028 toteutettavat metrosillojen remontit ja vuoden 2027 metroliikenteen katkos Hakaniemen ja Herttoniemen välillä. Reitan Convenience Finland ei ole kommentoinut päätöstä tai mahdollisia uusia avauksia, mutta kauppakeskukseen on tulossa uutena liikkeenä K-Citymarket.",
+  "created_at": "2026-12-30T19:03:01Z",
+  "date": "2026-12-30",
+  "time": "20:50",
+  "published_at": "2026-12-30T20:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-30_823ff2d4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-30",
+      "time": "20:50",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3292520765&src=rss",
+      "text": "Helsingin Uutisten lukija yllättyi kauppakeskuksessa.\nKuuntele juttu\nHelsingin Uutisten lukija Patrick Wikblad törmäsi lohduttomaan näkyyn Redin kauppakeskuksessa. Kalasataman ainoa R-kioski oli suljettu 23. joulukuuta. Kioski sijaitsi keskeisellä paikalla lähellä metron liukuportaita. Hän yllättyi tavasta, jolle sulkeminen oli tehty.\n– . Lähes joka työpäivä ohikävelevänä en havainnut tietoa etukäteen. Lähin R-kioski löytyy nyt Sörnäisten metroasemalta. Liittyyköhän lopettaminen tulevaan siltaremonttiin ja metrosulkuun?\nHelsingissä Kulosaaren metrosilta korjataan ja Junatien metrosilta puretaan vuosina 2026-2028. Junatien metrosillan tilalle rakennetaan uusi silta.\nMetroliikenne katkeaa Herttoniemen ja Hakaniemen asemien välillä 3. toukokuuta–8. joulukuuta 2027.\nTämän pelätään aiheuttavan asiakasvirtojen vähenemistä Redissä, joka jää ilman metroliikennettä. Moni liike on lopettanut viime aikoina Redissä. Kauppakeskukseen on tulossa uutena liikkeennä 2-kerroksinen K-Citymarket.\nR-kioskeja pyörittää Suomessa Reitan Convenience Finlandille. Lomien vuoksi HU ei tavoittanut yritystä kommentoimaan, aiotaanko Kalasatamaan avata uutta R-kioskia. Helsinkiin on avattu viime aikoina myös uusia Ärrä-kioskeja, jotka keskittyvät nopeaan syömiseen.",
+      "original_title": "Lappu luukulla Redissä – Kalasatama jäi ilman suosittua palvelua (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-30_823ff2d4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti palvelun sulkemisesta ja taustoittaa tilannetta tulevilla infrastruktuurimuutoksilla ilman kirjoittajan omaa mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti palvelun sulkemisesta ja taustoittaa tilannetta tulevilla infrastruktuurimuutoksilla ilman kirjoittajan omaa mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Redi",
+        "url": "https://en.wikipedia.org/wiki/Redi"
+      },
+      {
+        "title": "R-kioski",
+        "url": "https://en.wikipedia.org/wiki/R-kioski"
+      },
+      {
+        "title": "Musikhjälpen",
+        "url": "https://en.wikipedia.org/wiki/Musikhj%C3%A4lpen"
+      },
+      {
+        "title": "Reitan (company)",
+        "url": "https://en.wikipedia.org/wiki/Reitan_(company)"
+      },
+      {
+        "title": "K-Citymarket",
+        "url": "https://en.wikipedia.org/wiki/K-Citymarket"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Redin kauppakeskuksen R-kioski suljettiin 23. joulukuuta.",
+        "Kulosaaren metrosilta korjataan ja Junatien metrosilta puretaan vuosina 2026–2028.",
+        "Metroliikenne katkeaa Herttoniemen ja Hakaniemen asemien välillä 3. toukokuuta–8. joulukuuta 2027.",
+        "Redin kauppakeskukseen on tulossa uutena liikkeenä kaksikerroksinen K-Citymarket.",
+        "R-kioskeja pyörittää Suomessa Reitan Convenience Finland."
+      ],
+      "queries": [
+        "Redin kauppakeskus R-kioski sulkeminen",
+        "Kulosaaren ja Junatien metrosillat korjaus 2026-2028",
+        "Metroliikenne katkos Herttoniemi Hakaniemi 2027",
+        "Redin kauppakeskus K-Citymarket avaaminen",
+        "Reitan Convenience Finland R-kioski"
+      ],
+      "results": [
+        {
+          "title": "Helsinki Kauppakeskus Redi - R-kioskiR-kioski",
+          "url": "https://www.r-kioski.fi/kioskit/helsinki-kauppakeskus-redi-2/",
+          "snippet": "Helsinki Kauppakeskus Redi Kyläsaarenkatu 25 LT 2A-414 00580 HELSINKI Puhelin: 046-9217040 Tuotteet ja palvelut: DHL Express palvelupiste Erikoiskahvit Hodarit HSL-matkakortit Paistotuotteet Paninit"
+        },
+        {
+          "title": "R-kioski - Redi",
+          "url": "https://www.redi.fi/en/stores-and-services/r-kioski/",
+          "snippet": "R-kioski offers its customers a varied selection of entertainment, excitement and enjoyment, as well as important everyday products and services - quickly and comfortably from early morning till late at night."
+        },
+        {
+          "title": "Ex-kauppias puhuu suunsa puhtaaksi R-kioskin toiminnasta ... - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/500b87dd-b78f-463d-97fe-06d102bafc70",
+          "snippet": "Kotimaa Ex-kauppias puhuu suunsa puhtaaksi R-kioskin toiminnasta: \"Menetin 16 000 euroa\" Entisen kauppiaan mukaan R-kioskin pyörittäminen kulutti lompakon lisäksi jaksamista. Yksi Helsingin rautatieaseman R-kioskeista lukeutuu suljettujen joukkoon. Kioski sulki ovensa marraskuussa."
+        },
+        {
+          "title": "R-kioski laittaa ovia säppiin - joka viidettä kioskia uhkaa sulkeminen",
+          "url": "https://www.hs.fi/talous/art-2000011564753.html",
+          "snippet": "R-kioski laittaa ovia säppiin - joka viidettä kioskia uhkaa sulkeminen R-kioski aikoo sulkea jopa 70 kioskia eli viidenneksen toimipisteistään, kertoo toimitusjohtaja Niklas Lilius. Tavoitteena on päästä eroon tappiollisista kioskeista ja kääntää ketjun tulos voitolliseksi."
+        },
+        {
+          "title": "Juhlamaailma Kauppakeskus Redi Helsinki",
+          "url": "https://juhlamaailma.fi/pages/juhlamaailma-kauppakeskus-redi-helsinki",
+          "snippet": "Juhlamaailman Redin myymälä sijaitsee Helsingin Kalasatamassa osoitteessa Hermannin rantatie 5, 00580 Helsinki. Katso aukioloajat ja yhteystiedot. Tervetuloa!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet 1 ja 2 vahvistavat, että Redissä on/oli R-kioski. Lähde 4 tukee yleistä trendiä, jossa R-kioski sulkee tappiollisia toimipisteitään.\n2. **Ristiriidat:** Lähteet 1 ja 2 listaavat R-kioskin edelleen Redin toimipisteeksi, mikä on ristiriidassa artikkelin väitteen kanssa, että kioski olisi suljettu 23. joulukuuta.\n3. **Puuttuvat tiedot:** Muissa lähteissä ei mainita metrosillan remonttia, K-Citymarketia tai Patrick Wikbladia. Lähde 4 tuo esiin strategisen syyn sulkemisille (tappiollisuus), jota artikkeli ei mainitse.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä. Ne kuvaavat joko yksittäisiä toimipisteitä tai ketjun yleistä taloudellista tilannetta.\n5. **Yleisarvio:** Artikkelia on pidettävä **epävarmana**. Se perustuu yhden lukijan havaintoon ja spekulointiin metrosulun vaikutuksista. Koska viralliset listaukset (lähteet 1 ja 2) näyttävät kioskin edelleen toimivana, artikkelin väite lopettamisesta ei ole varmistettu. Artikkeli vaikuttaa enemmän mielipidepohjaiselta uutiselta kuin faktapohjaiselta raportilta."
+    }
+  }
+}
