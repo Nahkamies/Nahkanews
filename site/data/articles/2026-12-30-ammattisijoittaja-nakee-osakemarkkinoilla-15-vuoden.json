@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-ammattisijoittaja-nakee-osakemarkkinoilla-15-vuoden",
+  "title": "Ammattisijoittaja näkee osakemarkkinoilla 15 vuoden mittaisen ostohetken",
+  "summary": "Ammattisijoittaja Joonas Huhtaniemi arvioi tiettyjen yhtiöiden osakkeiden olevan tällä hetkellä niin halpoja, ettei vastaavaa tilannetta ole nähty vuoden 2010 jälkeen. Huhtaniemi nimeää artikkelissa kohteet, joita hän pitää tällä hetkellä houkuttelevina sijoitusmahdollisuuksina.",
+  "created_at": "2026-12-30T08:05:54Z",
+  "date": "2026-12-30",
+  "time": "09:35",
+  "published_at": "2026-12-30T09:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_a4392b0c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "09:35",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3292340656&src=rss",
+      "text": "Kotimaa \"Vaikea löytää vastaavaa historiassa\" Tiettyjen yhtiöiden osakkeissa on nyt ostohetki käsillä, sanoo ammattisijoittaja. Ne ovat nyt niin halpoja, ettei vastaavaa ole nähty 2010-luvun alun jälkeen. Hän nimeää kohteet. Joonas Huhtaniemi Tänään klo 9:33 Lue myös Harva tietää, että perintöveroa ei ole pakko maksaa, kun lasku tulee – Verottaja ei mainosta tätä konstia Kotimaa26.12. 6:00 Konkarisijoittaja Kyösti Kakkonen kertoo tavan, jolla sinäkin voit vaurastua – “Rahat tuplaantuvat tai jopa triplaantuvat” Kotimaa10.12. 14:00 Esalla on sijoituksissa 800 000 euroa – Neuvoo nyt lyömättömän konstin sijoittaa lapselle, hyödyttää erityisesti vanhempia Perheartikkelit23.11. 12:16 Pauliina, 40, on varttimiljonääri – Näin helposti se onnistui Kotimaa22.11. 20:12 Sijoitusasiantuntija paljastaa: Näin 50-vuotias voi kerryttää satojentuhansien eurojen omaisuuden ennen eläkeikää – Ei vaadi suuria tuloja Kotimaa19.11. 6:14",
+      "original_title": "Ammatti­sijoittaja: Näin halpaa ostohetkeä ei ole nähty 15 vuoteen – Nimeää kohteet (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_a4392b0c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Artikkeli perustuu yksittäisen ammattisijoittajan henkilökohtaisiin näkemyksiin, suosituksiin ja tulkintoihin markkinatilanteesta.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Artikkeli perustuu yksittäisen ammattisijoittajan henkilökohtaisiin näkemyksiin, suosituksiin ja tulkintoihin markkinatilanteesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Kyösti Kakkonen",
+        "url": "https://en.wikipedia.org/wiki/Ky%C3%B6sti_Kakkonen"
+      },
+      {
+        "title": "Sanna Marin",
+        "url": "https://en.wikipedia.org/wiki/Sanna_Marin"
+      },
+      {
+        "title": "Waldorf Astoria Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Waldorf_Astoria_Helsinki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tiettyjen yhtiöiden osakkeissa on nyt ostohetki.",
+        "Kyseiset osakkeet ovat nyt niin halpoja, ettei vastaavaa ole nähty 2010-luvun alun jälkeen."
+      ],
+      "queries": [
+        "osakkeet ostohetki 2024",
+        "osakekurssien halvimmilla tasoilla vuoden 2010 jälkeen"
+      ],
+      "results": [
+        {
+          "title": "Alkuvuonna 2024 parhaiten tuottaneet osakkeet - sijoittaja.fi",
+          "url": "https://www.sijoittaja.fi/404770/alkuvuonna-2024-parhaiten-tuottaneet-osakkeet/",
+          "snippet": "Mar 21, 2024 · Tutkimme Osaketyökalun avulla mitkä suomalaiset ja kansainväliset osakkeet ovat tuottaneet parhaiten vuoden 2024 aikana. Parhaisiin tuottoihin on päässyt useiden eri sektoreiden osakkeet."
+        },
+        {
+          "title": "Parhaiten tuottaneet Suomi-osakkeet vuonna 2024 - sijoittaja.fi",
+          "url": "https://www.sijoittaja.fi/427054/parhaiten-tuottaneet-suomi-osakkeet-vuonna-2024/",
+          "snippet": "Dec 31, 2024 · Kokosimme listan parhaiten ja heikoiten vuonna 2024 tuottaneista Suomi-osakkeista."
+        },
+        {
+          "title": "Näin suomalaiset sijoittivat vuonna 2024 - Verkkouutiset",
+          "url": "https://www.verkkouutiset.fi/a/nain-suomalaiset-sijoittivat-vuonna-2024/",
+          "snippet": "Feb 4, 2025 · Nesteen jälkeen seuraavaksi ostetuimmat osakkeet olivat vuonna 2024 puolestaan Nordea ja UPM-Kymmene. – Nämä ovat usealle tuttuja kansanosakkeita, jotka ovat vuodesta toiseen ostetuimpien joukossa."
+        },
+        {
+          "title": "Pörssiyhtiöiden annit 2004–2024 – listalla 36 pörssiyhtiötä",
+          "url": "https://www.taloustaito.fi/Rahat/porssiyhtioiden-annit-2004-2024--listalla-36-porssiyhtiota/",
+          "snippet": "Mar 11, 2025 · Listasta käyvät ilmi merkintäoikeusannit, rahastoannit, osakkeiden jakamiset, pääomanpalautukset ja yhtiöiden jakautumiset. Ne kaikki vaikuttavat verotukseen. Keräsimme eniten omistettujen Helsingin pörssissä noteerattujen yhtiöiden poikkeukselliset yhtiötapahtumat vuosilta 2004–2024."
+        },
+        {
+          "title": "Parhaat kotimaiset osinko-osakkeet 2024 - rahoituksesta ...",
+          "url": "https://kaaosteoria.fi/parhaat-kotimaiset-osinko-osakkeet-2024/",
+          "snippet": "Mitkä ovat ne parhaat kotimaiset osinko-osakkeet 2024? Tässä vertailussa painotin erityisesti osinkoja pitkällä välillä – laadukkaalla osinkoyhtiöllä on suotuisa osinkohistoria ja kohtuullinen osingonjakosuhde."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki lähteistä:** Yksikään annetuista lähteistä ei tue alkuperäisen artikkelin väittämää siitä, että nyt olisi 15 vuoteen halvin ostohetki tai että ammattisijoittaja olisi nimennyt tiettyjä kohteita.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet käsittelevät eri aiheita (tuottavuutta, ostettuja osakkeita ja annituksia), eivätkä ne analysoi tämänhetkistä arvostustasoa suhteessa vuoteen 2010.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on vain lyhyt ingressi/mainos. Siitä puuttuvat ammattisijoittajan nimi, perustelut arvostustasolle sekä itse nimetyt osakekohteet, joita lukija kehotetaan etsimään varsinaisesta artikkelista.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki käsittelevät sijoitusmarkkinoiden tilastoja ja trendejä, mutta ne eivät liity toisiinsa tai alkuperäiseen väittämään.\n5. **Yleisarvio:** Alkuperäinen teksti on tyypillinen \"clickbait\"-mainos, joka houkuttelee lukijaa klikkaamaan linkkiä lupaamalla salaisia vinkkejä. Koska annetut lähteet eivät vahvista väitteitä, artikkelin luotettavuutta ei voida tämän aineiston perusteella todentaa. Se vaikuttaa enemmän markkinointimateriaalilta kuin uutisartikkelilta."
+    }
+  }
+}
