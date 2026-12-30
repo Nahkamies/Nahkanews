@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-viereman-torin-joulukuusi-joutui-ilkivallan-kohteeksi",
+  "title": "Vieremän torin joulukuusi joutui ilkivallan kohteeksi",
+  "summary": "Vieremän torilla sijaitseva joulukuusi joutui joulun aikaan ilkivallan kohteeksi, minkä seurauksena puun valot rikkoontuivat.",
+  "created_at": "2026-12-30T11:10:46Z",
+  "date": "2026-12-30",
+  "time": "10:23",
+  "published_at": "2026-12-30T10:23:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_93886bdf.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "10:23",
+      "url": "https://high.fi/rd.cfm?rid=1236&sid=3292384491&src=rss",
+      "text": "Vieremän torilla oleva joulukuusi joutui ilkivallan kohteeksi – Valot rikkoontuivat Päivi Laitinen Tänään 12:23 | Päivitetty tänään 12:52 Vieremän torilla kuntalaisia ilahduttanut joulukuusi joutui joulun aikaan ilkivallan kohteeksi. Sen seurauksena valot olivat rikkoontuneet. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Vieremän torilla oleva joulukuusi joutui ilkivallan kohteeksi – Valot rikkoontuivat (Miilu)",
+      "file": "highfipohjoissavo_2026-12-30_93886bdf.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Vieremä",
+        "url": "https://en.wikipedia.org/wiki/Vierem%C3%A4"
+      },
+      {
+        "title": "Päivi Räsänen",
+        "url": "https://en.wikipedia.org/wiki/P%C3%A4ivi_R%C3%A4s%C3%A4nen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vieremän torilla oleva joulukuusi joutui ilkivallan kohteeksi.",
+        "Joulukuusen valot rikkoontuivat ilkivallan seurauksena."
+      ],
+      "queries": [
+        "Vieremän tori joulukuusi ilkivallan kohde",
+        "Vieremä joulukuusen valot rikottu"
+      ],
+      "results": [
+        {
+          "title": "Vieremä – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Vieremä",
+          "snippet": "Iisalmi–Kontiomäki-rata kulkee Vieremän kunnan alueella Kauppilanmäen ja Soinlahden välillä, mutta yhtään asemaa tai seisaketta ei Vieremän kunnan alueella enää ole."
+        },
+        {
+          "title": "Vieremän torilla olevan joulukuusen valot rikottiin joulun ...",
+          "url": "https://www.miilu.fi/paikalliset/10081369",
+          "snippet": "11 hours ago · Vieremän torilla kuntalaisia ilahduttanut joulukuusi joutui joulun aikaan ilkivallan kohteeksi. Sen seurauksena valot olivat rikkoontuneet."
+        },
+        {
+          "title": "Vieremän joulunavaus kokoaa kylän torille jo 20. kerran",
+          "url": "https://ylasavolainen.fi/articles/article/viereman-joulunavaus-kokoaa-kylan-torille-jo-20-kerran",
+          "snippet": "Nov 17, 2026 · Vieremän joulunavausta vietetään torstaina 26. marraskuuta kello 18 Vieremän torilla. Tänä vuonna tapahtuma järjestetään jo 20. kerran, ja luvassa on tuttua jouluista ohjelmaa koko perheelle."
+        },
+        {
+          "title": "Vieremän tori - Vierema",
+          "url": "https://vierema.fi/viereman-tori/",
+          "snippet": "Torille rakennettiin torikatos loppuvuodesta 2022. Tori on maksutta käytettävissä torimyyntiin sekä tapahtumien järjestämiseen. Torilla on tarvittaessa käytettävissä sähköä torikatoksessa ja sähkökaivosta (sähkökaivon avaimen saa kunnanviraston neuvonnasta)."
+        },
+        {
+          "title": "Maisemareitti - Vierema",
+          "url": "https://vierema.fi/vapaa-aika-ja-hyvinvointi/luonto/maisemareitti/",
+          "snippet": "Tori toimii myös Vieremän maisemareitin lähtöpisteenä. Joulun ajaksi torille pystytetään perinteisesti joulukuusi ja pylväisiin laitetaan kauniit kausivalot. Kesäisin valopylväissä olevista kehikoista saa tietoa Vieremän kesätapahtumista."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 2 tukee täysin artikkelin väittämää siitä, että Vieremän torin joulukuusi joutui ilkivallan kohteeksi ja sen valot rikkoontuivat. Lähde 5 vahvistaa myös perinteen pystyttää joulukuusi torille.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt maksumuurin takainen uutinen, joten se ei sisällä yksityiskohtia (kuten tekijöitä tai vahinkojen määrää), joita muissakaan lähteissä mainitaan. Muut lähteet kertovat yleistä tietoa torista ja joulunavauksista, mutta eivät tarkemmin itse ilkivallasta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä. Lähde 2 on todennäköisesti sama uutinen tai peräisin samasta lähteestä kuin alkuperäinen artikkeli. Muut lähteet (Wikipedia, kunnan sivut) tarjoavat vain taustatietoa paikasta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava tässä kontekstissa, sillä sen keskeinen väite on vahvistettu toisessa lähteessä sanasta sanaan."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-asuinrakennuksen-romahdus-leverkusenissa-saksassa-vaati",
+  "title": "Asuinrakennuksen romahdus Leverkusenissa Saksassa vaati vähintään kahdeksan kuollutta",
+  "summary": "Maanantaina Leverkusenissa Länsi-Saksassa tapahtunut räjähdys johti asuinrakennuksen romahdukseen, jossa kuoli vähintään kahdeksan ihmistä. Viimeinen kadonneen ruumis löytyi keskiviikkona, mutta etsinnät jatkuvat vielä varmistuksena. Viranomaiset epäilevät 56-vuotiasta miestä räjähdyksen tahallisesta aiheuttamisesta. Epäilty on vakavasti loukkaantunut ja sairaalahoidossa, joten häntä ei ole vielä voitu kuulustella. Tutkijat analysoivat tällä hetkellä epäillyn autoa, elektronisia laitteita sekä videomateriaalia selvittääkseen tapahtumien kulun ja motiivin.",
+  "created_at": "2026-12-30T11:08:50Z",
+  "date": "2026-12-30",
+  "time": "12:05",
+  "published_at": "2026-12-30T12:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_b0fd2b52.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292378640&src=rss",
+      "text": "Asuinrakennus romahti Saksassa – Ainakin kahdeksan kuollut\nAinakin kahdeksan ihmistä on kuollut asuinrakennuksen romahdettua maanantaina tapahtuneen räjähdyksen seurauksena Leverkusenissa Länsi-Saksassa, uutistoimisto Reuters kertoo.\nLeverkusenin palokunnan tiedottaja kertoi keskiviikkona uhriluvun nousseen kahdeksaan, kun viimeisen kadonneeksi ilmoitetun henkilön ruumis löydettiin tapahtumapaikalta.\nTiedottajan mukaan etsintäoperaatio jatkuu yhä sen varmistamiseksi, ettei raunioissa ole enää ketään.\nTahallinen teko?\nViranomaisten mukaan talon asukas saattoi aiheuttaa räjähdyksen tahallaan.\nSyyttäjät ja poliisi kertoivat aiemmin, että epäilty asukas on 56-vuotias mies.\nEpäilty loukkaantui romahduksessa vakavasti, ja hän on edelleen sairaalahoidossa. Viranomaisten mukaan häntä ei ole voitu toistaiseksi kuulustella.\nTutkijat ovat tutkineet epäillyn auton ja tutkivat parhaillaan paikalta löydettyjä elektronisia laitteita, kuten matkapuhelimia ja tablettia, joiden uskotaan kuuluvan miehelle.\nViranomaiset käyvät lisäksi läpi videomateriaalia, jossa rakennuksen sisällä on mahdollisesti tulta juuri ennen romahdusta.\nRäjähdyksen tarkka syy ja epäillyn mahdollinen motiivi ovat kuitenkin yhä epäselviä.",
+      "original_title": "Asuinrakennus romahti Saksassa – Ainakin kahdeksan kuollut (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-30_b0fd2b52.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimiston ja viranomaisten tietoihin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu uutistoimiston ja viranomaisten tietoihin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Leverkusen",
+        "url": "https://en.wikipedia.org/wiki/Leverkusen"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Asuinrakennus romahti räjähdyksen seurauksena Leverkusenissa Länsi-Saksassa maanantaina.",
+        "Ainakin kahdeksan ihmistä kuoli onnettomuudessa.",
+        "Epäiltynä on 56-vuotias mies, joka loukkaantui romahduksessa vakavasti ja on sairaalahoidossa.",
+        "Viranomaiset tutkivat epäillyn autoa sekä paikalta löydettyjä elektronisia laitteita.",
+        "Viranomaiset analysoivat videomateriaalia, jossa rakennuksen sisällä on mahdollisesti tulta ennen romahdusta."
+      ],
+      "queries": [
+        "rakennuksen räjähdys ja romahdus Leverkusen Länsi-Saksa",
+        "Leverkusen rakennuksen romahdus kuolonuhrit",
+        "Leverkusen räjähdys epäilty 56-vuotias mies",
+        "Leverkusen rakennuksen romahdus tutkinta elektroniset laitteet",
+        "Leverkusen räjähdys videomateriaali tulipalo ennen romahdusta"
+      ],
+      "results": [
+        {
+          "title": "Länsi-Saksassa useita ihmisiä kateissa kerrostalon romahdettua ...",
+          "url": "https://yle.fi/a/74-20264223",
+          "snippet": "Kerrostalo romahti räjähdyksen jälkeen varhain maanantaina Leverkusenissa Länsi-Saksassa. Ainakin yksi ihminen kuoli ja neljä loukkaantui. Pelastajat etsivät raunioista eloonjääneitä. Paikallisen palokunnan mukaan talossa oli onnettomuushetkellä arviolta 16 ihmistä."
+        },
+        {
+          "title": "Saksa | Poliisi epäilee 56-vuotiaan asukkaan aiheuttaneen ...",
+          "url": "https://www.hs.fi/maailma/art-2000012509253.html",
+          "snippet": "Poliisi epäilee Saksan Leverkusenin maanantaista kerrostaloräjähdystä tahallaan aiheutetuksi. Rakennus romahti räjähdyksen seurauksena. Ainakin kaksi ihmistä kuoli. Kuusi ihmistä on yhä kateissa romahtaneen talon raunioissa. Epäilty 56-vuotias mies on sairaalassa eikä poliisi ole päässyt vielä kuulustelemaan häntä."
+        },
+        {
+          "title": "Kerrostalo romahti Saksassa - yksi kuollut",
+          "url": "https://www.is.fi/ulkomaat/art-2000012504814.html",
+          "snippet": "Reuters uutisoi maanantaina, että paikallislehden mukaan rakennuksen ylemmissä kerroksissa olisi syttynyt tulipalo ennen räjähdystä. - Vaikuttaa siltä, että räjähdys tapahtui rakennuksen yläosassa eikä alaosassa, Nordrhein-Westfalenin sisäministeri Herbert Reul sanoi alueellisen WDR-televisiokanavan lähetyksessä, kertoo Reuters."
+        },
+        {
+          "title": "Jo 4 kuollut kerrostalon romahduttua Saksassa - asukasta epäillään",
+          "url": "https://www.is.fi/ulkomaat/art-2000012509391.html",
+          "snippet": "Reuters uutisoi maanantaina, että paikallislehden mukaan rakennuksen ylemmissä kerroksissa olisi syttynyt tulipalo ennen räjähdystä. - Vaikuttaa siltä, että räjähdys tapahtui rakennuksen yläosassa eikä alaosassa, Nordrhein-Westfalenin sisäministeri Herbert Reul sanoi alueellisen WDR-televisiokanavan lähetyksessä, kertoo Reuters."
+        },
+        {
+          "title": "Räjähdys romahdutti kerrostalon Leverkusenissa, kuusi yhä kateissa",
+          "url": "https://ukkuutiset.fi/uutiset/rajahdys-romahdutti-kerrostalon-leverkusenissa-kuusi-yha-kat-a65039a.html",
+          "snippet": "Kuusi ihmistä on edelleen kateissa nelikerroksisen asuintalon raunioissa Länsi-Saksan Leverkusenissa. Räjähdys romahdutti rakennuksen maanantain vastaisena yönä kello 3.33. Leverkusen sijaitsee Nordrhein-Westfalenin osavaltiossa. Talo oli Alkenrathin kaupunginosassa. Poliisi on kertonut kahden kuolleen olevan 44-vuotias mies ja 46-vuotias ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä räjähdyksestä ja rakennuksen romahduksesta Leverkusenissa maanantaina, 56-vuotiaan miehen epäilystä tahallisesta teosta, epäillyn sairaalahoidosta sekä tutkinnasta (videot, tulipalo ennen räjähdystä).\n2. **Ristiriidat:** Uhriluvut vaihtelevat lähteiden välillä (1, 2 ja 4 kuollutta), mutta alkuperäinen artikkeli väittää kuolleita olevan ainakin kahdeksan. Tämä viittaa siihen, että alkuperäinen artikkeli on kirjoitettu myöhemmin (keskiviikkona), kun uhriluku oli päivittynyt.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkat yksityiskohdat, kuten räjähdyksen kellonaika (3.33), kaupunginosa (Alkenrath) ja kuolleiden iät (44 ja 46 vuotta).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään johdonmukaisia, mutta ne edustavat tapahtumien eri vaiheita (uutisointi etenee kuolleiden määrän kasvaessa ja epäillyn tarkentuessa).\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava. Se näyttää olevan uutiskierron viimeisin päivitys, joka kokoaa yhteen aiemmissa lähteissä mainitut tiedot ja päivittää uhriluvun lopulliseksi."
+    }
+  }
+}

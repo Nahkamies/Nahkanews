@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-veromuutos-vaikuttaa-elakesaastamiseen-vuoden-2027-alusta",
+  "title": "Veromuutos vaikuttaa eläkesäästämiseen vuoden 2027 alusta",
+  "summary": "Vuoden 2027 alussa astuva veromuutos vaikuttaa satojen tuhansien suomalaisten suosittuun eläkesäästämiseen. Asiantuntijat varoittavat, ettei tiettyä säästökeinoa kannata enää käyttää muutoksen jälkeen, ja kehottavat toimimaan ajoissa mahdollisten suurten kulujen välttämiseksi.",
+  "created_at": "2026-12-30T11:09:18Z",
+  "date": "2026-12-30",
+  "time": "12:05",
+  "published_at": "2026-12-30T12:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_cb0ff729.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292378641&src=rss",
+      "text": "Kotimaa\nAsiantuntija varoittaa: Tätä säästökeinoa ei enää kannata käyttää vuonna 2027\nVeromuutos iskee vuoden alussa satoihintuhansiin suomalaisiin. Vaikutukset suosittuun eläkesäästämisen keinoon ovat merkittäviä. Toimi näin ja voit säästää tuhansia euroja kuluissa.",
+      "original_title": "Yli 100 000 suomalaiselle aukesi harvinainen mahdollisuus – Nämä rahat voi pian nostaa kerralla (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_cb0ff729.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti käyttää klikkiotsikkoa ja ohjailevaa kieltä (\"Toimi näin ja voit säästää\"), mikä on tyypillistä markkinointipainotteiselle mielipide- tai neuvontasisällölle.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti käyttää klikkiotsikkoa ja ohjailevaa kieltä (\"Toimi näin ja voit säästää\"), mikä on tyypillistä markkinointipainotteiselle mielipide- tai neuvontasisällölle."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Yli 100 000 suomalaiselle on avautunut mahdollisuus nostaa rahoja kerralla.",
+        "Vuonna 2027 tiettyä säästökeinoa ei enää kannata käyttää.",
+        "Vuoden alussa tapahtuva veromuutos vaikuttaa satoihin tuhansiin suomalaisiin.",
+        "Veromuutos vaikuttaa merkittävästi suosittuun eläkesäästämisen keinoon."
+      ],
+      "queries": [
+        "suomalaiset varojen kerrallaan nosto",
+        "säästökeinojen muutokset 2027",
+        "Suomen veromuutokset vuoden alussa",
+        "eläkesäästämisen veromuutokset Suomi"
+      ],
+      "results": [
+        {
+          "title": "Suomen kielen kirosanat - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomen_kielen_kirosanat",
+          "snippet": "Suomen kielen kirosanat ovat ei-kirjaimellisesti käytettyjä suomenkielisiä sanoja, jotka rikkovat jotain kulttuurista tabua. Tällaiset tabut liittyvät esimerkiksi uskontoon, eritteisiin tai seksuaalisuuteen. Useat suomen kielessä nykyään kirosanana käytetyt sanat eivät alun perin olleet kirosanoja, vaan ovat muuttuneet sellaisiksi vähitellen. [1][2] Paitsi parahduksiin ja ..."
+        },
+        {
+          "title": "Suomen kunniamerkit - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Suomen_kunniamerkit",
+          "snippet": "Tämä artikkeli käsittelee kansallista kunniamerkkijärjestelmää. Suomen kunniamerkit on myös Jari Tiaisen kirja."
+        },
+        {
+          "title": "Miten varojen nostoa listaamattomasta osakeyhtiöstä verotetaan ...",
+          "url": "https://www.veronmaksajat.fi/neuvot/yritysverotus/omistajan-verotus/varojen-nosto-yhtiosta/2016/miten-varojen-nostoa-listaamattomasta-osakeyhtiosta-verotetaan/",
+          "snippet": "Ostin listaamattoman yhtiön osakkeita vuonna 2015. Entinen omistaja oli sijoittanut vuonna 2013 yhtiöön lisää pääomaa, joka kirjattiin vapaan pääoman rahastoon. Nyt vuonna 2016 haluaisin nostaa kyseisiä varoja ulos yhtiöstä. Miten varojen nostoa verotetaan?"
+        },
+        {
+          "title": "VAROJEN NOSTO LISTAA- MATTOMASTA OSAKEYHTI- ÖST - Theseus",
+          "url": "https://www.theseus.fi/bitstream/handle/10024/90675/sirvio_tuomo.pdf.pdf;sequence=1",
+          "snippet": "Koulutusala Yhteiskuntatieteiden, liiketalouden ja hallinnon ala Koulutusohjelma Liiketalouden koulutusohjelma Työn tekijä Tuomo Sirviö Työn nimi Varojen nosto listaamattomasta osakeyhtiöstä - Verouudistuksen 2014 mukanaan tuomat muutokset osingon vero-tukseen Päiväys 7.4.2015"
+        },
+        {
+          "title": "PDF PIENEN OSAKEYHTIÖN VEROSUUNNITTELU JA VAROJEN NOSTO YHTIÖS- - Theseus",
+          "url": "https://www.theseus.fi/bitstream/handle/10024/99552/huhtakangas_jutta.pdf",
+          "snippet": "Opinnäytetyön aiheena on verosuunnittelu ja varojen nosto pienestä osakeyhtiöstä. Opinnäyte-työssä tutkitaan, mitä keinoja pienellä osakeyhtiöllä on verosuunnitteluun ja miten varoja voi nos-taa yhtiöstä ulos. Lisäksi tutkitaan miten yrittäjän kannattaa nostaa varoja yhtiöstä. Laskelmissa selvitetään, mikä on sekä yrittäjän että yrityksen kannalta edullisin tapa ..."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Yksikään alkuperäisen artikkelin väittämä ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteet eivät sisällä tietoa vuoden 2027 veromuutoksista tai eläkesäästämisestä, joten suoria ristiriitoja ei voida todeta, mutta artikkelin väitteille ei löydy vahvistusta.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli on hyvin yleisluontoinen eikä mainitse konkreettisia verolakeja tai säästökeinoja, joita lähteet 3–5 käsittelevät (kuten listaamattomat osakeyhtiöt ja osingon verotus).\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä. Ne käsittelevät täysin eri aiheita: kirosanoja, kunniamerkkejä ja yritysten varojen nostoa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se käyttää tyypillistä \"clickbait\"-tyyliä (houkuttelevat otsikot, epämääräiset lupaukset säästöistä), eikä se anna mitään konkreettista tietoa. Annetut lähteet eivät liity artikkelin aiheeseen, mikä viittaa siihen, että artikkeli on joko harhaanjohtava tai mainosmainen sisältö, jolla ei ole faktapohjaa."
+    }
+  }
+}
