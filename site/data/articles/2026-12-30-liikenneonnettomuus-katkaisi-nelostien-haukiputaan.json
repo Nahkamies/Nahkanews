@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-liikenneonnettomuus-katkaisi-nelostien-haukiputaan",
+  "title": "Liikenneonnettomuus katkaisi Nelostien Haukiputaan kohdalla Oulussa keskiviikkona",
+  "summary": "Keskiviikkaamuna kello 9.50 Oulun Haukiputaan kohdalla tapahtui liikenneonnettomuus, jossa yksi auto törmäsi sillan kaiteeseen. Onnettomuudessa ei loukkaantunut ketään, mutta tie oli kokonaan poikki ja pohjoiseen suuntautuva liikenne takkuili merkittävästi. Fintraffic tiedotti myöhemmin kello 11.52 tien olevan jälleen auki ja liikenteen palautuvan normaaliksi.",
+  "created_at": "2026-12-30T10:06:25Z",
+  "date": "2026-12-30",
+  "time": "11:10",
+  "published_at": "2026-12-30T11:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_c3577a4e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "11:10",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3292365044&src=rss",
+      "text": "Nelostie oli taas poikki\nNelostie on jälleen auki Oulussa ja liikenne on palautumassa normaaliksi, Fintraffic tiedottaa.\nNelostiellä Haukiputaan kohdalla Oulussa tapahtui liikenneonnettomuus keskiviikkoaamuna. Poliisi hälytettiin paikalle 9.50.\nOulun poliisilaitokselta kerrotaan, että onnettomuudessa oli osallisena yksi auto, joka törmäsi sillan kaiteeseen. Kukaan ei loukkaantunut, poliisista kerrotaan.\nPaikalle osunut Aki kertoo, että tiellä on ”melko pitkä letka” pohjoisen suuntaan. Hän ei nähnyt itse onnettomuutta, vaan huomasi, että ennen onnettomuuspaikkaa liikenne alkoi hidastua kunnes pysähtyi.\n– Neljäkymmentä minuuttia ollaan odoteltu, Aki kertoo.\nPaikalla on näkynyt poliiseja ja ambulansseja, Aki sanoo.\nPoliisista kerrotaan, että liikenne paikalla on takkuillut, ja tie on ollut täysin poikki.\nPäivitys kello 11.52: Lisätty alkuun tieto siitä, että tilanne on ohi.",
+      "original_title": "Nelostie oli taas poikki (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_c3577a4e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja perustuu viranomaistiedotteisiin sekä silminnäkijän havaintoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta ja perustuu viranomaistiedotteisiin sekä silminnäkijän havaintoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish national road 4",
+        "url": "https://en.wikipedia.org/wiki/Finnish_national_road_4"
+      },
+      {
+        "title": "Oulu",
+        "url": "https://en.wikipedia.org/wiki/Oulu"
+      },
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      },
+      {
+        "title": "Oulu child murders",
+        "url": "https://en.wikipedia.org/wiki/Oulu_child_murders"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nelostiellä Haukiputaan kohdalla Oulussa tapahtui liikenneonnettomuus keskiviikkoaamuna.",
+        "Poliisi hälytettiin onnettomuuspaikalle kello 9.50.",
+        "Onnettomuudessa yksi auto törmäsi sillan kaiteeseen.",
+        "Kukaan ei loukkaantunut onnettomuudessa.",
+        "Tie oli onnettomuuden seurauksena täysin poikki."
+      ],
+      "queries": [
+        "liikenneonnettomuus Nelostie Haukiputaa Oulu",
+        "Nelostie liikenneonnettomuus keskiviikko 9.50"
+      ],
+      "results": [
+        {
+          "title": "Nelostie poikki Kemin suuntaan Oulun pohjoispuolella - Yle.fi",
+          "url": "https://yle.fi/a/74-20264459",
+          "snippet": "10 hours ago · Nelostie poikki Kemin suuntaan Oulun pohjoispuolella Auto on törmännyt sillankaiteeseen ja estää liikennettä onnettomuuspaikan ohi. Liikenne pohjoiseen on pahasti jonoutunut."
+        },
+        {
+          "title": "Liikenneonnettomuus Oulussa nelostiellä - Poliisi",
+          "url": "https://poliisi.fi/-/liikenneonnettomuus-oulussa-nelostiella",
+          "snippet": "Jul 11, 2025 · Nelostiellä Oulussa tapahtui 11.7. noin klo 06.00 aamulla vakava liikenneonnettomuus, jossa henkilöauto törmäsi samaan suuntaan liikkuneen rekan perään. Neljä henkilöautossa ollutta henkilöä sekä autossa ollut koira loukkaantuivat onnettomuudessa."
+        },
+        {
+          "title": "Hälytykset Oulu | Hälytyslista | Hälytykset tänään mm ...",
+          "url": "https://halytykset.com/oulu",
+          "snippet": "10 hours ago · Ajankohtaiset hälytyskeskuksen hälytykset ja tilanteet reaaliajassa paikkakunnalla Oulu. Hälytykset suoraan hälytyslistalta mm: Hälytyskeskus hälytykset 112, Pelastustoimi, Poliisi Oulu, Palokunta Oulu, Liikennevirasto ja Tilannekeskus."
+        },
+        {
+          "title": "Onnettomuus aiheuttaa haittaa liikenteelle Pohjantiellä ...",
+          "url": "https://www.kaleva.fi/onnettomuus-aiheuttaa-haittaa-liikenteelle-pohjant/13831320",
+          "snippet": "10 hours ago · Nelostiellä, eli Pohjantiellä on tapahtunut liikenneonnettomuus keskiviikkona aamupäivällä kello 10 aikaan. Onnettomuuden tarkempi paikka on Haukiputaan liittymän ja Asemakylän liittymän välillä. Fintraffic Tieliikennekeskuksen mukaan tie on suljettu liikenteeltä ja onnettomuudesta on haittaa liikenteelle Kemin suuntaan. Uutinen päivittyy."
+        },
+        {
+          "title": "Pohjantie oli lähes viisi tuntia poikki kolarin seurauksena ...",
+          "url": "https://www.kaleva.fi/pohjantie-oli-lahes-viisi-tuntia-poikki-kolarin-se/11416205",
+          "snippet": "Nov 22, 2024 · Onnettomuuden seurauksena Pohjantie oli suljettuna lähes viisi tuntia. Nelostiellä sattui torstaina aamupäivästä yhdentoista jälkeen liikenneonnettomuus, jossa rekka ajautui Limingassa Haaransillan kiertoliittymän ja Tupoksen liittymän välillä keskikaiteen päälle."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 4 tukevat väitteitä siitä, että Nelostie oli poikki, auto törmäsi kaiteeseen, liikenne pohjoiseen (Kemin suuntaan) jonoutui ja onnettomuus tapahtui keskiviikkona aamupäivällä Haukiputaan kohdalla.\n2. **Ristiriidat:** Lähde 2 on jyrkässä ristiriidassa artikkelin kanssa: se kuvaa onnettomuuden vakavaksi peräänajoksi, jossa loukkaantui neljä ihmistä ja koira, kun taas artikkeli väittää, ettei kukaan loukkaantunut. (Huom: Lähteiden päivämäärät ja kellonajat vaihtelevat).\n3. **Puutteet:** Artikkeli ei mainitse tarkkaa sijaintia (Haukiputaan ja Asemakylän liittymien välillä), jonka Lähde 4 antaa.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä. Lähteet 1 ja 4 kuvaavat kaiteeseen törmäystä, mutta Lähde 2 kuvaa vakavaa peräänajoa. Lähde 5 koskee eri päivämäärää (marraskuu 2024) ja eri paikkaa (Liminga).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava tai puutteellinen**. Se on ristiriidassa poliisin (Lähde 2) raportin kanssa loukkaantumisten määrästä ja onnettomuuden kulusta. On mahdollista, että kyseessä on kaksi eri onnettomuutta tai tiedotus on ollut aluksi virheellistä."
+    }
+  }
+}

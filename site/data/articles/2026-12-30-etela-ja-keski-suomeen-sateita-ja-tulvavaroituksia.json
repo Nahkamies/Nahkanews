@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-etela-ja-keski-suomeen-sateita-ja-tulvavaroituksia",
+  "title": "Etelä- ja Keski-Suomeen sateita ja tulvavaroituksia uudenvuoden juhlan aikana",
+  "summary": "Uudenvuoden aatto ja ensimmäiset tammikuun päivät tuovat Etelä- ja Keski-Suomeen sateita, tuulta ja nollakeliä. Ilmatieteen laitoksella on torstaina ja perjantaina voimassa tulvavaroitus Uudellamaalla ja Varsinais-Suomessa, sillä 5–10 millimetrin sateet voivat tulvia paikalliteille ja pelloille. Keski-Suomessa sataa vettä ja räntää, mikä heikentää ajokeliä, kun taas Pohjois-Suomessa sää pysyy aattona poutaisena ja pakkasena. Perjantaina sateet siirtyvät maan keski- ja pohjoisosiin lumena ja räntänä, ja ajokeli muuttuu huonoksi lähes koko maassa. Sääennusteiden mukaan vuoden ensimmäiset päivät pysyvät pitkälti harmaina ja sateisina.",
+  "created_at": "2026-12-30T10:09:47Z",
+  "date": "2026-12-30",
+  "time": "11:05",
+  "published_at": "2026-12-30T11:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_64b55078.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292363643&src=rss",
+      "text": "Vuodenvaihdetta vietetään osassa maata kosteassa ja harmaassa tunnelmassa.\nSateita on nimittäin odotettavissa iltapäivän ja illan aikana Etelä- ja Keski-Suomeen, kertoo Forecan päivystävä meteorologi Ilkka Alanko.\nEtelässä vettä tulee uudenvuodenaattona Alangon mukaan 5–10 millimetriä. Torstaina ja perjantaina Uudellamaalla ja Varsinais-Suomessa on voimassa Ilmatieteen laitoksen tulvavaroitus. Sade voi aiheuttaa jokien ja purojen tulvimista paikallisteillä ja peltoalueilla.\n– Suurehkoja lätäköitä ehtii paikoitellen syntyä, Alanko toteaa.\nTuuli voimistuu päivän aikana, ja itätuuli voi illalla olla puuskissa kohtalaista. Yön aikana tuuli voi yltyä puuskissa navakaksi Etelä- ja Keski-Suomessa. Tuulista on vielä perjantaiaamunakin.\nRaketteja ammuttaessa tuuli kannattaa ottaa huomioon, muistuttavat sekä Ilmatieteen laitos että Foreca.\nKeski-Suomessa sataa torstaina vettä ja räntää, mutta Alangon mukaan maahan tuskin jää lunta. Ajokeli on räntäsateen vuoksi heikko laajalti maan keskiosissa.\nLämpötila on etelässä 1–4 asteen tuntumassa ja maan keskiosassa -2–1 asteen välillä.\nPohjois-Suomessa uudenvuoden aattoa vietetään pitkälti poutaisessa säässä. Lämpötila on muutaman asteen pakkasen puolella.\nSateet siirtyvät perjantaina maan keski- ja pohjoisosiin, missä sataa lunta ja räntää. Lisäksi itärajan tuntumassa voi Alangon mukaan tulla sateita. Ajokeli muuttuu huonoksi maan eteläosaa lukuun ottamatta koko maassa.\nSää jatkuu vuoden ensimmäisinä päivinä pitkälti harmaana ja sateisena. Poutasääkin voi hetkittäin pilkahtaa, Alanko lupaa. Viikonloppuna suuressa osassa maata on nollakeli.",
+      "original_title": "Uudenvuoden sää on niin surkea, että nyt varoitetaan jo tulvista (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-30_64b55078.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu asiantuntijoiden (Foreca ja Ilmatieteen laitos) antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu asiantuntijoiden (Foreca ja Ilmatieteen laitos) antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Ilkka Alanko",
+        "url": "https://en.wikipedia.org/wiki/Ilkka_Alanko"
+      },
+      {
+        "title": "Foreca",
+        "url": "https://en.wikipedia.org/wiki/Foreca"
+      },
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Etelä- ja Keski-Suomeen on odotettavissa sateita uudenvuodenaattona iltapäivän ja illan aikana.",
+        "Etelässä sataa uudenvuodenaattona 5–10 millimetriä.",
+        "Ilmatieteen laitoksella on voimassa tulvavaroitus Uudellamaalla ja Varsinais-Suomessa torstaina ja perjantaina.",
+        "Lämpötila on etelässä 1–4 astetta ja maan keskiosassa -2–1 astetta.",
+        "Perjantaina sataa lunta ja räntää maan keski- ja pohjoisosiin."
+      ],
+      "queries": [
+        "sääennuste Etelä- ja Keski-Suomi uudenvuodenaatto",
+        "sateen määrä Etelä-Suomi uudenvuodenaatto",
+        "Ilmatieteen laitos tulvavaroitus Uusimaa Varsinais-Suomi",
+        "lämpötila Etelä-Suomi ja Keski-Suomi uudenvuodenaatto",
+        "sääennuste perjantai Keski- ja Pohjois-Suomi lumi räntä"
+      ],
+      "results": [
+        {
+          "title": "Säätiedotus | Sääennuste 28. joulukuuta 2026 | Säätiedote ...",
+          "url": "https://www.viastar.fi/Saatiedotus/",
+          "snippet": "2 days ago · Sääennuste Etelä-Suomi, Keski-Suomi ja Pohjois-Suomi. Suomen säätiedot ja sää. Sää nyt ja huomenna. Säätiedote, sääennustus ja säätiedotteet, Ilmatieteen laitos."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Uudenvuodenaattona idänpuoleinen tuuli voimistuu ja maan etelä- ja keskiosaan leviää etelästä iltapäivän puolella vesi- ja räntäsadealue, etelässä sade on pääosin vettä."
+        },
+        {
+          "title": "Kansallinen sää nyt | AccuWeather",
+          "url": "https://www.accuweather.com/fi/fi/finland-weather",
+          "snippet": "Get the Suomi weather forecast including weather radar and current conditions in Suomi across major cities."
+        },
+        {
+          "title": "Pitkän ennusteen seuranta - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/pitkan-ennusteen-seuranta",
+          "snippet": "Dec 21, 2026 · Tutustu kuukausi- ja vuodenaikaisennusteisiin, joiden avulla arvioidaan pitkän aikavälin säätiloja. Ennusteiden lähde: ECMWF."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähde 3 tukee väitettä siitä, että uudenvuodenaattona idänpuoleinen tuuli voimistuu ja Etelä- sekä Keski-Suomeen leviää vesi- ja räntäsadealue.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, sillä muut lähteet ovat liian yleisiä sisältääkseen yksityiskohtaisia sääennusteita.\n3. **Puuttuva tieto:** Muut lähteet eivät vahvista artikkelissa mainittuja tarkkoja sademääriä (5–10 mm), lämpötiloja, tulvavaroituksia tai meteorologi Ilkka Alangon kommentteja.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä siinä mielessä, etteivät ne kiistämällä toisiaan, mutta ne ovat luonteeltaan hyvin erilaisia (yksi ennustekatkelma, muut ovat yleisiä etusivuja tai palvelukuvauksia).\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa yksityiskohtaiselta ja viittaa tunnettuihin lähteisiin (Foreca, Ilmatieteen laitos). Kuitenkin annetut verkkolähteet ovat niin puutteellisia, etteivät ne pysty vahvistamaan suurinta osaa artikkelin väittämistä. Pelkän tämän aineiston perusteella artikkelin luotettavuutta ei voida täysin varmistaa, vaikka se on sisäisesti johdonmukaista.\n\n*Huomio: Lähteiden päivämäärät (2026) viittaavat siihen, että kyseessä on joko tulevaisuuden simulaatio tai virheellinen aikaleima.*"
+    }
+  }
+}

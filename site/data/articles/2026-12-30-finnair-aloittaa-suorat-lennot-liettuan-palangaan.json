@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-finnair-aloittaa-suorat-lennot-liettuan-palangaan",
+  "title": "Finnair aloittaa suorat lennot Liettuan Palangaan keväällä 2027",
+  "summary": "Finnair laajentaa reittivalikoimaansa ja aloittaa 1. huhtikuuta 2027 suorat lennot Helsingistä Liettuan rannikkokaupunki Palangaan. Kohteeseen lennetään kolme kertaa viikossa (maanantaisin, torstaisin ja lauantaisin) ATR 72 -potkuriturbiinikoneilla, ja matka-aika on noin tunti ja 15 minuuttia. Samalla lentoyhtiö lisää lentoja Riikaan ja Trondheimiin sekä pidentää Chicagon, Seattlen ja Toronton kesäreittien kautta ja kasvattaa lentojen määrää Tokioon.",
+  "created_at": "2026-12-30T10:10:19Z",
+  "date": "2026-12-30",
+  "time": "11:00",
+  "published_at": "2026-12-30T11:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-30_e6810d11.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-30",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3292362452&src=rss",
+      "text": "Finnairilta ilouutinen auringonpalvojille – suorat lennot uuteen rantakohteeseen\nRantalomasta haaveileville suomalaisille on luvassa iloisia uutisia. Finnair laajentaa reittivalikoimaansa ensi keväänä kiinnostavalla lomakohteella, joka sijaitsee yllättävän lähellä Suomea.\nLentoyhtiö aloittaa suorat lennot Liettuan rannikolla sijaitsevaan Palangaan 1. huhtikuuta 2027, kertoo Stara.\nUuteen lomakohteeseen lennetään Helsingistä kolmesti viikossa, maanantaisin, torstaisin ja lauantaisin. Reitillä liikennöidään ATR 72 -potkuriturbiinikoneilla.\nRantalomalle reilussa tunnissa\nAurinkorannoista nauttiakseen ei jatkossa tarvitse suunnata Välimerelle asti. Itämeren rannalla sijaitseva Palanga tunnetaan hiekkarannoistaan, kulttuuristaan ja historiallisista nähtävyyksistään.\nMonille suomalaisille vielä tuntematon lomakohde sopii niin pidempää kesälomaa suunnitteleville kuin pitkää viikonloppua kaipaaville matkailijoille.\nLentomatka Helsingistä Palangaan kestää vain tunnin ja 15 minuuttia. Uusi reitti helpottaa myös matkustamista läheiseen Klaipėdan kaupunkiin.\nLisää lentoja suosikkikohteisiin\nPalanga ei suinkaan ole Finnairin ensi kesän ainoa uudistus.\nLentoyhtiö lisää myös lentojaan Latvian pääkaupunkiin Riikaan, jonne on luvassa kuusi uutta viikoittaista lentovuoroa. Norjan Trondheimiin puolestaan lisätään yksi päivittäinen lentovuoro.\nKaukomatkoista haaveilevillekin on luvassa hyviä uutisia, sillä Finnair pidentää Chicagon, Seattlen ja Toronton kesäreittien liikennöintikautta. Myös Tokioon suuntautuvien lentojen määrä kasvaa.\nLähde: Stara",
+      "original_title": "Finnairilta ilouutinen auringonpalvojille – suorat lennot uuteen rantakohteeseen (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-30_e6810d11.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti välittää neutraalisti faktatietoa Finnairin uusista ja laajentuvista lentoreiteistä ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti välittää neutraalisti faktatietoa Finnairin uusista ja laajentuvista lentoreiteistä ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnair",
+        "url": "https://en.wikipedia.org/wiki/Finnair"
+      },
+      {
+        "title": "Palanga",
+        "url": "https://en.wikipedia.org/wiki/Palanga"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Klaipėda",
+        "url": "https://en.wikipedia.org/wiki/Klaip%C4%97da"
+      },
+      {
+        "title": "Kikuyu people",
+        "url": "https://en.wikipedia.org/wiki/Kikuyu_people"
+      },
+      {
+        "title": "Trondheim",
+        "url": "https://en.wikipedia.org/wiki/Trondheim"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Finnair aloittaa suorat lennot Helsingistä Palangaan 1. huhtikuuta 2027.",
+        "Palangaan lennetään kolmesti viikossa (maanantaisin, torstaisin ja lauantaisin) ATR 72 -koneilla.",
+        "Lentomatka Helsingistä Palangaan kestää tunnin ja 15 minuuttia.",
+        "Finnair lisää Riikaan kuusi uutta viikoittaista lentovuoroa ja Trondheimiin yhden päivittäisen lentovuoron.",
+        "Finnair pidentää Chicagon, Seattlen ja Toronton kesäreittien liikennöintikautta sekä kasvattaa lentojen määrää Tokioon."
+      ],
+      "queries": [
+        "Finnair Helsinki Palanga flights April 2027",
+        "Finnair Palanga flight schedule ATR 72",
+        "Finnair Helsinki Palanga flight duration",
+        "Finnair Riga new weekly flights",
+        "Finnair Trondheim daily flights"
+      ],
+      "results": [
+        {
+          "title": "Finnair flight timetables",
+          "url": "https://www.finnair.com/en/timetables",
+          "snippet": "Dec 4, 2026 · Under Details, you can see the flight's number, duration, aircraft type and other details. All flights shown are marketed by Finnair (flight number starting with AY) but can be operated by partner airlines. Start by filling in the origin and destination."
+        },
+        {
+          "title": "Flights to Palanga | Finnair",
+          "url": "https://www.finnair.com/en/destinations/europe/lithuania/palanga",
+          "snippet": "Flights to Palanga Finnair offers direct flights from Helsinki to Palanga multiple times a week, starting from 1 April 2027 onwards. Palanga Airport (PLQ) is located approximately 8 km north of the city centre of Palanga. You can reach the city from the airport in 20 minutes by bus or in 15 minutes by taxi."
+        },
+        {
+          "title": "Direct (non-stop) flights from Helsinki to Palanga",
+          "url": "https://www.flightsfrom.com/HEL-PLQ",
+          "snippet": "All flight schedules from Helsinki Airport, Finland to Palanga Intl, Lithuania. This route is operated by Finnair and the flight time is 1 hour and 15 minutes."
+        },
+        {
+          "title": "Finnair Plans Helsinki–Palanga Flights From April 2027",
+          "url": "https://www.airwaysmag.com/new-post/finnair-helsinki-palanga",
+          "snippet": "Dec 16, 2026 · Finnair’s regional partner Nordic Regional Airlines (N7), known as Norra, is scheduled to operate the 75-minute flights with ATR 72 turboprops seating 68 or 70 passengers. On Thursday, April 1, and Saturday, April 3, flight AY1127 leaves Helsinki at 20:15 and arrives in Palanga at 21:30."
+        },
+        {
+          "title": "Finnair to launch three weekly flights between Palanga and ...",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3146186/finnair-to-launch-three-weekly-flights-between-palanga-and-helsinki",
+          "snippet": "Dec 16, 2026 · Finnish airline Finnair will launch a new route between Palanga and Helsinki on April 1, 2027, expanding its network in the Baltic states, the company has announced. Flights will operate three times a week – on Mondays, Thursdays and Saturdays – using ATR regional turboprop aircraft."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus artikkelista:\n\n**1. Tuetut väittämät:**\nLähteet tukevat seuraavia tietoja: suorat lennot Helsingistä Palangaan alkavat 1. huhtikuuta 2027, lentoja on kolme kertaa viikossa (maanantaisin, torstaisin ja lauantaisin), käytössä on ATR 72 -potkuriturbiinikoneet ja lentoaika on 1 tunti 15 minuuttia.\n\n**2. Ristiriidat:**\nArtikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n\n**3. Puuttuvat tiedot:**\nArtikkeli ei mainitse, että lentoja operoi Finnairin alueellinen kumppani Nordic Regional Airlines (Norra) (Lähde 4). Lähteissä mainitaan myös tarkempia tietoja lentokentän sijainnista ja kuljetuksista kaupunkiin (Lähde 2).\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat keskenään yhteneviä ja vahvistavat toisensa erityisesti aikataulun, koneen tyypin ja reitin osalta.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on erittäin luotettava Palangaan liittyvien faktojen osalta. Huomioitavaa on, että lähteet eivät vahvista artikkelin loppuosassa mainittuja lisäyksiä Riikaan, Trondheimiin tai kaukomatkoille, mutta nämä eivät ole ristiriidassa annettujen lähteiden kanssa, koska lähteet keskittyvät vain Palangaan."
+    }
+  }
+}

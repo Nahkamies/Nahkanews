@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kelan-jarjestelmissa-on-ollut-joulunpyhien-aikaan",
+  "title": "Kelan järjestelmissä on ollut joulunpyhien aikaan kuormituksesta johtuvia häiriöitä",
+  "summary": "Kelan etuuskäsittelyjärjestelmät ovat olleet jouluviikosta alkaen hitaita tai toiminneet ajoittain kokonaan toimimattomina järjestelmien kovan loppuvuoden kuormituksen vuoksi. IT-tuotantopäällikkö Aki Kokkisen mukaan häiriöt ovat olleet lieviä ja vaikuttaneet ainoastaan käsittelijöiden työhön, eivätkä ne ole vaikuttaneet Omakelan toimintaan, etuuksien maksatukseen tai käsittelyaikoihin. Keskiviikkona aamulla yleistuen hakemukseen tehtiin päivitys, jolla pyritään korjaamaan ongelmia. Aiemmin 21.12. esiintynyt yleistukihakemuksen häiriö on eri järjestelmässä, eikä sillä vaikuta olevan yhteyttä nykyisiin ongelmiin.",
+  "created_at": "2026-12-30T10:03:12Z",
+  "date": "2026-12-30",
+  "time": "11:50",
+  "published_at": "2026-12-30T11:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_e7937c84.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "11:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292374032&src=rss",
+      "text": "Kelassa lisää häiriöitä – Tästä on kyse\nKelan järjestelmissä on ollut joulunpyhien aikaan häiriöitä. Kelan IT-tuotantopäällikkö Aki Kokkinen vahvistaa asian Iltalehdelle.\nKokkisen mukaan etuuskäsittelyihin käytetyissä järjestelmissä on ollut hitautta, ja toisinaan ne eivät ole toimineet lainkaan. Ongelmat ovat Kokkisen mukaan olleet lieviä.\nJärjestelmät ovat takkuilleet jouluviikosta alkaen. Takkuilu johtuu Kokkisen mukaan järjestelmien kuormittumisesta. Loppuvuosi on perinteisesti etuushakemusten ruuhkaisinta aikaa.\nHäiriöt eivät ole näkyneet asiakkaille, vaan ne vaikuttavat ainoastaan käsittelijöiden työhön. Omakela on toiminut, etuuksien maksatukseen ei ole ollut vaikutusta ja käsittelyajat ovat pitäneet, Kokkinen sanoo.\nKeskiviikkona aamulla yleistuen hakemuksessa oli suunniteltu huoltokatko päivityksen takia. Päivitys liittyi osaltaan myös nyt ilmenneiden ongelmien korjaamiseen.\nKelan yleistukihakemuksessa oli häiriö ennen joulua 21.12. Tuolloin asiakkailla oli vaikeuksia saada yleistukiin liittyviä työttömyysajan ilmoituksia toimitetuksi Kelaan.\nKokkisen mukaan häiriöiden mahdollista yhteyttä selvitetään, mutta vaikuttaa siltä, ettei sellaista ole. Joulua edeltänyt häiriö ilmeni eri järjestelmässä.",
+      "original_title": "Kelassa lisää häiriöitä – Tästä on kyse (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_e7937c84.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti, joka perustuu suoraan lähteestä (Kelan IT-tuotantopäällikkö) saatuihin tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti, joka perustuu suoraan lähteestä (Kelan IT-tuotantopäällikkö) saatuihin tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "2026 Finnish Cup",
+        "url": "https://en.wikipedia.org/wiki/2026_Finnish_Cup"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelan etuuskäsittelyjärjestelmissä on ollut hitautta ja toimintahäiriöitä jouluviikosta alkaen.",
+        "Häiriöt ovat johtuneet järjestelmien kuormittumisesta.",
+        "Häiriöt ovat vaikuttaneet vain käsittelijöiden työhön, eivätkä ne ole vaikuttaneet etuuksien maksatukseen tai Omakelan toimintaan.",
+        "Keskiviikkona aamulla yleistuen hakemuksessa oli suunniteltu huoltokatko päivityksen vuoksi.",
+        "Kelan yleistukihakemuksessa oli häiriö 21.12., joka vaikeutti työttömyysajan ilmoitusten toimittamista."
+      ],
+      "queries": [
+        "Kela etuuskäsittelyjärjestelmät häiriöt jouluviikko",
+        "Kela järjestelmien kuormittuminen vaikutukset",
+        "Kela yleistuen hakemus huoltokatko päivitys",
+        "Kela yleistukihakemus häiriö 21.12. työttömyysilmoitukset"
+      ],
+      "results": [
+        {
+          "title": "Kelassa lisää häiriöitä – Tästä on kyse - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/9b7e1d47-0c1d-4ac4-abb0-33a932c8827d",
+          "snippet": "10 hours ago · Kelan järjestelmissä on ollut joulunpyhien aikaan häiriöitä. Kelan IT-tuotantopäällikkö Aki Kokkinen vahvistaa asian Iltalehdelle. Kokkisen mukaan etuuskäsittelyihin käytetyissä järjestelmissä on ollut hitautta, ja toisinaan ne eivät ole toimineet lainkaan. Ongelmat ovat Kokkisen ..."
+        },
+        {
+          "title": "Kelan häiriö on ohi – moni jännittää edelleen, saapuuko ...",
+          "url": "https://yle.fi/a/74-20263499",
+          "snippet": "Dec 21, 2026 · Kelan mukaan hakemus piti tehdä maanantaina ennen kello 18, jotta tuet voisivat ehtiä tilille keskiviikoksi ennen joulua. Maksu kestää noin kaksi pankkipäivää. Kelan mukaan on mahdollista, että osa jää nyt ilman joulurahojaan. Häiriö koskee noin 20 000–24 000 Kelan asiakasta."
+        },
+        {
+          "title": "Kela häiriö? Katso live-tilanne, ilmoitukset ja ratkaisut",
+          "url": "https://hairiokartta.fi/kela/",
+          "snippet": "10 hours ago · Katso Kela-palvelun ajankohtaiset häiriöt, tarkista palvelun tila ja selvitä mahdolliset syyt sekä ratkaisut ongelmiin."
+        },
+        {
+          "title": "Ajankohtaista | Tietoa Kelasta | Kela",
+          "url": "https://www.kela.fi/ajankohtaista",
+          "snippet": "Dec 21, 2026 · Kela julkaisee säännöllisesti tiedotteita, jotka on suunnattu yhteistyökumppaneille, työnantaja-asiakkaille, medialle ja sidosryhmille. Tilaa Kelan uutiskirjeitä ja saat työsi tueksi ajankohtaista tietoa Kelan tuista, palveluista ja niihin liittyvistä muutoksista."
+        },
+        {
+          "title": "Kela kehottaa hoitamaan tukiasiat ennen joulua | Yle",
+          "url": "https://yle.fi/a/3-12043017/64-3-126767",
+          "snippet": "Aug 2, 2021 · Kela-asiat kannattaa hoitaa ajoissa ennen joulua, sillä pyhät vaikuttavat etuuksien maksupäiviin, ja vuodenvaihde on Kelassa kiireistä aikaa, kerrotaan tiedotteessa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 on lähes identtinen alkuperäisen artikkelin kanssa, mikä tukee väitteitä joulunpyhien häiriöistä, IT-tuotantopäällikkö Aki Kokkisen kommentteja, järjestelmien hitautta ja syynä olevaa kuormitusta.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei löydy, mutta Lähde 2 viittaa vakavampaan häiriöön (20 000–24 000 asiakasta), kun taas alkuperäinen artikkeli väittää häiriöiden vaikuttaneen vain käsittelijöiden työhön.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Lähde 2:ssa mainittu tarkka tieto häiriön kohteesta (asiakasmäärä) ja mahdollisesta vaikutuksesta joulurahoihin.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole täysin yhteneviä. Lähde 1 tukee artikkelia, mutta Lähde 2 kuvaa asiakaspuolen ongelmia, joita alkuperäinen artikkeli ei korosta. Lähteet 3, 4 ja 5 ovat yleisluontoisia tai vanhoja eivätkä tarjoa spesifiä tietoa tästä tapauksesta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava suhteessa Lähde 1:een (Iltalehti), josta se on todennäköisesti kopioitu. Se on kuitenkin yksipuolinen, sillä se painottaa Kelan virallista näkemystä (häiriöt olivat lieviä) eikä huomioi Lähde 2:n mainitsemaa asiakasvaikutusta."
+    }
+  }
+}
