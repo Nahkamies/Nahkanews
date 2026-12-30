@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-venajalla-on-loydetty-kolme-taysin-uutta-rna-virusta-ja",
+  "title": "Venäjällä on löydetty kolme täysin uutta RNA-virusta ja kymmeniä tuntemattomia virustyyppejä",
+  "summary": "Venäjän terveysviranomainen Rospotrebnadzor ja sen johtaja Anna Popova kertovat löytäneensä maasta kolme täysin uutta, tieteellisesti luokittelematonta RNA-virusta sekä 60 muuta virusta, joilla ei ole tarkkaa tieteellistä kuvausta. Popovan mukaan osa löydöksistä saattaa muodostaa uhan väestölle, ja viruksia tutkitaan tällä hetkellä laajamittaisesti. Tietoja ei ole vielä vahvistettu riippumattomista kansainvälisistä lähteistä.",
+  "created_at": "2026-12-30T01:04:07Z",
+  "date": "2026-12-30",
+  "time": "02:10",
+  "published_at": "2026-12-30T02:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_f6860030.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "02:10",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292234336&src=rss",
+      "text": "Venäjällä löytyi täysin uusia viruksia – Vaaraa arvioidaan\nTutkijat ovat löytäneet kolme aivan uutta virusta Venäjällä, sanoo maan terveyspomo.\nViruksia ei ole aiemmin luokiteltu tieteellisesti missään päin maailmaa, kertoo Rospotrebnadzorin johtaja Anna Popova Venäjän valtiontelevision Vesti-uutisohjelmalle.\nAsiasta uutisoivat myös muun muassa Venäjän valtiollinen uutistoimisto Tass ja Turkin valtiollinen uutistoimisto Anadolu Ajansi.\nKolmen ”täysin uuden RNA-viruksen” lisäksi maassa on tunnistettu Popovan mukaan 60 uutta virusta, joilla ei ole tieteellistä kuvausta, mutta jotka ”kuuluvat tiettyihin tunnettuihin luokkiin”.\nPopovan mukaan Venäjällä tehdään laajamittaisia ja systemaattisia tutkimuksia virusten tunnistamiseksi ja tutkimiseksi. Osa löydetyistä viruksista voisi hänen mukaansa aiheuttaa uhan väestölle.\n– Testaamme vuosittain yhä suuremman määrän näytteitä, hän kertoo.\nPopovan kertomia tietoja ei ole vahvistettu riippumattomista kansainvälisistä lähteistä.\nTavanomaisiin RNA-viruksiin lukeutuvat muun muassa korona-, influenssa-, rino- ja norovirukset.\nRNA-virukset muuntuvat yleensä DNA-viruksia nopeammin, koska ne tekevät usein virheitä kopioituessaan.",
+      "original_title": "Venäjällä löytyi täysin uusia viruksia – Vaaraa arvioidaan (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-30_f6860030.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti viranomaisen tiedotteesta ja perustuu faktapohjaiseen tiedonvälitykseen ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti viranomaisen tiedotteesta ja perustuu faktapohjaiseen tiedonvälitykseen ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Anna Popova",
+        "url": "https://en.wikipedia.org/wiki/Anna_Popova"
+      },
+      {
+        "title": "Rospotrebnadzor",
+        "url": "https://en.wikipedia.org/wiki/Rospotrebnadzor"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjällä on löydetty kolme aivan uutta, aiemmin tieteellisesti luokittelematonta virusta.",
+        "Venäjällä on tunnistettu 60 uutta virusta, jotka kuuluvat tunnettuihin luokkiin, mutta joilla ei ole tieteellistä kuvausta.",
+        "Löydetyt virukset ovat RNA-viruksia.",
+        "Rospotrebnadzorin johtaja Anna Popova on esittänyt nämä tiedot Venäjän valtiontelevision Vesti-uutisohjelmalle.",
+        "Tietoja ei ole vahvistettu riippumattomista kansainvälisistä lähteistä."
+      ],
+      "queries": [
+        "Russia three new unclassified viruses",
+        "Russia 60 new virus strains description",
+        "Anna Popova Rospotrebnadzor new RNA viruses",
+        "Rospotrebnadzor new virus discovery Vesti news"
+      ],
+      "results": [
+        {
+          "title": "Three New RNA Viruses Never Before Classified Worldwide Have Been ...",
+          "url": "https://jen.jiji.com/partners/adnkronos/20261230KRONOS-202612121911827502_eng/",
+          "snippet": "Milan, Dec. 29 (Adnkronos) - Russia has identified three completely new viruses. This was announced by Anna Popova, director of the federal agency Rospotrebnadzor, according to a report by the TASS news agency. \"Over the past four years, we have identified 60 new viruses in the country. These are viruses we were not aware of, which could pose a risk to the population. They are viruses that ..."
+        },
+        {
+          "title": "Russia detects 60 new viruses in four years, including three never ...",
+          "url": "https://ruskigazeta.com/en/news/russia-detects-60-new-viruses-in-four-years-including-three-never-documented-worldwide",
+          "snippet": "Scientists in Russia have identified 60 previously unknown viruses over the past four years, Anna Popova, head of Russia's public health agency Rospotrebnadzor, announced on December 29. Three of the viruses were also new to science worldwide. All three are RNA viruses that had never appeared in the international classification system."
+        },
+        {
+          "title": "Three new RNA viruses previously unclassified have been identified ...",
+          "url": "https://en.lamilano.it/by-the-media/Three-new-RNA-viruses-previously-unclassified-in-the-world-identified--experts-announce/",
+          "snippet": "Russia has identified three completely new viruses. Anna Popova, director of the federal agency Rospotrebnadzor, announced the news, according to Tass. \"Over the past four years, we have identified 60 new viruses in the country. These are viruses we were not aware of, which could pose a risk to the population. They are viruses that have not yet been described, but which belong to certain known ..."
+        },
+        {
+          "title": "Russia announces three unclassified RNA viruses: what do we really know ...",
+          "url": "https://en.lasicilia.it/news/today/3101393/russia-announces-three-unclassified-rna-viruses-what-do-we-really-know-about-the-discovery.html",
+          "snippet": "Sixty viruses so far unknown to researchers in the country identified over four years, including three RNA viruses classified as never before internationally. This is the report presented on December 29, 2026 by Anna Popova, director of the Russian federal agency Rospotrebnadzor, during an interview with the news service Vesti, reported by Adnkronos. The data falls under the national program ..."
+        },
+        {
+          "title": "Russian Scientists Discover Three New RNA Viruses",
+          "url": "https://www.newsminimalist.com/articles/russian-scientists-discover-three-new-rna-viruses-d0004782",
+          "snippet": "Russian authorities have discovered three previously unknown viruses, according to the head of Rospotrebnadzor, Anna Popova. The new viruses are RNA-based and do not fit existing classifications, with researchers now assessing their potential danger to humans."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia väittämiä: kolme täysin uutta RNA-virusta, 60 uutta virusta (jotka kuuluvat tunnettuihin luokkiin), Anna Popovan rooli, Vesti-uutiset sekä Tass-uutistoimiston välittämä tieto. Myös maininta mahdollisesta uhasta väestölle löytyy lähteistä.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta siitä, että 60 viruksen tunnistaminen on tapahtunut nimenomaan **neljän vuoden aikana**. Lähde 4 mainitsee myös tiedon kuuluvan kansalliseen ohjelmaan.\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä. Ne kaikki viittaavat samaan Popovan ilmoitukseen ja Tass-uutistoimistoon.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava ja vastaa lähteiden sisältöä. Se on jopa varovainen mainitsemalla, ettei tietoja ole vahvistettu riippumattomista kansainvälisistä lähteistä, mikä on perusteltua, koska kaikki lähteet perustuvat Venäjän viranomaistiedotteisiin."
+    }
+  }
+}
