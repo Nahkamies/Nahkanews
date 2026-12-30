@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-voimakas-lumisade-ja-lumivyoryt-ovat-aiheuttaneet-25",
+  "title": "Voimakas lumisade ja lumivyöryt ovat aiheuttaneet 25 kuolemantapausta Pohjois-Intiassa",
+  "summary": "Intian Kashmirin aluetta kurittava vuosikymmenten rankin lumisade on johtanut vähintään 25 ihmisen kuolemaan viimeisen viikon aikana. Kuolemantapauksista 21 johtui lumivyöryistä ja neljä kivenlohkareen aiheuttamasta onnettomuudesta. Pelastusoperaatiot ovat olleet vaativia, mutta yli 1000 vuoristolomakeskuksessa jumiin jäänyttä paikallista ja turistia on saatu pelastettua. Alueella on vallinnut paikoin alle –15 asteen pakkaset, ja kylmän sään odotetaan jatkuvan vielä noin neljä päivää.",
+  "created_at": "2026-12-30T18:10:36Z",
+  "date": "2026-12-30",
+  "time": "19:05",
+  "published_at": "2026-12-30T19:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_4b6845f0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "19:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292492881&src=rss",
+      "text": "Rankin lumisade vuosikymmeniin kurittaa Intian pohjoista Kashmirin aluetta, uutisoi Reuters.\nAinakin 21 ihmistä on kuollut lumivyöryissä viimeisen viikon aikana. Lisäksi neljä ihmistä kuoli, kun kivenlohkare osui heidän autoonsa.\nYli 1000 jumiin jäänyttä paikallista ja turistia on pelastettu vuoristossa sijaitsevasta lomakeskuksesta, paikalliset viranomaiset kertoivat keskiviikkona.\nLumivyöryihin liittyvät pelastustoimet jatkuvat vaativista sääolosuhteista huolimatta, maan puolustusministeri kertoo viestipalvelu X:ssä.\nLämpötilat ovat Kashmirissa paikoin jo alle –15 celsiusastetta, ja kylmän sään odotetaan jatkuvan vielä noin neljä päivää.\nKashmirin alueella on tyypillisesti uudenvuoden aikaan paljon turisteja.",
+      "original_title": "Intiassa lumikaaos – 25 kuollut (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-30_4b6845f0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta viitaten lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta viitaten lähteisiin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Turbonilla intia",
+        "url": "https://en.wikipedia.org/wiki/Turbonilla_intia"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Intian pohjoisella Kashmirin alueella on ollut vuosikymmeniin rankin lumisade.",
+        "Ainakin 21 ihmistä on kuollut lumivyöryissä viimeisen viikon aikana.",
+        "Neljä ihmistä kuoli, kun kivenlohkare osui heidän autoonsa.",
+        "Yli 1000 jumiin jäänyttä paikallista ja turistia on pelastettu vuoristolomakeskuksesta.",
+        "Lämpötilat Kashmirissa ovat paikoin alle –15 celsiusastetta."
+      ],
+      "queries": [
+        "heaviest snowfall North Kashmir decades",
+        "Kashmir avalanche deaths last week",
+        "Kashmir rockfall car accident deaths",
+        "Kashmir mountain resort rescue 1000 people",
+        "Kashmir temperatures below -15 degrees"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

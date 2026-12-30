@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-trump-ja-putin-keskustelivat-yhdysvaltain-tekemista",
+  "title": "Trump ja Putin keskustelivat Yhdysvaltain tekemistä ilmaiskuista Kuubaan",
+  "summary": "Venäjän presidentti Vladimir Putin on keskustellut Yhdysvaltain presidentin Donald Trumpin kanssa Kuuban tilanteesta. Kremlin neuvonantaja Juri Ušakovin mukaan Putin esitti Trumpille näkemyksensä maanantaina Havannan satamaan kohdistuneista ilmaiskuista. Putin on aiemmin ilmaissut solidaarisuuttaan Kuuban presidentti Miguel Diaz-Canelille. Yhdysvaltain tekemiä iskuja on kritisoitu kansainvälisen oikeuden vastaisina.",
+  "created_at": "2026-12-30T18:11:30Z",
+  "date": "2026-12-30",
+  "time": "19:00",
+  "published_at": "2026-12-30T19:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_897e2c76.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292491101&src=rss",
+      "text": "Venäjän presidentti Vladimir Putin on keskustellut Kuuban tilanteesta Yhdysvaltain presidentin Donald Trumpin kanssa.\nKeskustelusta kertoo Kremlin ulkopoliittinen neuvonantaja Juri Ušakovin.\nUšakovin mukaan Putin oli kertonut Trumpille näkemyksensä Yhdysvaltain Havannan satamaan maanantaina suuntaamista ilmaiskuista.\nPutin ilmaisi aiemmin solidaarisuuttaan Kuuballe puhelinkeskustelussa Kuuban presidentin Miguel Diaz-Canelin kanssa.\nYhdysvaltain maanantainen isku on herättänyt arvostelua, sillä sitä pidetään kansainvälisen oikeuden vastaisena.",
+      "original_title": "Trump ja Putin keskustelivat Kuubasta (Yle)",
+      "file": "highfiulkomaat_2026-12-30_897e2c76.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta keskustelusta ja sen taustoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta keskustelusta ja sen taustoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kuuba"
+      },
+      {
+        "title": "Nils Ušakovs",
+        "url": "https://en.wikipedia.org/wiki/Nils_U%C5%A1akovs"
+      },
+      {
+        "title": "Miguel Díaz-Canel",
+        "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+      },
+      {
+        "title": "Kremlin",
+        "url": "https://en.wikipedia.org/wiki/Kremlin"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vladimir Putin ja Donald Trump ovat keskustelleet Kuuban tilanteesta.",
+        "Kremlin ulkopoliittinen neuvonantaja Juri Ušakov on kertonut kyseisestä keskustelusta.",
+        "Putin on kertonut Trumpille näkemyksensä Yhdysvaltain maanantaisista ilmaiskuista Havannan satamaan.",
+        "Putin on ilmaissut solidaarisuuttaan Kuuballe puhelinkeskustelussa presidentti Miguel Diaz-Canelin kanssa.",
+        "Yhdysvallat on toteuttanut maanantaina iskun Havannan satamaan."
+      ],
+      "queries": [
+        "Putin Trump conversation Cuba",
+        "Yuri Ushakov Kremlin Cuba statement",
+        "US airstrikes Havana port Monday",
+        "Putin Miguel Diaz-Canel phone call Cuba",
+        "US attack Havana port Monday"
+      ],
+      "results": [
+        {
+          "title": "Dictator Putin Condemns His 'Friend' Trump's Attack On Cuba | HuffPost ...",
+          "url": "https://www.huffingtonpost.co.uk/entry/vladimir-putin-donald-trump-cuba-ukraine_uk_6b34bcb3e4b0a1b65003a105",
+          "snippet": "Putin Condemns His 'Friend' Trump's Attack On Cuba With A Stunning Lack Of Self-Awareness The Russian leader triggered the largest war in Europe since World War 2 when he invaded Ukraine."
+        },
+        {
+          "title": "BIG! Putin Confronts Trump Over Cuba In Phone Call? Big Details Out ...",
+          "url": "https://timesofindia.indiatimes.com/videos/international/big-putin-confronts-trump-over-cuba-in-phone-call-big-details-out-us-must-/videoshow/137179045.cms",
+          "snippet": "Days after US military strikes on Cuba, President Donald Trump held a telephone conversation with Russian President Vladimir Putin to discuss the Russia-Ukraine war. In a Truth Social post ..."
+        },
+        {
+          "title": "Trump and Putin Discuss Ukraine War, Attack on Cuba in Latest Phone ...",
+          "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644",
+          "snippet": "U.S. President Donald Trump and Russia's Vladimir Putin spoke by phone on Wednesday about negotiations to end the war in Ukraine and the U.S. military's strike on Cuba this week, which Moscow ..."
+        },
+        {
+          "title": "Russia Responds After Trump Says He Plans to 'Take' Cuba",
+          "url": "https://www.newsweek.com/russia-responds-after-trump-says-he-plans-to-take-cuba-11691483",
+          "snippet": "Russia warned Cuba is facing \"unprecedented challenges\" due to the ongoing U.S. oil blockade against the island."
+        },
+        {
+          "title": "Ukraine worries Trump's Cuba attack will 'embolden' Putin",
+          "url": "https://www.politico.com/news/2026/12/28/ukraine-worries-trumps-cuba-attack-will-embolden-putin",
+          "snippet": "KYIV — Ukrainian officials are worried that Donald Trump's attack on Cuba will encourage Vladimir Putin and divert U.S. attention from the war in Ukraine. \"The attack will surely only ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat väitettä, että Trump ja Putin keskustelivat puhelimitse Yhdysvaltojen iskusta Kuubaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee Kremlin neuvonantaja Juri Ušakovin lähteenä, mitä muut lähteet eivät vahvista.\n3. **Puutteet:** Muut lähteet (2, 3 ja 5) korostavat merkittävästi, että puhelun pääaiheena oli myös Ukrainan sota ja sen lopettaminen, mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä: kaikki vahvistavat Yhdysvaltojen tehneen iskun Kuubaan ja Trumpin sekä Putinin keskustelleen asiasta. Lähteiden sävy vaihtelee (esim. HuffPost on kriittinen).\n5. **Yleisarvio:** Alkuperäinen artikkeli on perusasioiltaan luotettava, mutta se on puutteellinen, koska se jättää pois kontekstin Ukrainan sodasta, joka oli keskeinen osa keskustelua. Artikkeli keskittyy vain Kuubaan, mikä antaa kapean kuvan tilanteesta."
+    }
+  }
+}

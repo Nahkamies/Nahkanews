@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-venalaisohjus-ei-ollut-matkalla-kohti-asevarikkoa",
+  "title": "Venäläisohjus ei ollut matkalla kohti asevarikkoa",
+  "summary": "Jouluaattona Suomen ilmatilaan tunkeutunut ja Pyhäjärvellä alas ammuttu venäläinen risteilyohjus ei Helsingin Sanomien mukaan ollut matkalla kohti asevarikkoa, vaan se olisi lentänyt kohteen ohi ja mahdollisesti jopa Norjaan asti. Tiedustelutiedot ja presidentti Vladimir Putinin 28. joulukuuta presidentti Alexander Stubbin kanssa käymä puhelu viittaavat siihen, että kyseessä oli tekninen virhe ja vahingossa tapahtunut harhautuminen eikä tahallinen provokaatio. Venäjä oli yrittänyt ampua ohjuksen alas jo Laatokan yllä, mutta epäonnistunut siinä. Poliisi varoittaa edelleen välttämään Pyhäjärven Havukkamäen alueella mahdollisesti olevia ohjuksen palasia.",
+  "created_at": "2026-12-30T18:08:27Z",
+  "date": "2026-12-30",
+  "time": "19:10",
+  "published_at": "2026-12-30T19:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_99e83438.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "19:10",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292494230&src=rss",
+      "text": "Julkisuudessa levinneet epäilyt Suomen ilmatilassa lentäneen venäläisohjuksen kohteesta eivät Helsingin Sanomien tietojen mukaan pidä paikkaansa.\nSuomen ilmatilaan jouluaatonaattona tunkeutunut venäläinen risteilyohjus ei ollut matkalla kohti asevarikkoa, kertoo Helsingin Sanomat.\nJulkisuudessa on esitetty epäilyjä siitä, että ohjus olisi voinut osua asevarikkoon tai sen läheisyyteen, jos Suomen ilmavoimat ei olisi ampunut sitä alas Pyhäjärvellä.\nHS:n tietojen mukaan ohjus olisi kuitenkin lentänyt selvästi asevarikon yli ja ohi, jos se olisi jatkanut lentoreitillään. Jos siinä olisi ollut polttoainetta runsaasti jäljellä, ohjus olisi voinut päätyä jopa Norjaan asti.\nHS kertoo myös, että Suomen viranomaiset saivat tapahtuman jälkeen tiedustelutietoa, joka viittasi ohjuksen harhautumiseen vahingossa. Venäjä oli esimerkiksi yrittänyt ampua ohjuksen alas Laatokan yllä, mutta epäonnistunut siinä.\nPoliisi kertoo, että Pyhäjärven Havukkamäen alueelta voi löytyä edelleen ohjuksen palasia. Niihin ei pidä kuitenkaan koskea.\nLue myös: Miksi ohjuksesta ei annettu vaaratiedotetta? Pelastusylijohtaja perustelee toimintaa\nPutinilta anteeksipyyntö\nVenäjän presidentti Vladimir Putin pahoitteli tapahtunutta maanantaina 28. joulukuuta puhelinkeskustelussa presidentti Alexander Stubbin kanssa.\nPutin myönsi ohjuksen olleen venäläinen ja kertoi sen harhautuneen teknisen virheen takia.\nHS:n mukaan puhelu vahvisti Suomen viranomaisten käsitystä siitä, että kyse ei ollut tahallisesta provokaatiosta.\nTäyttä varmuutta ohjuksen harhautumisen syystä ei kuitenkaan tiedetä.",
+      "original_title": "HS: Venäläisohjus ei ollut matkalla kohti asevarikkoa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-30_99e83438.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Helsingin Sanomien ja viranomaisten välittämistä tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Helsingin Sanomien ja viranomaisten välittämistä tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsingin Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Sanomat"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "Norway",
+        "url": "https://en.wikipedia.org/wiki/Norway"
+      },
+      {
+        "title": "Lake Ladoga",
+        "url": "https://en.wikipedia.org/wiki/Lake_Ladoga"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäläinen risteilyohjus tunkeutui Suomen ilmatilaan jouluaatona ja Suomen ilmavoimat ampui sen alas Pyhäjärvellä.",
+        "Ohjus ei ollut matkalla kohti asevarikkoa, vaan se olisi lentänyt sen yli ja ohi.",
+        "Venäjä yritti ampua kyseisen ohjuksen alas Laatokan yllä ennen Suomeen pääsyä, mutta epäonnistui.",
+        "Vladimir Putin pahoitteli tapahtunutta puhelussa presidentti Alexander Stubbin kanssa maanantaina 28. joulukuuta.",
+        "Vladimir Putin myönsi ohjuksen olleen venäläinen ja kertoi sen harhautuneen teknisen virheen vuoksi."
+      ],
+      "queries": [
+        "Venäläinen risteilyohjus Suomen ilmatila Pyhäjärvi jouluaatto",
+        "Venäläinen ohjus Suomen asevarikko reitti",
+        "Venäjä ohjus Laatokan yllä alasampuminen",
+        "Vladimir Putin Alexander Stubb puhelu 28. joulukuuta",
+        "Vladimir Putin Venäjän ohjus tekninen virhe Suomi"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

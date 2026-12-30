@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-saksassa-kerrostalon-rajahdyksesta-epailtylle-mies",
+  "title": "Saksassa kerrostalon räjähdyksestä epäiltylle mies nostettu kahdeksan murhasyytettä",
+  "summary": "Saksan poliisi on nostanut kahdeksan murhasyytettä 56-vuotiasta miestä vastaan, jonka epäillään aiheuttaneen nelikerroksisen kerrostalon räjähdyksen ja romahduksen Leverkusenissa, Kölnin pohjoispuolella. Onnettomuus tapahtui varhain maanantaina, ja paikallisviranomaiset vahvistivat keskiviikkona kuolonuhrien määräksi kahdeksan. Epäilty mies, joka oli rekisteröitynyt kyseiseen osoitteeseen, löydettiin loukkaantuneena tapahtumapaikan läheisyydestä. Hän on tällä hetkellä sairaalahoidossa, eikä hän ole pystynyt vastaamaan poliisin kuulusteluihin.",
+  "created_at": "2026-12-30T18:04:24Z",
+  "date": "2026-12-30",
+  "time": "19:35",
+  "published_at": "2026-12-30T19:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_796c61b1.txt",
+    "highfiulkomaat_2026-12-30_d8fd14ce.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "19:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292500762&src=rss",
+      "text": "Saksassa poliisi on nostanut kahdeksan murhasyytettä miestä vastaan, jonka epäillään aiheuttaneen nelikerroksisen kerrostalon räjähdyksen ja romahduksen.\nEpäilty, jonka henkilöllisyyttä ei ole paljastettu, on 56-vuotias mies. Hän oli rekisteröitynyt tuhoutuneen talon osoitteeseen. Hänet löydettiin loukkaantuneena lähistöltä.\nLue myös: Saksassa asuintalon romahduksessa ainakin kaksi kuollutta – 6 edelleen kateissa\nPoliisin mukaan mies on sairaalahoidossa eikä kykene vastaamaan kuulusteluihin.\nRakennus romahti Leverkusenissa, Kölnin pohjoispuolella, varhain maanantaina.",
+      "original_title": "Kerrostalon romahdus Saksassa: Epäillylle syytteet murhista (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-30_796c61b1.txt"
+    },
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "19:25",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292497552&src=rss",
+      "text": "Saksassa poliisi on nostanut kahdeksan murhasyytettä miestä vastaan, jonka epäillään aiheuttaneen nelikerroksisen kerrostalon räjähdyksen ja romahduksen.\nPaikallisviranomaiset kertoivat varhain keskiviikkona kaikkiaan kahdeksasta kuolonuhrista. Mahdollisten uusien uhrien etsintä jatkui, vaikka kaikki kadonneiksi ilmoitetut oli löydetty.\nEpäilty, jonka henkilöllisyyttä ei ole paljastettu, on 56-vuotias mies, joka oli rekisteröitynyt tuhoutuneen talon osoitteeseen. Hänet löydettiin loukkaantuneena lähistöltä.\nPoliisin mukaan mies on sairaalahoidossa eikä kykene vastaamaan kuulusteluihin. Rakennus romahti Leverkusenissa, Kölnin pohjoispuolella, varhain maanantaina.",
+      "original_title": "Saksassa kahdeksan murhasyytettä pääepäillylle kerrostalon romahduksesta (Yle)",
+      "file": "highfiulkomaat_2026-12-30_d8fd14ce.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu viranomaistietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu viranomaistietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Saksa",
+        "url": "https://en.wikipedia.org/wiki/Saksa"
+      },
+      {
+        "title": "Leverkusen",
+        "url": "https://en.wikipedia.org/wiki/Leverkusen"
+      },
+      {
+        "title": "Cologne",
+        "url": "https://en.wikipedia.org/wiki/Cologne"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Saksassa poliisi on nostanut kahdeksan murhasyytettä 56-vuotiasta miestä vastaan.",
+        "Epäilty mies oli rekisteröitynyt tuhoutuneen talon osoitteeseen ja hänet löydettiin loukkaantuneena lähistöltä.",
+        "Epäilty on sairaalahoidossa eikä kykene vastaamaan kuulusteluihin.",
+        "Nelikerroksinen kerrostalo räjähti ja romahti Leverkusenissa maanantaiaamuna.",
+        "Paikallisviranomaiset ilmoittivat keskiviikkona kuolonuhrien määräksi yhteensä kahdeksan."
+      ],
+      "queries": [
+        "Leverkusen house explosion murder charges",
+        "Leverkusen apartment building collapse deaths",
+        "56-year-old man murder charges Leverkusen",
+        "Leverkusen explosion eight victims"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

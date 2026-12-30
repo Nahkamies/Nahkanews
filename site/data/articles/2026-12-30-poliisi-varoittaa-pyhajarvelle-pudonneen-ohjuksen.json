@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-poliisi-varoittaa-pyhajarvelle-pudonneen-ohjuksen",
+  "title": "Poliisi varoittaa Pyhäjärvelle pudonneen ohjuksen sirpaleiden keräämisestä",
+  "summary": "Poliisi muistuttaa, ettei Pyhäjärven Havukkamäen alueelle pudonneen ohjuksen osiin tai sirpaleisiin saa koskea, sillä ne voivat sisältää terveydelle haitallisia ainesosia. Keskiviikon tarkastusten jälkeen poliisi toteaa, että osia voi edelleen löytyä laajalta alueelta, ja pyytää jo kerättyjen sirpaleiden käsittelyn lopettamista. Löydöistä ja niiden sijainnista tulee ilmoittaa sähköpostitse osoitteeseen vihjeet.oulu@poliisi.fi.",
+  "created_at": "2026-12-30T18:11:58Z",
+  "date": "2026-12-30",
+  "time": "19:00",
+  "published_at": "2026-12-30T19:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_9ea7b8f9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292491648&src=rss",
+      "text": "Poliisi painottaa, ettei Pyhäjärven Havukkamäen alueelle pudonneen ohjuksen kappaleita tai sirpaleita tule kerätä eikä niihin tule koskea.\nOhjuksen osissa voi olla terveydelle haitallisia tai ärsyttäviä ainesosia. Poliisi muistutti asiasta myös sunnuntaina.\nPoliisi on tehnyt alueelle uusia tarkastuksia keskiviikkona. Ohjuksesta irronneita ja mahdollisesti myös palaneita osia voi edelleen löytyä laajalta alueelta.\nJos sirpaleita on jo kerännyt tai ottanut mukaan, niitä ei pidä käsitellä tai siirtää enempää, poliisi ohjeistaa tiedotteessa.\nPoliisi pyytää ilmoittamaan sirpaleiden ja muiden osien löytymisestä ja löytöpaikasta sähköpostitse osoitteeseen vihjeet.oulu@poliisi.fi.",
+      "original_title": "Poliisilta vakava muistutus Pyhäjärven ohjuksesta (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-30_9ea7b8f9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää poliisin antamia ohjeita ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää poliisin antamia ohjeita ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pyhäjärven Havukkamäen alueelle on pudonnut ohjus.",
+        "Ohjuksen osissa voi olla terveydelle haitallisia tai ärsyttäviä ainesosia.",
+        "Poliisi on tehnyt alueelle uusia tarkastuksia keskiviikkona.",
+        "Ohjuksen osia voi edelleen löytyä laajalta alueelta.",
+        "Poliisi pyytää ilmoittamaan löydöistä sähköpostitse osoitteeseen vihjeet.oulu@poliisi.fi."
+      ],
+      "queries": [
+        "ohjus Pyhäjärvi Havukkamäki",
+        "ohjus osat terveysriskit ainesosat",
+        "poliisi Pyhäjärvi Havukkamäki tarkastukset keskiviikko",
+        "ohjuksen osat Pyhäjärvi löydökset",
+        "vihjeet.oulu@poliisi.fi ohjusilmoitukset"
+      ],
+      "results": [
+        {
+          "title": "Detailed technical examination of missile that fell in ... - Poliisi",
+          "url": "https://poliisi.fi/en/-/detailed-technical-examination-of-missile-that-fell-in-pyhajarvi-has-begun",
+          "snippet": "The technical examination of the site where a missile fell in Pyhäjärvi, Northern Ostrobothnia, was completed during the Christmas holidays. The missile components have been transported for further technical examination."
+        },
+        {
+          "title": "Älä kerää ohjuksen sirpaleita Pyhäjärven Havukkamäen ... - Poliisi",
+          "url": "http://www.poliisi.fi/-/ala-keraa-ohjuksen-sirpaleita-pyhajarven-havukkamaen-alueella",
+          "snippet": "Pyhäjärven Havukkamäellä pudotetun ohjuksen sirpaleita on voinut levitä laajalle alueelle. Poliisi muistuttaa, ettei sirpaleisiin tule koskea."
+        },
+        {
+          "title": "Poliisi: Pyhäjärven Havukkamäen eristysalue on purettu",
+          "url": "https://yle.fi/a/74-20263911/64-3-316663",
+          "snippet": "Kainuun prikaatin varusmiehet ja sotilapoliisi vartioivat tiesulkua puolustusvoimien eristämällä Havukkamäen alueella Pyhäjärvellä 26. joulukuuta. Kuva: Timo Heikkala / Lehtikuva Pyhäjärven Havukkamäen eristys on purettu, Oulun poliisi tiedottaa. Havukkamäellä oleva alue on ollut eristettynä aattonaatosta lähtien. Viranomaiset ovat poliisin mukaan saaneet suoritettua tutkimukset ..."
+        },
+        {
+          "title": "Oulun poliisi purki Pyhäjärven eristyksen: ohjuksen hylystä saatiin ...",
+          "url": "https://kiuruvesilehti.fi/2026/12/27/oulun-poliisi-purki-pyhajarven-eristyksen-ohjuksen-hylysta-saatiin-talteen-elektroniikkaa/",
+          "snippet": "Oulun poliisi purki Pyhäjärven eristyksen: ohjuksen hylystä saatiin talteen elektroniikkaa Risteilyohjuksen putoamispaikan eristys on purettu Pyhäjärven Havukkamäen alueelta, Oulun poliisilaitos tiedottaa… 🗞️ Tämä artikkeli on digi- ja täystilaajien sisältöä Paikallisjournalismi syntyy tilaajiemme tuella."
+        },
+        {
+          "title": "Poliisi on tehnyt 30.12.2026 Pyhäjärven putoamisalueella uusia ...",
+          "url": "https://nordenbladet.fi/articles/39771-poliisi-on-tehnyt-30-12-2026-pyhajarven-putoamisalueella-uusia-tarkastuksia-ja-muistuttaa-27-12-2026-annetusta-tiedotteesta",
+          "snippet": "Poliisi on tehnyt 30.12.2026 Pyhäjärven putoamisalueella uusia tarkastuksia ja muistuttaa 27.12.2026 annetusta tiedotteesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 5 tukevat väitteitä sirpaleiden keräämiskiellosta, niiden laajasta leviämisestä sekä poliisin tekemistä uusista tarkastuksista.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta alkuperäinen artikkeli keskittyy varoituksiin, kun taas lähteet 1, 3 ja 4 kertovat tutkimusten valmistumisesta ja eristysalueen purkamisesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että tekninen tutkimus on valmistunut, ohjuksen osat on kuljetettu eteenpäin ja Havukkamäen eristysalue on purettu. Myös maininta elektroniikan talteenotosta puuttuu.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne täydentävät toisiaan kuvaamalla tapahtumien etenemistä varoituksista tutkimusten päättymiseen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava tiedottamaan poliisin antamista ohjeista, mutta se on puutteellinen kokonaiskuvan kannalta, sillä se jättää mainitsematta asian etenemisen ja eristyksen purkamisen. Se on luonteeltaan varoitusviesti eikä kattava uutinen."
+    }
+  }
+}

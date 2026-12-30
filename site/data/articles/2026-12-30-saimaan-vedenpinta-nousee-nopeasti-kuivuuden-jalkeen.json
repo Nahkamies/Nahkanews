@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-saimaan-vedenpinta-nousee-nopeasti-kuivuuden-jalkeen",
+  "title": "Saimaan vedenpinta nousee nopeasti kuivuuden jälkeen",
+  "summary": "Viime kesän kuivuuden jälkeen Saimaan vedenkorkeus on noussut nopeasti, ja helmikuun loppuun mennessä voidaan saavuttaa normaalivyöhykkeen yläraja. Vedenpinta nousi pelkästään joulukuussa 20 senttimetriä, ja tammikuulle ennustetaan vastaavaa nousua, mikä on johtuen runsaista sateista. Kaakkois-Suomen elinvoimakeskuksen vesitalousosaston päällikkö Visa Niittyniemi kertoo, että juoksutuksia lisätään vaiheittain tulvariskin ehkäisemiseksi. Veneilijöitä kehotetaan tarkistamaan veneensä ja siirtämään ne ylemmäs tai sitomaan ne kiinni, jotta ne eivät jää veden alle tai ajelehdi jäiden sulaessa.",
+  "created_at": "2026-12-30T18:07:06Z",
+  "date": "2026-12-30",
+  "time": "19:20",
+  "published_at": "2026-12-30T19:20:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_e475d004.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "19:20",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3292496257&src=rss",
+      "text": "Viime kesän alussa Saimaan rantoja koristi erikoinen näky: laiturit jäivät osin kuivalle maalle.\nVedenpinta oli matalalla jo toista kesää.\nNyt Saimaan vedenkorkeus on ajankohdan keskimääräisellä tasolla tai jopa vähän sen yläpuolella. Näin sanoo Kaakkois-Suomen elinvoimakeskuksen vesitalousosaston päällikkö Visa Niittyniemi.\nVedenkorkeus on muutamassa kuukaudessa menossa normaalivyöhykkeen alarajalta sen ylärajalle.\n– Helmikuun loppupuolella saatetaan saavuttaa yläraja, arvioi Niittyniemi.\nSamalla vedenkorkeus on heitellyt Saimaalla jo pidempään.\n– Tässä on viime vuodet oltu käytännössä jatkuvasti jonkinlaisessa poikkeusjuoksutustilanteessa, sanoo Niittyniemi.\nVeneilijän neuvo: Vene mahdollisimman ylös tai narulla kiinni\nVeneilijä ja Veneilysaimaa-verkkosivuston ylläpitäjä Antti Kaipainen on seurannut Saimaan vedenpinnan nopeaa nousua huolestuneena.\nOsa Saimaalla kuiville nostetuista pienveneistä on jäänyt veden alle, kun joulukuun pakkasjäät ovat sulaneet.\nKaipaisen mielestä veneilijöiden kannattaa nyt käydä tarkastamassa veneensä ja siirtää niitä mahdollisimman ylös sen varalta, että vedenpinta nousee entisestään.\n– Jo 15–20 sentin nousu voi siirtää rantaviivaa paljon, jos ranta on loiva.\nJos venettä ei saa nostettua ylemmäs tai se on jäätynyt kiinni, vene on hyvä sitoa narulla esimerkiksi puuhun, jotta se ei ajelehdi tiehensä jäiden sulaessa.\nVedenkorkeus noussut kuukaudessa 20 senttiä\nKesällä vedenkorkeus ei kuivuudesta huolimatta laskenut alle normaalitason. Visa Niittyniemen mukaan tämä johtuu osin siitä, että juoksutusta on säädelty.\n– Aloitimme vähennetyt juoksutukset viime vuonna ja jatkoimme tänä vuonna. Niillä pystyimme jarruttamaan Saimaan vedenkorkeuden laskua lähes puoli metriä.\nKesän jälkeen vedenkorkeutta on tullut sateiden takia roimasti. Pelkästään joulukuussa Saimaan vedenkorkeus nousi 20 senttimetriä. Ennusteen mukaan tammikuussa järven vedenkorkeus nousisi arviolta saman verrran.\n– Ennuste on siinä mielessä hyvä, että vedet ovat jo sataneet yläpuolisiin järviin, eli tiedetään, että vedenkorkeus jatkaa nousua.\nMerkittävää tulvariskiä ei vielä ole. Jotta riski ei kasvaisi, juoksutuksia lisätään vaiheittain.\n– Katselemme eteenpäin sitä kevään ja ensi kesän tilannetta ja alamme varautua mahdolliseen tulvaan.",
+      "original_title": "Kesällä Saimaa kärsi kuivuudesta – nyt vesi uhkaa läikkyä yli (Yle)",
+      "file": "highfipohjoissavo_2026-12-30_e475d004.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti Saimaan vedenpinnan muutoksista ja perustuu asiantuntijoiden sekä paikallisen toimijan antamiin tietoihin ja neuvoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti Saimaan vedenpinnan muutoksista ja perustuu asiantuntijoiden sekä paikallisen toimijan antamiin tietoihin ja neuvoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Saimaa",
+        "url": "https://en.wikipedia.org/wiki/Saimaa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Saimaan vedenkorkeus on tällä hetkellä ajankohdan keskimääräisellä tasolla tai hieman sen yläpuolella.",
+        "Vedenkorkeus on noussut muutamassa kuukaudessa normaalivyöhykkeen alarajalta sen ylärajalle.",
+        "Vedenkorkeuden arvioidaan saavuttavan normaalivyöhykkeen ylärajan helmikuun loppupuolella.",
+        "Vähennetyillä juoksutuksilla on jarrutettu Saimaan vedenkorkeuden laskua lähes puoli metriä.",
+        "Osa Saimaalla kuiville nostetuista pienveneistä on jäänyt veden alle joulukuun jäiden sulaessa."
+      ],
+      "queries": [
+        "Saimaan vedenkorkeus nykyinen taso",
+        "Saimaan vedenkorkeuden kehitys viimeiset kuukaudet",
+        "Saimaan vedenkorkeus ennuste helmikuu",
+        "Saimaan juoksutukset vedenkorkeuden säätely",
+        "Saimaa veneiden tulviminen joulukuu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
