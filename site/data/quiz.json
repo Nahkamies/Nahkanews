@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T16:18:09Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T16:12:39Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Venäjän presidentti Vladimir Putin on kommentoinut Suomeen lentänyttä ohjusta, ja Suomen sekä Venäjän rajavaltuutetut ovat tavanneet asian tiimoilta Nuijamaalla. Samaan aikaan Yhdysvallat on tehnyt sotilasiskun Kuubaan, ja Suomessa valtioneuvosto on päättänyt perustaa uuden kokonaisturvallisuuden ministerivaliokunnan.",
+  "intro": "Vuoden 2026 viimeisinä päivinä tiedon kohteena ovat olleet muun muassa Norjassa vangitun Tommy Karfin tilanne sekä Helsingin uudenvuoden juhlavalmistelut. Sairaanhoidossa influenssa- ja koronaepidemiat kuormittavat päivystyksiä laajasti eri puolilla maata. Samaan aikaan kansainvälinen politiikka on herättänyt huolta Yhdysvaltojen Kuubaan kohdistamien iskujen myötä.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-29-putin-vaittaa-yrittaneensa-torjua-suomeen-lentanytta",
-      "article_title": "Putin väittää yrittäneensä torjua Suomeen lentänyttä ohjusta, asiantuntija kyseenalaistaa selityksen",
+      "article_id": "2026-12-30-norjassa-vangittu-tommy-karf-paattanyt-nalkalakkonsa",
+      "article_title": "Norjassa vangittu Tommy Karf päättänyt nälkälakkonsa",
       "category": "Ulkomaat",
-      "question": "Mistä Venäjältä peräisin olevan risteilyohjuksen matka Suomeen entisen suurlähettiläs Hannu Himasen mukaan alkoi?",
+      "question": "Kuinka paljon Tommy Karfin paino putosi hänen nälkälakkonsa aikana?",
       "options": [
-        "Moskovan sotilaspiiristä",
-        "Kuolan niemimaalta",
-        "Pietarin varuskunnasta",
-        "Vologdan alueelta"
+        "57 kiloon",
+        "50 kiloon",
+        "65 kiloon",
+        "62 kiloon"
       ],
-      "answer_index": 3,
-      "explanation": "Hannu Himasen mukaan Suomeen päätynyt ja Parikkalaan osunut risteilyohjus lähetettiin matkaan Vologdan alueelta."
+      "answer_index": 0,
+      "explanation": "Puolustusasianajaja Gard Lierin mukaan Tommy Karfin paino putosi lakon aikana 57 kiloon."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-29-espanjan-kuningas-nimitti-alberto-nunez-feijoon",
-      "article_title": "Espanjan kuningas nimitti Alberto Nunez Feijoon muodostamaan uuden hallituksen",
-      "category": "Ulkomaat",
-      "question": "Kuinka monta paikkaa Espanjan parlamenttivaalit voittanut Kansanpuolue (PP) sai vaaleissa?",
+      "article_id": "2026-12-30-asiantuntija-ukrainan-sodassa-mahdollinen-ratkaisu",
+      "article_title": "Asiantuntija: Ukrainan sodassa mahdollinen ratkaisu lähestyy, mutta rauhansopimus on vielä kaukana",
+      "category": "Kotimaa",
+      "question": "Mihin aiheeseen Ukrainan sodan neuvottelut ovat edenneet asiantuntija Hanna Smithin mukaan aiemmasta sotavankien vaihdosta?",
       "options": [
-        "172 paikkaa",
-        "164 paikkaa",
-        "180 paikkaa",
-        "152 paikkaa"
+        "Sotakorvauksiin",
+        "Alueiden hallintaan",
+        "Meriyhteyksiin",
+        "Aseidenriisuntaan"
       ],
-      "answer_index": 0,
-      "explanation": "Kansanpuolue voitti marraskuun vaalit saavuttamalla parlamentissa 172 paikkaa."
+      "answer_index": 1,
+      "explanation": "Professori Hanna Smith arvioi ratkaisun lähestyvän, sillä neuvottelut ovat edenneet sotavankien vaihdoista keskusteluihin alueiden hallinnasta."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-29-kuukauden-alkoholittomuus-parantaa-terveytta-unta-ja",
-      "article_title": "Kuukauden alkoholittomuus parantaa terveyttä, unta ja mielialaa",
-      "category": "Tiede",
-      "question": "Kuinka monen ihmisen tietoja Brownin yliopiston toteuttamassa koontitutkimuksessa analysoitiin?",
+      "article_id": "2026-12-30-lapinlahti-teettaa-oman-meluselvityksen-alapitkan-alueen",
+      "article_title": "Lapinlahti teettää oman meluselvityksen Alapitkän alueen suunnitelluista datakeskuksista",
+      "category": "Pohjois-Savo",
+      "question": "Mihin mennessä Lapinlahden kunnan tilaama vertaileva meluselvitys Alapitkän alueelta valmistuu?",
       "options": [
-        "Yli 150 000 ihmistä",
-        "Yli 100 000 ihmistä",
-        "Yli 50 000 ihmistä",
-        "Yli 200 000 ihmistä"
+        "Maaliskuun loppuun mennessä",
+        "Tammikuun loppuun mennessä",
+        "Joulukuun loppuun mennessä",
+        "Helmikuun loppuun mennessä"
       ],
-      "answer_index": 0,
-      "explanation": "Brownin yliopiston koontitutkimus tarkasteli 16 aiempaa tutkimusta, joissa oli mukana yhteensä 150 000 ihmistä."
+      "answer_index": 1,
+      "explanation": "Lapinlahden kunta tilaa vertailevan meluselvityksen, joka valmistuu tammikuun loppuun mennessä."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-29-kuopion-yliopistollisen-sairaalan-paivystys-ruuhkautunut",
-      "article_title": "Kuopion yliopistollisen sairaalan päivystys ruuhkautunut jatkohoitopaikkojen puutteen vuoksi",
-      "category": "Pohjois-Savo",
-      "question": "Mikä on pääasiallinen syy Kuopion yliopistollisen sairaalan (KYS) päivystyksen ruuhkautumiseen?",
+      "article_id": "2026-12-30-uudenvuoden-juhla-kansalaistorilla-tuo-huippuartisteja-ja",
+      "article_title": "Uudenvuoden juhla Kansalaistorilla tuo huippuartisteja ja aiheuttaa liikennehäiriöitä Helsingin keskustassa",
+      "category": "Viihde",
+      "question": "Kuka pitää perinteisen uudenvuoden puheen Helsingin Kansalaistorin juhlassa?",
       "options": [
-        "Tietojärjestelmien kaatuminen",
-        "Jatkohoitopaikkojen puute",
-        "Sähkökatkokset sairaalassa",
-        "Henkilökunnan lakko"
+        "Jan Vapaavuori",
+        "Pia Pakarinen",
+        "Daniel Sazonov",
+        "Juhana Vartiainen"
       ],
-      "answer_index": 1,
-      "explanation": "KYSin päivystys on ruuhkautunut, koska sairaalassa on pula jatkohoitopaikoista."
+      "answer_index": 2,
+      "explanation": "Helsingin pormestari Daniel Sazonov pitää perinteisen puheen Kansalaistorin uudenvuoden juhlassa."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-29-yhdysvallat-teki-tasmaiskun-kuuban-sotilaskohteeseen",
-      "article_title": "Yhdysvallat teki täsmäiskun Kuuban sotilaskohteeseen Havannassa",
+      "article_id": "2026-12-30-tanskan-kansallismuseo-palkkasi-henkiparantajan",
+      "article_title": "Tanskan kansallismuseo palkkasi henkiparantajan karkottamaan epäiltyjä kummituksia",
       "category": "Ulkomaat",
-      "question": "Millä lentokonetyypillä Yhdysvallat toteutti täsmäiskun Havannan satamassa sijaitsevaan sotilaskohteeseen?",
+      "question": "Paljonko Tanskan kansallismuseon tilaaman henkiparantajan toimeksianto maksoi?",
       "options": [
-        "F-22-hävittäjillä",
-        "F-16-hävittäjillä",
-        "B-2-pommikoneilla",
-        "F-35-hävittäjillä"
+        "Noin 215 euroa",
+        "Noin 415 euroa",
+        "Noin 115 euroa",
+        "Noin 315 euroa"
       ],
-      "answer_index": 3,
-      "explanation": "Yhdysvallat iski Havannan satamassa sijaitsevaan kohteeseen maanantain vastaisena yönä neljällä F-35-hävittäjällä."
+      "answer_index": 0,
+      "explanation": "Tanskan kansallismuseo palkkasi henkiparantajan noin 215 euron hintaisella toimeksiannolla."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-29-yhdysvaltalainen-laakarijarjesto-vaatii-rockstar-gamesia",
-      "article_title": "Yhdysvaltalainen lääkärijärjestö vaatii Rockstar Gamesia poistamaan väkivaltaa terveydenhuollon työntekijöistä GTA 6 -pelistä",
-      "category": "Lifestyle",
-      "question": "Mihin vuoteen viitaten yhdysvaltalainen ensihoitolääkärien järjestö ACEP esitti kyselytietoja terveydenhuollon ammattilaisiin kohdistuvasta väkivallasta?",
+      "article_id": "2026-12-30-big-brotherin-uusi-kausi-alkaa-asukkaat-kohtaavat-ja-pyry",
+      "article_title": "Big Brotherin uusi kausi alkaa: asukkaat kohtaavat ja Pyry Kähkönen on ohjelman ääni",
+      "category": "Viihde",
+      "question": "Kuka toimii Big Brother Suomi -ohjelman uuden kauden äänenä, jonka äänestä on koulutettu tekoälymalli?",
       "options": [
-        "Vuoden 2022 kyselyyn",
-        "Vuoden 2024 kyselyyn",
-        "Vuoden 2023 kyselyyn",
-        "Vuoden 2025 kyselyyn"
+        "Niko Saarinen",
+        "Jaajo Linnonmaa",
+        "Kimmo Vehviläinen",
+        "Pyry Kähkönen"
       ],
-      "answer_index": 1,
-      "explanation": "ACEP viittasi lausunnossaan vuoden 2024 kyselyyn, jonka mukaan suuri osa ensihoitolääkäreistä oli kokenut tai tiennyt kollegan joutuneen hyökkäyksen kohteeksi."
+      "answer_index": 3,
+      "explanation": "Näyttelijä Pyry Kähkönen toimii kauden äänenä, ja hänen äänestään on koulutettu tekoälymalli tuotannon kuulutuksia varten."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-29-suomen-ja-venajan-rajavaltuutetut-tapasivat-nuijamaalla",
-      "article_title": "Suomen ja Venäjän rajavaltuutetut tapasivat Nuijamaalla venäläisen ohjuksen putoamisesta",
-      "category": "Kotimaa",
-      "question": "Mitä tyyppiä edustanut venäläinen risteilyohjus putosi Pyhäjärvelle ennen rajavaltuutettujen tapaamista?",
+      "article_id": "2026-12-30-yhdysvaltojen-ilmaiskut-kuubaan-aiheuttavat",
+      "article_title": "Yhdysvaltojen ilmaiskut Kuubaan aiheuttavat kansainvälisen kriisin ja syventävät suurvaltojen välisiä jännitteitä",
+      "category": "Ulkomaat",
+      "question": "Kuka Pohjois-Korean johtajista käytti Yhdysvaltojen Kuubaan tekemiä iskuja perusteluna ydinaseohjelmansa kiihdyttämiselle?",
       "options": [
-        "H-55",
-        "Kalibr",
-        "Iskander",
-        "H-101"
+        "Kim Jong-un",
+        "Kim Il-sung",
+        "Kim Pyong-il",
+        "Kim Jong-il"
       ],
-      "answer_index": 3,
-      "explanation": "Nuimaan tapaamisessa vahvistettiin, että Suomen puolelle pudonnut ohjus oli tyypiltään H-101."
+      "answer_index": 0,
+      "explanation": "Pohjois-Korean johtaja Kim Jong-un käytti iskuja perusteluna ydinaseohjelmansa kiihdyttämiselle."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-29-valtioneuvostoon-perustetaan-kokonaisturvallisuuden-ja",
-      "article_title": "Valtioneuvostoon perustetaan kokonaisturvallisuuden ja varautumisen ministerivaliokunta",
-      "category": "Politiikka",
-      "question": "Milloin valtioneuvoston uusi kokonaisturvallisuuden ja varautumisen ministerivaliokunta aloittaa toimintansa?",
+      "article_id": "2026-12-30-influenssa-kuormittaa-jyvaskylan-sairaala-novan",
+      "article_title": "Influenssa kuormittaa Jyväskylän sairaala Novan päivystystä ja aiheuttaa vuodepaikkapulaa",
+      "category": "Keski-Suomi",
+      "question": "Mikä virustyyppeihin liittyvä tekijä on osaltaan vaikuttanut siihen, että influenssatapaukset ovat nousseet joulukuun alusta lähtien Jyväskylässä?",
       "options": [
-        "Vuoden 2026 alussa",
-        "Vuoden 2027 alussa",
-        "Vuoden 2026 puolivälissä",
-        "Vuoden 2028 alussa"
+        "Rokotteet ovat menettäneet tehonsa täysin",
+        "Virukset ovat peräisin eläinperäisestä tartunnasta",
+        "Nykyiset virustyypit eivät ole liikkuneet muutamaan vuoteen",
+        "Virukset ovat kokonaan uusia muunnoksia"
       ],
-      "answer_index": 1,
-      "explanation": "Valtioneuvosto päätti perustaa uuden ministerivaliokunnan, joka aloittaa toimintansa vuoden 2027 alussa."
+      "answer_index": 2,
+      "explanation": "Syynä tapausten nousuun on osittain se, että nykyiset virustyypit eivät ole liikkuneet muutamaan vuoteen."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-29-pohjanmaan-poliisi-etsii-alajarven-lehtimaella-kadonnutta",
-      "article_title": "Pohjanmaan poliisi etsii Alajärven Lehtimäellä kadonnutta 89-vuotiasta miestä",
+      "article_id": "2026-12-30-influenssa-ja-koronaepidemiat-ruuhkauttavat-paivystyksia",
+      "article_title": "Influenssa- ja koronaepidemiat ruuhkauttavat päivystyksiä useilla hyvinvointialueilla",
       "category": "Kotimaa",
-      "question": "Minkä ikäistä miestä Pohjanmaan poliisi etsii Alajärven Lehtimäellä kadonneena?",
+      "question": "Kuinka monta influenssapotilasta HUS:n päivystyksissä on hoidettu viimeisen kahden viikon aikana, mikä on korkein määrä kymmeneen vuoteen?",
       "options": [
-        "79-vuotiasta miestä",
-        "92-vuotiasta miestä",
-        "84-vuotiasta miestä",
-        "89-vuotiasta miestä"
+        "Noin 1000 potilasta",
+        "Noin 500 potilasta",
+        "Noin 750 potilasta",
+        "Noin 250 potilasta"
       ],
-      "answer_index": 3,
-      "explanation": "Pohjanmaan poliisi etsii Alajärven Lehtimäellä maanantain ja tiistain välisenä yönä kadonnutta 89-vuotiasta miestä."
+      "answer_index": 1,
+      "explanation": "HUS:n päivystyksissä on hoidettu viimeisen kahden viikon aikana 500 influenssapotilasta, mikä on ennätyksellinen määrä kymmeneen vuoteen."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-29-seitseman-tekoalytutkijaa-vaittaa-openai-n-ja-anthropicin",
-      "article_title": "Seitsemän tekoälytutkijaa väittää OpenAI:n ja Anthropicin tinkineen turvallisuudesta",
-      "category": "Viihde",
-      "question": "Mikä osavaltioista oli mukana nostamassa 16. joulukuuta kannetta tekoälytoyhtiöitä vastaan?",
+      "article_id": "2026-12-30-ilmastomuutos-4-200-vuotta-sitten-saattoi-vaikuttaa",
+      "article_title": "Ilmastomuutos 4 200 vuotta sitten saattoi vaikuttaa uralilaisten kielten leviämiseen",
+      "category": "Tiede",
+      "question": "Mihin suuntaan kantaurali alkoi tutkijoiden mukaan levitä länteen noin 4 000 vuotta sitten?",
       "options": [
-        "New York",
-        "Texas",
-        "New Hampshire",
-        "Kalifornia"
+        "Uralvuorten itäpuolelta",
+        "Karpaattien itäpuolelta",
+        "Alppien pohjoispuolelta",
+        "Kaukasuksen eteläpuolelta"
       ],
-      "answer_index": 2,
-      "explanation": "Oikeusjuttuun osallistuivat Rhode Islandin ohella Kentucky, New Hampshire ja New Mexico."
+      "answer_index": 0,
+      "explanation": "Tutkijoiden mukaan Uralvuorten itäpuolella syntynyt kantaurali alkoi levitä länteen noin 4 000 vuotta sitten."
     }
   ]
 }

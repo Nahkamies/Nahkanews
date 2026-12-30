@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-lukijan-videolla-kettu-kaivaa-pellolla",
+  "title": "Lukijan videolla kettu kaivaa pellolla",
+  "summary": "Mika-niminen henkilö on kuvannut videolle tilanteen, jossa kettu kaivaa pellolla hänen kotipihansa läheisyydessä. Mika kertoo, ettei ole aiemmin nähnyt vastaavaa alueellaan. Video on julkaistu maaliskuussa 2026.",
+  "created_at": "2026-12-30T16:08:33Z",
+  "date": "2026-12-30",
+  "time": "17:20",
+  "published_at": "2026-12-30T17:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_3c0e8eee.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "17:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292462794&src=rss",
+      "text": "Kotimaa Mika näki ketun kaivavan pellolla – sitten alkoi tapahtua – Meillä on tällainen luontoruutu tässä vähän joka seinällä, tokaisee Mika. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Sulje Mika ei ole aiemmin törmännyt vastaavaan kotipihansa läheisyydessä. Video on julkaistu ensimmäisen kerran maaliskuussa 2026. Video: Lukijan videon Tiia Etelämäki 17:18 Lue lisää kirjoittajalta Tiia Etelämäki Aiheeseen liittyvää Kysyimme, mitä ihmiset ostavat etnisistä kaupoista Eino kuuli, että saa 550 euroa: ”Melkein miljoona!” Elias, 20, näki hurjan tilanteen Turussa – ”Miten tuollaisella tyypillä on kortti?” Seuraa ja lue artikkeliin liittyviä aiheita VideojuttuEläimetISTVLukijan videoSuomi Jaa Facebook X Sähköposti Kopioi linkki Tallenna",
+      "original_title": "Mika näki ketun kaivavan pellolla – sitten alkoi tapahtua (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-30_3c0e8eee.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli on lyhyt, faktapohjainen raportti lukijan lähettämästä videosta ilman kirjoittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli on lyhyt, faktapohjainen raportti lukijan lähettämästä videosta ilman kirjoittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Mika (singer)",
+        "url": "https://en.wikipedia.org/wiki/Mika_(singer)"
+      },
+      {
+        "title": "Kettu Kalyanam",
+        "url": "https://en.wikipedia.org/wiki/Kettu_Kalyanam"
+      },
+      {
+        "title": "Facebook",
+        "url": "https://en.wikipedia.org/wiki/Facebook"
+      },
+      {
+        "title": "X",
+        "url": "https://en.wikipedia.org/wiki/X"
+      },
+      {
+        "title": "Opinion polling for the 2023 Finnish parliamentary election",
+        "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2023_Finnish_parliamentary_election"
+      },
+      {
+        "title": "ISTV",
+        "url": "https://en.wikipedia.org/wiki/ISTV"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mika näki ketun kaivavan pellolla.",
+        "Mika on kuvannut tilanteesta videon.",
+        "Video on julkaistu ensimmäisen kerran maaliskuussa 2026."
+      ],
+      "queries": [
+        "Mika kettu kaivama pelto",
+        "Mika kettu video maaliskuu 2026"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-sanoma-games-julkaisee-tietovisan-suomen-armeijan",
+  "title": "Sanoma Games julkaisee tietovisan Suomen armeijan sotilasarvoista",
+  "summary": "Sanoma Games on julkaissut tietovisan, jolla käyttäjät voivat testata osaamistaan Suomen armeijan sotilasarvoista. Visa on suunnattu sekä entisille että nykyisille varusmiehille että henkilöille, jotka eivät ole suorittaneet palvelusta. Alun perin 30.12.2021 julkaistu testi on osa 10kysymysta.fi-palvelua.",
+  "created_at": "2026-12-30T16:03:36Z",
+  "date": "2026-12-30",
+  "time": "17:50",
+  "published_at": "2026-12-30T17:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_d049f970.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "17:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292472302&src=rss",
+      "text": "Heti vuodenvaihteen jälkeen tuhannet miehet ja naiset aloittavat varusmiespalveluksen. Siellä he joutuvat tekemisiin esimerkiksi sotilasarvojen kanssa.\nTältä näytti varusmiehen (jääkärin) taisteluvarustus arktisiin oloihin vuonna 2018.\nTämä visa on julkaistu alun perin 30.12.2021.\nMiten hyvin sinä osaat Suomen armeijan sotilasarvot omien inttikokemustesi perusteella tai ihan vain muiden kertomien inttijuttujen perusteella? Ota siitä selvää Sanoma Gamesin tekemällä tietovisalla. Muista jakaa tulos myös tupakavereillesi ja muille tutuillesi!\nTeitkö jo päivän 10 kysymystä? Visaan pääset täältä: 10kysymysta.fi",
+      "original_title": "Osaatko sotilas­arvot? Vaikka et olisi käynyt inttiä, voit tykittää testistä tuloksen 12/12 (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-30_d049f970.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja informatiivinen lyhytartikkeli, joka ohjaa lukijan tietovisaan ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja informatiivinen lyhytartikkeli, joka ohjaa lukijan tietovisaan ilman kirjoittajan omia mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Swedish Mauser",
+        "url": "https://en.wikipedia.org/wiki/Swedish_Mauser"
+      },
+      {
+        "title": "List of Disney video games",
+        "url": "https://en.wikipedia.org/wiki/List_of_Disney_video_games"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tuhannet miehet ja naiset aloittavat varusmiespalveluksen heti vuodenvaihteen jälkeen.",
+        "Artikkeli sisältää kuvan varusmiehen (jääkärin) taisteluvarustuksesta arktisiin oloihin vuodelta 2018.",
+        "Tietovisa on julkaistu alun perin 30.12.2021.",
+        "Sanoma Games on toteuttanut Suomen armeijan sotilasarvoja käsittelevän tietovisan."
+      ],
+      "queries": [
+        "Suomen varusmiespalvelus aloitus tammikuu",
+        "jääkärin taisteluvarustus arktiset olot 2018",
+        "Sanoma Games Suomen armeija tietovisa"
+      ],
+      "results": [
+        {
+          "title": "Varusmiespalvelus Suomessa - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Varusmiespalvelus_Suomessa",
+          "snippet": "Varusmiespalvelus, puhekielessä intti, on osa Suomen asevelvollisuutta. Varusmiespalveluksen ovat velvoitettuja suorittamaan kaikki asevelvolliset miehet, joilla ei ole vakaumukseen perustuvia syitä, jotka estävät varusmiespalveluksen suorittamisen, [1] ja jotka ovat terveydentilaltaan palveluskelpoisia. [2]"
+        },
+        {
+          "title": "Varusmiespalvelus ja -koulutus - Varusmies - Intti.fi",
+          "url": "https://intti.fi/palveluksessa",
+          "snippet": "Varusmiespalvelus ja -koulutus Tältä sivulta löydät tietoa varusmiespalveluksen rakenteesta ja sisällöstä. Varusmiespalveluksen tavoitteena on ylläpitää Puolustusvoimien valmiutta ja kouluttaa asevelvolliset sotilaallisen maanpuolustuksen tehtäviin. Varusmieskoulutusta annetaan vuosittain noin 21 000 varusmiehelle."
+        },
+        {
+          "title": "Saapumiserät | Aamulaskuri.fi",
+          "url": "https://www.aamulaskuri.fi/saapumiserat",
+          "snippet": "Saapumiserät Aamulaskuri.fi sivustolla Yleistä varusmiespalveluksesta Varusmiespalvelus on osa asevelvollisuutta Suomessa. Puolustusvoimissa aloittaa vuosittain varusmiespalveluksen kaksi saapumiserää. Vuoden ensimmäinen saapumiserä aloittaa tammikuussa ja toinen heinäkuussa. Varusmiespalvelus kestää joko 165, 255 tai 347 vuorokautta."
+        },
+        {
+          "title": "Alokasinfo - Merivoimat",
+          "url": "https://merivoimat.fi/alokasinfo",
+          "snippet": "Varusmiespalvelus kannattaa kuitenkin nähdä mahdollisuutena, missä voi haastaa ja kehittää itseään sekä omaa toimintakykyään. Varusmiespalvelus kannattaa siis ottaa vastaan avoimin mielin. Varusmiespalveluksessa tulet oppimaan paljon sellaista, josta on hyötyä myöhemmin elämässä esim. opinnoissa ja työssä."
+        },
+        {
+          "title": "Varusmiehenä meillä - Merivoimat",
+          "url": "https://merivoimat.fi/rannikkoprikaati/varusmiehena-meilla",
+          "snippet": "Varusmiehenä Rannikkoprikaatissa Tältä sivulta löydät tietoa varusmiespalveluksen suorittamisesta Rannikkoprikaatissa. Rannikkoprikaati on rannikkotaisteluihin erikoistunut valmiusjoukko-osasto, joka vastaa Merivoimien suomenkielisestä rannikkojoukkokoulutuksesta, laivastojoukkojen alokaskoulutuksesta ja erikoisjoukkokoulutuksesta. Tietoa 1/27 saapumiserän alokkaille Läheistenpäivä ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat väitettä, että varusmiespalvelus alkaa vuodenvaihteen jälkeen (tammikuussa) ja että siihen osallistuvat miehet (ja nykyisin myös naiset, vaikka lähteet keskittyvät asevelvollisuuteen).\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa, mutta se on luonteeltaan viihdesisältö (tietovisa), ei tietoteksti.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse palveluksen kestoja (165, 255 tai 347 vrk), vuosittaista varusmiesten määrää (n. 21 000) tai toista saapumiserää heinäkuussa, jotka mainitaan lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne täydentävät toisiaan kuvaamalla varusmiespalveluksen eri näkökulmia (yleistieto, aikataulut ja yksikkökohtaiset tiedot).\n5. **Yleisarvio:** Artikkeli on luotettava siinä kontekstissa, että se on mainos/kehotus tietovisan tekemiseen. Se ei pyri olemaan kattava tietolähde varusmiespalveluksesta, vaan käyttää aihetta houkuttimena visaan. Faktuaaliset viittaukset palveluksen alkamiseen ovat oikein."
+    }
+  }
+}

@@ -1,8 +1,263 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T15:11:36Z",
-  "count": 3888,
+  "generated_at": "2026-12-30T16:12:38Z",
+  "count": 3907,
   "articles": [
+    {
+      "id": "2026-12-30-sanoma-games-julkaisee-tietovisan-suomen-armeijan",
+      "title": "Sanoma Games julkaisee tietovisan Suomen armeijan sotilasarvoista",
+      "summary": "Sanoma Games on julkaissut tietovisan, jolla käyttäjät voivat testata osaamistaan Suomen armeijan sotilasarvoista. Visa on suunnattu sekä entisille että nykyisille varusmiehille että henkilöille, jotka eivät ole suorittaneet palvelusta. Alun perin 30.12.2021 julkaistu testi on osa 10kysymysta.fi-palvelua.",
+      "date": "2026-12-30",
+      "time": "17:50",
+      "published_at": "2026-12-30T17:50:00",
+      "created_at": "2026-12-30T16:03:36Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-trumpin-truth-socialin-maksullinen-api-palvelu-voi-rikkoa",
+      "title": "Trumpin Truth Socialin maksullinen API-palvelu voi rikkoa Yhdysvaltain perustuslakia",
+      "summary": "Liittovaltion tuomari J. Paul Oetken totesi 29. joulukuuta, että Donald Trumpin Truth Social -palvelun maksullinen Truth API -tilaus rikkoo todennäköisesti perustuslakia. Palvelu veloittaa yrityksiltä jopa 100 000 dollaria kuukaudessa siitä, että ne saavat markkinoita liikuttavat tiedot millisekunteja ennen suurta yleisöä. Kanteen nostivat elokuussa The Intercept Media Inc. ja Freedom of the Press Foundation. Valkoinen talo ja emoyhtiö TMTG ovat vastustaneet päätöstä, mutta tuomari kieltäytyi hylkäämästä juttua. Oikeus odottaa lisäperusteluja 15. tammikuuta mennessä ennen lopullista määräystä, joka voi koskea hallituksen tiedotteiden julkaisemista.",
+      "date": "2026-12-30",
+      "time": "17:50",
+      "published_at": "2026-12-30T17:50:00",
+      "created_at": "2026-12-30T16:03:08Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-kuuban-presidentti-kiistaa-yhdysvaltojen-vaitteet",
+      "title": "Kuuban presidentti kiistää Yhdysvaltojen väitteet drooniuhasta Havannan sataman iskun jälkeen",
+      "summary": "Kuuban presidentti Miguel Diaz-Canel on radiohaastattelussa kiistänyt Yhdysvaltojen väitteet siitä, että Kuuban droonit olisivat muodostaneet turvallisuusuhan. Diaz-Canelin mukaan Yhdysvaltojen julkaisemissa kuvissa näkyvät droonit ovat pääosin kaupalliseen käyttöön tarkoitettuja, eivätkä niiden ominaisuudet tai koko oikeuta iskua. Yhdysvallat iski maanantaina Havannan satamaan perustellen toimintaansa turvallisuusuhalla, mutta iskua on laajalti pidetty kansainvälisen oikeuden vastaisena.",
+      "date": "2026-12-30",
+      "time": "17:50",
+      "published_at": "2026-12-30T17:50:00",
+      "created_at": "2026-12-30T16:02:32Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-venaja-iski-ukrainaan-laajasti-ennen-vuodenvaihteen",
+      "title": "Venäjä iski Ukrainaan laajasti ennen vuodenvaihteen tulitauon alkua",
+      "summary": "Venäjä laukaisi keskiviikkona Ukrainaan noin 50 ohjusta ja 350 droonia juuri ennen vuodenvaihteen tulitauon alkua, mikä johti ainakin yhteen kuolemaan ja laajiin sähkö- sekä vesikatkoihin muun muassa Kiovassa, Harkovassa ja Odessassa. Ylen toimittaja Maxim Fedorov kuvailee Kiovan tilannetta, jossa asukkaat hakeutuivat suojaan metroasemille ja sähköä on ollut saatavilla vain muutamia tunteja vuorokaudessa. Vuodenvaihteen tulitauon on määrä kestää 2. tammikuuta asti, mutta sen toteutumista odotetaan epäluuloisesti aiemman tulitauon nopean päättymisen ja Venäjän kieltäytymisen tulitaukojen pidentämisestä vuoksi.",
+      "date": "2026-12-30",
+      "time": "17:45",
+      "published_at": "2026-12-30T17:45:00",
+      "created_at": "2026-12-30T16:04:51Z",
+      "category": "Ukraina",
+      "source_names": [
+        "Ukraina"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-big-brotherin-asukkaat-cherno-ja-zinna-paljastuivat",
+      "title": "Big Brotherin asukkaat Cherno ja Zinna paljastuivat pikkuserkuiksi yllätyskohtaamisessa",
+      "summary": "Big Brother Suomi -ohjelmassa päivävyöhykkeen Cherno (30) ja yövyöhykkeen Zinna (36) kohtasivat keskiviikkona erillisessä neuvotteluhuoneessa viikkotehtävän suunnittelupalaverin merkeissä. Kohtaamisen yhteydessä asukkaat huomasivat olevansa pikkuserkkuja, mikä aiheutti molemmille suuren yllätyksen. Palaverin aikana Isoveli antoi kaksikolle tehtäväksi vaihtaa yksi suunnitelluista uudenvuoden esityksistä päittäin, ja lopulta heille myönnettiin lupa kertoa sukulaissuhteestaan muille asukkaille.",
+      "date": "2026-12-30",
+      "time": "17:45",
+      "published_at": "2026-12-30T17:45:00",
+      "created_at": "2026-12-30T16:04:09Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-johnny-flynn-esittaa-lucius-malfoyta-hbo-n-uudessa-harry",
+      "title": "Johnny Flynn esittää Lucius Malfoyta HBO:n uudessa Harry Potter -sarjassa",
+      "summary": "Näyttelijä Johnny Flynn on valittu Lucius Malfoyn rooliin HBO:n Harry Potter -sarjaan, ja hän on saanut rooliinsa siunauksen elokuvien Malfoy-tulkitsijalta Jason Isaacsilta. Isaacs onnitteli ystäväänsä X-palvelussa kesäkuussa 2025 ja vitsaili Flynnin musiikkitaitojen vuoksi, ettei tätä saisi sarjassa laulamaan. Flynn kertoo suhtautuvansa rooliin omalla tavallaan kopioimatta edeltäjäänsä. Sarjan kaksi ensimmäistä jaksoa julkaistiin joulupäivänä, ja ensimmäisellä kaudella on yhteensä kahdeksan jaksoa. Sarjassa Lucius Malfoy esiintyy jo ensimmäisellä kaudella, toisin kuin alkuperäisessä ensimmäisessä kirjassa. Muissa päärooleissa nähdään Dominic McLaughlin (Harry), Alastair Stout (Ron), Arabella Stanton (Hermione) ja Lox Pratt (Draco).",
+      "date": "2026-12-30",
+      "time": "17:40",
+      "published_at": "2026-12-30T17:40:00",
+      "created_at": "2026-12-30T16:05:25Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-influenssa-ja-korona-ruuhkauttavat-sairaanhoitoa-etela",
+      "title": "Influenssa ja korona ruuhkauttavat sairaanhoitoa Etelä-Savossa",
+      "summary": "Etelä-Savon hyvinvointialue Eloisan ylilääkäri Hans Gärdström kertoo influenssan ja koronataudin sairastavuuden olevan huipussaan, mikä on aiheuttanut kovan kuormituksen päivystyksille ja sairaalan osastoille. Mikkelin keskussairaalassa on jouduttu käyttämään ylipaikkoja potilasmäärien kasvaessa, ja osa potilaista kärsii influenssan rinnalle tulleesta keuhkokuumeesta. Erityisesti ikäihmisille taudit ovat vakavia, vaikka koronaoireet ovatkin lieventyneet rokotteiden ja aiemman sairastamisen myötä. Sairaanhoidon tilannetta vaikeuttaa myös henkilökunnan sairastuminen ja sijaisista syntynyt pula. Gärdström kehottaa vointinsa heikeneviä ottamaan yhteyttä päivystysapuun ja muistuttaa influenssarokotteen tärkeydestä, vaikka ottonopeus on ollut tänä syksynä viime vuotta hitaampaa.",
+      "date": "2026-12-30",
+      "time": "17:35",
+      "published_at": "2026-12-30T17:35:00",
+      "created_at": "2026-12-30T16:05:59Z",
+      "category": "Etelä-Savo",
+      "source_names": [
+        "Etelä-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-tubettaja-miska-haakana-menetti-yli-tuhat-euroa",
+      "title": "Tubettaja Miska Haakana menetti yli tuhat euroa vanhentuneen passin vuoksi",
+      "summary": "Tubettaja Miska Haakana arvoi matkakohteekseen Istanbulin ja osti lentoliput Helsinki-Vantaan lentoasemalla, mutta hänet kiellettiin nousemasta koneeseen passin lyhyen voimassaoloajan vuoksi. Turkki vaatii matkustajalta vähintään 150 päivän voimassa olevan passin, mutta Haakanan passia oli jäljellä alle kolme kuukautta. Haakana menetti matkalla yli tuhat euroa, sillä hän sai lipuista takaisin vain 38,96 euroa.",
+      "date": "2026-12-30",
+      "time": "17:30",
+      "published_at": "2026-12-30T17:30:00",
+      "created_at": "2026-12-30T16:06:28Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-suomen-pienin-alko-lopettaa-toimintansa-porvoon-vanhassa",
+      "title": "Suomen pienin Alko lopettaa toimintansa Porvoon vanhassa kaupungissa 31. joulukuuta",
+      "summary": "Porvoon vanhassa kaupungissa sijaitseva Suomen pienin Alko-myymälä suljetaan uudenvuodenaattona 31. joulukuuta riittävän asiakasmäärän puutteen vuoksi. Vajaat viisi vuotta toiminut yhden huoneen kokoinen myymälä oli nähtävyys, mutta palvelupäällikkö Niko Vänttisen mukaan monet turistit kävivät tilassa vain katselemassa ostamatta mitään. Myymälän sulkemiseen on vaikuttanut myös se, että Porvoossa on lähellä kaksi muuta suurempaa Alkon myymälää Näsissä ja Tarmolassa. Sulkemisen myötä kukaan henkilökunnasta ei menetä työpaikkaansa, vaan työntekijät jatkavat Porvoon myymäläryhmän palveluksessa.",
+      "date": "2026-12-30",
+      "time": "17:25",
+      "published_at": "2026-12-30T17:25:00",
+      "created_at": "2026-12-30T16:07:45Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-kaksi-teini-ikaista-epailtyna-tukholman-kaksoismurhasta",
+      "title": "Kaksi teini-ikäistä epäiltynä Tukholman kaksoismurhasta",
+      "summary": "Etelä-Tukholman yksityisasunnossa tapahtuneessa kaksoismurhassa kuolivat siviilitehtävässä poliisille työskennellyt nainen ja hänen 18-vuotias poikansa. Poliisi epäilee teosta 16- ja 17-vuotiaita poikia, jotka kiistivät syyllisyytensä vangitsemisoikeudenkäynnissä. Murhan uskotaan olleen Foxtrot-rikollisverkoston tilaama, ja varsinaisena kohteena pidetään 18-vuotiasta uhria, jolla oli aiempaa rikostaustaa huumausaineiden ja väkivaltarikosten osalta. Aftonbladetin mukaan tekijöitä ohjeistettiin ampumaan oven avaaja ja kuvaamaan teko, kun taas uhrien naapuri kuvailee perhettä tavalliseksi ja hienoksi.",
+      "date": "2026-12-30",
+      "time": "17:25",
+      "published_at": "2026-12-30T17:25:00",
+      "created_at": "2026-12-30T16:07:02Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-lukijan-videolla-kettu-kaivaa-pellolla",
+      "title": "Lukijan videolla kettu kaivaa pellolla",
+      "summary": "Mika-niminen henkilö on kuvannut videolle tilanteen, jossa kettu kaivaa pellolla hänen kotipihansa läheisyydessä. Mika kertoo, ettei ole aiemmin nähnyt vastaavaa alueellaan. Video on julkaistu maaliskuussa 2026.",
+      "date": "2026-12-30",
+      "time": "17:20",
+      "published_at": "2026-12-30T17:20:00",
+      "created_at": "2026-12-30T16:08:33Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-suomen-ja-venajan-rajavaltuutetut-tapasivat-nuijamaalla-2",
+      "title": "Suomen ja Venäjän rajavaltuutetut tapasivat Nuijamaalla alasammutun ohjuksen vuoksi",
+      "summary": "Suomen ja Venäjän rajavaltuutetut tapasivat tiistaina Nuijamaalla käsitelläkseen Suomessa aatonaattona alasammuttua venäläistä risteilyohjusta. Venäjän mukaan ohjus harhautui reitiltään teknisen vian vuoksi, eikä Venäjän viranomaiset onnistuneet tuhoamaan sitä ennen Suomen alueelle pääsyä. Tapaaminen oli osa rajasopimuksen mukaista normaalia yhteydenpitoa, jossa kutsuihin on vastattava viimeistään 48 tunnin kuluessa. Rajavartiolaitoksen ja Venäjän rajavartiopalvelun edustajat tapaavat asiasta uudelleen tammikuun alkupuolella.",
+      "date": "2026-12-30",
+      "time": "17:20",
+      "published_at": "2026-12-30T17:20:00",
+      "created_at": "2026-12-30T16:08:20Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-kitaristi-timo-tolkki-keraa-joukkorahoituksella-varoja",
+      "title": "Kitaristi Timo Tolkki kerää joukkorahoituksella varoja uusien kappaleiden levyttämiseen",
+      "summary": "Entinen Stratovarius-kitaristi Timo Tolkki on käynnistänyt joukkorahoituskampanjan kerätäkseen 3 000 euroa kolmen uuden kappaleen äänittämiseen Helsingin Finnvox-studiolla. Tolkki julkaisee kappaleet suoratoistopalveluissa, mikäli rahoitustavoite saavutetaan. Tällä hetkellä keräykseen on kertynyt 309 euroa viideltätoista lahjoittajalta. Tolkin viimeisin sooloalbumi julkaistiin lokakuussa 2026, ja sen jälkeen hän on toiminut pääasiassa vierailevana artistina.",
+      "date": "2026-12-30",
+      "time": "17:18",
+      "published_at": "2026-12-30T17:18:00",
+      "created_at": "2026-12-30T16:09:06Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-poliisi-tarkasti-pyhajarven-ohjuksen-putoamisalueen-ja",
+      "title": "Poliisi tarkasti Pyhäjärven ohjuksen putoamisalueen ja pyytää vihjeitä sirpaleista",
+      "summary": "Oulun poliisilaitos on tehnyt uusia tarkastuksia Pyhäjärven Havukkamäen alueella, jonne 23. joulukuuta alas ammuttu venäläisohjus putosi. Alueelta voi edelleen löytyä ohjuksen palasia tai palaneita kappaleita, mutta poliisi varoittaa koskemasta tai keräämästä niitä terveydelle haitallisten ainesosien vuoksi. Havainnoista ja löytöpaikoista pyydetään ilmoittamaan sähköpostitse osoitteeseen vihjeet.oulu@poliisi.fi.",
+      "date": "2026-12-30",
+      "time": "17:15",
+      "published_at": "2026-12-30T17:15:00",
+      "created_at": "2026-12-30T16:09:38Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-tyoryhma-selvittaa-saimaan-pelastus-ja",
+      "title": "Työryhmä selvittää Saimaan pelastus- ja öljyntorjuntavalmiuden kehittämistä vuonna 2027",
+      "summary": "Pohjois-Savon hyvinvointialueen perustama työryhmä laatii vuoden 2027 aikana suunnitelman Saimaan pelastus- ja öljyntorjuntavalmiuden ylläpitämiseksi. Tarve selvitykselle johtuu liikenteen muutoksista, kuten kasvavasta puunkuljetuksesta ja ikääntyvien alusten riskeistä, sekä Öljysuojarahaston toiminnan päättymisestä, mikä lisää investointien taloudellista taakkaa hyvinvointialueille. Palomestari Ville Tuovisen puheenjohtamana toimiva ryhmä koostuu edustajista Pohjois-Savosta, Etelä-Savosta, Etelä-Karjalasta, Pohjois-Karjalasta ja Keski-Suomesta, ja se tutkii myös mahdollisia kansallisia tai EU-rahoituksia investointeihin.",
+      "date": "2026-12-30",
+      "time": "17:10",
+      "published_at": "2026-12-30T17:10:00",
+      "created_at": "2026-12-30T16:10:14Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-big-brother-suomen-asukkaita-sitovat-tiukat-saannot-ja",
+      "title": "Big Brother Suomen asukkaita sitovat tiukat säännöt ja kielletyt toiminnot",
+      "summary": "Big Brother Suomen asukkaiden on noudatettava tarkkaa sääntölistaa, jonka rikkominen voi johtaa talosta poistamiseen. Keskeisiä sääntöjä ovat Big Brotherin käskyjen totteleminen, kameroiden ja mikrofonien tavoitettavissa pysyminen sekä yhteydenpidon kielto ulkomaailmaan. Lisäksi talossa on kielletty väkivalta, syrjivä käytös, omaisuuden vahingoittaminen sekä nimeämisistä puhuminen tai juonittelu. Asukkaiden on käytettävä mikrofonia lähes kaikissa tilanteissa, eikä viestintää saa yrittää peitellä kuiskaamalla tai mikrofonin manipuloinnilla.",
+      "date": "2026-12-30",
+      "time": "17:05",
+      "published_at": "2026-12-30T17:05:00",
+      "created_at": "2026-12-30T16:10:43Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-korkein-oikeus-ei-myontanyt-valituslupaa-harman-hajy",
+      "title": "Korkein oikeus ei myöntänyt valituslupaa Härmän Häjy -ravintolan ammuskeluun liittyvässä tuomiossa",
+      "summary": "Korkein oikeus ei antanut valituslupaa Leif Lindemanille, jolloin Vaasan hovioikeuden yhdeksän vuoden vankeustuomio useista tapon yrityksistä jää pysyväksi. Heinäkuussa 2024 Seinäjoen Härmän Häjy -ravintolassa tapahtuneessa ammuskelussa viisi ihmistä loukkaantui, joista kolme vakavasti. Tapauksessa kaksi seuruetta riiteli ja ammuskelu tapahtui kymmenien ihmisten läsnä ollessa. Muista osallisista Waldemar Palm tuomittiin vaaran aiheuttamisesta ja kolmas henkilö ampuma-aserikoksesta sekä laittomasta uhkauksesta. Tino Lindeman perui aiemmin valituksensa hovioikeuteen käräjäoikeuden antaman 8,5 vuoden vankeustuomion jälkeen.",
+      "date": "2026-12-30",
+      "time": "17:00",
+      "published_at": "2026-12-30T17:00:00",
+      "created_at": "2026-12-30T16:11:22Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-30-fallout-4-pelista-loytynyt-salainen-ja-toteuttamatta",
       "title": "Fallout 4 -pelistä löytynyt salainen ja toteuttamatta jäänyt loppukohtaus",
@@ -149,6 +404,21 @@
       "category": "Viihde",
       "source_names": [
         "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-pelastusylijohtaja-perusteli-vaaratiedotteen-puuttumista",
+      "title": "Pelastusylijohtaja perusteli vaaratiedotteen puuttumista venäläisen ohjuksen lentoepisodin aikana",
+      "summary": "Pelastusylijohtaja Kimmo Kohvakka kertoi, ettei viime viikolla Suomen ylitänyt venäläisen risteilyohjuksen lentoepisodin aikana annettu vaaratiedotetta, koska ensitiedot olivat liian niukat ja kohteen suunta tuntematon. Kohde ylitti itärajan keskiviikkona kello 11.18 ja se ammuttiin alas kello 11.53 Pyhäjärven Havukkamäen alueelle, jolloin tilanne oli jo ohi. Joulupäivänä Oulun poliisilaitos antoi kuitenkin kohdennetun vaaratiedotteen 10 kilometrin säteellä ohjuksen räjäytysalueelta. Viranomaiset käyvät parhaillaan läpi tilanteen mahdollisia opittavia asioita ja yhteistyön kehittämistä.",
+      "date": "2026-12-30",
+      "time": "16:36",
+      "published_at": "2026-12-30T16:36:00",
+      "created_at": "2026-12-30T16:11:58Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"
@@ -1144,6 +1414,21 @@
       ],
       "source_count": 1,
       "opinion_label": "ANALYYSI"
+    },
+    {
+      "id": "2026-12-30-venaja-on-luokitellut-metro-pelisarjan-kehittaja-4a",
+      "title": "Venäjä on luokitellut Metro-pelisarjan kehittäjä 4A Gamesin ei-toivotuksi järjestöksi",
+      "summary": "Venäjän valtakunnansyyttäjänvirasto ja oikeusministeriö julistivat 17. joulukuuta Metro-pelisarjan kehittäjän 4A Gamesin ei-toivotuksi järjestöksi, mikä voi altistaa yhtiötä rahoittavat tai siihen osallistuvat henkilöt rikosoikeudellisille seuraamuksille. Päätöksen tarkkaa perustetta ei ole kerrottu, mutta studion Ukrainalle osoittama tuki ja tulevan Metro 2039 -pelin teemat, kuten tyrannian kauhut, ovat herättäneet kritiikkiä Venäjällä. Peli on jo poistettu Rostelecomin verkkokaupasta, ja juristit varoittavat, että pelien ostaminen tai striimaaminen voidaan tulkita kielletyksi rahoitukseksi tai toimintaan osallistumiseksi. 4A Games on perustettu Kiovassa vuonna 2005 ja sen pääkonttori on nykyisin Maltalla, vaikka suurin osa kehittäjistä työskentelee Ukrainassa.",
+      "date": "2026-12-30",
+      "time": "13:18",
+      "published_at": "2026-12-30T13:18:00",
+      "created_at": "2026-12-30T16:12:38Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
     },
     {
       "id": "2026-12-30-kansallisteatteri-ja-tampereen-tyovaen-teatteri",
