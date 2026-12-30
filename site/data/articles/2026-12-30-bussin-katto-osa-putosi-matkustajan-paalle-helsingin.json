@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-bussin-katto-osa-putosi-matkustajan-paalle-helsingin",
+  "title": "Bussin katto-osa putosi matkustajan päälle Helsingin Vallilassa",
+  "summary": "HSL:n linja 70 -bussin katossa ollut valopaneelin muovinen suojus putosi tiistaina matkustajan päälle, kun bussi ajoi töyssyyn Helsingin Vallilan kohdalla. Kuljettajan mukaan osa oli repsottanut jo aiemmin, ja tapahtuma oli siten arvattavissa. Kukaan ei loukkaantunut onnettomuudessa, ja HSL:n mukaan vika on sittemmin korjattu liikennöitsijän toimesta.",
+  "created_at": "2026-12-30T14:06:36Z",
+  "date": "2026-12-30",
+  "time": "15:40",
+  "published_at": "2026-12-30T15:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_af2e3a6b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "15:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292434286&src=rss",
+      "text": "Keskellä Helsinkiä rysähti – Eveliinan bussimatka keskeytyi harvinaiseen tapahtumaan\nHSL:n bussi 70:n katosta putosi suuri muovinen osa kesken matkan, kun bussi ajoi töyssyyn.\nTapahtumaa todistanut Eveliina havahtui kovaan rysähdykseen bussin liikennöidessä Helsingin Vallilan kohdalla.\n– Katon pala tippui suoraan toisen matkustajan päälle, Eveliina kertoo ja jatkaa:\n– Hetki siinä ihmeteltiin, mitä tapahtui. Kuski huomasi itse tapahtuneen peilistä ja tuli selvittämään tilannetta.\nHän kuuli, kun kuljettaja kertoi palan repsottaneen katossa jo aiemmin. Kuski oli Eveliinan kertoman mukaan todennut, että ”palan putoaminen oli arvattavissa”.\nKuljettaja soitti tämän jälkeen asiasta eteenpäin, minkä jälkeen bussi jatkoi matkaansa.\nHSL:n viestinnästä kerrotaan, että pudonnut osa oli katossa sijaitsevan valopaneelin muovinen suojus.\n– Tapaus ei aiheuttanut vahinkoa kenellekään. Kyseessä on harvinainen tapahtuma.\nBussikaluston omistava ja sen huollosta vastaava liikennöitsijä sai tapahtuneesta vikailmoituksen tiistaina. HSL:n mukaan vika on sittemmin korjattu.",
+      "original_title": "Keskellä Helsinkiä rysähti – Eveliinan bussimatka keskeytyi harvinaiseen tapahtumaan (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_af2e3a6b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä tapahtumasta käyttäen silminnäkijän ja viranomaisen (HSL) lähteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti yksittäisestä tapahtumasta käyttäen silminnäkijän ja viranomaisen (HSL) lähteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "HSL and HSV",
+        "url": "https://en.wikipedia.org/wiki/HSL_and_HSV"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Vallila",
+        "url": "https://en.wikipedia.org/wiki/Vallila"
+      },
+      {
+        "title": "Eveliina Summanen",
+        "url": "https://en.wikipedia.org/wiki/Eveliina_Summanen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "HSL:n bussilinjan 70 katosta putosi suuri muovinen osa Helsingin Vallilan kohdalla.",
+        "Pudonnut osa oli katossa sijaitsevan valopaneelin muovinen suojus.",
+        "Kuljettaja totesi palan repsottaneen katossa jo aiemmin ja putoamisen olleen arvattavissa.",
+        "Tapaus ei aiheuttanut kenellekään vahinkoa.",
+        "Liikennöitsijä sai vikailmoituksen tiistaina, ja HSL:n mukaan vika on korjattu."
+      ],
+      "queries": [
+        "HSL bussilinja 70 katto-osa putoaminen Vallila",
+        "HSL bussin valopaneelin suojus putoaminen",
+        "HSL bussilinja 70 vika-ilmoitus korjaus"
+      ],
+      "results": [
+        {
+          "title": "HSL 70 bus - Helsinki",
+          "url": "https://transitapp.com/en/region/helsinki/hsl/bus-70",
+          "snippet": "1 day ago · HSL 70 bus Stop List and Next Departures The HSL 70 - Kamppi-Töölö-Pihlajamäki-Pukinmäki-Malmi bus serves 32 bus stops in the Helsinki area departing from Kamppi and ending at Ala-Malmin tori. Scroll down to see upcoming 70 bus times at each stop and the next scheduled 70 bus times will be displayed."
+        },
+        {
+          "title": "Bussi 70, HSL Helsinki: Aikataulu, Reitti ja Pysäkit, Live-kartta",
+          "url": "https://thetimey.com/fi/suomi/helsingin-seutu/hsl/aikataulut/70-bussi",
+          "snippet": "Bussi 70, Helsinki: aikataulu, reitti, pysäkit ja reaaliaikainen reittikartta. Katso HSL-lähtöajat (bussi, ratikka, metro) reaaliajassa Timeyssä."
+        },
+        {
+          "title": "Etusivu | HSL.fi",
+          "url": "https://www.hsl.fi/",
+          "snippet": "Löydä reitit, pysäkit, hinnat ja matkustamiseen liittyvät uutiset HSL:n sivustolta."
+        },
+        {
+          "title": "Reittiopas käyttöön | HSL | HSL.fi",
+          "url": "https://www.hsl.fi/hsl/reittiopas",
+          "snippet": "Reittiopas löytyy HSL-sovelluksesta ja HSL.fi -sivuilta, joista löydät kaikki matkustamiseen tarvittavat palvelut. Kehitämme palvelua jatkuvasti vastaamaan paremmin asiakkaiden tarpeita ja toiveita."
+        },
+        {
+          "title": "Tulostettavat aikataulut | Matkustaminen | HSL.fi",
+          "url": "https://www.hsl.fi/matkustaminen/tulostettavat-aikataulut-ja-kartat",
+          "snippet": "Tältä sivulta löydät eri liikennevälineiden aikataulut tulostettavina koosteina. Yksittäisen linjan ajantasaisimmat tulostettavat aikataulut löydät Reittioppaan linjanäkymästä, Aikataulu -välilehden sivun alareunasta, kohdasta Viikkoaikataulu. Aikataulukoosteissa useampien linjojen aikataulut on koostettu yhteen ja joissain koosteissa voi olla paljon sivuja."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat ainoastaan sen, että HSL:llä on käytössään linja 70, joka liikennöi Helsingissä.\n2. **Ristiriidassa olevat väittämät:** Mitään väittämistä ei ole suorassa ristiriidassa lähteiden kanssa, sillä lähteet eivät käsittele uutisen tapahtumia.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse mitään uutisessa kuvatusta onnettomuudesta, katon putoamisesta tai HSL:n viestinnästä asiaan liittyen.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne ovat yleisiä aikataulu- ja reittioppaita, jotka eivät sisällä uutisarvoista tietoa.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Toimitetut verkkolähteet ovat vain yleisiä palvelusivuja, eivätkä ne sisällä tietoa kyseisestä tapauksesta. Artikkeli vaikuttaa uutiselta, mutta sille ei löydy tukea näistä nimenomaisista lähteistä.\n\n**Huomio:** Faktantarkistus on rajoitettu vain annettuihin lähteisiin."
+    }
+  }
+}

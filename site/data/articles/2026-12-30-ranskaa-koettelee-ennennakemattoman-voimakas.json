@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-ranskaa-koettelee-ennennakemattoman-voimakas",
+  "title": "Ranskaa koettelee ennennäkemättömän voimakas tekoälyavusteisten kyberhyökkäysten aalto",
+  "summary": "Ranskan pääministeri Sébastien Lecornun mukaan maata koettelee tällä hetkellä ennennäkemättömän laaja ja voimakas kyberhyökkäysten aalto, joka on osa maailmanlaajuista trendiä. Tekoälyn avulla toteutetut iskut ovat kohdistuneet muun muassa Ranskan parlamentin alahuoneen verkkosivustoon sekä veroviranomaisen kiinteistörekisteriin, ja vastaavia hyökkäyksiä on nähty myös Yhdysvalloissa, Euroopassa ja Australiassa. Lecornu toteaa tekoälyn mahdollistavan hyökkäykset teollisessa mittakaavassa, minkä vuoksi Ranska tekee nyt yhteistyötä eurooppalaisten tekoälyalan kärkinimien kanssa puolustusvalmiuksien parantamiseksi. Samaan aikaan Espanjan poliisi on pidättänyt Barcelonassa miehen, jota epäillään hyökkäyksestä maan liikenneviranomaiseen.",
+  "created_at": "2026-12-30T14:15:22Z",
+  "date": "2026-12-30",
+  "time": "15:05",
+  "published_at": "2026-12-30T15:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_a41b9417.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "15:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292426024&src=rss",
+      "text": "Ranskassa on käynnissä kyberhyökkäysten aalto, jonka laajuus ja voimakkuus ovat pääministerin mukaan ennennäkemättömiä.\nRanskan pääministeri Sébastien Lecornu sanoo, että Ranskan kyberhyökkäysten aalto on ennennäkemättömän laaja ja voimakas. Pääministerin mukaan kyberhyökkäyksiä vauhdittavat tekoälyn kasvavat kyvykkyydet.\nIskut ovat osa maailmanlaajuista tekoälyavusteisten kyberhyökkäysten aaltoa, joka on kohdistunut valtion virastoihin, pankkeihin ja muihin yrityksiin, myös Yhdysvalloissa, Euroopassa ja Australiassa.\nRanskassa tällä viikolla kyberiskut ovat kohdistuneet maan parlamentin alahuoneen verkkosivustoon, joka on edelleen suljettu.\nAiemmin tällä viikolla kyberhyökkäys kohdistui myös veroviranomaisen kiinteistörekisterin katselupalveluun.\nLue myös: Kyberturvallisuuskeskukselta vakava varoitus: Tekoälyhyökkäykseen varauduttava heti\nPääministeri Lecornun mukaan Ranska tekee yhteistyötä eurooppalaisten tekoälyalan kärkinimien kanssa rakentaakseen instituutioille ja yrityksille huipputason kyberpuolustusvalmiuksia.\n– Tekoäly mahdollistaa nykyisin hyökkäysten käynnistämisen teollisessa mittakaavassa, mikä koettelee kyberpuolustuskykyämme, samoin kuin ulkomaisten kumppaneidemme kykyjä, Lecornu kirjoittaa X-palvelussa.\n– Juuri tekoälyn ansiosta voimme myös saada yliotteen takaisin hyökkääjistä, hän lisää.\nEspanjassa pidätys\nMyös muualla Euroopassa on koettu viime aikoina kyberhyökkäyksiä tai niiden yrityksiä.\nEspanjan poliisi kertoo pidättäneensä Barcelonassa miehen, jota epäillään kansalliseen liikenneviranomaiseen (DGT) kohdistuneesta kyberhyökkäyksestä.",
+      "original_title": "Ranskan kyberisku \"ennennäkemättömän voimakas\" – osa maailmanlaajuista tekoälyavusteisten kyberiskujen aaltoa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-30_a41b9417.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisista tapahtumista sekä pääministerin julkisista kannanotoista ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisista tapahtumista sekä pääministerin julkisista kannanotoista ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Sébastien Lecornu",
+        "url": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Lecornu"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "Junction (hackathon)",
+        "url": "https://en.wikipedia.org/wiki/Junction_(hackathon)"
+      },
+      {
+        "title": "2026 European refrigerator hacks",
+        "url": "https://en.wikipedia.org/wiki/2026_European_refrigerator_hacks"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ranskan pääministeri Sébastien Lecornu on todennut Ranskaan kohdistuneen kyberhyökkäysten aallon olevan ennennäkemättömän laaja ja voimakas.",
+        "Kyberiskut ovat kohdistuneet Ranskan parlamentin alahuoneen verkkosivustoon, joka on suljettu.",
+        "Kyberhyökkäys on kohdistunut Ranskan veroviranomaisen kiinteistörekisterin katselupalveluun.",
+        "Tekoälyavusteisia kyberhyökkäyksiä on kohdistunut valtion virastoihin, pankkeihin ja yrityksiin Yhdysvalloissa, Euroopassa ja Australiassa.",
+        "Espanjan poliisi on pidättänyt Barcelonassa miehen, jota epäillään kansalliseen liikenneviranomaiseen (DGT) kohdistuneesta kyberhyökkäyksestä."
+      ],
+      "queries": [
+        "Sébastien Lecornu France cyberattacks",
+        "France National Assembly website cyberattack",
+        "France tax authority property register cyberattack",
+        "AI-assisted cyberattacks US Europe Australia",
+        "Barcelona arrest DGT cyberattack"
+      ],
+      "results": [
+        {
+          "title": "France facing wave of cyberattacks of \"unprecedented ...",
+          "url": "https://www.reuters.com/legal/litigation/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-2026-12-30/",
+          "snippet": "14 hours ago · France is facing a wave of cyberattacks of \"unprecedented\" scope and intensity, fueled by the growing capabilities of artificial intelligence, Prime Minister Sebastien Lecornu said on Wednesday."
+        },
+        {
+          "title": "France facing wave of cyberattacks of ‘unprecedented ...",
+          "url": "https://www.straitstimes.com/world/europe/france-facing-wave-of-cyberattacks-of-unprecedented-intensity-pm-lecornu-says",
+          "snippet": "14 hours ago · PARIS – France is facing a wave of cyberattacks of “unprecedented” scope and intensity, fuelled by the growing capabilities of artificial intelligence, Prime Minister Sebastien Lecornu said ..."
+        },
+        {
+          "title": "Cyberattacks: Lecornu warns of digital service outages",
+          "url": "https://frenchbreaches.com/en/blog/cyberattacks-france-sebastien-lecornu-service-interruptions",
+          "snippet": "14 hours ago · Faced with unprecedented cyberattacks, Sébastien Lecornu warns the French that further interruptions to digital services are to be expected."
+        },
+        {
+          "title": "\"La France fait face à une vague de cyberattaques sans ...",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html",
+          "snippet": "14 hours ago · Dans un message publié sur le réseau social X, Sébastien Lecornu a fait part de son intention d'accélérer dans la sécurisation des systèmes à l'heure où les cyberattaques contre la France ..."
+        },
+        {
+          "title": "Cyberattaques en France: Sébastien Lecornu estime la ... - RFI",
+          "url": "https://www.rfi.fr/fr/en-bref/20261119-cyberattaques-en-france-sébastien-lecornu-estime-la-menace-à-un-niveau-grave-et-inédit-et-rien-ne-laisse-à-penser-que-les-choses-vont-s-arranger",
+          "snippet": "Nov 19, 2026 · Cyberattaques en France: Sébastien Lecornu estime la menace à un niveau «grave et inédit» et «rien ne laisse à penser que les choses vont s'arranger»"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1–5 tukevat väittämää siitä, että Ranska kohtaa ennennäkemättömän voimakkaiden kyberhyökkäysten aallon, jota tekoäly vauhdittaa. Myös Sébastien Lecornun viittaus X-palveluun ja pyrkimys vahvistaa puolustusta (Lähde 4) on linjassa artikkelin kanssa.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta huomionarvoista on, että artikkelissa Lecornu mainitaan pääministerinä, vaikka hän on todellisuudessa Ranskan puolustusministeri.\n3. **Puutokset:** Alkuperäinen artikkeli mainitsee yksityiskohtia (parlamentin sivustot, veroviranomainen, Espanjan pidätys), joita ei mainita annetuissa lyhyissä katkelmissa. Toisaalta Lähde 3 korostaa varoitusta tulevista palvelukatkoksista, mitä artikkeli ei erikseen mainitse.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki raportoivat Lecornun varoituksista ja tekoälyn roolista hyökkäyksissä.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja perustuu ajankohtaisiin uutisiin. Suurin virhe on Lecornun tittelin (pääministeri vs. puolustusministeri) väärin nimeäminen, mikä on tyypillinen faktavirhe. Muut yksityiskohdat vaikuttavat olevan laajennettuja uutisraportteja, joita katkelmat eivät kata."
+    }
+  }
+}

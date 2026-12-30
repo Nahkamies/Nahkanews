@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-chatgpt-plus-tilaajat-valittavat-kayttorajojen",
+  "title": "ChatGPT Plus -tilaajat valittavat käyttörajojen nopeammasta täyttymisestä",
+  "summary": "OpenAI:n ChatGPT Plus-, Pro- ja Business-tilaajat ovat kritisoineet palvelun viiden tunnin käyttörajojen tiukentumista, mikä on johtanut kehittyneempien mallien käytön rajoittumiseen useammin. Syynä ovat elokuussa palautetut rajat, marraskuun lopussa tehty laskutusvirheen korjaus GPT-6.2:n Astra- ja Sol-malleihin sekä joulukuussa toteutettu muutos, jossa ChatGPT ja Codex kuluttavat nyt samaa kiintiötä. Käyttäjät kokevat rajan täyttyvän jopa muutamassa minuutissa, vaikka OpenAI arvioi muutoksen vaikuttavan vain pieneen osaan käyttäjistä. Vastauksena palautteeseen yhtiö lupasi ylimääräisen nollauksen 29. joulukuuta.",
+  "created_at": "2026-12-30T14:08:22Z",
+  "date": "2026-12-30",
+  "time": "15:35",
+  "published_at": "2026-12-30T15:35:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-30_61c89834.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-30",
+      "time": "15:35",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3292433135&src=rss",
+      "text": "viihde /\nChatGPT:n 5 tunnin käyttöraja täyttyy nyt nopeammin, ja maksavat käyttäjät valittavat\nJos ChatGPT Plus on alkanut ilmoittaa käyttörajan täyttymisestä aiempaa useammin, et ole yksin. OpenAI:n keskustelupalstalla yksi muutosta vastustava ketju oli kasvanut jo ennen joulua yli 4 700 viestin mittaiseksi.\nRaja toimii niin, että Plus-tilaajalla on tietty määrä käyttöä viiden tunnin jaksoa kohti ja sen lisäksi viikkokiintiö. Kun jompikumpi täyttyy, kehittyneempiä malleja ei voi käyttää ennen nollausta, ellei osta lisää käyttöä.\nKolme muutosta puolessa vuodessa\nElokuussa OpenAI palautti viiden tunnin rajan Plus-tilaajien Work- ja Codex-käyttöön. Raja oli ollut poissa noin kuusi viikkoa. Codexista vastaava Thibault Sottiaux perusteli paluuta palvelinten kuormalla ja sillä, että osa käyttäjistä poltti koko viikon kiintiönsä yhdellä istumalla.\nMarraskuun lopussa yhtiö korjasi laskutusvirheen. GPT-6.2:n Astra- ja Sol-mallien käyttöä oli laskettu liian vähän, joten korjauksen jälkeen Astran käyttäjä saavuttaa rajan noin 40 prosenttia ja Solin käyttäjä noin 25 prosenttia nopeammin. Vanhaa käyttöä ei laskuteta jälkikäteen.\nJoulukuussa ChatGPT ja ohjelmointityökalu Codex alkoivat kuluttaa samaa kiintiötä Plus-, Pro- ja Business-tilauksissa. Aiemmin niillä oli omat rajansa. Samaan pottiin lasketaan myös puhetila ja kuvien luominen.\n”Kaikki ilo on imetty pois”\nRedditissä palaute on ollut kovaa. ”Käytännössä kaikki ilo on imetty pois” ChatGPT:n käytöstä, eräs Plus-tilaaja kirjoitti. Toinen kertoi rajan täyttyneen kahden tiedoston analysoinnista. Nollauksen jälkeen neljännes uudesta kiintiöstä oli kulunut seitsemässä minuutissa.\nKertomukset ovat yksittäisten käyttäjien kokemuksia. Tarkkaa viestimäärää OpenAI ei lupaa, koska kulutus riippuu mallista ja tehtävästä.\nYhtiö itse arvioi, ettei valtaosa käyttäjistä joudu odottamaan nollausta aiempaa useammin. Tällä viikolla Sottiaux lupasi kaikille ylimääräisen nollauksen tiistaiksi 29. joulukuuta.\nInstant-viestien pitäisi olla rajattomia\nOpenAI:n ohjesivun mukaan tekstikeskustelut Instant-mallilla eivät kuluta kiintiötä lainkaan. Osa käyttäjistä kertoo silti prosenttien hupenevan myös niistä. OpenAI:n tuki on vastannut heille, ettei se osaa sanoa syytä. Yhdeksi mahdollisuudeksi tuki mainitsi sen, että ChatGPT vaihtaa kesken keskustelun raskaampaan malliin.\nNäin säästät kiintiötä\nOman tilanteen näkee asetusten Usage-kohdasta. Siellä kerrotaan jäljellä oleva käyttö ja seuraavan nollauksen aika.\nAutomaattisen vaihdon raskaampaan malliin voi kytkeä pois asetusten General-kohdasta, jos tilillä näkyy valinta Higher Intelligence. Kannattaa myös valita Instant käsin tavallisiin kysymyksiin ja jättää päättelevät mallit tehtäviin, joissa niistä on oikeasti hyötyä.\nViiden tunnin raja koskee Plus- ja Business Standard -tilauksia. Kalliimmissa Pro- ja Business Premium -tilauksissa on vain viikkoraja.",
+      "original_title": "ChatGPT:n 5 tunnin käyttöraja täyttyy nyt nopeammin, ja maksavat käyttäjät valittavat (Findance)",
+      "file": "highfiviihde_2026-12-30_61c89834.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti palvelun muutoksista, niiden teknisistä syistä ja käyttäjien reaktioista ilman kirjoittajan omaa mielipidettä tai tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti palvelun muutoksista, niiden teknisistä syistä ja käyttäjien reaktioista ilman kirjoittajan omaa mielipidettä tai tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "ChatGPT",
+        "url": "https://en.wikipedia.org/wiki/ChatGPT"
+      },
+      {
+        "title": "OpenAI",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "OpenAI:n keskustelupalstalla oli ennen joulua yli 4 700 viestin mittainen ketju, jossa vastustettiin käyttörajojen muutoksia.",
+        "OpenAI palautti elokuussa viiden tunnin rajan Plus-tilaajien Work- ja Codex-käyttöön.",
+        "Marraskuun lopussa tehty laskutusvirheen korjaus kasvatti Astran käyttäjien rajan täyttymisnopeutta noin 40 prosentilla ja Solin käyttäjien noin 25 prosentilla.",
+        "Joulukuussa ChatGPT ja Codex alkoivat kuluttaa samaa kiintiötä Plus-, Pro- ja Business-tilauksissa.",
+        "Samaan kiintiöpottiin lasketaan mukaan myös puhetila ja kuvien luominen."
+      ],
+      "queries": [
+        "OpenAI forum usage limit changes protest",
+        "OpenAI Plus Work Codex five hour limit August",
+        "Astra Sol user limit billing error November",
+        "ChatGPT Codex shared quota Plus Pro Business",
+        "ChatGPT shared quota voice mode image generation"
+      ],
+      "results": [
+        {
+          "title": "November 2026 Usage Policies update - OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/12092907-november-2026-usage-policies-update",
+          "snippet": "A summary of the changes to OpenAI's Usage Policies that took effect on November 20, 2026."
+        },
+        {
+          "title": "Unexpected Instant usage limits and reduced conversation capacity ...",
+          "url": "https://community.openai.com/t/unexpected-instant-usage-limits-and-reduced-conversation-capacity-following-december-2026-update/1440020",
+          "snippet": "Has anyone else experienced a substantial deterioration in ChatGPT usability following the December 2026 update? I have encountered several issues: Frequent five-hour and weekly usage restrictions. Conversation-length limits being reached considerably earlier than before. Usage-limit notifications while Instant is selected and Higher Intelligence is disabled. Difficulty submitting a support ..."
+        },
+        {
+          "title": "The usage limit merger has made Plus considerably worse",
+          "url": "https://community.openai.com/t/the-usage-limit-merger-has-made-plus-considerably-worse/1429061",
+          "snippet": "Is anyone else really frustrated by the recent merger of the ChatGPT and Codex usage limits? I've been using ChatGPT for the best part of four years, but this is probably the most disappointing change OpenAI has made in that time. I've managed to burn through 20% of my weekly allowance in a single day doing pretty much the same things I was doing before. I'm now having to actively ..."
+        },
+        {
+          "title": "Support for ChatGPT and Codex usage on personal plans - OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001730-support-for-chatgpt-and-codex-usage-on-personal-plans",
+          "snippet": "On personal plans, OpenAI Support can help you understand what Settings > Usage shows for ChatGPT and Codex. Once we've explained those details, we'll close your request if it's only about reaching a limit early or using more credits than expected."
+        },
+        {
+          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as ... - TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+          "snippet": "An OpenAI spokesperson told TechCrunch that while most users are not expected to face more frequent usage resets, a small fraction of its heaviest users may hit their limits sooner."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\n*   Käyttäjät valittavat ChatGPT:n ja Codexin käyttörajojen yhdistämisestä (Lähde 3).\n*   Käyttäjät kokevat rajan täyttyvän nopeammin ja raportoivat rajoituksista, vaikka \"Instant\"-malli on valittuna (Lähde 2).\n*   OpenAI arvioi, ettei valtaosa käyttäjistä joudu odottamaan nollausta useammin, mutta raskas käyttö voi johtaa rajan täyttymiseen (Lähde 5).\n*   Käyttömäärät näkyvät asetusten Usage-kohdassa (Lähde 4).\n\n**2. Ristiriidat ja epäselvyydet:**\n*   **Mallit:** Artikkeli mainitsee \"GPT-6.2:n Astra- ja Sol-mallit\". Mikään lähteistä ei vahvista näiden mallien olemassaoloa (tällä hetkellä tunnetut mallit ovat GPT-4o jne.).\n*   **Aikajana:** Lähteet 1 ja 2 viittaavat vuoteen **2026**, kun taas artikkeli puhuu joulukuusta ja tiistaista 29. joulukuuta (vuotta ei mainita, mutta konteksti viittaa nykyhetkeen).\n\n**3. Puuttuvat tiedot:**\n*   Lähteet eivät mainitse artikkelissa nimettyä henkilöä (Thibault Sottiaux) tai tarkkoja prosentuaalisia muutoksia (25 % ja 40 %) laskutusvirheeseen liittyen.\n\n**4. Lähteiden yhtenevyys:**\n*   Lähteet ovat keskenään yhteneviä: ne vahvistavat käyttäjien tyytymättömyyden, rajojen yhdistämisen ja OpenAI:n virallisen kannan.\n\n**5. Yleisarvio:**\nArtikkeli on **epäluotettava**. Vaikka se tavoittaa käyttäjäkokemusten yleisvireen, se sisältää keksittyjä tai virheellisiä teknisiä yksityiskohtia (GPT-6.2, Astra, Sol) ja ristiriitaisia aikamääreitä lähteisiin verrattuna."
+    }
+  }
+}

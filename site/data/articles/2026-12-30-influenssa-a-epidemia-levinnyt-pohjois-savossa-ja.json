@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-influenssa-a-epidemia-levinnyt-pohjois-savossa-ja",
+  "title": "Influenssa A -epidemia levinnyt Pohjois-Savossa ja koronatapaukset lisääntyneet",
+  "summary": "Pohjois-Savossa on käynnissä influenssa A -epidemia, ja Kuopio kaupunkisairaalan (KYS) päivystyksessä todetaan tartuntoja päivittäin. Viime viikolla virallisesti A-virukseen sairastuneita oli 50 ja koronaan sairastuneita 27. Sairaalahoitoon joutuu jatkuvasti yksittäisiä potilaita, joilla on usein perussairaus, mutta apulaisylilääkäri Katri Honkasen mukaan todellinen sairastuneiden määrä on huomattavasti suurempi kuin sairaalassa varmistetut luvut. Vaikka influenssa A on runsasta koko maassa, Pohjois-Savossa tilanne on vielä kohtalainen, ja norovirustapauksia on esiintynyt vain yksittäisiä.",
+  "created_at": "2026-12-30T14:09:55Z",
+  "date": "2026-12-30",
+  "time": "15:30",
+  "published_at": "2026-12-30T15:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_95a61439.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "15:30",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3292431734&src=rss",
+      "text": "Influenssa A -epidemia on levinnyt Pohjois-Savossa. KYSin päivystyksestä kerrotaan, että tartuntoja todetaan päivittäin päivystyskäynneillä. Viime viikolla virallisia A-virukseen sairastuneita oli 50.\nMyös SARS-coV-2 tapaukset ovat lisääntyneet. Viime viikolla koronaan sairastuneita todettin KYSillä 27.\nKYSin päivystyksen apulaisylilääkäri Katri Honkasen mukaan sairaalahoitoon joutuu jatkuvasti yksittäisiä potilaita, joilla on usein perussairaus taustalla.\n– Viralliset luvut kattavat vain sairaalassa varmistetut tapaukset, joten todellinen sairastuneiden määrä on huomattavasti suurempi. Suurin osa sairastaa taudin kotona, Honkanen kertoo.\nInfluenssa A alkaa aikuisilla yleensä äkillisesti korkealla kuumeella, ja oireisiin kuuluvat myös vilunväristykset, päänsärky, lihassärky, huonovointisuus, kuiva yskä ja kurkkukipu.\nHonkasen mukaan koko maassa influenssa A -epidemiaan sairastuneiden määrä on runsasta, Pohjois-Savossa vielä kohtalaista.\nMyös noroviruksen aiheuttamaa vatsatautia esiintyy koko maassa. Pohjois-Savossa norovirustapauksia on ollut vain yksittäisiä.",
+      "original_title": "Influenssa kaataa nyt potilaita sänkyyn Pohjois-Savossa (Yle)",
+      "file": "highfipohjoissavo_2026-12-30_95a61439.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti terveystilanteesta, joka perustuu asiantuntijan antamiin tietoihin ja tilastoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti terveystilanteesta, joka perustuu asiantuntijan antamiin tietoihin ja tilastoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "List of compositions by Erkki Melartin",
+        "url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Erkki_Melartin"
+      },
+      {
+        "title": "SARS-CoV-2",
+        "url": "https://en.wikipedia.org/wiki/SARS-CoV-2"
+      },
+      {
+        "title": "KYS",
+        "url": "https://en.wikipedia.org/wiki/KYS"
+      },
+      {
+        "title": "Jaakko Pellinen",
+        "url": "https://en.wikipedia.org/wiki/Jaakko_Pellinen"
+      },
+      {
+        "title": "Norovirus",
+        "url": "https://en.wikipedia.org/wiki/Norovirus"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Influenssa A -epidemia on levinnyt Pohjois-Savossa.",
+        "Viime viikolla virallisia influenssa A -tartuntoja oli 50.",
+        "Viime viikolla koronaan sairastuneita todettiin KYSillä 27.",
+        "Influenssa A -epidemiaan sairastuneiden määrä on Pohjois-Savossa kohtalainen.",
+        "Pohjois-Savossa on esiintynyt vain yksittäisiä norovirustapauksia."
+      ],
+      "queries": [
+        "influenssa A epidemia Pohjois-Savo",
+        "influenssa A tartunnat Pohjois-Savo määrä",
+        "KYS koronatapaukset viime viikko",
+        "influenssa A tilanne Pohjois-Savo",
+        "norovirus Pohjois-Savo tilanne"
+      ],
+      "results": [
+        {
+          "title": "Influenssa kaataa nyt potilaita sänkyyn Pohjois-Savossa",
+          "url": "https://yle.fi/a/74-20264525",
+          "snippet": "14 hours ago · Influenssa A alkaa aikuisilla yleensä äkillisesti korkealla kuumeella, ja oireisiin kuuluvat myös vilunväristykset, päänsärky, lihassärky, huonovointisuus, kuiva yskä ja kurkkukipu. Honkasen mukaan koko maassa influenssa A -epidemiaan sairastuneiden määrä on runsasta, Pohjois-Savossa vielä kohtalaista."
+        },
+        {
+          "title": "Influenssatilanne nyt 2026–2027 – tapaukset Suomessa",
+          "url": "https://tautitutka.com/influenssa-tilanne/",
+          "snippet": "Etsitkö influenssan oireita? Influenssa – oireet, tartunta ja hoito → Usein kysyttyä Onko influenssaa liikkeellä nyt? Influenssaa on nyt Suomessa liikkeellä paljon. Tapaukset ovat nousussa: joulukuun ennuste on 4 934 tapausta, marraskuussa määrä oli 747. Luvuissa ovat vain varmistetut tapaukset."
+        },
+        {
+          "title": "Influenssa leviää nyt vauhdilla Pohjois-Savossa – ärhäkkää ...",
+          "url": "https://yle.fi/a/74-20199359",
+          "snippet": "Dec 12, 2025 · Influenssa leviää nyt voimakkaasti Pohjois-Savossa. Tartuntojen määrä on kasvanut selvästi koko maakunnan alueella. Esimerkiksi laboratoriovarmistettujen tautitapausten määrä on kasvanut. – Tämä on vain jäävuoren huippu, joka meille terveydenhuollossa näkyy, sanoo infektio- ja ..."
+        },
+        {
+          "title": "Influenssakartta hehkuu punaisena – nämä taudit jylläävät nyt ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012507397.html",
+          "snippet": "14 hours ago · Influenssakartta hehkuu punaisena – nämä taudit jylläävät nyt täysillä Influenssatapausten määrä kasvaa."
+        },
+        {
+          "title": "Influenssa leviää nyt Pohjois-Savossa | Paikalliset ...",
+          "url": "https://www.pielavesi-keitele.fi/paikalliset/10076501",
+          "snippet": "1 day ago · Influenssatartuntojen määrä on kasvussa Pohjois-Savossa. Pohjois-Savon hyvinvointialueen infektio- ja sairaalahygieniayksikön ylilääkärin Sari Hämäläisen mukaan tartuntamäärät kääntyivät nousuun loppusyksystä lähtien, ja influenssaepidemia on käynnistymässä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat väitettä influenssa A:n leviämisestä Pohjois-Savossa, sen tyypillisistä oireista sekä siitä, että viralliset luvut kattavat vain pienen osan todellisista tapauksista.\n2. **Ristiriidat:** Merkittäviä suoria ristiriitoja ei ole, mutta artikkelin mainitsemat tarkat potilasmäärät (influenssa 50, korona 27) ja Katri Honkasen sitaatit eivät käy ilmi lyhyistä lähdekatkelmista, joten niitä ei voida vahvistaa tai kumota.\n3. **Puuttuvat tiedot:** Lähteissä mainitaan Sari Hämäläinen (ylilääkäri), jota alkuperäinen artikkeli ei mainitse. Lähde 2 antaa valtakunnallisia ennusteita joulukuulle, joita artikkelissa ei ole.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; kaikki vahvistavat influenssa-aaltojen olevan nousussa Suomessa ja erityisesti Pohjois-Savossa.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta. Se on yksityiskohtaisempi kuin lähteet, mutta sen sisältö on linjassa muiden lähteiden yleiskuvan kanssa. Huomioitavaa on kuitenkin, että lähteiden päivämäärät (2025–2027) viittaavat tulevaisuuteen, mikä viittaa joko virheisiin lähdemateriaaleissa tai simuloituun tilanteeseen."
+    }
+  }
+}

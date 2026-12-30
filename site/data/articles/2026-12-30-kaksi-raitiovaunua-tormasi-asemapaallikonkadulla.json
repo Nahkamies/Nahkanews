@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kaksi-raitiovaunua-tormasi-asemapaallikonkadulla",
+  "title": "Kaksi raitiovaunua törmäsi Asemapäällikönkadulla Helsingissä keskiviikkona",
+  "summary": "Keskiviikkona iltapäivällä raitiovaunu ajoi toisen perään Asemapäällikönkadulla Helsingissä. Onnettomuudessa ei raportoitu vakavia loukkaantumisia, mutta toisen vaunun etuosa ja ohjaamon lasi vaurioituivat pahoin. Helsingin pelastuslaitoksen ensihoito tarkisti paikan päällä altistuneet. HSL tiedotti, että raitiolinjoilla 7, 11 ja 13 on mahdollisia poikkeuksia arviolta kello 16.00 asti.",
+  "created_at": "2026-12-30T14:08:52Z",
+  "date": "2026-12-30",
+  "time": "15:35",
+  "published_at": "2026-12-30T15:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_9f9ec4ca.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "15:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292433409&src=rss",
+      "text": "Raitiovaunu ajoi toisen raitiovaunun perään Asemapäällikönkadulla Helsingissä keskiviikkona iltapäivällä.\nKukaan ei loukkaantunut onnettomuudessa vakavasti, tiedottaa Helsingin pelastuslaitos. Ensihoito oli paikan päällä ja tarkisti altistuneet.\nToisen raitiovaunun etuosa on pahoin vaurioitunut, Ilta-Sanomien lukijan kuvaamassa videossa näkyy. Esimerkiksi ohjaamon lasi on säpäleinä.\nPoikkeukset raitiolinjoilla 7, 11 ja 13 ovat mahdollisia arviolta kello neljään saakka, HSL:n häiriötiedotteissa kerrotaan.",
+      "original_title": "Kaksi ratikkaa törmäsi Helsingissä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-30_9f9ec4ca.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu viranomaistiedotteisiin ja havaintoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu viranomaistiedotteisiin ja havaintoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Isoisänsilta",
+        "url": "https://en.wikipedia.org/wiki/Isois%C3%A4nsilta"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      },
+      {
+        "title": "HSL and HSV",
+        "url": "https://en.wikipedia.org/wiki/HSL_and_HSV"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Raitiovaunu ajoi toisen raitiovaunun perään Asemapäällikönkadulla Helsingissä keskiviikkona iltapäivällä.",
+        "Kukaan ei loukkaantunut onnettomuudessa vakavasti.",
+        "Toisen raitiovaunun etuosa ja ohjaamon lasi vaurioituivat.",
+        "Raitiolinjoilla 7, 11 ja 13 on mahdollisia poikkeuksia arviolta kello 16.00 asti."
+      ],
+      "queries": [
+        "raitiovaunuonnettomuus Asemapäällikönkatu Helsinki keskiviikko",
+        "raitiovaunuonnettomuus Helsinki loukkaantumiset",
+        "raitiovaunuonnettomuus Helsinki vauriot",
+        "raitiolinjat 7 11 13 liikennehäiriöt Helsinki"
+      ],
+      "results": [
+        {
+          "title": "Raitiovaunuonnettomuus Helsingissä - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/8fa46fe6-c449-4666-8852-9d26f6f45213",
+          "snippet": "Sep 21, 2026 · Helsingin Kaisaniemessä sattui raitiovaunuonnettomuus maanantaiaamuna. Onnettomuus tapahtui noin puoli yhdeksän aikaan Kaisaniemessä. Helsingin poliisin johtokeskuksesta kerrotaan, että raitiovaunu törmäsi ihmiseen, mutta ihminen ei jäänyt vaunun alle. – Ensihoito on vienyt tämän ihmisen sairaalahoitoon."
+        },
+        {
+          "title": "Raitiovaunuonnettomuus Helsingissä - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/24faf694-fd5b-4851-907a-bf4fbc08aa1d",
+          "snippet": "Feb 27, 2026 · Kotimaa Raitiovaunuonnettomuus Helsingissä Henkilöauton kuljettaja loukkaantui kolarissa lievästi. Raitiovaunu ja henkilöauto törmäsivät Mannerheimintiellä Helsingissä. Arkistokuva. Tiina Somerpuro"
+        },
+        {
+          "title": "Raitiovaunuonnettomuus | Museovirasto | Finna.fi",
+          "url": "https://www.finna.fi/Record/museovirasto.8a05076c-a359-4ca4-845c-fa6c38344b2a",
+          "snippet": "sisällön kuvaus: Raitiovaunuonnettomuus Mikonkadun ja Aleksanterinkadun risteyksessä Helsingissä 25.4.1940."
+        },
+        {
+          "title": "Varhainen raitiovaunuonnettomuus | Helsingin kaupunki",
+          "url": "https://historia.hel.fi/fi/media/106",
+          "snippet": "Päivälehti, 30.10.1894, nro 253, s. 2. Kansalliskirjaston digitaaliset aineistot"
+        },
+        {
+          "title": "Raitiovaunuonnettomuus Helsingin päärautatieaseman edessä ...",
+          "url": "https://yle.fi/a/74-20243716",
+          "snippet": "Aug 31, 2026 · Ratiovaunut 3, 5, 6, 7 ja 9 ovat olleet poikkeusreitteillä. Liikenne palautuu HSL:n arvion mukaan kello 11 mennessä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väittämistä.\n2. **Ristiriidat:** Lähteet kuvaavat täysin eri onnettomuuksia: Lähde 1 (törmäys ihmiseen), Lähde 2 (törmäys autoon), Lähde 3 ja 4 (historialliset onnettomuudet) sekä Lähde 5 (eri linjat ja kellonaika). Alkuperäisen artikkelin kuvaama kahden raitiovaunun välinen törmäys Asemapäällikönkadulla ei löydy lähteistä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat muiden lähteiden mainitsemat tapahtumat, kuten törmäykset jalankulkijaan tai autoon.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä keskenään; ne raportoivat eri ajankohtina ja eri paikoissa tapahtuneista, toisistaan riippumattomista onnettomuuksista.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida pitää luotettavana annettujen lähteiden perusteella, sillä mikään niistä ei vahvista artikkelin sisältöä. On todennäköistä, että kyseessä on eri uutistapahtuma kuin mitä lähteissä on kuvattu, tai lähteet ovat puutteellisia suhteessa artikkeliin."
+    }
+  }
+}

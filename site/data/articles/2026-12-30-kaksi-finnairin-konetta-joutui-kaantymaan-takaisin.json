@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kaksi-finnairin-konetta-joutui-kaantymaan-takaisin",
+  "title": "Kaksi Finnairin konetta joutui kääntymään takaisin teknisten vikojen vuoksi",
+  "summary": "Tiistaina Tarttoon ja keskiviikkona Vilnaan matkanneet Finnairin ATR 72 -koneet joutuivat kääntymään takaisin Helsinki-Vantaalle teknisten vikojen vuoksi. Tarttoon matkannutta konetta koski polttoainemittarin tarkistus ja Vilnaan matkannutta matkustamon ilmastointivika. Koneet palautettiin Helsinkiin, koska kohteissa ei ollut tarvittavia mekaanikkoja. Tartton lennon 36 matkustajan matka viivästyi seuraavaan päivään, kun taas Vilnan lennon 22 matkustajan matka viivästyi noin kolme tuntia. Finnair vahvisti, ettei syynä ollut GPS-häirintä tai muu ulkopuolinen tekijä.",
+  "created_at": "2026-12-30T14:10:27Z",
+  "date": "2026-12-30",
+  "time": "15:30",
+  "published_at": "2026-12-30T15:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_80ebaca8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "15:30",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292432537&src=rss",
+      "text": "Kaksi eri Finnairin lentokonetta on joutunut lyhyen ajan sisään kääntymään reitiltään takaisin teknisen vian vuoksi.\nKeskiviikkoaamuna Helsinki-Vantaalta Liettuan Vilnaan matkannut ATR 72 -kone joutui kääntymään takaisin Helsinki-Vantaalle teknisen vian vuoksi. Kone oli noin puolessavälissä matkaa, kun se kääntyi takaisin.\nTiistaina varhain aamusta Helsinki-Vantaalta Viron Tarttoon lähtenyt samaa tyyppiä oleva kone joutui kääntymään takaisin hieman ennen laskeutumistaan.\nFinnairin mukaan molempien lentojen kohdalla oli kyse tavanomaisista teknisistä syistä, joita toisinaan voi ilmetä lentoliikenteessä.\nYhtiön viestinnästä kerrotaan, että ensimmäisen koneen kohdalla oli kyse matkustamon ilmastointiin liittyvästä vikailmoituksesta ja toisen kohdalla polttoainemittariin liittyvästä tarkistuksesta.\nKoneet lennätettiin takaisin Helsinkiin käytännön syistä.\n– Kummassakaan kohteessa ei ollut mekaanikkoja, jotka olisivat voineet tehdä vaaditut tarkistukset, joten oli nopeampaa palata takaisin ja tehdä tarkastukset Helsinki-Vantaan lentoasemalla, kertoo Pauliina Palttala Finnairin viestinnästä.\nFinnairin mukaan Tarton koneessa oli 36 matkustajaa, joille yhtiö järjesti yöpymiset Helsingissä ja uudet lennot Tartoon seuraavana päivänä.\nVilnan lennolla oli 22 matkustajaa, joiden matka viivästyi noin kolme tuntia.\nPalttalan mukaan tapauksiin ei liittynyt GPS-häirintää tai muuta ulkopuolista häiriötekijää.",
+      "original_title": "Kaksi Finnairin konetta joutui kääntymään takaisin vuorokauden sisään, yhtiön mukaan GPS-häirintä ei syynä (Yle)",
+      "file": "highfikotimaa_2026-12-30_80ebaca8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista ja se perustuu suoraan Finnairin viestinnän antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista ja se perustuu suoraan Finnairin viestinnän antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnair",
+        "url": "https://en.wikipedia.org/wiki/Finnair"
+      },
+      {
+        "title": "Helsinki Airport",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Airport"
+      },
+      {
+        "title": "Tartu",
+        "url": "https://en.wikipedia.org/wiki/Tartu"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaksi Finnairin ATR 72 -konetta joutui kääntymään takaisin teknisen vian vuoksi vuorokauden sisällä.",
+        "Keskiviikkona Vilnaan matkannut kone kääntyi takaisin matkustamon ilmastointiin liittyvän vikailmoituksen vuoksi.",
+        "Tiistaina Tarttoon matkannut kone kääntyi takaisin polttoainemittariin liittyvän tarkistuksen vuoksi.",
+        "Tarton lennolla oli 36 matkustajaa ja Vilnan lennolla 22 matkustajaa.",
+        "Finnairin mukaan tapauksiin ei liittynyt GPS-häirintää tai muuta ulkopuolista häiriötekijää."
+      ],
+      "queries": [
+        "Finnair ATR 72 technical faults return flights",
+        "Finnair flight Vilnius air conditioning failure",
+        "Finnair flight Tartu fuel gauge check",
+        "Finnair ATR 72 GPS interference claims"
+      ],
+      "results": [
+        {
+          "title": "10 questions about ATR | Finnair",
+          "url": "https://www.finnair.com/en/bluewings/world-of-finnair/ten-questions-about-atr-72-aircraft-4042454",
+          "snippet": "Apr 23, 2026 · The Finnair fleet consists of approximately 80 aircraft, twelve of which are ATR 72 aircraft. The ATR 72 has been part of the FInnair fleet for a long time. Finnair’s then subsidiary Karair was the first airline to take the aircraft into service in October 1989, a year after the type's first flight in 1988. Today, Norra, or Nordic Regional Airlines, operates 12 of the newer generation ATR 72 ..."
+        },
+        {
+          "title": "Serious incident to the ATR 72 registered OH-ATK and operated ...",
+          "url": "https://bea.aero/en/investigation-reports/notified-events/detail/serious-incident-to-the-atr-72-registered-oh-atk-and-operated-by-finnair-oyj-on-30-01-2019-at-tallinn-investigation-led-by-esib---estonia",
+          "snippet": "Jan 30, 2019 · Summary Preliminary data based on the notification from the Estonian authorities: After a successful landing at 21:07 UTC, the flight crew of finnair operated ATR 72-500 reported smoke in the cockpit. The aircraft evacuated the runway and the passengers were disembarked. The fire brigade used thermal imaging to determine the source of the smoke/heat and revealed excessive heat coming from the ..."
+        },
+        {
+          "title": "ATR72 - Gothenburg - FlyerTalk Forums",
+          "url": "https://www.flyertalk.com/forum/finnair-finnair-plus/2094411-atr72-gothenburg.html",
+          "snippet": "Sep 15, 2022 · Finnair | Finnair Plus - ATR72 - Gothenburg - As I type this post, I want to vent out and reflect on my thoughts about the flight between Helsinki and Gothenburg with ATR72."
+        },
+        {
+          "title": "ATR 72’s brake not engaged before it rolled and hit power unit",
+          "url": "https://www.flightglobal.com/safety/atr-72s-brake-not-engaged-before-it-rolled-and-hit-power-unit/164321.article",
+          "snippet": "Aug 29, 2025 · Investigators are probing an accident at Helsinki in which an ATR 72-500 was damaged after it began to roll forward after engine start. The aircraft, operated on behalf of Finnair by regional ..."
+        },
+        {
+          "title": "ATR-72 all economy GOT-HEL, what to expect? - FlyerTalk",
+          "url": "https://www.flyertalk.com/forum/finnair-finnair-plus/2081985-atr-72-all-economy-got-hel-what-expect.html",
+          "snippet": "Jun 6, 2022 · Finnair | Finnair Plus - ATR-72 all economy GOT-HEL, what to expect? - First if all, my sincere apology for starting a thread like this. With that said, GOT have been downgraded by AY to an all ATR-72 airport for time being and the foreseeable future. With a schedule flight time of 1h 55 min I would be lying if I say I"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat ainoastaan sen, että Finnair käyttää ATR 72 -konetyyppiä lennoillaan (Lähde 1).\n2. **Ristiriidassa olevat väittämät:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin väittämien kanssa, sillä lähteet eivät käsittele kyseisiä lentoja.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse artikkelissa kuvattuja Vilnan tai Tarton lentoja, teknisiä vikoja tai GPS-häirintää. Ne keskittyvät muihin ATR 72 -koneisiin liittyviin tapahtumiin (esim. savua ohjaamossa 2019 tai rullaustapaturma 2025).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä siinä, että ne koskevat Finnairin ATR 72 -kalustoa, mutta ne ovat eri ajankohdilta ja eri aiheista.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida vahvistaa** annettujen lähteiden perusteella. Toimitetut lähteet ovat täysin eri tapahtumia koskevia dokumentteja, eivätkä ne liity artikkelin kuvaamiin viimeaikaisiin lentoihin. Artikkeli vaikuttaa uutiselta, mutta sille ei löydy tukea näistä nimenomaisista verkkolähteistä."
+    }
+  }
+}

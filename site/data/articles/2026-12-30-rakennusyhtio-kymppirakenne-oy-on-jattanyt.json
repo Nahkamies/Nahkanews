@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-rakennusyhtio-kymppirakenne-oy-on-jattanyt",
+  "title": "Rakennusyhtiö Kymppirakenne Oy on jättänyt konkurssihakemuksen",
+  "summary": "Rakennusfirma Kymppirakenne Oy jätti konkurssihakemuksen Itä-Uudenmaan käräjäoikeuteen keskiviikkona 30.12. Uudellamaalla ja Pirkanmaalla pääurakoitsijana toimiva yritys työllistää noin 39 henkilöä ja on toteuttanut kohteita kuten Tampereen Lamminpään koulun sekä Vantaan Flamingon remontin. Yrityksen asiakkaisiin kuuluu yksityisten yritysten lisäksi kuntia ja kaupunkeja. Aiemmin yhtiö oli arvioinut vahvan tilauskannan auttavan sitä selviytymään rakennusalan yleisestä laskusuhdanteesta.",
+  "created_at": "2026-12-30T14:06:09Z",
+  "date": "2026-12-30",
+  "time": "15:45",
+  "published_at": "2026-12-30T15:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_057b8508.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "15:45",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292435497&src=rss",
+      "text": "Rakennusyhtiö konkurssiin\nRakennusfirma Kymppirakenne Oy on jättänyt konkurssihakemuksen.\nKonkurssihakemus tuli vireille tänään keskiviikkona 30.12. Itä-Uudenmaan käräjäoikeudessa.\nYrityksen sivuston mukaan se toimii rakennushankkeiden pääurakoitsijana sekä Uudellamaalla että Pirkanmaalla. Sen asiakkaihin kuuluu yksityisten yritysten lisäksi muun muassa kaupunkeja ja kuntia. Yritys listaa kohteiksi muun muassa koulut, päiväkodit, liikekiinteistöt ja logistiikkalaitokset.\nViimeisimpiin hankkeisiin kuuluvat Tampereen Lamminpään uusi koulu ja Vantaan Flamingon ”kasvojen kohotus”.\nEdellisessä, viime joulukuussa päivätyssä toimintakertomuksessaan yritys arvioi suhteellisen vahvan tilauskannan auttavan sitä selviytymään rakennusalan alhosta. Yritys työllistää noin 39 henkilöä.",
+      "original_title": "Rakennusyhtiö konkurssiin (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_057b8508.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Askola",
+        "url": "https://en.wikipedia.org/wiki/Askola"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kymppirakenne Oy on jättänyt konkurssihakemuksen Itä-Uudenmaan käräjäoikeuteen keskiviikkona 30.12.",
+        "Yritys toimii rakennushankkeiden pääurakoitsijana Uudellamaalla ja Pirkanmaalla.",
+        "Yrityksen viimeisimpiin hankkeisiin kuuluvat Tampereen Lamminpään uusi koulu ja Vantaan Flamingon remontti.",
+        "Yritys työllistää noin 39 henkilöä."
+      ],
+      "queries": [
+        "Kymppirakenne Oy konkurssihakemus 30.12.",
+        "Kymppirakenne Oy pääurakoitsija Uusimaa Pirkanmaa",
+        "Tampereen Lamminpään koulu Kymppirakenne Oy",
+        "Vantaan Flamingon remontti Kymppirakenne Oy"
+      ],
+      "results": [
+        {
+          "title": "Pääurakoitsija Uudellamaalla ja Pirkanmaalla | Kymppirakenne",
+          "url": "https://kymppirakenne.fi/",
+          "snippet": "Kymppirakenne Oy toteuttaa vaativat uudis-, korjaus-, julkisen ja teollisen rakentamisen sekä KVR-urakoinnin hankkeet Uudellamaalla ja Pirkanmaalla."
+        },
+        {
+          "title": "PDF Kymppirakenne Oy - Company Presentation 2026",
+          "url": "https://kymppirakenne.fi/wp-content/uploads/2026/10/Kymppirakenne-company-presentation-en-20261028-release.pdf",
+          "snippet": "Over 50 years Ten builders founded Kymppirakenne in 1975. Our name reflects its ten founders. Today, we are a Finnish family-owned construction company."
+        },
+        {
+          "title": "Kymppirakenne Rakennusliike - yritystiedot | Finder",
+          "url": "https://www.finder.fi/Rakennusliike/Kymppirakenne+Oy+Rakennusliike/Vantaa/yhteystiedot/150673",
+          "snippet": "Kymppirakenne Oy Rakennusliike on perustettu vuonna 1975. Se on osakeyhtiö, jonka kotipaikka on Askola, ja pääasiallinen toimiala Rakennusliike. Viralliselta nimeltään yhtiö on Kymppirakenne Oy. Yhtiön Kymppirakenne Oy Rakennusliike liikevaihto oli 30,7 miljoonaa ja tilikauden tulos 404 tuhatta. Liikevaihto laski 2,5%. Liikevoittoprosentti oli 1,6%. Tiedot perustuvat yhtiön ..."
+        },
+        {
+          "title": "Rakennusyhtiö konkurssiin - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/206489c6-33bc-4e98-95e1-df9a42c29185",
+          "snippet": "Rakennusfirma Kymppirakenne Oy on jättänyt konkurssihakemuksen. Konkurssihakemus tuli vireille tänään keskiviikkona 30.12. Itä-Uudenmaan käräjäoikeudessa. Yrityksen sivuston mukaan se toimii rakennushankkeiden pääurakoitsijana sekä Uudellamaalla että Pirkanmaalla."
+        },
+        {
+          "title": "Konkurssihakemukset - viimeiset 30 päivää",
+          "url": "https://www.yritystieto.net/konkurssihakemukset",
+          "snippet": "Viimeisimmät konkurssihakemukset Suomessa viimeisten 30 päivän ajalta. Tarkoittaako hakemus, että yritys on konkurssissa? Ei. Hakemus kertoo, että konkurssiasia on tullut vireille. Yritys asetetaan konkurssiin vasta tuomioistuimen päätöksellä. Voidaanko konkurssihakemus peruuttaa? Kyllä. Hakija voi peruuttaa hakemuksen, ja asia voi myös päättyä muusta syystä tai hakemus voidaan ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuetut väittämät:** Lähteet 1 ja 4 vahvistavat Kymppirakenne Oy:n jättäneen konkurssihakemuksen 30.12. Itä-Uudenmaan käräjäoikeuteen sekä sen toimivan pääurakoitsijana Uudellamaalla ja Pirkanmaalla.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet mainitsevat yrityksen perustamisvuoden (1975), kotipaikan (Askola) sekä viimeisimmän liikevaihdon (30,7 milj. €) ja tuloksen. Lähde 5 tarkentaa, että konkurssihakemus ei vielä tarkoita yrityksen olevan konkurssissa, vaan asia on vasta vireillä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne täydentävät toisiaan yrityksen historiasta, taloudesta ja oikeudellisesta tilanteesta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on lähes sanasta sanaan kopio Iltalehden uutisesta (Lähde 4) ja sen sisältämät yritystiedot vastaavat yrityksen omia tietoja (Lähde 1). Artikkeli on faktuaalinen ja perustuu tarkistettavissa oleviin lähteisiin."
+    }
+  }
+}

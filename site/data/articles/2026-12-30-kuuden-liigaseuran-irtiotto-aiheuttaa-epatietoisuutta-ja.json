@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kuuden-liigaseuran-irtiotto-aiheuttaa-epatietoisuutta-ja",
+  "title": "Kuuden liigaseuran irtiotto aiheuttaa epätietoisuutta ja pysäyttää pelaajasopimusneuvottelut",
+  "summary": "Kuuden jääkiekkoseuran pyrkimys irtautua nykyisestä Liigasta on johtanut epäselvään tilanteeseen, jossa osapuolet ovat eri mieltä neuvottelujen etenemisestä ja Jääkiekkoliitto on kutsunut toimintaa vallankaappausyritykseksi. Epävarmuus sarjajärjestelmästä on vaikuttanut konkreettisesti seurojen toimintaan; esimerkiksi kuopiolaisen KalPan urheilujohtaja Sami Kaartinen kertoo uusien pelaajasopimusten neuvottelujen olevan jäissä. Tilanne aiheuttaa hämmennystä myös yhteistyökumppaneiden keskuudessa ja lisää epätietoisuutta ulkomaisten pelaajien rekrytoinnissa.",
+  "created_at": "2026-12-30T14:12:34Z",
+  "date": "2026-12-30",
+  "time": "15:20",
+  "published_at": "2026-12-30T15:20:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_247d5720.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "15:20",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3292429267&src=rss",
+      "text": "Kuuden liigaseuran julkisuuteen tuoma irtiotto nykyliigasta hämmentää edelleen. Vaikka yhteiseen neuvottelupöytään liigan kanssa on päästy, ovat askelmerkit vielä epäselvät.\nLiiga aikoo jatkaa entisellä suunnitelmallaan, mutta kapinaseurat eivät mielestään ole neuvotelleet vielä mistään. Jääkiekkoliitto puolestaan kutsuu kapinaryhmän irtiottoa jo vallankaappausyritykseksi.\nMonessa seurassa tilanteeseen toivotaan nopeaa ratkaisua. Esimerkiksi tulevia pelaajasopimuksia ei tällä hetkellä uskalleta neuvotella, kun sarjajärjestelmästä ei ole täyttä yhteisymmärrystä. Myös yhteistyökumppanit ovat ihmetelleet tilannetta.\nKuopiolaisen KalPan urheilujohtaja Sami Kaartinen kertoo, että jo solmituissa pelaajasopimuksissa on klausuuleja, jotka koskevat pelaamista joko A- tai B-liigassa. Nyttemmin sopimusneuvottelut ovat jäissä tilanteen epäselvyyden takia.\n– En tiedä miten pelaajien agentit tilannetta ulkomaalaisille pelaajille viestivät. En usko, että tapahtunut vaikuttaa Suomen houkuttelevuuteen, mutta epätietoisuutta tämä tilanne lisää.",
+      "original_title": "Jääkiekkosarjan tulevaisuus edelleen epäselvä, Kuopiossa pelaajien sopimusneuvottelut eivät etene (Yle)",
+      "file": "highfipohjoissavo_2026-12-30_247d5720.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti ajankohtaisesta tilanteesta ja käyttää lähteinä suoria lainauksia ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti ajankohtaisesta tilanteesta ja käyttää lähteinä suoria lainauksia ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Ice Hockey Association",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Ice_Hockey_Association"
+      },
+      {
+        "title": "KalPa",
+        "url": "https://en.wikipedia.org/wiki/KalPa"
+      },
+      {
+        "title": "E-Hentai",
+        "url": "https://en.wikipedia.org/wiki/E-Hentai"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuusi liigaseuraa ovat julkisuuteen tuoneet irtiottonsa nykyisestä liigasta.",
+        "Jääkiekkoliitto on kutsunut kapinaseurojen irtiottoa vallankaappausyritykseksi.",
+        "KalPan urheilujohtaja Sami Kaartinen toteaa, että jo solmituissa pelaajasopimuksissa on klausuuleja, jotka koskevat pelaamista joko A- tai B-liigassa.",
+        "KalPan pelaajasopimusneuvottelut ovat tällä hetkellä pysähtyneet tilanteen epäselvyyden vuoksi."
+      ],
+      "queries": [
+        "kuusi liigaseuraa irtiotto liigasta",
+        "Jääkiekkoliitto kapinaseurat vallankaappausyritys",
+        "Sami Kaartinen KalPa pelaajasopimukset A- ja B-liiga",
+        "KalPa pelaajasopimusneuvottelut tilanne"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
