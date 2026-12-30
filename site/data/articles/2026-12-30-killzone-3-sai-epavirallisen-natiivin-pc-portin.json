@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-killzone-3-sai-epavirallisen-natiivin-pc-portin",
+  "title": "Killzone 3 sai epävirallisen natiivin PC-portin fanikehittäjän toimesta",
+  "summary": "Fanikehittäjä dodoflump julkaisi 29. joulukuuta K3XPC-nimisen natiivin PC-portin Guerrilla Gamesin vuonna 2011 PlayStation 3:lle ilmestyneestä Killzone 3 -ammuntapelistä. Staattiseen rekompilointiin perustuva portti kääntää alkuperäisen koodin Windows-koodiksi, mikä mahdollistaa emulaattorittoman pelaamisen sekä modernit lisäykset, kuten rajoittamattoman kuvataajuuden, 4K-resoluution, HDR:n ja ultrapäänäytötuen. Käyttääkseen porttia pelaajilla on oltava oma versio 1.14 -päivityksellä varustettu peli. Portti sisältää alkuperäisen split screen -yhteistyötilan ja offline-Botzone-tilan, mutta verkkopeli puuttuu palvelinten sulkemisen vuoksi. K3XPC on kehittäjän toinen Killzone-sarjan käännös lyhyen ajan sisällä Killzone 2:n jälkeen.",
+  "created_at": "2026-12-30T07:07:39Z",
+  "date": "2026-12-30",
+  "time": "06:55",
+  "published_at": "2026-12-30T06:55:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-30_f9fdaca8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-30",
+      "time": "06:55",
+      "url": "https://high.fi/rd.cfm?rid=1051&sid=3292331141&src=rss",
+      "text": "Fanikehittäjä dodoflump on julkaissut K3XPC:n, epävirallisen natiivin PC-portin Guerrilla Gamesin vuonna 2011 PlayStation 3:lle julkaistusta ammuntapelistä Killzone 3.\nPortti julkistettiin 29. joulukuuta projektin GitHub-repositoriossa, ja se noudattaa samaa reittiä kuin kehittäjän aiempi Killzone 2 -käännös: staattinen rekompilointi, tekniikka, joka kääntää PS3-pelin alkuperäisen koodin natiiviksi Windows-koodiksi emulaattorin läpi ajamisen sijaan. Repositorion kuvaus on suora siitä, mitä se jakaa: \"Ei sisällä pelitiedostoja.\"\nOma levy, omat ruudut\nPelaajat tarvitsevat oman Killzone 3 -kopionsa, päivitettynä versioon 1.14, ennen kuin portti toimii. Sen lisäksi dodoflumpin lista lisäyksiä on pitkä viisitoistavuotiaalle konsolipeliksi: rajoittamaton kuvataajuus, ultrapäänäytöntuki, HDR ja suurempi piirtoetäisyys. Kehittäjä kertoo saavuttavansa lukitut 120 ruutua sekunnissa 4K-resoluutiossa GeForce RTX 3080:lla, johon on yhdistetty Core i7-13700KF, ja nämä luvut dodoflump toimitti itse julkaisun mukana.\nJopa PS3-aikakauden stereoskooppinen 3D-tila on säilynyt, ja sitä voi pelata yhteensopivalla kypärällä tasoversion rinnalla.\nSplit screen mukaan, verkkopeli ulos\nSplit screen -yhteistyötila palaa täsmälleen samalla tavalla kuin alkuperäinen peli tarjosi helmikuussa 2011 ilmistyessään, yhdellä nykyaikaisella lisäyksellä: toinen pelaaja voi käyttää hiirtä ja näppäimistöä, kun taas toinen käyttää ohjainta, ja kummankin näytön puolisko näyttää vastaavat painikevihjeet.\nVerkkomoninpeli ei palaa. Poissaolo on pienempi menetys kuin miltä se kuulostaa, koska Guerrilla Games sulki Killzone 2:n ja Killzone 3:n viralliset palvelimet maaliskuussa 2018. Jäljellä on Botzone, offline-tila tekoälyvastustajia vastaan, jonka portti pitää täysin pelattavana.\nK3XPC on dodoflumpin toinen Killzone-käännös vain reilussa viikossa, ja se ilmestyi sen jälkeen, kun fanikehittäjä toi Killzone 2:n Windowsille 21. joulukuuta.",
+      "original_title": "Killzone 3 sai fanikehittäjältä epävirallisen natiivin PC-portin (Gamereactor / Pelit)",
+      "file": "highfilifestyle_2026-12-30_f9fdaca8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti uudesta ohjelmistojulkaisusta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti uudesta ohjelmistojulkaisusta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Killzone 3",
+        "url": "https://en.wikipedia.org/wiki/Killzone_3"
+      },
+      {
+        "title": "Guerrilla Games",
+        "url": "https://en.wikipedia.org/wiki/Guerrilla_Games"
+      },
+      {
+        "title": "PlayStation 3",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_3"
+      },
+      {
+        "title": "Microsoft Windows",
+        "url": "https://en.wikipedia.org/wiki/Microsoft_Windows"
+      },
+      {
+        "title": "GitHub",
+        "url": "https://en.wikipedia.org/wiki/GitHub"
+      },
+      {
+        "title": "Killzone",
+        "url": "https://en.wikipedia.org/wiki/Killzone"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Fanikehittäjä dodoflump on julkaissut K3XPC-nimisen epävirallisen natiivin PC-portin Killzone 3 -pelistä.",
+        "Portti julkistettiin 29. joulukuuta projektin GitHub-repositoriossa.",
+        "Portti on toteutettu staattisella rekompiloinnilla, joka kääntää PS3-pelin koodin natiiviksi Windows-koodiksi.",
+        "Portin käyttäminen edellyttää käyttäjältä omaa Killzone 3 -pelikopiota päivitettynä versioon 1.14.",
+        "Portti tukee rajoittamatonta kuvataajuutta, ultrapäänäyttöjä, HDR:ää ja split screen -yhteistyötilaa."
+      ],
+      "queries": [
+        "dodoflump K3XPC Killzone 3 PC port",
+        "K3XPC GitHub repository Killzone 3",
+        "Killzone 3 static recompilation Windows",
+        "Killzone 3 version 1.14 PC port requirements",
+        "K3XPC Killzone 3 features HDR ultrawide"
+      ],
+      "results": [
+        {
+          "title": "GitHub - dodoflump/K3XPC: Killzone 3 running natively on Windows, built ...",
+          "url": "https://github.com/dodoflump/K3XPC",
+          "snippet": "K3XPC runs Killzone 3 natively on Windows, built from your own copy of the game. It is not an emulator: the game's original PS3 code is translated into native x86-64 code on your PC, and its graphics run on a Vulkan renderer of our own. You get the original game and the original engine, at the resolutions and frame rates of a modern PC. From the maker of K2XPC, the Killzone 2 port. The whole ..."
+        },
+        {
+          "title": "Killzone 3 Now Runs Natively on PC at Locked 120 FPS With ... - Wccftech",
+          "url": "https://wccftech.com/killzone-3-native-pc-port-120-fps-hdr-ultrawide/",
+          "snippet": "The same modder behind K2XPC has now released K3XPC, a native PC port of Guerrilla's Killzone 3 with several modern features and enhancements"
+        },
+        {
+          "title": "Killzone 3 gets native PC port with 4K and 120 fps",
+          "url": "https://www.notebookcheck.net/Killzone-3-gets-native-PC-port-with-4K-and-120-fps.1490965.0.html",
+          "snippet": "Even though Killzone 3 had its PlayStation 3 debut nearly 16 years ago, it is still one of Sony's most iconic PS3-exclusive shooters. The project is called K3XPC and was developed by dodoflump."
+        },
+        {
+          "title": "Killzone 3 Makes Unofficial Comeback on PC - Game Rant",
+          "url": "https://gamerant.com/killzone-3-unofficial-pc-port-k3xpc/",
+          "snippet": "On December 29, a developer going by \"dodoflump\" released an unofficial PC port of Killzone 3 called K3XPC, with an accompanying YouTube video showcasing the game running at 4K and 120 FPS."
+        },
+        {
+          "title": "K3XPC — PC recomp of Killzone 3 · RecompLauncher",
+          "url": "https://recomplauncher.com/game/k3xpc",
+          "snippet": "K3XPC is a native PC port of Killzone 3, made by static recompilation. It's not an emulator: the original PS3 code is translated to x86-64 on your own PC, with a custom Vulkan renderer."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat kehittäjän (dodoflump), projektin nimen (K3XPC), julkaisupäivämäärän (29. joulukuuta), tekniikan (staattinen rekompilointi, ei emulaattori), vaatimuksen omasta pelikopiosta sekä suorituskyvyn (4K, 120 fps). Myös yhteys aiempaan Killzone 2 -porttiin on vahvistettu.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin kanssa.\n3. **Puuttuvat tiedot:** Lähteet mainitsevat erikseen **Vulkan-renderöijän** käytön, jota alkuperäinen artikkeli ei mainitse. Artikkelin yksityiskohtaiset tiedot (kuten RTX 3080, stereoskooppinen 3D, split screen ja Botzone) eivät näy annettujen lyhyiden katkelmien tekstissä, mutta ne eivät myöskään ole ristiriidassa niiden kanssa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat täysin yhteneviä keskenään; ne vahvistavat saman teknisen toteutuksen ja kehittäjän.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin luotettava**. Se on yksityiskohtainen ja sen keskeiset faktat täsmäävät täydellisesti teknisiin lähteisiin (GitHub) ja muihin uutismedioihin."
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-pohjois-savon-uuden-vuoden-ilotulituspaikat-listattuna",
+  "title": "Pohjois-Savon uuden vuoden ilotulituspaikat listattuna",
+  "summary": "Soisalon Seutu on koonnut listauksen Pohjois-Savon kaupunkien ja kylien ilotulituspaikoista, joissa uutta vuotta juhlitaan 31. joulukuuta. Ilotulitteita saa ampua kyseisenä päivänä iltakuudesta alkaen.",
+  "created_at": "2026-12-30T07:08:01Z",
+  "date": "2026-12-30",
+  "time": "03:00",
+  "published_at": "2026-12-30T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_82a8a023.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292319103&src=rss",
+      "text": "Katso lista: Täällä pääset näkemään ilotulituksia uutenavuotena Pohjois-Savossa\nIlotulitteita saa ampua 31. joulukuuta iltakuudesta alkaen.\nUusi vuosi toivotetaan tervetulleeksi kaupungeissa, kylissä ja pitäjissä perinteisin menoin 31. joulukuuta. Kokosimme listan paikoista, joissa pääsee seuraamaan ilotulituksia.\nVain tilaajille",
+      "original_title": "Katso lista: Täällä pääset näkemään ilotulituksia uutenavuotena Pohjois-Savossa (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-30_82a8a023.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli on neutraali palvelu-uutinen, joka tarjoaa faktapohjaista tietoa ja listauksen tapahtumapaikoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli on neutraali palvelu-uutinen, joka tarjoaa faktapohjaista tietoa ja listauksen tapahtumapaikoista."
+    },
+    "wikipedia": [
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilotulitteita saa ampua 31. joulukuuta iltakuudesta alkaen.",
+        "Uutta vuotta vietetään perinteisin menoin 31. joulukuuta kaupungeissa, kylissä ja pitäjissä."
+      ],
+      "queries": [
+        "ilotulitteiden ampumisaika 31. joulukuuta",
+        "uuden vuoden vietto perinteet Suomi"
+      ],
+      "results": [
+        {
+          "title": "Ilotulitteet 2026/2027: ampumisaika, ikäraja ja sakot - pryv.ai",
+          "url": "https://www.pryv.ai/guides/ilotulitteet-uusivuosi-2026-2027-saannot-ampumisaika-ikaraja-sakot",
+          "snippet": "2 days ago · Ilotulitteiden säännöt uutenavuotena 2026/2027 Suomessa: ampumisaika 31.12. klo 18–02, myynti 27.–31.12., 18 v ikäraja, pakolliset suojalasit ja sakot."
+        },
+        {
+          "title": "Malttia ilotulitteiden kanssa - Poliisi",
+          "url": "https://poliisi.fi/-/malttia-ilotulitteiden-kanssa",
+          "snippet": "7 hours ago · Malttia ilotulitteiden kanssa Poliisi on saanut useita tehtäviä liittyen ilotulitteiden ampumiseen. Poliisille on tullut useampia ilmoituksia ilotulitteiden ampumisesta eri puolilla Oulun poliisilaitoksen aluetta. Poliisi pyytää vanhempia valvomaan huollettaviensa ilotulitteiden käyttöä, sillä ilman pelastusviranomaiselta saatua lupaa ilotulitteiden ampuminen on sallittua vain 31.12. ..."
+        },
+        {
+          "title": "Ilotulitteiden ampuminen kiellettyä Ugin ruutukaava-alueella",
+          "url": "https://www.uudenkaupunginsanomat.fi/2026/12/uudenkaupungin-ruutukaava-alueella-ilotulitteet-kiellettyja/",
+          "snippet": "2 days ago · Ilotulitteiden ampuminen on kiellettyä Uudenkaupungin keskusta-alueella. Yksityiseen kulutukseen hyväksyttyjen ilotulitteiden käyttö on sallittu ilman erillistä ilmoitusta vain uutenavuotena 31. joulukuuta kello 18–1. tammikuuta klo 02."
+        },
+        {
+          "title": "Ilotulitteiden luvaton pauke alkoi liian aikaisin - poliisi ...",
+          "url": "https://yle.fi/a/74-20264430",
+          "snippet": "7 hours ago · Ilotulitteiden luvaton pauke alkoi liian aikaisin – poliisi toivoo malttia Poliisi muistuttaa, että ilman pelastusviranomaisen lupaa ilotulitteita saa ampua vasta huomenna uudenvuodenaattona iltakuudesta alkaen."
+        },
+        {
+          "title": "Ilotulitteiden käyttökieltoalueet pysyvät ennallaan ...",
+          "url": "https://www.tamperelainen.fi/paikalliset/10078880",
+          "snippet": "1 day ago · Yksityishenkilöt voivat käyttää ilotulitteita Pirkanmaalla ilman erillistä ilmoitusta 31. joulukuuta kello 18 alkaen aina 1. tammikuuta kello 02 asti. Kieltoalueilla ilotulitteiden käyttö on kuitenkin kokonaan kielletty."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 3, 4 ja 5 tukevat väitettä, että ilotulitteita saa ampua 31. joulukuuta iltakuudesta alkaen.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt esittelyteksti, josta puuttuu lähteissä mainittu tarkka päättymisaika (1. tammikuuta klo 02), ikäraja (18 v), suojalasilaki ja tiedot mahdollisista kieltoalueista. Itse lista paikoista on maksumuurin takana, joten sen sisältöä ei voida vahvistaa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä perussääntöjen (31.12. klo 18 alkaen) suhteen, vaikka ne keskittyvät eri alueisiin (Oulu, Uusikaupunki, Pirkanmaa).\n5. **Yleisarvio:** Artikkeli on perusasioiltaan luotettava, mutta se on luonteeltaan vain johdanto varsinaiseen listaukseen. Se ei pyri kattavaan sääntöopastukseen, vaan ohjaa lukijan tilaajasisältöön.\n\n**Huomio:** Lähde 1 mainitsee vuodet 2026/2027, mikä vaikuttaa kirjoitusvirheeltä tai ennusteelta, mutta säännöt vastaavat muita lähteitä."
+    }
+  }
+}
