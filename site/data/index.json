@@ -1,8 +1,233 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T14:19:00Z",
-  "count": 3870,
+  "generated_at": "2026-12-30T15:11:36Z",
+  "count": 3888,
   "articles": [
+    {
+      "id": "2026-12-30-fallout-4-pelista-loytynyt-salainen-ja-toteuttamatta",
+      "title": "Fallout 4 -pelistä löytynyt salainen ja toteuttamatta jäänyt loppukohtaus",
+      "summary": "Yli kymmenen vuotta sitten julkaistusta Fallout 4 -pelistä on löytynyt tiedonlouhinnan avulla salainen, valmiiseen peliin päätymätön loppu nimeltä ”Hitting the Snooze Button”. Tehtävässä pelaaja palaa pelin alussa syväjäädytyskammioon ja herää miljardien vuosien kuluttua maailmaan, jossa kaikki elämä on kadonnut, planeetta on muuttunut tappavaksi punaisen auringon alle ja ympäristössä esiintyy jättimäisiä hiekkamatoja.",
+      "date": "2026-12-30",
+      "time": "17:00",
+      "published_at": "2026-12-30T17:00:00",
+      "created_at": "2026-12-30T15:02:56Z",
+      "category": "Lifestyle",
+      "source_names": [
+        "Lifestyle"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-donald-trumpin-viestit-taiwanin-turvallisuudesta",
+      "title": "Donald Trumpin viestit Taiwanin turvallisuudesta herättävät huolta",
+      "summary": "Toimittaja Josh Roginin mukaan presidentti Donald Trump on todennut, ettei Yhdysvallat voi puuttua Kiinan mahdolliseen hyökkäykseen Taiwania vastaan, koska maa sijaitsee liian kaukana. Trump on myös kutsunut Taiwania osaksi Kiinaa, mikä on aiheuttanut järkytystä saarivaltiossa, jonka turvallisuus nojaa vahvasti Yhdysvaltoihin. Samaan aikaan Pentagon varoittaa Kiinan kiihdyttävän sotilaallisia valmistelujaan, ja Kiinan johtaja Xi Jinpingin tavoitteena on olla valmis saaren valtaukseen vuoteen 2027 mennessä.",
+      "date": "2026-12-30",
+      "time": "17:00",
+      "published_at": "2026-12-30T17:00:00",
+      "created_at": "2026-12-30T15:02:23Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-oulun-poliisi-teki-uusia-tarkastuksia-pyhajarven",
+      "title": "Oulun poliisi teki uusia tarkastuksia Pyhäjärven ohjuksesta pudonneella alueella",
+      "summary": "Oulun poliisi suoritti keskiviikkona 30. joulukuuta uusia tarkastuksia Pyhäjärven Havukkamäen alueella, jonne ilmasta putosi ohjus. Poliisi varoittaa, että alueelta voi edelleen löytyä ohjuksen sirpaleita tai palaneita osia, joihin ei saa koskea tai joita ei saa kerätä mahdollisten terveydelle haitallisten ainesosien vuoksi. Löydöistä ja niiden sijainnista pyydetään ilmoittamaan sähköpostitse osoitteeseen vihjeet.oulu@poliisi.fi, ja jo kerättyjä sirpaleita kehotetaan olemaan käsittelemättä.",
+      "date": "2026-12-30",
+      "time": "16:55",
+      "published_at": "2026-12-30T16:55:00",
+      "created_at": "2026-12-30T15:04:37Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-kouvolan-joulukuun-murhan-yritykset-olivat-poliisin",
+      "title": "Kouvolan joulukuun murhan yritykset olivat poliisin mukaan suunnitelmallisia ja törkeitä",
+      "summary": "Kaakkois-Suomen poliisi epäilee, että 23. joulukuuta Viertolantiellä Kouvolassa tapahtuneet murhan yritykset olivat suunnitelmallinen ja vakaasti harkittu teko. Tapahtumapaikalta kiinniotettu mies tunkeutui kerrostaloasuntoon ja ampui siellä olleen miehen ja naisen useita kertoja, jolloin molemmat saivat hengenvaarallisia vammoja. Poliisi takavarikoi teossa käytetyn käsiaseen, johon epäillyllä ei ollut lupaa, minkä vuoksi häntä epäillään myös törkeästä ampuma-aserikoksesta. Epäilty vangittiin joulupäivänä todennäköisin syin, ja vaikka teon motiivi on poliisin tiedossa, sitä ei kerrota esitutkinnan ollessa kesken.",
+      "date": "2026-12-30",
+      "time": "16:55",
+      "published_at": "2026-12-30T16:55:00",
+      "created_at": "2026-12-30T15:04:06Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-ukrainan-joukot-estivat-venajan-hyokkayksen",
+      "title": "Ukrainan joukot estivät Venäjän hyökkäyksen kaasuputkitunneleita pitkin Zaporizzjassa",
+      "summary": "Ukrainan 253. iskurykmentti Ari esti venäläisjoukkojen etenemisen kohti Zaporizzjan kaupunkia tukkimalla kaasuputkien pohjalta rakennetut tunnelit lähellä Komyshuvahaa. Operaation aikana ukrainalaiset ottivat noin 30 venäläissotilasta vangeiksi. Venäjän kerrotaan värvänneen 700 insinööriä tunnelin rakentamiseen, jolla joukot pystyivät etenemään 1,5 kilometriä etulinjasta 30 minuutissa välttäen droonien havainnot. Institute for the Study of War (ISW) arvioi, että taktiikka on tuonut vain rajallista menestystä lyhyillä välimatkoilla eikä se todennäköisesti tehoa hyvin puolustettuja kaupunkialueita vastaan.",
+      "date": "2026-12-30",
+      "time": "16:55",
+      "published_at": "2026-12-30T16:55:00",
+      "created_at": "2026-12-30T15:03:33Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-ohjeita-lapsen-ja-nuoren-tukemiseen-pyhajarven",
+      "title": "Ohjeita lapsen ja nuoren tukemiseen Pyhäjärven ohjustapauksen ja kriisiuutisten keskellä",
+      "summary": "Mannerheimin lastensuojeluliiton asiantuntija Erika Viding antaa ohjeita siitä, miten vanhemmat voivat keskustella lasten kanssa Pyhäjärvellä tapahtuneesta venäläisen ohjuksen alasampumisesta ja muista joulun ajan ilmatilarikkomuksista. Viding suosittelee aloittamaan keskustelun kysymällä lapsen omista tunteista, huomioimaan oman tunnetilansa ja suojaamaan erityisesti nuorempia lapsia jatkuvalta uutisvirralta. Sosiaalisen median suhteen on tärkeää opastaa lapsia ja nuoria tunnistamaan huhut sekä valeuutiset ja keskustelemaan yhdessä luotettavista lähteistä.",
+      "date": "2026-12-30",
+      "time": "16:45",
+      "published_at": "2026-12-30T16:45:00",
+      "created_at": "2026-12-30T15:06:50Z",
+      "category": "Keski-Suomi",
+      "source_names": [
+        "Keski-Suomi"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-donald-trump-ja-vladimir-putin-keskustelivat-puhelimessa",
+      "title": "Donald Trump ja Vladimir Putin keskustelivat puhelimessa Ukrainan sodasta ja vankienvaihdosta",
+      "summary": "Yhdysvaltain presidentti Donald Trump ja Venäjän presidentti Vladimir Putin puhuivat keskiviikkona puhelimessa Ukrainan sodasta ja sotavankien vaihdosta. Trump kertoi Truth Social -palvelussa, että Putin on vapauttanut 1 000 vankia ja torstaina toteutetaan vankienvaihto, jossa molemmat osapuolet luovuttavat 700 vankia. Trump uskoo Putinin ja Euroopan johtajien haluavan rauhan, vaikka Venäjä on samanaikaisesti pommittanut Ukrainaa voimakkaasti ennen Yhdysvaltojen tukemaa uudenvuoden aselevkoa. Putin lähetti Trumpille sekä useille muille maailman johtajille uudenvuoden toivotukset.",
+      "date": "2026-12-30",
+      "time": "16:45",
+      "published_at": "2026-12-30T16:45:00",
+      "created_at": "2026-12-30T15:06:17Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 2,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-katy-perry-ja-justin-trudeau-viettivat-joulua-yhdessa",
+      "title": "Katy Perry ja Justin Trudeau viettivät joulua yhdessä Kanadassa",
+      "summary": "Poptähti Katy Perry ja Kanadan entinen pääministeri Justin Trudeau viettivät joulua Montrealissa, mistä Perry julkaisi Instagramissa kuvia ja videoita. Pari laski pulkalla Mount Royalin puistossa Perryn kuusivuotiaan tyttären seurassa ja juhlisti Trudeaun 55-vuotissyntymäpäivää. Heinäkuusta 2025 lähtien yhdessä olleet Perry ja Trudeau poseerasivat kuvissa yhteisissä ruutupaidoissa, ja parin on huhuttu mahdollisesti menevän pian kihloihin. Joulun jälkeen pari matkusti Kaliforniaan Santa Barbarassa.",
+      "date": "2026-12-30",
+      "time": "16:45",
+      "published_at": "2026-12-30T16:45:00",
+      "created_at": "2026-12-30T15:05:44Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-tekoalyalan-johtajat-kutsutaan-yhdysvaltain-kongressin",
+      "title": "Tekoälyalan johtajat kutsutaan Yhdysvaltain kongressin kuulemiseen sääntelyn ja turvallisuuden vuoksi",
+      "summary": "Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai ja Dario Amodei esiintyvät 9. helmikuuta Washingtonissa edustajainhuoneen energia- ja kauppavaliokunnan kuulemisessa. Demokraattien noustessa enemmistöön kongressissa tavoitteena on luoda tekoälylle selkeät pelisäännöt, joissa keskustellaan erityisesti mallien turvallisuudesta, suojauksista sekä vaikutuksista työntekijöihin ja kuluttajiin. Taustalla ovat kasvavat kyberturvallisuusongelmat ja tekoälyhyökkäykset, minkä vuoksi osa johtajista, kuten Altman ja Amodei, on itsekin pyytänyt tiukempaa liittovaltion valvontaa. Johtajat on kutsuttu mahdollisesti myös senaattori Bernie Sandersin johtamaan valiokuntaan.",
+      "date": "2026-12-30",
+      "time": "16:45",
+      "published_at": "2026-12-30T16:45:00",
+      "created_at": "2026-12-30T15:05:11Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-brittimatkailija-ihasteli-saariselan-ruokakaupan-laajaa",
+      "title": "Brittimatkailija ihasteli Saariselän ruokakaupan laajaa herkkutarjontaa",
+      "summary": "Joulukuun alussa Saariselällä vieraillut brittiläinen somevaikuttaja Hannah Marsh ja hänen puolisonsa Alex jakoivat Instagramissa hämmästystään paikallisen supermarketin laajasta tuotevalikoimasta. Marsh yllättyi erityisesti sipsien, makeisten ja jäätelöiden määrästä sekä monipuolisuudesta. Pariskunta maisteli paikallisia tuotteita, kuten Fazerin sinistä suklaata, Jaffa-limua ja Taffelin paprikasipsejä, joista he olivat erittäin vaikuttuneita.",
+      "date": "2026-12-30",
+      "time": "16:40",
+      "published_at": "2026-12-30T16:40:00",
+      "created_at": "2026-12-30T15:07:30Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-miska-haakana-menetti-yli-tuhat-euroa-vanhentuneen-passin",
+      "title": "Miska Haakana menetti yli tuhat euroa vanhentuneen passin vuoksi",
+      "summary": "Tubettaja Miska Haakana yritti lähteä arpomalla valitsemaansa matkaan Istanbuliin, mutta ei päässyt Helsinki-Vantaan lentoasemalta lentokoneeseen passinsa voimassaoloajan puuttuessa. Turkki vaatii passilta vähintään 150 päivän voimassaoloa, mutta Haakanan passissa oli aikaa alle kolme kuukautta. Haakana osti liput itselleen ja kuvaajalleen yhteensä yli 1 000 eurolla, mutta sai peruutuksen myötä takaisin vain 38 euroa.",
+      "date": "2026-12-30",
+      "time": "16:30",
+      "published_at": "2026-12-30T16:30:00",
+      "created_at": "2026-12-30T15:08:01Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-influenssa-kuormittaa-jyvaskylan-sairaala-novan",
+      "title": "Influenssa kuormittaa Jyväskylän sairaala Novan päivystystä ja aiheuttaa vuodepaikkapulaa",
+      "summary": "Influenssa, muut hengitystieinfektiot ja vatsataudit kuormittavat tällä hetkellä Jyväskylän sairaala Novan päivystystä, mikä on johtanut vuodepaikkapulaan. Erityisesti vanhukset hakeutuvat hoitoon, sillä heidän yleiskuntonsa ei kestä kuumetta. Keski-Suomen hyvinvointialueen infektioylilääkäri Jaana Leppäaho-Lakka toteaa tapausten määrän nousseen joulukuun alusta lähtien, ja syynä on osittain se, että nykyiset virustyypit eivät ole liikkuneet muutamaan vuoteen. Vaikka kiirevastaanotot, kuten Saarijärven sote-asema, ovat vielä rauhallisia, epidemian odotetaan kestävän vähintään kaksi kuukautta. Samanaikaisesti koronavirustapaukset ovat pysyneet lievinä eivätkä ne enää juurikaan johda sairaalahoitoon.",
+      "date": "2026-12-30",
+      "time": "16:25",
+      "published_at": "2026-12-30T16:25:00",
+      "created_at": "2026-12-30T15:08:35Z",
+      "category": "Keski-Suomi",
+      "source_names": [
+        "Keski-Suomi"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-maaseudulle-rakennetaan-radiopuhelinverkostoja-viestinnan",
+      "title": "Maaseudulle rakennetaan radiopuhelinverkostoja viestinnän varmistamiseksi poikkeusoloissa",
+      "summary": "Suomessa rakennetaan tällä hetkellä niin kutsuttuja kyläradioita, jotka mahdollistavat viestinnän maaseudun asukkaiden ja viranomaisten välillä tilanteissa, joissa mobiiliverkot ovat poissa käytöstä esimerkiksi sähkökatkojen vuoksi. Etelä-Savoon rakentuva verkosto kattaa koko maakunnan ja hyödyntää lupavapaata RHA68 VHF-taajuutta, jota kuka tahansa voi käyttää. Hankkeen taustalla on tarve varmistaa hätäavun saanti poikkeusoloissa, kuten Riitta ja Osmo Moilasen kokemuksessa vuonna 2013, jolloin sähkökatkon aiheuttama verkko-ongelma esti avunpyynnön soittamisen onnettomuuden sattuessa.",
+      "date": "2026-12-30",
+      "time": "16:20",
+      "published_at": "2026-12-30T16:20:00",
+      "created_at": "2026-12-30T15:09:08Z",
+      "category": "Etelä-Savo",
+      "source_names": [
+        "Etelä-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-iltalehti-julkaisi-viihdetietamysta-testaavan-visan",
+      "title": "Iltalehti julkaisi viihdetietämystä testaavan visan",
+      "summary": "Iltalehti on julkaissut lukijoilleen 20 kysymyksen viihdevisan, jolla testataan viihdemaailman tapahtumien muistamista vuoden 2026 päätteeksi. Visassa kysytään muun muassa artistin Mr. Lordin oikeaa nimeä.",
+      "date": "2026-12-30",
+      "time": "16:15",
+      "published_at": "2026-12-30T16:15:00",
+      "created_at": "2026-12-30T15:09:31Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-kaksi-raitiovaunua-kolaroi-helsingin-ita-pasilassa",
+      "title": "Kaksi raitiovaunua kolaroi Helsingin Itä-Pasilassa keskiviikkona",
+      "summary": "Linjojen 7 ja 11 raitiovaunut kolaroivat Asemapäällikönkadulla Itä-Pasilassa keskiviikkona noin kello 15. Helsingin pelastuslaitoksen mukaan kyseessä oli matalalla nopeudella tapahtunut peräänajokolari, jossa ainakin yksi vaunu vaurioitui. Onnettomuudessa ei syntynyt vakavia loukkaantumisia, ja ensihoito tarkisti paikalla olleet. Helsingin poliisi tutkii tapausta liikenneturvallisuuden vaarantamisena, ja onnettomuus voi aiheuttaa muutoksia HSL:n raitiovaunuliikenteeseen.",
+      "date": "2026-12-30",
+      "time": "16:00",
+      "published_at": "2026-12-30T16:00:00",
+      "created_at": "2026-12-30T15:10:00Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-30-the-wire-sarjan-nayttelijoiden-20-vuotisjuhlan",
       "title": "The Wire -sarjan näyttelijöiden 20-vuotisjuhlan kuvaussessio keskeytyivät poliisikutsuun New Yorkissa",
@@ -44,6 +269,21 @@
       "category": "Ulkomaat",
       "source_names": [
         "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-poikkeukselliset-joulukuun-tulvat-pohjanmaalla-ja-kasvava",
+      "title": "Poikkeukselliset joulukuun tulvat Pohjanmaalla ja kasvava hyydetulvariski",
+      "summary": "Runsaat sateet ja lumen sulaminen ovat nostaneet Pohjanmaan ja Pohjois-Pohjanmaan jokien vedenpinnat poikkeuksellisen korkealle, ja Kyrönjoella sekä Lapuanjoella on koettu voimakkaimmat joulukuun tulvat sitten vuoden 1992. Vaikka suuret vahingot on toistaiseksi vältetty, Kalajoella on esiintynyt jääpatoja ja vuodenvaihteen sateiden ennustetaan nostavan vedenpintoja erityisesti etelä- ja lounaisrannikolla sekä suurissa järvissä, kuten Saimaassa ja Päijänteessä. Suomen ympäristökeskus (Syke) varoittaa, että nykyinen runsasvetinen tilanne yhdistettynä alkaviin pakkasiin kasvattaa merkittävästi hyydetulvien riskiä talven edetessä.",
+      "date": "2026-12-30",
+      "time": "15:51",
+      "published_at": "2026-12-30T15:51:00",
+      "created_at": "2026-12-30T15:10:38Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"
@@ -119,6 +359,21 @@
       "category": "Kotimaa",
       "source_names": [
         "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-carola-haggkvist-esiintyy-suomessa-huhtikuussa-2027-jag",
+      "title": "Carola Häggkvist esiintyy Suomessa huhtikuussa 2027 Jag är Carola -kiertueella",
+      "summary": "Ruotsalainen artisti Carola Häggkvist tuo Suomeen huhtikuussa 2027 musiikillisen elämäkertansa Jag är Carola – En musikalisk livsberättelse. Kiertuevierailee Maarianhaminassa, Kristiinankaupungissa ja Turun Logomossa, jossa esitys järjestetään lauantaina 17.4.2027. Pianisti Will Oaksin kanssa esiintyvä Carola yhdistää konsertissa musiikin ja tarinat, jotka perustuvat hänen omaelämäkertakirjaansa. Ohjelmistoon kuuluu sekä tunnettuja hittejä, kuten Främling, että harvinaisempia kappaleita. Esitys on jo tavoittanut Pohjoismaissa 40 000 katsojaa.",
+      "date": "2026-12-30",
+      "time": "15:39",
+      "published_at": "2026-12-30T15:39:00",
+      "created_at": "2026-12-30T15:11:11Z",
+      "category": "Viihde",
+      "source_names": [
+        "Viihde"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"
@@ -601,6 +856,21 @@
       "category": "Ulkomaat",
       "source_names": [
         "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-yla-savon-vakiluku-laski-yli-600-asukkaalla-mutta",
+      "title": "Ylä-Savon väkiluku laski yli 600 asukkaalla, mutta väestökato on hidastunut",
+      "summary": "Ylä-Savon seutukunnan väkiluku on vähentynyt kuluvan vuoden aikana yli 600 asukkaalla, vaikka väestökato onkin jäänyt pienemmäksi kuin useina edellisvuosina. Kehityksessä on kuitenkin suuria paikallisia eroja, ja Pielaveden väestökehitys on ollut tarkastelujakson myönteisimpiä.",
+      "date": "2026-12-30",
+      "time": "14:06",
+      "published_at": "2026-12-30T14:06:00",
+      "created_at": "2026-12-30T15:11:36Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"

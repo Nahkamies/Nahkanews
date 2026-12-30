@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-iltalehti-julkaisi-viihdetietamysta-testaavan-visan",
+  "title": "Iltalehti julkaisi viihdetietämystä testaavan visan",
+  "summary": "Iltalehti on julkaissut lukijoilleen 20 kysymyksen viihdevisan, jolla testataan viihdemaailman tapahtumien muistamista vuoden 2026 päätteeksi. Visassa kysytään muun muassa artistin Mr. Lordin oikeaa nimeä.",
+  "created_at": "2026-12-30T15:09:31Z",
+  "date": "2026-12-30",
+  "time": "16:15",
+  "published_at": "2026-12-30T16:15:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-30_c185bc86.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-30",
+      "time": "16:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292443560&src=rss",
+      "text": "Viihdeuutiset\nMikä on Mr. Lordin oikea nimi? Testaa taitosi viihdevisassa\nIltalehden lukijat pääsevät testaamaan viihdetietämystään.\nVuosi 2026 tulee pian päätökseensä. Nyt on aika testata, mitkä viihdemaailman tapahtumat jäivät lukijoiden mieleen.\nOlemme koonneet 20 kysymystä, jotka tavalla tai toisella liittyvät viihdemaailmaan. Vain todellinen viihdenero vastaa kaikkiin kysymyksiin oikein!\nLisää Iltalehden testejä löydät täältä.",
+      "original_title": "Mikä on Mr. Lordin oikea nimi? Testaa taitosi viihdevisassa (Iltalehti)",
+      "file": "highfiviihde_2026-12-30_c185bc86.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote visan julkaisemisesta, eikä se sisällä mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote visan julkaisemisesta, eikä se sisällä mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Mr Lordi",
+        "url": "https://en.wikipedia.org/wiki/Mr_Lordi"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iltalehti on julkaissut viihdevisan.",
+        "Visassa on 20 kysymystä, jotka liittyvät viihdemaailmaan."
+      ],
+      "queries": [
+        "Iltalehti viihdevisa",
+        "Iltalehti viihdemaailman visa 20 kysymystä"
+      ],
+      "results": [
+        {
+          "title": "Viihdeuutiset - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset",
+          "snippet": "Kaikki uutiset ja artikkelit aiheesta Viihdeuutiset. Iltalehti toimittaa kiinnostavia artikkeleita 24 tuntia vuorokaudessa. Klikkaa ja lue uusimmat jutut!"
+        },
+        {
+          "title": "Tässä tulee vuoden viihdevisa: Saatko kaikki 50 ... - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/604f70a4-a84b-465b-b0ab-ede449a39ee8",
+          "snippet": "Dec 31, 2025 · Iltalehti toivottaa viihdevisan myötä hyvää uutta vuotta."
+        },
+        {
+          "title": "JUURI NYTPoliisi ampui veitsimiestä Hämeentiellä - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/14f8535b-961c-4f99-9f50-d26c4c36b791",
+          "snippet": "Dec 31, 2022 · Viihdeuutiset Testaa tietosi Iltalehden suuressa viihdevisassa! Vain harva saa 50/50 oikein Iltalehden viihdevisa erottaa todelliset tietäjät amatööreistä. Mitkä vuoden viihdetapahtumat ovat jääneet sinun mieleesi? IL/AOP"
+        },
+        {
+          "title": "Oletko todellinen viihdenero? Vain mestari saa 50/50 - Iltalehti",
+          "url": "https://www.iltalehti.fi/viihdeuutiset/a/b87b2b15-e771-4f2d-b702-db52240bb23f",
+          "snippet": "Dec 31, 2024 · Iltalehden viihdevisa ei ole helpoimmasta päästä. Milloin Eino Grön voitti Iskelmä-Finlandian tai mistä suosikkiyhtyeestä julkaistiin elokuva joulukuussa? Iltalehden arkisto. Hei, Iltalehden lukija. Voit lukea tämän yli kuusi kuukautta vanhan artikkelin, kun kirjaudut sisään Alma-tunnuksellasi."
+        },
+        {
+          "title": "Iltalehti | IL - Suomen suurin uutispalvelu",
+          "url": "https://m.iltalehti.fi/",
+          "snippet": "15 hours ago · Uutiset, urheilu, viihde, talous, sää, terveys, ruoka, matkailu, autot ja tyyli – Iltalehti, kaikki tuoreet uutiset yhdestä osoitteesta kellon ympäri!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet vahvistavat, että Iltalehti julkaisee säännöllisesti viihdevisoja, joilla testataan lukijoiden tietämystä vuoden tapahtumista.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa väitetään vuoden **2026** olevan päätymässä, mikä on mahdotonta nykyhetkellä. Lisäksi artikkeli mainitsee **20 kysymystä**, kun taas lähteet 2, 3 ja 4 puhuvat **50 kysymyksestä**.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse konkreettisia esimerkkejä kysymyksistä (kuten Eino Grön), joita muissa lähteissä esiintyy.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia; ne osoittavat Iltalehden perinteen julkaista suuria viihdevisoja vuodenpäivän tienoilla eri vuosina (2022, 2024, 2025).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se sisältää selkeän aikavirheen (vuosi 2026) ja ristiriitaisen tiedon kysymysten määrästä. Teksti vaikuttaa automaattisesti generoidulta tai huolimattomasti muokatulta \"clickbait\"-sisällöltä, joka ei perustu ajankohtaisiin faktoihin."
+    }
+  }
+}

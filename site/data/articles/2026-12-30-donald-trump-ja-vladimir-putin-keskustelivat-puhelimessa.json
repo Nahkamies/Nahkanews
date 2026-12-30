@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-donald-trump-ja-vladimir-putin-keskustelivat-puhelimessa",
+  "title": "Donald Trump ja Vladimir Putin keskustelivat puhelimessa Ukrainan sodasta ja vankienvaihdosta",
+  "summary": "Yhdysvaltain presidentti Donald Trump ja Venäjän presidentti Vladimir Putin puhuivat keskiviikkona puhelimessa Ukrainan sodasta ja sotavankien vaihdosta. Trump kertoi Truth Social -palvelussa, että Putin on vapauttanut 1 000 vankia ja torstaina toteutetaan vankienvaihto, jossa molemmat osapuolet luovuttavat 700 vankia. Trump uskoo Putinin ja Euroopan johtajien haluavan rauhan, vaikka Venäjä on samanaikaisesti pommittanut Ukrainaa voimakkaasti ennen Yhdysvaltojen tukemaa uudenvuoden aselevkoa. Putin lähetti Trumpille sekä useille muille maailman johtajille uudenvuoden toivotukset.",
+  "created_at": "2026-12-30T15:06:17Z",
+  "date": "2026-12-30",
+  "time": "16:45",
+  "published_at": "2026-12-30T16:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_eea65140.txt",
+    "highfiulkomaat_2026-12-30_fd8df237.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "16:45",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292452979&src=rss",
+      "text": "Donald Trump kertoo puhuneensa Ukrainan sodasta Vladimir Putinin kanssa.\nYhdysvaltain presidentin Donald Trumpin mukaan Venäjän presidentti Vladimir Putin on vapauttanut 1 000 vankia.\nHuomenna torstaina Ukrainan ja Venäjän välillä on lisäksi määrä toteuttaa vankienvaihto, jossa kumpikin osapuoli luovuttaa 700 vankia.\nTrump kertoi keskustelustaan Putinin kanssa sosiaalisessa mediassa samaan aikaan, kun Venäjä pommitti Ukrainaa Yhdysvaltojen tukeman uudenvuoden aselevon aattona.\n– Minulla on vahva tunne, että presidentti Putin haluaisi lopettaa sodan ja saada aikaan RAUHAN! Myös Euroopan johtajat haluavat rauhaa. Se on voimakas yhdistelmä! Trump kirjoitti uutistoimisto Reutersin mukaan Truth Social -palvelussa.",
+      "original_title": "Trumpilta uusi ulostulo Putinista Venäjän moukaroidessa Ukrainaa (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-30_eea65140.txt"
+    },
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "16:30",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292448816&src=rss",
+      "text": "Presidentit Donald Trump ja Vladimir Putin puhuivat keskiviikkona puhelimessa.\nTrump kertoi puhelusta omalla somealustallaan Truth Socialissa.\nKeskustelun aiheena olivat Venäjän ja Ukrainan välinen sota ja muun muassa sotavankien vaihto.\n– Minulle jäi vahva fiilis, että presidentti Putin haluaisi lopettaa sodan ja nähdä rauhan. Euroopan johtajatkin haluaisivat nähdä rauhan laskeutuvan. Se on vahva yhdistelmä, Trump kirjoitti Truth Socialissa.\nTrump jätti mainitsematta, että viime aikoina Venäjä on pommittanut Ukrainaa kovemmin kuin vähään aikaan.\nTrump ja Putin puhuivat keskenään edellisen kerran 11. joulukuuta. Silloin he sopivat puhelimessa joulun, uudenvuoden ja loppiaisen ajan tulitauoista. Vuodenvaihteen ajan tulitauon on määrä alkaa koko rintamalinjalla keskiviikkona kello 23.\nPutin puolestaan lähetti Trumpille hyvän joulun ja uudenvuoden toivotukset.\nRia Novostin mukaan Putin lähetti toivotuksia useiden eri maiden johtajille ja ”liittolaisilleen”, Trumpin ohella muun muassa Kiinan presidentille Xi Jinpingille, Pohjois-Korean johtajalle Kim Jong-unille, Valko-Venäjän presidentille Aljaksandr Lukashenkalle, Turkin presidentille Recep Tayyip Erdoganille, Intian pääministerille Narendra Modille ja Kuuban presidentille Miguel Diaz-Canelille.",
+      "original_title": "Trump ja Putin puhuivat puhelimessa (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-30_fd8df237.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat neutraalisti ja faktapohjaisesti tapahtuneesta puhelusta sekä Trumpin some-päivityksistä ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat neutraalisti ja faktapohjaisesti tapahtuneesta puhelusta sekä Trumpin some-päivityksistä ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump ja Vladimir Putin puhuivat puhelimessa keskiviikkona.",
+        "Donald Trump ja Vladimir Putin puhuivat puhelimessa edellisen kerran 11. joulukuuta.",
+        "Donald Trump väitti Truth Social -palvelussa, että Vladimir Putin on vapauttanut 1 000 vankia.",
+        "Ukrainan ja Venäjän välillä on määrä toteuttaa vankienvaihto, jossa kumpikin osapuoli luovuttaa 700 vankia.",
+        "Vuodenvaihteen tulitauon on määrä alkaa koko rintamalinjalla keskiviikkona kello 23."
+      ],
+      "queries": [
+        "Donald Trump Vladimir Putin phone call Wednesday",
+        "Donald Trump Vladimir Putin phone call December 11",
+        "Trump Truth Social Putin 1000 prisoners released",
+        "Russia Ukraine prisoner exchange 700 prisoners",
+        "Russia Ukraine ceasefire New Year's Eve Wednesday"
+      ],
+      "results": [
+        {
+          "title": "February 2025 Putin–Trump phone call - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/February_2025_Putin–Trump_phone_call",
+          "snippet": "On February 12, 2025, a formal telephone conversation took place between Trump and Putin. According to official statements, the conversation lasted about an hour and a half and was described by the American side as \"lengthy and very productive\"."
+        },
+        {
+          "title": "Trump says Ukraine and Russia have reached holiday ceasefires ...",
+          "url": "https://www.politico.com/news/2026/12/11/trump-putin-holiday-cease-fire-russia-ukraine-01206976",
+          "snippet": "Dec 11, 2026 · President Donald Trump on Friday said he had brokered holiday ceasefires between Ukraine and Russia, alongside a prisoner exchange in which more than 3,400 prisoners from each side will be..."
+        },
+        {
+          "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
+          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
+          "snippet": "Dec 11, 2026 · President Donald Trump said Friday he had a \"very productive\" phone call with Russian President Vladimir Putin and the Russian leader agreed to a holiday ceasefire in Ukraine to celebrate the New Year and Orthodox Christmas."
+        },
+        {
+          "title": "Trump announces holiday cease-fires between Russia, Ukraine ...",
+          "url": "https://nypost.com/2026/12/11/us-news/trump-announces-holiday-cease-fires-between-russia-ukraine-after-call-with-putin/",
+          "snippet": "Dec 11, 2026 · WASHINGTON — President Trump announced Friday that Russian President Vladimir Putin has agreed to two three-day cease-fires and a prisoner exchange following a “very productive” phone..."
+        },
+        {
+          "title": "Trump pushes holiday truce in Ukraine, but Christmas ... - Axios",
+          "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
+          "snippet": "Dec 11, 2026 · President Trump said Russian President Vladimir Putin agreed during a phone call on Friday to a temporary ceasefire in the war in Ukraine over the New Year's and Orthodox Christmas holidays. Putin also agreed to a major prisoner exchange with Ukraine, the president said in a Truth Social post."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat sitä, että Trump ja Putin ovat puhuneet puhelimessa, keskustelleet Ukrainan sodasta, vankienvaihdosta ja tulitauoista sekä että Trump on viestinyt asiasta Truth Socialissa.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa mainitut tarkat vankimäärät (1 000 vapautettua ja 700+700 vaihto) eivät saa tukea lähteistä. Lähde 2 mainitsee yli 3 400 vangin vaihdon per puoli. Lisäksi lähteiden päivämäärät (joulukuu 2026 ja helmikuu 2025) ovat sekavia ja ristiriidassa artikkelin \"uudenvuoden aaton\" kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tieto siitä, että Putin lähetti tervehdyksiä myös muille maailman johtajille (kuten Xi Jinpingille ja Kim Jong-unille), mikä mainitaan toisessa uutislähteessä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä Trumpin ja Putinin välisestä viestinnästä ja tulitauosopimuksista, mutta niiden aikaleimat (2025 vs. 2026) ovat epäloogisia.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se sisältää tarkkoja lukuja vangeista, joita muut lähteet eivät vahvista, ja sen aikajänne on hämärä. Teksti vaikuttaa perustuvan vain yhteen some-päivitykseen ilman riittävää faktantarkistusta."
+    }
+  }
+}

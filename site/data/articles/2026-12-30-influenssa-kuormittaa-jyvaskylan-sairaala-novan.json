@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-influenssa-kuormittaa-jyvaskylan-sairaala-novan",
+  "title": "Influenssa kuormittaa Jyväskylän sairaala Novan päivystystä ja aiheuttaa vuodepaikkapulaa",
+  "summary": "Influenssa, muut hengitystieinfektiot ja vatsataudit kuormittavat tällä hetkellä Jyväskylän sairaala Novan päivystystä, mikä on johtanut vuodepaikkapulaan. Erityisesti vanhukset hakeutuvat hoitoon, sillä heidän yleiskuntonsa ei kestä kuumetta. Keski-Suomen hyvinvointialueen infektioylilääkäri Jaana Leppäaho-Lakka toteaa tapausten määrän nousseen joulukuun alusta lähtien, ja syynä on osittain se, että nykyiset virustyypit eivät ole liikkuneet muutamaan vuoteen. Vaikka kiirevastaanotot, kuten Saarijärven sote-asema, ovat vielä rauhallisia, epidemian odotetaan kestävän vähintään kaksi kuukautta. Samanaikaisesti koronavirustapaukset ovat pysyneet lievinä eivätkä ne enää juurikaan johda sairaalahoitoon.",
+  "created_at": "2026-12-30T15:08:35Z",
+  "date": "2026-12-30",
+  "time": "16:25",
+  "published_at": "2026-12-30T16:25:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2026-12-30_7845e0ac.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2026-12-30",
+      "time": "16:25",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3292446746&src=rss",
+      "text": "Influenssa kuormittaa tällä hetkellä sairaala Novan päivystystä Jyväskylässä.\nNovan yhteispäivystyksen ylilääkäri Tuomo Kyrönlahti kertoo, että hoitoon hakeutuu etenkin vanhuksia, joista moni tarvitsee osastohoitoa, koska heidän yleiskuntonsa ei kestä kuumetta.\n– Vuodepaikoista on tällä hetkellä pulaa. Liikkeellä on runsaasti myös muita hengitystieinfektioita, samoin vatsatautia.\nTautia jyllää nyt eri puolilla Suomea, myös esimerkiksi Tampereen yliopistollisen sairaalan TAYSin päivystys Acuta on ruuhkautunut.\nKiirevastaanotot eivät ole ruuhkautuneet\nAvosairaanhoidon puolella tilanne on vielä rauhallinen. Saarijärven sote-aseman ylilääkäri Markku Peräahon mukaan influenssa näkyy pohjoisella alueella jonkin verran, mutta se ei ole ruuhkauttanut kiirevastaanottoja.\nInfluenssatapausten määrä alkoi nousta joulukuun alussa. Tällä hetkellä influenssaa on hieman viime vuotta enemmän, kertoo infektioylilääkäri Jaana Leppäaho-Lakka Keski-Suomen hyvinvointialueelta.\nLeppäaho-Lakan mukaan yksi syy siihen, miksi tautiin sairastutaan, on siinä, että nyt sairastuttavia virustyyppejä ei ole liikkunut muutamaan vuoteen.\n– Ihmiset eivät ole sairastaneet juuri näitä virusten alaluokkia, joten nyt voi saada kovan taudin, hän sanoo.\nEpidemia ei ole vielä laantumassa\nLeppäaho-Lakka kertoo, että myös vanhusten hoivakodeissa on ollut jo influenssaepidemioita. Syksyllä oli myös koronaepidemioita, mutta tällä hetkellä tautia on todettu vain vähän.\n– Korona on muuttunut hyvin lieväksi taudiksi, eivätkä ihmiset enää sen takia oikeastaan joudu sairaalahoitoon.\nLeppäaho-Lakka sanoo, että yleensä influenssaepidemia alkaa joulukuun alkupuolella ja kestää ainakin kaksi kuukautta.\nLeppäaho-Lakan mukaan influenssarokote ei suojaa täydellisesti sairastumiselta. Sen tärkein tehtävä on estää sairaalahoitoa vaativan taudin saaminen.",
+      "original_title": "Influenssa kuormittaa päivystystä sairaala Novassa Jyväskylässä, vuodepaikoista pulaa (Yle)",
+      "file": "highfikeskisuomi_2026-12-30_7845e0ac.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu asiantuntijoiden ja lääkäreiden antamiin tietoihin tilanteen kuvailusta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu asiantuntijoiden ja lääkäreiden antamiin tietoihin tilanteen kuvailusta."
+    },
+    "wikipedia": [
+      {
+        "title": "List of compositions by Erkki Melartin",
+        "url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Erkki_Melartin"
+      },
+      {
+        "title": "School meal",
+        "url": "https://en.wikipedia.org/wiki/School_meal"
+      },
+      {
+        "title": "Nopola",
+        "url": "https://en.wikipedia.org/wiki/Nopola"
+      },
+      {
+        "title": "Korona Kielce",
+        "url": "https://en.wikipedia.org/wiki/Korona_Kielce"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Influenssa kuormittaa sairaala Novan päivystystä Jyväskylässä ja vuodepaikoista on pulaa.",
+        "Tampereen yliopistollisen sairaalan TAYSin päivystys Acuta on ruuhkautunut.",
+        "Saarijärven sote-aseman kiirevastaanotot eivät ole ruuhkautuneet.",
+        "Influenssatapausten määrä alkoi nousta joulukuun alussa ja on tällä hetkellä hieman viime vuotta enemmän.",
+        "Vanhusten hoivakodeissa on ollut influenssaepidemioita."
+      ],
+      "queries": [
+        "Sairaala Nova Jyväskylä influenssa ruuhka",
+        "TAYS Acuta päivystys ruuhka",
+        "Saarijärven sote-asema kiirevastaanotto tilanne",
+        "influenssatapausten määrä Suomi joulukuu",
+        "influenssaepidemiat hoivakodeissa Suomi"
+      ],
+      "results": [
+        {
+          "title": "Influenssa kuormittaa päivystystä sairaala Novassa ...",
+          "url": "https://yle.fi/a/74-20264472",
+          "snippet": "15 hours ago · Influenssa kuormittaa tällä hetkellä sairaala Novan päivystystä Jyväskylässä. Novan yhteispäivystyksen ylilääkäri Tuomo Kyrönlahti kertoo, että hoitoon hakeutuu etenkin vanhuksia, joista moni tarvitsee osastohoitoa, koska heidän yleiskuntonsa ei kestä kuumetta. – Vuodepaikoista on tällä hetkellä pulaa."
+        },
+        {
+          "title": "Sairaala Nova - Keski-Suomen hyvinvointialue",
+          "url": "https://www.hyvaks.fi/sairaala-nova",
+          "snippet": "Sairaala Nova on Keski-Suomen keskussairaala, jonka erikoissairaanhoidon palvelut tuottaa Keski-Suomen hyvinvointialue."
+        },
+        {
+          "title": "Riskiryhmien maksuttomat influenssa- ja koronarokotukset",
+          "url": "https://www.hyvaks.fi/sites/default/files/2025-09/Jyväskylä_Asiakastiedote_korona-+ja+influessarokotukset+2025.pdf",
+          "snippet": "Jyväskylä, Sairaala Nova (Hoitajantie 3) • lauantaina 25.10. kello 9-16 (kaikille 75 vuotta täyttäneille ja kaikille 18 vuotta täyttäneille voimakkaasti immuunipuutteisille)"
+        },
+        {
+          "title": "Influenssa- ja koronarokotukset alkavat Jyväskylässä ...",
+          "url": "https://www.jyvaskyla.fi/uutinen/2026-09-23_influenssa-ja-koronarokotukset-alkavat-jyvaskylassa-lokakuussa",
+          "snippet": "Sep 23, 2026 · Keski-Suomen hyvinvointialue järjestää aikuisten joukkorokotuspäivän Jyväskylässä sairaala Novassa. Maksuttomia influenssa- ja koronarokotuksia annetaan lauantaina 7. marraskuuta ilman ajanvarausta kello 9-16"
+        },
+        {
+          "title": "Sairaala Novan päivystyksen ruuhkat saatiin purettua ...Riskiryhmien influenssarokotukset alkavat Sairaala Novassa ...Sairaala Novan joukkorokotuspäivien maksuttomat pysäköinnit ...Videos",
+          "url": "https://yle.fi/a/74-20134452",
+          "snippet": "Jan 2, 2025 · Sairaala Novassa Jyväskylässä päivystyksen ennätysruuhka on saatu purettua. Sunnuntai-iltana päivystyksessä odotti jopa sata potilasta hoitoon pääsyä. Suurin osa potilaista odotti päivystyksen tiloissa jatkohoitoon pääsyä täynnä oleville vuodeosastoille. Nyt päivystyksen tilanne on ylihoitaja Jarmo Hiekkataipaleen mukaan ... Oct 21, 2025 · Keski-Suomen hyvinvointialue aloittaa riskiryhmiin kuuluvien maksuttomat influenssa- ja koronarokotukset joukkorokotuspäivänä lauantaina 25.10. "
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee suoraan väitteitä sairaala Novan päivystyksen kuormituksesta, vanhusten hakeutumisesta hoitoon, vuodepaikkapulasta sekä ylilääkäri Tuomo Kyrönlahden kommentteja.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta Lähde 5 mainitsee myöhemmin (tammikuu 2025), että ennätysruuhkat on saatu purettua, mikä viittaa tilanteen muuttuneen alkuperäisen artikkelin kirjoitushetkestä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat lähteissä 3, 4 ja 5 mainitut konkreettiset tiedot joukkorokotuspäivistä ja niiden ajankohdista.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne täydentävät toisiaan kuvaamalla ensin tilanteen kärjistymistä (Lähde 1), sitten ennaltaehkäiseviä toimia (rokotteet) ja lopulta ruuhkien purkautumista (Lähde 5).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on lähes sanasta sanaan sama kuin Lähde 1 ja sen sisältämät asiantuntijoiden (Kyrönlahti, Peräaho, Leppäaho-Lakka) kommentit ovat linjassa alueellisen terveystilanteen kanssa. Artikkeli on tyypillinen ajankohtainen uutisraportti, joka kuvaa tiettyä hetkeä epidemian aikana."
+    }
+  }
+}

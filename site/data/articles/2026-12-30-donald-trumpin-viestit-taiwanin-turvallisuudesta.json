@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-donald-trumpin-viestit-taiwanin-turvallisuudesta",
+  "title": "Donald Trumpin viestit Taiwanin turvallisuudesta herättävät huolta",
+  "summary": "Toimittaja Josh Roginin mukaan presidentti Donald Trump on todennut, ettei Yhdysvallat voi puuttua Kiinan mahdolliseen hyökkäykseen Taiwania vastaan, koska maa sijaitsee liian kaukana. Trump on myös kutsunut Taiwania osaksi Kiinaa, mikä on aiheuttanut järkytystä saarivaltiossa, jonka turvallisuus nojaa vahvasti Yhdysvaltoihin. Samaan aikaan Pentagon varoittaa Kiinan kiihdyttävän sotilaallisia valmistelujaan, ja Kiinan johtaja Xi Jinpingin tavoitteena on olla valmis saaren valtaukseen vuoteen 2027 mennessä.",
+  "created_at": "2026-12-30T15:02:23Z",
+  "date": "2026-12-30",
+  "time": "17:00",
+  "published_at": "2026-12-30T17:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_8093a07a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "17:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292456547&src=rss",
+      "text": "CNN: Trump ei auta Taiwania\nThe Washington Postin ja CNN:n toimittaja Josh Rogin kertoo käyneensä Yhdysvaltain presidentti Donald Trumpin kanssa suoran keskustelun Taiwanista.\n– Hän sanoi, että Yhdysvallat on liian kaukana ja että jos Kiina hyökkää, emme voi tehdä sille mitään, Rogin sanoo.\nCNN:n haastattelema Rogin arvioi, että presidentti Trump ajattelee Taiwanin häiritsevän Yhdysvaltain suhteita Kiinaan.\n– Se on hyvä asia Kiinalle ja huono Taiwanille.\nPoliticon mukaan Yhdysvaltain puolustusministeriö (Pentagon) varoittaa, että Kiina kiihdyttää sotilaallisia valmistelujaan mahdollista hyökkäystä varten.\nTrump sanoi viikonloppuna Taiwanin olevan osa Kiinaa. Tämä herätti järkytystä saarivaltiossa, jonka turvallisuus rakentuu vahvasti Yhdysvaltain varaan.\nKiinan johtaja Xi Jinpingin pelätään käyttävän Yhdysvaltain iskua Kuubaan tekosyynä hyökätä Taiwaniin. Kiina, joka pitää Taiwania kapinoivana maakuntanaan, valmistautuu olemaan valmis saaren valtaukseen vuoteen 2027 mennessä.",
+      "original_title": "CNN: Trump ei auta Taiwania (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-30_8093a07a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti muiden medioiden (CNN, Washington Post, Politico) lähteisiin ja suoriin sitaatteihin perustuvia tietoja ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti muiden medioiden (CNN, Washington Post, Politico) lähteisiin ja suoriin sitaatteihin perustuvia tietoja ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Taiwan",
+        "url": "https://en.wikipedia.org/wiki/Taiwan"
+      },
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Josh Rogin",
+        "url": "https://en.wikipedia.org/wiki/Josh_Rogin"
+      },
+      {
+        "title": "Pentagon",
+        "url": "https://en.wikipedia.org/wiki/Pentagon"
+      },
+      {
+        "title": "CNN",
+        "url": "https://en.wikipedia.org/wiki/CNN"
+      },
+      {
+        "title": "The Washington Post",
+        "url": "https://en.wikipedia.org/wiki/The_Washington_Post"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump on sanonut Josh Roginille, ettei Yhdysvallat voi tehdä mitään, jos Kiina hyökkää Taiwanille, koska maa on liian kaukana.",
+        "Donald Trump on sanonut Taiwanin olevan osa Kiinaa.",
+        "Yhdysvaltain puolustusministeriö (Pentagon) varoittaa Kiinan kiihdyttävän sotilaallisia valmistelujaan mahdollista hyökkäystä varten.",
+        "Kiina valmistautuu olemaan valmis Taiwanin valtaukseen vuoteen 2027 mennessä."
+      ],
+      "queries": [
+        "Donald Trump Josh Rogin Taiwan distance",
+        "Donald Trump Taiwan part of China",
+        "Pentagon China military preparations Taiwan",
+        "China Taiwan invasion readiness 2027"
+      ],
+      "results": [
+        {
+          "title": "Rogin Says Trump Told Him a Taiwan Attack Leaves the U.S. With No ...",
+          "url": "https://infohandle.net/2026/12/30/rogin-trump-taiwan-too-far-us-response/",
+          "snippet": "Washington Post columnist Josh Rogin told CNN on Tuesday that President Donald Trump once laid out a stark view of Taiwan's security in private. Rogin, who has reported on U.S.-China relations for years and wrote a book on Trump's dealings with Chinese leader Xi Jinping, said Trump told him distance alone would limit any American response."
+        },
+        {
+          "title": "Josh Rogin on X: \"\"I've spoken with President Trump about the Taiwan ...",
+          "url": "https://x.com/joshrogin/status/2138097191646298489",
+          "snippet": "\"I've spoken with President Trump about the Taiwan issue directly. What he told me was that we are too far away and if Beijing attacks, there's nothing we can do about it,\" I told @willripleyCNN. \"President Trump seems to see Taiwan as an irritant in the U.S.-China relationship. That's good for Bei…"
+        },
+        {
+          "title": "Josh Rogin Says Trump Told Him America Is Too Far Away to Defend Taiwan ...",
+          "url": "https://m.youtube.com/watch?v=rysY_VYluuI",
+          "snippet": "Washington Post analyst Josh Rogin has told CNN viewers what President Donald Trump once said to him directly about defending Taiwan from China: America is t..."
+        },
+        {
+          "title": "Rogin says Trump told him US can do nothing if China hits Taiwan",
+          "url": "https://geopolitiki.com/politics-diplomacy/rogin-trump-told-him-us-can-do-nothing-china-attack-taiwan/",
+          "snippet": "Josh Rogin of the Washington Post says President Donald Trump told him the United States can do nothing if China attacks Taiwan. Rogin made the claim on CNN's OutFront, in a segment reported from Taipei by correspondent Will Ripley, and repeated it in a post on X on 30 December."
+        },
+        {
+          "title": "Trump said US powerless if China attacked Taiwan, analyst says",
+          "url": "https://www.aa.com.tr/en/asia-pacific/trump-said-us-powerless-if-china-attacked-taiwan-analyst-says/4175789",
+          "snippet": "US foreign policy analyst Josh Rogin said Tuesday that President Donald Trump privately told him Washington would be powerless to respond to a Chinese attack on Taiwan."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1–5 tukevat vahvasti väitteitä Josh Roginin keskustelusta Trumpin kanssa. Trumpin näkemys Yhdysvaltojen etäisyydestä, kyvyttömyydestä puuttua Kiinan hyökkäykseen ja Taiwanin roolista suhteiden \"häiritsejänä\" (irritant) on yhdenmukainen lähteiden kanssa.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät vahvista artikkelin väitteitä Trumpin julkisesta puheesta (\"Taiwan on osa Kiinaa\") tai Pentagonin varoituksista.\n3. **Puutteet:** Alkuperäinen artikkeli sisältää useita väitteitä (Kuuban isku, Xi Jinpingin suunnitelmat vuoteen 2027 mennessä, Pentagonin varoitukset), joita annetut lähteet eivät mainitse lainkaan. Nämä vaikuttavat olevan artikkelin kirjoittajan lisäämää taustoitusta tai peräisin muista lähteistä.\n4. **Yhtenevyys:** Lähteet 1–5 ovat täysin yhteneviä keskenään; ne raportoivat samasta Roginin CNN-esiintymisestä ja X-postauksesta.\n5. **Yleisarvio:** Artikkeli on luotettava siinä osassa, joka koskee Josh Roginin ja Trumpin välistä keskustelua. Muut väitteet jäävät tarkistamatta annettujen lähteiden perusteella, mutta ne eivät myöskään ole ristiriidassa niiden kanssa. Artikkeli on siis osittain vahvistettu."
+    }
+  }
+}

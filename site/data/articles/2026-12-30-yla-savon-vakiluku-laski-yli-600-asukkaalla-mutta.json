@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-yla-savon-vakiluku-laski-yli-600-asukkaalla-mutta",
+  "title": "Ylä-Savon väkiluku laski yli 600 asukkaalla, mutta väestökato on hidastunut",
+  "summary": "Ylä-Savon seutukunnan väkiluku on vähentynyt kuluvan vuoden aikana yli 600 asukkaalla, vaikka väestökato onkin jäänyt pienemmäksi kuin useina edellisvuosina. Kehityksessä on kuitenkin suuria paikallisia eroja, ja Pielaveden väestökehitys on ollut tarkastelujakson myönteisimpiä.",
+  "created_at": "2026-12-30T15:11:36Z",
+  "date": "2026-12-30",
+  "time": "14:06",
+  "published_at": "2026-12-30T14:06:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_a2efffb2.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "14:06",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3292442970&src=rss",
+      "text": "Ylä-Savon väkiluku laski, mutta myönteisiäkin merkkejä näkyy\nPielaveden tämänvuotinen väestökehitys on ollut tarkastelujakson myönteisimpiä.\nYlä-Savon seutukunnan väkiluku on vähentynyt tänä vuonna yli 600 asukkaalla, mutta väestökato näyttää jäävän pienemmäksi kuin useina aiempina vuosina. Kuntien välillä on kuitenkin huomattavia eroja.\nVain tilaajille",
+      "original_title": "Ylä-Savon väkiluku laski, mutta myönteisiäkin merkkejä näkyy (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-30_a2efffb2.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tilastollisia tosiasioita väestökehityksestä neutraalilla ja faktapohjaisella tyylillä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tilastollisia tosiasioita väestökehityksestä neutraalilla ja faktapohjaisella tyylillä."
+    },
+    "wikipedia": [
+      {
+        "title": "Iisalmi",
+        "url": "https://en.wikipedia.org/wiki/Iisalmi"
+      },
+      {
+        "title": "Pielavesi",
+        "url": "https://en.wikipedia.org/wiki/Pielavesi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ylä-Savon seutukunnan väkiluku on vähentynyt tänä vuonna yli 600 asukkaalla.",
+        "Pielaveden tämänvuotinen väestökehitys on ollut tarkastelujakson myönteisimpiä."
+      ],
+      "queries": [
+        "Ylä-Savon seutukunta väkiluku 2024",
+        "Pieliveden väestökehitys 2024"
+      ],
+      "results": [
+        {
+          "title": "Tiedotustilaisuus: Tilastokeskuksen väestöennuste 2024",
+          "url": "https://stat.fi/fi/tietoa-meista/ajankohtaista/tapahtumat/tilastokeskuksen-vaestoennuste-2024",
+          "snippet": "Oct 24, 2024 · Tilastokeskus julkaisee uuden väestöennusteen torstaina 24.10.2024. Väestöennuste ulottuu vuoteen 2075. Väestöennuste alueittain sekä kunnittain on saatavilla vuoteen 2045. Tilastokeskuksen väestöennuste on trendilaskelma, eli havaittua väestökehitystä jatketaan tulevaisuuteen."
+        },
+        {
+          "title": "Kutsu: Tilastokeskuksen Väestöennuste 2024 -tiedotustilaisuus ...",
+          "url": "https://www.sttinfo.fi/tiedote/70581943/kutsu-tilastokeskuksen-vaestoennuste-2024-tiedotustilaisuus-24102024?lang=fi",
+          "snippet": "Oct 16, 2024 · Tilastokeskus julkaisee uuden väestöennusteen torstaina 24.10.2024. Väestöennuste ulottuu vuoteen 2075. Väestöennuste alueittain sekä kunnittain on saatavilla vuoteen 2045. Tilastokeskuksen väestöennuste on trendilaskelma, eli havaittua väestökehitystä jatketaan tulevaisuuteen."
+        },
+        {
+          "title": "Tilastokeskuksen vuoden 2024 väestöennusteen vaikutus ...",
+          "url": "https://vm.fi/documents/10623/229011892/Väestöennusteen+vaikutus+keskipitkällä+ja+pitkällä+aikavälillä+.pdf/6ce3a47d-97da-88bf-b27d-d1361f2e89fc?t=1733743907327",
+          "snippet": "Yllä olevasta kuvosta voidaan havaita, että vuoden 2021 ja 2024 väestöennusteissa kuolleiden määrä ylittää syntyneiden määrän koko ennustejaksolla eli luonnollinen väestönkasvu on negatiivista."
+        },
+        {
+          "title": "Tilastokeskuksen Väestöennuste 2024 -tiedotustilaisuus 24.10. ...",
+          "url": "https://www.slideshare.net/slideshow/tilastokeskuksen-vaestoennuste-2024-tiedotustilaisuus-24-10-2024-tilastokeskus/272684596",
+          "snippet": "Oct 24, 2024 · Tilastokeskuksen Väestöennuste 2024 -tiedotustilaisuus 24.10.2024, Tilastokeskus"
+        },
+        {
+          "title": "Väestöennuste 2024 - esavo.fi",
+          "url": "https://www.esavo.fi/resources/public/Tietoa-Etela-Savosta/Tilastot/Väestö/vestennuste2024.pdf",
+          "snippet": "- Vuoden 2024 ennuste on laadittu aikana, jolloin väestökehitykseen vaikuttavissa osatekijöissä (syntyvyyys, kuolleisuus, muuttoliike) on tapahtunut poikkeuksellista kehitystä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä (Ylä-Savon väkiluvun lasku, 600 asukkaan väheneminen tai Pielaveden kehitys) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä lähteet eivät käsittele Ylä-Savon tämänhetkistä väkilukua.\n3. **Puutteet:** Alkuperäinen artikkeli on uutinen toteutuneesta kehityksestä, kun taas lähteet käsittelevät Tilastokeskuksen vuoden 2024 väestöennustetta, trendilaskelmia ja yleistä negatiivista luonnollista väestönkasvua.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat täysin yhteneviä; ne viittaavat samaan Tilastokeskuksen tiedotustilaisuuteen ja ennusteen julkaisuun. Lähde 3 täydentää tätä analysoimalla kuolleisuuden ja syntyvyyden suhdetta.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella todentaa. Annetut lähteet ovat yleisluontoisia tiedotteita väestöennusteesta, eivätkä ne sisällä artikkelissa mainittuja tarkkoja lukuja tai paikallisia tietoja Ylä-Savosta ja Pielavedestä. Artikkeli ja lähteet käsittelevät eri asioita (toteutunut tilanne vs. tulevaisuuden ennuste)."
+    }
+  }
+}

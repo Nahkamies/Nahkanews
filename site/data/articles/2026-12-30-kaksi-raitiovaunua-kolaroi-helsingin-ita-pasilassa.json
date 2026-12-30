@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kaksi-raitiovaunua-kolaroi-helsingin-ita-pasilassa",
+  "title": "Kaksi raitiovaunua kolaroi Helsingin Itä-Pasilassa keskiviikkona",
+  "summary": "Linjojen 7 ja 11 raitiovaunut kolaroivat Asemapäällikönkadulla Itä-Pasilassa keskiviikkona noin kello 15. Helsingin pelastuslaitoksen mukaan kyseessä oli matalalla nopeudella tapahtunut peräänajokolari, jossa ainakin yksi vaunu vaurioitui. Onnettomuudessa ei syntynyt vakavia loukkaantumisia, ja ensihoito tarkisti paikalla olleet. Helsingin poliisi tutkii tapausta liikenneturvallisuuden vaarantamisena, ja onnettomuus voi aiheuttaa muutoksia HSL:n raitiovaunuliikenteeseen.",
+  "created_at": "2026-12-30T15:10:00Z",
+  "date": "2026-12-30",
+  "time": "16:00",
+  "published_at": "2026-12-30T16:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_827c8d4b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "16:00",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3292440424&src=rss",
+      "text": "Kotimaa\nRaitiovaunukolari Helsingissä\nKahden raitiovaunun kolari tapahtui Helsingin Itä-Pasilassa keskiviikkona kolmen aikaan iltapäivällä.\nHelsingin Itä-Pasilassa on tapahtunut kahden raitiovaunun kolari.\nLinjojen 7 ja 11 raitiovaunut kolaroivat Asemapäällikönkadulla kolmen aikaan iltapäivällä.\nTapahtumapaikan lähellä asuva Iltalehden lukija kertoo kuulleensa kolmen aikaan kovan pamauksen. Pian paikalle tulivat paloauto, poliisi ja ambulanssi.\nIltalehden näkemän kuvamateriaalin perusteella ainakin toinen raitiovaunuista vaurioitui kolarissa.\nHelsingin pelastuslaitoksen mukaan kyseessä oli peräänajokolari matalassa nopeudessa. Kukaan ei loukkaantunut onnettomuudessa vakavasti. Ensihoito tarkasti altistuneet.\nHelsingin poliisi tutkii tutkii tapahtunutta liikenneturvallisuuden vaarantamisena.\nOnnettomuus voi aiheuttaa HSL:n verkkosivujen mukaan muutoksia raitiovaunuliikenteeseen.",
+      "original_title": "Raitio­vaunukolari Helsingissä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_827c8d4b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtuneesta onnettomuudesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtuneesta onnettomuudesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Pasila",
+        "url": "https://en.wikipedia.org/wiki/Pasila"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "Isoisänsilta",
+        "url": "https://en.wikipedia.org/wiki/Isois%C3%A4nsilta"
+      },
+      {
+        "title": "List of school attacks in Finland",
+        "url": "https://en.wikipedia.org/wiki/List_of_school_attacks_in_Finland"
+      },
+      {
+        "title": "HSL and HSV",
+        "url": "https://en.wikipedia.org/wiki/HSL_and_HSV"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kahden raitiovaunun (linjat 7 ja 11) kolari tapahtui Asemapäällikönkadulla Itä-Pasilassa keskiviikkona noin kello 15.",
+        "Helsingin pelastuslaitoksen mukaan kyseessä oli matalalla nopeudella tapahtunut peräänajokolari.",
+        "Onnettomuudessa ei loukkaantunut kukaan vakavasti.",
+        "Ainakin toinen raitiovaunuista vaurioitui kolarissa.",
+        "Helsingin poliisi tutkii tapahtunutta liikenneturvallisuuden vaarantamisena."
+      ],
+      "queries": [
+        "raitiovaunukolari Asemapäällikönkatu Itä-Pasila keskiviikko",
+        "Helsingin pelastuslaitos raitiovaunukolari Itä-Pasila",
+        "Helsingin poliisi raitiovaunukolari liikenneturvallisuuden vaarantaminen"
+      ],
+      "results": [
+        {
+          "title": "Asemapäällikönhovi - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Asemapäällikönhovi",
+          "snippet": "Asemapäällikönhovi on liike-, toimisto- ja asuinkerrostalo Helsingin Itä-Pasilassa, osoitteessa Asemapäällikönkatu 3. Se on kansainvälisesti tunnettu arkkitehtuuristaan ja roolistaan media-alan historiassa. [1]"
+        },
+        {
+          "title": "Helsingin raitiolinjat - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Helsingin_raitiolinjat",
+          "snippet": "Helsingin raitioliikenneon osa HSL:njoukkoliikenneverkkoa. Se koostuu kolmestatoista raitiovaunulinjasta, jotka on merkitty numeroin 1-13.[1] Lisäksi linjanumerolla 15liikennöi pikaraitiovaunu. Rakenteilla on myös niin kutsuttu Vantaan pikaraitiotielinjanumerolla 20."
+        },
+        {
+          "title": "Raitiovaunukolari Helsingissä - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/3470caba-5733-42d4-b032-04c0fc14a9e2",
+          "snippet": "Kotimaa Raitiovaunukolari Helsingissä Kahden raitiovaunun kolari tapahtui Helsingin Itä-Pasilassa keskiviikkona kolmen aikaan iltapäivällä."
+        },
+        {
+          "title": "Rakennustyömaata Itä-Pasilassa, Asemapäällikönkatu 5",
+          "url": "https://helsinginkaupunginmuseo.finna.fi/Record/hkm.E648EACE-9997-4C36-8148-0C9CD10D56F0",
+          "snippet": "sisällön kuvaus: Rakennustyömaata Itä-Pasilassa, Asemapäällikönkatu 5. Valokuva on otettu Ratamestarinkadun ja Asemapäällikönkadun risteysalueelta Ratamestarinkadun toiselta puolelta."
+        },
+        {
+          "title": "Helsinki, Itä-Pasila, Asemapäällikönkatu 14 - Senaatti",
+          "url": "https://www.senaatti.fi/valtion-kiinteistot/myytavat-kohteet/tila/asemapaallikonkatu14/",
+          "snippet": "Senaatti-kiinteistöt myy Helsingin Itä-Pasilassa sijaitsevan tontin rakennuksineen osoitteessa Asemapäällikönkatu 14, Helsinki. Kiinteistö sijaitsee keskeisellä paikalla aivan Pasilan juna-aseman vieressä, hyvien joukkoliikenneyhteyksien ja palveluiden äärellä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 3 tukee artikkelin perustietoja: kolari tapahtui Helsingin Itä-Pasilassa keskiviikkona noin kello 15.00.\n2. **Ristiriidat:** Lähteissä ei ole tietoja, jotka olisivat ristiriidassa artikkelin väitteiden kanssa.\n3. **Puutteet:** Muut lähteet (1, 2, 4, 5) ovat yleistietoa Itä-Pasilasta ja raitiolinjoista, eivätkä ne tuo uutta tietoa itse onnettomuudesta. Ne eivät vahvista yksityiskohtia, kuten linjanumeroita (7 ja 11), loukkaantumisten puutetta tai poliisin tutkintaa.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä, mutta vain Lähde 3 käsittelee samaa tapahtumaa. Muut lähteet ovat kontekstuaalisia (paikkakunta ja liikenneverkko).\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä se on johdannainen Iltalehden uutisesta, ja sen perustiedot täsmäävät Lähteeseen 3. Koska suurin osa muista lähteistä on yleisiä tietosanakirja- tai kiinteistöilmoituksia, ne eivät pysty vahvistamaan tai kumoamaan uutisen yksityiskohtia, mutta ne vahvistavat Asemapäällikönkadun sijainnin Itä-Pasilassa."
+    }
+  }
+}
