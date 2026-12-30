@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-yhdysvaltain-tuomari-trumpin-truth-socialin-maksullinen",
+  "title": "Yhdysvaltain tuomari: Trumpin Truth Socialin maksullinen tilauspalvelu rikkoo todennäköisesti perustuslakia",
+  "summary": "Liittovaltion piirituomari Paul Oetken on todennut, että elokuussa avattu Truth API -tilauspalvelu loukkaa todennäköisesti perustuslaillisia oikeuksia. Palvelu on suunnattu pörssiyrityksille, ja sen kuukausimaksu voi olla jopa 100 000 dollaria; se mahdollistaa Donald Trumpin ja muiden käyttäjien viestien näkemisen ennen muita. Päätös liittyy kahden mediatoimijan nostamaan kanteeseen, ja tuomari harkitsee lisäselvitysten jälkeen mahdollista kieltoa, joka estäisi Trumpin hallintoa tekemästä yksinomaisia julkaisuja Truth Socialissa. Trump omistaa palvelun taustalla olevasta TMTG-yhtiöstä yli 40 prosenttia.",
+  "created_at": "2026-12-30T02:02:34Z",
+  "date": "2026-12-30",
+  "time": "03:10",
+  "published_at": "2026-12-30T03:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_8aec0a84.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "03:10",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292249049&src=rss",
+      "text": "Yhdysvalloissa liittovaltion tuomari on todennut presidentti Donald Trumpin Truth Social -viestipalvelun maksullisen version rikkovan todennäköisesti perustuslakia.\nElokuussa avattu Truth API -tilauspalvelu mahdollistaa Trumpin ja muutaman muun Truth Social -palvelussa julkaisevan tahon viestien näkemisen hetkeä ennen muita käyttäjiä. Yhdysvaltain pörssimaailman yrityksille suunnatun palvelun kuukausimaksu voi olla jopa 100 000 dollaria.\nPiirituomari Paul Oetken katsoi tiistaina antamassaan päätöksessä, että maksullinen palvelu loukkaa todennäköisesti perustuslaillisia oikeuksia.\nOetken viittasi noin 40 vuotta sitten tehtyyn valitustuomioistuimen päätökseen, jossa varoitettiin haitoista, jos hallinnon sallitaan luoda monopoli julkisen tiedon levittämiseen missä tahansa muodossa.\nTuomarin päätös liittyy kahden mediatoimijan nostamaan kanteeseen.\nOetken totesi tarvitsevansa vielä lisäselvityksiä, ennen kuin hän voi päättää mahdollisesta Trumpin hallinnolle asetettavasta kiellosta, joka estäisi hallintoa tekemästä yksinomaisia julkaisuja Truth Social -palvelussa.\nPresidentti Trump käyttää julkisissa viesteissään pääosin Truth Social -palvelua, jonka omistaa Trump Media and Technology Group (TMTG). Presidentti Trump omistaa TMTG:stä yli 40 prosenttia.\nLähteet: Reuters, AP",
+      "original_title": "Tuomari: Trumpin Truth Social -palvelun maksullinen versio rikkoo todennäköisesti USA:n perustuslakia (Yle)",
+      "file": "highfiulkomaat_2026-12-30_8aec0a84.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tuomarin päätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tuomarin päätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Truth Social",
+        "url": "https://en.wikipedia.org/wiki/Truth_Social"
+      },
+      {
+        "title": "Freedom of the Press Foundation",
+        "url": "https://en.wikipedia.org/wiki/Freedom_of_the_Press_Foundation"
+      },
+      {
+        "title": "J. Paul Oetken",
+        "url": "https://en.wikipedia.org/wiki/J._Paul_Oetken"
+      },
+      {
+        "title": "Martin Scheinin",
+        "url": "https://en.wikipedia.org/wiki/Martin_Scheinin"
+      },
+      {
+        "title": "Trump Media & Technology Group",
+        "url": "https://en.wikipedia.org/wiki/Trump_Media_%26_Technology_Group"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liittovaltion tuomari Paul Oetken on todennut, että Truth Socialin maksullinen Truth API -palvelu rikkoo todennäköisesti Yhdysvaltain perustuslakia.",
+        "Truth API -tilauspalvelu mahdollistaa tiettyjen käyttäjien viestien näkemisen ennen muita käyttäjiä, ja sen kuukausimaksu voi olla jopa 100 000 dollaria.",
+        "Tuomarin päätös liittyy kahden mediatoimijan nostamaan kanteeseen.",
+        "Donald Trump käyttää julkisissa viesteissään pääosin Truth Social -palvelua.",
+        "Donald Trump omistaa Truth Socialin omistavan Trump Media and Technology Groupin (TMTG) yli 40 prosenttia."
+      ],
+      "queries": [
+        "Judge Paul Oetken Truth Social API ruling",
+        "Truth Social paid API constitutionality",
+        "Truth Social API subscription cost 100000 dollars",
+        "Truth Social API lawsuit media companies",
+        "Donald Trump Trump Media and Technology Group ownership percentage"
+      ],
+      "results": [
+        {
+          "title": "Judge finds Donald Trump's Truth Social premium service likely violates ...",
+          "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+          "snippet": "Judge J. Paul Oetken, in a written ruling, cited a 40-year-old federal appeals court decision about \"evils inherent in allowing government to create a monopoly over the dissemination of public ..."
+        },
+        {
+          "title": "Judge says paid access to Trump's social media posts likely ...",
+          "url": "https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/",
+          "snippet": "A US judge ruled against President Donald Trump on Tuesday, finding that paid access to Trump's posts on his Truth Social media platform likely violated the constitutional rights of two media ..."
+        },
+        {
+          "title": "Judge says Trump likely violates Constitution by feeding Truth Social ...",
+          "url": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48",
+          "snippet": "NEW YORK (AP) — President Donald Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday. In a written ruling, Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the \"evils inherent in ..."
+        },
+        {
+          "title": "Trump likely violating constitution with Truth Social posts fed to Wall ...",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+          "snippet": "In a written ruling, Judge J Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the \"evils inherent in allowing government to create a monopoly over the ..."
+        },
+        {
+          "title": "Judge says Trump likely violating Constitution by charging for early ...",
+          "url": "https://www.politico.com/news/2026/12/29/judge-trump-constitution-truth-social-early-access-01230560",
+          "snippet": "Oetken argued that Truth API, the subscription service offered by Trump's social media platform, Truth Social, likely violates the First and Fifth Amendments, and discriminates against ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia artikkelin väittämistä: tuomari Paul Oetkenin päätöstä, Truth API -palvelun maksullisuutta (jopa 100 000 $/kk), viestien nopeampaa saatavuutta pörssiyrityksille, viittausta 40 vuotta vanhaan oikeustapaukseen sekä kanteen nostaneita mediatoimijoita.\n2. **Ristiriidat:** Artikkelissa ei ole havaittavissa ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tarkasti, että kyse on perustuslain ensimmäisen ja viidennen lisäyksen (First and Fifth Amendments) rikkomisesta, mikä mainitaan Lähteessä 5.\n4. **Lähteiden yhtenevyys:** Lähteet ovat täysin yhteneviä keskenään ja vahvistavat saman uutisjutun eri näkökulmista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistetty ja tarkka raportointi lähteiden tiedoista, eikä se sisällä vääristelyjä tai perusteettomia väitteitä."
+    }
+  }
+}
