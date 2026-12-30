@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-kuuban-presidentti-vastaa-yhdysvaltojen-ilmahyokkaykseen",
+  "title": "Kuuban presidentti vastaa Yhdysvaltojen ilmahyökkäykseen Havannassa",
+  "summary": "Yhdysvallat toteutti maanantaina F-35-hävittäjillä ilmahyökkäyksen Kuuban pääkaupunki Havannaan, jossa kohteina olivat sotilasrakennukset ja laivaston telakka. Presidentti Donald Trump väittää kohteiden olleen asevalmistusta, kun taas Kuuban presidentti Miguel Díaz-Canel kiistää tämän ja kertoo osassa kohteista valmistaneen keittiötarvikkeita. Díaz-Canel totesi Radio Rebelden haastattelussa, ettei Kuuba polvistu ”imperiumin edessä” ja että iskut ovat lisänneet kansallista yhtenäisyyttä. Hyökkäyksen jälkeen Díaz-Canel kiitti muun muassa Vladimir Putinia tuesta, mutta syytti Kolumbian ja Argentiinan hallintoja Trumpin tukemisesta. YK:n pääsihteeri António Guterres on todennut iskujen olleen kansainvälisen oikeuden vastaisia.",
+  "created_at": "2026-12-30T21:03:18Z",
+  "date": "2026-12-30",
+  "time": "22:30",
+  "published_at": "2026-12-30T22:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_6ee5c954.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "22:30",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292547790&src=rss",
+      "text": "Kuuban presidentti Miguel Díaz-Canelin mukaan Kuuba ”ei polvistu imperiumin edessä”, hän sanoo valtiollisen radiokanavan Radio Rebelden haastattelussa.\nHaastattelu lähetettiin vain tunteja sen jälkeen, kun Yhdysvaltain presidentti Donald Trump oli sanonut, että keskustelut Kuuban kanssa sujuvat ”erittäin hyvin”. Asiasta uutisoi muun muassa BBC.\nYhdysvallat iski maanantaina Kuuban pääkaupunki Havannaan. F-35-hävittäjillä toteutetun ilmahyökkäyksen kohteena oli sotilasrakennuksia ja laivaston telakka.\nDíaz-Canel väittää haastattelussa, että osassa kohteista olisi valmistettu keittiötarvikkeita kuten kattiloita ja pannuja. Trump puolestaan on väittänyt, että Havannan telakalla valmistettiin tehokkaita aseita.\nDíaz-Canelin mukaan iskut ovat lisänneet kuubalaisten yhtenäisyyttä ja ”anti-imperialistista” vastarintaa. Hän esitti haastattelussa, että ”taloudellinen eliitti haluaa ottaa haltuunsa Kuuban resurssit”.\nHän myös kiittelee haastattelussa maailman johtajia, kuten Venäjän presidentti Vladimir Putinia, jotka soittivat hänelle hyökkäyksen jälkeen.\nSen sijaan hän syyttää Kolumbian ja Argentiinan hallintoja ”barbarismista ja rikoksesta”, sillä ne tukevat Trumpin hallintoa.\nMuun muassa YK:n pääsihteeri António Guterres on todennut, että Yhdysvaltain iskut olivat kansainvälisen oikeuden vastaisia.",
+      "original_title": "Nyt puhuu Kuuban presidentti (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-30_6ee5c954.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti eri osapuolten väitteistä ja tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti eri osapuolten väitteistä ja tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Miguel Díaz-Canel",
+        "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvallat toteutti maanantaina F-35-hävittäjillä ilmahyökkäyksen Havannassa sijaitseviin sotilasrakennuksiin ja laivaston telakkaan.",
+        "Kuuban presidentti Miguel Díaz-Canel väittää, että osassa iskukohteista valmistettiin keittiötarvikkeita.",
+        "Donald Trump on väittänyt, että Havannan telakalla valmistettiin tehokkaita aseita.",
+        "Venäjän presidentti Vladimir Putin soitti Miguel Díaz-Canelille hyökkäyksen jälkeen.",
+        "YK:n pääsihteeri António Guterres on todennut Yhdysvaltain iskujen olleen kansainvälisen oikeuden vastaisia."
+      ],
+      "queries": [
+        "US F-35 airstrike Havana military buildings shipyard",
+        "Miguel Díaz-Canel Havana strike kitchen supplies",
+        "Donald Trump Havana shipyard weapons claims",
+        "Vladimir Putin call Miguel Díaz-Canel US strike",
+        "António Guterres US strikes Cuba international law"
+      ],
+      "results": [
+        {
+          "title": "2026 United States fuel blockade on Cuba - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba",
+          "snippet": "[20] On 13 March 2026, Cuban Communist Party first secretary Miguel Díaz-Canel publicly confirmed for the first time that his government was engaged in diplomatic talks with the United States aimed at addressing the severe U.S.‑imposed oil and energy blockade that had left them facing crippling fuel shortages and widespread power outages."
+        },
+        {
+          "title": "Kitchen appliances or military drones? Cuba challenges Trump's ... - WION",
+          "url": "https://www.wionews.com/world/kitchen-appliances-or-military-drones-cuba-challenges-trump-s-justification-for-havana-strikes-vows-will-not-kneel-before-us-empire-1798641973306",
+          "snippet": "Cuba has vowed not to surrender to Washington after US airstrikes on Havana. President Miguel Diaz-Canel has rejected Trump's claims about threatening drones, saying some targeted facilities assembled household appliances. Read on to find out what Cuba claims."
+        },
+        {
+          "title": "BERNAMA - Cuban President Says US Strikes Damaged Stove, Cookware ...",
+          "url": "https://www.bernama.com/en/news.php?id=2653414",
+          "snippet": "ISTANBUL, Dec 30 (Bernama-Anadolu) -- Cuban President Miguel Diaz-Canel said Wednesday that Monday's US airstrikes on Havana damaged civilian assembly plants producing stoves and cookware, rejecting Washington's assertion that the operation targeted a weapons programme, Anadolu Ajansi (AA) reported. Speaking on Radio Rebelde, Diaz-Canel called US claims of a Cuban drone threat \"ridiculous ..."
+        },
+        {
+          "title": "Why Díaz-Canel's Push for Cooking with Wood in 2026 Reflects Cuba's Crisis",
+          "url": "https://www.cubaheadlines.com/articles/324398",
+          "snippet": "During the 11th National Defense Day, Cuban leader Miguel Díaz-Canel visited the Antonio Guiteras area in East Havana and emphasized \"the need to harness all the potential of the municipality.\" He specifically mentioned food production and the critical need to secure cooking materials, ranging ..."
+        },
+        {
+          "title": "Díaz-Canel Urges Securing Cooking Materials Amid Energy Crisis",
+          "url": "https://www.cubaheadlines.com/articles/324287",
+          "snippet": "On Friday, Cuban leader Miguel Díaz-Canel emphasized the urgent need to ensure the availability of cooking materials, ranging from charcoal to firewood, in Havana. This statement highlights the severe breakdown of the island's energy system and domestic gas supply. The comments were made during the ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat väitteitä Yhdysvaltojen ilmahyökkäyksestä Havannaan, Díaz-Canelin haastattelua Radio Rebeldessa, väitettä keittiötarvikkeiden valmistuksesta sekä Trumpin väitteitä aseista (drooneista).\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löydy, mutta lähteet eivät vahvista mainintoja Putinista, Guterresista tai Kolumbian ja Argentiinan syyttämisestä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta siitä, että Trumpin väitteet koskivat erityisesti drooneja (lähteet 2 ja 3). Lisäksi lähteissä 1, 4 ja 5 mainitaan Kuuban vakava energiakriisi ja polttoainepula, joita artikkeli ei käsittele.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Lähteet 2 ja 3 keskittyvät iskuihin, kun taas lähteet 1, 4 ja 5 kuvaavat maan taloudellista ja energian syvää kriisiä.\n5. **Yleisarvio:** Artikkeli on osittain luotettava, sillä sen keskeisimmät tapahtumat (iskut ja vastaukset) löytyvät lähteistä. Se on kuitenkin hyvin kapea ja jättää pois merkittävän kontekstin (energiakriisi). Useat yksityiskohdat (YK, Putin, Etelä-Amerikka) jäävät vahvistamatta annettujen lähteiden perusteella, mikä voi viitata joko puutteellisiin lähteisiin tai artikkelin liioitteluun."
+    }
+  }
+}
