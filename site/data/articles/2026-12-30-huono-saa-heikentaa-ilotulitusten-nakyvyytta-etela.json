@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-huono-saa-heikentaa-ilotulitusten-nakyvyytta-etela",
+  "title": "Huono sää heikentää ilotulitusten näkyvyyttä Etelä-Suomessa vuodenvaihteena",
+  "summary": "Ylen meteorologi Anne Borgströmin mukaan vuosi vaihtuu Etelä-Suomessa vesisateen, tihkun ja sumun säestämänä, mikä heikentää ilotulitusten näkyvyyttä mataliden pilvien vuoksi. Samalla varoitetaan puuskaisesta etelätuulesta, kun taas Pohjois-Suomessa sää on vuodenvaihteessa laajalti poutaista. Pitkän aikavälin ennusteissa ei näy suurta kylmenemistä, vaikka tammikuun loppupuolella sään kääntyminen kylmempään on mahdollista.",
+  "created_at": "2026-12-30T13:11:47Z",
+  "date": "2026-12-30",
+  "time": "14:05",
+  "published_at": "2026-12-30T14:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_1683a165.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "14:05",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292410598&src=rss",
+      "text": "Millaisessa säässä vuosi vaihtuu?\nYlen meteorologi Anne Borgström vastasi yleisön kysymyksiin chatissa. Aiheina olivat uudenvuoden sää, ilotulitukset ja talven sään suunta.\nEtelästä saapuu huomenna uudenvuodenaattona iltapäivällä sadealue. Maan keskiosassa sateet tulevat monin paikoin lumena. Vuosi vaihtuu etelässä laajalti vesisateessa, pohjoisessa on laajalti poutaista.\nPerjantaina lumisateita tulee yleisesti pohjoisessa ja idässä.\nVuodenvaihteen sää ja ilotulitus\nKuinka hyvin etelässä voi nähdä ilotulitteita? Pitääkö tuuli ottaa huomioon raketteja ammuttaessa?\nBorgströmin mukaan etelässä on vesi- tai tihkusadetta ja sumua, ja pilvet roikkuvat matalalla. Näkyvyys on siksi luultavasti heikko. Tilanne riippuu myös siitä, missä ilotulitteita ammutaan. Etelän puoleinen tuuli on puuskaista, ja siihen kannattaa varautua.\nMiten ilotulituksen aikana ja sen jälkeen leijuvat valkeat haisevat pilvet vaikuttavat sateisiin? Voivatko pienhiukkaset toimia sadepilvien ”siemeninä”?\nTeoriassa voivat, mutta käytännössä vaikutus on pieni. Borgström arvioi, että tänä vuonna sade huuhtelee hiukkaset mennessään.\nTalven suunta\nBorgström ei löydä pidemmistä ennusteista suurta kylmenemistä. Lapissa on enimmäkseen pakkasta. Ensi viikolla sää on hieman kylmempää.\nOnko tammikuussa odotettavissa kovia pakkasia?\nKovaa pakkasta ei näy pitkissä ennusteissa, vaikka talvi menee kohti sydäntalvea. Borgström muistuttaa, etteivät pitkät ennusteet ole kovin luotettavia. Hänen mukaansa ei ole poissuljettua, että sää kääntyisi tammikuun loppupuolella kylmempään ainakin hetkeksi. Se jää nähtäväksi.\nPolaaripyörre hajosi ennätysaikaisin. Sekoittaako ”Godzilla El Niño” pakkasia?\nPolaaripyörre hajosi Borgströmin mukaan ennätyksellisen aikaisin, mutta se keräsi voimansa nopeasti uudelleen. Nyt se on suhteellisen voimakas. El Niño on voimakas, mutta sen suora vaikutus Suomen leveyspiireillä hukkuu usein tavalliseen säävaihteluun.",
+      "original_title": "Ilotulitukset näkyvät etelässä heikosti – sade, sumu ja pilvet haittaavat (Yle)",
+      "file": "highfikotimaa_2026-12-30_1683a165.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen kooste meteorologin antamista sääennusteista ja vastauksista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen kooste meteorologin antamista sääennusteista ja vastauksista."
+    },
+    "wikipedia": [
+      {
+        "title": "Claes Borgström",
+        "url": "https://en.wikipedia.org/wiki/Claes_Borgstr%C3%B6m"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "2026–2027 El Niño event",
+        "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Etelästä saapuu uudenvuodenaattona iltapäivällä sadealue.",
+        "Vuosi vaihtuu etelässä laajalti vesisateessa ja pohjoisessa laajalti poutaista.",
+        "Perjantaina lumisateita tulee yleisesti pohjoisessa ja idässä.",
+        "Etelän puoleinen tuuli on puuskaista vuodenvaihteen aikaan.",
+        "Polaaripyörre hajosi ennätyksellisen aikaisin."
+      ],
+      "queries": [
+        "sääennuste uudenvuodenaatto sadealue etelä",
+        "sääennuste vuodenvaihteen sateet ja pouta",
+        "lumisateet pohjois- ja Itä-Suomi perjantai",
+        "tuulenpuuskat etelän puoleinen tuuli vuodenvaihteen",
+        "polaaripyörre hajosi ennätyksellisen aikaisin"
+      ],
+      "results": [
+        {
+          "title": "Vuosi vaihtuu etelässä vesisateessa, pohjoisessa on poutaista",
+          "url": "https://www.verkkouutiset.fi/a/vuosi-vaihtuu-etelassa-vesisateessa-pohjoisessa-on-poutaista/",
+          "snippet": "13 hours ago · Maan keskiosassa sateet tulevat monin paikoin lumena. Vuosi vaihtuu etelässä laajalti vesisateessa, pohjoisessa on laajalti poutaista. Perjantain aikana lumisateita tulee maan pohjoisissa osissa ja idässä. X-julkaisun ohessa Ilmatieteen laitos jakoi kartta-animaation tulevien päivien säästä."
+        },
+        {
+          "title": "Sääennuste vuodenvaihteeseen: Lauhaa ja epävakaista",
+          "url": "https://www.pyhajokiseutu.fi/saaennuste-vuodenvaihteeseen-lauhaa-ja-epavakaista/13830419",
+          "snippet": "13 hours ago · Ilmatieteen laitos antoi ennusteen loppuvuodelle. Sen mukaan uudenvuodenaattona matalapaine tuo etelästä laajan sadealueen, jonka yhteydessä etelässä sataa vettä ja maan keskiosassa räntää. Uudenvuodenyötä kohden sateet siirtyvät pohjoisemmaksi ja muuttuvat samalla lumisemmiksi, mikä ..."
+        },
+        {
+          "title": "Pekka Pouta kertoo, milloin sateet loppuvat - MTVuutiset.fi",
+          "url": "https://www.mtvuutiset.fi/artikkeli/pekka-pouta-kertoo-milloin-sateet-loppuvat/9178938",
+          "snippet": "Jun 23, 2025 · Tulevalla viikolla Suomessa riittää sateita ja viileää säätä. Meteorologi Pekka Poudan mukaan matalapaine tuo mukanaan rankkasateita ja kuuroja, erityisesti alkuviikolla."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Kuukausiennuste - Tuore kuukausiennuste: Lauha ja sateinen ...",
+          "url": "https://www.foreca.fi/kuukausiennuste",
+          "snippet": "Dec 17, 2026 · Sää on enimmäkseen pilvistä ja lauhaa, ja Suomeen leviää lounaan suunnalta sateita melko tasaiseen tahtiin. Etelässä suuri osa sateista tulee vetenä ja pohjoisessa lumena, mutta olomuoto voi vaihdella viikon kuluessa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitteitä uudenvuodenaaton sateista, etelän vesisateista, pohjoisen poutaisuudesta sekä perjantain lumisateista pohjoisessa ja idässä.\n2. **Ristiriidat:** Lähde 2 mainitsee maan keskiosassa satavan räntää, kun taas alkuperäinen artikkeli ja Lähde 1 puhuvat lumesta. Muita suoria ristiriitoja ei löydy, sillä lähteet eivät käsittele ilotulitteita tai polaaripyörrettä.\n3. **Puutokset:** Alkuperäinen artikkeli ei mainitse Ilmatieteen laitoksen kartta-animaatiota, johon Lähde 1 viittaa.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 2 ovat hyvin yhteneviä vuodenvaihteen sään suhteen. Lähde 3 on ajallisesti täysin eri kontekstista (kesäkuu 2025), ja Lähde 5 viittaa vuoteen 2026, joten ne eivät ole vertailukelpoisia tämän uutisen kanssa.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava sääennusteen osalta, sillä se on linjassa ajankohtaisten lähteiden (1 ja 2) kanssa. Artikkeli on yksityiskohtaisempi, koska se perustuu meteorologin chat-vastauksiin, joita pelkät sääennusteet eivät kata."
+    }
+  }
+}

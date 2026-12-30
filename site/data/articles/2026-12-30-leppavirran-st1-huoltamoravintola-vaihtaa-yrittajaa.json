@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-leppavirran-st1-huoltamoravintola-vaihtaa-yrittajaa",
+  "title": "Leppävirran ST1-huoltamoravintola vaihtaa yrittäjää",
+  "summary": "Leppävirralla sijaitsevan ST1-huoltamoravintolan vetovastuun ottivat kesäkuun alusta alkaen uudet yrittäjät Wangfeng Rao ja Xuli Lan, kun yksitoista vuotta toimintaa pyörittänyt Matti Tukiainen luopui ravintolasta. Uudet yrittäjät säilyttävät ravintolan arkilounaan ja suunnittelevat heinäkuusta alkaen kiinalaisen buffetin viikonloppuihin.",
+  "created_at": "2026-12-30T13:13:25Z",
+  "date": "2026-12-30",
+  "time": "12:00",
+  "published_at": "2026-12-30T12:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_f83957c5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292409587&src=rss",
+      "text": "Arkistosta | Leppävirtalainen huoltamoravintola vaihtaa vetäjää – Viikonloppuihin on suunnitteilla kiinalainen buffet\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 2. kesäkuuta.\nYksitoista vuotta liikenneasemaa Leppävirralla pyörittänyt yrittäjä Matti Tukiainen luopuu ST1:n ravintolatoiminnasta. Kesäkuun alusta lähtien vetovastuun ravintolasta ottivat uudet yrittäjät Wangfeng Rao ja Xuli Lan. He lupaavat säilyttää arkilounaan ja tuoda heinäkuusta lähtien viikonloppuihin kiinalaisen buffetin.\nVain tilaajille",
+      "original_title": "Arkistosta | Leppävirtalainen huoltamoravintola vaihtaa vetäjää – Viikonloppuihin on suunnitteilla kiinalainen buffet (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-30_f83957c5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote ravintolan omistajanvaihdoksesta ja tulevista palvelumuutoksista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote ravintolan omistajanvaihdoksesta ja tulevista palvelumuutoksista."
+    },
+    "wikipedia": [
+      {
+        "title": "Katja Tukiainen",
+        "url": "https://en.wikipedia.org/wiki/Katja_Tukiainen"
+      },
+      {
+        "title": "Hyundai ST1",
+        "url": "https://en.wikipedia.org/wiki/Hyundai_ST1"
+      },
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Matti Tukiainen luopuu Leppävirran ST1-ravintolan toiminnasta.",
+        "Matti Tukiainen pyöritti kyseistä liikenneasemaa yksitoista vuotta.",
+        "Wangfeng Rao ja Xuli Lan ottivat ravintolan vetovastuun kesäkuun alusta lähtien.",
+        "Uudet yrittäjät säilyttävät ravintolan arkilounaan.",
+        "Ravintolaan suunnitellaan kiinalainen buffet viikonloppuisin heinäkuusta alkaen."
+      ],
+      "queries": [
+        "Matti Tukiainen Leppävirta ST1 ravintola",
+        "Wangfeng Rao Xuli Lan Leppävirta ST1",
+        "Leppävirta ST1 ravintola kiinalainen buffet"
+      ],
+      "results": [
+        {
+          "title": "St1 Leppävirta",
+          "url": "https://st1.fi/asemat/leppavirta",
+          "snippet": "Katso aseman tiedot ja aukioloajat. St1 Leppävirta, Leppävirrantie 45, 79100 LEPPÄVIRTA"
+        },
+        {
+          "title": "St1 Leppävirta - Yhteystiedot",
+          "url": "https://st1leppavirta.fi/yhteystiedot.html",
+          "snippet": "Katso täältä St1 Leppävirran yhteystiedot. ST1 LEPPÄVIRTA - LOUNAS, AUTOHUOLTO, RENKAAT JA ÖLJYT, PERÄKÄRRYN VUOKRAUS."
+        },
+        {
+          "title": "St1 Leppävirta - Kahvila-ravintola, maistuva lounas noutopöydästä",
+          "url": "https://st1leppavirta.fi/lounaslistat-344488.html",
+          "snippet": "Tervetuloa nauttimaan maistuva lounas noutopöydästä St1 Leppävirralle. Kahvila-ravintolasta löydät myös uunituoreet leivonnaiset. Katso tästä lounaslista."
+        },
+        {
+          "title": "St1 Leppävirta | Leppävirta - Facebook",
+          "url": "https://www.facebook.com/St1Leppavirta/",
+          "snippet": "St1 Leppävirta, Leppävirta. 1,596 followers · 30 talking about this · 530 were here. ☕️ HelmiSimpukka Express Arkisin perinteinen kotiruokalounas Viikonloppuisin aasialainen buffet Helmen..."
+        },
+        {
+          "title": "St1 Leppävirta, Leppävirta - osoite, yhteystiedot ja arvostelut",
+          "url": "https://ravintolarekisteri.fi/leppavirta/st1-leppavirta/",
+          "snippet": "St1 Leppävirta (Leppävirta): osoite Leppävirrantie 45, 79100 Leppävirta, puhelinnumero, kartta ja asiakkaiden arvostelut. Vertaa myös muita lähialueen ravintoloita."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet vahvistavat, että Leppävirralla on ST1-asema, jossa toimii ravintola. Lähde 4 tukee väitettä viikonloppuisin tarjottavasta aasialaisesta buffetista ja arkisin tarjottavasta lounaasta.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa mainitaan julkaisuvuodeksi \"vuoden 2026 luetuimmat\", mikä on looginen virhe (tulevaisuus), sillä teksti viittaa arkistojuttuun.\n3. **Puutteet:** Muut lähteet eivät mainitse yrittäjien nimiä (Matti Tukiainen, Wangfeng Rao, Xuli Lan) tai tarkkaa vaihtopäivämäärää, mutta ne vahvistavat ravintolan nykyisen toiminnan. Lähde 4 nimeää ravintolan \"HelmiSimpukka Expressiksi\".\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne vahvistavat paikan sijainnin, palvelut ja ruokalistan tyypin.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja sen tiedot täsmäävät muiden lähteiden kanssa. Ainoa merkittävä huomio on kirjoitusvirhe vuosiluvussa (2026), mikä viittaa huolimattomuuteen tekstin julkaisussa tai kopioinnissa, mutta ei välttämättä tiedon vääristelyyn."
+    }
+  }
+}
