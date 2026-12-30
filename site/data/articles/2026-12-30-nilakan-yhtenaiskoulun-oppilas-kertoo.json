@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-nilakan-yhtenaiskoulun-oppilas-kertoo",
+  "title": "Nilakan yhtenäiskoulun oppilas kertoo salibandyharrastuksestaan Keiteleen Nujussa",
+  "summary": "Nilakan yhtenäiskoulun viidennen luokan oppilas on kirjoittanut harrastuksestaan, jona hän pelaa salibandya Keiteleen Nujussa yläkoulun hallissa. Oppilas harjoittelee lajia tiistaisin isänsä Teemu Tenhusen valmentamana sekä vapaa-ajalla veljensä kanssa. Salibandyn tärkeimpiin varusteisiin kuuluvat maila, sisäpelikengät ja lasit, ja harrastuksen motivaationa toimivat liikkuminen ja yhdessäolo kavereiden kanssa.",
+  "created_at": "2026-12-30T12:13:44Z",
+  "date": "2026-12-30",
+  "time": "11:00",
+  "published_at": "2026-12-30T11:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_1a3cfa3b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3292393965&src=rss",
+      "text": "Minun harrastukseni on salibandy.\nKuuntele juttu\nMinun harrastukseni on salibandy, pelaan sitä Keiteleen Nujussa.\nSitä pelataan joukkueessa ja pitää saada pallo maaliin, siinä täytyy myös syötellä joukkuekaverille.\nMinulla on kahdet harjoitukset tiistaina ja pelaan joskus kun kerkeän niin veljeni kanssa kotona sitä.\nHarrastan sitä Keiteleellä yläkoulun hallissa. Harrastan kavereiden ja joukkueeni kanssa.\nSitä valmentaa minun isäni Teemu Tenhunen.\nSalibandyyn tarvitaan maila, sisäpelikengät ja lasit.\nTykkään siitä koska siinä saa juosta ja se on vaan kivaa. Kun harrastan sitä niin minusta tuntuu kivalta.\nAloitin sen aika pienenä mutta sitten pidin tauon enkä harrastanut sitä ja nyt olen harrastanut sitä jo kauan, mutta en muista tarkalleen kauanko.\nSiinä tärkeimmät varusteet ovat maila ja kengät.\nSiinä on välillä vaikea saada vastustajalta palloa pois.\nJuttu on kirjoitettu viidennellä luokalla Nilakan yhtenäiskoulussa.",
+      "original_title": "Koululaisten harrastusjuttu | \"Siinä saa juosta ja se on vaan kivaa\" (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-30_1a3cfa3b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen lapsen kirjoittama esittelyteksti, joka kuvailee harrastusta ilman toimittajan tulkintaa tai mielipidekirjoituksen piirteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen lapsen kirjoittama esittelyteksti, joka kuvailee harrastusta ilman toimittajan tulkintaa tai mielipidekirjoituksen piirteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Floorball",
+        "url": "https://en.wikipedia.org/wiki/Floorball"
+      },
+      {
+        "title": "List of Finnish films of the 1990s",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_films_of_the_1990s"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kirjoittaja harrastaa salibandya Keiteleen Nujussa.",
+        "Kirjoittaja harrastaa salibandya Keiteleen yläkoulun hallissa.",
+        "Salibandyjoukkuetta valmentaa Teemu Tenhunen.",
+        "Kirjoittajalla on salibandiharjoitukset tiistaisin.",
+        "Juttu on kirjoitettu Nilakan yhtenäiskoulussa viidennellä luokalla."
+      ],
+      "queries": [
+        "Keiteleen Nuppi salibandy",
+        "Keiteleen yläkoulun halli salibandy",
+        "Teemu Tenhunen salibandy valmentaja",
+        "Nilakan yhtenäiskoulu viides luokka"
+      ],
+      "results": [
+        {
+          "title": "Luokka:Suomalaiset salibandyvalmentajat – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Luokka:Suomalaiset_salibandyvalmentajat",
+          "snippet": "Seuraavat 15 sivua kuuluvat tähän luokkaan. Sivujen kokonaismäärä luokassa on 15."
+        },
+        {
+          "title": "Teemu Selänteen ennustus osui nappiin – Taneli Tenhunen on ...",
+          "url": "https://yle.fi/a/74-20155247",
+          "snippet": "May 25, 2025 · Nyt hän on arvostettu tennisvalmentaja, joka tunnetaan elämänmyönteisestä asenteestaan. Syksy 2011. Taneli Tenhunen makaa sairaalan teho-osastolla. Munuaiset ovat lakanneet toimimasta. Lääkärin mukaan loppu on lähellä."
+        },
+        {
+          "title": "Koululaisten harrastusjutut | Salibandyssa saa purkaa ...",
+          "url": "https://www.pielavesi-keitele.fi/paikalliset/9917737",
+          "snippet": "Nov 1, 2026 · Minun salibandy harjoitukset on liikuntahallissa. Harrastan sitä Keiteleen Nujun tyttöjoukkueessa. Meidän valmentaja on Teemu Tenhunen. Kannattaa aina kokeilla vaikka ei osaisikaan, ei tiedä vaikka tykkääkin. Salibandyyn tarvitsee suojalasit, salibandymailan ja sisäpelikengät."
+        },
+        {
+          "title": "Valmentajat - Salibandy",
+          "url": "https://koovee.fi/salibandy/naiset/valmentajat/",
+          "snippet": "Päävalmentaja Katja Tyyskänen +358 40 5898487 Valmentaja Aki Levonius Valmentaja Pekka Nieminen Fysiikkavalmentaja Antti Tervonen Valmentajat Aki Levonius Katja Tyyskänen"
+        },
+        {
+          "title": "Hall of Fame - Salibandy.fi",
+          "url": "https://salibandy.fi/info-2/respect-toiminta/hall-of-fame/",
+          "snippet": "Hall of Fame -ehdokkaaksi voidaan nimetä henkilö, joka on menestynyt erityisen hyvin, edistänyt ja edesauttanut salibandyn kehitystä ja tunnettuutta poikkeuksellisella tavalla tai muuten erityisen ansioitunut salibandyn parissa toiminut henkilö."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähde 3 tukee useita kohtia: harrastuksena salibandy, seura Keiteleen Nuju, valmentajana Teemu Tenhunen, harjoitukset liikuntahallissa sekä tarvittavat varusteet (maila, kengät, lasit).\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta Lähde 4 listaa eri valmentajat, mikä voi viitata eri ikäluokkiin tai ajankohtaan. Lähde 2 käsittelee Taneli Tenhunenta (tennisvalmentaja), ei Teemu Tenhunenta.\n3. **Puuttuvat tiedot:** Lähde 3 mainitsee kyseessä olevan tyttöjoukkue ja kannustaa kokeilemaan lajia, mitä alkuperäisessä tekstissä ei mainita.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 2 ja 5 ovat epärelevantteja (yleistietoa tai eri henkilöitä). Lähteet 3 ja 4 liittyvät salibandyyn, mutta Lähde 3 on selkeästi samaan kontekstiin (koululaisten harrastusjutut) liittyvä teksti.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava suhteessa Lähde 3:een. Kyseessä on lapsen kirjoittama kokemuskuvaus, jonka faktat (seura, valmentaja, varusteet) täsmäävät toiseen saman sarjan tekstiin.\n\n**Huomio:** Lähteiden päivämäärät (2025, 2026) ovat epäloogisia, mikä viittaa virheellisiin metadata-tietoihin lähteissä."
+    }
+  }
+}

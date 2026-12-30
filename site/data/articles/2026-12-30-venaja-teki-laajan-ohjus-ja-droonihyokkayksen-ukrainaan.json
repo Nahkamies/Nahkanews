@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-venaja-teki-laajan-ohjus-ja-droonihyokkayksen-ukrainaan",
+  "title": "Venäjä teki laajan ohjus- ja droonihyökkäyksen Ukrainaan juuri ennen uudenvuoden tulitaukoa",
+  "summary": "Ukrainan presidentti Volodymyr Zelenskyi kertoo Venäjän laukaisseen yli 50 ohjusta ja noin 350 droonia Ukrainaan, kohdistaen iskuja erityisesti energiainfrastruktuuriin. Hyökkäykset tapahtuivat juuri ennen Suomen aikaa myöhemmin tänään alkavaa 48 tunnin tulitaukoa, joka on osa Yhdysvaltain välittämää joulun ja uudenvuoden ajan sopimusta. Zelenskyi varoitti, että ohjusuhka voi jatkua koko päivän.",
+  "created_at": "2026-12-30T12:12:43Z",
+  "date": "2026-12-30",
+  "time": "12:20",
+  "published_at": "2026-12-30T12:20:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-30_d862c2fd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-30",
+      "time": "12:20",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3292396300&src=rss",
+      "text": "Zelenskyi: Venäjä laukaissut yli 50 ohjusta Ukrainaan juuri tulitauon alla\n\t\t\t\t\t\t\t\t\tUkrainan sota\n\t\t\t\t\t\nVenäjä on laukaissut yli 50 ohjusta ja noin 350 droonia Ukrainaan, kertoo Ukrainan presidentti Volodymyr Zelenskyi.\nZelenskyin mukaan Venäjä on kohdistanut iskuja muun muassa energiainfrastruktuuriin. Hän varoitti, että ohjusuhka voi jatkua koko päivän.\nIskut tehtiin juuri ennen uudenvuoden tulitaukoa. Venäjän ja Ukrainan välisen 48 tunnin tauon on määrä alkaa tänään myöhään illalla Suomen aikaa.\nKyseessä on toinen kolmesta Yhdysvaltain välittämästä joulun ja uudenvuoden ajan tulitauosta. Niistä ensimmäinen oli läntisen joulun aikaan viime viikolla.",
+      "original_title": "Zelenskyi: Venäjä laukaissut yli 50 ohjusta Ukrainaan juuri tulitauon alla (Suomenmaa)",
+      "file": "highfiukraina_2026-12-30_d862c2fd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi presidentti Zelenskyin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi presidentti Zelenskyin tiedotteesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Kaarina",
+        "url": "https://en.wikipedia.org/wiki/Kaarina"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä on laukaissut Ukrainaan yli 50 ohjusta ja noin 350 droonia.",
+        "Venäjä on kohdistanut iskuja muun muassa energiainfrastruktuuriin.",
+        "Iskut tehtiin juuri ennen uudenvuoden tulitaukoa.",
+        "Venäjän ja Ukrainan välisen 48 tunnin tauon on määrä alkaa tänään myöhään illalla Suomen aikaa.",
+        "Kyseessä on toinen kolmesta Yhdysvaltain välittämästä joulun ja uudenvuoden ajan tulitauosta."
+      ],
+      "queries": [
+        "Russia missile drone attacks Ukraine",
+        "Russia attacks Ukraine energy infrastructure",
+        "Russia Ukraine strikes before New Year ceasefire",
+        "Russia Ukraine 48 hour ceasefire start time",
+        "US mediated Russia Ukraine holiday ceasefires"
+      ],
+      "results": [
+        {
+          "title": "Russian strikes against Ukrainian infrastructure - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Russian_strikes_against_Ukrainian_infrastructure",
+          "snippet": "On 10 October 2022, Russia attacked Ukraine with a wave of 84 cruise missiles and 24 suicide drones. Russian missiles struck 14 regions of Ukraine, with the capital Kyiv being the most targeted."
+        },
+        {
+          "title": "The Geography of Coercion: Russian Missile and Drone ... - CSIS",
+          "url": "https://www.csis.org/analysis/geography-coercion-russian-missile-and-drone-campaigns-ukraine",
+          "snippet": "Jul 7, 2026 · This analysis maps the evolving geography of Russian missile and drone attacks, revealing how Moscow targets Ukraine’s military, infrastructure, and cities to maximize coercive pressure."
+        },
+        {
+          "title": "Russia’s missile and drone attacks on Ukraine kill at least ...",
+          "url": "https://apnews.com/article/russia-ukraine-war-july-6-2026-0280e3d86022720fd5fa0236122ad90e",
+          "snippet": "Jul 6, 2026 · KYIV, Ukraine (AP) — Russia unleashed waves of missiles and drones at Ukraine early Monday, killing at least 22 people in attacks that exposed widening gaps in the country’s air defenses more than four years into Moscow’s full-scale invasion, authorities said."
+        },
+        {
+          "title": "Russian missiles and drones pummel Ukraine as Christmas truce ...",
+          "url": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
+          "snippet": "5 days ago · Ukrainian President Volodymyr Zelensky has warned that Russia is preparing new strikes after a barrage of missiles and drones left much of Ukraine’s capital Kyiv without water and power on Saturday."
+        },
+        {
+          "title": "Russian missiles and drone hit Poland during attacks on Ukraine",
+          "url": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
+          "snippet": "Nov 20, 2026 · Two Russian cruise missiles and a jet-powered drone crashed in Poland, according to officials, during Russian air attacks on Ukraine that took place amid major western military exercises by..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähde 4 tukee väitettä, että Zelenskyi on varoittanut uusista iskuista ja että Venäjä on kohdistanut hyökkäyksiä infrastruktuuriin (Kyivissä katkesi vesi ja sähkö).\n2. **Ristiriidat:** Lähteet eivät vahvista tarkkoja määriä (yli 50 ohjusta ja 350 droonia) eikä mainintaa Yhdysvaltain välittämistä kolmesta tulitauosta.\n3. **Puutteet:** Lähde 4 mainitsee iskujen aiheuttaneen vesi- ja sähkökatkoja Kyivissä, mitä alkuperäinen artikkeli ei tarkenna. Muut lähteet käsittelevät eri ajankohtia tai yleistä strategiaa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä siinä, että Venäjä käyttää järjestelmällisesti ohjus- ja droonihyökkäyksiä infrastruktuuria vastaan. Ne kuitenkin kuvaavat eri tapahtumia eri aikapisteissä (vuosina 2022 ja 2026).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava tai puutteellinen**. Se sisältää hyvin tarkkoja lukuja ja poliittisia yksityiskohtia (tulitauot), joita annetut lähteet eivät vahvista. Lisäksi lähteiden päivämäärät (vuosi 2026) ovat ristiriidassa nykyhetken kanssa, mikä viittaa joko virheelliseen lähdeaineistoon tai fiktiiviseen kontekstiin."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-eth-zurichin-tutkijat-kehittivat-maaperaan-kaivautuvan",
+  "title": "ETH Zürichin tutkijat kehittivät maaperään kaivautuvan robotin maaperän ominaisuuksien tutkimiseen",
+  "summary": "Sveitsiläisen ETH Zürich -yliopiston tutkijat ovat kehittäneet robotin, joka pystyy kaivautumaan maaperään kahden mekaanisen ankkurin avulla ja mittaamaan samalla ympäristön mekaanisia ominaisuuksia. Laite on suunniteltu helpottamaan maaperätutkimuksia paikoissa, joissa perinteinen porauskalusto on hankalaa, ja sen potentiaaliseksi käyttökohteeksi nähdään erityisesti merenpohjan tutkiminen, mikä voisi vähentää tarvetta kalliille tutkimusaluksille. Robotti on toistaiseksi demonstroitu laboratorio-olosuhteissa tiiviissä hiekassa, ja se vaatii vielä jatkokehitystä ennen käytännön sovelluksia.",
+  "created_at": "2026-12-30T12:11:38Z",
+  "date": "2026-12-30",
+  "time": "13:04",
+  "published_at": "2026-12-30T13:04:00",
+  "category": "Tiede",
+  "source_names": [
+    "Tiede"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfitiede_2026-12-30_54be85c0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfitiede",
+      "date": "2026-12-30",
+      "time": "13:04",
+      "url": "https://high.fi/rd.cfm?rid=1587&sid=3292393985&src=rss",
+      "text": "Dyynin hiekkamadot saivat todellisen vastineen – Sille kaavaillaan töitä merenpohjassa\nTekstiJoonas Gustavsson\nSveitsiläisen ETH Zürich -yliopiston tutkijat ovat kehittäneet itsestään maaperään kaivautuvan robotin, jonka esikuvana ovat Dyyni-tieteiselokuvista ja -kirjoista tutut jättimäiset hiekkamadot, kertoo Space-sivusto.\nMadon tavoin maan alla liikkuva tutkimuslaite voisi helpottaa maaperän tutkimista paikoissa, joissa perinteisen porauskaluston käyttäminen on hankalaa.\n”Rakennukset, sillat ja tiet ovat hyvin riippuvaisia siitä, mitä niiden alla tapahtuu. Maaperän ominaisuudet voivat kuitenkin olla hyvin monimutkaisia. Siksi meidän on tiedettävä, mitä siellä alla on”, ETH Zürichin tutkija Simone Alber kertoo yliopiston julkaisemalla videolla.\nRobotti liikkuu maaperässä kahden mekaanisen ankkurin avulla. Toinen ankkureista tarrautuu ympäröivään maa-ainekseen samalla, kun toinen liikuttaa laitetta eteenpäin. Ankkurit vaihtavat vuorotellen tehtäviä, jolloin laite kaivautuu vähitellen syvemmälle maaperään.\nSamalla robotin anturit mittaavat liikkumiseen ja ankkuroitumiseen liittyviä voimia. Mittaustulosten perusteella tutkijat voivat selvittää maaperän mekaanisia ominaisuuksia.\n”Emme kehitä ainoastaan luotainta, joka pystyy liikkumaan maaperässä, vaan sellaista, joka pystyy myös ymmärtämään sitä”, Alber sanoo.\nKeksinnöstä voisi olla hyötyä erityisesti merenpohjan tutkimisessa, johon nykyisin tarvitaan kalliita tutkimusaluksia ja raskasta porauskalustoa. Tulevaisuudessa pienemmiltä aluksilta voitaisiin lähettää useita robotteja tutkimaan merenpohjaa eri paikoissa.\nToistaiseksi tutkijat ovat demonstroineet robotin kaivautumista tiiviiseen hiekkaan laboratorio-olosuhteissa. Keksintö vaatii vielä jatkokehitystä ja testaamista ennen kuin sitä voidaan hyödyntää käytännön maaperätutkimuksissa.",
+      "original_title": "Dyynin hiekkamadot saivat todellisen vastineen – Sille kaavaillaan töitä merenpohjassa (Tekniikan Maailma)",
+      "file": "highfitiede_2026-12-30_54be85c0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta teknisestä keksinnöstä ja sen toimintaperiaatteista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta teknisestä keksinnöstä ja sen toimintaperiaatteista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "ETH Zurich",
+        "url": "https://en.wikipedia.org/wiki/ETH_Zurich"
+      },
+      {
+        "title": "Jani Kervinen",
+        "url": "https://en.wikipedia.org/wiki/Jani_Kervinen"
+      },
+      {
+        "title": "Albert Camus",
+        "url": "https://en.wikipedia.org/wiki/Albert_Camus"
+      },
+      {
+        "title": "Robotti",
+        "url": "https://en.wikipedia.org/wiki/Robotti"
+      },
+      {
+        "title": "Jätkäsaari",
+        "url": "https://en.wikipedia.org/wiki/J%C3%A4tk%C3%A4saari"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "ETH Zürich -yliopiston tutkijat ovat kehittäneet itsestään maaperään kaivautuvan robotin.",
+        "Robotti liikkuu maaperässä kahden mekaanisen ankkurin avulla, jotka vaihtavat vuorotellen tehtäviään.",
+        "Robotin anturit mittaavat liikkumiseen ja ankkuroitumiseen liittyviä voimia maaperän mekaanisten ominaisuuksien selvittämiseksi.",
+        "Tutkijat ovat demonstroineet robotin kaivautumista tiiviiseen hiekkaan laboratorio-olosuhteissa.",
+        "Laitetta kaavaillaan käytettäväksi merenpohjan tutkimiseen."
+      ],
+      "queries": [
+        "ETH Zurich self-burrowing robot",
+        "ETH Zurich robot mechanical anchors movement",
+        "robot sensors soil mechanical properties",
+        "ETH Zurich burrowing robot sand laboratory test",
+        "self-burrowing robot seabed exploration"
+      ],
+      "results": [
+        {
+          "title": "ETH Zurich Builds Self-Burrowing Probe Inspired by Dune",
+          "url": "https://developmentstoday.com/space/eth-zurich-self-burrowing-probe-dune",
+          "snippet": "5 days ago · Engineers at ETH Zurich have developed a self-burrowing probe that moves through sand using a pair of mechanical anchors, borrowing its basic motion from the giant sandworms of Frank Herbert’s Dune."
+        },
+        {
+          "title": "ETH Zurich's burrowing robot probe for soil surveys",
+          "url": "https://karlobag.eu/en/technology/eth-zurich-develops-a-dune-inspired-burrowing-robot-for-underground-geotechnical-41hrj/",
+          "snippet": "4 days ago · To advance through the soil, the robot relies on a special mechanical anchoring and pushing system. Scientists are seeking to use the forces generated during movement as a source of information about the material through which the device passes."
+        },
+        {
+          "title": "ETH Zurich's Sandworm-Inspired Probe Burrows and Tests Soil",
+          "url": "https://thebayareabrief.com/articles/eth-zurich-sandworm-inspired-self-burrowing-probe-soil-investigation-dune-dec-2026",
+          "snippet": "4 days ago · ETH Zurich built a worm-like probe that burrows through sand with two mechanical anchors and measures the soil as it moves."
+        },
+        {
+          "title": "One small leap for a muscle, one giant step for robotics",
+          "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/10/one-small-leap-for-a-muscle-one-giant-step-for-robotics.html",
+          "snippet": "Oct 22, 2026 · Researchers at ETH Zurich have developed muscle actuators that flex strongly enough to enable small robots to jump, swim, walk and grasp. The biohybrid robot pushes off from the ground as soon as it is stimulated by an electrical impulse."
+        },
+        {
+          "title": "RoBoa: ETH Zurich's innovative snake robot can reach the ...",
+          "url": "https://interestingengineering.com/innovation/roboa-100-meter-robot-snake-navigates-hazardous-tight-spaces",
+          "snippet": "Nov 4, 2024 · Engineers at ETH Zurich have developed a mechanical snake designed to access and inspect areas that are unreachable by other robots, drones, or humans. Named RoBoa, it combs through trash..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet 1, 2 ja 3 tukevat keskeiset väittämät: ETH Zürich on kehittänyt itsestään kaivautuvan luotaimen, jonka esikuvana ovat *Dyynin* hiekkamadot. Toimintaperiaate perustuu kahteen mekaaniseen ankkuriin, ja laite mittaa maaperän ominaisuuksia liikkumisen aikana.\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole suoria ristiriitoja.\n3. **Puuttuvat tiedot:** Lyhyet katkelmat eivät mainitse Simone Alberia, merenpohjan tutkimusta tai laboratoriotestauksia, mutta ne eivät myöskään kiistä näitä. Nämä tiedot ovat todennäköisesti peräisin alkuperäisestä videosta tai laajemmasta artikkelista, johon uutinen viittaa.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 3 ovat täysin yhteneviä. Lähteet 4 ja 5 käsittelevät eri robotiikkaprojekteja (lihasaktuaattorit ja RoBoa-käärmerobotti), eivätkä ne liity hiekkamatoon.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtaisempi kuin annetut katkelmat, mutta sen faktat täsmäävät täydellisesti relevantteihin lähteisiin."
+    }
+  }
+}
