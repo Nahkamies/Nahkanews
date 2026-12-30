@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-koleraepidemia-on-tappanut-yhdeksan-ihmista-pohjois",
+  "title": "Koleraepidemia on tappanut yhdeksän ihmistä Pohjois-Mosambikissa",
+  "summary": "Mosambikin pohjoisessa Nampulan maakunnassa on puhjennut koleraepidemia, joka on tappanut yhdeksän ihmistä ja sairastuttanut yli 700 henkilöä marraskuun lopun ja joulukuun lopun välisenä aikana. Tartuntoja on todettu erityisesti Monapon (505 tapausta), Nampulan kaupungin (232 tapausta) ja Mossurilin (29 tapausta) alueilla, ja tällä hetkellä 52 potilasta on hoidossa. Epidemia on levinnyt Nampulaan Manican maakunnan jälkeen, ja terveysviranomaiset seuraavat tilannetta alueilla, joilla puutteellinen sanitaatio edistää taudin leviämistä saastuneen veden ja ruoan välityksellä.",
+  "created_at": "2026-12-30T20:02:38Z",
+  "date": "2026-12-30",
+  "time": "21:45",
+  "published_at": "2026-12-30T21:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_8ed01318.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "21:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292535170&src=rss",
+      "text": "Koleraepidemia on tappanut yhdeksän ihmistä ja sairastuttanut yli 700 Mosambikin pohjoisessa Nampulan maakunnassa, terveysviranomaiset kertoivat keskiviikkona.\nKuolemantapaukset sattuivat marraskuun lopun ja joulukuun lopun välisenä aikana. Viranomaisten mukaan epidemia jatkuu Monapon ja Mossurilin alueilla sekä maakunnan pääkaupungissa Nampulassa.\nNoin 1,1 miljoonan asukkaan Nampulan kaupungissa on todettu 232 tartuntaa, joista 31 viimeksi kuluneen vuorokauden aikana. Monapossa tartuntoja on todettu 505 ja Mossurilissa 29. Koleran hoitokeskuksissa on parhaillaan 52 potilasta.\nNampula sijaitsee noin 2 000 kilometrin päässä Mosambikin pääkaupungista Maputosta. Se on viimeisin Mosambikin maakunta, jossa on todettu koleraepidemia. Manican maakunnassa todettiin yli 150 tartuntaa noin kaksi viikkoa sitten.\nKolera leviää saastuneen veden tai ruoan välityksellä ja voi levitä nopeasti alueilla, joilla sanitaatio on puutteellista. Tauti voi aiheuttaa voimakasta ripulia ja oksentelua. Vakava kolera voi johtaa kuolemaan muutamassa tunnissa ilman hoitoa.\nLähde: AP",
+      "original_title": "Koleraepidemia tappanut yhdeksän Pohjois-Mosambikissa (Yle)",
+      "file": "highfiulkomaat_2026-12-30_8ed01318.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti terveysviranomaisten tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti terveysviranomaisten tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Sagopa Kajmer",
+        "url": "https://en.wikipedia.org/wiki/Sagopa_Kajmer"
+      },
+      {
+        "title": "Mosambik Lake",
+        "url": "https://en.wikipedia.org/wiki/Mosambik_Lake"
+      },
+      {
+        "title": "Nampula",
+        "url": "https://en.wikipedia.org/wiki/Nampula"
+      },
+      {
+        "title": "Monapo District",
+        "url": "https://en.wikipedia.org/wiki/Monapo_District"
+      },
+      {
+        "title": "Mossuril District",
+        "url": "https://en.wikipedia.org/wiki/Mossuril_District"
+      },
+      {
+        "title": "Maputo",
+        "url": "https://en.wikipedia.org/wiki/Maputo"
+      },
+      {
+        "title": "Manica",
+        "url": "https://en.wikipedia.org/wiki/Manica"
+      },
+      {
+        "title": "AP",
+        "url": "https://en.wikipedia.org/wiki/AP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Koleraepidemia on tappanut yhdeksän ihmistä ja sairastuttanut yli 700 henkilöä Mosambikin Nampulan maakunnassa.",
+        "Kuolemantapaukset tapahtuivat marraskuun lopun ja joulukuun lopun välisenä aikana.",
+        "Nampulan kaupungissa on todettu 232 tartuntaa, Monapossa 505 ja Mossurilissa 29 tartuntaa.",
+        "Koleran hoitokeskuksissa on parhaillaan 52 potilasta.",
+        "Manican maakunnassa todettiin yli 150 tartuntaa noin kaksi viikkoa ennen uutista."
+      ],
+      "queries": [
+        "cholera outbreak Nampula Mozambique deaths cases",
+        "cholera deaths Nampula Mozambique November December",
+        "cholera cases Nampula Monapo Mossuril",
+        "cholera treatment centers Nampula Mozambique",
+        "cholera outbreak Manica Mozambique cases"
+      ],
+      "results": [
+        {
+          "title": "Cholera outbreak in Mozambique's Nampula province kills 9 | AP News",
+          "url": "https://apnews.com/article/mozambique-cholera-outbreak-nine-dead-5f57231cd875ead21177aafaf40d87bb",
+          "snippet": "A cholera outbreak has killed nine people and infected over 700 others in Mozambique's northern province of Nampula, according to health authorities."
+        },
+        {
+          "title": "Cholera outbreak kills at least 9, infects over 700 in northern ...",
+          "url": "https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654",
+          "snippet": "MAPUTO, Mozambique -- A cholera outbreak has killed nine people and infected over 700 others in Mozambique's northern province of Nampula as the disease spreads in the country, health authorities said Wednesday. The deaths occurred between Nov. 20 and Dec. 28, according to a government disease bulletin, which stated that the outbreak \"remains active\" in the districts of Monapo and ..."
+        },
+        {
+          "title": "Nampula Cholera Cases Reach 766, Nine Dead - riotimesonline.com",
+          "url": "https://www.riotimesonline.com/nampula-cholera-outbreak-nine-deaths-mozambique/",
+          "snippet": "Cholera has infected 766 people and killed nine in Nampula province, northern Mozambique, since 20 November, according to a provincial health bulletin published on Wednesday 30 December. Nampula city recorded 36 of the 44 new cases in 24 hours. The total is up from 722 cases reported for 28 December, and seven of the nine deaths happened in communities rather than in health units, the ..."
+        },
+        {
+          "title": "Mozambique: Cholera outbreak in Nampula has already caused nine deaths",
+          "url": "https://clubofmozambique.com/news/mozambique-cholera-outbreak-in-nampula-has-already-caused-nine-deaths/",
+          "snippet": "Nampula province, in northern Mozambique, recorded a cumulative total of 722 cholera cases and nine deaths between November 20 and December 28—in just over a month. Of the nine deaths, two occurred ..."
+        },
+        {
+          "title": "Mozambique: Cholera outbreak in Nampula has already caused nine deaths ...",
+          "url": "https://globalincidenttracker.com/incident/mozambique-cholera-outbreak-in-nampula-has-already-caused-nine-deaths-720624",
+          "snippet": "Original headline: \"Mozambique: Cholera outbreak in Nampula has already caused nine deaths - Club of Mozambique\". Where this happened The incident is located in Mozambique (Africa), whose capital is Maputo. Historically, Mozambique is most affected by cyclones, floods and droughts."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä kuolleiden määrästä (9), tartuntojen määrästä (yli 700), sijainnista (Nampulan maakunta, Monapo, Mossuril) ja tautitapauksien ajoituksesta (marraskuun lopusta joulukuun loppuun). Myös tiedot Nampulan kaupungin tartunnoista ja Maputon olevan pääkaupunki täsmäävät.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Lähde 3 mainitsee Nampulan kaupungissa 36 uutta tapausta vuorokaudessa, kun alkuperäinen artikkeli mainitsee 31, mutta tämä voi johtua raportointihetken erosta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että seitsemän yhdeksästä kuolemantapauksesta tapahtui yhteisöissä terveysyksiköiden ulkopuolella (Lähde 3).\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja perustuvat samaan viranomaistietoon.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti AP-uutistoimiston ja muiden lähteiden tiedot ilman vääristelyä.\n\n**Tuomio: Luotettava.**"
+    }
+  }
+}
