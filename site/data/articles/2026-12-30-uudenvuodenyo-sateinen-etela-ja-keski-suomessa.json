@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-uudenvuodenyo-sateinen-etela-ja-keski-suomessa",
+  "title": "Uudenvuodenyö sateinen Etelä- ja Keski-Suomessa",
+  "summary": "Vuosi vaihtuu sateisissa merkeissä Etelä- ja Keski-Suomessa, kun matalapaine tuo alueelle vesi-, räntä- ja lumisateita torstai-iltapäivästä alkaen. Voimakkaimmat sateet ajoittuvat puolenyön maissa Tampereen ja Kuopion väliselle alueelle, kun taas Pohjois-Suomessa pysyy poutaista torstaina. Tuulet voimistuvat yötä kohden erityisesti rannikolla, missä puuskat voivat nousta 10 metriä sekuntiin, minkä vuoksi meteorologi Janika Takala kehottaa raketteja ampuvia huomioimaan tuulen suunnan. Perjantaina sää poutaantuu lännessä, mutta uusi voimakas sadealue liikkuu maan yli ja tuo sateita pohjoisempia alueita kohti.",
+  "created_at": "2026-12-30T22:03:51Z",
+  "date": "2026-12-30",
+  "time": "23:30",
+  "published_at": "2026-12-30T23:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_7dc6b68e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "23:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292563913&src=rss",
+      "text": "Vuosi vaihtuu sateisissa merkeissä suuressa osassa maata, Ilmatieteen laitoksen päivystävä meteorologi Janika Takala sanoo.\n– Torstain ja vuodenvaihteen teema on aika kostea maan etelä- ja keskiosassa. Pohjoisessa sen sijaan on poutaista koko torstaipäivän, ja alueelle liikkuu enemmän sateita vasta perjantaina päivällä.\nTorstaina Suomen länsipuolella sijaitseva matalapaineen keskus työntää etelästä Suomeen laajan sadealueen. Ensimmäiset sateet saapuvat Etelä-Suomeen jo iltapäivällä.\n– Kuivia hetkiä ilotulitteiden ampumiselle ei juuri etelässä ole. Maan keskiosassa alkuillasta sää voi olla hieman parempi, Takala sanoo.\nEtelärannikon tuntumassa sateet tulevat vetenä, Lahden ja Tampereen pohjoispuolella puolestaan räntänä. Puolenyön maissa voimakkaimmat sateet ajoittuvat Tampereen ja Kuopion väliselle alueelle, jossa sataa räntää tai lunta.\nSateita riittää koko uudenvuodenyöksi. Etelässä sateet saattavat heikentyä aamua kohden, mutta aamullakin voi vielä esiintyä tihkusadetta.\nMatalapaineen kehittyessä myös tuulet voimistuvat, joskaan kovin voimakkaita tuulia ei ole torstaina luvassa, Takala kertoo.\n– Tuuli on aluksi melko heikkoa ja idänpuoleista. Etelä-Suomessa tuuli voimistuu hieman yötä kohti ja erityisesti rannikolla tuulenpuuskat voivat olla nopeudeltaan noin 10 metriä sekunnissa.\nKeskituulen nopeus on Takalan mukaan 6–8 metriä sekunnissa. Voimakkaammat tuulet rajoittuvat lähinnä rannikon tuntumaan, ja sisämaassa tuuli jää heikommaksi.\n– Etenkin puoltayötä kohden kannattaa raketteja ampuessa katsoa, mihin päin ampuu, Takala kehottaa.\nUudenvuodenpäivänä sää alkaa lännestä vähitellen poutaantua, mutta yksittäisiä sadekuuroja esiintyy edelleen niin lännessä kuin etelässäkin. Sadealue liikkuu päivän mittaan pohjoista kohti.\nPerjantaina Suomen länsipuolella sijaitseva matalapaine tuo kuitenkin uuden, voimakkaamman sadealueen Suomeen.\nUudenvuodenpäivänä runsaimmat sateet saadaan Suomen itäisimmissä osissa, joissa räntä- ja lumisateet ovat ajoittain reippaita. Maan pohjoisosassa on luvassa heikkoja lumisateita.",
+      "original_title": "Uudenvuoden­yön sää kurjistuu – meteorologilta kehotus rakettien ampujille (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-30_7dc6b68e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu suoraan asiantuntijan (meteorologin) antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu suoraan asiantuntijan (meteorologin) antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vuosi vaihtuu sateisissa merkeissä suuressa osassa maata.",
+        "Etelärannikolla sateet tulevat vetenä ja Lahden sekä Tampereen pohjoispuolella räntänä.",
+        "Voimakkaimmat sateet ajoittuvat puolenyön maissa Tampereen ja Kuopion väliselle alueelle.",
+        "Etelä-Suomen rannikolla tuulenpuuskat voivat olla nopeudeltaan noin 10 metriä sekunnissa.",
+        "Keskituulen nopeus on 6–8 metriä sekunnissa."
+      ],
+      "queries": [
+        "Uuden vuoden sääennuste Suomi",
+        "Sateet Etelärannikko Lahti Tampere uusi vuosi",
+        "Voimakkaimmat sateet Tampere Kuopio uusi vuosi",
+        "Etelä-Suomen rannikko tuulenpuuskat uusi vuosi",
+        "Suomen keskituulen nopeus uusi vuosi"
+      ],
+      "results": [
+        {
+          "title": "Uudenvuoden sää 2026/2027 | Ilmapiir",
+          "url": "https://ilmapiir.ee/fi/uudenvuoden-saa/",
+          "snippet": "Uudenvuoden sää uusimman ennusteen mukaan: todennäköisyys, että keskiyöllä maassa on lunta, on Suomessa 62 %. Sää uudenvuodenaattona ja uudenvuodenpäivänä 17 paikkakunnalla: lämpötila, tuuli ja sade ilotulitusten aikaan."
+        },
+        {
+          "title": "Helsinki, Uusimaa, Suomi: Kuukausittainen sää | AccuWeather",
+          "url": "https://www.accuweather.com/fi/fi/helsinki/00831/october-weather/370292_pc",
+          "snippet": "Get the monthly weather forecast for Helsinki, Uusimaa, Suomi, including daily high/low, historical averages, to help you plan ahead."
+        },
+        {
+          "title": "Tässä on uudenvuoden sää Suomessa - muualle myrskyvaroituksia",
+          "url": "https://www.stara.fi/2026/12/29/tassa-on-uudenvuoden-saa-suomessa-muualle-myrskyvaroituksia/",
+          "snippet": "1 day ago · Vuosi 2026 päättyy Suomessa ja suuressa osassa Eurooppaa tavanomaista lauhemman sään merkeissä. Länsi-Eurooppaa uhkaa uutenavuotena myrskyisä sää, kertoo Foreca. Euroopan suursäätilaa hallitsee lähipäivinä Britteinsaarten pohjoispuolella oleva matalapaineen alue. Se työntää Suomeen uusi sateita ja lauhaa ilmaa."
+        },
+        {
+          "title": "Kuukausiennuste - Tuore kuukausiennuste: Lauha ja sateinen ...",
+          "url": "https://www.foreca.fi/kuukausiennuste",
+          "snippet": "Dec 17, 2026 · Vuodenvaihteessa Suomi kuuluu laajaan matalapaineiden vaikutuspiiriin. Sää on enimmäkseen pilvistä ja lauhaa, ja Suomeen leviää lounaan suunnalta sateita melko tasaiseen tahtiin."
+        },
+        {
+          "title": "Uusi vuosi - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/uusi-vuosi",
+          "snippet": "Uuden vuoden säätilastot. Mukana mm. lämpötila ja lumimäärä sekä kylmimmät ja leudoimmat vuodenvaihteet."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet 3 ja 4 tukevat yleistä kuvausta sateisesta ja lauhasta säästä sekä matalapaineen vaikutuksesta, joka tuo Suomeen sateita lounaasta/etelästä.\n2. **Ristiriidat:** Varsinaisia suoria ristiriitoja ei löydy, sillä lähteet 1, 2 ja 5 ovat yleisluontoisia tilastoja tai ennusteportaaleja, jotka eivät anna yksityiskohtaista päiväkohtaista analyysia.\n3. **Puuttuvat tiedot:** Lähteissä 3 ja 4 mainitaan sään olevan \"tavanomaista lauhempi\", mitä alkuperäinen artikkeli ei erikseen korosta. Lähde 3 mainitsee myös Länsi-Euroopan myrskyvaroitukset.\n4. **Lähteiden yhteneväisyys:** Lähteet 3 ja 4 ovat yhteneviä sään yleislinjan (matalapaine, sateet, lauha sää) suhteen. Muut lähteet eivät tarjoa vertailukelpoista yksityiskohtaista tietoa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä se perustuu nimettyyn asiantuntijaan (Ilmatieteen laitoksen meteorologi) ja sen yleiskuvaus on linjassa muiden sääennusteiden (Foreca, kuukausiennuste) kanssa. Artikkeli on huomattavasti yksityiskohtaisempi kuin annetut verkkolähteet."
+    }
+  }
+}

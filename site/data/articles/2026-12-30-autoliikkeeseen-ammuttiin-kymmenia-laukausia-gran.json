@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-autoliikkeeseen-ammuttiin-kymmenia-laukausia-gran",
+  "title": "Autoliikkeeseen ammuttiin kymmeniä laukausia Gran Canarialla",
+  "summary": "Gran Canarian Telden kaupungissa sijaitsevaan autoliikkeeseen ammuttiin viime lauantai-iltana noin kello 23.30 ainakin 28 laukausta. Poliisi epäilee teossa käytetyn sotilaskäyttöön tarkoitettua rynnäkkökivääriä ja uskoo tekijöiden olleen kaksi moottoripyörällä liikkunutta miestä. Kukaan ei loukkaantunut eikä liikkeestä viety mitään, ja poliisi tutkii tapausta tällä hetkellä jengien välisenä tilien selvittelynä. Ketään ei ole vielä pidätetty.",
+  "created_at": "2026-12-30T22:04:20Z",
+  "date": "2026-12-30",
+  "time": "23:00",
+  "published_at": "2026-12-30T23:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_102b9071.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "23:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292555456&src=rss",
+      "text": "Raju isku Gran Canarialla – Poliisilla vahva teoria\nKanariansaarten Gran Canarian saarella on viimeisten parin päivän aikana puhuttanut raaka ampumavälikohtaus, jossa paikallisen autoliikkeen ikkunasta ammuttiin läpi useita laukauksia, kertoo paikallismedia Canarias 7.\nVälikohtaus sattui saaren itäosissa sijaitsevassa Telden kaupungissa viime lauantai-iltana noin puoli kahdeltatoista paikallista aikaa.\nCanarias 7:n mukaan laukauksia ammuttiin ainakin 28 kappaletta. Tällä hetkellä uskotaan, että teossa käytettiin sotilaskäyttöön tarkoitettua rynnäkkökivääriä, mikä tekee median mukaan iskusta ”harvinaisen vakavan”.\nAutoliikkeestä otetuissa kuvissa näkyy, miten autoliikkeen ikkunassa ja sisällä olevissa ajoneuvoissa on useita luodinreikiä. Poliisin mukaan iskun toteuttivat oletettavasti kaksi moottoripyörällä liikkeellä ollutta miestä. Ketään ei ole vielä pidätetty.\nMielenkiintoisen tapauksesta tekee se, ettei liikkeestä viety mitään eikä ketään vahingoitettu\nTapauksen tutkinta on edelleen käynnissä, mutta Canarias 7:n lähteiden mukaan yhä vahvemmaksi käyvä teoria on, että kyseessä saattoi olla jengien välinen tilien selvittely.\nGran Canaria on osa Espanjalle kuuluvia Kanariansaaria. Muiden Kanariansaarten tapaan myös se on suomalaisten matkaajien suosiossa.",
+      "original_title": "Raju isku Gran Canarialla – Poliisilla vahva teoria (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-30_102b9071.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta välikohtauksesta neutraalisti ja perustuu faktatietoihin sekä paikallismedian lähteisiin ilman kirjoittajan omia mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta välikohtauksesta neutraalisti ja perustuu faktatietoihin sekä paikallismedian lähteisiin ilman kirjoittajan omia mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Gran Canaria",
+        "url": "https://en.wikipedia.org/wiki/Gran_Canaria"
+      },
+      {
+        "title": "Telde",
+        "url": "https://en.wikipedia.org/wiki/Telde"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Autoliikkeen ikkunasta ammuttiin useita laukauksia Telden kaupungissa Gran Canarialla viime lauantai-iltana noin klo 23.30.",
+        "Laukauksia ammuttiin ainakin 28 kappaletta.",
+        "Teossa uskotaan käytetyn sotilaskäyttöön tarkoitettua rynnäkkökivääriä.",
+        "Poliisin mukaan iskun toteuttivat oletettavasti kaksi moottoripyörällä liikkeellä ollutta miestä.",
+        "Teossa ei vahingoitettu ketään eikä liikkeestä viety mitään."
+      ],
+      "queries": [
+        "shooting car dealership Telde Gran Canaria",
+        "Telde Gran Canaria shooting 28 shots",
+        "assault rifle shooting Telde Gran Canaria",
+        "motorcycle gunmen shooting Telde Gran Canaria"
+      ],
+      "results": [
+        {
+          "title": "Gunmen fire 28 shots at car dealership in Gran Canaria",
+          "url": "https://www.canarianweekly.com/posts/28-shots-fired-car-dealership-gran-canaria",
+          "snippet": "The National Police have launched an investigation after 28 shots were reportedly fired at a car dealership in Jinámar, in the municipality of Telde, Gran Canaria, over the Christmas weekend."
+        },
+        {
+          "title": "Tiroteo en Gran Canaria: 28 disparos contra un concesionario de coches",
+          "url": "https://diariodeavisos.elespanol.com/2026/12/tiroteo-gran-canaria-concesionario-jinamar/",
+          "snippet": "La Policía Nacional investiga un tiroteo registrado contra un concesionario de coches de Jinámar, en el municipio grancanario de Telde, donde dos personas efectuaron 28 disparos con un arma ..."
+        },
+        {
+          "title": "Acribillan a tiros con un fusil de asalto un concesionario de Gran Canaria",
+          "url": "https://www.abc.es/espana/canarias/acribillan-tiros-fusil-asalto-concesionario-gran-canaria-20261228095836-nt.html",
+          "snippet": "La Policía Nacional investiga un ataque a tiros contra un concesionario de compraventa de vehículos situado en Jinámar, en Telde (Gran Canaria), después de que el establecimiento recibiera ..."
+        },
+        {
+          "title": "Police investigate up to 28 shots fired at car dealership in Gran Canaria",
+          "url": "https://web.matrixnews.in/news/kj5sjmfk5rveq/police-investigate-up-to-28-shots-fired-at-car-dealership-in-gran-canaria",
+          "snippet": "Police are investigating up to 28 shots fired at a used-car dealership in Jinámar, Telde. No one was injured, but the shooting damaged property and a vehicle."
+        },
+        {
+          "title": "Telde Actualidad: Disparan 28 veces contra un concesionario de ...",
+          "url": "https://www.teldeojeando.com/2026/12/tiroteo-negocio-compraventa-vehiculos-jinamar-telde.html",
+          "snippet": "Telde Actualidad: Disparan 28 veces contra un concesionario de vehículos en Jinámar. - compraventa de vehículos, Gran Canaria, investigación policial, Jinámar, Policía Nacional, Sucesos, Telde, tiroteo en Jinámar"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat ampumavälikohtauksen tapahtuneen Gran Canarialla Telden kunnassa (Jinámar), kohteena oli autoliike ja laukauksia ammuttiin 28 kappaletta. Myös se, ettei kukaan loukkaantunut, saa tukea lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään vahvista yksityiskohtia moottoripyöristä, tarkkaa kellonaikaa tai poliisin teoriaa jengien välisestä tilien selvittelystä.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse tarkkaa kaupunginosaa (Jinámar), joka esiintyy kaikissa viidessä lähteessä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat erittäin yhteneväisiä keskenään; ne kaikki raportoivat samasta tapahtumasta, paikasta ja laukausten määrästä.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava, sillä sen keskeiset faktat täsmäävät lähteisiin. Se sisältää kuitenkin yksityiskohtia (moottoripyörät, kellonaika, jengiteoria), jotka perustuvat vain yhteen paikallismediaan (Canarias 7) ja joita muut lähteet eivät vahvista tai mainitse. Nämä tiedot ovat todennäköisesti peräisin alkuperäisestä uutislähteestä, jota muutkin ovat seuraaneet."
+    }
+  }
+}
