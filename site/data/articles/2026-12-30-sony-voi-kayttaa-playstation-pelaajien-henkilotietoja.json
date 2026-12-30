@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-sony-voi-kayttaa-playstation-pelaajien-henkilotietoja",
+  "title": "Sony voi käyttää PlayStation-pelaajien henkilötietoja tekoälymallien kouluttamiseen",
+  "summary": "Sonyn syyskuun lopussa voimaan tullut uusi tietosuojakäytäntö sallii pelaajien henkilötietojen, kuten pelaamis- ja ostostietojen, pelitallenteiden sekä viestien käytön tekoäly- ja koneoppimismallien kehittämiseen. Käyttäjille ei ole tarjottu erillistä kieltopainiketta, mutta EU-alueella asuvat voivat vastustaa tietojensa käyttöä tekemällä pyynnön Sonyn lomakkeella tai sähköpostitse perustelemalla asian omalla tilanteellaan. Lisäksi käyttäjät voivat rajoittaa kerättävän tiedon määrää konsolin ja tilin yksityisyysasetuksista, vaikka tämä ei suoraan estä tekoälykoulutusta.",
+  "created_at": "2026-12-30T09:05:06Z",
+  "date": "2026-12-30",
+  "time": "10:45",
+  "published_at": "2026-12-30T10:45:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-30_66f8f5be.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-30",
+      "time": "10:45",
+      "url": "https://high.fi/rd.cfm?rid=1049&sid=3292358136&src=rss",
+      "text": "pelit /\nPlayStation-pelaajan tietoja voi päätyä tekoälyn koulutukseen: näin voit yrittää kieltää sen\nSony voi käyttää PlayStation-pelaajien henkilötietoja tekoälymallien kehittämiseen ja kouluttamiseen. Uusi tietosuojakäytäntö tuli voimaan jo syyskuun lopussa, mutta monet saivat siitä sähköpostin vasta joulun tienoilla. Erillistä kieltopainiketta ei ole.\nSama kohta on myös Sonyn suomenkielisessä tietosuojakäytännössä. Siinä henkilötietojen käyttötarkoituksiin kuuluu ”tekoäly- ja koneoppimismallien kehittäminen ja kouluttaminen”.\nMitä tietoja Sony kerää?\nKäytännön mukaan yhtiö kerää muun muassa tietoja pelaamisesta ja ostoksista, pelitallenteita sekä käyttäjien viestejä sisältöineen. Lisäksi se voi kerätä ääniviesteistä tekstimuotoisia versioita, ellei käyttäjä kiellä sitä.\nSony ei ole kertonut, mitä näistä tiedoista tekoälylle annettaisiin tai onko koulutus jo alkanut. Käyttäjille lähetetyssä viestissä puhuttiin vain ”tekoälypohjaisista työkaluista ja ominaisuuksista”. Mallien kouluttaminen mainitaan vasta varsinaisessa käytännössä.\n1. Vastusta tietojesi käyttöä\nEU:ssa henkilötietojen käyttöä voi vastustaa omaan tilanteeseensa liittyvillä syillä, jos yritys perustelee käytön niin sanotulla oikeutetulla edulla. Sony kertoo käyttävänsä tätä perustetta tuotteidensa parantamiseen. Se ei sano suoraan, koskeeko peruste myös tekoälyn koulutusta, joten onnistuminen ei ole varmaa.\nPyynnön voi tehdä Sonyn lomakkeella osoitteessa playstation.com/data-subject-request tai sähköpostilla osoitteeseen [email protected]. Kerro, että vastustat tietojesi käyttöä tekoälymallien kehittämiseen ja kouluttamiseen, ja perustele se omalla tilanteellasi. Kysy samalla, mihin perusteeseen käyttö nojaa.\nYhtiön pitää vastata kuukauden kuluessa. Monimutkaisessa asiassa se voi ottaa kaksi kuukautta lisäaikaa. Sony voi pyytää todistamaan henkilöllisyyden esimerkiksi konsolin sarjanumerolla.\n2. Vähennä kerättävää tietoa\nTilin ja konsolin yksityisyysasetuksista voi rajoittaa tietojen keruuta, kieltää kohdennetut mainokset ja estää äänen muuttamisen tekstiksi. Nämä valinnat eivät estä tekoälykoulutusta, mutta ne pienentävät tietomäärää, joka Sonylla on sinusta.\nLapsen tilin asetuksia hallitsee vanhempi. Lapsille ja nuorille on myös oma tietosuojatiedotteensa.\n3. Valita, jos vastaus ei riitä\nJos Sony kieltäytyy, sen pitää perustella päätös. Suomalainen voi viedä asian tietosuojavaltuutetulle.",
+      "original_title": "PlayStation-pelaajan tietoja voi päätyä tekoälyn koulutukseen: näin voit yrittää kieltää sen (Findance / Pelit)",
+      "file": "highfilifestyle_2026-12-30_66f8f5be.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Sonyn tietosuojakäytännön muutoksista ja antaa faktapohjaisia ohjeita oikeuksien käyttämiseen ilman toimittajan omaa mielipidettä tai tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Sonyn tietosuojakäytännön muutoksista ja antaa faktapohjaisia ohjeita oikeuksien käyttämiseen ilman toimittajan omaa mielipidettä tai tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Sony",
+        "url": "https://en.wikipedia.org/wiki/Sony"
+      },
+      {
+        "title": "PlayStation",
+        "url": "https://en.wikipedia.org/wiki/PlayStation"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sony voi käyttää PlayStation-pelaajien henkilötietoja tekoäly- ja koneoppimismallien kehittämiseen ja kouluttamiseen.",
+        "Sonyn uusi tietosuojakäytäntö tuli voimaan syyskuun lopussa.",
+        "Sony kerää tietoja muun muassa pelaamisesta, ostoksista, pelitallenteista sekä käyttäjien viesteistä.",
+        "Sony voi kerätä ääniviesteistä tekstimuotoisia versioita, ellei käyttäjä kiellä sitä.",
+        "Tietojen käytön vastustamiseksi on olemassa lomake osoitteessa playstation.com/data-subject-request tai sähköpostiosoite [email protected]."
+      ],
+      "queries": [
+        "Sony PlayStation AI machine learning data usage",
+        "Sony new privacy policy September 2024",
+        "Sony PlayStation data collection gaming purchases messages",
+        "Sony PlayStation voice message text conversion opt-out",
+        "playstation.com/data-subject-request data opt-out form"
+      ],
+      "results": [
+        {
+          "title": "Your PlayStation Data May Be Training Sony's AI - CNET",
+          "url": "https://www.cnet.com/tech/gaming/playstation-data-training-sony-ai/",
+          "snippet": "Since 2024, Sony and AMD have collaborated on Project Amethyst to boost game visuals and performance with AI and machine learning."
+        },
+        {
+          "title": "PlayStation Privacy Policy: Sony Can Train AI on Data | gHacks",
+          "url": "https://www.ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training/",
+          "snippet": "The PlayStation privacy policy now lets Sony train AI on player data such as gameplay recordings and messages. What it covers and which settings players have."
+        },
+        {
+          "title": "Sony's PlayStation Privacy Policy uses your personal data for AI ...",
+          "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out/",
+          "snippet": "The real issue isn't just that Sony added AI to the policy. It's how hard it is to opt out. In the 'Choices' section of your PlayStation privacy settings, you can turn off personalised ads, purchase recommendations, full console device data and voice data collection for chat transcription. But there's no switch for AI training."
+        },
+        {
+          "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+          "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+          "snippet": "PlayStation will now exploit its users' personal information to develop and train artificial intelligence and machine learning models."
+        },
+        {
+          "title": "PlayStation Players Are Just Now Being Told Their Data ... - DualShockers",
+          "url": "https://www.dualshockers.com/playstation-players-are-just-now-being-told-their-data-can-be-used-to-train-ai/",
+          "snippet": "Sony previously mentioned using players' data to improve things like game performance and user interfaces. It now explicitly mentions the development and training of AI and machine learning models ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\nLähteet tukevat vahvasti väitteitä siitä, että Sony on päivittänyt tietosuojakäytäntöään sallimaan henkilötietojen (kuten pelitallenteiden ja viestien) käytön tekoäly- ja koneoppimismallien kouluttamiseen. Myös se, ettei asetuksissa ole erillistä \"kieltopainiketta\" tekoälykoulutukselle, on vahvistettu useissa lähteissä.\n\n**2. Ristiriidat:**\nSuoria ristiriitoja ei löydy. Alkuperäinen artikkeli on yksityiskohtaisempi EU-oikeuden (GDPR) ja vastustamisprosessin suhteen, mitä ulkomaiset lähteet eivät käsittele.\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu maininta \"Project Amethystista\" (Lähde 1), jossa Sony ja AMD tekevystivät yhteistyötä pelien visuaalisuuden ja suorituskyvyn parantamiseksi tekoälyn avulla.\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat keskenään hyvin yhteneviä. Kaikki vahvistavat tietosuojakäytännön muutoksen ja opt-out-mahdollisuuden puuttumisen asetuksista.\n\n**5. Yleisarvio:**\nAlkuperäinen artikkeli on **erittäin luotettava**. Se perustuu lähteiden vahvistamiin tosiasioihin ja tarjoaa lukijalle konkreettisia, oikeudellisesti perusteltuja ohjeita tietojen käytön vastustamiseen EU-alueella."
+    }
+  }
+}

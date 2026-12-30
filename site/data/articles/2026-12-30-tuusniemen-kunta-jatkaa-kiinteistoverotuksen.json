@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-tuusniemen-kunta-jatkaa-kiinteistoverotuksen",
+  "title": "Tuusniemen kunta jatkaa kiinteistöverotuksen selvitystyötään yhdeksänteen kesään",
+  "summary": "Tuusniemen kunta jatkaa ensi kesänä rakennuskannan ja kiinteistöverotuksen selvitystyötään pyrkiessään parantamaan heikkoa taloudellista tilannettaan. Selvitystyö kestää 27 henkilötyöpäivää, ja sen kustannuksiksi arvioidaan 31 000 euroa.",
+  "created_at": "2026-12-30T09:21:09Z",
+  "date": "2026-12-30",
+  "time": "08:46",
+  "published_at": "2026-12-30T08:46:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_991dae21.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "08:46",
+      "url": "https://high.fi/rd.cfm?rid=1237&sid=3292359644&src=rss",
+      "text": "Tuusniemi jatkaa kiinteistöveroselvitystään yhdeksänteen kesään\n27 henkilötyöpäivän hinnaksi tulee 31 000 euroa.\nTuusniemen kunta jatkaa ensi kesänä kiinteistöverotuksen selvitystyötään. Kunta pyrkii näin paikkaamaan heikkoa talouttaan syynäämällä tarkemmin nykyistä rakennuskantaa.\nVain tilaajille",
+      "original_title": "Tuusniemi jatkaa kiinteistöveroselvitystään yhdeksänteen kesään (Koillis-Savo)",
+      "file": "highfipohjoissavo_2026-12-30_991dae21.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kunnan päätöksestä ja siihen liittyvistä kustannuksista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kunnan päätöksestä ja siihen liittyvistä kustannuksista."
+    },
+    "wikipedia": [
+      {
+        "title": "Tuusniemi",
+        "url": "https://en.wikipedia.org/wiki/Tuusniemi"
+      },
+      {
+        "title": "Taxation in Finland",
+        "url": "https://en.wikipedia.org/wiki/Taxation_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tuusniemen kunta jatkaa kiinteistöverotuksen selvitystyötään ensi kesänä.",
+        "Selvitystyö on jatkunut jo yhdeksäntoista kesän ajan.",
+        "Selvitystyön 27 henkilötyöpäivän hinnaksi tulee 31 000 euroa.",
+        "Kunta syynää rakennuskantaa tarkemmin paikatakseen heikkoa talouttaan."
+      ],
+      "queries": [
+        "Tuusniemen kunta kiinteistöverotuksen selvitystyö",
+        "Tuusniemi kiinteistöverotus selvityksen kesto",
+        "Tuusniemi kiinteistöverotus selvityksen hinta 31 000 euroa",
+        "Tuusniemen kunta rakennuskannan syynäys talous"
+      ],
+      "results": [
+        {
+          "title": "Kiinteistöveroilmoitus ja kiinteistöverotuspäätös - vero.fi",
+          "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/kiinteistovero/kiinteistoverotuspaatos/",
+          "snippet": "Kirjaudu OmaVeroon ja tarkista, oletko saanut päätöksen tai alustavan selvityksen kiinteistötiedoista sinne. Jos päätös tai selvitys on OmaVerossa, tarkista kiinteistön tiedot ja korjaa niitä tarvittaessa."
+        },
+        {
+          "title": "Tuusniemi jatkaa kiinteistöveroselvitystään yhdeksänteen kesään ...",
+          "url": "https://www.koillis-savo.fi/paikalliset/10080868",
+          "snippet": "27 henkilötyöpäivän hinnaksi tulee 31 000 euroa. Tuusniemi jatkaa kiinteistöveroselvitystään yhdeksänteen kesään"
+        },
+        {
+          "title": "Tuusniemi aikoo jatkaa kiinteistöveroselvitystä | Yle",
+          "url": "https://yle.fi/a/3-10661413",
+          "snippet": "Tuusniemen kunta aikoo jatkaa kiinteistöveroselvityksen teettämistä. Konsulttiyhtiön selvityksen mukaan osa kunnan rakennuskannasta puuttuu kiinteistörekisteristä, eivätkä kaikkien rekisterissä olevien kiinteistöjen tiedot ole ajan tasalla."
+        },
+        {
+          "title": "Tuusniemen karttapalvelu - Tuusniemi",
+          "url": "https://www.tuusniemi.fi/asuminen-ja-ymparisto/tuusniemen-karttapalvelu/",
+          "snippet": "Tuusniemen karttapalvelusta löydät helposti tietoa kunnan alueesta, kiinteistöistä, kaavoituksesta ja maankäytöstä. Karttapalvelussa voit tarkastella karttoja ja eri karttatasoja sekä hakea tietoja esimerkiksi osoitteen tai kiinteistötunnuksen perusteella. Karttapalvelu palvelee niin kuntalaisia, maanomistajia, rakentajia kuin muita Tuusniemen alueesta tietoa tarvitsevia."
+        },
+        {
+          "title": "Tarkista kiinteistösi verotustiedot - Veronmaksajain Keskusliitto ry",
+          "url": "https://www.veronmaksajat.fi/neuvot/henkiloverotus/asuminen-ja-auto/kiinteistovero/2016/tarkista-kiinteistosi-verotustiedot/",
+          "snippet": "Tarkista kiinteistösi verotustiedot Verohallinto lähettää kaikille, joille maksuunpannaan kiinteistöveroa, selvityksen kiinteistöverotuksen perusteena käytetyistä kiinteistöä. Tarkista ja korjaa tiedot."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat väittämää kiinteistöveroselvityksen jatkumisesta yhdeksänteen kesään sekä kustannuksia (27 työpäivää, 31 000 euroa).\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Lähde 3:ssa mainittu yksityiskohta siitä, että selvityksen taustalla on konsulttiyhtiön havainto puuttuvista tai vanhentuneista tiedoista kiinteistörekisterissä.\n4. **Lähteiden yhtenevyys:** Lähteet 2 ja 3 ovat täysin yhteneviä asian sisällön suhteen. Lähteet 1, 4 ja 5 ovat yleisluontoisia tietolähteitä (Verohallinto, karttapalvelu, VKL), jotka eivät liity suoraan Tuusniemen erityiseen selvitykseen, mutta käsittelevät kiinteistöveroja yleisesti.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen keskeiset faktat (kesto, hinta ja tarkoitus) löytyvät muista uutislähteistä."
+    }
+  }
+}

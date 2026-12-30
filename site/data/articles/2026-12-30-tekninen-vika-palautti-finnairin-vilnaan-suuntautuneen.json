@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-tekninen-vika-palautti-finnairin-vilnaan-suuntautuneen",
+  "title": "Tekninen vika palautti Finnairin Vilnaan suuntautuneen lennon Helsinkiin",
+  "summary": "Keskiviikkona Helsinki-Vantaalta kello 7.45 lähtenyt Finnairin lento Vilnaan kääntyi takaisin Suomeen teknisen syyn vuoksi. Kone kääntyi Latvian yllä noin kello 8.30 ja laskeutui Helsinkiin puoli kymmeneltä, sillä lentoyhtiöllä ei ole omaa huoltotoimintaa Liettuassa. Koneella oli 25 matkustajaa, ja tarkastusten sekä tankkauksen jälkeen lento jatkaa matkaansa kohti määränpäätään.",
+  "created_at": "2026-12-30T09:08:21Z",
+  "date": "2026-12-30",
+  "time": "10:30",
+  "published_at": "2026-12-30T10:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_16766d6a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292354148&src=rss",
+      "text": "Kotimaa\nKone oli jo lähellä määränpäätä, mutta kääntyi takaisin Suomeen – Finnair paljastaa syyn\nKone palasi takaisin Suomeen mukanaan 25 matkustajaa.\nFinnairin lento Helsinki-Vantaalta Liettuan Vilnaan kääntyi takaisin Suomeen keskiviikkona.\nLento lähti aamulla 7.45 ja sen oli määrä laskeutua Vilnaan 9.25. Lentotietoja seuraavan Flightradar-palvelun mukaan kone kääntyi takaisin Latvian yllä suunnilleen kello 8.30.\nPaluu johtui teknisestä syystä, Finnairilta kerrotaan. Kone palasi Suomeen, sillä Finnairilla ei ole omaa huoltotoimintaa Liettuassa.\nFlightradarin tietojen perusteella kone laskeutui Helsinki-Vantaalle suunnilleen puoli kymmeneltä. Varttia yli kymmenen kone on Helsingissä tarkastettavana ja tankattavana, minkä jälkeen se lähtee uudelleen kohti Vilnaa, Finnairilta kerrotaan.\nEpäonnisen koneen kyytiin nousi aamulla 25 matkustajaa.",
+      "original_title": "Kone oli jo lähellä määränpäätä, mutta kääntyi takaisin Suomeen – Finnair paljastaa syyn (Iltalehti)",
+      "file": "highfikotimaa_2026-12-30_16766d6a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tapahtumista, joka perustuu suoraan lähteisiin ja havaintoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tapahtumista, joka perustuu suoraan lähteisiin ja havaintoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnair",
+        "url": "https://en.wikipedia.org/wiki/Finnair"
+      },
+      {
+        "title": "Helsinki Airport",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Airport"
+      },
+      {
+        "title": "Vilnius",
+        "url": "https://en.wikipedia.org/wiki/Vilnius"
+      },
+      {
+        "title": "Flightradar24",
+        "url": "https://en.wikipedia.org/wiki/Flightradar24"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Finnairin lento Helsinki-Vantaalta Vilnaan kääntyi takaisin Suomeen keskiviikkona.",
+        "Koneessa oli 25 matkustajaa.",
+        "Lento lähti Helsingistä kello 7.45 ja kääntyi takaisin Latvian yllä noin kello 8.30.",
+        "Paluun syynä oli tekninen vika.",
+        "Kone laskeutui Helsinki-Vantaalle suunnilleen kello 9.30."
+      ],
+      "queries": [
+        "Finnair Helsinki Vilnius flight return technical fault",
+        "Finnair flight Helsinki Vilnius Wednesday technical issue"
+      ],
+      "results": [
+        {
+          "title": "Delayed or cancelled flights | Finnair",
+          "url": "https://www.finnair.com/en/flight-information/in-case-of-disruption",
+          "snippet": "If your flight is delayed, we will inform you about the delay and the new departure time via an SMS and/or email if we have your correct contact information. You can also find up-to-date flight information via the Finnair app, our travel updates page and on airport monitors. In case of a longer delay, we will offer you a service voucher for refreshments and/or a meal. To receive a voucher ..."
+        },
+        {
+          "title": "Finnair Flight to Vienna Returns to Helsinki Due to Technical Fault",
+          "url": "https://www.otsibotti.fi/2026/06/30/finnair-flight-to-vienna-returns-to-helsinki-due-to-technical-fault/",
+          "snippet": "A Finnair flight bound for Vienna made an unplanned return to Helsinki Airport on Tuesday morning after encountering a technical issue shortly after takeoff. The aircraft, which departed at 9:25 AM, turned back over southern Estonia and landed back in Helsinki at 10:15 AM. Finnair confirmed to Ilta-"
+        },
+        {
+          "title": "What to do if your flight is delayed or cancelled | Finnair",
+          "url": "https://www.finnair.com/en/flight-information/if-your-flight-gets-disrupted",
+          "snippet": "If your flight is delayed or cancelled, we'll notify you and guide you to the next step. Learn more about our support in flight disruptions."
+        },
+        {
+          "title": "Finnair cancels evening Helsinki-Vilnius flight amid airspace ... - DELFI",
+          "url": "https://www.delfi.lt/en/business/finnair-cancels-evening-helsinki-vilnius-flight-amid-airspace-closures-media-120182801",
+          "snippet": "Finnish airline Finnair is cancelling an evening flight between Helsinki and Vilnius, as Lithuania faces what it calls a hybrid attack from Belarus, including suspected smuggling ..."
+        },
+        {
+          "title": "Finnair Scraps Key Helsinki Flights To Berlin, Warsaw, Vilnius",
+          "url": "https://www.thetraveler.org/finnair-scraps-key-helsinki-flights-to-berlin-warsaw-vilnius/",
+          "snippet": "Finnair has cancelled five key flights from its Helsinki Vantaa hub to major European business destinations including Berlin, Warsaw and Vilnius, creating fresh disruption across the region's tightly timed travel network."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väitteitä tästä nimenomaisesta Vilnaan suuntautuneesta lennosta, joka olisi kääntynyt takaisin teknisestä syystä.\n2. **Ristiriidat:** Lähde 2 kertoo teknisestä paluusta, mutta kyseessä oli lento **Wieneen** (Vienna), ei Vilnaan. Lähde 4 ja 5 käsittelevät Vilna-lentojen **perumisia** (hybridihyökkäykset/verkostomuutokset), eivät kesken jäänyttä lentoa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse muita lähteissä esiintyviä syitä Vilna-lentojen häiriöihin (esim. hybridihyökkäykset).\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 3 ovat yleisiä ohjeita. Lähteet 2, 4 ja 5 käsittelevät eri tapahtumia (Wienin lento, peruutukset), eivätkä ne ole ristiriidassa keskenään, vaan kuvaavat eri tilanteita.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa epäluotettavalta tai se on sekoittanut kaksi eri tapahtumaa (Wienin tekninen vika ja Vilnan lennot). Annetut lähteet eivät vahvista artikkelin yksityiskohtia (matkustajamäärä, kellonajat, reitti), vaan viittaavat eri kohteisiin tai peruutuksiin."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-spacex-hakee-lupaa-lunarlink-satelliittiverkolle-nopean",
+  "title": "SpaceX hakee lupaa Lunarlink-satelliittiverkolle nopean nettiyhteyden viemiseksi Kuuhun",
+  "summary": "SpaceX on jättänyt Yhdysvaltain viestintävirasto FCC:lle hakemuksen Lunarlink-verkosta, joka koostuisi 605 satelliitista. Suunnitelman mukaan 288 satelliittia kiertäisi Kuuta palvellen sen pintaa ja 317 satelliittia sijoitettaisiin Maan ja Kuun välille varmistamaan yhteys Starship-aluksiin myös Kuun takapuolella. Viestiliikenne kulkisi laserilla Starlink-verkkoon, ja yksittäiset 2 500 kilon painoiset satelliitit toimisivat noin viisi vuotta. SpaceX uskoo verkon vauhdittavan ihmiskunnan paluuta Kuuhun, jota Nasa ja SpaceX tavoittelevat aikaisintaan vuodessa 2028.",
+  "created_at": "2026-12-30T09:18:13Z",
+  "date": "2026-12-30",
+  "time": "09:50",
+  "published_at": "2026-12-30T09:50:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-30_319d0687.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-30",
+      "time": "09:50",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3292344013&src=rss",
+      "text": "viihde /\nSpaceX haluaa nopean netin Kuuhun: 605 satelliittia pitäisi yhteyden myös Kuun taakse\nSpaceX on hakenut lupaa Lunarlink-verkolle, joka toisi nopean nettiyhteyden Kuun pinnalle ja sinne matkaaville aluksille. Verkkoon kuuluisi 605 satelliittia. Hintaa tai aloitusaikaa yhtiö ei ole kertonut.\nHakemus jätettiin maanantaina Yhdysvaltain viestintävirastolle FCC:lle. Satelliiteista 288 kiertäisi Kuuta ja palvelisi sen pinnalla olevia ihmisiä ja laitteita. Loput 317 sijoitettaisiin Maan ja Kuun väliseen avaruuteen pitämään yhteyttä Starshipiin ja muihin aluksiin.\nHuhtikuussa yhteys katkesi 40 minuutiksi\nKuun takaa ei saa suoraa radioyhteyttä Maahan. Huhtikuussa Artemis II -lennon miehistö oli noin 40 minuuttia tavoittamattomissa, kun Orion-alus kulki Kuun toisella puolella. Katko oli odotettu, ja yhteys palasi, kun alus tuli jälleen esiin.\nLunarlinkissä viesti kulkisi satelliitista toiseen. Suurin osa liikenteestä lähetettäisiin laserilla Maata kiertävään Starlink-verkkoon ja sieltä eteenpäin.\nYksi satelliitti painaisi 2 500 kiloa\nUseimmat Kuun satelliitit lentäisivät 300-1 800 kilometrin korkeudessa. Enintään kymmenen niistä kulkisi alempana ja ottaisi tarkkoja kuvia pinnasta. Kukin satelliitti painaisi noin 2 500 kiloa ja kestäisi viisi vuotta.\nOsa käytetyistä satelliiteista ohjattaisiin törmäämään hallitusti Kuuhun. Muut siirrettäisiin syrjäisille kiertoradoille tai kokonaan pois Maan ja Kuun läheisyydestä.\nSpaceX pyytää virastolta nopeaa päätöstä. Yhtiön mukaan verkko ”vauhdittaa ihmiskunnan laajamittaista paluuta Kuuhun”. Nasa ja SpaceX tavoittelevat seuraavaa miehitettyä kuulaskeutumista aikaisintaan vuodeksi 2028.\nNokia ehti Kuuhun ensin\nKuussa on jo kokeiltu mobiiliverkkoa, ja sen rakensi Nokia. Verkko matkusti sinne Intuitive Machinesin Athena-laskeutujassa maaliskuussa 2025.\nLaskeutuja päätyi huonoon asentoon, eivätkä aurinkopaneelit tuottaneet tarpeeksi sähköä. Nokian verkko käynnistyi ja toimi 25 minuuttia, mutta ensimmäinen matkapuhelu Kuussa jäi soittamatta. ”Avaruustutkimuksessa on suuria ja pieniä onnistumisia”, Nokian Bell Labsin johtaja Thierry Klein sanoi silloin.",
+      "original_title": "SpaceX haluaa nopean netin Kuuhun: 605 satelliittia pitäisi yhteyden myös Kuun taakse (Findance)",
+      "file": "highfiviihde_2026-12-30_319d0687.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti SpaceX:n tekemästä hakemuksesta ja teknisistä suunnitelmista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti SpaceX:n tekemästä hakemuksesta ja teknisistä suunnitelmista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "SpaceX",
+        "url": "https://en.wikipedia.org/wiki/SpaceX"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SpaceX on hakenut Yhdysvaltain viestintävirastolta (FCC) lupaa Lunarlink-verkolle.",
+        "Lunarlink-verkko koostuisi yhteensä 605 satelliitista, joista 288 kiertäisi Kuuta ja 317 sijaitsisi Maan ja Kuun välissä.",
+        "Yksittäisen satelliitin paino olisi noin 2 500 kiloa ja sen käyttöikä viisi vuotta.",
+        "Suurin osa satelliiteista lentäisi 300–1 800 kilometrin korkeudessa.",
+        "Nasa ja SpaceX tavoittelevat seuraavaa miehitettyä kuulaskeutumista aikaisintaan vuodelle 2028."
+      ],
+      "queries": [
+        "SpaceX FCC Lunarlink permit",
+        "SpaceX Lunarlink satellite constellation details",
+        "SpaceX Lunarlink satellite weight lifespan",
+        "SpaceX Lunarlink satellite orbit altitude",
+        "NASA SpaceX manned moon landing 2028"
+      ],
+      "results": [
+        {
+          "title": "SpaceX Lunarlink 605 Satellite for Cislunar Comms and ...",
+          "url": "https://www.nextbigfuture.com/2026/12/spacex-lunarlink-605-satellite-for-cislunar-comms-and-positioning.html",
+          "snippet": "1 day ago · SpaceX’s Lunarlink is a proposed 605-satellite NGSO constellation (filed Dec. 28, 2026, FCC SAT-LOA-20261228-00510) will be the communications backbone for the lunar surface, cislunar space, and Earth-Moon transit. It builds directly on Starlink technology."
+        },
+        {
+          "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and...",
+          "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space",
+          "snippet": "1 day ago · SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed connectivity to the lunar surface and to crews traveling between Earth and the Moon, a vital ..."
+        },
+        {
+          "title": "SpaceX Seeks FCC Approval for 605-Satellite Moon ...",
+          "url": "https://www.latintimes.com/spacex-fcc-approval-605-satellite-lunarlink-network-603664",
+          "snippet": "4 hours ago · SpaceX has asked the FCC to authorize Lunarlink, a proposed 605-satellite network designed to provide communications around the Moon and between Earth and lunar missions."
+        },
+        {
+          "title": "SpaceX seeks approval for 605-satellite Lunarlink network ...",
+          "url": "https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval",
+          "snippet": "9 hours ago · SpaceX seeks FCC approval for 605 Lunarlink satellites to provide communications across the Moon supporting future lunar missions."
+        },
+        {
+          "title": "SpaceX Files for Lunarlink Satellite Network to Connect t...",
+          "url": "https://x.com/i/trending/2137860562252148899",
+          "snippet": "SpaceX submitted an FCC application on December 28, 2026, for Lunarlink, a network of up to 605 satellites to deliver communications, navigation, and imaging across the lunar surface and Earth-Moon transit routes. It includes 288 satellites in lunar orbits for surface coverage and 317 in cislunar space, linking via lasers to the Starlink constellation, with each satellite weighing about 2,500 ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet tukevat väitteitä Lunarlink-verkon nimestä, 605 satelliitin kokonaismäärästä (288 Kuun kiertoradalla, 317 cislunaarisessa avaruudessa), FCC-hakemuksesta, laser-yhteyksistä Starlinkiin sekä satelliittien painosta (2 500 kg).\n2. **Ristiriidat:** Artikkelissa mainitaan Nokian verkon matkustaneen Kuuhun maaliskuussa **2025**, mikä on tulevaisuudessa. Lisäksi artikkelissa viitataan Artemis II -lennon yhteyskatkoon huhtikuussa, mutta Artemis II ei ole vielä lennetty (lento on suunniteltu myöhemmäksi).\n3. **Puutteet:** Lähteet mainitsevat, että verkko tarjoaa viestinnän lisäksi myös **navigointia ja kuvantamista**, mitä alkuperäinen artikkeli ei korosta riittävästi.\n4. **Lähteiden yhteneväisyys:** Verkkolähteet ovat keskenään erittäin yhteneviä ja vahvistavat SpaceX:n tekniset suunnitelmat.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava SpaceX:n suunnitelmien osalta, mutta sisältää vakavia aikajanoihin liittyviä virheitä (vuosiluvut 2025 ja Artemis II -lento). Nämä viittaavat huolimattomuuteen tai faktavirheisiin artikkelin loppuosassa.\n\n**Huomio:** Lähteissä mainittu hakemuspäivämäärä \"December 28, 2026\" vaikuttaa olevan virhe itse lähteissä, sillä uutiset on julkaistu nyt."
+    }
+  }
+}

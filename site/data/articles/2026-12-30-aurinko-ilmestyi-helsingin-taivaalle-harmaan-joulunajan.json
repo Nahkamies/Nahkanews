@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-aurinko-ilmestyi-helsingin-taivaalle-harmaan-joulunajan",
+  "title": "Aurinko ilmestyi Helsingin taivaalle harmaan joulunajan jälkeen",
+  "summary": "Harmaissa ja sateisissa merkeissä kulkenut joulunaika vaihtui keskiviikkona aurinkoiseen säähän Helsingissä. Ilta-Sanomat seurasi suoralla lähetyksellä aurinkoisia näkymiä pääkaupungista, erityisesti Vanhakaupungin alueelta, jossa aurinko näkyi pilvien takaa aamupäivällä.",
+  "created_at": "2026-12-30T09:07:23Z",
+  "date": "2026-12-30",
+  "time": "10:40",
+  "published_at": "2026-12-30T10:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_931bf51f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "10:40",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292357023&src=rss",
+      "text": "Kotimaa Suora lähetys: Aurinko paistaa! Harmaus on ohi – ainakin toistaiseksi. Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi Sulje Katariina Uusimaa 10:39 Joulunaika on sujunut harmaissa ja sateisissa merkeissä. Tänään keskiviikkona Helsingin taivaalle ilmestyi ilahduttava näky: aurinko! IS näyttää suoraa lähetystä aurinkoisesta pääkaupungista. Voit seurata lähetystä yllä olevasta videoikkunasta. Aurinko paistoi ja myös näkyi pilvien takaa keskiviikkona aamulla Helsingin Vanhassakaupungissa. Kuva: Antti Hämäläinen / IS Lue lisää kirjoittajalta Katariina Uusimaa Aiheeseen liittyvää Eurooppaan hirmuinen ennuste uudeksivuodeksi – näin käy Suomen Tällainen on vuodenvaihteen sää Seuraa ja lue artikkeliin liittyviä aiheita SääAurinkoHelsinki Jaa Facebook X Sähköposti Kopioi linkki Tallenna Kommentoi",
+      "original_title": "Suora lähetys: Aurinko paistaa! (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-30_931bf51f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti sääilmiöstä ja käynnissä olevasta suorasta lähetyksestä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti sääilmiöstä ja käynnissä olevasta suorasta lähetyksestä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ring IV",
+        "url": "https://en.wikipedia.org/wiki/Ring_IV"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      },
+      {
+        "title": "Ice hockey at the 2002 Winter Olympics – Men's tournament",
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey_at_the_2002_Winter_Olympics_%E2%80%93_Men%27s_tournament"
+      },
+      {
+        "title": "Saas",
+        "url": "https://en.wikipedia.org/wiki/Saas"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joulunaika on ollut harmaata ja sateista.",
+        "Keskiviikkona Helsingin taivaalle ilmestyi aurinko.",
+        "Aurinko paistoi ja näkyi pilvien takaa keskiviikkona aamulla Helsingin Vanhassakaupungissa."
+      ],
+      "queries": [
+        "Helsingin sää joulunaika",
+        "Helsingin sää keskiviikko aurinko",
+        "Vanhakaupunki Helsinki sää keskiviikko aamu"
+      ],
+      "results": [
+        {
+          "title": "Joulunaika - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/joulunaika",
+          "snippet": "Tapaninpäivänä sää lauhtui nopeasti aivan ennätystahtiin. Kun aamulla pakkasta oli vielä Helsingin keskustassa 24 ja Helsinki-Vantaalla 27 astetta, niin illalla ja iltayöstä lämpötila oli jo liki nolla-astetta."
+        },
+        {
+          "title": "Sää Helsinki 10 vrk - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Helsinki/10vrk",
+          "snippet": "Katso sää tänään, huomenna ja seuraavat 10 päivää: sääsymboli, vuorokauden ylin ja alin lämpötila, tuuli ja sademäärä."
+        },
+        {
+          "title": "Helsinki sää joulukuu 2026 | Sääennuste.com",
+          "url": "https://www.xn--sennuste-0zaa.com/europe/finland/southern-finland/helsinki?page=month&month=December",
+          "snippet": "Tarkista joulukuun 2026 sääennusteiden keskiarvo sijainnissa Helsinki, mukaanlukien lämpötilat ja sadepäivien määrä. Näe Helsinki päivittäinen sää joulukuusaa 2021 kalenteristamme."
+        },
+        {
+          "title": "Sää Helsinki - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/helsinki?forecast=daily;",
+          "snippet": "1 day ago · Sää helsinki - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        },
+        {
+          "title": "Joulun sää - Helsingin Uutiset",
+          "url": "https://www.helsinginuutiset.fi/aihe/joulun-saa",
+          "snippet": "Joulun sää – täältä löydät kaikki aiheeseen liittyvät juttumme."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Mikään artikkelin konkreettinen väite (aurinkoinen keskiviikko Helsingissä) ei saa suoraa tukea lähteistä. Lähde 1 mainitsee sään lauhtuneen Tapaninpäivänä, mikä on linjassa sään muutoksen kanssa, mutta ei vahvista auringonpaistetta.\n2. **Ristiriidassa olevat väittämät:** Suoria ristiriitoja ei löydy, sillä lähteet eivät anna tarkkaa säähavaintoa kyseiselle keskiviikolle.\n3. **Puuttuvat tiedot:** Lähteet (erityisesti Lähde 1) mainitsevat voimakkaat lämpötilan vaihtelut (pakkasesta nollaan), joita alkuperäinen artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yleisluontoisia sääpalveluita tai arkistoja, eivätkä ne tarjoa vertailukelpoista reaaliaikaista uutisointia samasta tapahtumasta. Lähde 3 on epäluotettava/outo, sillä se viittaa vuoteen 2026.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Artikkeli on luonteeltaan lyhyt, reaaliaikainen uutispätkä, kun taas lähteet ovat yleisiä sääsivustoja. Luotettavuutta ei voida todentaa, mutta se ei myöskään näyttäydy selkeänä valheuutisena; kyse on vain puutteellisesta vertailuaineistosta."
+    }
+  }
+}
