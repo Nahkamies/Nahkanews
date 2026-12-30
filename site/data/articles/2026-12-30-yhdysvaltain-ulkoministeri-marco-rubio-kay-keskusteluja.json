@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-yhdysvaltain-ulkoministeri-marco-rubio-kay-keskusteluja",
+  "title": "Yhdysvaltain ulkoministeri Marco Rubio käy keskusteluja Kuuban viranomaisten kanssa",
+  "summary": "Presidentti Donald Trump kertoi tiistaina Floridassa ulkoministeri Marco Rubion käyvän tiiviitä keskusteluja Kuuban viranomaisten kanssa Yhdysvaltojen vaatimusten esittämiseksi. Trump totesi maan kärsivällisyyden olevan rajallista, mutta ei tarkentanut keskustelukumppaneita tai vaatimusten sisältöä, eikä Rubio kommentoinut asiaa. Tilanne kiristyy, sillä Yhdysvallat iski maanantaina Havannassa sijaitsevaan väitettyyn droonitehtaaseen, ja Trump vihjasi Kuuban drooniteknologian saattavan olla peräisin Iranista.",
+  "created_at": "2026-12-30T04:03:37Z",
+  "date": "2026-12-30",
+  "time": "05:15",
+  "published_at": "2026-12-30T05:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_ade1fda4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "05:15",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292278476&src=rss",
+      "text": "Yhdysvaltain presidentti Donald Trumpin mukaan maan ulkoministeri Marco Rubio on käynyt keskusteluja Kuuban viranomaisten kanssa.\nTrump antoi kommenttinsa paikallista aikaa tiistaina Floridassa, jossa hän tapasi useita Latinalaisen Amerikan maiden johtajia.\nTrump sanoi Rubion käyvän keskusteluja kuubalaisten kanssa ”joka päivä ja tunti” esittääkseen Kuuballe Yhdysvaltojen vaatimuksia. Presidentti totesi myös, että Yhdysvaltojen kärsivällisyys Kuuban suhteen ei ole loputon.\nTrump ei tarkentanut, kenen kanssa Rubio käy keskusteluja. Myös Rubio kieltäytyi kertomasta toimittajille sitä, kenen kanssa hän keskustelee ja mitä Yhdysvallat Kuubalta vaatii.\nYhdysvallat iski maanantaina Kuuban pääkaupungissa Havannassa sijaitsevaan väitettyyn droonitehtaaseen. Trump vihjasi tiistaina Floridassa, että osa Kuuban droonien teknologiasta voisi olla Iranista.\nLähteet: Reuters, AP",
+      "original_title": "Trump: Ulkoministeri Rubio käy keskusteluja Kuuban viranomaisten kanssa (Yle)",
+      "file": "highfiulkomaat_2026-12-30_ade1fda4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista kommenteista ja tapahtumista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista kommenteista ja tapahtumista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Marco Rubio",
+        "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Havana (disambiguation)",
+        "url": "https://en.wikipedia.org/wiki/Havana_(disambiguation)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Marco Rubio on käynyt keskusteluja Kuuban viranomaisten kanssa.",
+        "Donald Trump tapasi tiistaina Floridassa useita Latinalaisen Amerikan maiden johtajia.",
+        "Yhdysvallat iski maanantaina Havannassa sijaitsevaan väitettyyn droonitehtaaseen.",
+        "Donald Trump vihjasi, että osa Kuuban droonien teknologiasta voisi olla peräisin Iranista."
+      ],
+      "queries": [
+        "Marco Rubio Cuba government talks",
+        "Donald Trump Florida Latin American leaders meeting",
+        "US strike Havana drone factory",
+        "Cuba drone technology Iran connection"
+      ],
+      "results": [
+        {
+          "title": "Trump: Rubio, Cuban government having 'extremely good talks' Trump ...",
+          "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+          "snippet": "President Trump said Tuesday that Secretary of State Marco Rubio is having \"extremely good talks\" with the Cuban government. \"I think I can say that he's having extremely good talks. We ..."
+        },
+        {
+          "title": "Marco Rubio says free Cuba won't come overnight, Trump teases regime ...",
+          "url": "https://www.foxnews.com/media/rubio-calls-cuba-failed-state-says-trump-administration-push-accelerate-change",
+          "snippet": "Marco Rubio said a free Cuba won't come overnight but the Trump administration will push to \"accelerate\" change as new sanctions hit five people and 11 groups tied to Cuba's economy."
+        },
+        {
+          "title": "What's driving Marco Rubio, mastermind behind US strike on Cuba ...",
+          "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba",
+          "snippet": "What's driving Marco Rubio, mastermind behind US strike on Cuba? US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana."
+        },
+        {
+          "title": "US open to Cuba talks on government change, Marco Rubio says - Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/us-says-open-talks-cuba-183420290.html",
+          "snippet": "Marco Rubio made comments after Trump called Cuba a 'failed state' at the UN, prompting Cuban delegation to walk out."
+        },
+        {
+          "title": "Marco Rubio offers Cubans discreet CIA partnership - The Hill",
+          "url": "https://thehill.com/homenews/administration/6169754-rubio-offers-cia-cuban-partnership/",
+          "snippet": "Secretary of State Marco Rubio offered Cubans a discreet CIA partnership opportunity in a Friday social media post, saying \"now is the time\" for those looking to \"create positive …"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet tukevat väitettä, että Trump on kommentoinut Rubion käyvän keskusteluja Kuuban kanssa (Lähde 1). Myös Yhdysvaltojen isku Kuubaan mainitaan (Lähde 3).\n\n**2. Ristiriidat:** Alkuperäinen artikkeli väittää Trumpin sanoneen keskusteluja käytävän ”joka päivä ja tunti”, kun taas Lähde 1 käyttää ilmausta ”erittäin hyviä keskusteluja” (extremely good talks).\n\n**3. Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat tiedot uusista pakotteista (Lähde 2), Trumpin UN-puheesta, jossa hän kutsui Kuubaa ”epäonnistuneeksi valtioksi” (Lähde 4), sekä Rubion ehdotuksesta CIA-kumppanuudesta (Lähde 5).\n\n**4. Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä; ne kuvaavat Trumpin ja Rubion kovaa linjaa Kuubaa kohtaan, vaikka painotukset vaihtelevat diplomaattisista keskusteluista sotilaallisiin iskuihin ja pakotteisiin.\n\n**5. Yleisarvio:** Alkuperäinen artikkeli on kohtalaisen luotettava perusfaktojen osalta, mutta se on hyvin tiivistetty ja jättää pois merkittävän määrän kontekstia (kuten pakotteet ja UN-tapahtumat), jotka löytyvät muista lähteistä. Se keskittyy vain yhteen uutistapahtumaan."
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-ohjeita-lemmikkien-ja-villielainten-huomioimiseen",
+  "title": "Ohjeita lemmikkien ja villieläinten huomioimiseen uudenvuoden ilotulitteiden aikana",
+  "summary": "Vuodenvaihteen ilotulitteiden pauke aiheuttaa eläimille voimakasta stressiä ja pelkoa. Lemmikkien turvallisuudentunnetta voidaan lisätä suunnittelemalla juhlintaa eläinten ehdoilla tai jättämällä omat raketit ampumatta. Sekä lemmikkien että villieläinten hyvinvoinnin turvaamiseksi kehotetaan noudattamaan viranomaisten asettamia sääntöjä ilotulitteiden käytöstä.",
+  "created_at": "2026-12-30T04:02:04Z",
+  "date": "2026-12-30",
+  "time": "06:00",
+  "published_at": "2026-12-30T06:00:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-30_77b625a1.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-30",
+      "time": "06:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292288893&src=rss",
+      "text": "Vuodenvaihteen ilotulitteiden pauke voi olla eläimille hyvin stressaavaa ja pelottavaa. Ota eläimet huomioon ja noudata viranomaisten asettamia sääntöjä uutena vuotena.\nLemmikkiperheissä turvallisuudentunnetta voi vahvistaa suunnittelemalla uudenvuoden juhlinnan lemmikin ehdoilla ja jättämällä omat raketit ampumatta.\nUutenavuotena raketteja ampuvat puolestaan voivat ottaa huomioon niin lemmikit kuin villieläimetkin noudattamalla viranomaisten asettamia sääntöjä ilotulitteiden käytöstä ja juhlinnasta.",
+      "original_title": "Rakettien pauke voi pelottaa – näin huomioit eläimet uudenvuodenaattona (MTV Uutiset)",
+      "file": "highfilifestyle_2026-12-30_77b625a1.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen opastus ja muistutus, joka antaa käytännön neuvoja eläinten huomioimiseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen opastus ja muistutus, joka antaa käytännön neuvoja eläinten huomioimiseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      },
+      {
+        "title": "Armi Aavikko",
+        "url": "https://en.wikipedia.org/wiki/Armi_Aavikko"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilotulitteiden pauke voi olla eläimille stressaavaa ja pelottavaa.",
+        "Viranomaiset ovat asettaneet sääntöjä ilotulitteiden käytöstä ja juhlinnasta."
+      ],
+      "queries": [
+        "ilotulitteiden vaikutus eläimiin stressi",
+        "ilotulitteiden käyttö säännöt ja rajoitukset"
+      ],
+      "results": [
+        {
+          "title": "Ilotulitus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Ilotulitus",
+          "snippet": "Koska ilotulitteiden käyttöaikaa ei läheskään aina noudateta, eläinten stressitila voi kestää useiden päivien ajan. Ilotulitteiden vaikutus ulottuu ulkona elävien luonnonvaraisten eläinten lisäksi myös tuotantoeläimiin."
+        },
+        {
+          "title": "Ilotulitteiden ja kovien äänien pelko vaikuttaa moniin ...",
+          "url": "https://loom24.ee/fi/news/ilutulestiku-ja-paukude-kartmine-puudutab-koerte-korval-ka-paljusid-teisi-liike",
+          "snippet": "1 day ago · Ilotulitteiden ja paukutuksen vaikutuksista eläimiin keskustellaan joka uudenvuodenaattona, mutta tutkijoiden käsitys äänien pelosta on tarkentunut merkittävästi viime vuosina. Tutkimukset osoittavat, että melun pelko on yleinen ongelma koirilla, kissoilla, kaneilla, linnuilla ja tuotantoeläimillä, ja että hermoston herkkyyden lisäksi se voi johtua myös piilevästä fyysisestä ..."
+        },
+        {
+          "title": "Ilotulitteet pelottavat eläimiä, kuluttajakäyttöä tarpeen ...",
+          "url": "https://www.elaintieto.fi/blogi/ilotulitteet-pelottavat-elaimia-kuluttajakayttoa-tarpeen-rajoittaa/",
+          "snippet": "Nov 2, 2023 · Ilotulitteiden melutason pienentäminen voi lievittää niiden aiheuttamia haittoja eläinten hyvinvoinnille. On tärkeää selvittää, millaisia ilotulitteita käyttämällä vähintään melusta aiheutuva haitta pienenisi nykyisestä."
+        },
+        {
+          "title": "Ministeriö selvitti ilotulitehaittoja – Annoimme lausunnon ...",
+          "url": "https://sey.fi/ministerio-selvitti-ilotulitehaittoja-annoimme-lausunnon-ilotulitteiden-vaikutuksista-elaimiin/",
+          "snippet": "Nov 24, 2023 · Ilotulitteiden käyttö ei käytännössä edes rajoitu muutamaan sallittuun tuntiin vuodessa. Haittaa eläimille aiheutuu huomattavasti pitkäkestoisemmin, kun kuluttajat käyttävät ilotulitteita myös kiellettyinä aikoina. Psyykkisen stressin lisäksi ilotulitteet altistavat eläimiä fyysisille vaurioille."
+        },
+        {
+          "title": "Lausunto työ- ja elinkeinoministeriölle ilotulitteista ...",
+          "url": "https://www.elaintieto.fi/wp-content/uploads/2023/10/Lausunto_ilotulitteet-ja-elainten-hyvinvointi.pdf",
+          "snippet": "Ilotulitukset aiheuttavat tarpeetonta kärsimystä lemmikki-, tuotanto- ja luonnonvaraisille eläimille. Tarpeettoman kärsimyksen aiheuttaminen on eläinten hyvinvointilain nojalla kielletty. Eläinten hyvinvointikeskus katsoo, että erityisesti ilotulitteiden kuluttajakäyttöä tulisi rajoittaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat vahvasti väitettä, että ilotulitteiden pauke on eläimille (lemmikit ja villieläimet) stressaavaa ja pelottavaa.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, mutta alkuperäinen artikkeli on sävyltään ohjeistava ja lempeä, kun taas lähteet korostavat ongelman vakavuutta ja sääntöjen rikkomista.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat lähteissä mainitut tuotantoeläimet, fyysiset vauriot, sääntöjen systemaattinen rikkominen (käyttö sallittujen aikojen ulkopuolella) sekä Eläinten hyvinvointikeskuksen vaatimus kuluttajakäytön rajoittamisesta.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat hyvin yhteneviä. Kaikki korostavat ilotulitteiden aiheuttamaa stressiä ja haittoja eri eläinryhmille.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta hyvin pintapuolinen. Se toimii enemmänkin käytännön muistutuksena kuin syvällisenä tiedonlähteenä. Se ei mainitse ilotulitteiden aiheuttamia vakavampia riskejä tai lainsäädännöllisiä näkökulmia, joita muut lähteet painottavat."
+    }
+  }
+}

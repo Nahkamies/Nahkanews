@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-saaennuste-vuodenvaihteeksi-etelassa-vesisateita-ja",
+  "title": "Sääennuste vuodenvaihteeksi: Etelässä vesisateita ja pohjoisessa lumisateita",
+  "summary": "Keskiviikon pakkaset vaikuttavat lämpötiloihin lähes koko maassa, ja maan keskiosissa sataa ajoittain lunta tai märkää lunta. Uudenvuodenaattona torstaina eteläosiin leviää lauhaa ilmaa sekä vesi- ja tihkusateita, jotka voimistuvat illalla tuulen lisääntyessä. Maan keskiosissa sataa paikoin lunta tai räntää ja Lapissa on pilvipoutaa, kunnes lumisateet saapuvat sinne uudenvuodenyönä. Uudenvuodenpäivänä sateet väistyvät etelä- ja keskiosissa, mutta Lapissa sataa lunta.",
+  "created_at": "2026-12-30T04:02:33Z",
+  "date": "2026-12-30",
+  "time": "05:30",
+  "published_at": "2026-12-30T05:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-30_e53ff1f6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-30",
+      "time": "05:30",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292282360&src=rss",
+      "text": "Yön pakkaset vaikuttavat keskiviikon lämpötiloihin lähes koko maassa. Päivällä lämpötila on suojan puolella lähinnä vain etelässä.\nPilvisyys on laajalti runsasta. Maan keskiosissa sataa ajoittain lunta tai märkää lunta. Etelä- ja länsirannikolla on osin aurinkoista.\nTorstaina uudenvuodenaattona virtaa lounaasta lauhaa ilmaa. Vesi- ja tihkusateita leviää maan eteläosiin.\nMaan keskiosissa sataa paikoin lunta tai räntää. Lapissa on enimmäkseen pilvipoutaa.\nIllalla leviää etelään runsaita vesisateita ja samalla tuuli voimistuu. Maan keskiosiin leviää hiljalleen lumisateita.\nLappiin lumisateet saapuvat vasta myöhemmin uudenvuodenyönä.\nUudenvuodenpäivänä sateet väistyvät maan etelä- ja keskiosissa. Lapissa sataa tuolloin lunta.",
+      "original_title": "Vettä ja tihkusateita etelässä vuodenvaihteessa (Yle)",
+      "file": "highfikotimaa_2026-12-30_e53ff1f6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Keywords Studios",
+        "url": "https://en.wikipedia.org/wiki/Keywords_Studios"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Keskiviikkona lämpötila on suojan puolella lähinnä vain Etelä-Suomessa.",
+        "Keskiviikkona maan keskiosissa sataa ajoittain lunta tai märkää lunta.",
+        "Torstaina vesi- ja tihkusateita leviää maan eteläosiin.",
+        "Torstai-illalla etelään leviää runsaita vesisateita ja tuuli voimistuu.",
+        "Uudenvuodenpäivänä Lapissa sataa lunta."
+      ],
+      "queries": [
+        "Sääennuste Etelä-Suomi keskiviikko",
+        "Sääennuste Keski-Suomi lumi keskiviikko",
+        "Sääennuste Etelä-Suomi torstai vesisateet",
+        "Sääennuste Etelä-Suomi torstai tuuli",
+        "Sääennuste Lappi uudenvuodenpäivä lumi"
+      ],
+      "results": [
+        {
+          "title": "Sääennusteet ja sadetutka – Yle",
+          "url": "https://yle.fi/saa",
+          "snippet": "4 hours ago · Keskiviikko kello 5, pilvistä. Lämpötila +3, tuntuu kuin −1. Tuuli lounaasta 2,8 metriä sekunnissa. Keskiviikko kello 6, pilvistä. Lämpötila +3, tuntuu kuin −0. Tuuli lännestä 2,7 metriä sekunnissa. Keskiviikko kello 7, pilvistä. Lämpötila +3, tuntuu kuin −0. Tuuli lännestä 2,9 metriä sekunnissa. Keskiviikko kello 8, pilvistä."
+        },
+        {
+          "title": "15 päivän sääennuste kohteelle Suomi | SpaceRef.com",
+          "url": "https://www.spaceref.com/sää/suomi/",
+          "snippet": "2 days ago · Sää kohteessa Suomi: 15 päivän sääennuste kohteelle Suomi. Lämpötila · Sademäärä · Tuuli. Sää muissa kaupungeissa."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Keskiviikkona sää on suuressa osassa maata pilvistä ja hajanaisia lumisateita tulee maan itä- ja pohjoisosassa. Etelä- ja länsirannikolla pilvipeite voi rakoilla päivän kuluessa. Lounaistuuli on maan etelä- ja keskiosassa heikkoa tai kohtalaista, pohjoisessa tuuli on heikkoa."
+        },
+        {
+          "title": "Sääkartta 1-3 vrk Helsinki - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Helsinki/map/fin13",
+          "snippet": "Suomen sää 1-3 vrk. Katso myös paikkakuntasi tarkempi sääennuste. Helsinki ja muut kaupungit Suomesta ja ulkomailta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteiden (erityisesti Lähde 4) mukaan keskiviikkona on laajalti pilvistä ja etelä- sekä länsirannikolla pilvipeite voi rakoilla (osin aurinkoista). Myös lumisateet maan pohjois- ja itäosissa tukevat artikkelin mainintaa lumisateista keskiosissa.\n2. **Ristiriidat:** Lähteissä ei ole mainintoja torstain tai uudenvuodenpäivän säästä, joten näitä väitteitä ei voida vahvistaa tai kumota.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse tarkkoja lämpötiloja tai tuulen nopeuksia, joita Lähde 1 ja 4 tarjoavat.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 4 ovat pääpiirteissään yhteneviä keskiviikon sään suhteen (pilvisyys). Lähteet 2, 3 ja 5 ovat vain yleisiä linkkejä ilman varsinaista säädataa.\n5. **Yleisarvio:** Artikkeli vaikuttaa uskottavalta sääennusteelta, ja sen keskiviikkoa koskevat tiedot täsmäävät Forecan (Lähde 4) ennusteen kanssa. Koska suurimmassa osassa lähteitä on vain yleislinkkejä, artikkelin pidempiaikaista ennustetta ei voida täysin varmentaa, mutta se noudattaa tyypillistä sääennusteen rakennetta.\n\n**Luotettavuus:** Kohtalainen/Hyvä (perustuen keskiviikon tietoihin)."
+    }
+  }
+}
