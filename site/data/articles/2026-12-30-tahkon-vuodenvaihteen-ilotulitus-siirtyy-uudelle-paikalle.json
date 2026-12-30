@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-tahkon-vuodenvaihteen-ilotulitus-siirtyy-uudelle-paikalle",
+  "title": "Tahkon vuodenvaihteen ilotulitus siirtyy uudelle paikalle",
+  "summary": "Tahkon perinteinen uuden vuoden ilotulitus järjestetään tänä vuonna uudessa sijainnissa, sillä tapahtumapaikka on siirtynyt tutusta Event Parkista Tahkon sillalle.",
+  "created_at": "2026-12-30T05:13:23Z",
+  "date": "2026-12-30",
+  "time": "04:00",
+  "published_at": "2026-12-30T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_01ecb239.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3292290165&src=rss",
+      "text": "Tahkon perinteinen vuodenvaihteen ilotulitus on vaihtunut uuteen paikkaan Tahkon ilotulitus siirtyy Event Parkista Tahkon sillalle. Minna-Liisa Mathalt Piia Kaipainen Tänään 6:00 Tänä vuonna Tahkolla uusi vuosi toivotetaan tervetulleeksi taas ilotulituksella, mutta paikka on vaihtunut tutusta Event Parkista Tahkon sillalle. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Tahkon perinteinen vuodenvaihteen ilotulitus on vaihtunut uuteen paikkaan (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-30_01ecb239.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote tapahtumapaikan muutoksesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote tapahtumapaikan muutoksesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Tahkovuori",
+        "url": "https://en.wikipedia.org/wiki/Tahkovuori"
+      },
+      {
+        "title": "Meadow Event Park",
+        "url": "https://en.wikipedia.org/wiki/Meadow_Event_Park"
+      },
+      {
+        "title": "Koillis-Savo",
+        "url": "https://en.wikipedia.org/wiki/Koillis-Savo"
+      },
+      {
+        "title": "Esa-Pekka Salonen",
+        "url": "https://en.wikipedia.org/wiki/Esa-Pekka_Salonen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tahkolla järjestetään vuodenvaihteen ilotulitus.",
+        "Ilotulituksen paikka on vaihtunut Event Parkista Tahkon sillalle."
+      ],
+      "queries": [
+        "Tahko vuodenvaihde ilotulitus",
+        "Tahko ilotulitus paikka Tahkon silta"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

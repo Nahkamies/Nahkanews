@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-pielaveden-ja-keiteleen-kansalaisopiston-nuorten",
+  "title": "Pielaveden ja Keiteleen kansalaisopiston nuorten näytelmäkurssi jatkuu kevääksi",
+  "summary": "Pielaveden ja Keiteleen kansalaisopiston nuorten näytelmäkurssi esitti marraskuussa Puustellin koululla Anne Jylhäsalmen käsikirjoittaman ja ohjaaman Joulun taika -näytelmän. Esityksestä järjestettiin sekä koululais- että yleisönäytökset, ja saatu positiivinen palaute kannustaa ryhmää jatkamaan toimintaa. Ohjaaja Jylhäsalmi suunnittelee parhaillaan uutta näytelmää kevätkaudelle.",
+  "created_at": "2026-12-30T05:12:17Z",
+  "date": "2026-12-30",
+  "time": "04:00",
+  "published_at": "2026-12-30T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_a52ed94d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3292290116&src=rss",
+      "text": "Kansalaisopiston nuorten näytelmäkurssi jatkuu\nKevään näytelmän aihe on jo pikku hiljaa muhimassa ohjaajan mielessä.\nPielaveden ja Keiteleen kansalaisopiston nuorten näytelmäkurssi viritteli katsojia joulutunnelmiin jo marraskuun puolella. Ryhmä esitti Anne Jylhäsalmen käsikirjoittaman ja ohjaaman näytelmän Joulun taika Puustellin koululla. Näytelmästä oli sekä koululais- että yleisönäytökset, ja Jylhäsalmen mukaan siitä on saatu hyvää palautetta. Se kannustaa myös jatkamaan, ja kevääksi onkin jo mietinnässä uusi näytelmä.\nVain tilaajille",
+      "original_title": "Kansalaisopiston nuorten näytelmäkurssi jatkuu (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-30_a52ed94d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Jukka Kuoppamäki",
+        "url": "https://en.wikipedia.org/wiki/Jukka_Kuoppam%C3%A4ki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pielaveden ja Keiteleen kansalaisopistolla on nuorten näytelmäkurssi.",
+        "Ryhmä esitti Anne Jylhäsalmen käsikirjoittaman ja ohjaaman näytelmän Joulun taika.",
+        "Näytelmä esitettiin Puustellin koululla.",
+        "Näytelmästä järjestettiin sekä koululais- että yleisönäytökset."
+      ],
+      "queries": [
+        "Pielaveden ja Keiteleen kansalaisopisto nuorten näytelmäkurssi",
+        "Anne Jylhäsalmi Joulun taika näytelmä",
+        "Joulun taika näytelmä Puustellin koulu"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
