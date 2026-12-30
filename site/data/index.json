@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T23:05:34Z",
-  "count": 3637,
+  "generated_at": "2026-12-30T00:03:15Z",
+  "count": 3641,
   "articles": [
+    {
+      "id": "2026-12-30-helsinki-tukholma-ja-koopenhamina-tayttavat-eu-n-vuoden",
+      "title": "Helsinki, Tukholma ja Kööpenhamina täyttävät EU:n vuoden 2030 ilmanlaatuvaatimukset jo nyt",
+      "summary": "Brittilehti The Guardian nostaa esiin Helsingin, Tukholman ja Kööpenhaminan puhtaan ilman, jotka ovat 40 Euroopan suurkaupungin vertailussa ainoat täyttävän EU:n vuonna 2030 voimaan tulevat raja-arvot. Helsingin ilmanlaatua ovat parantaneet kaukolämpöön siirtyminen, fossiilisten polttoaineiden vähentäminen, tiukentuneet päästövaatimukset sekä muiden maiden päästöjen lasku. Haasteina ovat edelleen talvinen katupöly ja puulämmityksen savu, minkä vuoksi Helsinki edistää kitkarenkaiden käyttöä ja siirtyy täyssähköisiin ajoneuvoihin. Ilmansaasteiden arvioidaan aiheuttavan EU:ssa noin 300 000 kuolemaa vuodessa.",
+      "date": "2026-12-30",
+      "time": "01:25",
+      "published_at": "2026-12-30T01:25:00",
+      "created_at": "2026-12-30T00:02:07Z",
+      "category": "Kotimaa",
+      "source_names": [
+        "Kotimaa"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-30-elizabeth-holmes-hakee-tuomionsa-kumoamista-uusilla",
+      "title": "Elizabeth Holmes hakee tuomionsa kumoamista uusilla todisteilla Theranos-petostapauksessa",
+      "summary": "Theranosin perustaja Elizabeth Holmes pyrkii kumoamaan petostuomionsa vedoten noin 28 miljoonan laboratoriodokumentin aineistoon, jonka väitetään osoittavan yhtiön verikoeteknologian olleen luotettavampaa kuin oikeudenkäynnissä esitettiin. Puolustus väittää aineiston horjuttavan näkemystä tietoisesta harhaanjohtamisesta, kun taas syyttäjät pitävät kyseessä vain aiemmin hylättyjen argumenttien uudelleenpakkaamisena. Liittovaltion tuomari Edward Davila on määrännyt uuden kuulemisen helmikuun 19. päivälle selvittääkseen, onko Holmes saanut oikeudenmukaisen oikeudenkäynnin. Holmes suorittaa tällä hetkellä Texasissa noin kymmenen vuoden vankeustuomiota ja voisi vapautua aikaisintaan vuonna 2030.",
+      "date": "2026-12-30",
+      "time": "01:06",
+      "published_at": "2026-12-30T01:06:00",
+      "created_at": "2026-12-30T00:02:39Z",
+      "category": "Ulkomaat",
+      "source_names": [
+        "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
     {
       "id": "2026-12-30-oulun-poliisilaitos-muistuttaa-ilotulitteiden-sallituista",
       "title": "Oulun poliisilaitos muistuttaa ilotulitteiden sallituista ampumisaikoihin liittyvistä säännöistä",
@@ -179,6 +209,36 @@
       "category": "Ulkomaat",
       "source_names": [
         "Ulkomaat"
+      ],
+      "source_count": 1,
+      "opinion_label": "UUTINEN"
+    },
+    {
+      "id": "2026-12-29-miilun-kolumni-pohtii-uudenvuoden-tilinpaatosta-ja",
+      "title": "Miilun kolumni pohtii uudenvuoden tilinpäätöstä ja poliittista todellisuutta",
+      "summary": "HighFi Pohjois-Savon tilaajille kirjoitetussa kolumnissa Miilu tarkastelee uudenvuodenaaton perinteistä henkistä tilinpäätöstä ja menneisyyden pohdintaa. Tekstissä kritisoidaan samalla poliittista todellisuutta ja vaalilupausten muuttumista.",
+      "date": "2026-12-29",
+      "time": "23:00",
+      "published_at": "2026-12-29T23:00:00",
+      "created_at": "2026-12-30T00:03:15Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
+      ],
+      "source_count": 1,
+      "opinion_label": "MIELIPIDE"
+    },
+    {
+      "id": "2026-12-29-aittokosken-ja-sonkakosken-vesiosuuskunnat-suunnittelevat",
+      "title": "Aittokosken ja Sonkakosken vesiosuuskunnat suunnittelevat liittymistä Sonkajärven Vesi Oy:hön",
+      "summary": "Sonkajärvellä sijaitsevat Aittokosken ja Sonkakosken vesiosuuskunnat harkitsevat yhdistymistä kunnalliseen vesiyhtiöön, Sonkajärven Vesi Oy:hön. Tarkoituksena on siirtää vesihuollon vastuu suuremmille hartioille.",
+      "date": "2026-12-29",
+      "time": "23:00",
+      "published_at": "2026-12-29T23:00:00",
+      "created_at": "2026-12-30T00:03:04Z",
+      "category": "Pohjois-Savo",
+      "source_names": [
+        "Pohjois-Savo"
       ],
       "source_count": 1,
       "opinion_label": "UUTINEN"

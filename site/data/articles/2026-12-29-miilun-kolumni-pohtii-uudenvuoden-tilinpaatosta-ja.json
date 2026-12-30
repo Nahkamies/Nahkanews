@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-miilun-kolumni-pohtii-uudenvuoden-tilinpaatosta-ja",
+  "title": "Miilun kolumni pohtii uudenvuoden tilinpäätöstä ja poliittista todellisuutta",
+  "summary": "HighFi Pohjois-Savon tilaajille kirjoitetussa kolumnissa Miilu tarkastelee uudenvuodenaaton perinteistä henkistä tilinpäätöstä ja menneisyyden pohdintaa. Tekstissä kritisoidaan samalla poliittista todellisuutta ja vaalilupausten muuttumista.",
+  "created_at": "2026-12-30T00:03:15Z",
+  "date": "2026-12-29",
+  "time": "23:00",
+  "published_at": "2026-12-29T23:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-29_1b9a09d8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-29",
+      "time": "23:00",
+      "url": "https://high.fi/rd.cfm?rid=1236&sid=3292219587&src=rss",
+      "text": "Kolumni Kohti neljättäkymmenettä kompastusta\nUudenvuodenaatto on suomalaisen henkisen tilinpäätöksen aikaa. \"Entäs jos?\" on lempileikkimme tietäen, ettei menneisyyttä voi muuttaa – toisin kuin vaalilupauksia ja poliittista todellisuutta\nVain tilaajille",
+      "original_title": "Kolumni | Kohti neljättäkymmenettä kompastusta (Miilu)",
+      "file": "highfipohjoissavo_2026-12-29_1b9a09d8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on otsikoitu nimenomaan kolumniksi ja se sisältää kirjoittajan henkilökohtaisia pohdintoja sekä kriittistä näkemystä poliittisesta todellisuudesta.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on otsikoitu nimenomaan kolumniksi ja se sisältää kirjoittajan henkilökohtaisia pohdintoja sekä kriittistä näkemystä poliittisesta todellisuudesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Keywords Studios",
+        "url": "https://en.wikipedia.org/wiki/Keywords_Studios"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Annettu teksti on kolumnin johdanto, joka koostuu pääosin mielipiteistä ja yleisluontoisista pohdinnoista. Tekstissä ei esitetä konkreettisia, todennettavissa olevia faktaväittämää."
+      ],
+      "queries": [
+        "Since the provided text states that there are no concrete, verifiable factual claims to extract, no search queries can be generated."
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
