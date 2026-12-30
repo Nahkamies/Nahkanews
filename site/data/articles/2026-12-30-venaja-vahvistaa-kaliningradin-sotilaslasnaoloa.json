@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-venaja-vahvistaa-kaliningradin-sotilaslasnaoloa",
+  "title": "Venäjä vahvistaa Kaliningradin sotilasläsnäoloa tuhansilla uusilla sotilailla",
+  "summary": "Naton kansainvälisen sotilasesikunnan kenraaliluutnantti Remigijus Baltrenas kertoi liettualaismedialle, että Venäjä aikoo lähettää jopa 4 000 sotilasta Kaliningradin alueelle, joka sijaitsee Puolan ja Liettuan välissä. Alueen sotilasvoimat ovat puolittuneet helmikuun 2022 Ukrainan hyökkäyksen jälkeen, ja tällä hetkellä siellä on alle kymmenentuhatta sotilasta. Vaikka Ukrainan viranomaiset ovat arvioineet vahvistusten määräksi jopa 40 000 sotilasta, Liettuan viranomaiset pitävät tätä arviota liioiteltuna.",
+  "created_at": "2026-12-30T17:06:10Z",
+  "date": "2026-12-30",
+  "time": "18:25",
+  "published_at": "2026-12-30T18:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_06d2fc15.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "18:25",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292481419&src=rss",
+      "text": "Venäjä aikoo lähettää jopa 4 000 sotilasta lisää Kaliningradin alueelle. Asiasta kertoi liettualaismedialle kenraaliluutnantti Remigijus Baltrenas Naton kansainvälisestä sotilasesikunnasta.\nHänen mukaansa Kaliningradissa on tällä hetkellä alle kymmenentuhatta venäläissotilasta. Joukkojen määrä siellä on puolittunut sen jälkeen, kun Venäjä hyökkäsi Ukrainaan helmikuussa 2022, hän sanoi.\nLue myös: Putin sai \"syyn\" vahvistaa Kaliningradia – taivaalla alkoi tapahtua\nVenäjälle kuuluva Kaliningradin alue sijaitsee Puolan ja Liettuan välissä.\nUkrainan viranomaiset väittivät äskettäin, että Venäjä olisi sijoittamassa jopa 40 000 sotilasta Kaliningradiin. Liettuan viranomaisten mukaan väite oli liioiteltu.",
+      "original_title": "Nato-lähde: Venäjä lähettää tuhansia sotilaita Kaliningradiin (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-30_06d2fc15.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Nato-lähteen antamia tietoja ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Nato-lähteen antamia tietoja ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Kaliningrad",
+        "url": "https://en.wikipedia.org/wiki/Kaliningrad"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä aikoo lähettää jopa 4 000 sotilasta lisää Kaliningradin alueelle.",
+        "Kaliningradissa on tällä hetkellä alle kymmenentuhatta venäläissotilasta.",
+        "Kaliningradin joukkojen määrä on puolittunut helmikuun 2022 jälkeen.",
+        "Ukrainan viranomaiset ovat väittäneet Venäjän sijoittavan Kaliningradiin jopa 40 000 sotilasta.",
+        "Kaliningradin alue sijaitsee Puolan ja Liettuan välissä."
+      ],
+      "queries": [
+        "Russia send 4000 additional troops Kaliningrad",
+        "current Russian troop strength Kaliningrad",
+        "Kaliningrad troop numbers since February 2022",
+        "Ukraine claims Russia 40000 troops Kaliningrad",
+        "Kaliningrad location Poland Lithuania"
+      ],
+      "results": [
+        {
+          "title": "Russia Preparing Combined Arms Force of Over 40,000 in ...",
+          "url": "https://thedefensepost.com/2026/12/11/russia-arms-force-kaliningrad/",
+          "snippet": "Dec 11, 2026 · Ukraine’s president has said Russia plans to form a new army of more than 40,000 troops in its Kaliningrad exclave, a buildup he compared to the Russian force increase in Crimea before the full-scale invasion."
+        },
+        {
+          "title": "Zelensky: Putin will deploy 40,000 troops to Kaliningrad",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/11/zelensky-putin-will-deploy-40k-troops-to-kaliningrad/",
+          "snippet": "Dec 11, 2026 · Zelensky: Putin will deploy 40,000 troops to Kaliningrad Russian leader has warned of plans to increase military presence in Baltic exclave bordering Nato territory 238 Gift this article free"
+        },
+        {
+          "title": "Russia to redeploy up to 4,000 troops to Kaliningrad | FMT",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/russia-to-redeploy-up-to-4-000-troops-to-kaliningrad",
+          "snippet": "17 hours ago · Russia will deploy up to 4,000 additional troops to its Kaliningrad exclave, General Remigijus Baltrenas, director general of Nato’s International Military Staff (IMS), told Lithuanian online ..."
+        },
+        {
+          "title": "Russia Will Deploy up to 4,000 Additional Troops in Its ...",
+          "url": "https://ground.news/article/russia-will-deploy-up-to-4-000-additional-troops-in-its-kaliningrad-exclave",
+          "snippet": "17 hours ago · According to a senior NATO military official, Moscow is preparing to increase its military strength in Kaliningrad, a decision that has been described as a strategic communication by the Kremlin."
+        },
+        {
+          "title": "Russia plans to form new army of over 40,000 troops in ...",
+          "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
+          "snippet": "Dec 10, 2026 · Russia is expanding its military presence in Kaliningrad Oblast and plans to establish a new combined arms army of more than 40,000 troops in the region, President Volodymyr Zelensky said on Dec. 10, citing Ukrainian military intelligence."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3 ja 4 tukevat väitettä, että Nato-lähde (kenraaliluutnantti Remigijus Baltrenas) arvioi Venäjän lähettävän jopa 4 000 sotilasta lisää Kaliningradiin. Lähteet 1, 2 ja 5 vahvistavat Ukrainan ja presidentti Zelenskyin väitteen 40 000 sotilaan sijoittamisesta.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Artikkeli esittää Naton ja Ukrainan arviot eri lukuina, mikä vastaa lähteiden antamaa tietoa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse, että Zelensky vertasi joukkojen kasvattamisesta Krimin tilanteeseen ennen vuoden 2022 hyökkäystä (Lähde 1). Se ei myöskään mainitse, että Naton mukaan kyseessä voi olla Kremlin strateginen viestintä (Lähde 4).\n4. **Lähteiden yhteneväisyys:** Lähteet ovat yhteneväisiä. Ne raportoivat samasta tilanteesta kahdesta eri näkökulmasta: Ukrainan tiedustelun korkeammasta arviosta (40 000) ja Naton maltillisemmasta arviosta (4 000).\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se välittää tarkasti eri tahojen (Nato vs. Ukraina) väliset erot arvioissa eikä tee liioiteltuja johtopäätöksiä."
+    }
+  }
+}
