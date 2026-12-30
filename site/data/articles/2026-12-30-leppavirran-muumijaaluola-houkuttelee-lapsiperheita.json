@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-leppavirran-muumijaaluola-houkuttelee-lapsiperheita",
+  "title": "Leppävirran muumijääluola houkuttelee lapsiperheitä joulun välipäivinä",
+  "summary": "Leppävirralla sijaitseva muumijääluola on vetänyt joulun ja uudenvuoden välipäivinä suurta yleisöä, ja tiistaihin mennessä vierailijoiden määrä oli jo 900. Alueen muumi-jääveistokset, liukumäet ja leikkipaikat tarjoavat talviaktiviteetteja lapsiperheille myös silloin, kun lunta on muualla vähän.",
+  "created_at": "2026-12-30T03:04:31Z",
+  "date": "2026-12-30",
+  "time": "02:00",
+  "published_at": "2026-12-30T02:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_66bc1f7f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "02:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292262311&src=rss",
+      "text": "Muualla ei ole lunta, mutta Leppävirralla pääsee mäkeen – muumiluola vetää lapsiperheitä\nLeppävirran muumijääluola vetää jälleen väkeä joulun välipäivinä. Kävijöitä oli tiistaihin mennessä jo 900, ja tuhannen vierailijan raja lähestyy. Lapsiperheitä saapuu nauttimaan talven riemuista kauempaakin.\nMuumi-jääveistokset ja niiden yhteyteen rakennetut liukumäet ja leikkipaikat vetävät väkeä joulun ja uudenvuoden välipäivinä Leppävirralle.\nVain tilaajille",
+      "original_title": "Muualla ei ole lunta, mutta Leppävirralla pääsee mäkeen – muumiluola vetää lapsiperheitä (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-30_66bc1f7f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ja kävijämääristä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti paikallisesta tapahtumasta ja kävijämääristä."
+    },
+    "wikipedia": [
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Leppävirralla on muumijääluola, jossa on jääveistoksia, liukumäkiä ja leikkipaikkoja.",
+        "Muumijääluolalla on ollut tiistaihin mennessä 900 kävijää."
+      ],
+      "queries": [
+        "Muumijääluola Leppävirta",
+        "Muumijääluola kävijämäärä"
+      ],
+      "results": [
+        {
+          "title": "Moomin Ice Cave | Vesileppis, Leppävirta",
+          "url": "https://www.icecave.fi/en/",
+          "snippet": "5 days ago · The Moomin Ice Cave in Leppävirta, located at Vesileppis, takes visitors on a magical journey inspired by Tove Jansson’s original comic strips. Crafted by some of the world’s finest sculptors, the crystal-clear natural ice has been transformed into beloved Moomin characters and enchanting landscapes that captivate visitors of all ages."
+        },
+        {
+          "title": "Muumi Jääluola, Leppävirta - huts.fi",
+          "url": "https://www.huts.fi/finland/north-savo/leppavirta/caves/muumi-jaaluola-leppavirta",
+          "snippet": "The Moomin Ice Cave is beneath Vesileppis at Vokkolantie 1 in Leppävirta, reached by a lift from the hotel reception about 30 metres down. It is around minus four degrees in the cave, so warm clothing is needed. The cave is open only part of the year, so check the opening times."
+        },
+        {
+          "title": "Muumi-jääluola | Ice Cave Vesileppis, Leppävirta",
+          "url": "https://www.icecave.fi/",
+          "snippet": "6 days ago · Vesileppiksen Muumi-jääluola Leppävirralla herättää Tove Janssonin sarjakuvien maailman henkiin taianomaisilla jääveistoksilla ja tarjoaa ikimuistoisia elämyksiä kaikenikäisille."
+        },
+        {
+          "title": "Muumit — jääluola ja vesiseikkailu| Leppävirta - Vesileppis",
+          "url": "https://www.vesileppis.fi/muumit/",
+          "snippet": "Leppävirralla on kaksi muumipaikkaa samassa talossa. Jäästä veistetty Muumi-jääluola kallion sisässä ja Muumi-Vesiseikkailu."
+        },
+        {
+          "title": "Muumi Jääluola | Visit Leppävirta",
+          "url": "https://visitleppavirta.fi/fi/palvelu/muumi-jääluola",
+          "snippet": "Muumi Jääluola aukea vuosittain Tapaninpäivänä ja on auki heinäkuun loppuun asti. Muumi Jääluola on nimensä mukaisesti kylmä; se sijaitsee Sport& Spa Vesileppiksen alla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Leppävirralla (Vesileppiksellä) on Muumi-jääluola, jossa on jääveistoksia ja joka houkuttelee vierailijoita.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt. Alkuperäinen artikkeli keskittyy ajankohtaiseen uutiseen (kävijämäärät joulun välipäivinä), kun taas lähteet ovat yleiskuvauksia kohteesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat käytännön tiedot: luola sijaitsee Vesileppiksen alla, sinne mennään hissillä, lämpötila on noin -4 astetta ja se on auki Tapaninpäivästä heinäkuun loppuun. Lähteet mainitsevat myös Muumi-Vesiseikkailun.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kuvaavat samaa kohdetta, sen sijaintia ja teemaa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta paikalliselta uutiselta. Se raportoi spesifejä, ajankohtaisia tietoja (kävijämäärät), joita yleiset esittelysivut eivät sisällä, mutta jotka sopivat loogisesti kohteeseen ja sen toimintakauteen."
+    }
+  }
+}

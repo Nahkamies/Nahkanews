@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-trump-kertoo-keskustelujen-kuuban-kanssa-sujuvan-hyvin",
+  "title": "Trump kertoo keskustelujen Kuuban kanssa sujuvan hyvin iskujen jälkeen",
+  "summary": "Presidentti Donald Trump ilmoitti tiistaina Mar-a-Lagon kartanossa, että Yhdysvaltojen ja Kuuban väliset keskustelut etenevät hyvin. Ulkoministeri Marco Rubio on käynyt päivittäisiä neuvotteluja kuubalaistahojen kanssa, mukaan lukien entisen presidentti Raúl Castron lapsenlapsen Raúl Guillermo Rodríguez Castron. Keskustelut seuraavat Yhdysvaltojen maanantaina tekemiä iskuja Havannan sotilasrakennuksiin ja telakkaan. Trump väittää Kuuban valmistaneen tehokkaita aseita, joiden teknologian epäillään olevan peräisin Iranista, vaikka asiantuntija Andreas Turunen on arvioinut julkaistujen kuvien perusteella kaluston olevan vaarattomampaa.",
+  "created_at": "2026-12-30T03:02:05Z",
+  "date": "2026-12-30",
+  "time": "04:55",
+  "published_at": "2026-12-30T04:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-30_698d5a75.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-30",
+      "time": "04:55",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292274473&src=rss",
+      "text": "Presidentti Donald Trump sanoi, että Yhdysvaltojen keskustelut Kuuban kanssa sujuvat hyvin.\nUlkoministeri Marco Rubio on Trumpin mukaan käynyt päivittäin keskusteluja kuubalaistahojen kanssa.\nThe New York Times kertoo Rubion puhuneen Kuuban entisen presidentin Raúl Castron lapsenlapsen kanssa.\nTrump väitti Kuuban valmistaneen tehokkaita aseita ja epäili teknologian olevan peräisin Iranista.\nYhdysvaltojen keskustelut Kuuban kanssa ovat sujuneet hyvin, maan presidentti Donald Trump sanoi tiistaina.\nTrump puhui asiasta Mar-a-Lagon kartanossa Floridassa, kertoo uutistoimisto AFP. Trump kertoi ulkoministeri Marco Rubion käyneen ”erittäin hyviä keskusteluja” useiden kuubalaistahojen kanssa.\n– Ulkoministeri Rubion tehtävänä on välittää ehtomme eteenpäin. Hän on käynyt keskusteluja päivittäin jatkuvasti, Trump sanoi.\nSekä Trump että Rubio eivät ole kommentoineet, keiden kanssa Rubio on mahdollisesti puhunut. The New York Times (NYT) sanoo Rubion puhuneen ainakin Kuuban entisen presidentin Raúl Castron lapsenlapsen Raúl Guillermo Rodríguez Castron kanssa. NYT kuvaili keskustelua lyhyeksi ja sisältököyhäksi.\nTrump vakuutteli jälleen tiistaina, että Kuuba valmisti Havannan telakalla ”erittäin tehokkaita” aseita. Yhdysvallat iski Havannassa sotilasrakennuksiin ja laivaston telakkaan maanantaina.\n– Osassa aseita oli uutta teknologiaa. Selvitämme, mistä se [teknologia] oli peräisin. Se saattoi olla Iranista, Trump sanoi.\nIsraelin tiedustelu kertoi viime vuonna Yhdysvalloille, että Iran olisi toimittanut hyökkäysdrooneja Kuubaan, uutisoi Reuters. Ei ole tiedossa, vaikuttivatko Israelin jakamat tiedot Yhdysvaltojen päätökseen iskeä Kuubaan.\nYhdysvaltojen väitteet Kuuban sotilaskalustosta ovat herättäneet kritiikkiä. Trumpin hallinto julkaisi esimerkiksi kuvia Kuuban kalustosta. Ilmasodankäyntiin erikoistunut tutkija Andreas Turunen arvioi Ilta-Sanomille, että kuvissa näkyvät miehittämättömät asejärjestelmät eivät vaikuta erityisen vaarallisilta.",
+      "original_title": "Trump: Keskustelut Kuuban kanssa sujuvat hyvin (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-30_698d5a75.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti presidentin puheista sekä muiden uutistoimistojen tiedoista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti presidentin puheista sekä muiden uutistoimistojen tiedoista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Kristin Kuuba",
+        "url": "https://en.wikipedia.org/wiki/Kristin_Kuuba"
+      },
+      {
+        "title": "Marco Rubio",
+        "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+      },
+      {
+        "title": "Raúl Castro",
+        "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+      },
+      {
+        "title": "Raúl Guillermo Rodríguez Castro",
+        "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Guillermo_Rodr%C3%ADguez_Castro"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump totesi, että Yhdysvaltojen keskustelut Kuuban kanssa sujuvat hyvin.",
+        "Marco Rubio on Trumpin mukaan käynyt päivittäisiä keskusteluja kuubalaistahojen kanssa.",
+        "The New York Times kertoo Rubion puhuneen Raúl Guillermo Rodríguez Castron kanssa.",
+        "Yhdysvallat iski maanantaina sotilasrakennuksiin ja laivaston telakkaan Havannassa.",
+        "Reuters uutisoi Israelin tiedustelun kertoneen Yhdysvalloille Iranin toimittaneen hyökkäysdrooneja Kuubaan."
+      ],
+      "queries": [
+        "Donald Trump US Cuba talks",
+        "Marco Rubio Cuba discussions",
+        "Marco Rubio Raúl Guillermo Rodríguez Castro",
+        "US military strikes Havana naval shipyard",
+        "Iran attack drones Cuba Israel intelligence"
+      ],
+      "results": [
+        {
+          "title": "Talks in Cuba stalled as US pushed for economic surrender",
+          "url": "https://www.usatoday.com/story/news/world/2026/12/14/trump-us-cuba-economy-surrender-exclusive/93191117007/",
+          "snippet": "Dec 14, 2026 · In the United States, Cuban-American leaders are planning for this long-awaited vision of a new Cuba, according to multiple Miami-based businessmen and people familiar with the matter."
+        },
+        {
+          "title": "Trump wanted Cuba's billions. When talks failed, he sent F-35s",
+          "url": "https://www.usatoday.com/story/news/world/2026/12/28/trump-cuba-airstrikes-secret-talks-economic-demands/93397804007/",
+          "snippet": "1 day ago · Secret talks collapsed after Cuba rejected U.S. demands for billions in assets. Then Trump sent F-35s."
+        },
+        {
+          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings ...",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "snippet": "2 days ago · Earlier on Sunday, the Caribbean Community (Caricom) offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust..."
+        },
+        {
+          "title": "Trump announces talks with Cuba following US attack as ...",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-announces-talks-cuba-following-184821925.html?fr=sycsrp_catchall",
+          "snippet": "1 day ago · United States President Donald Trump has said more talks with the Cuban leadership are planned after a US attack on targets in Cuba on Monday was widely condemned by the international community ..."
+        },
+        {
+          "title": "Trump says Cuba is ‘ready to talk’ following US military ...",
+          "url": "https://www.politico.com/news/2026/12/28/trump-says-cuba-is-ready-to-talk-following-u-s-military-strikes-01228210",
+          "snippet": "1 day ago · President Donald Trump told POLITICO in a telephone interview early Monday the Cuban regime is “ready to talk” following a U.S. attack on a military installation at the port of Havana."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat väitettä, että Trump on puhunut keskusteluista Kuuban kanssa Yhdysvaltojen tekemän hyökkäyksen (Havannan satama/sotilaskohteet) jälkeen.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää keskustelujen sujuvan \"hyvin\", mutta Lähde 2 kertoo salaisiin neuvotteluihin liittyneen romahduksen (\"collapsed\") ja Lähteiden 1 ja 2 mukaan neuvottelut ovat jumiutuneet tai epäonnistuneet taloudellisten vaatimusten vuoksi.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu kansainvälisen yhteisön laajamittainen tuomitseminen hyökkäyksestä (Lähde 4) sekä Karibian yhteisön (Caricom) tarjous toimia välittäjänä (Lähde 3).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä: kaikki viittaavat Yhdysvaltojen sotilaalliseen iskuun ja sen jälkeiseen jännitteiseen neuvottelutilanteeseen, vaikka näkemykset neuvottelujen onnistumisesta vaihtelevat.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Se antaa liian positiivisen kuvan neuvotteluista (\"sujuvat hyvin\") ja jättää mainitsematta neuvottelujen romahduksen ja kansainvälisen kritiikin. Lisäksi artikkeli sisältää yksityiskohtia (Marco Rubio, Raúl Castron lapsenlapsi, Iranin teknologia), joita annetut lähteet eivät vahvista tai kumoa."
+    }
+  }
+}
