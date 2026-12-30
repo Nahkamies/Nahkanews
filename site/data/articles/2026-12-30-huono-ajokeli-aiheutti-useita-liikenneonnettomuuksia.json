@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-huono-ajokeli-aiheutti-useita-liikenneonnettomuuksia",
+  "title": "Huono ajokeli aiheutti useita liikenneonnettomuuksia Kuopion moottoritiellä keskiviikkona",
+  "summary": "Sohjoiset tiet heikensivät ajokeliä Pohjois-Savossa keskiviikkaamuna, mikä johti kolmeen liikenneonnettomuuteen Kuopion moottoritiellä. Kello 5.30 auto ajautui kaiteeseen Päivärannan ja Kallansiltojen välillä ja kello 7.00 vastaava onnettomuus tapahtui Kellolahden rampin tuntumassa; kumpikaan ei aiheuttanut henkilövahinkoja, mutta ensimmäisessä autovaurio oli merkittävä. Kolmas onnettomuus raportoitiin kello 7.30 jälkeen Pitkälahden ja Jynkän rampien välille. Ilmatieteen laitos on varoittanut huonosta ajokelistä alueella keskiviikon iltapäivään saakka.",
+  "created_at": "2026-12-30T06:05:22Z",
+  "date": "2026-12-30",
+  "time": "07:30",
+  "published_at": "2026-12-30T07:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-30_288cb546.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-30",
+      "time": "07:30",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3292309441&src=rss",
+      "text": "Sohjoiset tiet ovat tehneet keskiviikkoaamun ajokelistä huonon Pohjois-Savossa. Kuopion moottoritiellä on sattunut aamun aikana kolme liikenneonnettomuutta.\nPuoli kuuden aikaan henkilöauto ajautui kaiteeseen Päivärannan ja Kallansiltojen välillä. Pelastuslaitokselta kerrotaan, että auto vaurioitui ajokelvottomaksi. Kello seitsemän aikaan henkilöauto ajautui kaiteeseen moottoritiellä Kellolahden rampin tuntumassa. Kummassakaan onnettomuudessa ei aiheutunut henkilövahinkoja.\nPuoli kahdeksan jälkeen Finntrafficin tieliikennekeskus kertoi liikenneonnettomuudesta moottoritiellä Pitkälahden ja Jynkän rampin välillä.\nIlmatieteen laitos on antanut Pohjois-Savoon varoituksen huonosta ajokelistä keskiviikon iltapäivään saakka.",
+      "original_title": "Ajokeli Pohjois-Savossa huono, Kuopion moottoritiellä autoja kaiteeseen (Yle)",
+      "file": "highfipohjoissavo_2026-12-30_288cb546.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisista liikenneonnettomuuksista ja säävaroituksesta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisista liikenneonnettomuuksista ja säävaroituksesta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "North Savo",
+        "url": "https://en.wikipedia.org/wiki/North_Savo"
+      },
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      },
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kuopion moottoritiellä sattui keskiviikkoaamuna kolme liikenneonnettomuutta.",
+        "Henkilöauto ajautui kaiteeseen Päivärannan ja Kallansiltojen välillä noin kello 5.30, ja auto vaurioitui ajokelvottomaksi.",
+        "Henkilöauto ajautui kaiteeseen Kellolahden rampin tuntumassa kello 7.00.",
+        "Liikenneonnettomuus sattui Pitkälahden ja Jynkän rampin välillä kello 7.30 jälkeen.",
+        "Ilmatieteen laitos antoi Pohjois-Savoon varoituksen huonosta ajokelistä keskiviikon iltapäivään saakka."
+      ],
+      "queries": [
+        "Kuopion moottoritie liikenneonnettomuudet keskiviikko",
+        "liikenneonnettomuus Päivärannan ja Kallansiltojen välillä",
+        "liikenneonnettomuus Kellolahden ramppi",
+        "liikenneonnettomuus Pitkälahden ja Jynkän rampin välillä",
+        "Ilmatieteen laitos Pohjois-Savo ajokelivaroitus"
+      ],
+      "results": [
+        {
+          "title": "Liikenneonnettomuus kasitiellä Rauman eteläisen liittymän ja ...",
+          "url": "https://www.ts.fi/a/6824833",
+          "snippet": "Nov 16, 2025 · Kasitiellä sunnuntaina iltapäivällä sattuneen liikenneonnettomuuden aiheuttama haitta liikenteelle on ohi. Kasitiellä Rauman eteläisen liittymän ja Rauman välillä sattui liikenneonnettomuus noin klo 16.10 sunnuntaina. Toinen ajokaista oli suljettu liikenteeltä noin tunnin ajan."
+        },
+        {
+          "title": "Ajokeli Pohjois-Savossa huono, Kuopion moottoritiellä autoja ...",
+          "url": "https://yle.fi/a/74-20264429",
+          "snippet": "6 hours ago · Puoli kuuden aikaan henkilöauto ajautui kaiteeseen Päivärannan ja Kallansiltojen välillä. Pelastuslaitokselta kerrotaan, että auto vaurioitui ajokelvottomaksi. Kello seitsemän aikaan henkilöauto ajautui kaiteeseen moottoritiellä Kellolahden rampin tuntumassa. Kummassakaan onnettomuudessa ei aiheutunut henkilövahinkoja."
+        },
+        {
+          "title": "ennakkotiedote | Weather cameras",
+          "url": "https://www.kelikamerat.info/en/halytyslista/kuopio-iisalmi/liikenneonnettomuus/1798606849",
+          "snippet": "Tie 5 välillä Kuopio - Iisalmi, Kuopio. Tarkempi paikka: Välillä Puijon liittymä - Päivärannan liittymä. Onnettomuus"
+        },
+        {
+          "title": "Tilannehuone.fi - Ajantasaiset tiedot pelastustoimen tehtävistä",
+          "url": "https://www.tilannehuone.fi/kysely.php",
+          "snippet": "Reaaliaikaista uutisointia pelastuslaitoksen hälytyksistä kuten tulipaloista, maastopaloista, liikenneonnettomuuksista ja muista onnettomuuksista"
+        },
+        {
+          "title": "Liikenneonnettomuudet ja kolarit tänään | 24h Hälytyslista",
+          "url": "https://halytyslista.fi/?tehtava=liikenneonnettomuus",
+          "snippet": "1 day ago · Yllä olevasta hälytyslistasta löydät pelastustoimen viimeisimmät hälytykset (esim. rakennuspalot, vesipelastustehtävät, liikenneonnettomuudet, maastopalot, palohälytykset ja vahingontorjuntatehtävät) reaaliajassa kaikkialta Suomesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 2 tukee lähes sanasta sanaan väitteitä kahdesta ensimmäisestä onnettomuudesta (Päiväranta–Kallansillat ja Kellolahden ramppi) sekä tiedon siitä, ettei henkilövahinkoja aiheutunut. Lähde 3 vahvistaa onnettomuuden tapahtuneen Kuopion alueella.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja alkuperäisen artikkelin kanssa.\n3. **Puutteet:** Muut lähteet eivät vahvista kolmatta onnettomuutta (Pitkälahden ja Jynkän välillä) eivätkä Ilmatieteen laitoksen varoitusta. Lähde 1 käsittelee täysin eri tapahtumaa Raumassa.\n4. **Yhtenevyys:** Lähteet 2 ja 3 ovat yhteneviä. Lähteet 1, 4 ja 5 ovat epärelevantteja, sillä ne käsittelevät joko eri paikkakuntaa tai ovat yleisiä tietopalveluita.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta. Sen keskeisimmät tiedot on vahvistettu lähteessä 2, joka näyttää olevan sama uutinen tai sen lähde. Muut lähteet eivät tarjoa riittävästi tietoa kaikkien yksityiskohtien varmentamiseen, mutta mitään väitettä ei ole kumottu."
+    }
+  }
+}
