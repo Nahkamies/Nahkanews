@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-leppavirran-ajankohtaisia-puheenaiheita-vuoden-2026-aikana",
+  "title": "Leppävirran ajankohtaisia puheenaiheita vuoden 2026 aikana",
+  "summary": "Antti Ahon artikkeli käy läpi Leppävirrällä vuoden 2026 aikana esiin nousseita keskustelunaiheita, joihin kuuluvat muun muassa Viitostie, Vesileppis ja vuodeosasto. Lisäksi jutussa käsitellään Soisalon koulua, uutta yläkoulua sekä Harjulan ja Unnukkaan liittyviä asioita.",
+  "created_at": "2026-12-31T03:02:26Z",
+  "date": "2026-12-31",
+  "time": "02:00",
+  "published_at": "2026-12-31T02:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_7e8d173a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "02:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292633313&src=rss",
+      "text": "Viitostie, Vesileppis, vuodeosasto – tässä olivat vuoden 2026 puheenaiheet Elokuussa Nikkilänmäen etäläpuolella näytti tältä. Maisema on sen jälkeen muuttunut. Antti Aho Leppävirralla riitti keskustelua myös Soisalon koulusta, uudesta yläkoulusta, Harjulasta ja Unnukasta. Antti Aho Tänään 4:00 Mitä on tapahtunut Leppävirralla vuoden 2026 aikana? Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Viitostie, Vesileppis, vuodeosasto – tässä olivat vuoden 2026 puheenaiheet (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-31_7e8d173a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti tarkastelee tulevaisuuden näkymiä ja puheenaiheita tulkitsevasta näkökulmasta, mikä viittaa taustoittavaan katsaukseen pelkän uutisoinnin sijaan.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti tarkastelee tulevaisuuden näkymiä ja puheenaiheita tulkitsevasta näkökulmasta, mikä viittaa taustoittavaan katsaukseen pelkän uutisoinnin sijaan."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish national road 5",
+        "url": "https://en.wikipedia.org/wiki/Finnish_national_road_5"
+      },
+      {
+        "title": "Moomin theme parks and displays",
+        "url": "https://en.wikipedia.org/wiki/Moomin_theme_parks_and_displays"
+      },
+      {
+        "title": "Kalevala: The Story of Kullervo",
+        "url": "https://en.wikipedia.org/wiki/Kalevala%3A_The_Story_of_Kullervo"
+      },
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      },
+      {
+        "title": "Harjula",
+        "url": "https://en.wikipedia.org/wiki/Harjula"
+      },
+      {
+        "title": "Unnukka",
+        "url": "https://en.wikipedia.org/wiki/Unnukka"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Annettu teksti on maksumuurin takana oleva tiivistelmä, joka ei sisällä konkreettisia, todennettavissa olevia väittämiä, vaan ainoastaan mainintoja aiheista, joista artikkelissa keskustellaan. Tekstistä ei käy ilmi, mitä näistä aiheista on väitetty."
+      ],
+      "queries": [
+        "Since the provided text states that there are no concrete, verifiable claims—only mentions of general topics—there are no specific assertions to turn into search queries.",
+        "However, if you provide the actual topics mentioned in the summary, I can generate queries for those. Based on the text provided, there is nothing to search for."
+      ],
+      "results": [
+        {
+          "title": "Wikipedia:Verifiability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wikipedia:Verifiability",
+          "snippet": "In the English Wikipedia, verifiability means that people can check that facts or claims correspond to reliable sources. Wikipedia's content is determined by published information rather than editors' beliefs, experiences, or previously unpublished ideas or information."
+        },
+        {
+          "title": "Claim Evaluation Guidelines | PDF | Parody | Medicare (United ...",
+          "url": "https://www.scribd.com/document/660811488/CR-Claims-Experiment-Task-2-Guidelines-V-lf",
+          "snippet": "It describes a multi-question process for identifying the central claim of a document, evaluating suggested claims, searching for evidence, and assessing the trustworthiness and accuracy of claims and evidence."
+        },
+        {
+          "title": "V S : Evaluating the factuality of veriable claims in long ...",
+          "url": "https://aclanthology.org/2024.findings-emnlp.552.pdf",
+          "snippet": "Detecting factual errors in a long-form text at once is hard (Li et al., 2023). Decomposing a piece of long-form text into shorter sentences or search queries for factuality evaluation is commonly implemented in previous works (Kamoi et al., 2023; Gao et al., 2023; Wang et al., 2023; Min et al., 2023; Chern et al., 202"
+        },
+        {
+          "title": "Evidence – The Writing Center",
+          "url": "https://writingcenter.unc.edu/tips-and-tools/evidence/",
+          "snippet": "Use one color to highlight general assertions. These will typically be the topic sentences in your paper. Next, use another color to highlight the specific evidence you provide for each assertion (including quotations, paraphrased or summarized material, statistics, examples, and your own ideas)."
+        },
+        {
+          "title": "Towards Effective Extraction and Evaluation of Factual Claims",
+          "url": "https://aclanthology.org/2025.acl-long.348.pdf",
+          "snippet": "Coverage means that extracted claims should capture the verifiable information in the source text without explicitly including the unverifiable information. We discuss a novel approach to evaluating coverage in § 2.2."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea lähteistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä ne käsittelevät eri aiheita.\n3. **Puutteet:** Alkuperäinen artikkeli käsittelee paikallisia asioita Leppävirralla, kun taas lähteet käsittelevät akateemisia ja teknisiä menetelmiä faktantarkistukseen, verifiointiin ja todisteiden käyttöön.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki liittyvät tiedon oikeellisuuden arviointiin ja metodologiseen tarkasteluun.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella todentaa. Annetut lähteet eivät ole uutislähteitä vaan ohjeistuksia faktantarkistukseen, joten ne eivät tarjoa faktatietoa artikkelin väittämistä. Lisäksi alkuperäinen teksti vaikuttaa olevan maksumuurin takana oleva katkelma, ja siinä on hämmentävä aikamuoto (\"Mitä on tapahtunut vuoden 2026 aikana?\"), mikä viittaa joko kirjoitusvirheeseen tai spekulatiiviseen sisältöön. Luotettavuutta ei voida vahvistaa."
+    }
+  }
+}
