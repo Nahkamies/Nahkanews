@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-generatiivinen-tekoaly-kasvattaa-steam-pelikaupan",
+  "title": "Generatiivinen tekoäly kasvattaa Steam-pelikaupan julkaisumääriä ja herättää pelaajien vastustusta",
+  "summary": "Steam-pelikauppaan on julkaistu tänä vuonna yli 35 000 peliä, mikä johtuu pitkälti generatiivisen tekoälyn käytöstä pelikehityksessä. Game Rantin mukaan jopa 60 prosenttia lyhyen ajan sisällä julkaistuista peleistä on hyödyntäneet tekoälyä, mikä on nopeuttanut tuotantoa sekä suurissa studioissa että indie-kehittäjien keskuudessa. Ilmiö on herättänyt keskustelua työpaikkojen katoamisesta ja pelien laadusta, ja tutkimusten mukaan pelaajat suhtautuvat tekoälypohjaisiin peleihin negatiivisesti.",
+  "created_at": "2026-12-31T17:10:41Z",
+  "date": "2026-12-31",
+  "time": "18:00",
+  "published_at": "2026-12-31T18:00:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-31_d399a1e4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-31",
+      "time": "18:00",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3292847465&src=rss",
+      "text": "Steam hukkuu tekoälyroskaan – tuoreet luvut paljastavat tilanteen\nGeneratiivisen tekoälyn käyttäminen pelikehityksessä nopeuttaa luomistyötä huomattavan paljon.\nValven omistama Steam-pelikauppa on viime aikoina täyttynyt peleistä, sillä sinne lisättiin lähes 400 peliä vain kahden päivän aikana. Jopa 60 prosenttia näiden pelien kehittäjistä on ilmoittanut, että niiden teossa on käytetty generatiivista tekoälyä, Game Rant -sivusto on uutisoinut.\nTekoälyn käyttäminen pelikehityksessä on todella vaikea aihe pelaayhteisössä. Jotkut kehittäjät ja studiot ovat puolustelleet sen käyttöä, toiset ovat puolestaan esittäneet huolensa työpaikkojensa puolesta ja siitä, että tekoälypohjaiset pelit ovat sieluttomia.\nIsojen pelistudioiden lisäksi myös pienemmät indie-kehittäjät ovat ottaneet tekoälyn mukaan pelien luomiseen, jonka takia pelejä julkaistaan nykyään niin kovaan tahtiin.\nSteamissa on tänä vuonna julkaistu yli 35 000 peliä, joka johtuu pitkälti tekoälyn käyttämisestä pelikehityksessä.\nTuoreen tutkimuksen mukaan Steamia käyttävät pelaajat eivät pidä tekoälyllä luoduista peleistä, ja monet niistä saavat negatiivisia arvioita kyseenalaisen teknologian käyttämisen takia.",
+      "original_title": "Steam hukkuu tekoälyroskaan – tuoreet luvut paljastavat tilanteen (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-31_d399a1e4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Artikkeli yhdistää faktapohjaisia lukuja toimittajan tulkintaan ja arvottavaan sanastoon, kuten termiin \"tekoälyroska\".",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Artikkeli yhdistää faktapohjaisia lukuja toimittajan tulkintaan ja arvottavaan sanastoon, kuten termiin \"tekoälyroska\"."
+    },
+    "wikipedia": [
+      {
+        "title": "Steam",
+        "url": "https://en.wikipedia.org/wiki/Steam"
+      },
+      {
+        "title": "Valve",
+        "url": "https://en.wikipedia.org/wiki/Valve"
+      },
+      {
+        "title": "Game Rant",
+        "url": "https://en.wikipedia.org/wiki/Game_Rant"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Steam-pelikauppaan lisättiin lähes 400 peliä kahden päivän aikana.",
+        "60 prosenttia näiden pelien kehittäjistä on ilmoittanut käyttäneensä generatiivista tekoälyä.",
+        "Steamissa on julkaistu tänä vuonna yli 35 000 peliä.",
+        "Game Rant -sivusto on uutisoinut tekoälyn käytöstä Steam-pelien kehityksessä.",
+        "Tutkimuksen mukaan Steam-pelaajat eivät pidä tekoälyllä luoduista peleistä ja monet niistä saavat negatiivisia arvioita."
+      ],
+      "queries": [
+        "Steam 400 new games two days",
+        "Steam games generative AI developer percentage",
+        "total games released on Steam 2024",
+        "Game Rant AI in Steam game development",
+        "Steam player reviews AI generated games"
+      ],
+      "results": [
+        {
+          "title": "Steam Adds Nearly 400 New Games In 2 Days, Over 65% Disclose ...",
+          "url": "https://gamerant.com/steam-adds-400-games-2-days-65-percent-ai/",
+          "snippet": "8 hours ago · Steam is being flooded with games during the period when new additions typically slow down, with nearly 400 games being added to the PC store over the course of just two days. Amid complaints of ..."
+        },
+        {
+          "title": "Steam AI Games: 400 New Releases in 2 Days, 65% Use AI",
+          "url": "https://www.analyticsinsight.net/news/steam-ai-games-400-new-releases-in-2-days-65-use-ai",
+          "snippet": "17 hours ago · Steam saw a sharp rise in new game releases, with AI use reported in a large share of recent additions. The platform added nearly 400 games over a two-and-a-half-day period in late December 2026. The figure reflects how frequently game developers are using artificial intelligence during game production. The rise in AI-related game releases on Steam raises questions about content quality, game ..."
+        },
+        {
+          "title": "New On Steam",
+          "url": "https://store.steampowered.com/explore/new/",
+          "snippet": "Discover the latest game releases on Steam and explore a variety of genres, from indie to AAA titles."
+        },
+        {
+          "title": "Recent Steam Releases · SteamDB",
+          "url": "https://steamdb.info/upcoming/?lastweek",
+          "snippet": "6 days ago · Releases on Steam for the past 7 days 100 products match your filters Browse games released on Steam in the past week. See new releases with prices, discounts, and player counts. Filters: ≥ 25 Dec 2026, ≤ 31 Dec 2026"
+        },
+        {
+          "title": "CHARTS OVERVIEW - Steam",
+          "url": "https://store.steampowered.com/charts/topnewreleases/",
+          "snippet": "A look back at the year's top sellers, best new releases, most played games, and more!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:**\nLähteet 1 ja 2 tukevat väitettä siitä, että Steamiin lisättiin lähes 400 peliä lyhyessä ajassa (2–2,5 vrk) ja että merkittävä osa kehittäjistä ilmoitti käyttäneensä tekoälyä.\n\n**2. Ristiriidat:**\nAlkuperäinen artikkeli väittää tekoälyn osuudeksi 60 %, kun taas lähteet 1 ja 2 mainitsevat yli 65 %. Lisäksi lähteissä mainittu ajankohta (loppuvuosi 2026) viittaa tulevaisuuteen, mikä tekee tiedosta epäuskottavaa tai viittaa kirjoitusvirheeseen lähteissä.\n\n**3. Puuttuvat tiedot:**\nAlkuperäinen artikkeli väittää, että Steamissa on julkaistu yli 35 000 peliä tänä vuonna ja että pelaajat hylkäävät tekoälypelit. Näille väitteille ei löydy tukea annetuista lähteistä.\n\n**4. Lähteiden yhtenevyys:**\nLähteet 1 ja 2 ovat keskenään yhteneviä ja kertovat samasta ilmiöstä. Lähteet 3, 4 ja 5 ovat yleisiä tietosivuja, jotka eivät vahvista tai kumoa uutisen yksityiskohtia.\n\n**5. Yleisarvio:**\nArtikkeli on **osittain luotettava**, mutta se sisältää vahvoja tulkintoja ja väitteitä (kuten 35 000 pelin määrä ja pelaajien reaktiot), joita annetut lähteet eivät vahvista. Artikkeli yhdistää faktat (pelimäärän kasvu) ja mielipiteet (sieluttomuus) tavalla, joka saa tilanteen vaikuttamaan yksiselitteisemmältä kuin mitä data osoittaa."
+    }
+  }
+}

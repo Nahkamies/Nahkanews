@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-rivitaloasunto-tuhoutui-tulipalossa-seinajoen-joupissa",
+  "title": "Rivitaloasunto tuhoutui tulipalossa Seinäjoen Joupissa",
+  "summary": "Etelä-Pohjanmaan pelastuslaitos sammutti alkuillasta rivitaloasunnossa syttyneen palon Seinäjoen Joupissa. Palo tuhosi yhden asunnon täysin, ja kolme muuta kahdeksan asunnon talossa sijaitsevista asunnoista jäivät savuvaurioiden vuoksi toistaiseksi asuinkelvottomiksi. Henkilövahinkoja ei aiheutunut, sillä asukas ei ollut paikalla palon syttyessä. Päivystävä päällikkö Juha Turkulaisen mukaan rakenteet pitivät hyvin, mikä esti palon nopean leviämisen. Palon syttymissyytä tutkitaan.",
+  "created_at": "2026-12-31T17:06:25Z",
+  "date": "2026-12-31",
+  "time": "18:20",
+  "published_at": "2026-12-31T18:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_8f90ad8d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "18:20",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292851840&src=rss",
+      "text": "Etelä-Pohjanmaan pelastuslaitos sammutti alkuillasta rivitaloasunnossa roihahtaneen palon Seinäjoen Joupissa.\nAsukas ei ollut palon syttyessä paikalla, eikä tilanteessa aiheutunut henkilövahinkoja.\nTalossa on yhteensä kahdeksan asuntoa. Tuhoutuneen asunnon lisäksi kolme niistä on savuvaurioiden takia toistaiseksi asuinkelvottomia.\nAsunto, jossa palo syttyi, tuhoutui täysin. Pelastuslaitoksen saapuessa paikalle näkyvissä oli jo liekkejä, kertoo päivystävä päällikkö Juha Turkulainen.\n– Rakenteet pitivät kuitenkin hyvin. Palo ei päässyt nopeasti leviämään, vaikka oli merkkejä siitä, että siellä oli jo jonkun aikaa palanut, kertoo Turkulainen.\nSyttymissyytä tutkitaan.",
+      "original_title": "Tuli tuhosi rivitaloasunnon Seinäjoen Joupissa (Yle)",
+      "file": "highfikotimaa_2026-12-31_8f90ad8d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu pelastuslaitoksen antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumasta, joka perustuu pelastuslaitoksen antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Seinäjoki",
+        "url": "https://en.wikipedia.org/wiki/Sein%C3%A4joki"
+      },
+      {
+        "title": "List of Finnish supercentenarians",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_supercentenarians"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Etelä-Pohjanmaan pelastuslaitos sammutti rivitaloasunnon palon Seinäjoen Joupissa.",
+        "Palon syttyessä asukas ei ollut paikalla, eikä henkilövahinkoja aiheutunut.",
+        "Yksi asunto tuhoutui täysin ja kolme muuta asuntoa ovat savuvaurioiden vuoksi asuinkelvottomia.",
+        "Talossa on yhteensä kahdeksan asuntoa.",
+        "Palon syttymissyytä tutkitaan."
+      ],
+      "queries": [
+        "Seinäjoki Jouppi rivitalopalo Etelä-Pohjanmaan pelastuslaitos",
+        "Jouppi rivitalopalo syttymissyy tutkinta"
+      ],
+      "results": [
+        {
+          "title": "Jouppi (Seinäjoki) – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Jouppi_(Seinäjoki)",
+          "snippet": "Jouppi on yksi Seinäjoen lähiöistä. Kaupunginosa sijaitsee noin kolmen kilometrin päässä kaupungin ydinkeskustasta ja kuuluu Läntiseen suuralueeseen, jonka Seinäjoki erottaa kantakaupungista. [2][3] Joupissa on kerros -, rivi - ja omakotitaloja."
+        },
+        {
+          "title": "Etusivu | Etelä-Pohjanmaan pelastuslaitos - Pelastustoimi",
+          "url": "https://pelastustoimi.fi/etela-pohjanmaa",
+          "snippet": "Dec 12, 2026 · Etelä-Pohjanmaan pelastuslaitos testaa uudenlaista lämpökameraa pelastajien turvallisuuden parantamiseksi Etelä-Pohjanmaan pelastuslaitos käynnisti kuuden kuukauden pilotin, jossa selvitetään, miten kypärään kiinnitettävä lämpökamera voisi parantaa pelastajien tilannekuvaa ja turvallisuutta savussa ja heikossa näkyvyydessä."
+        },
+        {
+          "title": "Pelastusasemat | Etelä-Pohjanmaan pelastuslaitos",
+          "url": "https://pelastustoimi.fi/etela-pohjanmaa/ota-yhteytta/paloasemat",
+          "snippet": "Dec 12, 2026 · Paloasemat Etelä-Pohjanmaan pelastuslaitoksella on 31 paloasemaa Etusivu fi Pelastuslaitokset Etelä-Pohjanmaa Ota yhteyttä Paloasemat"
+        },
+        {
+          "title": "Seinäjoen paloasema 10 - Etelä-Pohjanmaan hyvinvointialue",
+          "url": "https://www.hyvaep.fi/toimipiste/seinajoen-paloasema-10/",
+          "snippet": "1 day ago · Seinäjoen paloasemalla sijaitsee myös Etelä-Pohjanmaan pelastuslaitoksen hallintotoimisto, joka tuottaa henkilöstö- ja taloushallinnon palveluja koko Etelä-Pohjanmaan pelastuslaitoksen alueelle. Etelä-Pohjanmaan pelastuslaitoksen kotisivulta löydät ajantasaiset ohjeet, lomakkeet, oppaat ja yhteystiedot."
+        },
+        {
+          "title": "Seinäjoella paloi kuuden asunnon rivitalo asuinkelvottomaksiNurmon paloasema 12 - Etelä-Pohjanmaan hyvinvointialueJouppi (Seinäjoki) – WikipediaImages",
+          "url": "https://yle.fi/a/74-20129762",
+          "snippet": "Dec 7, 2024 · Seinäjoella on tuhoutunut kuuden asunnon rivitalo asuinkelvottomaksi tulipalossa, kertoo Etelä-Pohjanmaan pelastuslaitos. Päivystävä päällikkö Ville Kultalahti kertoi Ylelle noin yhden aikaan yöllä, että palo Ookilantiellä on sammutettu ja jälkiraivaus sekä tarkistaminen jatkuvat vielä jonkin aikaa. 1 day ago · Nurmon paloasema on osa Etelä-Pohjanmaan pelastuslaitosta ja sijaitsee Asemaryhmä 1-alueella. Jouppi on yksi Seinäjoen lähiöistä. Kaupunginosa sijaitsee noin kolmen kilometr"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Jouppi on Seinäjoen kaupunginosa ja että Etelä-Pohjanmaan pelastuslaitos toimii alueella.\n2. **Ristiriidat:** Lähde 5 kertoo eri palosta: siinä kuuden asunnon rivitalo tuhoutui asuinkelvottomaksi Ookilantiellä, kun taas alkuperäisessä artikkelissa puhutaan kahdeksan asunnon talosta, josta yksi tuhoutui ja kolme sai savuvaurioita. Myös päivystävä päällikkö on eri henkilö (Ville Kultalahti vs. Juha Turkulainen).\n3. **Puuttuva tieto:** Alkuperäisestä artikkelista puuttuu tarkka katuosoite (Ookilantie), joka mainitaan lähteessä 5.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat yleistä taustatietoa. Lähde 5 on uutinen, joka kuvaa eri tapahtumaa tai eri vaihetta kuin alkuperäinen artikkeli.\n5. **Yleisarvio:** Alkuperäistä artikkelia on vaikea pitää luotettavana annettujen lähteiden perusteella. Se vaikuttaa kuvaavan eri tulipaloa kuin lähde 5, tai tiedot asuntomääristä ja henkilöistä ovat ristiriidassa. Annetut lähteet eivät vahvista artikkelin yksityiskohtia, vaan pikemminkin viittaavat toiseen tapahtumaan."
+    }
+  }
+}
