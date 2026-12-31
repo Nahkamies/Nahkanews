@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-venaja-uhkaili-elon-muskia-starlink-satelliittien",
+  "title": "Venäjä uhkaili Elon Muskia Starlink-satelliittien tuhoamisella",
+  "summary": "The Wall Street Journalin mukaan Venäjä uhkaili SpaceX:n toimitusjohtaja Elon Muskia viime kesänä satelliittien tuhoamisella, jos Ukraina olisi käyttänyt Starlink-yhteyksiä iskuihin Venäjän maaperällä. Suunnitelma oli Ukrainan presidentti Volodymyr Zelenskyin ehdotus, jota Donald Trump tuki, mutta Musk perääntyi asiasta. Entisten venäläisviranomaisten mukaan Kreml varoitti satelliitteja oikeutetuiksi kohteiksi siviiliuhrien vuoksi, vaikka Dmitri Peskov kiistää painostuksen. Tapaus ja Ukrainan yhteyksien syksyiset hidastumiset ovat herättäneet keskustelua valtioiden riippuvuudesta yksittäisistä ulkomaisista yrityksistä puolustuksessaan.",
+  "created_at": "2026-12-31T02:03:12Z",
+  "date": "2026-12-31",
+  "time": "03:05",
+  "published_at": "2026-12-31T03:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_4c9317cb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "03:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292618866&src=rss",
+      "text": "WSJ: Venäjä uhkaili Elon Muskia\nUkraina on joutunut useaan otteeseen kamppailemaan Starlink-yhteyksien hidastumisen kanssa.\nNyt tilanteesta on saatu uutta tietoa. Venäjä on uhkaillut SpaceX:n toimitusjohtajaa Elon Muskia, uutisoi yhdysvaltalainen The Wall Street Journal (WSJ) lähteidensä perusteella.\nKaikki sai alkunsa Ukrainan presidentti Volodymyr Zelenskyin esittelemästä ”rohkeasta ideasta”. Hän ehdotti Yhdysvaltain presidentti Donald Trumpille, että Ukrainan joukot voisivat tuhota Venäjän ohjuslaukaisualustoja Venäjän maaperällä.\nZelenskyi halusi käyttää operaatiossa Starlinkiä. Trump tuki ajatusta ja otti yhteyttä Muskiin.\nTeknologiajohtaja oli ensin myöntyväinen, mutta sitten hän perääntyi, asiaa tuntevat lähteet kertovat WSJ:lle.\nEntiset venäläisviranomaiset kertovat\nKorkea-arvoiset viranomaiset Kremlistä sanoivat Muskille viime kesänä, että koska Ukraina käyttää satelliittiyhteyksiä rintamalinjan takana, iskuista on seurannut siviiliuhreja.\nJos Ukraina jatkaa iskujaan, Muskin satelliitit ovat Venäjälle oikeutettuja kohteita, Kremlistä varoitettiin. Asiasta kertoo WSJ:lle kaksi entistä venäläistä viranomaista.\nKremlin tiedottaja Dmitri Peskov kiistää, että Venäjän presidentti Vladimir Putin olisi yrittänyt painostaa Muskia.\n– Venäjä ei ole koskaan yrittänyt mitään, Peskov sanoo.\n– Musk itse on sanonut useaan otteeseen, että Starlink on rauhanomainen projekti.\nVenäjän tiedetään kehittävän asejärjestelmää, joka voisi ottaa kohteekseen satelliitteja.\nSyksyn aikana Ukrainan Starshield-yhteydet hidastuivat pariin otteeseen. Ensimmäisellä kerralla presidentti Trump pyysi Muskia korjaamaan asian, mutta toisella kerralla ei, kertoo WSJ.\nMuutama päivä sen jälkeen, kun Ukrainan yhteydet palasivat normaaleiksi lokakuussa, Putin toi WSJ:n mukaan uhkauksensa ”epäsuorasti julki”.\nPutin kehui Muskia ”neroksi, todelliseksi neroksi”. Hän kertoi Kremlin olevan tiiviisti tekemisissä teknologiajohtajan kanssa, koska ”kiertoradalla on erittäin tärkeää, ettei päädytä toistensa tielle”.\nUkrainan yhteyksien hidastuminen on puhuttanut tänä vuonna eri puolilla maailmaa. Keskustelua on herännyt siitä, kuinka vaarallista maiden puolustukselle voi olla, jos ne luottavat puolustuksessaan liikaa yksittäisiin, usein ulkomaisiin yrityksiin.",
+      "original_title": "WSJ: Venäjä uhkaili Elon Muskia (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-31_4c9317cb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti The Wall Street Journalin uutisesta ja esittää eri osapuolten (lähteet, Peskov) näkemykset ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti The Wall Street Journalin uutisesta ja esittää eri osapuolten (lähteet, Peskov) näkemykset ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Elon Musk",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä on uhkaillut Elon Muskia lähteiden mukaan.",
+        "Volodymyr Zelenskyi ehdotti Donald Trumpille Starlinkin käyttöä Venäjän ohjuslaukaisualustojen tuhoamiseen Venäjän maaperällä.",
+        "Kaksi entistä venäläistä viranomaista kertoi WSJ:lle, että Kreml varoitti Muskin satelliitteja olevan oikeutettuja kohteita, jos Ukraina jatkaa iskujaan.",
+        "Dmitri Peskov kiistää, että Vladimir Putin olisi yrittänyt painostaa Muskia.",
+        "Ukrainan Starshield-yhteydet hidastuivat syksyn aikana pariin otteeseen."
+      ],
+      "queries": [
+        "Russia threats Elon Musk",
+        "Zelensky Trump Starlink Russian missile launchers",
+        "Kremlin warning Musk satellites legitimate targets",
+        "Dmitri Peskov Vladimir Putin Elon Musk pressure",
+        "Ukraine Starshield connection slowdowns autumn"
+      ],
+      "results": [
+        {
+          "title": "Zelensky Asked Trump for a Favor From Elon Musk - The Atlantic",
+          "url": "https://www.theatlantic.com/national-security/2026/07/zelensky-asked-trump-for-a-favor-from-elon-musk/688122/",
+          "snippet": "Jul 30, 2026 · Zelensky asked Trump to secure Musk’s permission for the use of Starlink to guide drone strikes inside Russia, according to the two officials, who spoke on condition of anonymity to discuss..."
+        },
+        {
+          "title": "Zelenskyy asks Trump for help on Starlink push | AP News",
+          "url": "https://apnews.com/article/trump-ukraine-zelenskyy-starlink-musk-778ba3f2917298cd3b1af169d1427efc",
+          "snippet": "Ukrainian President Volodymyr Zelenskyy is urging President Donald Trump and other U.S. officials to help Ukraine gain permission from tech titan Elon Musk to use Starlink for guiding strikes inside Russia."
+        },
+        {
+          "title": "Zelensky Asks Trump to Get Musk’s OK for Starlink-Guided ...",
+          "url": "https://www.kyivpost.com/post/81447",
+          "snippet": "Jul 31, 2026 · In brief: Ukraine has asked President Donald Trump to persuade Elon Musk to allow Starlink to guide Ukrainian drone strikes inside Russia, according to The Atlantic."
+        },
+        {
+          "title": "Zelensky Asks Trump to Press Musk on Starlink Approval for ...",
+          "url": "https://www.yahoo.com/news/politics/articles/zelensky-asks-trump-press-musk-102909979.html?fr=sycsrp_catchall",
+          "snippet": "Jul 31, 2026 · Ukrainian President Volodymyr Zelensky has asked President Donald Trump to persuade Elon Musk to allow Ukraine to use Starlink to guide drone strikes inside Russia, according to a report."
+        },
+        {
+          "title": "Zelensky asked Trump for a favour – from Elon Musk",
+          "url": "https://www.telegraph.co.uk/us/news/2026/07/31/zelensky-trump-favour-elon-musk-starlink/",
+          "snippet": "Jul 31, 2026 · During his meeting with Mr Trump, Mr Zelensky said they needed Starlink to conduct strikes on smaller, mobile targets, such as missile launchers mounted on trucks positioned across..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Zelenskyi pyysi Donald Trumpia vaikuttamaan Elon Muskiin, jotta Ukraina saisi käyttää Starlinkiä ohjuslaukaisualustojen ja muiden kohteiden tuhoamiseen Venäjän maaperällä.\n2. **Ristiriidat:** Lähteissä ei mainita Venäjän uhkauksia Muskille, satelliittien kohdistamista kohteiksi, Starshield-yhteyksien hidastumista tai Putinin kommentteja Muskin \"neroudesta\". Nämä väittämät esiintyvät vain alkuperäisessä artikkelissa (viitaten WSJ:hen), mutta eivät toimitetuissa lähteissä.\n3. **Puuttuva tieto:** Toimitetut lähteet keskittyvät lähes yksinomaan Zelenskyin pyyntöön Trumpille; ne eivät käsittele Muskin vastausta tai Venäjän reaktioita.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 ovat täysin yhteneviä keskenään. Ne raportoivat samasta tapahtumasta (Zelenskyin pyyntö Trumpille) eri näkökulmista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on osittain luotettava (Zelenskyin pyyntö), mutta se sisältää huomattavasti enemmän yksityiskohtia (Venäjän uhkaukset, tekniset häiriöt), joita toimitetut lähteet eivät vahvista. Koska artikkeli nojaa WSJ:hen, jota ei ole mukana vertailulähteissä, sen jälkimmäisiä väitteitä ei voida tässä tarkistuksessa vahvistaa tai kumota, mutta ne jäävät lähteettömiksi."
+    }
+  }
+}
