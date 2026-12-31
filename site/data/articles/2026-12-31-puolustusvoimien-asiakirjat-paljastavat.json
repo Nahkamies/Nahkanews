@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-puolustusvoimien-asiakirjat-paljastavat",
+  "title": "Puolustusvoimien asiakirjat paljastavat kapteeniluutnantin ja varusmiehen välisen seksuaalisen suhteen",
+  "summary": "Julkisuuteen tulleet Puolustusvoimien henkilökuntaa koskevat asiakirjat paljastavat tapauksen, jossa kapteeniluutnantti harrasti seksiä varusmiehen kanssa vessassa. Kyseinen upseeri on kuvannut tapahtunutta vähäpätöisenä asiana.",
+  "created_at": "2026-12-31T18:09:22Z",
+  "date": "2026-12-31",
+  "time": "19:05",
+  "published_at": "2026-12-31T19:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_67cbb704.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "19:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292862317&src=rss",
+      "text": "Kotimaa\nVaruskuntien kulisseissa\nSaimme haltuumme harvinaiset asiakirjat Puolustusvoimien henkilökunnasta. Niistä paljastuu, mitä varuskuntien kulisseissa todella tapahtuu. Kapteeniluutnantti piti vessaseksiä varusmiehen kanssa ”vähäpätöisenä asiana”.",
+      "original_title": "Kapteeni­luutnantti livahti vessaan varusmiehen kanssa – Sitten alettiin harrastaa seksiä (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_67cbb704.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti asiakirjoista paljastuneesta tapahtumasta ilman kirjoittajan omaa mielipidettä tai laajaa tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti asiakirjoista paljastuneesta tapahtumasta ilman kirjoittajan omaa mielipidettä tai laajaa tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kapteeniluutnantti harrasti seksiä varusmiehen kanssa vessassa.",
+        "Kapteeniluutnantti piti tapahtunutta ”vähäpätöisenä asiana”.",
+        "Puolustusvoimien henkilökuntaan liittyvistä asiakirjoista on paljastunut tietoja varuskuntien tapahtumista."
+      ],
+      "queries": [
+        "kapteeniluutnantti seksi varusmies vessa",
+        "kapteeniluutnantti vähäpätöinen asia varusmies",
+        "Puolustusvoimat henkilökunta asiakirjat varuskuntien tapahtumat"
+      ],
+      "results": [
+        {
+          "title": "Kapteeniluutnantti – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Kapteeniluutnantti",
+          "snippet": "Kapteeniluutnantti (lyhenne kapt.luutn.[1] tai sotilaskäytössä kaptl[2]) on kapteenia vastaava Suomen merivoimien sotilasarvo. Kapteeniluutnantista seuraava ylempi arvo on komentajakapteeni, joka vastaa maa- ja ilmavoimien majurin sotilasarvoa."
+        },
+        {
+          "title": "Kapteeniluutnantti livahti vessaan varusmiehen kanssa ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/425c3059-5f4b-464f-85e0-6e7291055904",
+          "snippet": "18 hours ago · Kapteeniluutnantti piti vessaseksiä varusmiehen kanssa ”vähäpätöisenä asiana”. Hankimme harvinaisen aineiston, joka paljastaa, mitä Puolustusvoimissa on tapahtunut aivan viime vuosina – samaan aikaan, kun Suomen puolustus on paistatellut iskukyvyllään ja osaamisellaan erittäin valoisissa otsikoissa."
+        },
+        {
+          "title": "Kapteeniluutnantti sai sakkoja määrättyään varusmiehet ...",
+          "url": "https://yle.fi/a/74-20187843",
+          "snippet": "Oct 10, 2025 · Esimiehen asemassa ollut kapteeniluutnantti oli varannut Russarön majakkatalon, joka on puolustusvoimien henkilökunnan käytössä vapaa-ajan viettoa varten. Varusmiehen mukaan hänen seurueensa jäsenillä oli mukana alkoholijuomia."
+        },
+        {
+          "title": "Varusmies-lehti: Seksi armeijassa on yleistä - maanpuolustus.net",
+          "url": "https://maanpuolustus.net/threads/varusmies-lehti-seksi-armeijassa-on-yleistä.3124/",
+          "snippet": "Feb 7, 2014 · Varusmiesliiton Varusmies-lehden artikkelissa kerrottiin, että valtaosa asepalvelusta suorittavista naisista myöntää ihastuneensa palvelustoveriinsa ja että inttisuhteet ovat yleisiä."
+        },
+        {
+          "title": "Varusmies-lehti: Seksi armeijassa on yleistä| Sivu 4 ...",
+          "url": "https://maanpuolustus.net/threads/varusmies-lehti-seksi-armeijassa-on-yleistä.3124/page-4",
+          "snippet": "Feb 7, 2014 · Varusmies-lehti kertoi hiljattain, että seksi kasarmin porttien sisäpuolella on yleistä. Nyt lukijat verestävät armeijamuistojaan. Ennen armeijaa olin melko hiljainen ja tunnollinen tavallinen tyttö pitkässä seurustelusuhteessa. Armeija muutti kaiken."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 2 tukee suoraan väittämää kapteeniluutnantin vessaseksistä varusmiehen kanssa sekä sitä, että kyseinen henkilö piti asiaa ”vähäpätöisenä”. Myös maininta harvinaisista asiakirjoista/aineistosta löytyy lähteestä 2.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli on tiivistelmä. Lähde 2 antaa kontekstia asettamalla tapahtumat vastakkain Puolustusvoimien julkisen kuvan ja sisäisten tapahtumien kanssa. Muut lähteet (1, 3, 4, 5) käsittelevät eri aiheita (sotilasarvot, sakot, yleinen seksuaalisuus armeijassa), jotka eivät liity suoraan tähän tapaukseen.\n4. **Lähteiden yhtenevyys:** Lähteet 1–5 eivät ole keskenään yhteneviä, sillä ne käsittelevät eri aiheita. Vain lähde 2 on samaa uutisaihetta kuin alkuperäinen artikkeli.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava suhteessa lähteeseen 2, joka vahvistaa sen keskeiset väittämät. Kyseessä on lyhyt uutisnosto, joka vastaa lähdemateriaaliaan."
+    }
+  }
+}
