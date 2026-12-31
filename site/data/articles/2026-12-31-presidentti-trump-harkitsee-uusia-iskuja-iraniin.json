@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-presidentti-trump-harkitsee-uusia-iskuja-iraniin",
+  "title": "Presidentti Trump harkitsee uusia iskuja Iraniin neuvottelujen puuttumisen vuoksi",
+  "summary": "Yhdysvaltain presidentti Donald Trump harkitsee uusien iskujen tekemistä Iraniin, koska maa ei ole osallistunut neuvotteluihin. Axiosin ja New York Timesin raportoiman mukaan Trump on keskustellut asiasta hallintonsa edustajien kanssa Floridan Mar-a-Lagon kartanossa, mutta lopullista päätöstä iskuista ei ole vielä tehty.",
+  "created_at": "2026-12-31T05:02:23Z",
+  "date": "2026-12-31",
+  "time": "07:00",
+  "published_at": "2026-12-31T07:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_11db4401.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "07:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292676637&src=rss",
+      "text": "Iranin sota on ollut jo tovin pattitilanteessa.\nYhdysvaltain presidentti Donald Trump harkitsee uusien iskujen tekemistä Iraniin. Asiasta uutisoivat ainakin Axios ja New York Times lähteidensä pohjalta.\nIsraelilaiset ja yhdysvaltalaiset virkamieslähteet kertovat Trumpin harkitsevan uusia iskuja, koska Iran ei ole osallistunut neuvotteluihin.\nTrump ei medioiden mukaan ole vielä tehnyt päätöstä uusista iskuista. Presidentin on aiemminkin tänä vuonna raportoitu harkinneen uusia iskuja Iraniin.\nTrumpin kerrotaan kokoustaneen hallintonsa edustajien kanssa Iranista hänen Mar-a-Lagon kartanossaan Floridassa.",
+      "original_title": "Mediat: Trump harkitsee uusia iskuja Iraniin (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-31_11db4401.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti muiden medioiden lähteisiin perustuvista tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti muiden medioiden lähteisiin perustuvista tiedoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Axios",
+        "url": "https://en.wikipedia.org/wiki/Axios"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Mar-a-Lago",
+        "url": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump harkitsee uusien iskujen tekemistä Iraniin.",
+        "Axios ja New York Times ovat uutisoineet asiasta lähteidensä pohjalta.",
+        "Israelilaiset ja yhdysvaltalaiset virkamieslähteet kertovat iskujen harkinnan johtuvan Iranin neuvottelujen välttämisestä.",
+        "Trump ei ole vielä tehnyt päätöstä uusista iskuista.",
+        "Trump on kokoustanut hallintonsa edustajien kanssa Iranista Mar-a-Lagon kartanossaan Floridassa."
+      ],
+      "queries": [
+        "Donald Trump Iran strikes consideration",
+        "Axios New York Times Trump Iran reports",
+        "Iran avoiding negotiations US Israel officials",
+        "Donald Trump decision Iran strikes",
+        "Trump Mar-a-Lago meeting Iran strategy"
+      ],
+      "results": [
+        {
+          "title": "Coverage of Iran from Axios - Axios",
+          "url": "https://www.axios.com/world/iran",
+          "snippet": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program Go deeper World Dec 22, 2026"
+        },
+        {
+          "title": "Iran strikes delayed as Trump aides and Israel raise concerns - Axios",
+          "url": "https://www.axios.com/2026/01/15/trump-iran-strikes-israel-concern",
+          "snippet": "President Trump is delaying a decision on striking Iran as the White House consults internally and with allies about the timing for such an operation and whether it would meaningfully destabilize the regime, according to five U.S., Israeli and Arab sources with knowledge of the situation. Why it matters: The military option remains firmly on the table, but Trump's decision to pause has exposed ..."
+        },
+        {
+          "title": "Trump Weighs New Strikes on Iran as Israel Presses for Action ...",
+          "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-israel-iran-war.html",
+          "snippet": "Warnings that Iran is rebuilding its missile stockpile and advancing biological and chemical programs have divided the Trump administration."
+        },
+        {
+          "title": "Trump Meets With Top Advisers as He Weighs a Major Escalation in Iran ...",
+          "url": "https://www.nytimes.com/2026/07/24/us/politics/trump-escalation-iran.html",
+          "snippet": "President Trump has insisted the U.S.-Israeli war in Iran would be a relatively short \"excursion,\" although it has lasted nearly five months, with no end in sight."
+        },
+        {
+          "title": "Axios and NYT: Trump mulling new attacks on Iran",
+          "url": "https://www.dhakatribune.com/world/middle-east/429133/axios-and-nyt-trump-mulling-new-attacks-on-iran",
+          "snippet": "Axios and The New York Times reported that Trump was convening a meeting on Iran with his national security team on Wednesday at Mar-a-Lago, his Florida home, one day after US officials led by Vice President JD Vance met in Ohio with an Israeli national security delegation."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Trump harkitsee iskuja Iraniin, päätöstä ei ole vielä tehty ja hän on kokoonnut neuvottelemaan asiasta Mar-a-Lagon kartanossaan. Myös Axiosin ja NYT:n uutisointi mainitaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää iskujen harkinnan johtuvan neuvottelujen puutteesta. Lähteet 2 ja 3 painottavat enemmän Iranin aseohjelmien (kemialliset, biologiset, ohjukset) kehittymistä ja liittolaisten huolia operaation ajoituksesta.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu maininta varapresidentti JD Vancen tapaamisesta israelilaisen delegaation kanssa Ohiossa sekä Trumpin näkemys siitä, että sota olisi lyhyt \"excursion\" (lähde 4 ja 5).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä: ne kuvaavat jännittynyttä tilannetta, harkittuja iskuja ja hallinnon sisäistä pohdintaa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **luotettava**, sillä sen ydinväittämät täsmäävät lähteisiin. Se on kuitenkin tiivistetty versio, josta puuttuu osa kontekstista (kuten tarkemmat syyt iskuihin ja diplomaattiset tapaamiset)."
+    }
+  }
+}

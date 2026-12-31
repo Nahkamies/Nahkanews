@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-tsekkilainen-poliisi-kertoi-vuoden-erikoisimmista",
+  "title": "Tšekkiläinen poliisi kertoi vuoden erikoisimmista tehtävistä",
+  "summary": "Määrin-Sleesian poliisin tiedottaja Soňa Štětínská on koonnut koosteeksi alueen erikoisimpia tehtäviä, joista yksi oli yli 75-vuotias mies, joka hakeutui poliisiasemalle pyytäen apua sitkeään erektioon tekoälyn neuvosta. Poliisit ohjasivat miehen lääkäriin. Muihin koosteessa mainittuihin tapauksiin kuuluivat muun muassa nainen, joka ilmoitti poikaystävänsä kadonneeksi vaikka tämä nukkui viereisessä huoneessa, pehmoleluksi paljastunut puuma sekä parvekkeelle rangaistuksena lukittu mies.",
+  "created_at": "2026-12-31T05:03:24Z",
+  "date": "2026-12-31",
+  "time": "06:45",
+  "published_at": "2026-12-31T06:45:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-31_a1f5080f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-31",
+      "time": "06:45",
+      "url": "https://high.fi/rd.cfm?rid=1047&sid=3292672633&src=rss",
+      "text": "maailmalta /\nMies pyysi poliisilta apua sitkeään erektioon, koska tekoäly neuvoi niin\nYli 75-vuotias mies käveli tšekkiläiselle poliisiasemalle ja kertoi vaivasta, johon virkavallalla ei ollut lääkettä. Neuvon hän oli omien sanojensa mukaan saanut tekoälyltä.\nMies tuli asemalle naisen seurassa ja kertoi, että erektio vaivasi häntä kaikkialla, minne hän meni. Hän pohti, tarkkailiko joku häntä. Tekoälytyökalu oli miehen mukaan kehottanut kääntymään poliisin puoleen. Poliisit ohjasivat hänet lääkäriin.\nTapauksesta kertoi Määrin-Sleesian poliisin tiedottaja Soňa Štětínská, joka kokosi keskiviikkona alueen vuoden 2026 erikoisimpia tehtäviä.\nKadonnut poikaystävä löytyi viereisestä huoneesta\nVanhempi nainen ilmoitti poliisille huolestuneena, että hänen poikaystävänsä oli kadonnut. Partio tutki asunnon ja löysi miehen nukkumasta kaikessa rauhassa viereisestä huoneesta.\nNainen ei antanut periksi. Hän vakuutti, ettei mies ollut siellä poliisien saapuessa, ja arveli tämän tulleen sisään ikkunasta tai jollain muulla salaperäisellä tavalla.\nAmmuttu nainen olikin väsynyt\nOstravassa mies soitti poliisille raitiovaunupysäkin vieressä makaavasta naisesta, joka näytti ammutulta. Hän oli kuullut pamauksen samalla hetkellä, kun näki tuttunsa makaavan liikkumatta. Ennen kuin partio ehti paikalle, mies soitti uudelleen: naista oli vain väsyttänyt, ja hän oli käynyt nurmikolle pitkälleen.\nPuussa roikkunut musta säkki näytti sekin ruumiilta, jolla oli pää ja jalat. Sisällä oli muovipulloja. Naapurit olivat ripustaneet säkin halloweenpilaksi.\nKäsiraudat, bajamaja ja puuma\nYksi mies jäi jumiin bajamajaan, ja hänet vapauttivat poliisi ja palokunta yhdessä. Naista poliisi ei pystynyt auttamaan, kun seuralainen oli pannut hänet leikillään käsirautoihin ja hukannut avaimet. Raudat olivat niin vanhaa mallia, etteivät poliisien avaimet sopineet.\nOstravan kunnallispoliisilla oli omat tarinansa. Lokakuussa se lähti etsimään isoa mustaa kissaeläintä, jota epäiltiin puumaksi. Peto oli pehmolelu.\nMarraskuussa nainen lukitsi miehensä rangaistukseksi parvekkeelle ja lähti tiehensä. Ulkona oli kylmä, joten poliisit kutsuivat palokunnan auttamaan miehen takaisin sisälle. Kirkkoon vahingossa lukittu mies pääsi ulos, kun poliisi etsi paikalle papin.",
+      "original_title": "Mies pyysi poliisilta apua sitkeään erektioon, koska tekoäly neuvoi niin (Findance)",
+      "file": "highfiviihde_2026-12-31_a1f5080f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen kooste poliisin tiedotteesta raportoiduista erikoisista tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen kooste poliisin tiedotteesta raportoiduista erikoisista tapahtumista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      },
+      {
+        "title": "Ostrava",
+        "url": "https://en.wikipedia.org/wiki/Ostrava"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yli 75-vuotias mies pyysi tšekkiläiseltä poliisiasemalta apua sitkeään erektioon tekoälyn neuvosta.",
+        "Määrin-Sleesian poliisin tiedottaja Soňa Štětínská kertoi tapauksesta keskiviikkona.",
+        "Nainen ilmoitti poikaystävänsä kadonneeksi, mutta poliisi löysi miehen nukkumasta asunnon viereisestä huoneesta.",
+        "Ostravassa poliisille ilmoitettiin ammutulta näyttävästä naisesta, joka kuitenkin osoittautui vain nurmikolle nukkumaan menneeksi.",
+        "Poliisit ja palokunta vapauttivat miehen, joka oli jäänyt jumiin bajamajaan."
+      ],
+      "queries": [
+        "man AI advice erection Czech police",
+        "Soňa Štětínská Moravian-Silesian police",
+        "woman reports boyfriend missing sleeping next room",
+        "Ostrava police woman sleeping on grass",
+        "man trapped portable toilet rescue"
+      ],
+      "results": [
+        {
+          "title": "From fake bodies to a plush puma: Czech police share 2026’s ...",
+          "url": "https://www.expats.cz/czech-news/article/from-fake-bodies-to-a-plush-puma-czech-police-share-2026-s-strangest-encounters",
+          "snippet": "1 day ago · Moravian-Silesian police have looked back on some of the strangest encounters they handled in 2026, including a supposed body hanging from a tree, a missing boyfriend who was asleep in the next room and a man who turned to officers for advice about a persistent erection. The unusual cases were ..."
+        },
+        {
+          "title": "Liberated by Porn Controversy Surrounds Czech Use of Erection ...",
+          "url": "https://www.spiegel.de/international/europe/liberated-by-porn-controversy-surrounds-czech-use-of-erection-measurement-machine-a-734422.html",
+          "snippet": "Dec 14, 2010 · Authorities in the Czech Republic have been using a supposed erotic lie detector to test whether asylum seekers are falsely claiming to be gay. But the practice has come in for criticism after..."
+        },
+        {
+          "title": "COP A FEEL - Police Officer Grabs & Strokes Man’s Genitals ...The Unkindest Cut: A Czech Solution for Sex Offenders - TIME(F19) A stranger pressed against me with an erection on ...3 Ways to Hide an Erection - wikiHowOnly a Cruel Prosecutorial System Would Force a Minor ... - VICE",
+          "url": "https://www.youtube.com/watch?v=IjxKg2_N0Mk",
+          "snippet": "May 17, 2016 · This is the excruciating moment a man had his penis grabbed by a police officer who mistook it for a deadly weapon during a body search. The embarrassing footage, captured in North America,... Feb 11, 2009 · The Czech government insists the procedure is a medical issue, one that permanently reduces testosterone levels to lower an offender’s sexual urges. Can I report to police? Hi, I (f19) recently experienced something really uncomfortable and deliberate on public transit and I’m"
+        },
+        {
+          "title": "The Unkindest Cut: A Czech Solution for Sex Offenders - TIME",
+          "url": "https://time.com/archive/6945671/the-unkindest-cut-a-czech-solution-for-sex-offenders/",
+          "snippet": "Feb 11, 2009 · The Czech government insists the procedure is a medical issue, one that permanently reduces testosterone levels to lower an offender’s sexual urges."
+        },
+        {
+          "title": "(F19) A stranger pressed against me with an erection on ...",
+          "url": "https://www.reddit.com/r/Advice/comments/15bo0hv/f19_a_stranger_pressed_against_me_with_an/",
+          "snippet": "Can I report to police? Hi, I (f19) recently experienced something really uncomfortable and deliberate on public transit and I’m wondering if this is something I can report or if it’s too hard to trace back."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee artikkelin pääväitteitä: Moravian-Silesian poliisi kertoi vuoden 2026 erikoisimmista tehtävistä, joihin kuuluivat sitkeä erektio, viereisessä huoneessa nukkunut poikaystävä ja puuhun ripustettu \"ruumis\".\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole, mutta on huomattava, että sekä artikkeli että Lähde 1 viittaavat vuoteen **2026**, mikä viittaa joko kirjoitusvirheeseen lähteissä tai kyseessä on fiktiivinen/tulevaisuuteen sijoittuva teksti.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin Lähde 1. Se sisältää useita lisätarinoita (bajamaja, pehmo-puuma, parvekkeelle lukittu mies), joita ei mainita Lähde 1:n katkelmassa, mutta jotka sopivat kontekstiin.\n4. **Lähteiden yhtenevyys:** Lähde 1 on täysin linjassa artikkelin kanssa. Lähteet 2–5 ovat täysin epäolennaisia, sillä ne käsittelevät eri aiheita (turvapaikanhakijat, seksirikolliset, ahdistelu), vaikka niissä esiintyy samoja avainsanoja.\n5. **Yleisarvio:** Artikkeli on luotettava suhteessa Lähde 1:een. Suurin kysymysmerkki on vuosiluku 2026, mikä tekee uutisen ajankohtaisuudesta epäilyttävän, mutta tekstin sisäinen johdonmukaisuus lähteiden välillä on hyvä."
+    }
+  }
+}

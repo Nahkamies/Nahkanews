@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-ita-suomen-poliisi-valvoo-vuodenvaihteen-juhlintaa-ja",
+  "title": "Itä-Suomen poliisi valvoo vuodenvaihteen juhlintaa ja yleistä järjestystä",
+  "summary": "Itä-Suomen poliisi turvaa vuodenvaihteen juhlintaa auto- ja jalkapartioin, keskittyen erityisesti taajamiin ja yleisillä paikoilla tapahtuviin kokoontumisiin. Valvonnan tavoitteena on rikosten ja järjestyshäiriöiden ennalta estäminen, ja poliisi puuttuu häiriöihin ensisijaisesti neuvoin ja kehotuksin. Erityistä huomiota kiinnitetään alaikäisten alkoholin käyttöön sekä ilotulitteiden hallussapitoon, jotka ovat alaikäisiltä kiellettyjä.",
+  "created_at": "2026-12-31T05:09:47Z",
+  "date": "2026-12-31",
+  "time": "04:30",
+  "published_at": "2026-12-31T04:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_892bef32.txt",
+    "highfipohjoissavo_2026-12-31_04c2fc5f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "04:30",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3292670219&src=rss",
+      "text": "Kuuntele juttu\nItä-Suomen poliisi valvoo vuodenvaihteessa juhlintaa ja yleistä järjestystä sekä auto- että jalkapartioin.\nPoliisi kertoo tiedotteessaan kiinnittävänsä valvoessaan erityistä huomiota ihmisten kokoontumisiin yleisillä paikoilla sekä yleistä järjestystä ja turvallisuutta vaarantaviin tekoihin.\nHavaitsemiinsa häiriöihin ja rikkeisiin poliisi puuttuu matalalla kynnyksellä ensisijaisesti neuvoin, kehotuksin ja käskyin.\nTarkkailussa on myös julkisilla paikoilla tapahtuva alkoholin käyttö. Poliisi muistuttaa tiedotteessaan, ettei alle 18-vuotiaalla saa olla hallussaan alkoholijuomia ja että nuorten alkoholin käyttöön puututaan aina havaittaessa.\nMyös ilotulitteiden käyttö on alaikäisiltä kielletty. Poliisi voi ottaa haltuunsa alaikäisten hallussa olevat raketit.",
+      "original_title": "Poliisi valvoo vuodenvaihdetta – Rakettien ampuja, muista ainakin nämä asiat (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-31_892bef32.txt"
+    },
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3292663403&src=rss",
+      "text": "Poliisi turvaa vuoden vaihteen juhlintaa\nPoliisi valvoo Itä-Suomessa uuden vuoden juhlintaa sekä yleisen järjestyksen ja turvallisuuden säilymistä auto- ja jalkapartioin. Valvonnan pääpaino on taajamissa. Tavoitteena on järjestyshäiriöiden ja rikosten ennalta estäminen.\nVain tilaajille",
+      "original_title": "Poliisi turvaa vuoden vaihteen juhlintaa (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-31_04c2fc5f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit välittävät neutraalisti ja faktapohjaisesti poliisin tiedotteen sisällön valvontatoimista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit välittävät neutraalisti ja faktapohjaisesti poliisin tiedotteen sisällön valvontatoimista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Valamo Monastery art sales scandal",
+        "url": "https://en.wikipedia.org/wiki/Valamo_Monastery_art_sales_scandal"
+      },
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Itä-Suomen poliisi valvoo vuodenvaihteen juhlintaa ja yleistä järjestystä auto- ja jalkapartioin.",
+        "Valvonnan pääpaino on taajamissa.",
+        "Poliisi kiinnittää erityistä huomiota yleisillä paikoilla tapahtuviin kokoontumisiin.",
+        "Julkisilla paikoilla tapahtuva alkoholin käyttö on poliisin tarkkailussa.",
+        "Alaikäisiltä on kielletty sekä alkoholijuomien että ilotulitteiden käyttö."
+      ],
+      "queries": [
+        "Itä-Suomen poliisi vuodenvaihteen valvonta",
+        "Itä-Suomen poliisi taajama-alueiden valvonta",
+        "poliisin valvonta yleisillä kokoontumispaikoilla vuodenvaihteessa",
+        "alkoholin käyttö julkisilla paikoilla valvonta",
+        "alaikäisten alkoholijuomien ja ilotulitteiden käyttö kielto"
+      ],
+      "results": [
+        {
+          "title": "Poliisi valvoo uudenvuodenaaton viettoa ja ilotulitteiden ...",
+          "url": "https://poliisi.fi/-/poliisi-valvoo-uudenvuodenaaton-viettoa-ja-ilotulitteiden-kayttoa-sisa-suomessa",
+          "snippet": "1 day ago · Uudenvuodenaatto on poliisille perinteisesti yksi vuoden kiireisimmistä päivistä. Erityisesti Tampereen ja Jyväskylän keskusta-alueille odotetaan runsaasti ihmisiä juhlistamaan vuoden vaihtumista. Poliisin tehtävänä on huolehtia hälytystehtävien hoitamisen ohella yleisen järjestyksen ja turvallisuuden valvonnasta sekä liikenteen sujuvuudesta ja turvallisuudesta. Poliisi valvoo ..."
+        },
+        {
+          "title": "Itä-Suomen poliisilaitoksen valvonta-ja hälytystoiminnan ...",
+          "url": "https://poliisi.fi/-/ita-suomen-poliisilaitoksen-valvonta-ja-halytystoiminnan-vuodenvaihde",
+          "snippet": "Jan 1, 2024 · Poliisin näkökulmasta Itä-Suomessa vietettiin tavanomainen uudenvuoden aatto. Tehtäviä oli paljon, mutta poikkeuksellisen vakavilta rikoksilta ja onnettomuuksilta onneksi vältyttiin. Eri toimijoiden järjestämät ilotulitukset saivat uuden vuoden juhlijat liikkeelle pakkassäästä huolimatta."
+        },
+        {
+          "title": "Poliisi valvoo uudenvuoden juhlintaa Itä-Suomessa ...",
+          "url": "https://tilannemedia.fi/poliisi-valvoo-uudenvuoden-juhlintaa-ita-suomessa-hairioihin-puututaan-matalalla-kynnyksella/",
+          "snippet": "2 days ago · Poliisi kiinnittää erityistä huomiota yleisille paikoille kokoontuviin ihmisjoukkoihin sekä yleistä järjestystä ja turvallisuutta vaarantaviin tekoihin. Jaa Facebook X WhatsApp Telegram Copy URL Itä-Suomen poliisi valvoo uudenvuoden juhlintaa auto- ja jalkapartioin. Valvonnan ..."
+        },
+        {
+          "title": "Poliisi turvaa vuodenvaihteen... - Itä-Suomen poliisilaitos ...",
+          "url": "https://www.facebook.com/poliisiIS/posts/poliisi-turvaa-vuodenvaihteen-juhlintaa-poliisi-valvoo-vuodenvaihteen-juhlintaa-/1182450927403836/",
+          "snippet": "Dec 31, 2025 · Huolehdi, ettet aiheuta vaaraa ihmisille, eläimille tai rakennuksille. Ilotulitteiden kieltoalueet löydät pelastusviranomaisten verkkosivuilta. Pidetään siis järki mukana vuodenvaihteen juhlinnassa ja huolehditaan itsestämme sekä kavereistamme. Turvallista uutta vuotta! — Itä-Suomen poliisi"
+        },
+        {
+          "title": "Poliisi valvoo uudenvuodenaaton viettoa ja ilotulitteiden ...",
+          "url": "https://nordenbladet.fi/articles/39765-poliisi-valvoo-uudenvuodenaaton-viettoa-ja-ilotulitteiden-kayttoa-sisa-suomessa",
+          "snippet": "1 day ago · Poliisi valvoo myös ilotulitteiden käyttöä.Ilotulitteiden käyttö on sallittua uudenvuodenaattona 31.12.2026 kello 18.00 alkaen uudenvuodenpäivään 1.1.2027 kello 02.00 saakka."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 3 ja 4 tukevat väitteitä Itä-Suomen poliisin valvonnasta auto- ja jalkapartioin sekä erityistä huomiota yleisillä paikoilla kokoontuviin ihmisjoukkoihin ja turvallisuutta vaarantaviin tekoihin.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään eksplisiittisesti vahvista artikkelin yksityiskohtia alkoholin valvonnasta tai alaikäisten rakettien takavarikoinnista.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta valvonnan pääpainosta taajamissa (Lähde: highfipohjoissavo/Pitäjäläinen) sekä viittaus pelastusviranomaisten ilotulitteiden kieltoalueisiin (Lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Ne kuvaavat poliisin rutiininomaista valvontaa vuodenvaihteessa. Huomattavaa on kuitenkin lähteiden 4 ja 5 ristiriitaiset vuosiluvut (2025, 2026, 2027), mikä viittaa mahdollisiin kirjoitusvirheisiin tai eri ajankohtien tiedotteisiin.\n5. **Yleisarvio:** Artikkeli on luotettava. Se perustuu poliisin tiedotteeseen ja sen sisältö on linjassa viranomaistiedotuksen kanssa. Se on yksityiskohtaisempi kuin osa vertailulähteistä, mutta ei sisällä perusteettomia väitteitä."
+    }
+  }
+}

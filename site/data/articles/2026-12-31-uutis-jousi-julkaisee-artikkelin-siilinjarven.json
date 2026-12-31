@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-uutis-jousi-julkaisee-artikkelin-siilinjarven",
+  "title": "Uutis-Jousi julkaisee artikkelin Siilinjärven positiivisimmasta henkilöstä",
+  "summary": "Uutis-Jousi on julkaissut 28.11.2026 artikkelin, jossa haastatellaan Siilinjärven positiivisimpana pidettyä henkilöä tämän elämänasenteesta. Highfipohjoissavo on nostanut jutun uudelleen esiin osana vuoden 2026 luetuimpien ja kiinnostavimpien juttujen koosteena, mutta varsinainen sisältö on saatavilla vain tilaajille.",
+  "created_at": "2026-12-31T05:10:00Z",
+  "date": "2026-12-31",
+  "time": "04:00",
+  "published_at": "2026-12-31T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_61faa70a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3292663039&src=rss",
+      "text": "Siilinjärven positiivisin paljastaa salaisuutensa: \"Toisen onni ei ole koskaan minulta pois\"\nJulkaisemme vuodenvaihteessa vuoden 2026 luetuimpia ja kiinnostavimpia juttuja. Tämä juttu on julkaistu Uutis-Jousessa alun perin 28.11.2026.\nVain tilaajille",
+      "original_title": "Siilinjärven positiivisin paljastaa salaisuutensa: \"Toisen onni ei ole koskaan minulta pois\" (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-31_61faa70a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on henkilökuvaan perustuva uutisjuttu, joka raportoi henkilön näkemyksiä ja elämää neutraalissa muodossa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on henkilökuvaan perustuva uutisjuttu, joka raportoi henkilön näkemyksiä ja elämää neutraalissa muodossa."
+    },
+    "wikipedia": [
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      },
+      {
+        "title": "Aleksi Paananen",
+        "url": "https://en.wikipedia.org/wiki/Aleksi_Paananen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Annettu teksti ei sisällä konkreettisia tai todennettavissa olevia väittämätä, sillä se koostuu ainoastaan artikkelin otsikosta ja julkaisutiedoista. Varsinainen sisältö on maksumuurin takana."
+      ],
+      "queries": [
+        "No claims were provided in the text to convert into search queries. Please provide the full content of the article."
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

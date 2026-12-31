@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-yle-julkaisi-vuoden-2026-uutisvisan",
+  "title": "Yle julkaisi vuoden 2026 uutisvisan",
+  "summary": "Yle on julkaissut uutisvisan, jolla lukijat voivat testata tietämystään vuoden 2026 tapahtumista. Visassa kerrataan muun muassa historiallista kuulentoa, Alisa Vainion maratonvoittoa sekä K-ryhmän rekan esiintymistä iranilaisella hautajaiskiertueella.",
+  "created_at": "2026-12-31T05:05:04Z",
+  "date": "2026-12-31",
+  "time": "06:35",
+  "published_at": "2026-12-31T06:35:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_3d682c53.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "06:35",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292669911&src=rss",
+      "text": "Historiallinen kuulento, Alisa Vainion älytön maratonvoitto ja K-ryhmän rekka keskellä iranilaista hautajaiskiertuetta – muun muassa näitä ja paljon muuta on mahtunut uutisvuoteen 2026.\nTestaa, kuinka tarkasti muistat uutisvuoden yksityiskohdat!\nVuosi 2026 on ollut jälleen monipuolinen uutisvuosi. Miten hyvin muistat vuoden tapahtumat?",
+      "original_title": "Testaa tietosi vuoden 2026 uutisvisassa (Yle)",
+      "file": "highfikotimaa_2026-12-31_3d682c53.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali tiedote tai johdanto visaan, joka kertoo faktapohjaisesti tarjolla olevasta sisällöstä ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali tiedote tai johdanto visaan, joka kertoo faktapohjaisesti tarjolla olevasta sisällöstä ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Alisa Vainio",
+        "url": "https://en.wikipedia.org/wiki/Alisa_Vainio"
+      },
+      {
+        "title": "Lapland Group",
+        "url": "https://en.wikipedia.org/wiki/Lapland_Group"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vuonna 2026 on tapahtunut historiallinen kuulento.",
+        "Alisa Vainio on voittanut maratonin.",
+        "K-ryhmän rekka on ollut läsnä iranilaisessa hautajaiskiertueessa."
+      ],
+      "queries": [
+        "historiallinen kuulento 2026",
+        "Alisa Vainio maraton voitto",
+        "K-ryhmän rekka Iran hautajaiskiertue"
+      ],
+      "results": [
+        {
+          "title": "Historiallinen kuulento lähenee - astronautit saapuivat avaruuskeskukseen",
+          "url": "https://www.is.fi/ulkomaat/art-2000011909859.html",
+          "snippet": "Nasan Artemis II -kuulennon suunniteltu laukaisuaika on 1. huhtikuuta 2026. Lennon astronautit saapuivat Kennedyn avaruuskeskukseen Floridaan. IS näytti tilaisuuden suorana lähetyksenä. Lähetys on päättynyt. Artemis II -miehistössä on kolme yhdysvaltalaista astronauttia - Reid Wiseman ..."
+        },
+        {
+          "title": "Historiallinen kuulento onnistui - \"Mikä matka\"",
+          "url": "https://www.is.fi/ulkomaat/art-2000011937114.html",
+          "snippet": "Nasan historiallinen Artemis II -kuulento päättyi varhain lauantaiaamuna Suomen aikaa, kun matka on kestänyt kymmenen päivää."
+        },
+        {
+          "title": "Nyt mennään! Historiallinen Kuulento on nyt hyvin lähellä",
+          "url": "https://tekniikanmaailma.fi/nyt-mennaan-historiallinen-kuulento-on-nyt-hyvin-lahella/",
+          "snippet": "Historiallinen Kuulento on nyt hyvin lähellä Artemis 2 -lennon astronautit (vasemmalta): komentajana toimiva Reid Wiseman, Victor Glover, Christina Koch ja Jeremy Hansen."
+        },
+        {
+          "title": "\"Laskeutuminen kuin oppikirjasta\" - historiallinen kuulento palasi",
+          "url": "https://www.verkkouutiset.fi/a/laskeutuminen-kuin-oppikirjasta-historiallinen-kuulento-palasi/",
+          "snippet": "Artemis II -kuulento on palannut onnistuneesti Maahan \"oppikirjamaisen\" laskeutumisen jälkeen. Historiallinen kymmenen päivän mittainen avaruuslento on näin saatu päätökseen, kertoo BBC. Tiimi laskeutui Tyynellemerelle lähellä Yhdysvaltain Kalifornian rannikkoa perjantain ja lauantain välisenä yönä kello 3.07 Suomen aikaa."
+        },
+        {
+          "title": "Testaa tietosi vuoden 2026 uutisvisassa | Kotimaa | Yle",
+          "url": "https://yle.fi/a/74-20260272",
+          "snippet": "Historiallinen kuulento, Alisa Vainion älytön maratonvoitto ja K-ryhmän rekka keskellä iranilaista hautajaiskiertuetta - muun muassa näitä ja paljon muuta on mahtunut uutisvuoteen 2026. Testaa, kuinka tarkasti muistat uutisvuoden yksityiskohdat!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Alkuperäinen artikkeli on lähes sanasta sanaan kopio Ylen uutisvisan esittelytekstistä (Lähde 5). Lähteet 1–4 tukevat väitettä \"historiallisesta kuulennosta\" (Artemis II), joka sijoittuu vuoteen 2026.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta artikkeli puhuu vuodesta 2026 menneessä aikamuodossa, vaikka lähteet 1 ja 3 kuvaavat tapahtumaa vielä lähestyvänä.\n3. **Puutteet:** Alkuperäinen teksti on vain lyhyt mainos/teaser. Se ei kerro yksityiskohtia kuulennon kulusta, miehistöstä tai laskeutumispaikasta, joita lähteet 1–4 avaavat.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä ja kuvaavat saman Artemis II -mission eri vaiheita (valmistelu, lento ja paluu). Lähde 5 on alkuperäisen tekstin alkuperäinen lähde.\n5. **Yleisarvio:** Artikkeli on luotettava siinä mielessä, että se toistaa Ylen sisältöä, mutta se on luonteeltaan vain linkitys visaan, ei uutisartikkeli. Huomionarvoista on, että teksti käsittelee vuotta 2026, mikä viittaa joko tulevaisuuteen tai fiktiiviseen/simuloituun uutisympäristöön, riippuen nykyhetkestä."
+    }
+  }
+}
