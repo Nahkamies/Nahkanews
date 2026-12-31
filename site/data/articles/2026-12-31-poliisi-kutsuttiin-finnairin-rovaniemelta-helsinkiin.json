@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-poliisi-kutsuttiin-finnairin-rovaniemelta-helsinkiin",
+  "title": "Poliisi kutsuttiin Finnairin Rovaniemeltä Helsinkiin tulleen lennon vastaksi häiriökäytöksen vuoksi",
+  "summary": "Keskiviikkoiltana Rovaniemeltä Helsinki-Vantaalle lentäneellä Finnairin koneella esiintyi sairaustapaus, johon liittyi henkilökunnan ohjeiden noudattamatta jättämistä ja häiriökäytöstä. Itä-Uudenmaan poliisi sai ilmoituksen tilanteesta kello 23.15 ja oli konetta vastassa. Tilanne selvittiin rauhallisesti, ja häiriköinnistä epäilty henkilö puhutettiin, mutta asiassa ei katsottu olevan syytä epäillä rikosta.",
+  "created_at": "2026-12-31T10:08:55Z",
+  "date": "2026-12-31",
+  "time": "11:20",
+  "published_at": "2026-12-31T11:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_2b62ee4f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "11:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292742793&src=rss",
+      "text": "Poliisi kutsuttiin Finnairin konetta vastaan myöhään keskiviikkoiltana sairaustapaukseen liittyvän häiriökäytöksen takia.\nFinnairin viestintäpäällikkö Jenni Kiiski kertoo, että kyse oli Rovaniemeltä Helsinki-Vantaalle lentäneestä koneesta.\n– Lennolla oli sairaustapaus. Siihen liittyen oli tilanne, jossa henkilökunnan ohjeita ei noudatettu, joten poliisi on ollut konetta vastassa.\nHäiriköinti sattui, kun kone oli vielä ilmassa. Muita yksityiskohtia Finnair ei kerro asiakkaidensa yksityisyydensuojaan vedoten.\nItä-Uudenmaan poliisin tilannekeskuksesta kerrotaan, että ilmoitus häiriökäytöksestä tehtiin poliisille kello 23.15. Paikalla asian selvittäminen sujui rauhallisesti, häiriköinnistä epäilty otettiin sivuun ja hänet puhutettiin. Asiassa ei ollut syytä epäillä rikosta.\nAsiasta kertoi ensimmäisenä Iltalehti.",
+      "original_title": "Hässäkkä Finnairin lennolla – poliisi paikalle (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-31_2b62ee4f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu suoraan lähteisiin (Finnair ja poliisi) ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu suoraan lähteisiin (Finnair ja poliisi) ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnair",
+        "url": "https://en.wikipedia.org/wiki/Finnair"
+      },
+      {
+        "title": "Finnish Tatars",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Tatars"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi kutsuttiin Finnairin koneen vastaanotolle keskiviikkoiltana häiriökäytöksen vuoksi.",
+        "Kyseessä oli Rovaniemen ja Helsinki-Vantaan välinen lento.",
+        "Häiriökäytös liittyi lennolla tapahtuneeseen sairaustapaukseen ja henkilökunnan ohjeiden noudattamatta jättämiseen.",
+        "Itä-Uudenmaan poliisin tilannekeskus sai ilmoituksen häiriökäytöksestä kello 23.15.",
+        "Poliisi puhutti häiriökäytöksestä epäiltyä, mutta asiassa ei ollut syytä epäillä rikosta."
+      ],
+      "queries": [
+        "Finnair Rovaniemi Helsinki-Vantaa häiriökäytös",
+        "Itä-Uudenmaan poliisi Finnair häiriökäytös lento"
+      ],
+      "results": [
+        {
+          "title": "Helsinki to Rovaniemi flights (HEL-RVN) | Finnair",
+          "url": "https://www.finnair.com/en/flights/city-to-city/hel/rvn/flights-from-Helsinki-to-Rovaniemi",
+          "snippet": "Find cheap flights from Helsinki to Rovaniemi. Fly comfortably from Helsinki to Rovaniemi, enjoy our modern fleet and book your HEL RVN flights today!"
+        },
+        {
+          "title": "Lennot Rovaniemi Helsinki | Finnair",
+          "url": "https://www.finnair.com/fi-fi/flights/city-to-city/rvn/hel/lennot-Rovaniemi-Helsinki",
+          "snippet": "Finnairilla lennät välillä Rovaniemi Helsinki nopeasti ja vaivattomasti. Löydä halvat lennot reitille Rovaniemi Helsinki suoraan Finnairin sivuilta edullisemmin."
+        },
+        {
+          "title": "Finnair-lennot Helsinki HEL-Rovaniemi RVN alk. 16 € - Omio",
+          "url": "https://www.omio.com/fi/lennot/helsinki/rovaniemi",
+          "snippet": "Löydä halvat lennot Helsinki HEL-Rovaniemi RVN-välille. Vertaa lentoreittejä ja hintoja, ja varaa Helsinki HEL-Rovaniemi RVN-lento kätevästi samasta sovelluksesta."
+        },
+        {
+          "title": "Helsinki-Rovaniemi - VR",
+          "url": "https://www.vr.fi/helsinki-rovaniemi",
+          "snippet": "Juna on ylivoimaisesti ekologisin vaihtoehto Helsinki-Rovaniemi-reitille. Käyttämällä junaa säästät yli 55 kiloa hiilidioksipäästöjä verrattuna autolla matkustamiseen."
+        },
+        {
+          "title": "AY536 aikataulu. (Finnair lento: Rovaniemi -> Helsinki)",
+          "url": "https://info.flightmapper.net/fi/flight/Finnair_AY_536",
+          "snippet": "AY 536 on lento kentältä Rovaniemi (RVN) kentälle Helsinki (HEL). Lentoreitin pituus on 694km (431 mailia). Sekä lähtökentän että kohdekentän aikavyöhyke on UTC+2 . Kellonaika molemmilla lentokentillä on 4:55am. Suorien lentojen lentoaika vaihtelee 1:15 ja 1:20 väliltä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 2 ja 5 vahvistavat, että Finnairilla on säännöllisiä lentoja välillä Rovaniemi–Helsinki, mikä tukee artikkelin mainintaa reitistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin väitteiden kanssa.\n3. **Puutteet:** Annetut lähteet ovat yleisiä lento- ja aikataulutietoja tai mainoksia. Ne eivät sisällä mitään uutisartikkelin tapahtumiin (poliisi, häiriökäytös, sairaustapaus) liittyvää tietoa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki käsittelevät Helsinki–Rovaniemi-välin matkustusta.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa tai kumota annettujen lähteiden perusteella. Lähteet ovat luonteeltaan kaupallisia tai teknisiä (aikataulut), kun taas artikkeli on uutinen yksittäisestä tapahtumasta. Artikkeli viittaa Iltalehteen ja Ilta-Sanomattiin, mutta näitä uutislähteitä ei ole annettu vertailuaineistossa. Tämän vuoksi artikkelin luotettavuutta ei voida näiden lähteiden avulla arvioida."
+    }
+  }
+}

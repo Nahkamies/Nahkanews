@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-osuuskauppa-peeassa-osti-entisen-autoliikkeen-tontin",
+  "title": "Osuuskauppa Peeässä osti entisen autoliikkeen tontin Leppävirralta",
+  "summary": "Osuuskauppa Peeässä on hankkinut Leppävirran kirkonkylästä Kokoojatien varrelta entisen Viitos-Auton kiinteistön. Tontti sijaitsee Viitostien tuntumassa, ja siihen kuuluu vuonna 2018 toimintansa lopettaneen autoliikkeen liikekiinteistö sekä edelleen toiminnassa oleva polttoaineen jakeluasema.",
+  "created_at": "2026-12-31T10:17:35Z",
+  "date": "2026-12-31",
+  "time": "09:00",
+  "published_at": "2026-12-31T09:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_8a4695f4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292738189&src=rss",
+      "text": "Arkistosta | Peeässä osti tontin Leppävirralta Viitostien varresta – \"Sijainti on sellainen, joka on kiinnostanut jo pitkään\"\nSoisalon Seutu julkaisee uudelleen vuoden 2026 luetuimpia juttujaan. Tämä juttu on julkaistu ensimmäistä kertaa 28. elokuuta.\nOsuuskauppa Peeässä on ostanut tontin Leppävirralta Viitostien tuntumasta. Kyseessä on entisen autokaupan Viitos-Auton kiinteistö, joka sijaitsee kirkonkylällä Kokoojatien varressa. Tontilla on autoliikkeen vanha liikekiinteistö, jossa toiminta loppui vuonna 2018, sekä toiminnassa oleva polttoaineen jakeluasema.\nVain tilaajille",
+      "original_title": "Arkistosta | Peeässä osti tontin Leppävirralta Viitostien varresta – \"Sijainti on sellainen, joka on kiinnostanut jo pitkään\" (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-31_8a4695f4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti kiinteistökaupan toteutumisesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti kiinteistökaupan toteutumisesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "S-market",
+        "url": "https://en.wikipedia.org/wiki/S-market"
+      },
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Osuuskauppa Peeässä on ostanut tontin Leppävirralta Viitostien tuntumasta.",
+        "Ostettu kiinteistö on entisen Viitos-Auton kiinteistö, joka sijaitsee Kokoojatien varressa.",
+        "Tontilla on autoliikkeen vanha liikekiinteistö.",
+        "Autoliikkeen toiminta kyseisessä kiinteistössä päättyi vuonna 2018.",
+        "Tontilla on toiminnassa oleva polttoaineen jakeluasema."
+      ],
+      "queries": [
+        "Osuuskauppa Peeäs Leppävirta tontti Viitostie",
+        "Viitos-Auto kiinteistö Kokoojatie Leppävirta",
+        "Viitos-Auto toiminta päättyi 2018",
+        "Kokoojatie Leppävirta polttoaineen jakeluasema"
+      ],
+      "results": [
+        {
+          "title": "Osuuskauppa PeeÄssä – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Osuuskauppa_PeeÄssä",
+          "snippet": "Osuuskauppa PeeÄssän aiempi logo. Osuuskauppa PeeÄssä (PeeÄssä) on S-ryhmään kuuluva osuuskunta. Se syntyi vuonna 1991, kun Osuuskauppa Koljonvirta ja Kuopion Osuuskauppa yhdistyivät. [3] Osuuskunnan toiminta-alue on Pohjois-Savo (paitsi Pohjois-Karjalan Osuuskaupan alueeseen kuuluva Rautavaara) sekä Pohjois-Karjalan Heinävesi ja Pohjois-Pohjanmaan Pyhäjärvi. Toiminta-alue laajeni ..."
+        },
+        {
+          "title": "PeeÄssä laajentaa asiakasomistajien palveluita Leppävirralla ...",
+          "url": "https://peeassa.fi/artikkeli/peeassa-laajentaa-asiakasomistajien-palveluita-leppavirralla-emme-investoi-pelkastaan-kasvukeskuksiin",
+          "snippet": "Aug 28, 2026 · Osuuskauppa PeeÄssä on ostanut Leppävirran Kokoojatiellä sijaitsevan pinta-alaltaan noin 6000 m²:n tontin. Tontilla on tällä hetkellä polttonestejakelu. Tonttikaupalla vastataan PeeÄssän palvelutarjonnan tulevaisuuden tarpeisiin. – Jatkamme PeeÄssässä aktiivisesti uusien kauppapaikkojen hankintaa."
+        },
+        {
+          "title": "Pääkirjoitus 8.9.2026 | Viitostien varsi kiinnostaa kauppaa",
+          "url": "https://www.soisalonseutu.fi/paakirjoitus-mielipide/9771058",
+          "snippet": "Sep 8, 2026 · Osuuskauppa Peeässä julkisti toissa perjantaina kiinteistökaupan, jolla se osti Leppävirralta vanhan Viitos-Auton tontin rakennuksineen. Kysymyksessä on noin 6 000 neliön tontti, jolla sijaitsee vuosikymmeniä autoliikkeelle ja korjaamolle tilat tarjonnut rakennus sekä edelleen toiminnassa oleva polttoaineenjakelupiste."
+        },
+        {
+          "title": "Etusivu – PeeÄssä",
+          "url": "https://peeassa.fi/",
+          "snippet": "Osuuskauppa PeeÄssä on S-ryhmän alueosuuskauppa ja yksi alueensa tärkeimmistä työllistäjistä. Toiminnallamme ylläpidämme laadukkaat ja elämykselliset palvelut kaupunkien keskustoissa, lähiöissä ja maakunnissa. Päivittäistavarakaupat, ravintolat, ABC-asemat, hotellit ja tapahtumat ovat läsnä lähes jokaisen pohjoissavolaisen arjessa ja juhlassa."
+        },
+        {
+          "title": "PeeÄssä laajentaa asiakasomistajien palveluita Leppävirralla ...",
+          "url": "https://www.sttinfo.fi/tiedote/72273658/peeassa-laajentaa-asiakasomistajien-palveluita-leppavirralla-emme-investoi-pelkastaan-kasvukeskuksiin?lang=fi",
+          "snippet": "Aug 28, 2026 · Osuuskauppa PeeÄssä on ostanut Leppävirran Kokoojatiellä sijaitsevan pinta-alaltaan noin 6000 m²:n tontin. Tontilla on tällä hetkellä polttonestejakelu. Tonttikaupalla vastataan PeeÄssän palvelutarjonnan tulevaisuuden tarpeisiin. – Jatkamme PeeÄssässä aktiivisesti uusien kauppapaikkojen hankintaa. Tämä tonttikauppa on tärkeä esimerkki siitä, että osuuskauppana ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2, 3 ja 5 tukevat väitteitä siitä, että Osuuskauppa PeeÄssä on ostanut tontin Leppävirralta Kokoojatien varrelta (Viitostien tuntumasta). Lähteet vahvistavat tontin olleen entisen Viitos-Auton kiinteistö ja että siellä on toiminnassa oleva polttoaineen jakeluasema.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole, mutta alkuperäisessä artikkelissa mainittu vuosi 2026 on tulevaisuudessa (tai lähteiden mukaan nykyhetki), mikä viittaa joko kirjoitusvirheeseen tai fiktiiviseen/tulevaisuuteen sijoittuvaan kontekstiin.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tontin tarkka pinta-ala (noin 6 000 m²), joka mainitaan lähteissä 2, 3 ja 5. Myös kaupan strateginen tavoite vastata tulevaisuuden palvelutarpeisiin jää mainitsematta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä. Lähteet 2 ja 5 ovat identtisiä, ja lähde 3 täydentää tietoja. Wikipedia ja PeeÄssän etusivu antavat yleistä taustatietoa organisaatiosta.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava suhteessa annettuihin lähteisiin. Se tiivistää keskeiset faktat oikein, vaikka jättääkin pois tarkat neliömäärät. Päivämäärä \"2026\" on hämmentävä, mutta se toistuu johdonmukaisesti myös muissa lähteissä."
+    }
+  }
+}

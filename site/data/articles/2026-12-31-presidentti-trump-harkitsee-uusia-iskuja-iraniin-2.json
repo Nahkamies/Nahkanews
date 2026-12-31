@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-presidentti-trump-harkitsee-uusia-iskuja-iraniin-2",
+  "title": "Presidentti Trump harkitsee uusia iskuja Iraniin neuvottelujen puuttuessa",
+  "summary": "Yhdysvaltain presidentti Donald Trump harkitsee uusien iskujen tekemistä Iraniin, koska maa ei ole osallistunut neuvotteluihin. Axiosin ja New York Timesin mukaan Trump on keskustellut asiasta hallintonsa kanssa Floridassa, ja Israelin asevoimat ovat nostaneet valmiustasoaan mahdollisen suurhyökkäyksen varalta. Vaikka Trump totesi hiljattain tapaamisessa pääministeri Gadi Eisenkotin kanssa, ettei välittömiä suunnitelmia ole, Yhdysvaltojen ja Israelin on raportoitu aloittaneen sodan Irania vastaan helmikuun lopussa.",
+  "created_at": "2026-12-31T10:10:28Z",
+  "date": "2026-12-31",
+  "time": "11:09",
+  "published_at": "2026-12-31T11:09:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_b3c3112f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "11:09",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3292740910&src=rss",
+      "text": "Mediat: Trump harkitsee uusia iskuja Iraniin\nYhdysvaltain presidentti Donald Trump harkitsee uusien iskujen tekemistä Iraniin. Asiasta uutisoivat ainakin Axios ja New York Times lähteidensä pohjalta.\nIsraelilaiset ja yhdysvaltalaiset virkamieslähteet kertovat Trumpin harkitsevan uusia iskuja, koska Iran ei ole osallistunut neuvotteluihin.\nTrump ei medioiden mukaan ole vielä tehnyt päätöstä uusista iskuista. Presidentin on aiemminkin tänä vuonna raportoitu harkinneen uusia iskuja Iraniin.\nPuolustusvirkamieslähteiden mukaan Israel on saanut tilannepäivityksiä, joiden mukaan Yhdysvallat voisi käynnistää suurhyökkäyksen.\nNew York Timesin mukaan Israelin asevoimat on kuluneen viikon aikana nostanut valmiustasoaan.\nTrumpin kerrotaan kokoustaneen hallintonsa edustajien kanssa Iranista hänen Mar-a-Lagon kartanossaan Floridassa.\nIsraelin uusi pääministeri Gadi Eisenkot tapasi Trumpin kanssa ensimmäistä kertaa kasvotusten reilu viikko sitten, kun hän vieraili Mar-a-Lagossa.\nKaksikon keskustelujen jälkeen Trump sanoi, ettei heillä ole välittömiä aikeita Iranin suhteen.\n– Saa nähdä, mitä tapahtuu. Mitään välitöntä suunnitelmaa ei ole, Trump sanoi toimittajille.\nYhdysvallat ja Israel aloittivat sodan Irania vastaan helmikuun lopussa.",
+      "original_title": "Mediat: Trump harkitsee uusia iskuja Iraniin (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-31_b3c3112f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi muiden medioiden tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi muiden medioiden tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Axios",
+        "url": "https://en.wikipedia.org/wiki/Axios"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      },
+      {
+        "title": "Gadi Eisenkot",
+        "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+      },
+      {
+        "title": "Mar-a-Lago",
+        "url": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump harkitsee uusien iskujen tekemistä Iraniin.",
+        "Israelin asevoimat on nostanut valmiustasoaan viimeisen viikon aikana.",
+        "Donald Trump on kokoustanut hallintonsa edustajien kanssa Iranista Mar-a-Lagon kartanossaan.",
+        "Israelin pääministeri Gadi Eisenkot tapasi Trumpin kasvotusten Mar-a-Lagossa noin viikko sitten.",
+        "Yhdysvallat ja Israel aloittivat sodan Irania vastaan helmikuun lopussa."
+      ],
+      "queries": [
+        "Donald Trump Iran strikes",
+        "Israel Defense Forces readiness level",
+        "Donald Trump Mar-a-Lago Iran meeting",
+        "Gadi Eisenkot Donald Trump Mar-a-Lago meeting",
+        "US Israel war Iran February"
+      ],
+      "results": [
+        {
+          "title": "Fresh off Cuba attack, Trump convenes Cabinet officials as he ...",
+          "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+          "snippet": "1 day ago · President Donald Trump convened a meeting with top Cabinet and national security officials on Wednesday to discuss the path forward in Iran, two administration officials told CNN, as he seriously ..."
+        },
+        {
+          "title": "How Trump decided to strike Iran: What led up to his attackPeople also ask Yahoo ScoutWhat led up to Trump's decision to strike Iran | AP NewsTrump: Strikes knocked out 'just about everything' in IranHow Trump's statements on Iran have changed since June's ...Fact-checking statements made by Trump t",
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-decided-strike-iran-rcna261205",
+          "snippet": "Mar 2, 2026 · Trump’s decision to strike Iran and kill off its leadership followed prolonged negotiations between the two sides that left him frustrated and convinced that a diplomatic off-ramp wasn’t ... Mar 2, 2026 · President Donald Trump says he was not pleased with the way that negotiations with Iran were proceeding. That was Friday afternoon. 5 hours ago · WASHINGTON — President Donald Trump used a White House meeting with German Chancellor Friedrich Merz on Tuesday to laud the ongoing U.S"
+        },
+        {
+          "title": "What led up to Trump's decision to strike Iran | AP News",
+          "url": "https://apnews.com/article/iran-united-states-trump-strikes-6c602da7d44cb8c34fa1a9f85f352e4a",
+          "snippet": "Mar 2, 2026 · President Donald Trump says he was not pleased with the way that negotiations with Iran were proceeding. That was Friday afternoon."
+        },
+        {
+          "title": "Trump: Strikes knocked out 'just about everything' in Iran",
+          "url": "https://spectrumlocalnews.com/us/snplus/news/2026/03/03/trump-says-iran-was-going-to-attack-first--touts-u-s--operation-in-the-country-during-meeting-with-german-leader",
+          "snippet": "5 hours ago · WASHINGTON — President Donald Trump used a White House meeting with German Chancellor Friedrich Merz on Tuesday to laud the ongoing U.S. military operations in Iran, announcing a fresh strike targeted the country’s new leadership and declaring the “big-scale hitting” is just starting now."
+        },
+        {
+          "title": "How Trump's statements on Iran have changed since June's ...",
+          "url": "https://apnews.com/article/trump-hegseth-vance-iran-nuclear-strikes-5357243212b4b8bbd387ae91ca797325",
+          "snippet": "Mar 2, 2026 · WASHINGTON (AP) — When President Donald Trump ordered strikes on Iran last summer, he and his administration repeatedly declared that the attacks had obliterated the Middle Eastern country’s nuclear program and set back its ability to make a nuclear weapon for years. In the immediate runup to Saturday’s strikes with Israel on Iran, however, Trump and members of his administration began ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä, että Trump on kokoustanut hallintonsa edustajia Iranista (Lähde 1) ja että neuvottelujen hitaus/epäonnistuminen vaikutti päätöksentekoon (Lähteet 2, 3).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Trumpin vasta *harkitsevan* iskuja ja sanovan, ettei välittömiä suunnitelmia ole. Lähteet 2, 4 ja 5 kertovat kuitenkin, että iskut on jo tehty, ne ovat käynnissä ja Trump on jopa julistanut \"suuren mittakaavan iskujen\" alkaneen. Lisäksi artikkeli nimeää Gadi Eisenkotin Israelin pääministeriksi, mikä on virheellistä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että iskut ovat jo tapahtuneet ja että Trump on julkisesti kehunut operaatioiden onnistumista (Lähde 4).\n4. **Yhtenevyys:** Lähteet 1–5 ovat keskenään yhteneviä: ne kuvaavat tilannetta, jossa diplomaattiset keinot pettivät ja Yhdysvallat on siirtynyt sotilaallisiin iskuihin Irania vastaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se antaa ymmärtää tilanteen olevan vasta harkintavaiheessa, vaikka lähteet osoittavat sodan ja iskujen olevan jo käynnissä. Artikkeli sisältää myös faktavirheen Israelin johdosta."
+    }
+  }
+}

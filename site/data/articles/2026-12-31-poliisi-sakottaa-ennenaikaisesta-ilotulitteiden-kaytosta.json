@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-poliisi-sakottaa-ennenaikaisesta-ilotulitteiden-kaytosta",
+  "title": "Poliisi sakottaa ennenaikaisesta ilotulitteiden käytöstä Etelä-Savossa",
+  "summary": "Savonlinnassa on raportoitu ennenaikaisesta ilotulitteiden paukuttelusta, mikä johtaa räjähdesäännösten rikkomisesta annettaviin sakkoihin ja tuotteiden takavarikointiin. Ilotulitteiden sallittu käyttöaika on 31.12.–1.1. kello 18–02, ja alle 18-vuotiailta käyttö ja hallussapito on kielletty. Itä-Suomen poliisilaitoksen komisario Esko Salon mukaan yli 15-vuotiaat alaikäiset voivat saada sakkoja, ja nuorempien kohdalla vastuu siirtyy vanhemmille. Lisäksi Etelä-Savon pelastuslaitos on kieltänyt ilotulitukset Mikkelin ydinkeskustassa sekä Mikaelin läheisyydessä, ja poliisi valvoo näitä alueita näkyvästi uuden vuoden juhlan aikana.",
+  "created_at": "2026-12-31T10:06:20Z",
+  "date": "2026-12-31",
+  "time": "11:45",
+  "published_at": "2026-12-31T11:45:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfietelasavo_2026-12-31_64a22e35.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-31",
+      "time": "11:45",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3292749020&src=rss",
+      "text": "Ilotulitteita on ammuttu ennenaikaisesti tänäkin vuonna Etelä-Savossa.\nEsimerkiksi Savonlinnassa poliisi sai tiistai-iltana muutamia ilmoituksia ilotulitteiden paukuttelusta.\nItä-Suomen poliisilaitoksen komisario Esko Salo sanoo, että ihmiset ilmoittavat monesti häiriötä aiheuttavasta ilotulitteiden metelistä. Yksittäisistä paukahduksista ei hänen mukaansa yleensä ilmoiteta poliisille.\n– Kun urakalla paukutellaan, niistä ilmoitetaan, Salo kertoo.\nPoliisi ottaa ilotulitteet haltuunsa, jos niitä ammutaan muulloin kuin uuden vuoden aattoiltana tai yönä. Ampumisesta saa silloin sakkoa räjähdesäännösten rikkomisesta. Sallittu ajankohta on 31.12.–1.1. kello 18–02.\nLaittomasti ampumisesta sakkoja\nAlle 18-vuotias ei saa ampua tai pitää hallussa ilotulitteita.\nItä-Suomen poliisilaitoksen komisario Esko Salo kertoo, että poliisi voi antaa yli 15-vuotiaalle alaikäiselle sakot, jos nuori ampuu raketteja tai tällä on hallussaan niitä. Lisäksi poliisi ottaa raketit pois.\nJos ampuja on alle 15-vuotias, vanhempiin otetaan yhteyttä ja poliisi selvittää, mistä ilotulitteet ovat peräisin. Vanhemmat voivat saada sakkoa ilotulitteiden luovuttamisesta alaikäiselle.\nSalon mukaan sakon nimitykset vaihtelevat tilanteesta riippuen. Rakettien ampumisesta ihmisiä kohti tai ilotulitteiden käyttökieltoalueilla paukuttelusta seuraa myös rapsut.\nEtelä-Savon pelastuslaitos on kieltänyt ilotulitukset Mikkelin ydinkeskusta-alueella ja konsertti- ja kongressitalo Mikaelin läheisyydessä.\nPoliisi valvoo Mikkelissä\nPoliisi valvoo näkyvästi Mikkelin ilotulituskieltoalueilla sekä paikoissa, joissa kokoontuu paljon ihmisiä ja erityisesti nuorisoa.\n– Uuden vuoden yö on yksi vuoden vilkkaimmista työvuoroista. Tehtäviä on riittämiin ja siinä ohella yritämme pitää näkyvää valvontaa alueilla, joissa ongelmia on ilmennyt aiemmin, Salo kertoo.\nPoliisia työllistää uutena vuotena eniten päihteisiin liittyvät tehtävät, kuten melutehtävät, pahoinpitelyt ja rattijuopumukset.",
+      "original_title": "Poliisi sakottaa ennenaikaisesta ilotulitteiden paukuttelusta (Yle)",
+      "file": "highfietelasavo_2026-12-31_64a22e35.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti poliisin toiminnasta ja säädöksistä, perustuen suoraan viranomaislähdettä koskeviin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti poliisin toiminnasta ja säädöksistä, perustuen suoraan viranomaislähdettä koskeviin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Aapo (film)",
+        "url": "https://en.wikipedia.org/wiki/Aapo_(film)"
+      },
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      },
+      {
+        "title": "Mikkeli",
+        "url": "https://en.wikipedia.org/wiki/Mikkeli"
+      },
+      {
+        "title": "Mikaeli",
+        "url": "https://en.wikipedia.org/wiki/Mikaeli"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Savonlinnassa poliisi sai tiistai-iltana ilmoituksia ennenaikaisesta ilotulitteiden paukuttelusta.",
+        "Ilotulitteiden sallittu ampumisaika on 31.12.–1.1. kello 18–02.",
+        "Alle 18-vuotiailla ei ole lupaa ampua tai pitää hallussaan ilotulitteita.",
+        "Poliisi voi antaa yli 15-vuotiaalle alaikäiselle sakot ilotulitteiden ampumisesta tai hallussapidosta.",
+        "Etelä-Savon pelastuslaitos on kieltänyt ilotulitukset Mikkelin ydinkeskustassa sekä Mikaelin läheisyydessä."
+      ],
+      "queries": [
+        "Savonlinna poliisi ilotulitteet tiistai-ilta",
+        "Suomi ilotulitteiden sallittu ampumisaika",
+        "ilotulitteiden ikäraja Suomi",
+        "alaikäisen sakot ilotulitteet Suomi",
+        "Etelä-Savon pelastuslaitos ilotulituskiellot Mikkeli"
+      ],
+      "results": [
+        {
+          "title": "Savonlinnan poliisiasema, poliisipäivystys - Itä-Suomen ...",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/savonlinnan-poliisiasema-poliisipaivystys-ita-suomen-poliisilaitos/1a59b7c5-8238-4c1f-816c-97f12f25e00b",
+          "snippet": "Jun 3, 2026 · Savonlinnan poliisiasema on paikallispoliisin toimipiste. Sisäänkäynti on syvennyksessä ja on valaistu. Sisäänkäynnin yhteydessä on 3 peräkkäistä porrasaskelmaa. Portaiden toisella puolella on käsijohteet. Sisäänkäynnin yhteydessä on luiska. Luiska on alle 6 metriä pitkä. Luiskan molemmilla puolilla on käsijohteet. Sisäänkäynnin ovet erottuvat selkeästi, lasiovissa on ..."
+        },
+        {
+          "title": "Savonlinnan poliisiasema, lupapalvelut - Itä-Suomen ...",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/savonlinnan-poliisiasema-lupapalvelut-ita-suomen-poliisilaitos/ec1b1e54-672a-40cb-bb37-2a4345d71de3",
+          "snippet": "Savonlinnan poliisiasema sijaitsee Olavinlinnan läheisyydessä. Meillä voit hakea passia, henkilökorttia ja muita lupia. Palvelemme pääsääntöisesti ajanvarauksella. Lupapalvelu on suljettu arkipyhinä."
+        },
+        {
+          "title": "Yksi ihminen sai vakavia vammoja teräaseesta – poliisi tutkii ...",
+          "url": "https://yle.fi/a/74-20251448",
+          "snippet": "Oct 14, 2026 · Yksi ihminen sai vakavia vammoja teräaseesta – poliisi tutkii tapon yritystä Savonlinnassa Itä-Suomen poliisi sai perjantai-iltana ilmoituksen Savonlinnan Inkerinkylässä tapahtuneesta puukotuksesta. Itä-Suomen poliisi tutkii Savonlinnan Inkerinkylässä viime perjantaina tapahtuneita väkivallantekoja."
+        },
+        {
+          "title": "Itä-Suomen poliisilaitos, toimipisteet ja palvelut - Poliisi",
+          "url": "https://poliisi.fi/ita-suomen-poliisilaitos-toimipisteet",
+          "snippet": "Itä-Suomen poliisilaitoksen alueella turvapaikkaa ja tilapäistä suojelua hakevia sekä heitä auttavia pyydetään ottamaan yhteyttä poliisiin ensisijaisesti sähköpostilla. Poliisin yhteystiedot tilapäisen suojelun nojalla oleskelulupaa hakeville ja turvapaikanhakijoille"
+        },
+        {
+          "title": "Ilotulitteiden luvaton pauke alkoi liian aikaisin - poliisi ...",
+          "url": "https://yle.fi/a/74-20264430",
+          "snippet": "1 day ago · Ilotulitteiden luvaton pauke alkoi liian aikaisin – poliisi toivoo malttia Poliisi muistuttaa, että ilman pelastusviranomaisen lupaa ilotulitteita saa ampua vasta huomenna uudenvuodenaattona iltakuudesta alkaen."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Vain Lähde 5 tukee yleisellä tasolla väitettä siitä, että ilotulitteita on ammuttu ennenaikaisesti ja että sallittu ajankohta alkaa uudenvuodenaattona klo 18.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin väitteiden kanssa, sillä ne eivät käsittele samoja yksityiskohtia.\n3. **Puutteet:** Alkuperäinen artikkeli on hyvin yksityiskohtainen (mainitsee nimet, paikat ja säädökset), kun taas verkkolähteet ovat joko täysin eri aiheisia (passit, puukotus, esteettömyys) tai hyvin lyhyitä tiedotteita. Lähteet eivät vahvista artikkelin mainitsemia henkilöitä (Esko Salo) tai tarkkoja sakko-ohjeistuksia.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne käsittelevät eri aiheita. Vain Lähde 5 liittyy samaan teemaan.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella vahvistaa luotettavaksi, koska tarjotut lähteet ovat pääosin epäolennaisia. Artikkeli vaikuttaa kuitenkin tyypilliseltä uutisraportilta, mutta sen faktat (kuten henkilöt ja paikalliset kiellot) jäävät tässä vertailussa vahvistamatta."
+    }
+  }
+}

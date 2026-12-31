@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-mies-loukkaantui-vakavasti-jaaonnettomuudessa",
+  "title": "Mies loukkaantui vakavasti jääonnettomuudessa Pietarsaaressa",
+  "summary": "Potkukelkalla ja kahden koiran kanssa liikkunut mies putosi jäihin Pietarsaaressa Aligrundetin ja Bertlot-saaren välissä. Mies onnistui pysymään pinnalla jäänaskaleiden avulla, ja Pietarsaaren paloaseman palomiehet nostivat hänet vedestä. Loukkaantunut kuljetettiin ambulanssilla jatkohoitoon. Toinen koirista kuljetettiin paloasemalle, mutta toinen katosi Bertlot-saarelle. Pelastusoperaatioon osallistui kuusi pelastuslaitoksen yksikköä, ambulanssi, poliisi sekä Turun meripelastuskeskus. Pohjanmaan pelastuslaitos varoittaa alueen erittäin huonosta jäätilanteesta ja kovasta virtauksesta, kehottaen välttämään jäälle menemistä.",
+  "created_at": "2026-12-31T10:07:55Z",
+  "date": "2026-12-31",
+  "time": "11:40",
+  "published_at": "2026-12-31T11:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_ad47d275.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "11:40",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292747103&src=rss",
+      "text": "Mies loukkaantui vakavasti, kun jää petti alta – Pelastuslaitos: ”Ei mitään asiaa”\nPotkukelkalla liikkeellä ollut mies putosi jäihin Pietarsaaressa. Pohjanmaan pelastuslaitoksen mukaan mies loukkaantui tilanteessa vakavasti, ja hänet kuljetettiin ambulanssilla jatkohoitoon.\nOnnettomuus sattui noin 200 metrin päässä mantereesta, Aligrundetin ja siitä itään sijaitsevan Bertlot-saaren välissä. Mies oli liikkeellä yksin kahden koiran kanssa.\nSaadun tiedon mukaan mies ei ehtinyt vajota veden pinnan alapuolelle, vaan hän onnistui pitämään itsensä pinnalla jäänaskaleiden avulla.\n– Toinen koirista kuljetettiin sivullisen toimesta Pietarsaaren paloasemalle. Toinen lähti omille teilleen ja on todennäköisesti tuolla Bertlot-saaressa, pelastuslaitokselta kerrotaan.\nPietarsaaren paloaseman palomiehet etenivät jäätä pitkin miehen luo ja nostivat hänet vedestä. Mies toimitettiin Aligrundetissa odottaneeseen ambulanssiin.\nTehtävään osallistui pelastuslaitokselta kuusi yksikköä, ambulanssi sekä poliisi. Lisäksi Turun meripelastuskeskus osallistui operaatioon etäjohtamisen muodossa.\nPelastushenkilöstö muistuttaa, että jäätilanne onnettomuusalueella on erittäin huono.\n– Ei ole paljon jäätä ja sitten siinä on vielä kova virtaus. Ei mitään asiaa jäälle, pelastuslaitokselta sanotaan.",
+      "original_title": "Mies loukkaantui vakavasti, kun jää petti alta – Pelastuslaitos: ”Ei mitään asiaa” (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_ad47d275.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta onnettomuudesta perustuen pelastuslaitoksen antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta onnettomuudesta perustuen pelastuslaitoksen antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Jakobstad",
+        "url": "https://en.wikipedia.org/wiki/Jakobstad"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mies loukkaantui vakavasti putoamalla jäihin potkukelkalla Pietarsaaressa.",
+        "Onnettomuus tapahtui noin 200 metrin päässä mantereesta Aligrundetin ja Bertlot-saaren välissä.",
+        "Mies oli liikkeellä yksin kahden koiran kanssa.",
+        "Pelastusoperaatioon osallistui kuusi pelastuslaitoksen yksikköä, ambulanssi, poliisi sekä Turun meripelastuskeskus etäjohtamisessa.",
+        "Pohjanmaan pelastuslaitos toteaa jäätilanteen onnettomuusalueella olevan erittäin huono."
+      ],
+      "queries": [
+        "potkukelkkaonnettomuus Pietarsaari jää",
+        "Aligrundet Bertlot-saari jääonnettomuus",
+        "Pohjanmaan pelastuslaitos Pietarsaari jäätilanne",
+        "Pietarsaari jääonnettomuus pelastusoperaatio"
+      ],
+      "results": [
+        {
+          "title": "Aligrundet (vid Bergölandet, Karleby) - Wikipedia",
+          "url": "https://sv.wikipedia.org/wiki/Aligrundet_(vid_Bergölandet,_Karleby)",
+          "snippet": "Aligrundet[1] är en ö i Finland. [2] Den ligger i Bottenviken [3] och i kommunen Karleby [4] i landskapet Mellersta Österbotten, i den nordvästra delen av landet."
+        },
+        {
+          "title": "Aligrundet (vid Knivsund, Karleby) - Wikipedia",
+          "url": "https://sv.wikipedia.org/wiki/Aligrundet_(vid_Knivsund,_Karleby)",
+          "snippet": "Aligrundet är en holme [1] i Finland. [2] Den ligger i sjön Öjasjön [1] och i kommunen Karleby [3] i landskapet Mellersta Österbotten, i den centrala delen av landet, 400 km norr om huvudstaden Helsingfors."
+        },
+        {
+          "title": "Karjalan Jääkäripataljoona - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Karjalan_Jääkäripataljoona",
+          "snippet": "Tämä on täsmennyssivu, joka luettelee monimerkityksisen käsitteen eri merkitykset tai useita eri henkilöitä. Artikkelisivuja, joiden nimessä tai tekstissä lukee \"Karjalan Jääkäripataljoona\", voi hakea sivunnimihaulla, laajalla sivunnimihaulla tai tekstihaulla."
+        },
+        {
+          "title": "Järvien jäänpaksuus Aligrundet, Pietarsaari - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Pietarsaari/Aligrundet/jaanpaksuus/pohjoinen",
+          "snippet": "Pohjois-Suomen järvien jäänpaksuustilanne ja havaintohistoria. Maailman sää > Eurooppa > Suomi > Aligrundet + Lisää omasäähän Ohjeet Sääennusteet > kartat > Järvien jäänpaksuus Ennustekartta, Suomi Kuukausiennuste | Uusi kuukausiennuste: Pari viikkoa tavanomaista lauhempaa säätä - maaliskuun puolella näkyy nyt käänne Blogi | Järvissä on paikoin yli puolen metrin ..."
+        },
+        {
+          "title": "Tuntiennuste Aligrundet, Pietarsaari - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Pietarsaari/Aligrundet/details",
+          "snippet": "Tunneittainen sääennuste Aligrundet. Paikkakuntakohtainen sää ja auringon nousu- ja laskuajat Suomeen ja ulkomaille."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tuki:** Lähteet 4 ja 5 vahvistavat, että Aligrundet sijaitsee Pietarsaaren alueella. Muille väittämille (onnettomuus, loukkaantumiset, pelastusoperaatio) ei löydy tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähde 1 ja 2 sijoittavat Aligrundet-nimiset kohteet Kokkolaan (Karleby), kun taas artikkeli ja lähteet 4–5 sijoittavat sen Pietarsaareen. Tämä viittaa siihen, että alueella on useita samannimisiä paikkoja.\n3. **Puutteet:** Annetut lähteet eivät sisällä tietoa onnettomuudesta, joten ne eivät täydennä artikkelia uutisoinnin osalta.\n4. **Yhtenevyys:** Lähteet eivät ole yhteneviä. Wikipedia-lähteet (1 ja 2) viittaavat eri paikkoihin kuin sääpalvelut (4 ja 5). Lähde 3 on täysin epäolennainen täsmennyssivu.\n5. **Yleisarvio:** Alkuperäinen artikkeli on uutisraportti, kun taas vertailulähteet ovat yleistietoa (Wikipedia, sääpalvelut). Koska lähteistä puuttuu kokonaan tieto itse tapahtumasta, artikkelin faktuaalista oikeellisuutta onnettomuuden osalta ei voida vahvistaa tai kumota näiden lähteiden perusteella. Artikkeli vaikuttaa kuitenkin johdonmukaiselta uutiselta, kun taas lähteet ovat vain maantieteellisiä viitteitä."
+    }
+  }
+}

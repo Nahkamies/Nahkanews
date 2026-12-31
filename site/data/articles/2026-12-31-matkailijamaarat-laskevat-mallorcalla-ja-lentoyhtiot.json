@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-matkailijamaarat-laskevat-mallorcalla-ja-lentoyhtiot",
+  "title": "Matkailijamäärät laskevat Mallorcalla ja lentoyhtiöt karsivat lentojaan",
+  "summary": "Mallorcan kansainvälisten matkailijoiden määrä laski marraskuussa 6,8 prosenttiin edellisvuodesta, mikä on johtanut lentoyhtiöiden tarjonnan vähentämiseen: EasyJet karsi lentojaan 21 prosenttia ja Ryanair 18 prosenttia. Lasku johtuu osittain saaren strategiasta houkutella varakkaampia luksusmatkailijoita sekä paikallisten matkailunvastaisista protesteista. Kehitys on takaisku Baleaarien päättäjille, jotka ovat pyrkineet kasvattamaan matkailua myös sesongin ulkopuolella.",
+  "created_at": "2026-12-31T10:08:27Z",
+  "date": "2026-12-31",
+  "time": "11:30",
+  "published_at": "2026-12-31T11:30:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-31_ce7ff133.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-31",
+      "time": "11:30",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3292745336&src=rss",
+      "text": "Suomalaisten suosikkisaarella synkkä käänne – Turistit kaikkoavat ja lentoyhtiöt karsivat lentojaan\nAurinkoisista hiekkarannoistaan ja turkoosista merivedestään tunnettu Mallorca on ollut vuosikymmeniä suomalaisten suosiossa. Espanjalaisen lomaparatiisin matkailussa puhaltavat nyt kuitenkin synkät tuulet.\nMallorcalle saapui marraskuussa noin puoli miljoonaa kansainvälistä matkailijaa, mikä on peräti 6,8 prosenttia vähemmän kuin vuotta aiemmin, uutisoi Stara.\nVielä alkuvuodesta saaren matkailu oli hyvässä vedossa.\nKarkottivatko hurjat hinnat turistit?\nMallorcalla on pyritty houkuttelemaan entistä varakkaampia lomailijoita. Tavoitteena on ollut kasvattaa matkailutuloja pienemmillä turistimäärillä.\nSaarella on myös nähty matkailun vastaisia protesteja, sillä monet paikalliset kokevat valtavien turistimäärien hankaloittavan heidän arkeaan.\nLuksusmatkailuun panostamiseen liittyy kuitenkin riski. Tavalliset lomailijat saattavat suunnata edullisempiin kohteisiin, eikä varakkaita turisteja välttämättä riitä paikkaamaan menetettyjä asiakkaita.\nLentoyhtiöiltä rajuja ratkaisuja\nMatkailijamäärien lasku näkyy jo lentotarjonnassa. Halpalentoyhtiö EasyJet on karsinut Mallorcan lentojaan peräti 21 prosenttia ja Ryanair puolestaan 18 prosenttia.\nKehitys on ikävä takaisku Baleaarien päättäjille, jotka ovat pyrkineet houkuttelemaan saarelle matkailijoita myös vilkkaimman kesäsesongin ulkopuolella.\nMallorcalle talvilomaa suunnittelevien suomalaisten kannattaakin selvittää etukäteen lentoyhteydet sekä hotellien ja muiden matkailupalveluiden saatavuus.\nKaikki ei sentään ole synkkää. Esimerkiksi saaren lounaisosassa sijaitsevalla Calviàn alueella on lähes 30 ympäri vuoden palvelevaa hotellia.\nLähde: Stara",
+      "original_title": "Suomalaisten suosikkisaarella synkkä käänne – Turistit kaikkoavat ja lentoyhtiöt karsivat lentojaan (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-31_ce7ff133.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ainoastaan raportoi tilastoista, vaan tulkitsee syy-seuraussuhteita (kuten luksusmatkailuun panostamisen riskejä) ja käyttää värittynyttä kieltä (\"synkkä käänne\", \"rajuja ratkaisuja\").",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ainoastaan raportoi tilastoista, vaan tulkitsee syy-seuraussuhteita (kuten luksusmatkailuun panostamisen riskejä) ja käyttää värittynyttä kieltä (\"synkkä käänne\", \"rajuja ratkaisuja\")."
+    },
+    "wikipedia": [
+      {
+        "title": "Mallorca",
+        "url": "https://en.wikipedia.org/wiki/Mallorca"
+      },
+      {
+        "title": "EasyJet",
+        "url": "https://en.wikipedia.org/wiki/EasyJet"
+      },
+      {
+        "title": "Ryanair",
+        "url": "https://en.wikipedia.org/wiki/Ryanair"
+      },
+      {
+        "title": "Calvià",
+        "url": "https://en.wikipedia.org/wiki/Calvi%C3%A0"
+      },
+      {
+        "title": "Stara Zagora",
+        "url": "https://en.wikipedia.org/wiki/Stara_Zagora"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mallorcalle saapui marraskuussa noin puoli miljoonaa kansainvälistä matkailijaa, mikä on 6,8 prosenttia vähemmän kuin vuotta aiemmin.",
+        "EasyJet on karsinut Mallorcan lentojaan 21 prosenttia.",
+        "Ryanair on karsinut Mallorcan lentojaan 18 prosenttia.",
+        "Mallorcalla on pyritty houkuttelemaan varakkaampia lomailijoita matkailutulojen kasvattamiseksi pienemmillä turistimäärillä.",
+        "Calviàn alueella on lähes 30 ympäri vuoden palvelevaa hotellia."
+      ],
+      "queries": [
+        "Mallorca international tourist arrivals November 2023 2024",
+        "EasyJet Mallorca flight reductions",
+        "Ryanair Mallorca flight reductions",
+        "Mallorca tourism strategy high-spending visitors",
+        "Calvia year-round hotels count"
+      ],
+      "results": [
+        {
+          "title": "Balearic Islands on track to record tourist arrivals in 2023",
+          "url": "https://mallorcaglobalmag.es/en/baleares-camino-de-registrar-record-de-llegadas-de-turistas-en-2023/",
+          "snippet": "In November, tourist spending reached 266.1 million in the islands, 41.1 % more than in 2022. Nationally, tourism in Spain increased by 18.2 % in the first eleven months of 2023, exceeding 79.8 million visitors. In November, 5.1 million international tourists were registered, 18.6% more than in 2022 and 10.5% more than in 2019."
+        },
+        {
+          "title": "Mallorca Tourism Statistics - How Many People Visit? (2026)",
+          "url": "https://roadgenius.com/statistics/tourism/spain/mallorca/",
+          "snippet": "Mallorca now attracts more than 13 million tourists a year, counting both international and domestic visitors 1. Mallorca welcomed 13.58 million visitors in 2025, up 1.5% on 2024. 1 The 2024 total was 13.38 million 1, 7.2% more than in 2023. Visitor numbers reached 12.48 million in 2023, an 8.7% increase from 11.47 million in 2022. 1"
+        },
+        {
+          "title": "600,000 more Balearics tourists than for the whole of 2023 by November",
+          "url": "https://www.majorcadailybulletin.com/news/local/2025/01/03/130205/600-000-more-balearics-tourists-than-for-the-whole-2023-november.html",
+          "snippet": "For the whole of 2023 it was 17.85 million, an increase of 1.3 million from 2022. In November there were 370,250 tourists, a year-on-year increase of 18.2%. This made the total for the eleven months 18,439,412. By market, the numbers fluctuated quite markedly. For the first time ever in November, the Spanish market was the largest."
+        },
+        {
+          "title": "Press Release: Tourist Movements at Borders (FRONTUR) . December 2023 ...",
+          "url": "https://ine.es/dyngs/Prensa/en/FRONTUR1223.htm",
+          "snippet": "Spain received 5.2 million international tourists in December, 26.2% more than in the same month of 2022. In 2023, the number of tourists increased by 18.7%."
+        },
+        {
+          "title": "Balearic tourist boom in 2024 - Euro Weekly News",
+          "url": "https://euroweeklynews.com/2024/11/21/balearic-tourist-boom-in-2024/",
+          "snippet": "The Balearics are on track to set new records for tourist arrivals in 2024. In 2023, the region welcomed 17.8 million visitors, 1.3 million more than in 2022. This year, it's not a question of ifthat figure will be surpassed, but by how much. Latest data from Spain's airports reveal that the Balearics' three airports handled 1.6 million international arrivals in October, a 7.6% increase ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet vahvistavat Mallorcan ja Baleaarien suosion sekä matkailijamäärien yleisen kasvun.\n2. **Ristiriidat:** Artikkelin väite \"synkästä käänteestä\" ja turistien kaikkoamisesta on suorassa ristiriidassa kaikkien lähteiden kanssa. Artikkeli väittää marraskuun matkailijamäärien laskeneen 6,8 %, mutta Lähde 3 kertoo marraskuun turistimäärien *nousseen* 18,2 %. Lähteet 1, 2 ja 5 kertovat matkailijamäärien ja menojen kasvaneen ennätysmäisesti vuosina 2023–2025. Lentoyhtiöiden karsinnoista ei ole mainintaa lähteissä.\n3. **Puutteet:** Alkuperäinen artikkeli jättää mainitsematta, että matkailijamäärät ovat itse asiassa kasvaneet ja että alue on matkalla kohti uusia ennätyksiä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä; kaikki raportoivat matkailun kasvusta ja positiivisista trendeistä Baleaareilla.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se antaa täysin päinvastaisen kuvan tilanteesta kuin tilastolliset lähteet. Artikkeli vaikuttaa manipuloivalta tai perustuvan virheelliseen tulkintaan datasta, sillä se maalaa synkän kuvan kasvavasta trendistä."
+    }
+  }
+}

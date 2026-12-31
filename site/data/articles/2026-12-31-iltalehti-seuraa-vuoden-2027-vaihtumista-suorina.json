@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-iltalehti-seuraa-vuoden-2027-vaihtumista-suorina",
+  "title": "Iltalehti seuraa vuoden 2027 vaihtumista suorina lähetyksinä ympäri maailmaa",
+  "summary": "Iltalehti raportoi vuoden 2027 vaihtumisesta eri puolilla maailmaa suorien lähetysten ja tekstiseurannan avulla. Vuosi vaihtuu ensimmäisenä Kiribatin itäisimmällä saarella uudenvuodenaattona klo 12.00 Suomen aikaa, ja tämän jälkeen seurauksena ovat muun muassa Uusi-Seelanti (klo 13.00), Australia, Kiina (klo 18.00), Arabiemiraatit (klo 22.00), Ranska (klo 01.00) sekä Britannia (klo 02.00).",
+  "created_at": "2026-12-31T10:04:32Z",
+  "date": "2026-12-31",
+  "time": "12:00",
+  "published_at": "2026-12-31T12:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_07af67ae.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292752021&src=rss",
+      "text": "Vuosi vaihtuu maailmalla – IL seuraa\nVuoden viimeinen päivä on koittanut ja uusi vuosi on alkamassa. Tässä jutussa voit seurata, miten vuosi 2027 otetaan vastaan ympäri maailmaa.\nIltalehti näyttää tänäkin vuonna suorana lähetyksenä uudenvuodenjuhlia ympäri maailman.\nEnsimmäisenä uuteen vuoteen siirrytään Kiribatin valtion itäisimmällä saarella, Suomen aikaa uudenvuodenaattona kello 12. Kansainvälinen päivämääräraja kulkee aivan saarivaltion tuntumassa.\nKello 13.00 Suomen aikaa vuosi vaihtuu Uudesta-Seelannissa, josta on luvassa suora lähetys Aucklandista. Lähetys paikan päältä alkaa noin kello 12.40. Pian sen jälkeen vuosi vaihtuu Australiassa.\nVuosi vaihtuu Kiinassa klo 18.00 ja Arabiemiraateissa klo 22.00 Suomen aikaa, Ranskassa klo 01.00 ja Britanniassa 02.00. Myös muun muassa näistä näytämme suoraa videokuvaa.\nIltalehti seuraa vuoden vaihtumista eri puolilla maailmaa myös alla olevassa tekstiliveseurannassa.",
+      "original_title": "Vuosi vaihtuu maailmalla – IL seuraa (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-31_07af67ae.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote tulevasta lähetysaikataulusta ja tapahtumien kulusta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote tulevasta lähetysaikataulusta ja tapahtumien kulusta."
+    },
+    "wikipedia": [
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "Kiribati",
+        "url": "https://en.wikipedia.org/wiki/Kiribati"
+      },
+      {
+        "title": "Mongrel Mob",
+        "url": "https://en.wikipedia.org/wiki/Mongrel_Mob"
+      },
+      {
+        "title": "Auckland",
+        "url": "https://en.wikipedia.org/wiki/Auckland"
+      },
+      {
+        "title": "Australia",
+        "url": "https://en.wikipedia.org/wiki/Australia"
+      },
+      {
+        "title": "Bionicle: The Legend Reborn",
+        "url": "https://en.wikipedia.org/wiki/Bionicle%3A_The_Legend_Reborn"
+      },
+      {
+        "title": "Taxonomy",
+        "url": "https://en.wikipedia.org/wiki/Taxonomy"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iltalehti näyttää suorana lähetyksenä uudenvuodenjuhlia ympäri maailman.",
+        "Vuosi 2027 vaihtuu Kiribatin itäisimmällä saarella Suomen aikaa uudenvuodenaattona kello 12.",
+        "Vuosi vaihtuu Uudessa-Seelannissa kello 13.00 Suomen aikaa, ja Aucklandista on luvassa suora lähetys klo 12.40 alkaen.",
+        "Vuosi vaihtuu Kiinassa klo 18.00 ja Arabiemiraateissa klo 22.00 Suomen aikaa.",
+        "Vuosi vaihtuu Ranskassa klo 01.00 ja Britanniassa klo 02.00 Suomen aikaa."
+      ],
+      "queries": [
+        "Iltalehti uudenvuodenjuhlat suora lähetys",
+        "Kiribati New Year 2027 time Finland",
+        "Auckland New Year 2027 live broadcast",
+        "China New Year 2027 time Finland",
+        "UAE New Year 2027 time Finland"
+      ],
+      "results": [
+        {
+          "title": "Iltalehti | IL - Suomen suurin uutispalvelu",
+          "url": "https://www.iltalehti.fi/",
+          "snippet": "10 hours ago · Uutiset, urheilu, viihde, talous, sää, terveys, ruoka, matkailu, autot ja tyyli – Iltalehti, kaikki tuoreet uutiset yhdestä osoitteesta kellon ympäri!"
+        },
+        {
+          "title": "IL-TV Live | Iltalehti",
+          "url": "https://www.iltalehti.fi/iltvlive",
+          "snippet": "Oct 18, 2019 · Kaikki uutiset ja artikkelit aiheesta IL-TV Live. Iltalehti toimittaa kiinnostavia artikkeleita 24 tuntia vuorokaudessa. Klikkaa ja lue uusimmat jutut!"
+        },
+        {
+          "title": "Suorat lähetykset - Iltalehti",
+          "url": "https://www.iltalehti.fi/jalkapallo-suorat-lahetykset",
+          "snippet": "Kaikki uutiset ja artikkelit aiheesta Suorat lähetykset. Iltalehti toimittaa kiinnostavia artikkeleita 24 tuntia vuorokaudessa. Klikkaa ja lue uusimmat jutut!"
+        },
+        {
+          "title": "Suora lähetys: Näin vuosi vaihtuu ympäri maapalloa - Iltalehti",
+          "url": "https://www.iltalehti.fi/ulkomaat/a/aa590114-9221-4eb7-870e-5fcacc83e9f5",
+          "snippet": "Dec 31, 2021 · Iltalehti näytti suorana lähetyksenä uudenvuoden juhlintaa maailmalta. Näin vuosi vaihtui ympäri maapalloa. Suora lähetys alkoi kello 18.45 Thaimaan Bangkokista. Livelähetys eteni Intian Goalta, Moskavaan, Ateenaan, Lontooseen, Tokioon ja Copacabanan rannalta Rio de Janeirosta New Yorkiin. Suora lähetys näytti tunnelmat Yhdysvaltojen itärannikolla lauantaina kello 6.45 Suomen aikaa ..."
+        },
+        {
+          "title": "Vuosi vaihtuu maailmalla: Suora lähetys - Iltalehti",
+          "url": "https://www.iltalehti.fi/iltvuutiset/a/cc56e644-9f92-454e-b563-b86d17fb89a3",
+          "snippet": "Dec 31, 2020 · Iltalehti näyttää suorana lähetyksenä uudenvuoden juhlintaa maailmalta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat väitettä, että Iltalehti näyttää suorana lähetyksenä uudenvuoden juhlintaa maailmalta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää seuraavansa vuoden **2027** vaihtumista. Lähde 4 on päivätty vuodelle 2021 ja lähde 5 vuodelle 2020. Artikkelin aikataulut ja vuosiluku eivät täsmää lähteiden kanssa.\n3. **Puutteet:** Lähde 4 mainitsee konkreettisia kaupunkeja (Bangkok, Goa, Moskova, Ateena, Lontoo, Tokio, Rio de Janeiro, New York), joita alkuperäisessä artikkelissa ei mainita.\n4. **Lähteiden yhtenevyys:** Lähteet 1–3 ovat yleisiä etusivuja/kategorioita. Lähteet 4 ja 5 ovat yhteneviä siinä, että ne kuvaavat Iltalehden perinteistä uudenvuoden lähetystä, mutta ne koskevat eri vuosia.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se vaikuttaa joko vanhalta tekstiltä, johon on vaihdettu väärä vuosiluku (2027), tai tekoälyllä generoidulta sisällöltä, joka on yhdistellyt tietoja virheellisesti. Se ei perustu annettuihin lähteisiin ajankohtaisesti."
+    }
+  }
+}

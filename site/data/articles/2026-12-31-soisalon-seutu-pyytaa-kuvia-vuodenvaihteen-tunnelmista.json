@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-soisalon-seutu-pyytaa-kuvia-vuodenvaihteen-tunnelmista",
+  "title": "Soisalon Seutu pyytää kuvia vuodenvaihteen tunnelmista Leppävirralla",
+  "summary": "Soisalon Seutu hakee lukijoiltaan kuvia Leppävirran vuodenvaihteen tunnelmista, kuten ilotulituksista ja maisemista, julkaistavaksi. Kuvia voi lähettää lehden linkin kautta.",
+  "created_at": "2026-12-31T10:17:56Z",
+  "date": "2026-12-31",
+  "time": "09:00",
+  "published_at": "2026-12-31T09:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_5af01367.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "url": "https://high.fi/rd.cfm?rid=1240&sid=3292738188&src=rss",
+      "text": "Avaa juttu ja lähetä linkin kautta kuvia vuodenvaihteen maisemista ja tunnelmista.\nKuuntele juttu\nIlotulitusta, maisemia, rauhaisaa vuoden viimeisen päivän ja puolenyön tunnelmaa. Miltä vuodenvaihde näyttää Leppävirralla? Lähetä kuvia julkaistavaksi.",
+      "original_title": "Miten vuosi vaihtuu Leppävirralla? Lähetä kuvia julkaistavaksi! (Soisalon Seutu)",
+      "file": "highfipohjoissavo_2026-12-31_5af01367.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali tiedote ja lukijoiden osallistamiseen pyrkivä pyyntö, joka ei sisällä mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali tiedote ja lukijoiden osallistamiseen pyrkivä pyyntö, joka ei sisällä mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Leppävirta",
+        "url": "https://en.wikipedia.org/wiki/Lepp%C3%A4virta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "HighFi Pohjois-Savo pyytää lukijoita lähettämään kuvia vuodenvaihteen tunnelmista Leppävirralla julkaistavaksi."
+      ],
+      "queries": [
+        "HighFi Pohjois-Savo Leppävirta kuvahaaste vuodenvaihde"
+      ],
+      "results": [
+        {
+          "title": "Leppävirta – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Leppävirta",
+          "snippet": "Leppävirta on Suomen kunta, joka sijaitsee Pohjois-Savon maakunnan eteläosassa. Kunnassa asuu 8 878 ihmistä [2] ja sen pinta-ala on 1 519,64 km², josta 383,38 km² on vesistöjä [1]."
+        },
+        {
+          "title": "Leppävirta (Pohjois-Savo): väkiluku ja tunnusluvut",
+          "url": "https://suomistat.com/pohjois-savo/leppavirta/",
+          "snippet": "Kuinka monta asukasta on kunnassa Leppävirta? Leppävirta (Pohjois-Savo): 8 924 asukasta vuonna 2025. Muutos 10 vuodessa: −10,3 %."
+        },
+        {
+          "title": "Toteutuneet asuntokaupat Leppävirta: 686 €/m² – asuntojen ...",
+          "url": "https://www.asunnollehinta.fi/asuntojen-hinnat/pohjois-savo/leppavirta/",
+          "snippet": "Dec 5, 2026 · Toteutuneet asuntokaupat ja asuntojen hinnat Leppävirta: keskineliöhinta lokakuussa 2026 686 €/m², 0,1 % enemmän kuin vuotta aiemmin. Myytyjen asuntojen hinnat asuntotyypeittäin, hintakehitys kuukausittain ja 3 kuukauden ennuste."
+        },
+        {
+          "title": "Juhlapaikka - Visit Leppävirta",
+          "url": "https://visitleppavirta.fi/fi/palvelukategoriat/juhlapaikka",
+          "snippet": "Sarkamäki-Saahkarlahti-Rukkune kylätalo sijaitsee Leppävirran kunnan puolella, n. 10 km Varkaudesta Joensuun suuntaan, osoite Karjalantie 13, 78200 Varkaus Taloa on mahdollisuus vuokrata juhlia varten. Henkilömäärä n.80, keittiössä perusvarustelu, astiasto kuuluu vuokrahintaan."
+        },
+        {
+          "title": "Lautakunta päätti: Leppävirran vuodeosasto kiinni jo ...",
+          "url": "https://yle.fi/a/74-20216282",
+          "snippet": "Mar 19, 2026 · Pohjois-Savon hyvinvointialue on päättänyt sulkea Leppävirran vuodeosaston huhtikuun lopussa. Asiasta päätti torstaina kokoontunut hyvinvointialueen yleisten palveluiden lautakunta. Viranhaltijoiden esitys tuli päätökseksi lautakunnassa äänin 7–4."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Leppävirta on olemassa oleva kunta Pohjois-Savossa.\n2. **Ristiriidat:** Artikkelissa ei ole väitteitä, jotka olisivat ristiriidassa lähteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli on lyhyt pyyntö kuvien lähettämisestä, eikä se sisällä faktatietoa. Lähteet sisältävät runsaasti tietoa kunnan väkiluvusta, asuntokaupoista, juhlapaikoista ja terveyspalveluista, joita artikkelissa ei mainita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä, vaikka väkiluvussa on pientä vaihtelua (Wikipedia vs. tilastolähde), mikä on tyypillistä eri aikajaksoilla kerätylle tiedolle.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava siinä mielessä, että se on luonteeltaan kutsu/pyyntö eikä se esitä tarkistettavia faktaväitteitä. Se on tyypillinen paikallismedian lukijoiden osallistamiseen tähtäävä lyhytteksti.\n\n**Huomio:** Annetut lähteet 3 ja 5 sisältävät päivämääriä vuodelta 2026, mikä viittaa joko virheelliseen dataan tai tulevaisuuden ennusteisiin/fiktiiviseen materiaaliin, mutta tämä ei vaikuta alkuperäisen artikkelin arviointiin."
+    }
+  }
+}
