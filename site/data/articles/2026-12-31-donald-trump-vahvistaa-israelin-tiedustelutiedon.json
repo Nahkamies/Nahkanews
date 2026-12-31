@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-donald-trump-vahvistaa-israelin-tiedustelutiedon",
+  "title": "Donald Trump vahvistaa Israelin tiedustelutiedon mahdollisista kuubalaisdroonihyökkäyksistä Mar-a-Lagon kartanoon",
+  "summary": "Yhdysvaltain presidentti Donald Trump kertoi NBC Newsille, että Israelin tiedustelupalvelu oli varoittanut häntä Iranin Kuubaan toimittamista hyökkäysdrooneista, joiden kohteena olisi voinut olla hänen Mar-a-Lagon kartanonsa Floridassa. Trump vähätteli vaaraa vedoten hyvään puolustukseen ja väisti kysymyksen siitä, miksi hän järjesti G20-kokouksen Doralin lomakeskukseen tiedosta huolimatta. Trump kertoi maanantaina Yhdysvaltojen tehneen sotilaallisen iskun Havannaan droonivaaran sekä huolen kaupallisen laivaliikenteen häirinnästä meridrooneilla vuoksi.",
+  "created_at": "2026-12-31T21:03:07Z",
+  "date": "2026-12-31",
+  "time": "22:55",
+  "published_at": "2026-12-31T22:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_7ced90cd.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "22:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292919665&src=rss",
+      "text": "Yhdysvaltain presidentti Donald Trump sanoo, että hänelle oli kerrottu Israelin tiedustelutiedosta, jonka mukaan kuubalaiset droonit voisivat iskeä hänen Mar-a-Lagon kartanoonsa. Trump kommentoi asiaa torstaina uutiskanava NBC Newsille.\nUutistoimisto Reuters uutisoi keskiviikkona lähteisiinsä viitaten, että Israelin tiedustelu kertoi Yhdysvalloille viime vuoden kesällä Iranin toimittaneen hyökkäysdrooneja Kuubaan. Yksi Kuubaan toimitettujen droonien kohteista olisi voinut olla Mar-a-Lago Floridassa.\nTrump vähätteli NBC:lle mahdollista kuubalaisdroonien aiheuttamaa vaaraa.\n– Meillä on loistava puolustus. Jos emme olisi tienneet asiasta, se olisi voinut olla vaarallista. Mutta me tiesimme siitä, Trump sanoi.\nTrump väisti kysymyksen\nNBC myös kysyi Trumpilta, miksi hän järjesti joulukuussa G20-maiden kokouksen omistamassaan Doralin lomakeskuksessa Floridassa, jos hän tiesi droonihyökkäyksen mahdollisuudesta. Trump väisti kysymyksen.\n– Se (lomakeskus) toimi erittäin hyvin. Se oli aivan lentoaseman vieressä. Lisäksi siellä oli loistavat kokoustilat, Trump kehui.\nTrump kertoi maanantaina, että Yhdysvallat oli tehnyt sotilaallisen iskun Kuuban pääkaupunkiin Havannaan. Trump on perustellut iskuja sillä, että drooneilla olisi voinut hyökätä Yhdysvaltoihin.\nNBC kertoi aiemmin lähteisiinsä viitaten, että Trumpin päätökseen vaikutti osittain hänen kasvava huolensa siitä, että Kuuba voisi häiritä kaupallista laivaliikennettä läheisillä kansainvälisillä vesireiteillä räjähteillä varustetuilla pienillä meridrooneilla.",
+      "original_title": "Trump vahvistaa: Kuubalaisdroonien kohteena olisi voinut olla Mar-a-Lago (Yle)",
+      "file": "highfiulkomaat_2026-12-31_7ced90cd.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Donald Trumpin esittämiä väitteitä sekä uutiskanavien raportoimia tapahtumia ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Donald Trumpin esittämiä väitteitä sekä uutiskanavien raportoimia tapahtumia ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Mar-a-Lago",
+        "url": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump kertoi NBC Newsille, että Israelin tiedustelutiedon mukaan kuubalaiset droonit olisivat voineet iskeä Mar-a-Lagon kartanoon.",
+        "Reuters uutisoi lähteidensä mukaan Israelin tiedustelun kertoneen Yhdysvalloille viime kesänä Iranin toimittaneen hyökkäysdrooneja Kuubaan.",
+        "Donald Trump kertoi maanantaina Yhdysvaltojen tehneen sotilaallisen iskun Havannaan.",
+        "Trump järjesti joulukuussa G20-maiden kokouksen Doralin lomakeskuksessa Floridassa.",
+        "NBC uutisoi lähteidensä mukaan Trumpin päätökseen vaikuttaneen huoli Kuuban mahdollisesta meridrooneilla tehtävästä häirinnästä kaupallisella laivaliikenteellä."
+      ],
+      "queries": [
+        "Trump NBC News Israel intelligence Cuba drones Mar-a-Lago",
+        "Israel intelligence Iran attack drones Cuba Reuters",
+        "Donald Trump military strike Havana Cuba",
+        "G20 meeting Doral resort Florida December",
+        "Trump Cuba sea drones commercial shipping NBC"
+      ],
+      "results": [
+        {
+          "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence ...Exclusive-Trump was briefed on Israeli intelligence ... - YahooPeople also ask Yahoo ScoutTrump fue informado de inteligencia israelí que apuntaba a ...Trump saw Israeli intelligence suggesting Cuba threat: ReutersTrump briefed on Israeli intel",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/",
+          "snippet": "2 days ago · US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to ... 21 hours ago · Dec 29 (Reuters) - US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United ... 2 days ago · 29 dic (Reuters) - El presidente Donald Trump recibió el año "
+        },
+        {
+          "title": "Exclusive-Trump was briefed on Israeli intelligence ... - YahooPeople also ask Yahoo ScoutTrump fue informado de inteligencia israelí que apuntaba a ...Trump saw Israeli intelligence suggesting Cuba threat: ReutersTrump briefed on Israeli intelligence suggesting Iran sent ...Israel Reportedly Warned",
+          "url": "https://www.yahoo.com/news/politics/articles/exclusive-trump-briefed-israeli-intelligence-213639401.html?fr=sycsrp_catchall",
+          "snippet": "21 hours ago · Dec 29 (Reuters) - US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United ... 2 days ago · 29 dic (Reuters) - El presidente Donald Trump recibió el año pasado información de los servicios de inteligencia israelíes que indicaba que Irán había entregado drones a Cuba, que podría ... 1 day ago · President Donald Trump received information last year from Israeli inte"
+        },
+        {
+          "title": "Trump fue informado de inteligencia israelí que apuntaba a ...",
+          "url": "https://www.reuters.com/es/mundo/KJ44ZN7VEFJCBPRQILRX2YNZVY-2026-12-29/",
+          "snippet": "2 days ago · 29 dic (Reuters) - El presidente Donald Trump recibió el año pasado información de los servicios de inteligencia israelíes que indicaba que Irán había entregado drones a Cuba, que podría ..."
+        },
+        {
+          "title": "Trump saw Israeli intelligence suggesting Cuba threat: ReutersTrump briefed on Israeli intelligence suggesting Iran sent ...Israel Reportedly Warned Trump That Iranian Drones in Cuba ...Trump Received Israeli Intelligence Warning That Iran ...Videos",
+          "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+          "snippet": "1 day ago · President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, according to Reuters' sources. 2 days ago · US President Donald Trump was briefed in the summer of 2025 on Israeli intelligence suggesting Iran had supplied Cuba with drones that could be used to attack the United States, Reuters reported on Tuesday, citing three people with direct knowledge of the matter. 1 day ago · President Donald Trump was reportedly "
+        },
+        {
+          "title": "Trump briefed on Israeli intelligence suggesting Iran sent ...",
+          "url": "https://www.iranintl.com/en/202612296224",
+          "snippet": "2 days ago · US President Donald Trump was briefed in the summer of 2025 on Israeli intelligence suggesting Iran had supplied Cuba with drones that could be used to attack the United States, Reuters reported on Tuesday, citing three people with direct knowledge of the matter."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden välillä:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Israelin tiedustelu kertoi Trumpille Iranin toimittaneen drooneja Kuubaan ja että näitä olisi voitu käyttää hyökkäyksiin Yhdysvaltoja vastaan.\n2. **Ristiriidat:** Lähteissä ei mainita spesifisti Mar-a-Lagoa, NBC Newsia, G20-kokousta Doralissa tai sotilaallista iskua Havannaan. Alkuperäinen artikkeli on huomattavasti yksityiskohtaisempi näiden suhteen.\n3. **Puuttuvat tiedot:** Lähteet mainitsevat tarkemman ajankohdan (kesä 2025 / viime vuosi) ja viittaavat kolmeen suoraan tietolähteeseen, mitä alkuperäinen artikkeli ei tarkasti avaa.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään hyvin yhteneviä; ne kaikki perustuvat Reutersin uutisointiin Iranin drooneista Kuubassa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain epäluotettava tai kyseenalainen**. Vaikka perusasetelma (Israelin varoitus) täsmää, artikkeli sisältää lukuisia yksityiskohtia (isku Havannaan, G20-kokous, Mar-a-Lago), joita ei löydy vertailulähteistä. Erityisesti maininta \"kesästä 2025\" lähteissä viittaa mahdolliseen aikavirheeseen tai fiktiiviseen kontekstiin, mikä heikentää koko uutisen uskottavuutta."
+    }
+  }
+}

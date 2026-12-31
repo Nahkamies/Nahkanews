@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-siilinjarven-panninniemen-uudenvuoden-ilotulitus-kerasi",
+  "title": "Siilinjärven Panninniemen uudenvuoden ilotulitus keräsi katsojia kaukaakin",
+  "summary": "Siilinjärven Panninniemen asuinalueen yhteinen uudenvuodenperinne, ilotulitusnäytös Kevätön-järven rannalla, houkutteli paikalle lapsiperheitä ja ystäväporukoita. Tapahtuma on kasvattanut suosiotaan niin paljon, että sitä tullaan katsomaan nykyään jopa Tampereelta asti.",
+  "created_at": "2026-12-31T21:07:39Z",
+  "date": "2026-12-31",
+  "time": "20:36",
+  "published_at": "2026-12-31T20:36:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_c8fa4fee.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "20:36",
+      "url": "https://high.fi/rd.cfm?rid=1241&sid=3292917531&src=rss",
+      "text": "Siilinjärven komea ilotulitus keräsi kehuja – katso video ja kuvat!\nPanninniemen asuinalue Siilinjärvellä on luonut yhteisen uudenvuodenperinteen. Sitä tullaan nyt katsomaan Tampereelta asti.\nSiilinjärven Panninniemen uimarannalla käy odottava kuhina. Lapsiperheet ja ystäväporukat kokoontuvat Kevätön-järven rannoille. Kello lähestyy iltakahdeksaa uudenvuodenaattona. Pian alkaa kovasti odotettu ilotulitusnäytös.\nVain tilaajille",
+      "original_title": "Siilinjärven komea ilotulitus keräsi kehuja – katso video ja kuvat! (Uutis-Jousi)",
+      "file": "highfipohjoissavo_2026-12-31_c8fa4fee.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja kuvaileva raportti paikallisesta tapahtumasta ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja kuvaileva raportti paikallisesta tapahtumasta ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Siilinjärvi",
+        "url": "https://en.wikipedia.org/wiki/Siilinj%C3%A4rvi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Panninniemen asuinalueella Siilinjärvellä on yhteinen uudenvuodenperinne.",
+        "Ilotulitusnäytös järjestetään Siilinjärven Panninniemen uimarannalla Kevätön-järven rannoilla.",
+        "Ilotulitusnäytös alkaa uudenvuodenaattona kello 20.00."
+      ],
+      "queries": [
+        "Panninniemi Siilinjärvi uudenvuodenperinne",
+        "Siilinjärvi Panninniemi uimaranta Kevätön ilotulitus",
+        "Panninniemi Siilinjärvi fireworks New Year's Eve"
+      ],
+      "results": [
+        {
+          "title": "Panninniemi outdoor trails – year-round trail",
+          "url": "https://retkikohteet.fi/en/destinations/panninniemen-ulkoilureitit/",
+          "snippet": "Dec 22, 2026 · The Panninniemi outdoor trails are in the northern part of Siilinjärvi, on a headland reaching out into Lake Juurusvesi. The area’s new outdoor trail was chosen as a project of the 2023 participatory budgeting round, and the work was completed in autumn 2025. The trail is designed for year-round use so that both walkers and skiers can move around the area smoothly and in harmony. A new ..."
+        },
+        {
+          "title": "Panninniemen uimapaikka, Siilinjärvi – uimaranta | Pulahda",
+          "url": "https://www.pulahda.fi/paikka/panninniemen-uimapaikka-siilinjarvi/",
+          "snippet": "Etusivu · Siilinjärvi · Panninniemi · Uimaranta Panninniemen uimapaikka Tallenna suosikiksi Tallennettu tälle laitteelle. Kirjaudu tai rekisteröidy niin suosikkisi säilyvät kaikilla laitteillasi."
+        },
+        {
+          "title": "Panninniemi, Siilinjärvi kartta | Fonectan karttapalvelu",
+          "url": "https://www.fonecta.fi/kartat/panninniemi,+siilinjärvi",
+          "snippet": "Klikkaa yllä olevasta linkistä suoraan 'Panninniemi, Siilinjärvi' karttahakuun."
+        },
+        {
+          "title": "Panninniemen ulkoilureitit – Siilinjärvi",
+          "url": "https://retkikohteet.fi/kohde/panninniemen-ulkoilureitit/",
+          "snippet": "Panninniemen ulkoilureitit valmistuivat 2025 ja tarjoavat ympärivuotisen reitin, tulipaikan ja rauhallista järvimaisemaa Siilinjärvellä. Lue lisää."
+        },
+        {
+          "title": "Panninniemen ulkoilukartta - siilinjarvi.fi",
+          "url": "https://siilinjarvi.fi/wp-content/uploads/2025/11/Panninniemi_ulkoilukartta_A4_297x210mm_10k_27102025-lopullinen-1.pdf",
+          "snippet": "Panninniemen ulkoilukartta Koirasaari 3 E 2 7.9 Jokilahti Panninniemi 1.5 Petäjäniemi 5 Korpi- lampi Kokkosensaari 8.8 Merkkien selitys: Urheilualue Leikkipuisto Beachvolley Nuotiopaikka Uimaranta Veneranta Veneluiska"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Siilinjärvellä on Panninniemi-niminen alue, jossa on uimaranta (Lähteet 2 ja 5).\n2. **Ristiriidassa olevat väittämät:** Artikkeli sijoittaa uimarannan \"Kevätön-järven rannoille\", mutta Lähde 1 toteaa alueen sijaitsevan Juurusvedessä.\n3. **Puuttuvat tiedot:** Muut lähteet keskittyvät alueen ulkoilureitteihin, nuotiopaikkoihin ja infrastruktuuriin (valmistuneet 2025). Ne eivät mainitse uudenvuoden ilotulitusta, perinnettä tai Tampereelta tulevia vierailijoita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kuvaavat Panninniemeä ulkoilu- ja uimapaikkana Siilinjärvellä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luonteeltaan paikallinen uutinen/kuvastus, kun taas vertailulähteet ovat yleistä informaatiota alueesta. Koska lähteet eivät käsittele tapahtumia, ne eivät voi vahvistaa ilotulituksen yksityiskohtia. Järven nimen suhteen artikkeli on ristiriidassa Lähteen 1 kanssa. Artikkeli on todennäköisesti luotettava paikallisuutisena, mutta sen maantieteellinen tarkkuus (järven nimi) on kyseenalainen."
+    }
+  }
+}

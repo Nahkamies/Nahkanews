@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-voimakas-myrsky-kaliforniassa-johtaa-historialliseen",
+  "title": "Voimakas myrsky Kaliforniassa johtaa historialliseen Ruusuparaatin siirtoon",
+  "summary": "Kaliforniassa vuorottelevat voimakkaat tuulet ja rankkasateet ovat johtaneet Pasadenan kaupungissa järjestettävän Rose Parade -uudenvuodenparaatin siirtämiseen myöhemmäksi. Kyseessä on ensimmäinen kerta 137 vuoteen, kun sää on estänyt tapahtuman järjestämisen; aiemmin paraati on peruttu vain toisen maailmansodan ja koronapandemian vuoksi. Myrsky on aiheuttanut alueella jo evakuointeja, pelastustehtäviä ja infrastruktuurivaurioita, kuten laiturin romahtamisen, ja huonon sään ennustetaan jatkuvan useita päiviä.",
+  "created_at": "2026-12-31T21:05:41Z",
+  "date": "2026-12-31",
+  "time": "22:10",
+  "published_at": "2026-12-31T22:10:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_dd1b7195.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "22:10",
+      "url": "https://high.fi/rd.cfm?rid=979&sid=3292909431&src=rss",
+      "text": "Raju myrsky kurittaa Yhdysvaltoja – Rakastettua perinnettä ei nähdä\nKaliforniaa ryöpyttelevä voimakas myrsky on johtanut historialliseen tilanteeseen, kertoo Britannian yleisradio BBC.\nOsavaltiossa järjestettävä uudenvuoden paraati, joka tunnetaan nimellä Rose Parade (suom. Ruusuparaati), joudutaan perumaan ensimmäistä kertaa 137 vuoteen huonon sään takia.\nParaatia on järjestetty vuodesta 1890 lähtien, ja se on aiemmin jouduttu perumaan ainoastaan toisen maailmansodan ja koronapandemian vuoksi. Sään vuoksi tapahtumaa ei ole jouduttu aiemmin perumaan.\nTapahtuma järjestetään Pasadenan kaupungissa, missä se kulkee noin 9 kilometrin reitin kaupungin läpi.\nRuusuparaatin järjestäjät kertovat BBC:lle, että tapahtumaa ei kuitenkaan peruta kokonaan, vaan se siirretään myöhemmälle ajankohdalle.\nVoimakkaiden tuulien ja rankkasateiden ennustetaan kestävän Kaliforniassa useita päiviä. BBC:n mukaan myrsky on johtanut jo evakuointeihin, pelastustehtäviin, yhden laiturin romahtamiseen ja uudenvuoden juhlintojen peruutuksiin.",
+      "original_title": "Raju myrsky kurittaa Yhdysvaltoja – Rakastettua perinnettä ei nähdä (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-31_dd1b7195.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportointi sääilmiöstä ja sen seurauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportointi sääilmiöstä ja sen seurauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Kalifornia",
+        "url": "https://en.wikipedia.org/wiki/Kalifornia"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "Rose Parade",
+        "url": "https://en.wikipedia.org/wiki/Rose_Parade"
+      },
+      {
+        "title": "Pasadena, California",
+        "url": "https://en.wikipedia.org/wiki/Pasadena,_California"
+      },
+      {
+        "title": "Allied invasion of Sicily",
+        "url": "https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily"
+      },
+      {
+        "title": "List of political parties in Finland",
+        "url": "https://en.wikipedia.org/wiki/List_of_political_parties_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Rose Parade -uudenvuoden paraati Kaliforniassa perutaan sään vuoksi ensimmäistä kertaa 137 vuoteen.",
+        "Paraatia on järjestetty Pasadenan kaupungissa vuodesta 1890 lähtien.",
+        "Paraati on aiemmin peruttu vain toisen maailmansodan ja koronapandemian vuoksi.",
+        "Paraatin järjestäjät siirtävät tapahtuman myöhemmälle ajankohdalle kokonaan perumisen sijaan.",
+        "Myrsky on johtanut Kaliforniassa evakuointeihin, pelastustehtäviin ja yhden laiturin romahtamiseen."
+      ],
+      "queries": [
+        "Rose Parade cancelled weather 2025",
+        "Rose Parade Pasadena history since 1890",
+        "Rose Parade previous cancellations WWII pandemic",
+        "Rose Parade rescheduled date",
+        "California storm evacuations pier collapse"
+      ],
+      "results": [
+        {
+          "title": "Rose Parade postponed because of storms; will now be on Saturday",
+          "url": "https://weather.com/2026/12/31/news/weather/rose-parade-postponed",
+          "snippet": "21 hours ago · Pasadena's Rose Parade postponed because of California storms It's the first time in its 137-year history that the Rose Parade has been postponed because of the weather."
+        },
+        {
+          "title": "Weather postpones Rose Parade for the first time in its historyPeople also ask Yahoo ScoutAnnual Rose Parade delayed as major storm batters Southern ...VideosRose Parade called off over stormy weather | The Straits TimesFor first time ever, the Rose Parade has been postponed due ...New Year’s Day Ro",
+          "url": "https://www.accuweather.com/en/weather-news/weather-postpones-rose-parade-for-the-first-time-in-its-history/1982564",
+          "snippet": "1 day ago · Five weeks ago, a storm pushed New York’s Macy’s Thanksgiving Day Parade to Saturday, the first postponement in its history. Weather has never forced Pasadena to cancel the Rose Parade. 10 hours ago · (KTLA) — Friday’s 138th annual Rose Parade will not take place Jan. 1 due to weather for the first time in its history as a powerful storm threatens Pasadena with heavy rain and thunderstorms ... 1:10YouTubeRose Parade faces potential postponement due to severe weather forecast22 hours "
+        },
+        {
+          "title": "Annual Rose Parade delayed as major storm batters Southern ...VideosRose Parade called off over stormy weather | The Straits TimesFor first time ever, the Rose Parade has been postponed due ...New Year’s Day Rose Parade postponed - Fox 8 Cleveland WJWFor the first time in two decades, the Rose Parad",
+          "url": "https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/",
+          "snippet": "10 hours ago · (KTLA) — Friday’s 138th annual Rose Parade will not take place Jan. 1 due to weather for the first time in its history as a powerful storm threatens Pasadena with heavy rain and thunderstorms ... 1:10YouTubeRose Parade faces potential postponement due to severe weather forecast22 hours ago14 Views1:54YouTubeLos Angeles Faces New Year Celebration Cancellations Due To Storm22 hours ago33K Views1:23YouTubePowerful storm forces unprecedented postponement of California’s Rose Parade16 "
+        },
+        {
+          "title": "Rose Parade called off over stormy weather | The Straits Times",
+          "url": "https://www.straitstimes.com/world/tournament-of-roses-parade-in-pasadena-california-canceled-for-new-years-day",
+          "snippet": "21 hours ago · LOS ANGELES, Dec 30 - The 2027 Tournament of Roses Parade in Pasadena, California, an annual New Year's Day tradition since 1891, has been called off for January 1 due to stormy weather, though it ..."
+        },
+        {
+          "title": "For first time ever, the Rose Parade has been postponed due ...",
+          "url": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed",
+          "snippet": "20 hours ago · For the first time in its 138-year history, the Rose Parade has been postponed due to weather. Organizers announced the decision on Wednesday after meteorologists sounded the alarm on a ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Rose Parade on siirretty sään vuoksi ensimmäistä kertaa historiassa, tapahtuma sijaitsee Pasadenassa ja Kaliforniaa kurittaa voimakas myrsky.\n2. **Ristiriidat:** Artikkelissa väitetään paraatin olevan 137-vuotias ja alkaneen 1890, mutta lähteet mainitsevat sen olevan 138. kerta tai alkaneen 1891. Artikkelissa sanotaan paraatin perunneen aiemmin sodan ja pandemian vuoksi, mutta lähteet korostavat, ettei *sään* vuoksi sitä ole koskaan aiemmin siirretty/peruttu.\n3. **Puutteet:** Lähteet tarkentavat uuden ajankohdan olevan lauantai. Yksi lähde mainitsee vuosiluvuksi 2027, mikä vaikuttaa kirjoitusvirheeltä lähteessä itsessään.\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä: kaikki vahvistavat historiallisen siirron sään vuoksi. Pieniä eroja on vuosiluvuissa (137 vs 138 vuotta).\n5. **Yleisarvio:** Artikkeli on **luotettava**. Se välittää pääasian oikein, vaikka vuosiluvuissa on pientä epätarkkuutta. Se on johdonmukainen lähteiden kanssa tapahtuman siirtämisestä ja syystä."
+    }
+  }
+}
