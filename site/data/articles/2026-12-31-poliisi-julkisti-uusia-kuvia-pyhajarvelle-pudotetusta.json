@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-poliisi-julkisti-uusia-kuvia-pyhajarvelle-pudotetusta",
+  "title": "Poliisi julkisti uusia kuvia Pyhäjärvelle pudotetusta venäläisohjuksesta",
+  "summary": "Poliisi on julkaissut kuvia paikasta, johon 23. joulukuuta alas ammuttu venäläinen risteilyohjus putosi Pyhäjärvelle. Keskusrikospoliisin ja Rajavartiolaitoksen esitutkinnat jatkuvat, ja niissä keskitytään tällä hetkellä ohjuksen osien tekniseen tutkimukseen, kulkureitin selvittämiseen sekä räjähdysaineiden analysointiin. Puolustusvoimat on tukenut viranomaisten työtä räjähde- ja suojelutekniikan asiantuntemuksella.",
+  "created_at": "2026-12-31T11:03:59Z",
+  "date": "2026-12-31",
+  "time": "12:50",
+  "published_at": "2026-12-31T12:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2026-12-31_b679f5dc.txt",
+    "highfikotimaa_2026-12-31_7e75eef0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "12:50",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292765243&src=rss",
+      "text": "Kotimaa\nUusia kuvia venäläisohjuksesta – Tältä putoamispaikalla näyttää nyt\nViranomaiset jatkavat Pyhäjärvelle pudotetun ohjuksen esitutkintaa.\nPoliisi on julkaissut uusia kuvia Pyhäjärvellä alas ammutusta ohjuksesta.\nKuvissa näkyy, miten ohjuksen osia makaa lumisessa metsässä.\nKeskusrikospoliisi ja Rajavartiolaitos jatkavat Pyhäjärvellä tapauksen esitutkintoja.\nTutkinnat keskittyvät osien tekniseen tutkintaan ja asiaan liittyvien tietojen keräämiseen sekä analysointiin, poliisi kertoo X-viestipalvelussa.\nKeskiössä ovat ohjuksen kulkureitti ja räjähdysaineet. Puolustusvoimat on tukenut viranomaisten työtä räjähde- ja suojelutekniikan asiantuntemuksella.\nVenäjältä Suomeen lentänyt ohjus ammuttiin alas viikko sitten keskiviikkona 23.12.",
+      "original_title": "Uusia kuvia venäläis­ohjuksesta – Tältä putoamis­paikalla näyttää nyt (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_b679f5dc.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "12:30",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292760896&src=rss",
+      "text": "Poliisi on julkaissut viestipalvelu X:ssä uusia kuvia Pyhäjärveltä paikasta, johon ilmavoimien alas ampuma risteilyohjus putosi.\nKuvat on ottanut Puolustusvoimat.\nPoliisi kertoo julkaisussaan, että keskusrikospoliisin ja Rajavartiolaitoksen esitutkinnat ohjukseen liittyen jatkuvat.\n– Tutkinnassa keskitytään tällä hetkellä putoamispaikalta kerättyjen osien tekniseen tutkintaan sekä tapahtumaan liittyvien tietojen keräämiseen ja analysointiin. Tutkinnassa selvitetään myös ohjuksen kulkuun ja räjähdysaineisiin liittyviä seikkoja, poliisi kirjoittaa X:ssä.",
+      "original_title": "Poliisi julkaisi uusia kuvia venäläisohjuksen putoamispaikalta (Yle)",
+      "file": "highfikotimaa_2026-12-31_7e75eef0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti viranomaistiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti viranomaistiedotteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Pyhäjärvi",
+        "url": "https://en.wikipedia.org/wiki/Pyh%C3%A4j%C3%A4rvi"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "National Bureau of Investigation (Finland)",
+        "url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Kh-101",
+        "url": "https://en.wikipedia.org/wiki/Kh-101"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjältä Suomeen lentänyt risteilyohjus ammuttiin alas keskiviikkona 23.12.",
+        "Ohjus putosi Pyhäjärvelle.",
+        "Poliisi on julkaissut X-viestipalvelussa kuvia ohjuksen putoamispaikalta.",
+        "Keskusrikospoliisi ja Rajavartiolaitos suorittavat tapauksen esitutkintaa.",
+        "Puolustusvoimat on tukenut tutkintaa räjähde- ja suojelutekniikan asiantuntemuksella."
+      ],
+      "queries": [
+        "Venäjä risteilyohjus Suomi 23.12.",
+        "ohjus Pyhäjärvi putoamispaikka",
+        "poliisi X kuvat ohjus Pyhäjärvi",
+        "Keskusrikospoliisi Rajavartiolaitos ohjus tutkinta",
+        "Puolustusvoimat räjähdeasiantuntemus ohjus tutkinta"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Keskiviikkona 23. joulukuuta ilmavoimien F/A-18 Hornet -hävittäjän lentäjä ampui alas todennäköisen droonin tai ohjuksen Pohjois-Pohjanmaan Pyhäjärvellä. Kohde putosi Havukkamäen alueelle, noin 20 kilometriä Pihtiputaan keskustasta koilliseen."
+        },
+        {
+          "title": "Tällainen Suomessa alas ammuttu ohjus KH-101 on",
+          "url": "https://www.mtvuutiset.fi/artikkeli/tallainen-suomessa-alas-ammuttu-ohjus-kh-101-on/9439470",
+          "snippet": "6 days ago · Joidenkin yhdysvaltalaislähteiden mukaan ohjus tunnetaan sen alttiudesta vioille. Naton nimitys ohjukselle on AS-23 \"Kodiak\". 1:19 Presidentti Stubb: Alas ammutu kohde oli oli erittäin todennäköisesti venäläinen risteilyohjus, KH-101. Lue myös: Stubb: Kohde erittäin todennäköisesti venäläinen risteilyohjus Uutinen päivittyy."
+        },
+        {
+          "title": "Rajavartiolaitos julkaisi kuvan putoamispaikasta | Uutiset | Yle",
+          "url": "https://yle.fi/a/74-20263911/64-3-316554",
+          "snippet": "5 days ago · Rajavartiolaitos on julkaissut kuvan paikasta, jonne Pyhäjärvellä alas ammuttu H-101-ohjus putosi keskiviikkona. Ilmavoimien Hornet ampui ohjuksen alas keskiviikkona aamupäivällä."
+        },
+        {
+          "title": "Pyhäjärvelle pudotetun ohjuksen tarkempi tekninen tutkinta on ...",
+          "url": "https://poliisi.fi/-/pyhajarvelle-pudotetun-ohjuksen-tarkempi-tekninen-tutkinta-on-aloitettu",
+          "snippet": "4 days ago · Pohjois-Pohjanmaan Pyhäjärvelle pudotetun ohjuksen putoamispaikan tekninen tutkinta saatiin valmiiksi joulunpyhien aikana. Ohjuksen osat on kuljetettu tarkempiin teknisiin tutkimuksiin."
+        },
+        {
+          "title": "Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ...",
+          "url": "https://yle.fi/a/74-20263933",
+          "snippet": "Dec 23, 2026 · Ilmavoimien hävittäjä ampui alas droonin tai ohjuksen Pyhäjärvellä Pohjois-Pohjanmaalla keskiviikkona hieman ennen puoltapäivää."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet tukevat väitteitä ohjuksen putoamispaikasta (Pyhäjärvi), tapahtumapäivämäärästä (23.12.), poliisin ja Rajavartiolaitoksen esitutkinnasta sekä teknisestä analyysistä (osat, kulkureitti, räjähdysaineet).\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja, mutta alkuperäinen artikkeli väittää ohjuksen \"lentäneen Venäjältä\", kun taas lähteet puhuvat \"todennäköisestä\" venäläisestä ohjuksesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkemmat yksityiskohdat:\n    * Ohjuksen tyyppi (KH-101 / AS-23 \"Kodiak\").\n    * Se, että kohteen ampui alas F/A-18 Hornet -hävittäjä.\n    * Tarkempi sijainti (Havukkamäen alue, Pihtiputaan koillinen).\n    * Presidentti Stubbin vahvistus kohteen todennäköisestä alkuperästä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Alussa käytettiin termiä \"drooni tai ohjus\", mutta myöhemmissä lähteissä kohde tunnistetaan risteilyohjukseksi.\n5. **Yleisarvio:** Artikkeli on **luotettava**, mutta tiivistetty. Se keskittyy poliisin viestintään ja kuvien julkaisuun, jättäen pois sotilaalliset ja poliittiset yksityiskohdat, jotka löytyvät muista lähteistä."
+    }
+  }
+}

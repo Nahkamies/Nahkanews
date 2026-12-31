@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-maalis-joulukuu-oli-suomessa-ennatyslammin",
+  "title": "Maalis-joulukuu oli Suomessa ennätyslämmin",
+  "summary": "Ilmatieteen laitoksen mukaan maalis-joulukuun jakso oli Suomessa ennätyslämmin, ja erityisesti maaliskuu oli tilastohistorian lämpimin. Vuoden 2026 alustava keskilämpötila oli noin 3,8 astetta, mikä on 0,8 astetta tavanomaista korkeampi, sijoittaen vuoden kymmenen lämpimimmän vuoden joukkoon vuodesta 1900 lähtien. Vuoden alku oli kuitenkin poikkeuksellinen, sillä tammi–helmikuu oli kylmin 16 vuoteen.",
+  "created_at": "2026-12-31T11:06:10Z",
+  "date": "2026-12-31",
+  "time": "12:40",
+  "published_at": "2026-12-31T12:40:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_a6af2b79.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "12:40",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292763583&src=rss",
+      "text": "Maalis-joulukuu oli Suomessa ennätyslämmin, kertoo Ilmatieteen laitos. Kulunut vuosi sijoittui kymmenen lämpimimmän vuoden joukkoon Ilmatieteen laitoksen vuodesta 1900 alkavassa tilastossa.\nSuomen keskilämpötila oli laitoksen alustavien tietojen mukaan vuonna 2026 noin 3,8 astetta, mikä on noin 0,8 astetta tavanomaista korkeampi.\nErityisesti maaliskuu oli poikkeuksellisen lauha. Se oli laitoksen tilastohistorian lämpimin maaliskuu.\nKuluneen vuoden alku oli muuta vuotta huomattavasti kylmempi. Ilmatieteen laitoksen mukaan tammi–helmikuu oli kylmin 16 vuoteen.",
+      "original_title": "Ilmatieteen laitos: Maalis-joulukuu oli Suomessa ennätyslämmin (Yle)",
+      "file": "highfikotimaa_2026-12-31_a6af2b79.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja perustuu suoraan Ilmatieteen laitoksen tilastollisiin tietoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja perustuu suoraan Ilmatieteen laitoksen tilastollisiin tietoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      },
+      {
+        "title": "Suomi",
+        "url": "https://en.wikipedia.org/wiki/Suomi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Maalis-joulukuu oli Suomessa ennätyslämmin.",
+        "Vuosi 2026 sijoittui kymmenen lämpimimmän vuoden joukkoon vuoden 1900 jälkeisessä tilastossa.",
+        "Suomen keskilämpötila vuonna 2026 oli alustavien tietojen mukaan noin 3,8 astetta.",
+        "Vuoden 2026 maaliskuu oli Ilmatieteen laitoksen tilastohistorian lämpimin maaliskuu.",
+        "Tammi–helmikuu oli kylmin 16 vuoteen."
+      ],
+      "queries": [
+        "Suomen lämpötila maalis-joulukuu 2026",
+        "Suomen lämpimimmät vuodet jälkeen 1900",
+        "Suomen keskilämpötila 2026",
+        "Ilmatieteen laitos lämpimin maaliskuu 2026",
+        "Suomen lämpötila tammi-helmikuu 2026"
+      ],
+      "results": [
+        {
+          "title": "Vuosi 2026 alkoi Suomessa kylmänä, mutta maalis-joulukuu oli",
+          "url": "https://www.ilmatieteenlaitos.fi/tiedote/5NCc64Lr4OEb0hv3eTkJl8",
+          "snippet": "11 hours ago · Vuosi 2026 alkoi Suomessa kylmänä, mutta maalis-joulukuu oli ennätyslämmin Ilmatieteen laitoksen alustavien tietojen mukaan Suomen keskilämpötila oli vuonna 2026 noin 3,8 astetta, mikä on noin 0,8 astetta tavanomaista korkeampi."
+        },
+        {
+          "title": "Vuosi 2026 alkoi Suomessa kylmänä, mutta maalis-joulukuu oli ...",
+          "url": "https://www.sttinfo.fi/tiedote/72623379/vuosi-2026-alkoi-suomessa-kylmana-mutta-maalis-joulukuu-oli-ennatyslammin?lang=fi",
+          "snippet": "11 hours ago · Myös koko maalis–joulukuun jakso oli lämpimämpi kuin kertaakaan aiemmin vuodesta 1900 alkavassa tilastossa. ”Vuosi 2026 oli kuin kaksi eri vuotta: tammi–helmikuu oli kylmin 16 vuoteen, mutta maalis–joulukuu oli kokonaisuutena ennätyslämmin”, kertoo meteorologi Pauli Jokinen Ilmatieteen laitokselta."
+        },
+        {
+          "title": "Ilmatieteen laitos: Maalis-joulukuu oli Suomessa ...",
+          "url": "https://www.ksml.fi/uutissuomalainen/10084475",
+          "snippet": "11 hours ago · Maalis-joulukuu oli Suomessa ennätyslämmin, kertoo Ilmatieteen laitos. Kulunut vuosi sijoittui kymmenen lämpimimmän vuoden joukkoon Ilmatieteen laitoksen vuodesta 1900 alkavassa tilastossa. Suomen keskilämpötila oli laitoksen alustavien tietojen mukaan vuonna 2026 noin 3,8 astetta, mikä on noin 0,8 astetta tavanomaista korkeampi."
+        },
+        {
+          "title": "Säävuosi 2026: Katso, missä oli lämpimintä, sateisinta ...",
+          "url": "https://www.foreca.fi/meteorologilta/fy2htbuw",
+          "snippet": "57 minutes ago · Alustavien tietojen mukaan vuosi 2026 oli hieman normaalia lämpimämpi ja sademäärä lähellä tavanomaista."
+        },
+        {
+          "title": "Sää Suomi Joulukuu 2026: Lämpötila ja ilmasto",
+          "url": "https://fi.climate-data.org/eurooppa/suomi-171/c/joulukuu-12/",
+          "snippet": "Keskimääräinen lämpötila Suomi aikana Joulukuu on -1.4°C. Vesilämpötilat noudattavat tasaista trendiä: 4.3°C kuukauden ensimmäisessä osassa, 3.6°C kuukauden keskivaiheilla ja 3°C kuukauden lopussa. Auringonsäteily Suomi aikana Joulukuu vaihtelee tyypillisesti 1 tuntia ja 2 tuntia päivässä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuetut väittämät:** Lähteet tukevat väitteitä maalis–joulukuun ennätyslämmöstä, vuoden 2026 keskilämpötilasta (3,8 astetta, +0,8 astetta tavanomaisesta), vuoden sijoittumisesta kymmenen lämpimimmän joukkoon sekä tammi–helmikuun olevan kylmin 16 vuoteen.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu meteorologi Pauli Jokisen nimenomainen sitaatti sekä maininta sademääristä, jotka olivat lähteiden mukaan lähellä tavanomaista.\n4. **Lähteiden yhteneväisyys:** Lähteet 1–4 ovat keskenään yhteneväisiä ja tukevat toisiaan. Lähde 5 on yleisluontoinen tilastotieto joulukuusta, eikä se suoraan vahvista tai kumoa vuoden 2026 erityispiirteitä.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Sen tiedot vastaavat lähes sanasta sanaan muiden lähteiden raportoimia alustavia tietoja Ilmatieteen laitokselta.\n\n*Huomio: Tekstien vuosiluku 2026 viittaa tulevaisuuteen, mutta analyysi on tehty annettujen tekstien perusteella.*"
+    }
+  }
+}

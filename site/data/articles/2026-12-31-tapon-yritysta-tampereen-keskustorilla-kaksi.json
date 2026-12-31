@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-tapon-yritysta-tampereen-keskustorilla-kaksi",
+  "title": "Tapon yritystä Tampereen Keskustorilla – kaksi taksinkuljettajaa osallisena",
+  "summary": "Tampereen Keskustorin taksitolpan lähellä tapahtui keskiviikkona 30.12. vakava väkivallanteko, jossa nelikymppinen mies haavoitti veitsellä toista suunnilleen samanikäistä miestä. Sekä tekijä että sairaalahoitoon kiidätetty uhri ovat taksinkuljettajia. Poliisi on ottanut epäillyn kiinni tapon yrityksestä, ja valvontakameroiden tallenteiden perusteella väkivalta oli yksipuolista. Teon motiivia ei vielä tiedetä, eikä ulkopuolisten ollut vaarassa.",
+  "created_at": "2026-12-31T11:10:48Z",
+  "date": "2026-12-31",
+  "time": "12:05",
+  "published_at": "2026-12-31T12:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_c854449c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292753307&src=rss",
+      "text": "Kotimaa\nTapon yritys torilla Tampereella\nTampereen Keskustorilla tapahtui keskiviikkoiltapäivänä vakava väkivallanteko.\nNelikymppinen mies haavoitti veitsellä toista suunnilleen samanikäistä miestä keskiviikkona 30.12. Uhri kiidätettiin sairaalahoitoon.\nPoliisi otti epäillyn kiinni. Rikoskomisario Jani Ortamalan mukaan häntä epäillään tapon yrityksestä. Nimike voi vielä muuttua tutkinnan edetessä.\nRikos tapahtui Keskustorin taksitolpan lähellä. Sekä uhri että epäilty ovat taksinkuljettajia.\nUlkopuoliset eivät tilanteessa olleet vaarassa.\nTapahtuneella on kuitenkin silminnäkijöitä, ja alueella on valvontakameroita.\nOrtamalan mukaan teon motiivi ei ole toistaiseksi tiedossa. Epäillyn kuulustelut ovat vasta alkaneet.\nValvontakameroiden tallenteista on pääteltävissä, että väkivalta oli yksipuolista. Näin ollen uhria ei epäillä mistään rikoksesta.",
+      "original_title": "Tapon yritys torilla Tampereella (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_c854449c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu poliisin antamiin tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista, joka perustuu poliisin antamiin tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tampere City Central Office Building",
+        "url": "https://en.wikipedia.org/wiki/Tampere_City_Central_Office_Building"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Nelikymppinen mies haavoitti veitsellä toista suunnilleen samanikäistä miestä keskiviikkona 30.12. Tampereen Keskustorilla.",
+        "Uhri kiidätettiin sairaalahoitoon.",
+        "Poliisi otti epäillyn kiinni, ja häntä epäillään tapon yrityksestä.",
+        "Sekä uhri että epäilty ovat taksinkuljettajia.",
+        "Valvontakameroiden tallenteiden perusteella väkivalta oli yksipuolista."
+      ],
+      "queries": [
+        "veitsipuukotus Tampereen Keskustori 30.12.",
+        "Tampere Keskustori tapon yritys taksinkuljettajat"
+      ],
+      "results": [
+        {
+          "title": "Tampereen keskustorilla poliisioperaatio: Väkivaltatilanne",
+          "url": "https://www.mtvuutiset.fi/artikkeli/tampereen-keskustorilla-poliisioperaatio-vakivaltarikos/9441110",
+          "snippet": "Julkaistu 30.12.2026 15:34(Päivitetty 30.12.2026 18:01) Jari Heikkilä Poliisilla on ollut iltapäivällä usean partion operaatio Tampereen keskustorilla. Sisä-Suomen poliisista kerrotaan MTV Uutisille, että operaatio liittyy henkeen ja terveyteen kohdistuneeseen tapaukseen. Poliisin mukaan ..."
+        },
+        {
+          "title": "Taksinkuljettajien välille syntyi riita Tampereen Keskustorilla ...",
+          "url": "https://yle.fi/a/74-20264613",
+          "snippet": "Taksinkuljettajien välille syntyi riita Tampereen Keskustorilla - toista epäillään tapon yrityksestä Poliisi kertoo, että taksinkuljettaja puukotti toista kuljettajaa Keskustorin taksitolpalla."
+        },
+        {
+          "title": "Suuri poliisioperaatio Tampereen Keskustorilla - Ilta-Sanomat",
+          "url": "https://www.is.fi/tampereen-seutu/art-2000012511623.html",
+          "snippet": "Poliisilla oli Tampereen ydinkeskustassa Keskustorilla keskiviikkona iltapäivällä henkeen ja terveyteen liittyvä tehtävä. Poliisin mukaan kyse oli kahden henkilön välisestä väkivaltarikoksesta, eikä tapaus aiheuttanut vaaraa sivullisille. Poliisi on tavoittanut rikoksesta epäillyn ja ottanut tämän kiinni."
+        },
+        {
+          "title": "Poliisioperaatio Tampereen Keskustorilla 30.12. - MURHA.INFO",
+          "url": "https://murha.info/rikosfoorumi/viewtopic.php?t=54869",
+          "snippet": "Re: Poliisioperaatio Tampereen Keskustorilla 30.12. ViestiKirjoittaja Oikeus ennen kaikkea » Ke Joulu 30, 2026 2:06 pm Epäilty väkivaltarikos Tampereella Poliisi sai ilmoituksen 30.12 iltapäivällä Tampereen Keskustorilla tapahtuneesta väkivaltarikoksesta."
+        },
+        {
+          "title": "Tampereen Tapahtumakalenteri",
+          "url": "https://tapahtumat.tampere.fi/fi-FI/page",
+          "snippet": "TAMPEREEN TAPAHTUMAKALENTERI Tampere on satojen tapahtumien ja tuhansien elämysten kaupunki. Tapahtumatarjontamme on monipuolista ja ympärivuotista."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä tapahtumapaikasta (Tampereen Keskustori), ajankohdasta (30.12.), epäillyn kiinniotosta, rikosnimikkeestä (tapon yritys), uhrin ja epäillyn ammatista (taksinkuljettajat) sekä siitä, ettei sivulliset olleet vaarassa.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin lähteet. Se mainitsee uhrin ja epäillyn iän (nelikymppisiä), rikoskomisario Jani Ortamalan, valvontakameroiden tallenteet sekä teon yksipuolisuuden, joita muissa lähteissä ei mainita.\n4. **Yhtenevyys:** Lähteet 1–4 ovat keskenään yhteneviä ja kuvaavat samaa tapahtumaa. Lähde 5 on epärelevantti yleissivu.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtaisin versio tapahtumista ja sen tiedot täsmäävät muiden uutislähteiden kanssa.\n\n*Huomio: Lähteissä mainittu vuosi 2026 viittaa tulevaisuuteen, mutta tämä ei vaikuta artikkelien väliseen johdonmukaisuuteen.*"
+    }
+  }
+}

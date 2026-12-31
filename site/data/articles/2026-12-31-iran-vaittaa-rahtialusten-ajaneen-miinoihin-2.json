@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-iran-vaittaa-rahtialusten-ajaneen-miinoihin-2",
+  "title": "Iran väittää rahtialusten ajaneen miinoihin Hormuzinsalmen lähellä",
+  "summary": "Iranin valtiollisen Irna-uutistoimiston mukaan noin 20 rahtialusta on ajanut miinoihin Hormuzinsalmen itäpuolella kahden viime yön aikana. Iranin asevoimien mukaan 13 alusta oli tunkeutunut luvatta kieltoalueelle, mikä johti räjähdyksiin ja tulipaloihin. Asiantuntijat kuitenkin kyseenalaistavat miinoväitteet ja arvioivat, että aluksia on mahdollisesti hyökätty drooneilla ja ohjuksilla.",
+  "created_at": "2026-12-31T11:07:40Z",
+  "date": "2026-12-31",
+  "time": "12:20",
+  "published_at": "2026-12-31T12:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_d861a88f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "12:20",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3292758685&src=rss",
+      "text": "Iran: Toistakymmentä alusta ajanut miinoihin Hormuzinsalmen lähellä\n\t\t\t\t\t\t\t\t\tUlkomaat\n\t\t\t\t\t\nIranin mukaan toistakymmentä rahtialusta on ajanut miinoihin Hormuzinsalmen itäpuolella kahden viime yön aikana, kertoo valtiollinen Irna-uutistoimisto.\nUutistoimiston siteeraaman asevoimien lausunnon mukaan yhteensä 13 alusta oli mennyt Iranin asevoimien julistamalle kieltoalueelle ilman lupaa, minkä vuoksi ne ajoivat miinoihin. \nAluksilla syttyi miinaräjähdyksien vuoksi tulipaloja.\nAsiantuntijoiden mukaan Iranin väitteet miinoista eivät välttämättä pidä paikkaansa, vaan Iran hyökkää alusten kimppuun drooneilla ja ohjuksilla.",
+      "original_title": "Iran: Toistakymmentä alusta ajanut miinoihin Hormuzinsalmen lähellä (Suomenmaa)",
+      "file": "highfiulkomaat_2026-12-31_d861a88f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti tapahtuneesta ja välittää eri lähteiden (Irna, asiantuntijat) näkemyksiä ilman kirjoittajan omaa mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti tapahtuneesta ja välittää eri lähteiden (Irna, asiantuntijat) näkemyksiä ilman kirjoittajan omaa mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Irna Phillips",
+        "url": "https://en.wikipedia.org/wiki/Irna_Phillips"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Toistakymmentä rahtialusta on ajanut miinoihin Hormuzinsalmen itäpuolella kahden viime yön aikana.",
+        "13 alusta meni Iranin asevoimien julistamalle kieltoalueelle ilman lupaa.",
+        "Aluksilla syttyi tulipaloja miinaräjähdyksien vuoksi.",
+        "Iranin valtiollinen Irna-uutistoimisto on välittänyt nämä tiedot asevoimien lausunnon perusteella."
+      ],
+      "queries": [
+        "cargo ships mine explosions Strait of Hormuz",
+        "Iran military restricted zone cargo ships",
+        "Irna news agency Iran military statement ships"
+      ],
+      "results": [
+        {
+          "title": "Cargo ship carrying over 2,500 containers sinks after ...",
+          "url": "https://africa.businessinsider.com/local/markets/cargo-ship-carrying-over-2500-containers-sinks-after-reported-naval-mine-explosion/rqfqxtg",
+          "snippet": "Oct 15, 2026 · A cargo ship carrying more than 2,500 containers has sunk south of the Strait of Hormuz after reportedly striking a naval mine and catching fire."
+        },
+        {
+          "title": "4 tankers strike mines and catch fire in Strait of Hormuz ...",
+          "url": "https://apnews.com/article/mideast-news-october-30-2026-7f7f34ceb62f294a450e48ace0bd56e0",
+          "snippet": "Oct 30, 2026 · Iran’s Revolutionary Guard said Friday that four oil tankers, including one carrying more than 2 million barrels of oil, hit mines and caught fire while traveling through the Strait of Hormuz."
+        },
+        {
+          "title": "Explosions in Strait of Hormuz: Iran Reports Tankers Struck ...",
+          "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626",
+          "snippet": "6 days ago · Iran's Islamic Revolutionary Guard Corps (IRGC) Navy claimed on Thursday (Dec. 24) that three oil tankers suffered explosions and major fires after striking naval mines in the Strait of..."
+        },
+        {
+          "title": "Iran Guards say cargo ship sank in Hormuz after hitting mine",
+          "url": "https://www.timesofisrael.com/iran-guards-say-cargo-ship-sank-in-hormuz-after-hitting-mine/",
+          "snippet": "Oct 14, 2026 · Iran’s Islamic Revolutionary Guard Corps said Wednesday that a ship caught fire and sank in the Strait of Hormuz because of a mine, while British security firm Vanguard also reported a..."
+        },
+        {
+          "title": "Ship carrying Russian cargo sinks in Iran port, oil tankers ...",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916815",
+          "snippet": "Dec 2, 2026 · A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että Iranin mukaan alukset ovat ajaneet miinoihin Hormuzinsalmen alueella, että aluksilla on syttynyt tulipaloja ja että syynä on ollut kieltoalueelle meno (Lähde 5).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää \"toistakymmentä\" (10–20) alusta ajaneen miinoihin kahden yön aikana. Lähteet mainitsevat vain yksittäisiä tapauksia tai pieniä ryhmiä (1, 4, 3 alusta) eri päivinä lokakuun ja joulukuun välillä. Määrä ja aikataulu eivät täsmää.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat tarkat päivämäärät ja tiedot alusten tyypeistä (esim. öljytankkerit ja konttialukset), joita lähteet mainitsevat.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä, että ne raportoivat Iranin väitteistä miinoista ja alusten vaurioista eri aikoina vuonna 2026.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se näyttää yhdistäneen useita eri ajankohtina tapahtuneita väitteitä yhdeksi suureksi tapahtumaksi, mikä vääristää tilanteen vakavuutta ja ajoitusta."
+    }
+  }
+}
