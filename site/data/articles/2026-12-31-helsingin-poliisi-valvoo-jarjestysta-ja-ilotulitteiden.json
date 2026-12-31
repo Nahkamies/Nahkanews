@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-helsingin-poliisi-valvoo-jarjestysta-ja-ilotulitteiden",
+  "title": "Helsingin poliisi valvoo järjestystä ja ilotulitteiden käyttöä uudenvuodenvaihteessa",
+  "summary": "Helsingin poliisi partioi näkyvästi kaupungin alueella ja Kansalaistorilla 31.12.2026–1.1.2027 varmistaakseen yleisen järjestyksen ja turvallisuuden. Valvonnassa keskitytään erityisesti ilotulitteiden vastuulliseen käyttöön, päihteiden aiheuttamiin häiriöihin sekä nuorisorikollisuuden torjuntaan. Ilotulitteiden käyttö on sallittua klo 18.00–02.00, mutta Helsingin pelastuslaitos on määrännyt keskustaan kieltoalueen. Poliisi muistuttaa, että ilotulitteita ei saa luovuttaa alaikäisille, suojalasien käyttö on pakollista ja alkoholin käyttö on sallittua vain täysi-ikäisille. Ylikomisario Mikko Minkkinen kehottaa vastuulliseen juhlintaan ja häiriöistä ilmoittamaan hätänumeroon 112.",
+  "created_at": "2026-12-31T06:07:51Z",
+  "date": "2026-12-31",
+  "time": "07:19",
+  "published_at": "2026-12-31T07:19:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-31_58e5a030.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-31",
+      "time": "07:19",
+      "url": "https://high.fi/rd.cfm?rid=1462&sid=3292681954&src=rss",
+      "text": "Poliisi valvoo erityisesti ilotulitteiden turvallista käyttöä ja tarvittaessa puuttuu vaaralliseen toimintaan.\nPoliisi partioi koko kaupungin alueella uudenvuoden vaihteessa 31.12.2026–1.1.2027. Poliisi on näkyvästi läsnä myös Kansalaistorilla, jossa järjestetään Helsingin kaupungin virallinen uudenvuodenjuhla.\nIlotulitteiden käyttäminen on sallittua uudenvuoden aattona kello 18.00–02.00. Helsingin pelastuslaitos rajoittaa ilotulitteiden käyttöä kaupungin keskustassa. Ilotulituksen kieltoalue on merkitty oheiseen pelastuslaitoksen karttaan.\nYllä kuva alueesta, jolla ilotulitukset ovat kielletty.\nPoliisi muistuttaa ilotulitteiden vastuullisesta käytöstä ja vetoaa erityisesti vanhempiin. Ilotulitteita ei saa luovuttaa alaikäisten haltuun. Vastuu raketeista on aina aikuisella. Alaikäisten hallusta löydetyt ilotulitteet ja räjähteet takavarikoidaan aina. Myös suojalasien käyttö ilotulitteita ammuttaessa on pakollista.\nLisäksi poliisi muistuttaa, että alkoholia saa pitää hallussaan ja käyttää vain 18 vuotta täyttänyt henkilö. Vanhemmilla on vastuu lasten ja nuorten turvallisesta juhlimisesta.\nValvonnan erityisenä painopisteenä on torjua päihteiden käytöstä aiheutuvia häiriöitä sekä torjua lapsiin ja nuoriin kohdistuvaa rikollisuutta sekä nuorten tekemiä rikoksia.\n– Uudenvuoden juhlintaan tulee osallistua vastuullisesti. Jokainen voi omalla toiminnallaan ehkäistä onnettomuuksia sekä vaara- ja häiriötilanteita, muistuttaa ylikomisario Mikko Minkkinen.\nPoliisi kehottaa olemaan yhteydessä hätänumeroon 112, jos havaitsee uutenavuotena häiriöitä tai rikoksia.\nPelastustoimen muistilista turvalliseen uudenvuoden juhlintaan",
+      "original_title": "Helsingin poliisi valvoo näkyvästi yleistä järjestystä ja turvallisuutta uutenavuotena (Hymy)",
+      "file": "highfiviihde_2026-12-31_58e5a030.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää poliisin ohjeita ja valvontasuunnitelmia ilman toimittajan tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää poliisin ohjeita ja valvontasuunnitelmia ilman toimittajan tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Helsinki Central Library Oodi",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Central_Library_Oodi"
+      },
+      {
+        "title": "Isoisänsilta",
+        "url": "https://en.wikipedia.org/wiki/Isois%C3%A4nsilta"
+      },
+      {
+        "title": "Mikko Minkkinen",
+        "url": "https://en.wikipedia.org/wiki/Mikko_Minkkinen"
+      },
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi partioi koko Helsingin alueella 31.12.2026–1.1.2027.",
+        "Poliisi on läsnä Kansalaistorilla järjestettävässä kaupungin virallisessa uudenvuodenjuhlassa.",
+        "Ilotulitteiden käyttö on sallittua uudenvuoden aattona kello 18.00–02.00.",
+        "Helsingin pelastuslaitos rajoittaa ilotulitteiden käyttöä kaupungin keskustassa määritellyllä kieltoalueella.",
+        "Suojalasien käyttö on pakollista ilotulitteita ammuttaessa."
+      ],
+      "queries": [
+        "poliisi Helsinki partiointi 31.12.2026 1.1.2027",
+        "Helsingin kaupungin virallinen uudenvuodenjuhla Kansalaistori",
+        "ilotulitteiden sallitut kellonajat uudenvuodenaattona",
+        "Helsingin pelastuslaitos ilotulitteiden kieltoalue keskusta",
+        "ilotulitteiden käyttö suojalasit pakollisuus"
+      ],
+      "results": [
+        {
+          "title": "Helsingin poliisi valvoo näkyvästi yleistä järjestystä ja ...",
+          "url": "https://poliisi.fi/-/helsingin-poliisi-valvoo-nakyvasti-yleista-jarjestysta-ja-turvallisuutta-uutenavuotena-1",
+          "snippet": "1 day ago · Poliisi valvoo erityisesti ilotulitteiden turvallista käyttöä ja tarvittaessa puuttuu vaaralliseen toimintaan."
+        },
+        {
+          "title": "Uusivuosi ja uudenvuodenaatto | Helsinki",
+          "url": "https://www.stadissa.fi/tapahtumat/33666/uusivuosi-ja-uudenvuodenaatto",
+          "snippet": "6 hours ago · Lux Helsinki -valotaidefestivaal… Uusivuosi ja uudenvuodenaatto Vantaan uusivuosi Helsingin kaupungin uudenvuodenj… Lux In - valotaiteen näyttely Käyntikohteita ja vinkkejä Jääpuisto Kansalaistori Helsingin seudun elokuvateatteri… Weiste Wanha Villa - joulukorist… Keskustan brunssit"
+        },
+        {
+          "title": "Uusivuosi 2026–2027 Helsingissä: uudenvuoden bileet, klubit ...",
+          "url": "https://aateline.fi/helsinki/uusivuosi",
+          "snippet": "Uusivuosi Helsingissä 2026–2027: kaupungin maksuton juhla Kansalaistorilla (Hevisaurus, Sexmane, Ida, ibe ja Linda Lampenius), puolenyön pyroshow, uudenvuoden bileet ja klubit, konsertit ja illalliset."
+        },
+        {
+          "title": "Helsingin poliisilaitos | Helsingin poliisi turvatarkastaa ...",
+          "url": "https://www.instagram.com/p/Dhfht5AiNZ7/",
+          "snippet": "Helsingin poliisi turvatarkastaa kaikki Pasilan pääpoliisiasemalle saapuvat asiakkaat 1.1.2027 lähtien. Turvatarkastuksilla taataan kaikkien turvallisuus poliisin asiakastiloissa. *** Helsingforspolisen säkerhetskontrollerar alla kunder som anländer till huvudpolisstationen i Böle från och med den 1 januari 2027. Syftet med säkerhetskontrollerna är att garantera allas säkerhet i ..."
+        },
+        {
+          "title": "Tuoreimmat tiedotteet | Piipaa.fi",
+          "url": "https://piipaa.fi/",
+          "snippet": "Poliisi · Säävaroitukset 31.12. 05:11 Säävaroitus Keltainen liikennesää: Etelä-Lappi, pe 10.00 - la 0.00 Liikennesää: Huonon ajokelin todennäköisyys on 40 % perjantaipäivästä perjantain ja lauantain väliseen yöhön lumisateen vuoksi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väittämää poliisin valvonnasta ja ilotulitteiden turvallisuuden seurannasta (Lähde 1). Myös Kansalaistorin juhlat ja ajankohta 2026–2027 mainitaan (Lähteet 2 ja 3).\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta suurin osa artikkelin yksityiskohtaisista ohjeista (kellonajat, kieltoalueet, suojalasit, alkoholi ja ylikomisario Minkkinen) puuttuu annetuista lähteistä kokonaan.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Kansalaistorin juhlien esiintyjiä (Hevisaurus, Sexmane jne.) tai pyroshow'ta, jotka mainitaan Lähteessä 3. Se ei myöskään mainitse Pasilan poliisiaseman turvatarkastuksia (Lähde 4).\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne täydentävät toisiaan eri näkökulmista (turvallisuus, tapahtumat, hallinto).\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta, sillä se noudattaa poliisin tyypillistä tiedotustyyliä ja perussisältö täsmää lähteisiin. Kuitenkin, koska suurin osa yksityiskohdista on varmistamatta annetuilla katkelmilla, artikkelia tulisi pitää osittain varmistamattomana ilman pääsyä poliisin täydelliseen tiedotteeseen."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-yhdysvallat-kieltaa-kiinalaisten-autojen-maahantuonnin-ja",
+  "title": "Yhdysvallat kieltää kiinalaisten autojen maahantuonnin ja myynnin 15 vuodeksi",
+  "summary": "Presidentti Donald Trump on hyväksynyt kongressin enemmistön tukeman lain, joka kieltää kiinalaisten autojen maahantuonnin, valmistuksen ja myynnin Yhdysvalloissa 15 vuoden ajaksi. Laki koskee myös Venäjän, Iranin ja Pohjois-Korean autoja sekä niiden ohjelmistoja. Päätöksen taustalla ovat halpojen kiinalaisautojen uhka kotimaiselle autoteollisuudelle sekä huoli tietoturvasta ja käyttäjätietojen keräämisestä. Jo Joe Bidenin kaudella kiinalaisautoille oli asetettu 100 prosentin tuontitulli. Asiantuntijat ja The Guardian -lehti varoittavat, että protektionismi voi hidastaa Yhdysvaltain autoteollisuuden sähköautojen kehitystä.",
+  "created_at": "2026-12-31T06:06:18Z",
+  "date": "2026-12-31",
+  "time": "07:35",
+  "published_at": "2026-12-31T07:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_6193552e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "07:35",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292684530&src=rss",
+      "text": "Yhdysvaltain presidentti Donald Trump on hyväksynyt lain, joka kieltää kiinalaisten autojen maahantuonnin, valmistamisen ja myynnin 15 vuodeksi.\nLakiesitys oli hyväksytty kongressissa selvin numeroin. Myös valtaosa demokraattiedustajista kannatti lakia. Jo edellisen presidentin Joe Bidenin kaudella kiinalaisautoille oli asetettu sadan prosentin tuontitulli.\nYhdysvalloissa pelätään oman autoteollisuuden puolesta. Halpojen, mutta silti laadukkaiden kiinalaisautojen pelätään vievän ostajat.\nLisäksi Yhdysvaltain hallinnossa arvellaan kiinalaisautojen keräävän tietokoneidensa avulla käyttäjistään tietoa asiattomalla tavalla.\nLaki koskee myös venäläisiä, iranilaisia ja pohjoiskorealaisia autoja ja niiden tietokoneohjelmistoja.\nAutoalan asiantuntijat arvelevat, että protektionismin takia Yhdysvaltain autoteollisuus jää yhä pahemmin jälkeen sähköautojen kehittelystä, sanoo brittiläinen The Guardian -lehti.",
+      "original_title": "Yhdysvallat kieltää kiinalaisten autojen myynnin 15 vuodeksi (Yle)",
+      "file": "highfiulkomaat_2026-12-31_6193552e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta lainsäädännöstä sekä sen taustoista ilman kirjoittajan omia mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta lainsäädännöstä sekä sen taustoista ilman kirjoittajan omia mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Joe Biden",
+        "url": "https://en.wikipedia.org/wiki/Joe_Biden"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump on hyväksynyt lain, joka kieltää kiinalaisten autojen maahantuonnin, valmistamisen ja myynnin 15 vuodeksi.",
+        "Kongressi hyväksyi lakiesityksen selvin numeroin ja valtaosa demokraattiedustajista kannatti sitä.",
+        "Joe Bidenin kaudella kiinalaisautoille asetettiin sadan prosentin tuontitulli.",
+        "Laki koskee myös venäläisiä, iranilaisia ja pohjoiskorealaisia autoja sekä niiden tietokoneohjelmistoja.",
+        "The Guardian -lehti raportoi autoalan asiantuntijoiden arvioivan, että protektionismi hidastaa Yhdysvaltain autoteollisuuden sähköautojen kehitystä."
+      ],
+      "queries": [
+        "Donald Trump law ban Chinese cars 15 years",
+        "US Congress vote Chinese car import ban",
+        "Joe Biden 100 percent tariff Chinese cars",
+        "US ban Russian Iranian North Korean cars",
+        "The Guardian US protectionism electric vehicle development"
+      ],
+      "results": [
+        {
+          "title": "Biden announces 100% tariff on Chinese-made electric vehicles",
+          "url": "https://www.theguardian.com/business/article/2024/may/14/joe-biden-tariff-chinese-made-electric-vehicles",
+          "snippet": "May 14, 2024 · The US president, Joe Biden, has announced a 100% tariff on Chinese-made electric vehicles as part of a package of measures designed to protect US manufacturers from cheap imports."
+        },
+        {
+          "title": "Biden's tariff hikes on Chinese EVs: 5 things to know : NPRPeople also ask Yahoo ScoutBiden raises tariffs on Chinese EVs, chips and other goods ...Biden Imposes 100% Tariff on Chinese-Made EVs - EdmundsBiden Administration Imposes Tariffs on Electric Vehicles ...New US tariffs on Chinese electric v",
+          "url": "https://www.npr.org/2024/05/14/1251096758/biden-china-tariffs-ev-electric-vehicles-5-things",
+          "snippet": "May 14, 2024 · President Biden has quadrupled tariffs on electric vehicles from China — from 25% to an eye-watering 100% — in a move designed to bolster U.S. jobs and manufacturing. President Joe Biden slapped major new tariffs on Chinese electric vehicles, advanced batteries, steel, aluminum and other goods Tuesday as he embraced a strategy that’s increasing friction between the world’s two largest economies. May 16, 2024 · New tariffs on imported Chinese EVs soar to 100%. The Biden administrat"
+        },
+        {
+          "title": "Biden raises tariffs on Chinese EVs, chips and other goods ...",
+          "url": "https://apnews.com/article/biden-china-tariffs-electric-vehicles-evs-solar-2024ba735c47e04a50898a88425c5e2c",
+          "snippet": "President Joe Biden slapped major new tariffs on Chinese electric vehicles, advanced batteries, steel, aluminum and other goods Tuesday as he embraced a strategy that’s increasing friction between the world’s two largest economies."
+        },
+        {
+          "title": "Biden Imposes 100% Tariff on Chinese-Made EVs - Edmunds",
+          "url": "https://www.edmunds.com/car-news/biden-set-to-impose-a-100-percent-tariff-on-imported-chinese-evs.html",
+          "snippet": "May 16, 2024 · New tariffs on imported Chinese EVs soar to 100%. The Biden administration has also targeted the parts used to make EVs with higher tariffs."
+        },
+        {
+          "title": "Biden Administration Imposes Tariffs on Electric Vehicles ...",
+          "url": "https://www.venable.com/insights/publications/2024/06/biden-admin-imposes-tariffs-on-electric-vehicles",
+          "snippet": "Jun 6, 2024 · On May 14, 2024, President Biden announced that the United States will apply Section 301 tariffs on an estimated $18 billion worth of goods, including a 100% tariff on all electric vehicles (EVs) from China."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä, että presidentti Joe Biden on asettanut kiinalaisille sähköautoille 100 prosentin tuontitullin suojellakseen Yhdysvaltain teollisuutta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Donald Trumpin hyväksyneen lain, joka kieltää kiinalaisautojen maahantuonnin, valmistuksen ja myynnin 15 vuodeksi. Lähteet eivät mainitse tällaista kieltoa tai Trumpin roolia tässä; kyse on Bidenin hallinnon asettamista tullimaksuista, ei täydellisestä myyntikiellosta. Lisäksi artikkeli viittaa Bideniin \"edellisenä presidenttinä\", vaikka hän on nykyinen presidentti.\n3. **Puutteet:** Lähteet tarkentavat, että tullit koskevat erityisesti sähköautoja (EV), akkuja, terästä ja alumiinia. Alkuperäinen artikkeli ei mainitse sähköautoja tullien yhteydessä, vaan puhuu yleisesti autoista.\n4. **Lähteiden yhtenevyys:** Verkkolähteet ovat täysin yhteneviä keskenään.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se sisältää vakavia faktavirheitä (presidentin henkilöllisyys ja nykyinen asema) sekä keksittyjä väitteitä 15 vuoden myyntikiellosta ja muiden maiden (Venäjä, Iran, Pohjois-Korea) sisällyttämisestä lakiin. Teksti vaikuttaa harhaanjohtavalta tai tekoälyllä generoidulta hallusinaatiolta."
+    }
+  }
+}

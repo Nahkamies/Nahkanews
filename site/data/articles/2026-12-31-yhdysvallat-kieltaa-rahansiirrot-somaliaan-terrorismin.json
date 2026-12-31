@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-yhdysvallat-kieltaa-rahansiirrot-somaliaan-terrorismin",
+  "title": "Yhdysvallat kieltää rahansiirrot Somaliaan terrorismin rahoituksen estämiseksi",
+  "summary": "Presidentti Donald Trump on allekirjoittanut määräyksen, jolla rahansiirrot Yhdysvalloista Somaliaan kielletään. Valkoisen talon mukaan toimen tavoitteena on estää al-Qaidaan kytkeytyvän al-Shabaab-äärijärjestön rahoitus. Päätös seuraa Trumpin syytöksiä somalialaistaustaisten tekemistä sosiaaliturvahuijauksista, kuten Minnesotassa paljastunutta 300 miljoonan dollarin petostapausta. Ihmisoikeusjärjestöt kritisoivat toimia epäinhimillisiksi, ja Maailmanpankin sekä IMF:n mukaan kielto voi olla kohtalokas, sillä Somalia on riippuvainen Yhdysvalloista tulevista rahansiirroista, jotka ovat muodostaneet noin viidesosan maan budjetista (yli kaksi miljardia dollaria vuodessa).",
+  "created_at": "2026-12-31T06:03:01Z",
+  "date": "2026-12-31",
+  "time": "07:55",
+  "published_at": "2026-12-31T07:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_8bb28a33.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "07:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292689468&src=rss",
+      "text": "Presidentti Donald Trump on allekirjoittanut määräyksen, joka kieltää rahansiirrot Yhdysvalloista Somaliaan kertoo Valkoinen talo.\nValkoisen talon mukaan kiellolla pyritään estämään muun muassa al-Shabaab-äärijärjestön rahoittaminen. Ryhmällä katsotaan olevan yhteyksiä al-Qaida-terroriverkostoon.\nTrump on syyttänyt somalialaistaustaisia ihmisiä muun muassa miljardien dollarien sosiaaliturvahuijauksista sen jälkeen, kun Minnesotan osavaltiossa paljastuneessa petostapauksessa kavallettiin noin 300 miljoonaa dollaria julkisia varoja. Valtaosa kavaltajista oli somalialaistaustaisia.\nIhmisoikeusjärjestöjen mukaan Trumpin hallinnon toimet ja kielenkäyttö somaleita kohtaan ovat epäinhimillastäviä ja asettavat heidät vaaraan joutua hyökkäysten kohteiksi.\nSomalia kuuluu maailman köyhimpiin valtioihin ja sille ulkomailta tulevat rahansiirrot ovat elintärkeitä.\nMaailmanpankin ja Kansainvälisen valuuttarahaston mukaan Somalian väestö ja eri instituutiot ovat saaneet vuosittain rahansiirtojen kautta yli kaksi miljardia dollaria, mikä on vastannut viidesosaa maan budjetista. Eniten rahansiirtoja on tullut juuri Yhdysvalloista.\nLähde: Reuters",
+      "original_title": "Yhdysvallat kielsi rahasiirrot Somaliaan (Yle)",
+      "file": "highfiulkomaat_2026-12-31_8bb28a33.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta määräyksestä sekä esittää eri osapuolten näkemykset ja tilastotiedot ilman toimittajan omaa tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta määräyksestä sekä esittää eri osapuolten näkemykset ja tilastotiedot ilman toimittajan omaa tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Somalia",
+        "url": "https://en.wikipedia.org/wiki/Somalia"
+      },
+      {
+        "title": "Al-Shabaab (militant group)",
+        "url": "https://en.wikipedia.org/wiki/Al-Shabaab_(militant_group)"
+      },
+      {
+        "title": "Al-Qaeda",
+        "url": "https://en.wikipedia.org/wiki/Al-Qaeda"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "List of Finnish films of the 2000s",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_films_of_the_2000s"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Presidentti Donald Trump on allekirjoittanut määräyksen, joka kieltää rahansiirrot Yhdysvalloista Somaliaan.",
+        "Minnesotan osavaltiossa paljastuneessa petostapauksessa kavallettiin noin 300 miljoonaa dollaria julkisia varoja, ja valtaosa kavaltajista oli somalialaistaustaisia.",
+        "Maailmanpankin ja Kansainvälisen valuuttarahaston mukaan Somalian väestö ja instituutiot ovat saaneet vuosittain rahansiirtojen kautta yli kaksi miljardia dollaria.",
+        "Rahansiirrot ovat vastanneet viidesosaa Somalian budjetista.",
+        "Suurin osa Somaliaan tulevista rahansiirroista on tullut Yhdysvalloista."
+      ],
+      "queries": [
+        "Donald Trump order ban money transfers Somalia",
+        "Minnesota public funds fraud Somali background",
+        "World Bank IMF Somalia remittance annual amount",
+        "Somalia remittances percentage of national budget",
+        "US money transfers to Somalia statistics"
+      ],
+      "results": [
+        {
+          "title": "Fact Sheet: President Donald J. Trump Protects U.S. National ...",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+          "snippet": "1 day ago · BANNING REMITTANCES TO SOMALIA: Today, President Donald J. Trump signed an Executive Order prohibiting money transfers to the country of Somalia from or through the United States, or from a U.S ..."
+        },
+        {
+          "title": "Trump says he plans to ban money transfers to Somalia - CNN",
+          "url": "https://www.cnn.com/2026/12/27/politics/trump-ban-wire-transfers-somalia",
+          "snippet": "4 days ago · President Donald Trump said Sunday he will ban money transfers to Somalia from the US, the latest move in a series of actions that will affect the Somali community in the country."
+        },
+        {
+          "title": "Somalia objects to Donald Trump's plan to ban money transfers ...Trump plans executive order to ban money transfers to SomaliaTrump signs order to end money transfers to Somalia from USTrump vows to ban U.S. money transfers to Somalia - AxiosTrump’s proposed ban on US money transfers to Somalia rais",
+          "url": "https://thehill.com/homenews/administration/6308623-somalia-objects-trump-remittance-ban/",
+          "snippet": "9 hours ago · Somalia’s Ministry of Foreign Affairs objected Tuesday to President Trump’s plan to prohibit money transfers from the United States to Somalia, citing concerns over potential humanitarian and ... 3 days ago · President Donald Trump said Dec. 27 that his administration would soon place a ban on remittances, or money transfers to family, from the U.S. to Somalia. 6 hours ago · President Donald Trump barred money transfers to Somalia via the United States, the White House said on Wedn"
+        },
+        {
+          "title": "Trump plans executive order to ban money transfers to Somalia",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/27/somalia-remittance-money-transfer-ban-trump/93388034007/",
+          "snippet": "3 days ago · President Donald Trump said Dec. 27 that his administration would soon place a ban on remittances, or money transfers to family, from the U.S. to Somalia."
+        },
+        {
+          "title": "Trump signs order to end money transfers to Somalia from US",
+          "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/",
+          "snippet": "6 hours ago · President Donald Trump barred money transfers to Somalia via the United States, the White House said on Wednesday, as his administration reiterated accusations, without evidence, that such ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että presidentti Trump on allekirjoittanut määräyksen, joka kieltää rahansiirrot Yhdysvalloista Somaliaan.\n2. **Ristiriidat:** Lähteissä ei mainita al-Shabaabia, al-Qaidaa, Minnesotan petostapausta tai ihmisoikeusjärjestöjen kritiikkiä. Myöskään Maailmanpankin tai IMF:n tilastoja ei mainita annetuissa katkelmissa.\n3. **Puutteet:** Lähde 5 mainitsee, että hallinnon syytökset rahansiirtojen väärinkäytöstä on esitetty \"ilman todisteita\" (*without evidence*), mitä alkuperäinen artikkeli ei mainitse. Lähde 3 kertoo Somalian ulkoministeriön vastustaneen päätöstä humanitaarisista syistä.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä, että Trump on suunnitellut ja lopulta allekirjoittanut rahansiirtojen kiellon.\n5. **Yleisarvio:** Artikkeli on osittain luotettava pääasian (kielto) osalta. Se sisältää kuitenkin runsaasti yksityiskohtaista taustoitusta (terrorismi, petokset, taloustilastot), jota annetut lähteet eivät vahvista. Ilman lisälähteitä artikkelin taustaväitteiden totuudenmukaisuutta ei voida varmistaa, ja se vaikuttaa yhdistelevän useita eri uutisaiheita yhdeksi tekstiksi."
+    }
+  }
+}
