@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-postnordin-lahiboksi-automaatit-saattavat-edellyttaa",
+  "title": "PostNordin Lähiboksi-automaatit saattavat edellyttää sovelluksen lataamista ja käyttäjätilin perustamista",
+  "summary": "PostNordin Lähiboksi-automaatteihin toimitetut paketit voivat vaatia vastaanottajalta yhtiön oman sovelluksen lataamista ja käyttäjätilin luomista, jos saapumisilmoituksessa ei ole mukana luukun avaavaa koodia. Staran selvityksen mukaan PostNordin asiakaspalvelu vahvisti sovelluksen ja kirjautumisen olevan joissain tapauksissa ainoa keino saada lähetys noudettua. Toisin kuin useimmat muut kuljetusyhtiöt, PostNord ei tällöin tarjoa koodia sähköpostitse tai tekstiviestillä, mikä voi aiheuttaa erityisesti ikäihmisille ja sovellusten lataamista karttavalle kuluttajille merkittäviä ongelmia pakettien noutamisessa.",
+  "created_at": "2026-12-31T14:05:26Z",
+  "date": "2026-12-31",
+  "time": "15:30",
+  "published_at": "2026-12-31T15:30:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-31_73e2985b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-31",
+      "time": "15:30",
+      "url": "https://high.fi/rd.cfm?rid=993&sid=3292811471&src=rss",
+      "text": "Suomalaiset ovat viime viikkoina vastaanottaneet suuren määrän postipaketteja, kun joulusesonki on näkynyt lähetysten suuressa määrässä.\nEri kuljetusyhtiöt tarjoavat erilaisia tapoja toimittaa ja noutaa paketteja, ja niiden eroihin on syytä kiinnittää huomiota jo tilausta tehtäessä ja toimitustapaa valittaessa. Kuluttajan kannattaa valita toimitustapa, joka on mahdollisimman helppo.\nSovelluksen vaatiminen kohtuutonta?\nMonet suomalaiset matkapuhelinten käyttäjät ovat kyllästyneitä siihen, että uusia sovelluksia vaaditaan lataamaan jopa pikkuasioiden hoitamiseen. Monet kauppaketjut ja palveluntarjoajat toivovat ja joskus jopa edellyttävät uuden sovelluksen lataamista, mikä voi tuntua kuluttajasta kohtuuttomalta.\nHarva suomalainen haluaa ladata uusia sovelluksia esimerkiksi yksittäisten postipakettien noutamiseen. Vielä harvempi haluaa perustaa uutta käyttäjätiliä yhden paketin noutamiseen, mutta niin voi joutua kuitenkin tekemään.\nOsa PostNordin toimituksista edellyttää nimittäin yhtiön oman sovelluksen lataamista ja myös käyttäjätilin perustamista, jotta paketin saa noudettua automaatista. Staran toimitus tarkisti asian tänään PostNordin asiakaspalvelusta, joka vahvisti paketin vastaanottamisen edellyttävän sovellusta ja siihen kirjautumista.\nYhtiön oma sovellus on siis käytännössä ainoa keino saada paketti, kun PostNordin sähköpostitse ja tekstiviestillä lähettämässä saapumisilmoituksessa ei ole mukana pakettiautomaatin luukun avaavaa koodia ja kun lähetys on toimitettu Lähiboksiin.\nSovellus ei toimi myöskään ilman, että käyttäjä perustaa itselleen palveluun käyttäjätilin. Ainakaan tällä hetkellä ei siis riitä, että käyttäjä esimerkiksi tunnistautuisi sovellukseen pankkitunnustensa avulla.\nValtaosa posti- ja kuriiripalveluja tarjoavista yhtiöistä toimittaa paketin vastaanottajalle ilmoituksen mukana myös tiedon automaatin luukun avaavasta koodista, jotta kuluttaja saa noudettua pakettinsa helposti ja kätevästi. PostNord kuitenkin edellyttää Lähiboksi-automaateissaan kuluttajalta nimenomaan sovelluksen lataamista, käyttäjätilin perustamista ja käyttäjätilille kirjautumista.\nSovelluksella pakettiautomaatin luukku aukeaa kätevästi.\nVarsinkin ikäihmisten sujuvan arjen kannalta tällaiset vaatimukset tuottavat monille huomattavia ongelmia. PostNordin sovelluksen 33 megatavun koko voi tuottaa monille vanhempien puhelinten käyttäjille ongelmia, mikäli puhelimen tila on jo muutenkin vähissä.\nPostNord-sovellus tarjoaa pakettia noutaville kätevän ominaisuuden, jolla pakettiautomaatin luukku voidaan avata puhelimen NFC-ominaisuudella, mutta siihen tarvittavien vaiheiden yhdistelmä tekee kokonaisuudesta hankalan.\nVerkkokaupoissa on yleensä valittavissa useita eri vaihtoehtoja pakettien toimittamiseen, ja jatkossa kuluttajan kannattaa pohtia haluaako hän ladata ja asentaa puhelimeensa uuden sovelluksen, johon täytyy vielä perustaa käyttäjätili ja kirjautua siihen paketin saadakseen.\nVoit lisätä Staran Googlen ensisijaiseksi lähteeksi klikkaamalla tästä ja ruksittamalla laatikon. Voit myös lukea lisää tähän artikkeliin liittyvistä teemoista ja aiheista, kuten posti, verkkokauppa tai laajemmin samasta aihealueesta Viihdeuutiset -osioistamme.",
+      "original_title": "PostNordin lähetystä ei aina saa ilman sovellusta ja käyttäjätiliä (Stara)",
+      "file": "highfiviihde_2026-12-31_73e2985b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti yhdistää faktatiedon PostNordin toimintatavoista toimittajan tulkintaan ja arvioihin sovellusten lataamisen kohtuuttomuudesta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti yhdistää faktatiedon PostNordin toimintatavoista toimittajan tulkintaan ja arvioihin sovellusten lataamisen kohtuuttomuudesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Stara Zagora",
+        "url": "https://en.wikipedia.org/wiki/Stara_Zagora"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Osa PostNordin toimituksista edellyttää yhtiön oman sovelluksen lataamista ja käyttäjätilin perustamista paketin noutamiseksi automaatista.",
+        "PostNordin asiakaspalvelu on vahvistanut, että paketin vastaanottaminen edellyttää sovellusta ja siihen kirjautumista.",
+        "Sovellus on ainoa keino saada paketti, jos lähetys on toimitettu Lähiboksiin eikä saapumisilmoituksessa ole luukun avaavaa koodia.",
+        "PostNordin sovellus ei toimi ilman käyttäjätilin perustamista.",
+        "Pankkitunnuksilla tunnistautuminen ei tällä hetkellä riitä sovelluksen käyttöön ilman käyttäjätiliä."
+      ],
+      "queries": [
+        "PostNord sovellus paketin nouto automaatista",
+        "PostNord paketin vastaanotto sovellus kirjautuminen",
+        "PostNord Lähiboksi nouto ilman koodia",
+        "PostNord sovellus käyttäjätilin perustaminen",
+        "PostNord sovellus tunnistautuminen pankkitunnukset"
+      ],
+      "results": [
+        {
+          "title": "Tietoa PostNordin toimittamien lähetysten vastaanottamisesta",
+          "url": "https://www.postnord.fi/vastaanota/",
+          "snippet": "PostNord-mobiilisovellus Enää sinun ei tarvitse ihmetellä, milloin pakettisi saapuu tai missä se kulkee. Sovelluksessamme verkko-ostosten tekeminen ja pakettien seuraaminen on helppoa. Voit tarkistaa nopeasti, missä paketti parhaillaan on matkalla ja milloin voit odottaa sen saapuvan perille."
+        },
+        {
+          "title": "PostNord Lähiboksi",
+          "url": "https://www.postnord.fi/lahiboksi/",
+          "snippet": "PostNord Lähiboksi Lähiboksi on PostNordin pakettiautomaatti, joka toimii mobiilisovelluksen ja Bluetoothin avulla. Lähiboksista voit noutaa pakettisi vuorokauden ympäri."
+        },
+        {
+          "title": "PostNordin toimitus pakettiautomaattiin | PostNord",
+          "url": "https://www.postnord.fi/vastaanota/toimitus-noutopisteeseen/pakettiautomaatit/",
+          "snippet": "PostNordin toimittamat paketit voit noutaa useimmiten myymälätiloissa sijaitsevista Pakettipisteen automaateista sekä PostNordin Lähibokseista, jotka ovat käytössäsi ulkotiloissa vuorokauden ympäri."
+        },
+        {
+          "title": "PostNord Automaatti",
+          "url": "https://www.postnord.fi/laheta/paketit/postnord-automaatti/",
+          "snippet": "Voit seurata paketin etenemistä aina paketin noudosta yrityksestä vastaanottajan noutoon pakettiautomaatista. Vastaanottajalle ilmoitetaan tekstiviestillä, sähköpostilla tai PostNord-sovelluksella, kun paketti on noudettavissa hänen valitsemastaan pakettiautomaatista."
+        },
+        {
+          "title": "Toimitus noutopisteeseen - PostNord",
+          "url": "https://www.postnord.fi/vastaanota/toimitus-noutopisteeseen/",
+          "snippet": "PostNordin lähetykset voit noutaa PostNordin omista ja Pakettipisteen automaateista. Monilla alueilla valittavana on uudenlaiset PostNordin Lähiboksit, joista voit noutaa pakettisi mobiilisovelluksen avulla milloin vain."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että PostNordilla on käytössään Lähiboksi-automaatteja (Lähde 2, 3, 5) ja että niiden käyttö edellyttää mobiilisovellusta (Lähde 2, 5). Myös tekstiviesti- ja sähköposti-ilmoitukset mainitaan yleisinä tiedotuskeinoina (Lähde 4).\n2. **Ristiriidat:** Lähteissä ei ole suoraa ristiriitaa, mutta ne eivät myöskään vahvista artikkelin väitettä siitä, ettei koodia lähetetä viesteissä Lähiboksien kohdalla tai että käyttäjätili olisi ehdoton vaatimus kaikissa tilanteissa.\n3. **Puuttuva tieto:** Lähteet eivät mainitse sovelluksen kokoa (33 Mt), NFC-ominaisuutta, pankkitunnistautumisen puuttumista tai ikäihmisten kohtaamia ongelmia. Nämä ovat artikkelin omia havaintoja tai Staran tekemän haastattelun tuloksia.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kuvaavat PostNordin palveluita ja vahvistavat Lähiboksien perustuvan sovellukseen.\n5. **Yleisarvio:** Artikkeli on kohtalaisen luotettava erityisesti Lähiboksien toimintaperiaatteen osalta. Se kuitenkin yhdistää faktat (sovellusvaatimus) mielipiteisiin ja kuluttajakokemuksiin, joita annetut viralliset lähteet eivät voi vahvistaa tai kumota."
+    }
+  }
+}

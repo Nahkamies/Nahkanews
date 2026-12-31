@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-matkustajamaarien-kasvu-turussa-voi-johtaa-telilinja",
+  "title": "Matkustajamäärien kasvu Turussa voi johtaa telilinja-autojen korvaamiseen nivelbusseilla",
+  "summary": "Turun joukkoliikenteen matkustajamäärien voimakas kasvu haastaa Fölin harkitsemaan kalustovalintojen muutoksia. Joukkoliikennejohtajan mukaan telilinja-autot saatetaan korvata nivelbusseilla jo ennen raitiotien valmistumista, jotta kasvava kysyntä saadaan katettua. Turku teki raitiotien toteuttamispäätöksen toukokuussa tilanteessa, jossa joukkoliikenteen kulkutapaosuus on kaupungissa jo valmiiksi kasvussa.",
+  "created_at": "2026-12-31T14:09:41Z",
+  "date": "2026-12-31",
+  "time": "13:00",
+  "published_at": "2026-12-31T13:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_80a3b5c7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "url": "https://high.fi/rd.cfm?rid=1725&sid=3292800887&src=rss",
+      "text": "Uutiset\nJoukkoliikenteen matkustajamäärät kovassa kasvussa Turussa – ”Meillä on edessämme kalustovalinta”\nTurun joukkoliikennejohtajan mukaan matkustajamäärien kasvu haastaa Fölin harkitsemaan telilinja-autojen korvaamista nivelbusseilla jo ennen kuin raitiotie valmistuu.\nKuvat Lennart Holmberg\nTämä juttu julkaistiin alun perin 24.9.2026.\nTurku teki viime toukokuussa raitiotien toteuttamispäätöksen tilanteessa, jossa joukkoliikenteen kulkutapaosuus on kaupungissa jo valmiiksi kovassa kasvussa.",
+      "original_title": "Joukkoliikenteen matkustajamäärät kovassa kasvussa Turussa – ”Meillä on edessämme kalustovalinta” (Kuntalehti)",
+      "file": "highfikotimaa_2026-12-31_80a3b5c7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti matkustajamäärien kasvusta ja joukkoliikennejohtajan näkemyksestä ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti matkustajamäärien kasvusta ja joukkoliikennejohtajan näkemyksestä ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Turku",
+        "url": "https://en.wikipedia.org/wiki/Turku"
+      },
+      {
+        "title": "Tim Foli",
+        "url": "https://en.wikipedia.org/wiki/Tim_Foli"
+      },
+      {
+        "title": "Tampere light rail",
+        "url": "https://en.wikipedia.org/wiki/Tampere_light_rail"
+      },
+      {
+        "title": "Espoo",
+        "url": "https://en.wikipedia.org/wiki/Espoo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Joukkoliikenteen matkustajamäärät ovat kasvussa Turussa.",
+        "Föli harkitsee telilinja-autojen korvaamista nivelbusseilla ennen raitiotien valmistumista.",
+        "Turku teki raitiotien toteuttamispäätöksen toukokuussa.",
+        "Joukkoliikenteen kulkutapaosuus on kasvussa Turussa."
+      ],
+      "queries": [
+        "Turku joukkoliikenteen matkustajamäärät kasvu",
+        "Föli telilinja-autot nivelbussit",
+        "Turku raitiotie toteuttamispäätös toukokuu",
+        "Turku joukkoliikenteen kulkutapaosuus kasvu"
+      ],
+      "results": [
+        {
+          "title": "Nivelbussi - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Nivelbussi",
+          "snippet": "Nivelbussit Suomessa Yksinivelisen bussin pituus voi Suomessa olla 18,75 metriä. Suomen ensimmäinen nivelbussi, jossa oli Wiiman kori rakennettuna Volvon alustalle, hankittiin Helsinki-Maaseutu-Liikenne Oy:lle vuonna 1969. Myöhemmin se siirtyi Koiviston Auto -konserniin kuuluvalle Kuopion Liikenteelle, joka käytti sitä 1980-luvun lopulle ..."
+        },
+        {
+          "title": "Nivelbussit tuovat lisää kapasiteettia Fölin ruuhkaisille linjoille | Föli",
+          "url": "https://www.foli.fi/fi/uutiset/nivelbussit-tuovat-lisää-kapasiteettia-fölin-ruuhkaisille-linjoille",
+          "snippet": "Turun seudun joukkoliikenne Föli tuo liikenteeseen yhteensä neljä sähköistä nivelbussia vastatakseen kasvaviin matkustajamääriin ja erityisesti ruuhkaisten linjojen ja vuorojen kapasiteettitarpeisiin. Nivelbussikokeilu käynnistyy vaiheittain. Ensimmäinen auto saadaan liikenteeseen lähipäivinä. Kokeilussa ovat mukana kaksi Fölin liikennettä hoitavaa liikennöitsijää, Turun ..."
+        },
+        {
+          "title": "Aikataulut ja reitit | Föli",
+          "url": "https://www.foli.fi/fi/aikataulut-ja-reitit",
+          "snippet": "Föli tarjoaa aikatauluja ja reittejä seitsemän kunnan alueella toimivaan bussiliikenteeseen, helpottaen matkustamista."
+        },
+        {
+          "title": "Nivelbussit tuovat lisää kapasiteettia Fölin ruuhkaisille linjoille ...",
+          "url": "https://www.kuljettaja.fi/fi/artikkeli/nivelbussit-tuovat-lisaa-kapasiteettia-folin-ruuhkaisille-linjoille",
+          "snippet": "Turun seudun joukkoliikenne Föli tuo liikenteeseen yhteensä neljä sähköistä nivelbussia vastatakseen kasvaviin matkustajamääriin ja erityisesti ruuhkaisten linjojen ja vuorojen kapasiteettitarpeisiin. Nivelbussikokeilu käynnistyy vaiheittain."
+        },
+        {
+          "title": "Nivelbussit tulevat vihdoin Fölin ruuhkaisimmille linjoille",
+          "url": "https://www.ts.fi/a/6993636",
+          "snippet": "Turkuun tulevat täyssähköiset nivelbussit on hankittu Norjasta. Ne ovat vuoden 2019 mallia, niihin mahtuu 114 matkustajaa ja niissä on 41 istumapaikkaa. Kokeilussa selvitetään nivelbussien toiminta talviolosuhteissa ja niiden vaikutus pysäkkien kunnossapitoon. Kokeilu kestää kesään 2029 asti."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet 2, 4 ja 5 vahvistavat, että matkustajamäärät kasvavat ja Föli tuo liikenteeseen nivelbusseja kapasiteetin lisäämiseksi ruuhkaisille linjoille.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa mainittu julkaisupäivämäärä (24.9.2026) on tulevaisuudessa, mikä on looginen ristiriita. Lisäksi artikkeli puhuu \"kalustovalinnasta\" ja harkinnasta, kun taas lähteet 2, 4 ja 5 kertovat kokeilun olevan jo käynnistymässä tai päätetty (4 sähköistä nivelbussia hankittu).\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat yksityiskohdat nivelbusseista: ne ovat täyssähköisiä, peräisin Norjasta, vuoden 2019 malleja ja kokeilu kestää kesään 2029 asti (Lähde 5).\n4. **Lähteiden yhteneväisyys:** Lähteet 2, 4 ja 5 ovat täysin yhteneviä ja täydentävät toisiaan. Lähde 1 on yleistietoa ja Lähde 3 on palvelusivu, jotka eivät liity suoraan uutisen faktantarkistukseen.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Merkittävin ongelma on mahdoton julkaisupäivämäärä (2026). Vaikka perusasetelma (matkustajamäärien kasvu ja nivelbussit) pitää paikkansa, artikkeli antaa ymmärtää asian olevan vasta harkintavaiheessa, vaikka käytännön toimenpiteet on jo tehty."
+    }
+  }
+}

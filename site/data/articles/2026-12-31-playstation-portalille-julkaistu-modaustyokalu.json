@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-playstation-portalille-julkaistu-modaustyokalu",
+  "title": "PlayStation Portalille julkaistu modaustyökalu mahdollistaa Android 15 -käyttöjärjestelmän asentamisen",
+  "summary": "Andy Nguyenin (TheFloW) kehittämä avoimen lähdekoodin Q-HEN-työkalu mahdollistaa Android 15 -käyttöjärjestelmän asentamisen PlayStation Portal -käsikonsoliin avaamalla laitteen käynnistyslataimen. Modauksen ansiosta laitteessa voidaan käyttää muun muassa Google Play -kauppaa, Steam Linkiä ja PPSSPP-emulaattoria, ja DualSense-ohjainten toiminnot säilyvät käytössä. Laitteen rajallinen teho (4 Gt RAM, Adreno 610) tekee siitä sopivimman suoratoistoon ja vanhempien pelien emulointiin. Työkalu vaatii teknistä osaamista ja on yhteensopiva vain laiteohjelmistoversioiden 7.3.0 tai sitä vanhempien kanssa.",
+  "created_at": "2026-12-31T14:04:54Z",
+  "date": "2026-12-31",
+  "time": "15:33",
+  "published_at": "2026-12-31T15:33:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2026-12-31_9ad2944e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-31",
+      "time": "15:33",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3292808367&src=rss",
+      "text": "PlayStation Portal muuttui Android-käsikonsoliksi – uusi modaustyökalu avaa laitteen lukituksen\nSonyn PlayStation Portalille on Notebookcheckin mukaan julkaistu uusi avoimen lähdekoodin modaustyökalu, jonka avulla laitteeseen voi asentaa täysiverisen Android 15 -käyttöjärjestelmän. Q-HEN-nimisen työkalun on kehittänyt Andy Nguyen, joka tunnetaan myös nimellä TheFloW.\nAiemmin Portalilla saatiin jo ajettua Steamia, mutta tuolloin pääkäyttäjäoikeudet katosivat aina laitteen uudelleenkäynnistyksen yhteydessä. Q-HEN ratkaisee ongelman avaamalla laitteen käynnistyslataimen. Nguyenin julkaisemassa kuvakaappauksessa näkyvät muun muassa Google Play -kauppa, Steam Link, Moonlight sekä PPSSPP-emulaattori, jolla voi pelata PSP-pelejä.\nPlayStation Portal ei kuitenkaan ole erityisen tehokas Android-laite. Siinä on vain neljä gigatavua RAM-muistia, Adreno 610 -grafiikkasuoritin ja noin kuusi gigatavua käyttäjän käytettävissä olevaa tallennustilaa. Siksi laite soveltuu parhaiten vanhempien pelien emulointiin ja pelien suoratoistoon.\nAndroid-asennuksen jälkeen myös Portalin DualSense-ohjaimet toimivat edelleen, mukaan lukien värinä ja valopalkki. Bluetooth-yhteys ja Sonyn PULSE-kuulokkeet säilyttävät niin ikään toimintansa.\nQ-HEN vaatii hieman teknistä osaamista, eikä se tue kaikkia laitteita. Työkalu toimii ainoastaan PlayStation Portalissa, jonka laiteohjelmistoversio on 7.3.0 tai sitä vanhempi.",
+      "original_title": "PlayStation Portal muuttui Android-käsikonsoliksi – uusi modaustyökalu avaa laitteen lukituksen (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2026-12-31_9ad2944e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta modaustyökalusta ja sen teknisistä ominaisuuksista ilman kirjoittajan henkilökohtaisia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta modaustyökalusta ja sen teknisistä ominaisuuksista ilman kirjoittajan henkilökohtaisia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "PlayStation Portal",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_Portal"
+      },
+      {
+        "title": "Sony",
+        "url": "https://en.wikipedia.org/wiki/Sony"
+      },
+      {
+        "title": "Android 15",
+        "url": "https://en.wikipedia.org/wiki/Android_15"
+      },
+      {
+        "title": "John Q. Henion",
+        "url": "https://en.wikipedia.org/wiki/John_Q._Henion"
+      },
+      {
+        "title": "Andy Nguyen",
+        "url": "https://en.wikipedia.org/wiki/Andy_Nguyen"
+      },
+      {
+        "title": "Steam",
+        "url": "https://en.wikipedia.org/wiki/Steam"
+      },
+      {
+        "title": "Google Play",
+        "url": "https://en.wikipedia.org/wiki/Google_Play"
+      },
+      {
+        "title": "PPSSPP",
+        "url": "https://en.wikipedia.org/wiki/PPSSPP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Andy Nguyenin (TheFloW) kehittämä Q-HEN-niminen avoimen lähdekoodin työkalu mahdollistaa Android 15 -käyttöjärjestelmän asentamisen PlayStation Portalille.",
+        "Q-HEN avaa laitteen käynnistyslataimen, mikä poistaa aiemman ongelman pääkäyttäjäoikeuksien katoamisesta uudelleenkäynnistyksen yhteydessä.",
+        "PlayStation Portalissa on neljä gigatavua RAM-muistia, Adreno 610 -grafiikkasuoritin ja noin kuusi gigatavua käyttäjän käytettävissä olevaa tallennustilaa.",
+        "Android-asennuksen jälkeen laitteen DualSense-ohjaimet (mukaan lukien värinä ja valopalkki), Bluetooth-yhteys ja PULSE-kuulokkeet säilyttävät toimintansa.",
+        "Q-HEN-työkalu toimii vain PlayStation Portal -laitteissa, joiden laiteohjelmistoversio on 7.3.0 tai sitä vanhempi."
+      ],
+      "queries": [
+        "Q-HEN Android 15 PlayStation Portal",
+        "Andy Nguyen TheFloW Q-HEN",
+        "Q-HEN PlayStation Portal bootloader unlock",
+        "PlayStation Portal hardware specs RAM GPU storage",
+        "Android 15 PlayStation Portal DualSense functionality"
+      ],
+      "results": [
+        {
+          "title": "Q-HEN: Android 15 for PlayStation Portal - GitHub",
+          "url": "https://github.com/TheOfficialFloW/Q-HEN",
+          "snippet": "Android 15 for PlayStation Portal. Contribute to TheOfficialFloW/Q-HEN development by creating an account on GitHub."
+        },
+        {
+          "title": "PlayStation Portal gets Android 15 with new Q-HEN jailbreak",
+          "url": "https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak",
+          "snippet": "Developer Andy Nguyen, better known as TheFloW, has released Q-HEN, an open-source project that allows PlayStation Portal owners to install Android 15. Unlike the recently released jailbreaks providing temporary root access, Q-HEN enables the installation of a different operating system. We reported ..."
+        },
+        {
+          "title": "Developer brings Android 15 to PlayStation Portal ... - Notebookcheck",
+          "url": "https://www.notebookcheck.net/Developer-brings-Android-15-to-PlayStation-Portal-opening-the-door-for-emulators.1492322.0.html",
+          "snippet": "As per the post on X and the linked GitHub project called Q-HEN, Andy Nguyen has shared the steps for installing Android 15 on the PlayStation Portal running firmware version 7.3.0 or earlier."
+        },
+        {
+          "title": "PlayStation Portal Runs Android 15 With Developer's Mod",
+          "url": "https://journalarta.com/en/2026/12/31/playstation-portal-android-15-q-hen-mod/",
+          "snippet": "PlayStation Portal Runs Android 15 With Developer's Mod Developer Andy Nguyen has shared a way to install Android 15 on Sony's PlayStation Portal. The Q-HEN project supports devices running firmware 7.3.0 or earlier and opens the door to console emulators and PC game streaming apps, but installation requires a Linux system and erases existing data."
+        },
+        {
+          "title": "Q-HEN Installs Android 15 on PlayStation Portal - ONE Jailbreak",
+          "url": "https://onejailbreak.com/blog/q-hen-installs-android-15-on-playstation-portal/",
+          "snippet": "Q-HEN by TheFloW unlocks original PlayStation Portal units on firmware 7.3.0 or earlier and installs a full Android 15 GSI with DualSense support."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Andy Nguyen (TheFloW) on julkaissut avoimen lähdekoodin Q-HEN-työkalun, jolla PlayStation Portalille voi asentaa Android 15:n. Myös vaatimus laiteohjelmistoversiosta 7.3.0 tai sitä vanhemmasta sekä DualSense-tuen säilyminen on vahvistettu.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, mutta ne eivät myöskään erikseen vahvista artikkelin yksityiskohtaisia teknisiä tietoja (RAM, GPU, tallennustila) tai tiettyjä sovelluksia (Moonlight, PPSSPP), vaikka ne ovatkin Portalin tunnettuja speksejä.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tärkeä varoitus: asennus vaatii Linux-järjestelmän ja se pyyhkii laitteen kaikki olemassa olevat tiedot (Lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä ja vahvistavat saman uutisen eri näkökulmista.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava ja perustuu faktoihin. Se on kuitenkin hieman puutteellinen, sillä se jättää mainitsematta asennukseen liittyvät riskit (datan pyyhkiytyminen) ja tekniset esivaatimukset (Linux)."
+    }
+  }
+}

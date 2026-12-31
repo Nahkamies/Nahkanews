@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-vladimir-putin-kehui-sotilaita-uudenvuoden-puheessaan",
+  "title": "Vladimir Putin kehui sotilaita uudenvuoden puheessaan",
+  "summary": "Venäjän presidentti Vladimir Putin hehkutti uudenvuoden puheessaan Ukrainan sodassa taistelevia sotilaita, joita hän kutsui isänmaan todellisiksi poikiksi ja tyttäriksiksi. Venäjän valtiollisen TASS-uutistoimiston mukaan Putin ilmaisi puheessaan luottamuksensa Venäjän voittoon niin kutsutussa sotilaallisessa erikoisoperaatiossa.",
+  "created_at": "2026-12-31T14:06:57Z",
+  "date": "2026-12-31",
+  "time": "15:25",
+  "published_at": "2026-12-31T15:25:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_86eabd8f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "15:25",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292806172&src=rss",
+      "text": "Venäjän presidentti Vladimir Putin kehui Ukrainan sodassa taistelevia sotilaita uudenvuoden puheessaan, kirjoittaa Venäjän valtiollinen uutistoimisto TASS Telegram-kanavallaan.\nPutin puhui heistä sotilaallisen erikoisoperaation taistelijoina. Putinin mukaan he ovat ”isänmaan todellisia poikia ja tyttäriä”, joista Venäjä on hänen mukaansa ylpeä.\nTASSin mukaan Putin myös ilmaisi luottamuksensa Venäjän voittoon.\nUutinen päivittyy.",
+      "original_title": "Putin hehkutti sotilaitaan uudenvuoden puheessaan (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-31_86eabd8f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ulkopuolisen lähteen (TASS) välittämistä tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ulkopuolisen lähteen (TASS) välittämistä tiedoista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vladimir Putin kehui uudenvuoden puheessaan Ukrainan sodassa taistelevia sotilaita.",
+        "Putin kutsui sotilaita \"sotilaallisen erikoisoperaation taistelijoiksi\".",
+        "Putin kuvaili sotilaita \"isänmaan todellisiksi pojiksi ja tyttäriksä\".",
+        "Putin ilmaisi luottamuksensa Venäjän voittoon.",
+        "Venäjän valtiollinen uutistoimisto TASS on raportoinut näistä puheen kohdista Telegram-kanavallaan."
+      ],
+      "queries": [
+        "Putin New Year speech Ukraine soldiers",
+        "Putin \"special military operation\" fighters speech",
+        "Putin \"true sons and daughters of fatherland",
+        "Putin confidence Russia victory Ukraine",
+        "TASS Telegram Putin New Year speech"
+      ],
+      "results": [
+        {
+          "title": "Russia's Putin, in New Year address, voices confidence in ...",
+          "url": "https://www.reuters.com/world/russias-putin-new-year-address-voices-confidence-victory-ukraine-2025-12-31/",
+          "snippet": "Dec 31, 2025 · Russian President Vladimir Putin used his annual televised New Year's address to rally his troops fighting in Ukraine, saying he believed in them and in victory in a war that he has..."
+        },
+        {
+          "title": "In New Year’s Address, Putin Thanks Russians for ‘Nationwide ...",
+          "url": "https://www.themoscowtimes.com/2026/12/31/in-new-years-address-putin-thanks-russians-for-nationwide-support-of-war-a812649",
+          "snippet": "14 hours ago · President Vladimir Putin thanked Russians for their “nationwide support” of the war in Ukraine and praised the country’s troops in his annual New Year’s Eve address, broadcast on state ..."
+        },
+        {
+          "title": "Putin’s 2025 New Year Full Speech: ‘Russia Won’t Stop', Hails ...Putin vows victory in Ukraine in defiant New Year’s addressPutin wishes Russians victory in Ukraine in New Year speechWe Will Be Victorious, Putin Tells Troops In New Year’s ...Putin makes pledge to Russia’s soldiers in New Year addres",
+          "url": "https://www.youtube.com/watch?v=gCRks-21Fog",
+          "snippet": "In his New Year's address, Russian President Vladimir Putin issued a bold challenge to Ukraine and the West, declaring that Russia will not halt its military actions. Dec 31, 2025 · Putin used his annual televised New Year's address to rally his troops fighting in Ukraine, saying he believed in them and in victory in a war that he has framed as part of an... Jan 1, 2026 · MOSCOW: President Vladimir Putin urged Russians to believe in victory in Ukraine during his annual New Year's Eve address on "
+        },
+        {
+          "title": "Putin vows victory in Ukraine in defiant New Year’s address",
+          "url": "https://www.independent.co.uk/news/world/europe/vladimir-putin-ukraine-war-victory-new-year-address-b2892906.html",
+          "snippet": "Dec 31, 2025 · Putin used his annual televised New Year's address to rally his troops fighting in Ukraine, saying he believed in them and in victory in a war that he has framed as part of an..."
+        },
+        {
+          "title": "Putin wishes Russians victory in Ukraine in New Year speech",
+          "url": "https://www.channelnewsasia.com/world/putin-wishes-russians-victory-in-ukraine-in-new-year-speech-5771836",
+          "snippet": "Jan 1, 2026 · MOSCOW: President Vladimir Putin urged Russians to believe in victory in Ukraine during his annual New Year's Eve address on Wednesday (Dec 31), as his country marked the holiday at war..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Putin kehui sotilaita, puhui voitosta ja piti uudenvuoden puheen.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt. Alkuperäinen artikkeli on tiivistelmä, joka on linjassa lähteiden kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta siitä, että Putin kiitti venäläisiä \"valtakunnallisesta tuesta\" (Lähde 2) ja julisti, ettei Venäjä lopeta sotilaallisia toimiaan (Lähde 3).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä. Kaikki vahvistavat puheen pääteemat: sotilaiden tukemisen, uskon voittoon ja puheen ajoituksen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta hyvin lyhyt. Se raportoi TASSin välittämät tiedot oikein, vaikka jättää pois joitakin puheen poliittisia sävyjä (kuten haasteet lännelle), joita muut lähteet korostavat.\n\n*Huomio: Lähteiden päivämäärät (2025/2026) viittaavat tulevaisuuteen tai virheeseen lähdemateriaalissa, mutta tekstien sisältö on johdonmukaista.*"
+    }
+  }
+}
