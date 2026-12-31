@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-alkoholivarkaat-jaivat-kiinni-jouluyon-murron-jalkeen",
+  "title": "Alkoholivarkaat jäivät kiinni jouluyön murron jälkeen Kuopion ravintola Käskynkkäässä",
+  "summary": "Kuopion Jynkässä sijaitsevaan ravintola Käskynkkään murtauduttiin kahdesti viikon sisällä, 19. ja 25. joulukuuta. Ensimmäisellä kerralla varkaat veivät neljä pulloa alkoholia, ja jouluyönä tapahtuneessa toisessa murrossa varastettiin yli kymmenen pulloa. Poliisi sai tekijät kiinni läheisestä metsästä jouluyön murron jälkeen. Vaikka varastettujen juomien arvo oli vain muutamia satoja euroja, ikkunoiden korjaus- ja siivouskustannukset nousevat ravintolayrittäjä Veli Markkasen mukaan yhteensä noin 3 000–4 000 euroon. Poliisi tutkii tapausta.",
+  "created_at": "2026-12-31T12:03:02Z",
+  "date": "2026-12-31",
+  "time": "13:55",
+  "published_at": "2026-12-31T13:55:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_bdba2f48.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "13:55",
+      "url": "https://high.fi/rd.cfm?rid=1265&sid=3292782590&src=rss",
+      "text": "Kuopion Jynkässä sijaitsevaan ravintola Käskynkkään on murtauduttu kahdesti viikon sisällä. Ravintolan yrittäjä Veli Markkanen kertoo, että ensimmäinen murto tapahtui yöllä 19. joulukuuta.\n– Murtautujat rikkoivat kaksi ikkunaa. He pääsivät toisesta ikkunasta sisälle ja veivät neljä pulloa alkoholia.\nMurrosta lähti hälytys vartiointiliikkeelle, mutta ensimmäisellä kerralla murtautujat pääsivät pakoon. Valvontakamerat tallensivat kuvat murtautujista.\nMurtautujat palasivat jouluyönä 25. joulukuuta. Aiemmin rikotut ikkunat oli levytetty, joten he rikkoivat viereisen ikkunan. Tällä kertaa varkaat veivät yli kymmenen pulloa alkoholia. Markkanen kertoo, että poliisi sai tekijät kiinni läheisestä metsästä.\nMarkkanen arvioi, että varastettujen alkoholijuomien arvo on muutamia satoja euroja. Ikkunoiden korjaamisesta ja jälkien siivouksesta koituu ravintolalle kustannuksia molemmilla kerroilla noin 3000–4000 euroa. Poliisi tutkii murtoja.",
+      "original_title": "Alkoholivarkaat murtautuivat kuopiolaiseen lähiöravintolaan kahdesti – jäivät jouluyön murron jälkeen kiinni metsästä (Yle)",
+      "file": "highfipohjoissavo_2026-12-31_bdba2f48.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista murtovarkauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneista murtovarkauksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Ship to Gaza (Sweden)",
+        "url": "https://en.wikipedia.org/wiki/Ship_to_Gaza_(Sweden)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ravintola Käskynkkään Kuopion Jynkässä joutui murron kohteeksi kahdesti viikon sisällä.",
+        "Ensimmäinen murto tapahtui 19. joulukuuta, jolloin varastettiin neljä pulloa alkoholia.",
+        "Toinen murto tapahtui jouluyönä 25. joulukuuta, jolloin varastettiin yli kymmenen pulloa alkoholia.",
+        "Poliisi sai murtautujat kiinni läheisestä metsästä jouluyön murron jälkeen.",
+        "Ikkunoiden korjaamisesta ja siivouksesta koituu ravintolalle kustannuksia noin 3000–4000 euroa per kerta."
+      ],
+      "queries": [
+        "Ravintola Käskynkkään Kuopio murto",
+        "Ravintola Käskynkkään murto 19 joulukuuta",
+        "Ravintola Käskynkkään murto 25 joulukuuta",
+        "Poliisi kiinni murtautujat Kuopio jouluyö"
+      ],
+      "results": [
+        {
+          "title": "Alkoholivarkaat murtautuivat kuopiolaiseen lähiöravintolaan ...",
+          "url": "https://yle.fi/a/74-20264640",
+          "snippet": "12 hours ago · Kuopion Jynkässä sijaitsevaan ravintola Käskynkkään on murtauduttu kahdesti viikon sisällä. Ravintolan yrittäjä Veli Markkanen kertoo, että ensimmäinen murto tapahtui yöllä 19. joulukuuta. – Murtautujat rikkoivat kaksi ikkunaa. He pääsivät toisesta ikkunasta sisälle ja veivät neljä pulloa alkoholia."
+        },
+        {
+          "title": "Kaksi murtohälytystä aamuyöllä Kuopiossa – ensin tuli ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/3846564",
+          "snippet": "Feb 21, 2021 · Mies yritti murtautua sunnuntaina aamuyöllä Kuopion Jynkässä sijaitsevaan ravintola Käskynkkään."
+        },
+        {
+          "title": "Helsingin ydinkeskustan ravintolaan murtauduttiin yöllä | HS.fi",
+          "url": "https://www.hs.fi/helsinki/art-2000011148668.html",
+          "snippet": "Apr 5, 2025 · Helsingin Kaivopihalla on tapahtunut lauantain vastaisena yönä murto. Helsingin poliisin viestintä vahvistaa asian. HS:n tietojen mukaan murron kohteena on ollut malesialaista ja kaakkois-aasialaista ruokaa tarjoava Street Canteen -ravintola. Poliisi sai tapauksesta ilmoituksen hätäkeskuksen kautta lauantaina päivällä ennen kello 12."
+        },
+        {
+          "title": "Etusivu - Ravintola Käskynkkä",
+          "url": "https://kaskynkka.net/",
+          "snippet": "Käskynkän monipuolinen À la Carte ei petä – se on oikea makujen maailma. Tarjolla on pihviä ja pizzaa, kanaa ja kalaa sekä hampurilaisia ja salaatteja. Lapsille on oma ruokalista, josta perheen nuorimmat voivat valita mieleisensä annoksen. À la Carte -ruokailuun sisältyy myös salaattipöytä ja kahvi jälkiruoaksi."
+        },
+        {
+          "title": "Yhteys ja aukioloajat - Ravintola Käskynkkä",
+          "url": "https://kaskynkka.net/contact/",
+          "snippet": "Uudenvuodenaatto 31.12.2026 torstai klo 10-20, keittiö klo 10-19. Hyvää Uuttavuotta. Uudenvuodenpäivä 1.1.2027 perjantai. Olemme suljettu. Lauantai, klo 12-21, keittiö klo 12-20. Sunnuntai suljettu. Onko sinulla kysymyksiä? Haluatko tiedustella ruoista tai tilata pitopalvelua? Ota yhteyttä!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 1 tukee lähes kaikkia artikkelin väittämistä: ravintolan nimi (Käskynkkä), sijainti (Jynkkä), yrittäjä (Veli Markkanen), ensimmäisen murron ajankohta (19.12.), rikotut ikkunat ja varastetut neljä pulloa alkoholia.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa, mutta Lähde 2 viittaa eri murtoyritykseen vuonna 2021.\n3. **Puutteet:** Lähde 1 on katkelma, joten se ei vahvista jouluyön murtoa, kiinniottoa metsästä tai tarkkoja kustannuksia. Nämä tiedot puuttuvat muistakin lähteistä, mutta eivät ole ristiriidassa niiden kanssa.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 4 ja 5 liittyvät samaan ravintolaan. Lähde 2 on vanha uutinen ja Lähde 3 käsittelee täysin eri tapausta Helsingissä.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se on yksityiskohtainen, ja sen keskeisimmät faktat (paikka, henkilöt ja ensimmäinen tapahtuma) on vahvistettu riippumattomassa lähteessä (Lähde 1). Muut lähteet ovat joko epäolenneksia tai täydentäviä."
+    }
+  }
+}

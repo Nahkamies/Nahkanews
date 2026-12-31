@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-ruotsin-paaministeri-suomen-ampuma-venalaisohjus-oli",
+  "title": "Ruotsin pääministeri: Suomen ampuma venäläisohjus oli matkalla kohti Ruotsia",
+  "summary": "Ruotsin pääministeri Ulf Kristersson totesi TV4 Nyheterna -haastattelussa, että Suomen aatonaattona alas ampuma venäläinen risteilyohjus oli matkalla kohti Ruotsia. Kristerssonin mukaan Ruotsi olisi itse ampunut ohjuksen alas, mikäli Suomi ei olisi tehnyt niin. Pääministeri katsoo tapahtuman osoittavan, kuinka lähelle Venäjän hyökkäyssota on tullut Ruotsia, ja viittasi Venäjän hybridisodankäyntiin, jossa epävarmuuden luominen on osa strategiaa.",
+  "created_at": "2026-12-31T12:08:58Z",
+  "date": "2026-12-31",
+  "time": "13:15",
+  "published_at": "2026-12-31T13:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_6ef51b04.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "13:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292771927&src=rss",
+      "text": "Kristersson: Venäläisohjus oli matkalla Ruotsiin\nSuomen aatonaattona alas ampuma venäläinen risteilyohjus oli matkalla kohti Ruotsia, Ruotsin pääministeri Ulf Kristersson sanoo ruotsalaismedia TV4 Nyheternalle antamassaan haastattelussa.\nMikäli suomalaiset eivät olisi ampuneet ohjusta alas, olisi ohjus jatkanut Kristerssonin mukaan kohti Ruotsia.\n– Silloin olisimme ampuneet sen alas, Kristersson kertoo.\nKristerssonin mukaan tapahtumat osoittavat, kuinka lähelle Venäjän hyökkäyssota on tullut Ruotsia.\nKun pääministeriltä kysytään vastaavien välikohtausten riskistä ja siitä, miten vahingot voi erottaa tahallisista teoista, viittaa hän Venäjän hybridisodankäyntiin, jossa epävarmuus itsessään kuuluu strategiaan.\nKristersson muistuttaa, että koko Venäjän hyökkäys Ukrainaan on tahallinen. Pääministerin mukaan vastuuta ei voi paeta laittamalla asioita erehdyksen piikkiin.\n– Se, että juuri kyseinen ohjus saattoi olla erehdys, on eri asia.",
+      "original_title": "Kristersson: Venäläisohjus oli matkalla Ruotsiin (Iltalehti)",
+      "file": "highfiulkomaat_2026-12-31_6ef51b04.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Ruotsin pääministerin haastattelun sisältöä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Ruotsin pääministerin haastattelun sisältöä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ulf Kristersson",
+        "url": "https://en.wikipedia.org/wiki/Ulf_Kristersson"
+      },
+      {
+        "title": "Sweden",
+        "url": "https://en.wikipedia.org/wiki/Sweden"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomi ampui alas venäläisen risteilyohjuksen.",
+        "Ruotsin pääministeri Ulf Kristersson väittää, että kyseinen ohjus oli matkalla kohti Ruotsia.",
+        "Kristersson väittää, että Ruotsi olisi ampunut ohjuksen alas, mikäli Suomi ei olisi tehnyt sitä.",
+        "Kristersson on antanut nämä tiedot haastattelussa TV4 Nyheternalle."
+      ],
+      "queries": [
+        "Suomi ampui alas venäläisen risteilyohjuksen",
+        "Ulf Kristersson Russian missile Sweden",
+        "Suomi Ruotsi venäläinen ohjus alas",
+        "Ulf Kristersson TV4 Nyheterna interview"
+      ],
+      "results": [
+        {
+          "title": "Ulf Kristersson - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ulf_Kristersson",
+          "snippet": "Kristersson has been praised for Sweden's NATO integration, increased defence expenditure and support for Ukraine, while critics have focused on his reliance on the nationalist Sweden Democrats, tighter migration policies and a climate policy assessed as insufficient to meet several targets."
+        },
+        {
+          "title": "Kristersson: Sweden would have shot down Russian missile ...",
+          "url": "https://swedenherald.com/article/kristersson-sweden-would-have-shot-down-russian-missile-headed-for-the-country",
+          "snippet": "2 hours ago · The Russian cruise missile shot down over Finland the day before Christmas Eve was headed for Sweden, Prime Minister Ulf Kristersson says in an interview with TV4 Nyheterna."
+        },
+        {
+          "title": "Kristersson: Ryska roboten var på väg mot Sverige - tv4.se",
+          "url": "https://www.tv4.se/just-nu/2JMtaemT4VoTyy6u3lW8xd/kristersson-ryska-roboten-var-pa-vag-i-riktning-mot-sverige",
+          "snippet": "12 hours ago · Kristersson: Ryska roboten var på väg mot Sverige Den ryska kryssningsrobot som sköts ner över Finland dagen före julafton färdades i riktning mot Sverige. Det uppger statsminister Ulf Kristersson (M) i en intervju med TV4 Nyheterna. – Då hade vi skjutit ner den, säger han."
+        },
+        {
+          "title": "DN Direkt – Kristersson: Vi hade skjutit ned rysk robot",
+          "url": "https://www.dn.se/direkt/2026-12-31/kristersson-vi-hade-skjutit-ned-rysk-robot/",
+          "snippet": "12 hours ago · Den ryska kryssningsrobot som sköts ned över Finland dagen före julafton färdades i riktning mot Sverige, säger statsminister Ulf…"
+        },
+        {
+          "title": "Kristersson: Sweden stands in solidarity with Finland after ...",
+          "url": "https://swedenherald.com/article/kristersson-and-nordic-baltic-leaders-stand-in-solidarity-with-finland-after-suspected-russian-missile-was-shot-down",
+          "snippet": "5 days ago · Prime Minister Ulf Kristersson and other Western leaders have reacted strongly to reports that the object shot down in Finland was probably a Russian missile. “We in Sweden stand behind our neighbours in Finland,” he writes in a comment to TT."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 2, 3 ja 4 tukevat suoraan väitteitä siitä, että Kristersson totesi TV4 Nyheterna -haastattelussa venäläisen risteilyohjuksen olleen matkalla kohti Ruotsia ja että Ruotsi olisi ampunut sen alas, jos se olisi jatkanut matkaansa.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtaisempi kuin lyhyet uutiskatkelmat; se sisältää Kristerssonin pohdintoja hybridisodankäynnistä ja tahallisuudesta, joita ei mainita tiivistetyissä lähteissä. Lähde 5 mainitsee Kristerssonin solidaarisuuden ilmaisun TT-uutistoimistolle, mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet 2, 3 ja 4 ovat täysin yhteneviä. Lähde 1 on yleistietoa (Wikipedia) eikä liity aiheeseen. Lähde 5 täydentää kokonaisuutta solidaarisuusviestillä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen keskeiset väittämät on vahvistettu useista riippumattomista uutislähteistä (mukaan lukien alkuperäinen ruotsalainen media TV4)."
+    }
+  }
+}

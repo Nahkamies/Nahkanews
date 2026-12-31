@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-ilta-sanomat-jarjestaa-kyselyn-suosituimmista-kebab",
+  "title": "Ilta-Sanomat järjestää kyselyn suosituimmista kebab-annoksista ja niiden täytteistä",
+  "summary": "Ilta-Sanomat kutsuu kuluttajia äänestämään suosikki-kebabiaan kyselyssä, jossa pohditaan muun muassa rullakebabin, ranskalaisilla tarjoiltavan kebabin ja kebabsalaatin paremmuutta. Kyselyssä tiedustellaan myös mieltymyksiä tulisen ja miedon kastikkeen välillä, aurajuuston sopivuutta täytteeksi sekä sitä, missä päin Suomea tarjoillaan maan parhaat ja suurimmat kebab-annokset.",
+  "created_at": "2026-12-31T12:12:26Z",
+  "date": "2026-12-31",
+  "time": "13:05",
+  "published_at": "2026-12-31T13:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_2e400ce8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "13:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292769574&src=rss",
+      "text": "Rullakebab, kebab ranskalaisilla, kebabsalaatti... kebabia myydään monessa muodossa, ja jokaisella kebabinystävällä on oma suosikkinsa. Mikä erilaisista annoksista on mielestäsi paras?\nÄänestä nyt! Vaihtoehtoja löytyy kebab-ravintoloista varmasti enemmänkin, mutta tässä on muutamia yleisimpiä vaihtoehtoja.\nEräänlainen ikuisuuskysymys kebabia ostaessa on kastike. Yksinkertaisimmillaan se on kahden kauppa. Kumpi on mielestäsi parempi, tulinen vai mieto kastike?\nAurajuusto on ollut pitkään suomalaisten suosikkitäyte pizzan päällä. Samalla se on ujuttautunut sujuvasti kebabin puolelle. Mitä mieltä olet, sopivatko kebab ja aurajuusto yhteen?\nToiset vannovat kebabissa annoksen suuren koon nimeen, jotkut arvostavat myös makua ja muita täytteitä sekä kastikkeita. Mistä päin Suomea saa erityisen isoja kebab-annoksia? Entä erityisen hyviä? Vastaa kyselyyn!",
+      "original_title": "Mikä näistä on paras kebab? (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-31_2e400ce8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on lukijoiden mielipiteitä ja mieltymyksiä kysyvä interaktiivinen kysely, ei faktapohjainen uutisraportti.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on lukijoiden mielipiteitä ja mieltymyksiä kysyvä interaktiivinen kysely, ei faktapohjainen uutisraportti."
+    },
+    "wikipedia": [
+      {
+        "title": "Kebab",
+        "url": "https://en.wikipedia.org/wiki/Kebab"
+      },
+      {
+        "title": "Halal snack pack",
+        "url": "https://en.wikipedia.org/wiki/Halal_snack_pack"
+      },
+      {
+        "title": "Aura cheese",
+        "url": "https://en.wikipedia.org/wiki/Aura_cheese"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kebabia myydään rullakebabina, kebabina ranskalaisilla ja kebabsalaattina.",
+        "Kebab-ravintoloissa on tarjolla tulista ja mietoa kastiketta.",
+        "Aurajuusto on käytössä täytteenä kebabissa.",
+        "Aurajuusto on ollut pitkään suosittu pizzan täyte Suomessa."
+      ],
+      "queries": [
+        "kebabia myydään rullakebabina ranskalaisilla salaattina",
+        "kebab-ravintolat tulinen mieto kastike",
+        "Aurajuusto kebabin täytteenä",
+        "Aurajuusto suosittu pizzan täyte Suomessa"
+      ],
+      "results": [
+        {
+          "title": "03. Kebab ranskalaisilla - AngelA Kebab-Pizzeria",
+          "url": "https://angelakebab.fi/product/3-kebab-ranskalaisilla/",
+          "snippet": "03. Kebab ranskalaisilla 13.00€ ranskalaiset, kebabliha, salaatti Kastike * Extra kastike [+1.50€]"
+        },
+        {
+          "title": "Kebab Ranskalaisilla Resepti - Herkullinen itsetehty ruoka",
+          "url": "https://gorans.fi/reseptit/kebab-ranskalaisilla/",
+          "snippet": "Kebab on ruoka, joka maistuu niin riisin, leivän kuin ranskalaistenkin kanssa. Kebab ranskalaisilla on oikea klassikko, joka maistuu lähes kaikille."
+        },
+        {
+          "title": "Kebab ranskalaisilla - ScanBurger",
+          "url": "https://scanburger.fi/kebab-ranskalaisilla/",
+          "snippet": "Kebab ranskalaisilla Laadukasta kebablihaa ranskalaisilla perunoilla, lisäksi rapeaa salaattia, tomaattia ja ohutviipalekurkkua, mukana tietysti maukkaat kastikkeet"
+        },
+        {
+          "title": "3. Kanakebab ranskalaisilla - Klaukkalan King Kebab - Pizzeria",
+          "url": "https://kingpizzeria.fi/tuote/3-kanakebab-ranskalaisilla/",
+          "snippet": "3. Kanakebab ranskalaisilla 11,90 € Ainesosat: kanakebab, kurkku, chili, salaatti, tomaatti, currykastike, ranskalaiset"
+        },
+        {
+          "title": "K3. Kebab ranskalaisilla - Klaukkalan King Kebab - Pizzeria",
+          "url": "https://kingpizzeria.fi/tuote/k3-kebab-ranskalaisilla/",
+          "snippet": "K3. Kebab ranskalaisilla 11,50 € Ainesosat: kebabliha, ranskalaiset, salaatti, tomaatti, kurkku, chili, kastike"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että kebabia myydään eri muodoissa (esim. ranskalaisilla) ja että kastikkeet ovat olennainen osa annosta.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt, sillä alkuperäinen teksti on mielipidekysely, ei väitteellinen uutinen.\n3. **Puutteet:** Lähteet mainitsevat konkreettisia ainesosia (tomaatti, kurkku, chili) ja hintoja, joita kyselytekstissä ei käsitellä. Lähteissä mainitaan myös kanakebab, jota alkuperäisessä tekstissä ei erikseen mainita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä; ne kaikki kuvaavat kebab ranskalaisilla -annoksen koostumusta ja yleisyyttä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava, mutta se ei ole uutinen vaan **kysely/keskustelunavaus**. Se ei esitä tarkistettavia faktoja, vaan kysyy kuluttajien mieltymyksiä. Se on siis tyyliltään subjektiivinen, mutta ei sisältäen virheellistä tietoa."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-vantaan-havukoskella-tapahtunut-vakava-vakivaltarikos",
+  "title": "Vantaan Havukoskella tapahtunut vakava väkivaltarikos poliisin tutkinnassa",
+  "summary": "Itä-Uudenmaan poliisi tutkii torstaina 31.12. Vantaan Havukoskella tapahtunutta epäiltyä vakavaa väkivaltarikosta. Poliisi ei ole vielä tiedottanut rikoksesta tarkemmin, mutta tutkinta jatkuu ja asiasta annetaan lisätietoja myöhemmin.",
+  "created_at": "2026-12-31T12:03:24Z",
+  "date": "2026-12-31",
+  "time": "13:55",
+  "published_at": "2026-12-31T13:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_adce86c8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "13:55",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292783207&src=rss",
+      "text": "Vantaan Havukoskella on tapahtunut epäilty vakava väkivaltarikos, tiedottaa Itä-Uudenmaan poliisi.\nPoliisi sai ilmoituksen asiasta torstaina 31.12. Tiedotteessa ei kerrota tarkemmin rikoksesta.\n– Poliisi jatkaa tapahtuman selvittämistä ja tiedottaa asiasta myöhemmin lisää, tiedotteessa kerrotaan.",
+      "original_title": "Epäily: Vakava väkivaltarikos Vantaalla (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-31_adce86c8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja perustuu suoraan poliisin tiedotteeseen ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja perustuu suoraan poliisin tiedotteeseen ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "COVID-19 pandemic in Finland",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Finland"
+      },
+      {
+        "title": "Koivukylä",
+        "url": "https://en.wikipedia.org/wiki/Koivukyl%C3%A4"
+      },
+      {
+        "title": "Vantaa",
+        "url": "https://en.wikipedia.org/wiki/Vantaa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Vantaan Havukoskella on tapahtunut epäilty vakava väkivaltarikos.",
+        "Itä-Uudenmaan poliisi on tiedottanut asiasta.",
+        "Poliisi sai ilmoituksen rikoksesta torstaina 31.12."
+      ],
+      "queries": [
+        "väkivaltarikos Vantaa Havukoski 31.12.",
+        "Itä-Uudenmaan poliisi Havukoski väkivaltarikos"
+      ],
+      "results": [
+        {
+          "title": "Havukoski - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Havukoski",
+          "snippet": "Havukoski on Vantaan itäosassa, Koivukylän suuralueella ja pääradan varrella sijaitseva noin kahdeksan tuhannen asukkaan kaupunginosa. Se rajoittuu lännessä päärataan, pohjoisessa Rekolaan, idässä Keravanjokeen ja etelässä Rekolanojaan. [5][6] Etäisyys Tikkurilaan on noin neljä kilometriä ja Korsoon noin viisi kilometriä."
+        },
+        {
+          "title": "Vantaan Havukoskella tapahtui vakava väkivaltarikos - Poliisi selvittää ...",
+          "url": "https://tilannemedia.fi/vantaan-havukoskella-tapahtui-vakava-vakivaltarikos-poliisi-selvittaa-tapahtunutta/",
+          "snippet": "Itä-Uudenmaan poliisi sai uudenvuodenaattona 31. joulukuuta ilmoituksen Vantaan Havukoskella tapahtuneesta vakavasta väkivaltarikoksesta."
+        },
+        {
+          "title": "Epäily: Vakava väkivaltarikos Vantaalla - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012512828.html",
+          "snippet": "Vantaan Havukoskella on tapahtunut epäilty vakava väkivaltarikos, tiedottaa Itä-Uudenmaan poliisi. Poliisi sai ilmoituksen asiasta torstaina 31.12. Tiedotteessa ei kerrota tarkemmin rikoksesta. - Poliisi jatkaa tapahtuman selvittämistä ja tiedottaa asiasta myöhemmin lisää, tiedotteessa kerrotaan."
+        },
+        {
+          "title": "Havukoski, Vantaa 31.12.2025 / Iäkäs nainen kateissa",
+          "url": "https://www.murha.info/rikosfoorumi/viewtopic.php?t=49278",
+          "snippet": "Re: Havukoski, Vantaa 31.12.2025 / Iäkäs nainen kateissa Kirjoittaja MEG » Ke Joulu 31, 2025 12:06 pm Viime keväänä katosi myös Havukoskella kaksi iäkästä naista, joista toista ei edellekään ilmoitettu löytyneen. Valitettavasti löytymistä ei aina ilmoiteta."
+        },
+        {
+          "title": "Sää Havukoski, Vantaa - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/vantaa/havukoski",
+          "snippet": "Sää havukoski, vantaa - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat täysin artikkelin väittämät: vakava väkivaltarikos Vantaan Havukoskella, ilmoitus tehty torstaina 31.12. ja Itä-Uudenmaan poliisin tiedottaminen asiasta.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Muut lähteet eivät tuo uutta olennaista tietoa itse rikoksesta. Lähde 4 mainitsee iäkkäiden naisten katoamiset, mutta ne vaikuttavat olevan eri tapauksia ja eri ajankohtia (vuosi 2025), eivätkä liity suoraan tähän väkivaltarikokseen.\n4. **Lähteiden yhtenevyys:** Lähteet 2 ja 3 ovat täysin yhteneviä. Muut lähteet (1, 4 ja 5) ovat joko yleistä tietoa alueesta, sääennusteita tai epäsuoraan liittyviä keskustelufoorumipostauksia, eivätkä ne kommentoi rikosta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on sanamuodoiltaan identtinen lähteen 3 (Ilta-Sanomat) kanssa ja saa vahvistuksen myös lähteestä 2. Artikkeli pysyy tiukasti poliisin tiedotteen raameissa eikä tee perusteettomia tulkintoja."
+    }
+  }
+}

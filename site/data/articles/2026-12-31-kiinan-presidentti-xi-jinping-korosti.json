@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-kiinan-presidentti-xi-jinping-korosti",
+  "title": "Kiinan presidentti Xi Jinping korosti uudenvuodenpuheessaan maailman vakautta ja armeijan nykyaikaistamista",
+  "summary": "Kiinan presidentti Xi Jinping totesi uudenvuodenpuheessaan, että marraskuussa Shenzhenissä pidetyt tapaamiset Donald Trumpin ja Vladimir Putinin kanssa edistivät maailman vakautta. Puheessaan Xi painotti myös Kiinan puolustuksen ja armeijan nykyaikaistamisen tärkeyttä sekä ilmaisi toiveensa Taiwaninsalmen tilanteen rauhanomaisesta kehityksestä. Taiwanin asema on jännitteinen, sillä Kiina tavoittelee saaren yhdistämistä itseensä eikä ole sulkenut pois voimankäyttöä, ja Yhdysvallat on aiemmin arvioinut Kiinan pyrkivän sotilaalliseen valmiuteen Taiwanin valtaamiseksi vuoteen 2027 mennessä.",
+  "created_at": "2026-12-31T12:03:57Z",
+  "date": "2026-12-31",
+  "time": "13:45",
+  "published_at": "2026-12-31T13:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_805baf2b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "13:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292779984&src=rss",
+      "text": "Tapaaminen presidentti Donald Trumpin ja presidentti Vladimir Putinin kanssa edisti maailman vakautta, Kiinan presidentti Xi Jinping sanoo uudenvuodenpuheessaan.\nJohtajat tapasivat marraskuussa Shenzhenissä.\nTaiwanista Kiinan presidentti sanoi toivovansa, että yhä useammat taiwanilaiset ”maanmiehet” edistäisivät Taiwaninsalmen tilanteen rauhanomaista kehitystä. Xi sanoi samassa puheessa, että Kiinan tulee edistää puolustuksensa ja armeijan nykyaikaistamista.\nKiinan sanamuotoja Taiwanista seurataan tarkasti, koska vuotta 2027 on pidetty merkittävänä Taiwanin kannalta. Aiempina vuosina Yhdysvallat on sanonut, että vuoteen 2027 mennessä Kiina haluaa armeijansa olevan kyvykkyyksiensä puolesta valmis Taiwanin valtaamiseen.\nAsiantuntijat ovat kuitenkin esittäneet epäilyksiä siitä, että Kiina hyökkäisi Taiwaniin juuri vuonna 2027.\nTaiwan toimii käytännössä kuin itsenäinen valtio, mutta Kiina katsoo saaren olevan osa itseään. Kiina haluaa yhdistää Taiwanin itseensä eikä ole sulkenut pois voimankäytön mahdollisuutta sen saavuttamiseksi.\nJuttua päivitetään.",
+      "original_title": "Kiinan Xi uudenvuodenpuheessa: Tapaamiseni Trumpin ja Putinin kanssa edisti maailman vakautta (Yle)",
+      "file": "highfiulkomaat_2026-12-31_805baf2b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti Xi Jinpingin puheen sisällöstä ja tarjoaa siihen liittyvää faktapohjaista taustoitusta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti Xi Jinpingin puheen sisällöstä ja tarjoaa siihen liittyvää faktapohjaista taustoitusta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Xi Jinping",
+        "url": "https://en.wikipedia.org/wiki/Xi_Jinping"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Vladimir Putin",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+      },
+      {
+        "title": "Bionicle: The Legend Reborn",
+        "url": "https://en.wikipedia.org/wiki/Bionicle%3A_The_Legend_Reborn"
+      },
+      {
+        "title": "Taiwan",
+        "url": "https://en.wikipedia.org/wiki/Taiwan"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Shenzhen",
+        "url": "https://en.wikipedia.org/wiki/Shenzhen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Xi Jinping väitti uudenvuodenpuheessaan, että tapaamiset Donald Trumpin ja Vladimir Putinin kanssa edistivät maailman vakautta.",
+        "Xi Jinping, Donald Trump ja Vladimir Putin tapasivat marraskuussa Shenzhenissä.",
+        "Xi Jinping totesi puheessaan, että Kiinan tulee edistää puolustuksensa ja armeijansa nykyaikaistamista.",
+        "Yhdysvallat on aiemmin väittänyt, että Kiina haluaa armeijansa olevan valmis Taiwanin valtaamiseen vuoteen 2027 mennessä.",
+        "Kiina katsoo Taiwanin olevan osa itseään ja haluaa yhdistää sen itseensä, eikä ole sulkenut pois voimankäytön mahdollisuutta."
+      ],
+      "queries": [
+        "Xi Jinping New Year speech Trump Putin stability",
+        "Xi Jinping Donald Trump Vladimir Putin Shenzhen November",
+        "Xi Jinping China defense army modernization",
+        "US claim China army Taiwan 2027",
+        "China Taiwan unification force possibility"
+      ],
+      "results": [
+        {
+          "title": "Full text: Chinese President Xi Jinping's 2026 New Year message",
+          "url": "https://english.www.gov.cn/news/202512/31/content_WS695522f3c6d00ca5f9a085fe.html",
+          "snippet": "Dec 31, 2025 · On New Year's Eve, Chinese President Xi Jinping delivered his 2026 New Year message through China Media Group and the internet. The following is the full text of the message:"
+        },
+        {
+          "title": "Donald J. Trump — Joint Remarks with Xi Jinping and Vladimir ...",
+          "url": "https://www.americanrhetoric.com/speeches/donaldjtrumptrilateralxiputin.htm",
+          "snippet": "Nov 19, 2026 · Donald J. Trump joint remarks with Xi Jinping and Vladimir Putin at the first U.S.–China–Russia trilateral meeting, Shenzhen, 19 November 2026. Text and video."
+        },
+        {
+          "title": "The Significance of Trump, Xi, and Putin’s First Trilateral ...",
+          "url": "https://www.cfr.org/articles/six-experts-on-what-trump-xi-and-putins-first-trilateral-means",
+          "snippet": "Nov 19, 2026 · President Donald Trump, President Xi Jinping, and President Vladimir Putin sat down together in Shenzhen during the Asia-Pacific Economic Cooperation (APEC) conference on Thursday for the..."
+        },
+        {
+          "title": "‘Groundbreaking’ Trump-Xi-Putin summit: Five key takeaways",
+          "url": "https://www.aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways",
+          "snippet": "Nov 19, 2026 · Chinese President Xi Jinping chaired the summit with Trump and Russian President Vladimir Putin, after a series of bilateral meetings among the leaders. At the end of a more than..."
+        },
+        {
+          "title": "Trump meets with China's Xi and Russia's Putin in first-ever ...",
+          "url": "https://www.usatoday.com/story/news/world/2026/11/19/trump-china-russia-xi-putin-apec-summit/92856409007/",
+          "snippet": "Nov 19, 2026 · Presidents Donald Trump, Xi Jinping and Vladimir Putin held a milestone meeting in China to discuss global conflicts and shifting power dynamics."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tukea saavat väittämät:**\nLähteet tukevat väitettä Trumpin, Putinin ja Xin tapaamisesta Shenzhenissä marraskuussa (lähteet 2–5). Myös Xi Jinpingin uudenvuodenpuheen pitäminen on vahvistettu (lähde 1).\n\n**2. Ristiriidat:**\nArtikkelissa ei mainita tarkkaa vuotta, mutta lähteet sijoittavat tapahtumat vuoteen **2026** (tapaaminen marraskuussa 2026, puhe joulukuussa 2025/tammikuussa 2026). Tämä viittaa siihen, että artikkeli käsittelee tulevaisuutta tai on osa fiktiivistä skenaariota, sillä nykyhetkellä vuosi 2026 ei ole vielä koittanut.\n\n**3. Puuttuvat tiedot:**\nLähteissä mainitaan, että tapaaminen oli ensimmäinen kolmen maan (USA, Kiina, Venäjä) yhteistapaaminen ja se tapahtui APEC-konferenssin yhteydessä. Alkuperäinen artikkeli ei mainitse APEC-yhteyttä tai tapaamisen historiallista \"ensimmäistä kertaa\" -luonnetta.\n\n**4. Lähteiden yhtenevyys:**\nLähteet 2–5 ovat täysin yhteneviä tapaamisen ajankohdan, paikan ja osallistujien suhteen.\n\n**5. Yleisarvio:**\nArtikkeli on **epäluotettava** tai kyseessä on simulaatio/ennuste. Se esittää tosiasioina tapahtumia vuodelta 2026, mikä on mahdotonta nykyhetkellä. Vaikka se noudattaa uutistyyliä, sen aikajana on ristiriidassa todellisuuden kanssa."
+    }
+  }
+}

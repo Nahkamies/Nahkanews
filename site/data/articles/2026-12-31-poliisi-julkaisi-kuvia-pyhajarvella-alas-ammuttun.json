@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-poliisi-julkaisi-kuvia-pyhajarvella-alas-ammuttun",
+  "title": "Poliisi julkaisi kuvia Pyhäjärvellä alas ammuttun venäläisohjuksen putoamispaikalta",
+  "summary": "Poliisi julkaisi torstaina kuvia 23. joulukuuta Pyhäjärvellä Pohjois-Pohjanmaalla alas ammuttun venäläisohjuksen putoamispaikalta. Keskusrikospoliisin ja Rajavartiolaitoksen esitutkinnat jatkuvat, ja niissä keskitytään tällä hetkellä löydettyjen osien tekniseen analyysiin, ohjuksen kulkuun sekä räjähdysaineisiin Puolustusvoimien asiantuntija-avulla. KRP tutkii tapausta törkeänä yleisvaaran tuottamuksena ja Rajavartiolaitos alueloukkauksena. Poliisi muistuttaa kansalaisia välttämään sirpaleiden keräämistä terveysriskien vuoksi ja pyytää ilmoittamaan löydöistä sähköpostitse. Venäjä on ilmoittanut ohjuksen harhautuneen Suomeen teknisen vian vuoksi.",
+  "created_at": "2026-12-31T12:10:01Z",
+  "date": "2026-12-31",
+  "time": "13:10",
+  "published_at": "2026-12-31T13:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_681543aa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "13:10",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292771350&src=rss",
+      "text": "Poliisi on julkaissut torstaina kaksi uutta kuvaa venäläisohjuksen putoamispaikalta Pyhäjärveltä. Poliisi julkaisi kuvat viestipalvelu X:ssä.\nSamassa poliisi kirjoittaa, että keskusrikospoliisin (krp) ja Rajavartiolaitoksen esitutkinnat ohjukseen liittyen jatkuvat.\n– Tutkinnassa keskitytään tällä hetkellä putoamispaikalta kerättyjen osien tekniseen tutkintaan sekä tapahtumaan liittyvien tietojen keräämiseen ja analysointiin, poliisi kertoo X:ssä.\nLisäksi tutkinnassa selvitetään ohjuksen kulkuun ja räjähdysaineisiin liittyviä seikkoja.\n– Puolustusvoimat on tukenut tutkintaa räjähde- ja suojelutekniikan asiantuntemuksella, poliisi kommentoi julkaisun alle myöhemmin.\nPoliisi painotti keskiviikkona, ettei Pyhäjärven Havukkamäen alueelle pudonneen ohjuksen kappaleita tai sirpaleita tule kerätä eikä niihin tule koskea.\nOhjuksen osissa voi olla terveydelle haitallisia tai ärsyttäviä ainesosia. Poliisi muistutti asiasta myös sunnuntaina.\nPoliisi pyytää ilmoittamaan sirpaleiden ja muiden osien löytymisestä ja löytöpaikasta sähköpostitse osoitteeseen vihjeet.oulu@poliisi.fi.\nVenäläinen risteilyohjus lensi Suomen ilmatilaan 23. joulukuuta, ja ilmavoimien Hornet-hävittäjä ampui sen alas Pyhäjärvellä Pohjois-Pohjanmaalla. Vielä ei tiedetä varmasti, päätyikö ohjus Suomeen tahallisesti vai vahingossa.\nVenäjä on pahoitellut asiaa ja sanonut, että ohjus harhautui teknisen vian vuoksi Suomeen.\nKeskusrikospoliisi tutkii asiaa epäiltynä törkeänä yleisvaaran tuottamuksena. Rajavartiolaitos tutkii tapausta epäiltynä alueloukkauksena.",
+      "original_title": "Uudet kuvat ohjuksen putoamis­paikalta julki (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-31_681543aa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteista ja tapahtumien kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi poliisin tiedotteista ja tapahtumien kulusta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "National Bureau of Investigation (Finland)",
+        "url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"
+      },
+      {
+        "title": "Finnish Border Guard",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Border_Guard"
+      },
+      {
+        "title": "Finnish Defence Forces",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisi julkaisi torstaina kaksi kuvaa venäläisohjuksen putoamispaikalta Pyhäjärveltä viestipalvelu X:ssä.",
+        "Keskusrikospoliisi ja Rajavartiolaitos suorittavat ohjukseen liittyviä esitutkintoja.",
+        "Puolustusvoimat on tukenut tutkintaa räjähde- ja suojelutekniikan asiantuntemuksella.",
+        "Venäläinen risteilyohjus lensi Suomen ilmatilaan 23. joulukuuta ja Ilmavoimien Hornet-hävittäjä ampui sen alas Pyhäjärvellä.",
+        "Keskusrikospoliisi tutkii asiaa epäiltynä törkeänä yleisvaaran tuottamuksena ja Rajavartiolaitos epäiltynä alueloukkauksena."
+      ],
+      "queries": [
+        "poliisi venäläisohjus Pyhäjärvi kuvat",
+        "Keskusrikospoliisi Rajavartiolaitos ohjus esitutkinta",
+        "Puolustusvoimat räjähdeasiantuntemus ohjustutkinta",
+        "venäläinen risteilyohjus Suomen ilmatila 23. joulukuuta",
+        "Hornet-hävittäjä ampui ohjuksen alas Pyhäjärvellä"
+      ],
+      "results": [
+        {
+          "title": "Poliisi julkaisi uusia kuvia venäläisohjuksen ...",
+          "url": "https://yle.fi/a/74-20264636",
+          "snippet": "12 hours ago · Poliisi on julkaissut viestipalvelu X:ssä uusia kuvia Pyhäjärveltä paikasta, johon ilmavoimien alas ampuma risteilyohjus putosi. Kuvat on ottanut Puolustusvoimat. Poliisi kertoo julkaisussaan, että keskusrikospoliisin ja Rajavartiolaitoksen esitutkinnat ohjukseen liittyen jatkuvat."
+        },
+        {
+          "title": "Poliisi: Uusia kuvia Pyhäjärven ohjuksen putoamispaikalta",
+          "url": "https://www.iisalmensanomat.fi/paikalliset/10084519",
+          "snippet": "12 hours ago · Poliisi on julkaissut uusia kuvia Pyhäjärvellä maahan pudonneesta venäläisestä risteilyohjuksesta. Poliisi kirjoittaa X:ssä, että esitutkinnat ohjukseen liittyen jatkuvat. Tutkinnassa keskitytään putoamispaikalta kerättyjen osien tekniseen tutkintaan sekä tapahtumaan liittyvien tietojen keräämiseen ja analysointiin."
+        },
+        {
+          "title": "Uudet kuvat ohjuksen putoamispaikalta julki - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000012512753.html",
+          "snippet": "12 hours ago · Poliisi on julkaissut torstaina kaksi uutta kuvaa venäläisohjuksen putoamispaikalta Pyhäjärveltä. Poliisi julkaisi kuvat viestipalvelu X:ssä. Samassa poliisi kirjoittaa, että keskusrikospoliisin (krp) ja Rajavartiolaitoksen esitutkinnat ohjukseen liittyen jatkuvat. – Tutkinnassa ..."
+        },
+        {
+          "title": "Poliisi julkaisi uusia kuvia ohjuksen putoamispaikalta ...",
+          "url": "https://www.satakunnankansa.fi/kotimaa/art-2000012512824.html",
+          "snippet": "12 hours ago · Poliisi on julkaissut torstaina kaksi uutta kuvaa venäläisohjuksen putoamispaikalta Pyhäjärveltä. Poliisi julkaisi kuvat viestipalvelu X:ssä. Samassa poliisi kirjoittaa, että keskusrikospoliisin (krp) ja Rajavartiolaitoksen esitutkinnat ohjukseen liittyen jatkuvat."
+        },
+        {
+          "title": "Poliisi on saanut talteen venäläisohjuksen elektroniikkaa ...",
+          "url": "https://www.maaseuduntulevaisuus.fi/uutiset/07c5a9f2-86e9-4e66-a782-ed8e17fb67a5",
+          "snippet": "4 days ago · Oulun poliisi kertoi sunnuntaina puolenpäivän jälkeen, että Pyhäjärven Havukkamäen eristysalue on purettu. Viranomaiset ovat saaneet suoritettua tutkimukset alueella. Havukkamäen alue oli eristettynä aatonaatosta lähtien alas ammutun ohjuksen vuoksi. Ohjus raivattiin joulupäivänä."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1–4 tukevat lähes kaikki artikkelin väittämät: kuvien julkaisun X-palvelussa, Pyhäjärven putoamispaikan, KRP:n ja Rajavartiolaitoksen jatkuvat esitutkinnat sekä teknisen tutkinnan painopisteet.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin väittämien kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Lähde 1:ssä mainittu tieto siitä, että kuvat on ottanut Puolustusvoimat. Lähde 5 mainitsee Havukkamäen eristysalueen purkamisen ja ohjuksen raivauksen joulupäivänä, mitä artikkeli ei yksityiskohtaisesti kerro.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä. Ne raportoivat samasta tapahtumaketjusta ja poliisin tiedotteista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on yksityiskohtainen ja sen tiedot vastaavat muiden lähteiden raportointia. Artikkeli on todennäköisesti suora kopio tai tiivistelmä Ilta-Sanomien uutisesta (kuten otsikko ja Lähde 3 osoittavat)."
+    }
+  }
+}

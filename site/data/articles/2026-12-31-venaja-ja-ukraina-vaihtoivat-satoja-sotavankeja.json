@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-venaja-ja-ukraina-vaihtoivat-satoja-sotavankeja",
+  "title": "Venäjä ja Ukraina vaihtoivat satoja sotavankeja uudenvuodenaattona",
+  "summary": "Venäjä ja Ukraina vaihtoivat uudenvuodenaattona 350 sotavankia kumpikin suuntaan, ja vastaava vaihto oli tapahtunut jo edellisenä päivänä. Ukrainan presidentti Volodymyr Zelenskyi kiitti Yhdysvaltoja vankienvaihdon sopimisessa auttamisesta. Vaihto tapahtui samanaikaisesti maiden välisen, uudenvuoden ajaksi sovitun kahden vuorokauden aselepon aikana.",
+  "created_at": "2026-12-31T12:07:54Z",
+  "date": "2026-12-31",
+  "time": "13:20",
+  "published_at": "2026-12-31T13:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_5358c0d9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "13:20",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292773614&src=rss",
+      "text": "Satoja ukrainalaisia ja venäläisiä sotavankeja vapautettiin uudenvuodenaattona.\nVenäjä ja Ukraina ovat jälleen vaihtaneet sotavankeja. Kumpikin osapuoli luovutti toiselle 350 vankia. Myös eilen vaihdettiin 350 vankia.\nUkrainan presidentti Volodymyr Zelenskyi jakoi sosiaalisessa mediassa kuvia vapautetuista. Presidentti kertoi olevansa kiitollinen Yhdysvalloille, joka auttoi vankienvaihdon sopimisessa.\nSotavankien vaihtaminen on lyhyiden aselepojen lisäksi ollut lähes ainoa asia, josta osapuolet ovat liki viisi vuotta kestäneen Venäjän hyökkäyssodan aikana onnistuneet sopimaan.\nVenäjän ja Ukrainan välillä on tällä hetkellä voimassa uudenvuoden ajaksi sovittu kahden vuorokauden aselepo.",
+      "original_title": "Venäjä ja Ukraina vaihtoivat taas sotavankeja (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-31_5358c0d9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta vankienvaihdosta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta vankienvaihdosta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Volodymyr Zelenskyy",
+        "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Venäjä ja Ukraina vaihtoivat uudenvuodenaattona 350 sotavankia kumpikin.",
+        "Päivää ennen uudenvuodenaattoa osapuolet vaihtoivat 350 sotavankia.",
+        "Yhdysvallat auttoi vankienvaihdon sopimisessa.",
+        "Venäjän ja Ukrainan välillä on voimassa uudenvuoden ajaksi sovittu kahden vuorokauden aselepo."
+      ],
+      "queries": [
+        "Russia Ukraine prisoner exchange New Year's Eve",
+        "Russia Ukraine prisoner exchange December 30",
+        "US role Russia Ukraine prisoner exchange",
+        "Russia Ukraine New Year ceasefire agreement"
+      ],
+      "results": [
+        {
+          "title": "Ukraine and Russia swap more prisoners as New Year's ...",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+          "snippet": "1 hour ago · A second short truce between Russia and Ukraine has come into effect for New Year's, and the two sides have carried out another large-scale prisoner exchange."
+        },
+        {
+          "title": "Russia and Ukraine complete final stage of largest prisoner ...",
+          "url": "https://meduza.io/en/news/2026/12/31/russia-and-ukraine-complete-final-stage-of-largest-prisoner-exchange-of-the-war-swapping-350-troops-each-on-new-year-s-eve",
+          "snippet": "12 hours ago · Belarus hosted the final stage of the largest prisoner exchange between Russia and Ukraine, with Moscow and Kyiv each handing over 350 people."
+        },
+        {
+          "title": "Russia pounds Ukraine on eve of US-backed New Year truce",
+          "url": "https://www.detroitnews.com/story/news/world/2026/12/30/russia-pounds-ukraine-on-eve-of-us-backed-new-year-truce/93422136007/",
+          "snippet": "12 hours ago · In the hours leading up to the ceasefire, Moscow and Kyiv exchanged 350 prisoners each, the latest in a series of US-brokered swaps."
+        },
+        {
+          "title": "Ukraine war briefing: New Year truce begins after prisoner ...",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+          "snippet": "10 hours ago · Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes As prisoners were waiting to be bussed across the border ahead of the 48-hour ceasefire, Russia pounded ..."
+        },
+        {
+          "title": "Trump announces New Year's Eve Russia-Ukraine prisoner swap",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4847636/trump-announces-new-years-eve-russia-ukraine-prisoner-swap-after-call-with-putin/",
+          "snippet": "21 hours ago · President Donald Trump announced that Russian President Vladimir Putin will release another 1,000 prisoners detained during the Russia–Ukraine war before the end of the year. Trump made the ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat vankienvaihdon (350 henkilöä kumpikin osapuoli), Yhdysvaltojen välityksen sekä uudenvuoden aselepon.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää sodan kestäneen \"liki viisi vuotta\". Tämä on ristiriidassa todellisuuden ja lähteiden kanssa; Venäjän täysimittainen hyökkäys alkoi helmikuussa 2022 (kesto n. 2 vuotta). Myös väite \"eilisestä\" 350 vangin vaihdosta ei saa tukea lähteistä, joissa puhutaan yhdestä suuresta vaihdosta.\n3. **Puutteet:** Lähteet mainitsevat Valko-Venäjän isännöineen vaihdon loppuvaihetta sekä Venäjän tekemiä iskuja juuri ennen aselepoa. Lähde 5 mainitsee Trumpin ilmoituksen 1 000 vangin vapauttamisesta.\n4. **Lähteiden yhtenevyys:** Lähteet 1–4 ovat yhteneviä vankimäärien ja aselepon suhteen. Lähde 5 tuo esiin eri luvun (1 000 vankia), mikä voi viitata laajempaan suunnitelmaan tai eri vaiheeseen.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava vankienvaihdon ja aselepon osalta, mutta sisältää vakavan faktavirheen sodan kestosta (5 vuotta vs. 2 vuotta), mikä heikentää sen uskottavuutta."
+    }
+  }
+}

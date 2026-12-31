@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-epassi-palvelu-kaatui-torstaina-henkilostoetujen",
+  "title": "Epassi-palvelu kaatui torstaina henkilöstöetujen vanhenemisajan kynnyksellä",
+  "summary": "Henkilöstöetusovellus Epassi oli poissa käytöstä 22 minuuttia torstaina puolenpäivän aikaan, mikä ajoittui kriittisesti monien liikunta- ja kulttuurietujen vanhenemispäivään. Toimitusjohtaja Niklas Löfgrenin mukaan häiriö johtui tuotekehityksen inhimillisestä virheestä. Palvelu palautui kello 12.33 mennessä, mutta kaatumisella oli merkitystä, sillä suomalaisilla on kymmenien miljoonien eurojen edestä käyttämättömiä etuja, jotka vanhenevat tänään.",
+  "created_at": "2026-12-31T12:12:00Z",
+  "date": "2026-12-31",
+  "time": "13:05",
+  "published_at": "2026-12-31T13:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_51593a3a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "13:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292768931&src=rss",
+      "text": "Kotimaa\nEpassi kaatui kriittisellä hetkellä – Miljoonien eurojen edut vanhenevat tänään\nTuhansien suomalaisten henkilöstöedut vanhenevat tänään.\nHenkilöstöetusovellus Epassi kaatui torstaina puolenpäivän aikaan.\nEpassin toimitusjohtaja Niklas Löfgren kertoo, että häiriö johtui ”inhimillisestä virheestä” yrityksen tuotekehityksessä.\n– Palvelu oli alhaalla 22 minuuttia, Löfgren toteaa.\nLöfgren kertoi kello 12.33, että sovellukseen pääsee kirjautumaan normaalisti ja maksut menevät läpi.\nEpassi kaatui kriittisellä hetkellä, sillä monen työnantajan tarjoamat liikunta- ja kulttuuriedut vanhenevat tänään.\nLöfgren kertoi Iltalehdelle 19. joulukuuta, että suomalaisilla on käyttämättä kymmenien miljoonien eurojen edestä kuluvan vuoden henkilöstöetuja.\n– Välipäivät ovat ihan hulluja. Silloin henkilöstöetuja käytetään yhtä paljon kuin hiljaisena kevätkuukautena, hän sanoi.",
+      "original_title": "Epassi kaatui kriittisellä hetkellä – Miljoonien eurojen edut vanhenevat tänään (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_51593a3a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta palveluhäiriöstä ja perustuu toimitusjohtajan antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta palveluhäiriöstä ja perustuu toimitusjohtajan antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Louis Ewonde",
+        "url": "https://en.wikipedia.org/wiki/Louis_Ewonde"
+      },
+      {
+        "title": "Distant Land",
+        "url": "https://en.wikipedia.org/wiki/Distant_Land"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Epassi-sovellus kaatui torstaina puolenpäivän aikaan.",
+        "Häiriö kesti 22 minuuttia.",
+        "Häiriön syynä oli inhimillinen virhe yrityksen tuotekehityksessä.",
+        "Sovellukseen pääsi kirjautumaan ja maksut toimivat normaalisti kello 12.33 mennessä.",
+        "Suomalaisilla on käyttämättä kymmenien miljoonien eurojen edestä kuluvan vuoden henkilöstöetuja (perustuen 19. joulukuuta annettuun tietoon)."
+      ],
+      "queries": [
+        "Epassi sovellus häiriö torstai",
+        "Epassi outage cause human error",
+        "Epassi sovellus toimivuus 12.33",
+        "käyttämättömät henkilöstöedut Suomi 2023"
+      ],
+      "results": [
+        {
+          "title": "Häiriöilmoitukset - Epassi",
+          "url": "https://www.epassi.fi/yritys/hairioilmoitukset",
+          "snippet": "Feb 5, 2025 · Osa Epassin käyttäjistä Suomessa sai aiemmin tänään virheellisesti Epassi-sovelluksesta ruotsinkielisen push-ilmoituksen. Teknisen häiriön vuoksi viesti lähti virheellisesti väärälle käyttäjäryhmälle."
+        },
+        {
+          "title": "Epassi kaatui kriittisellä hetkellä – Miljoonien eurojen edut ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/30de2610-e1c8-4590-af6e-e0601e3962ba",
+          "snippet": "12 hours ago · Epassi kaatui kriittisellä hetkellä, sillä monen työnantajan tarjoamat liikunta- ja kulttuuriedut vanhenevat tänään. Löfgren kertoi Iltalehdelle 19. joulukuuta, että suomalaisilla on käyttämättä kymmenien miljoonien eurojen edestä kuluvan vuoden henkilöstöetuja. – Välipäivät ovat ihan hulluja."
+        },
+        {
+          "title": "Epassi Nordics -sovellus | Epassi",
+          "url": "https://www.epassi.fi/epassi-sovellus",
+          "snippet": "Epassi Nordics -sovelluksesta löydät käyttöpaikat, teet maksuja ja tarkistat etusaldot sekä ostohistorian. EpassiStories tarjoaa ajankohtaisia käyttövinkkejä ja eksklusiivisia tarjouksia Epassin käyttäjille."
+        },
+        {
+          "title": "Yhteystiedot - Epassi | Yksi sovellus, kaikki henkilöstöedut.",
+          "url": "https://www.epassi.fi/yhteys",
+          "snippet": "Katso usein kysytyt kysymykset ja hae ratkaisuja hakusanalla. Voit myös jättää meille tukipyynnön, niin asiakaspalvelutiimimme vastaa sinulle mahdollisimman pian. Epassi asiakastuki & UKK. Lähetä tukipyyntö. Soita 0200 69 000. Jos tarvitset nopeasti apua Epassin käytössä, voit aina myös soittaa meille. ma-ke & pe klo 8.00-16.00. to klo 8.00-14.00."
+        },
+        {
+          "title": "Epassi | Home | Epassi",
+          "url": "https://www.epassi.com/",
+          "snippet": "Europe’s Leading Intelligent Employee Benefits Network. One platform, one network, every benefit. Epassi connects employers, employees, and merchants through one digital platform, with a direct relationship to every user."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 2 tukee lähes kaikkia artikkelin väitteitä: palvelun kaatumista kriittisellä hetkellä, etujen vanhenemista, kymmenien miljoonien eurojen saldoja sekä toimitusjohtaja Löfgrenin kommentteja.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse Lähde 1:ssä kuvattua uudempaa teknistä häiriötä (ruotsinkieliset push-ilmoitukset helmikuussa 2025), mutta tämä on eri tapahtuma.\n4. **Lähteiden yhtenevyys:** Lähteet ovat yhteneviä. Lähde 2 on selvästi sama uutinen, kun taas lähteet 3–5 ovat Epassin omia yleissivuja, jotka eivät kommentoi häiriötä. Lähde 1 on erillinen häiriöilmoitus.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä sen tiedot täsmäävät täysin vertailulähteeseen (Lähde 2). Artikkeli on tiivistelmä Iltalehden uutisesta, ja sen faktat on vahvistettu."
+    }
+  }
+}

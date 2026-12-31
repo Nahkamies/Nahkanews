@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-pielaveden-nuoret-sisarukset-perustivat-tikkuset",
+  "title": "Pielaveden nuoret sisarukset perustivat Tikkuset-yrityksen valmistamaan askartelutikkuja",
+  "summary": "Pielavedellä asuvat 9-vuotias Minttu ja 10-vuotias Vili Berg ovat perustaneet Tikkuset-nimisen yrityksen, joka valmistaa ja myy lähituotetusta lehtikuusesta tehtyjä puutikkuja askarteluun.",
+  "created_at": "2026-12-31T12:15:00Z",
+  "date": "2026-12-31",
+  "time": "11:00",
+  "published_at": "2026-12-31T11:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_dd36f246.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3292769622&src=rss",
+      "text": "Tikusta asiaa, ihan kirjaimellisestikin\nPielavedeltä saa nyt lähituotetusta puusta valmistettuja puutikkuja askarteluun.\nPielavedellä asuvat sisarukset Minttu, 9, ja Vili Berg, 10, ovat nuoresta iästään huolimatta polkaisseet käyntiin oman yrityksen. Yrityksen nimi on Tikkuset ja se valmistaa ja myy lehtikuusesta valmistettuja tikkuja askartelua varten.\nVain tilaajille",
+      "original_title": "Tikusta asiaa, ihan kirjaimellisestikin (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2026-12-31_dd36f246.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen lyhyt uutinen paikallisesta yrittäjyydestä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen lyhyt uutinen paikallisesta yrittäjyydestä."
+    },
+    "wikipedia": [
+      {
+        "title": "2023–24 Naisten Liiga season",
+        "url": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Naisten_Liiga_season"
+      },
+      {
+        "title": "Arveds Bergs",
+        "url": "https://en.wikipedia.org/wiki/Arveds_Bergs"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pielavedeltä saa ostettua lähituotetusta puusta valmistettuja askartelutikkuja.",
+        "Minttu (9 v) ja Vili Berg (10 v) ovat perustaneet yrityksen.",
+        "Yrityksen nimi on Tikkuset.",
+        "Yritys valmistaa ja myy lehtikuusesta valmistettuja askartelutikkuja."
+      ],
+      "queries": [
+        "Tikkuset Pielavesi",
+        "Minttu ja Vili Berg Tikkuset",
+        "Tikkuset lehtikuusi askartelutikut"
+      ],
+      "results": [
+        {
+          "title": "J.K. Primeco 100kpl mini Askartelutikut - KärkkäinenAskartelutikut - Manner TaidetarvikkeetPeople also ask Yahoo ScoutAskartelutikut | Karkkainen.com verkkokauppaAskartelutikut (tulitikut) - Konsta ShopAskartelutikut - Askartelutarvikkeet - Konsta ShopAskartelutikut mini 100kpl |Askarteluliike Taita",
+          "url": "https://www.karkkainen.com/verkkokauppa/j-k-primeco-100kpl-mini-askartelutikut",
+          "snippet": "12 hours ago · Askartelutikut askarteluun ja koristeluun. Pakkaus sisältää 100 kappaletta puisia tikkuja. Yhden tikun koko on n. 5,5cm x 6mm x 2mm. Träpinnar för pysslande och dekoration. Förpackningen innehåller 100 stycken stickor av trä. Storleken på en sticka är ca 5,5cm x 6mm x 2mm. Käytä askartelutikkuja esimerkiksi askarteluun, pienoismallien rakentamiseen ja sekatekniikkatöiden tekoon. Näistä pidemmistä puutikuista saat myös kehikon pieneen mobileen. Myyntierä: 1 pussi. Puisten askartelu"
+        },
+        {
+          "title": "Askartelutikut (tulitikut) - Konsta ShopAskartelutikut - Askartelutarvikkeet - Konsta ShopAskartelutikut mini 100kpl |Askarteluliike TaitavaAskartelutikut puu 9 x 60 mm 50 kplImages",
+          "url": "https://konstashop.fi/tuote/askartelutikut-tulitikut/",
+          "snippet": "Käytä askartelutikkuja esimerkiksi askarteluun, pienoismallien ja sekatekniikkatöiden tekoon. Koko: 1,5 x 1,5 x 32… Lue lisää. Puisten askartelutikkujen käytössä rajana on vain mielikuvitus! Käytä askartelutikkuja esimerkiksi askarteluun, pienoismallien ja sekatekniikkatöiden tekoon. Myyntierä: 1 pussi. Verkkokaupastamme löydät niin pitkät kuin lyhyet askartelutikut, värilliset askartelutikut sekä jäätelötikut monipuoliseen askarteluun! Askartelutikut askarteluun ja koristeluun. Pakkaus sisältää"
+        },
+        {
+          "title": "Askartelutikut - Askartelutarvikkeet - Konsta Shop",
+          "url": "https://konstashop.fi/tuotteet/askartelutarvikkeet/askartelutikut/",
+          "snippet": "Verkkokaupastamme löydät niin pitkät kuin lyhyet askartelutikut, värilliset askartelutikut sekä jäätelötikut monipuoliseen askarteluun!"
+        },
+        {
+          "title": "Askartelutikut mini 100kpl |Askarteluliike Taitava",
+          "url": "https://askarteluliiketaitava.fi/tuote/askartelutikut-mini-100kpl?cid=234",
+          "snippet": "Askartelutikut askarteluun ja koristeluun. Pakkaus sisältää 100 kappaletta puisia tikkuja. Yhden tikun koko on n. 5,5cm x 6mm x 2mm."
+        },
+        {
+          "title": "Askartelutikut puu 9 x 60 mm 50 kpl",
+          "url": "https://www.hintakaari.fi/vapaa-aika-ja-harrasteet/askartelutikut-puu-9-x-60-mm-50-kpl-puiset-tikut-askarteluun-ja-kasitoihin/p/6438506013059/",
+          "snippet": "Puiset askartelutikut monipuoliseen askarteluun, leikkeihin ja DIY projekteihin. Tasapintaiset ja kevyet tikut sopivat hyvin liimattavaksi, maalattavaksi ja koristeltavaksi."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin väittämistä (yritys Tikkuset, Minttu ja Vili Berg, Pielavesi, lehtikuusi) ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteet eivät suoraan kiistä artikkelin väitteitä, mutta ne eivät myöskään vahvista niitä.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat kaupalliset tuotetiedot (koot, pakkauskoot), joita lähteet 1–5 listaavat yleisistä askartelutikuista.\n4. **Lähteiden yhteneväisyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne ovat verkkokauppojen tuotekuvauksia geneerisistä askartelutikuista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on paikallisuutinen, kun taas vertailulähteet ovat yleisiä kauppalistauksia. Lähteet eivät sovellu tämän artikkelin faktantarkistukseen, koska ne eivät käsittele Tikkuset-yritystä tai Pielavesiä. Tämän perusteella artikkelin luotettavuutta ei voida vahvistaa tai kumota annetuilla lähteillä, mutta artikkeli ja lähteet käsittelevät täysin eri asioita (yksittäinen paikallinen yritys vs. teolliset massatuotteet)."
+    }
+  }
+}
