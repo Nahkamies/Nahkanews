@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-vanha-huoltamorakennus-palaa-forssan-keskustassa-ja",
+  "title": "Vanha huoltamorakennus palaa Forssan keskustassa ja alueelle on annettu vaaratiedote",
+  "summary": "Forssan keskustassa sijaitseva noin 300 neliömetrin kokoinen vanha huoltamorakennus on syttynyt täyteen paloon, ja rakennuksen katto on osittain romahtanut. Paikalla toimii 11 pelastuslaitoksen yksikköä sekä poliisi, eikä henkilövahinkoja ole raportoitu. Turuntien ja Vieremäntien risteysalueelle sekä Talsoilan asuinalueelle on annettu vaaratiedote terveydelle vaarallisen savun vuoksi, ja asukkaita on kehotettu pysymään sisätiloissa, sulkemaan ilmanvaihto ja välttämään alueella liikkumista. Sammutustyöt jatkuvat useamman tunnin ajan, eikä palon syttymissyy ole vielä tiedossa.",
+  "created_at": "2026-12-31T04:04:18Z",
+  "date": "2026-12-31",
+  "time": "05:25",
+  "published_at": "2026-12-31T05:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_20908e6f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "05:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292652648&src=rss",
+      "text": "Vanha huoltamorakennus palaa Forssassa – Vaaratiedote annettu\nVanha huoltamorakennus palaa Forssan keskustassa.\nTiedossa ei ole henkilövahinkoja, kertoo päivystävä palomestari Mika Kupiainen Kanta-Hämeen pelastuslaitokselta.\nRakennuksen katto on osittain romahtanut, mikä hidastaa sammutuspesäkkeiden sammutusta, kerrotaan pelastuslaitoksen tiedotteessa.\nPaikalla on 11 pelastuslaitoksen yksikköä. Paikalla on myös poliisi, Kupiainen kertoo. Rakennus on noin 300 neliömetrin kokoinen.\nSammutustyöt jatkuvat vielä useamman tunnin ajan.\nKaupunkiin on annettu vaaratiedote. Terveydelle vaarallista savua on Turuntien ja Vieremäntien risteysalueella, tiedotteessa kerrotaan. Savu leviää Talsoilan asuinalueelle päin.\n– Alueen ihmisiä kehotetaan pysymään sisätiloissa ja sulkemaan ilmanvaihto sekä odottamaan tiedotetta vaaratilanteen päättymisestä, asukkaita neuvotaan.\n– Alueella liikkumista kehotetaan välttämään ennen kuin vaaratilanteen päättymisestä on tiedotettu.\nPalon syttymissyy ei ole toistaiseksi tiedossa. Kun pelastuslaitos saapui paikalle, rakennus oli täyden palon vaiheessa.",
+      "original_title": "Vanha huoltamo­rakennus palaa Forssassa – Vaaratiedote annettu (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_20908e6f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti käynnissä olevasta tapahtumasta ja se perustuu pelastuslaitoksen tiedottamiseen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti käynnissä olevasta tapahtumasta ja se perustuu pelastuslaitoksen tiedottamiseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Unholy Savior",
+        "url": "https://en.wikipedia.org/wiki/Unholy_Savior"
+      },
+      {
+        "title": "Sisu Nasu",
+        "url": "https://en.wikipedia.org/wiki/Sisu_Nasu"
+      },
+      {
+        "title": "Forssa",
+        "url": "https://en.wikipedia.org/wiki/Forssa"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Forssan keskustassa palaa noin 300 neliömetrin kokoinen vanha huoltamorakennus.",
+        "Palosta ei ole raportoitu henkilövahinkoja.",
+        "Rakennuksen katto on osittain romahtanut.",
+        "Paikalla on 11 pelastuslaitoksen yksikköä sekä poliisi.",
+        "Kaupunkiin on annettu vaaratiedote terveydelle vaarallisen savun vuoksi."
+      ],
+      "queries": [
+        "Forssa keskusta huoltamorakennus palo",
+        "Forssa palo vaaratiedote savu"
+      ],
+      "results": [
+        {
+          "title": "Keskusta (Forssa) – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Keskusta_(Forssa)",
+          "snippet": "Kehräämön rakennuksia Kuhalankosken rannalla. Nykyisin niissä toimii muun muassa Hämeen ammattikorkeakoulu. Keskusta on yksi Forssan kaupunginosista. Vuoden 2011 lopussa Keskustan tilastoalueella (kaupunginosassa) oli 1 928 asukasta. [1]"
+        },
+        {
+          "title": "Forssan keskustassa palaa vanha huoltamorakennus",
+          "url": "https://yle.fi/a/74-20264573",
+          "snippet": "4 hours ago · Forssan keskustassa palaa vanha huoltamorakennus, Kanta-Hämeen pelastuslaitos kertoo tiedotteessaan. Pelastuslaitoksen mukaan rakennus on noin 300 neliömetrin kokoinen, ja se on täyden palon vaiheessa."
+        },
+        {
+          "title": "Vanha huoltamorakennus palaa Forssassa – Vaaratiedote annettu",
+          "url": "https://www.iltalehti.fi/kotimaa/a/ea9df24b-31e1-470a-affd-02fb8b4b563f",
+          "snippet": "4 hours ago · Vanha huoltamorakennus palaa Forssan keskustassa. Tiedossa ei ole henkilövahinkoja, kertoo päivystävä palomestari Mika Kupiainen Kanta-Hämeen pelastuslaitokselta. Rakennuksen katto on osittain romahtanut, mikä hidastaa sammutuspesäkkeiden sammutusta, kerrotaan pelastuslaitoksen tiedotteessa. Paikalla on 11 pelastuslaitoksen yksikköä."
+        },
+        {
+          "title": "Forssa",
+          "url": "https://www.forssa.fi/",
+          "snippet": "Dec 23, 2026 · Forssan uudenvuoden vastaanotto järjestetään torstaina 31.12.2026 Forssan kirkossa. Forssan kaupunki toivottaa asukkailleen, yhteistyökumppaneilleen ja kaupungissa vieraileville hyvää joulua ja onnellista uutta vuotta 2027! Joulunaika tuo poikkeuksia Lamminrannan saunavuoroihin."
+        },
+        {
+          "title": "Raju tulipalo riehui Forssassa kulttuurihistoriallisella ...",
+          "url": "https://yle.fi/a/74-20232533",
+          "snippet": "Jun 20, 2026 · Forssan Kalliomäen alueella on suojeltuja 1800-luvulla ja 1900-luvun alussa rakennetuja taloja. Juhannusaattona syttynyt tulipalo tuhosi täysin puutalon Forssan Kalliomäen alueella, jossa on kulttuurihistoriallisesti arvokkaita rakennuksia. Kuva: Minna Aarnio."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet 2 ja 3 tukevat lähes kaikkia artikkelin keskeisiä väitteitä: rakennuksen tyyppi (vanha huoltamo), sijainti (Forssan keskusta), koko (300 m²), palon vaihe (täysi palo), henkilövahinkojen puute, palomestari Mika Kupiaisen kommentit, katon romahtaminen sekä pelastusyksiköiden määrä (11 kpl).\n2. **Ristiriidat:** Lähteiden ja artikkelin välillä ei ole suoria ristiriitoja.\n3. **Puutteet:** Lähteet 2 ja 3 ovat tiivistelmiä, joten niistä puuttuvat artikkelissa mainitut yksityiskohdat vaaratiedotteen tarkasta sijainnista (Turuntie/Vieremäntie) ja ohjeista asukkaille. Nämä tiedot ovat kuitenkin tyypillisiä pelastuslaitoksen tiedotteille.\n4. **Lähteiden yhtenevyys:** Lähteet 2 ja 3 ovat täysin yhteneviä. Lähteet 1, 4 ja 5 käsittelevät eri aiheita (yleistietoa, tulevaisuuden tapahtumia tai eri paloa) eivätkä liity tähän tapaukseen.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Se on yksityiskohtaisempi kuin vertailulähteet, mutta sen kaikki faktat täsmäävät saatavilla oleviin tietoihin. Kyseessä on todennäköisesti suora raportointi pelastuslaitoksen tiedotteesta."
+    }
+  }
+}

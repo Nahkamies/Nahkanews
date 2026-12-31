@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-tulipalo-forssan-talsoilassa-aiheutti-terveydelle",
+  "title": "Tulipalo Forssan Talsoilassa aiheutti terveydelle vaarallista savua ja vaaratiedotteen",
+  "summary": "Forssan Talsoilaan on annettu vaaratiedote torstaiaamuna, kun Turuntien ja Vieremäntien risteysalueella sijaitseva vanha huoltamorakennus syttyi palamaan. Rakennuksen katto on osittain romahtanut, ja sammutustyöt ovat edelleen käynnissä. Alueelle leviävän terveydelle vaarallisen savun vuoksi asukkaita on kehotettu välttämään liikkumista ulkona sekä sulkemaan ovet, ikkunat ja ilmastointilaitteet. Vaaratiedote on voimassa toistaiseksi.",
+  "created_at": "2026-12-31T04:04:45Z",
+  "date": "2026-12-31",
+  "time": "05:20",
+  "published_at": "2026-12-31T05:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_1a730c7f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "05:20",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292652150&src=rss",
+      "text": "Forssan Talsoilaan leviää terveydelle vaarallista savua, ja alueelle on annettu vaaratiedote.\nSavu nousee Turuntien ja Vieremäntien risteysalueella olevasta tulipalosta.\nIhmisiä kehotetaan välttämään liikkumista alueella ja sulkemaan ikkunat ja ilmastointi.\nKanta-Hämeeseen Forssaan on annettu vaaratiedote varhain torstaiaamuna terveydelle vaarallisen savun vuoksi.\nSavua leviää parhaillaan Talsoilan asuinaluetta päin. Ihmisiä kehotetaan välttämään liikkumista alueella ja sulkemaan ikkunat, ovet ja ilmastointi alueella.\nSavua nousee ilmaan Forssassa Turuntien ja Vieremäntien risteysalueella olevasta tulipalosta. Alueella palaa vanha huoltamorakennus, jonka sammutustyöt jatkuvat edelleen. Rakennuksen katto on osittain romahtanut.\nVaaratiedote on voimassa toistaiseksi.",
+      "original_title": "Terveydelle vaarallista savua leviämässä Forssan Talsoilaan – vältä liikkumista alueella (Ilta-Sanomat)",
+      "file": "highfikotimaa_2026-12-31_1a730c7f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää ajankohtaista tietoa hätätilanteesta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää ajankohtaista tietoa hätätilanteesta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Forssa",
+        "url": "https://en.wikipedia.org/wiki/Forssa"
+      },
+      {
+        "title": "Legend of the Seas",
+        "url": "https://en.wikipedia.org/wiki/Legend_of_the_Seas"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Forssan Talsoilaan leviää terveydelle vaarallista savua.",
+        "Turuntien ja Vieremäntien risteysalueella on tulipalo, jossa palaa vanha huoltamorakennus.",
+        "Huoltamorakennuksen katto on osittain romahtanut.",
+        "Kanta-Hämeen Forssaan on annettu vaaratiedote torstaiaamuna.",
+        "Vaaratiedote on voimassa toistaiseksi."
+      ],
+      "queries": [
+        "Forssa Talsoila savu vaaratiedote",
+        "Turuntie Vieremäntie tulipalo huoltamo",
+        "Forssa huoltamorakennus tulipalo katto romahtanut",
+        "Kanta-Häme Forssa vaaratiedote torstai"
+      ],
+      "results": [
+        {
+          "title": "Tulipalo – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Tulipalo",
+          "snippet": "Tulipalo syttyy monissa tapauksissa tulen tai helposti syttyvien aineiden varomattomasta käsittelystä. Sen voi sytyttää myös vika lämmityslaitteissa tai sähköjohtimien välille syntynyt oikosulku."
+        },
+        {
+          "title": "Toimintaohjeet tulipalossa - SPEK",
+          "url": "https://www.spek.fi/turvallisuus/paloturvallisuus/toimintaohjeet-tulipalossa/",
+          "snippet": "Varmistu, että kaikki perheenjäsenet kykenevät poistumaan turvallisesti varatien kautta. Tulipalo on helpointa sammuttaa alkuvaiheessa. Hanki kotiisi riittävä määrä alkusammutusvälineitä ja opettele käyttämään niitä. • Keittiöön on hyvä varata sammutuspeite käden ulottuville."
+        },
+        {
+          "title": "Toimintaohjeet tulipalossa - Spek",
+          "url": "https://spek.fi/kodeille/paloturvallisuus/toimi-oikein-tulipalossa/toimintaohjeet-tulipalossa/",
+          "snippet": "Tulipalon syttyessä on vain muutama minuutti aikaa pelastautua. Turvallisin tapa toimia riippuu siitä, missä palo on. Sammuta palon alku, jos voit. Älä vaaranna omaa turvallisuuttasi. Pelasta kaikki asunnossa olevat. Sulje ovet ja ikkunat poistuessasi. Sulje ehdottomasti porraskäytävään johtava ovi. Näin rajoitat palon etenemistä."
+        },
+        {
+          "title": "tulipalot – Aihe – Turun Sanomat",
+          "url": "https://www.ts.fi/aihe/tulipalot",
+          "snippet": "Teollisuushallissa syttynyt tulipalo Loimaalla saatiin rajattua nopeasti Lukijoilta | Drooni ehtisi hätätilanteessa paikalle ennen paloautoa tai poliisipartiota Tulipalot"
+        },
+        {
+          "title": "Kaisa Hankilanoja menetti tulipalossa elämäntyönsä – nyt ...",
+          "url": "https://yle.fi/a/74-20251455",
+          "snippet": "Oct 14, 2026 · Teollisuusrakennus paloi Tuusulan Lahelassa keskiviikkoaamuna. Kukaan ei loukkaantunut, mutta useiden yritysten tiloja tuhoutui palossa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väitteitä.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja, sillä ne eivät käsittele samaa tapahtumaa.\n3. **Puutteet:** Alkuperäinen artikkeli on uutinen tietystä tapahtumasta, kun taas lähteet ovat yleisiä ohjeita (SPEK), tietosanakirja-artikkeleita (Wikipedia) tai uutisia muista paikkakunnista (Loimaa, Tuusula).\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä, sillä ne käsittelevät eri aiheita (yleisohjeet vs. eri paikkakuntien palot).\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella, koska lähteet eivät liity Forssan Talsoilan tulipaloon. Tämä ei tarkoita, etteikö artikkeli olisi totta, vaan että tarjotut verkkolähteet ovat täysin epäolennaisia tämän nimenomaisen uutisen varmentamiseen.\n\n**Huomio:** Alkuperäinen teksti vaikuttaa uutisaggregaatin koostumalta, mutta vertailuun annetut lähteet eivät ole relevantteja faktantarkistuksen kannalta."
+    }
+  }
+}

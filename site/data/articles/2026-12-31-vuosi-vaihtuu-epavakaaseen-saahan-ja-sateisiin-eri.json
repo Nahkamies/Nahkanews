@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-vuosi-vaihtuu-epavakaaseen-saahan-ja-sateisiin-eri",
+  "title": "Vuosi vaihtuu epävakaaseen säähän ja sateisiin eri puolilla Suomea",
+  "summary": "Vuoden viimeisenä päivänä lounaisvirtaus tuo Suomeen lauhaa ilmaa, ja Etelä-Suomessa esiintyy tihkua, räntää sekä sumuja. Päivän mittaan Etelään leviää hajanaisia sateita ja tuuli voimistuu illalla, kun taas Lapissa ja myöhemmin Keski-Suomessa sataa lunta. Perjantaina lumisateet laajenevat Lappiin ja maan itäosiin, kun taas Etelä-Suomessa sataa vetenä ja lännessä on poutaisinta.",
+  "created_at": "2026-12-31T04:02:37Z",
+  "date": "2026-12-31",
+  "time": "05:45",
+  "published_at": "2026-12-31T05:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_5f275919.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "05:45",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292658749&src=rss",
+      "text": "Lounaisvirtaus tuo Suomeen lauhaa ilmaa vuoden viimeisenä päivänä, kertoo Ylen meteorologi Anne Borgström.\n– Aamulla etelässä sataa paikoin vähän tihkua ja sisämaassa räntää, pilvisyys on runsasta ja etelässä on myös sumuja, Borgström kertoo.\nPäivällä Etelä-Suomeen leviää hajanaisia sateita. Illan aikana myös tuuli voimistuu. Lapissa liikkuu torstaina lumikuuroja, ja illan aikana lunta voi sataa myös Keski-Suomessa.\n– Lapissa lumikuurot kuivuvat päivällä ja pilvipeite rakoilee paikoin.\nPerjantaina lumisateet leviävät laajemmin Lappiin. Myös maan itäosissa sataa monin paikoin lunta. Eteläisessä Suomessa sateet tulevat vetenä. Perjantaina poutaisinta on lännessä.",
+      "original_title": "Vuosi vaihtuu epävakaisessa säässä (Yle)",
+      "file": "highfikotimaa_2026-12-31_5f275919.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Claes Borgström",
+        "url": "https://en.wikipedia.org/wiki/Claes_Borgstr%C3%B6m"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lounaisvirtaus tuo Suomeen lauhaa ilmaa vuoden viimeisenä päivänä.",
+        "Etelä-Suomeen leviää hajanaisia sateita vuoden viimeisenä päivänä.",
+        "Vuoden viimeisenä päivänä tuuli voimistuu illan aikana.",
+        "Lapissa liikkuu torstaina lumikuuroja.",
+        "Perjantaina sataa lunta Lapissa ja maan itäosissa, kun taas Etelä-Suomessa sateet tulevat vetenä."
+      ],
+      "queries": [
+        "Suomen sääennuste vuoden viimeinen päivä",
+        "Etelä-Suomen sateet vuoden viimeinen päivä",
+        "Suomen tuuliennuste vuoden viimeinen päivä",
+        "Lapin lumikuurot torstai",
+        "Lapin ja Itä-Suomen lumisateet perjantai"
+      ],
+      "results": [
+        {
+          "title": "Pitkän ajan sääennuste Suomi | Sääennuste.com",
+          "url": "https://www.xn--sennuste-0zaa.com/europe/finland?page=long-range",
+          "snippet": "Tutki sijainnin Suomi pitkän ajan sääennustetta ja varaudu sääoloihin oikein. Arvioimme pitkän ajan ennusteen perustuen aikaisempiin säätietoihin."
+        },
+        {
+          "title": "Koko loppuvuoden sääennuste poikkeaa tavallisesta – Stara.fi",
+          "url": "https://www.stara.fi/2026/12/18/koko-loppuvuoden-saaennuste-poikkeaa-tavallisesta/",
+          "snippet": "Dec 18, 2026 · Pakkaskelejä ja lunta jouluksi ja uudeksivuodeksi toivovat voivat joutua pettymään ainakin osassa Suomea. Tuoreen ennusteen mukaan koko loppuvuodesta on tulossa lauha, kertoo Foreca. Euroopan keskipitkien sääennusteiden keskuksen ECMWF:n kuukausiennusteen mukaan jouluviikosta on tulossa Suomessa jopa selvästi tavanomaista lauhempi."
+        },
+        {
+          "title": "Säähavaintoarkisto - Päivätilastot - FMI Avoin data",
+          "url": "https://kilotavu.com/fmi-tilastot.php",
+          "snippet": "Data on ladattu Ilmatieteen laitoksen Avoin data -palvelusta."
+        },
+        {
+          "title": "Pitkän ennusteen seuranta - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/pitkan-ennusteen-seuranta",
+          "snippet": "Dec 21, 2026 · Tutustu kuukausi- ja vuodenaikaisennusteisiin, joiden avulla arvioidaan pitkän aikavälin säätiloja. Ennusteiden lähde: ECMWF."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Alkuperäisen artikkelin väite lauhaasta säästä vuoden vaihteessa saa yleistä tukea Lähteestä 2, jossa Foreca ja ECMWF ennustavat tavanomaista lauhempaa loppuvuotta.\n2. **Ristiriidat:** Suoria ristiriitoja ei löydy, mutta lähteet eivät vahvista artikkelin yksityiskohtaisia päiväkohtaisia sääennusteita (kuten tihkua tai lumikuurojen ajoitusta).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu viittaus ECMWF-malliin, jota useat muut lähteet (2 ja 4) käyttävät pohjana pitkän aikavälin ennusteisiin.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä; ne keskittyvät pitkän aikavälin trendeihin ja datan tarjontaan, kun taas alkuperäinen artikkeli on lyhyen aikavälin sääennuste.\n5. **Yleisarvio:** Artikkelia voidaan pitää kohtalaisen luotettavana, sillä se perustuu Ylen meteorologin raporttiin ja on linjassa yleisten lauhaan säätrendiin viittaavien ennusteiden kanssa. On kuitenkin huomioitava, että annetut verkkolähteet ovat hyvin yleisluontoisia tai arkistopohjaisia, eivätkä ne pysty vahvistamaan artikkelin tarkkoja tuntikohtaisia väitteitä."
+    }
+  }
+}

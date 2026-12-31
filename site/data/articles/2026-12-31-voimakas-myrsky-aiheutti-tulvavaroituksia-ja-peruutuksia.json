@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-voimakas-myrsky-aiheutti-tulvavaroituksia-ja-peruutuksia",
+  "title": "Voimakas myrsky aiheutti tulvavaroituksia ja peruutuksia Kaliforniassa",
+  "summary": "El Niñon voimistama myrsky on tuonut Kaliforniaan rankkasateita ja lumisateita, mikä on johtanut tulvavaroituksiin San Franciscon ja Los Angelesin välisellä alueella sekä sähkökatkoihin noin 90 000 asiakkaalle. Sään vuoksi Los Angelesin uudenvuodenaaton pääjuhlat ja Pasadenan Tournament of Roses -kulkue peruttiin, ja Sierra Nevadan hiihtokeskukset joutuivat sulkemaan hissinsä. Myrsky aiheutti myös lentoastioita San Franciscon lentoasemalla ja rinteillä asuvia kehotettiin evakuoitumaan keskiviikkoiltana hengenvaarallisten tulvien vuoksi.",
+  "created_at": "2026-12-31T04:05:51Z",
+  "date": "2026-12-31",
+  "time": "05:05",
+  "published_at": "2026-12-31T05:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_88f36457.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "05:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292647849&src=rss",
+      "text": "Los Angelesissa on peruttu kaupungin uudenvuodenaaton pääjuhlansa, kun voimakas ja useita päiviä kestävä El Niñon voimistama myrsky toi Kaliforniaan rankkasateita. Lisäksi Pohjois-Kalifornian hiihtokeskukset ovat joutuneet sulkemaan hissinsä myrskyn tuotua voimakkaita lumisateita Sierra Nevadan vuoristoon.\nMyrskyn takia myös Los Angelesin lähellä Pasadenassa järjestettävän Tournament of Roses -kulkueen järjestäjät ilmoittivat peruvansa vuosittaisen, valtakunnallisesti televisioitavan uudenvuodenpäivän kulkueen perjantailta. Järjestäjien mukaan kulkue saatetaan pitää lauantaina.\nYhdysvaltain kansallisen sääpalvelun mukaan rankkasateiden odotettiin aiheuttavan keskiviikosta alkaen hengenvaarallisia tulvia San Franciscon lahden alueelta Los Angelesin laajalle kaupunkialueelle asti.\nEvakuointikehotusten oli määrä tulla voimaan keskiviikkoiltana useilla Los Angelesin alueen asuinalueilla, jotka sijaitsevat rinteissä ja kanjoneissa.\nYhdysvaltain kansallisen sääpalvelun mukaan osiin Keski-Kalifornian rannikkoa annettiin tulvavaroituksia.\nYhdysvaltain ilmailuviranomaisen mukaan keskiviikkoaamun puuskaiset tuulet viivästyttivät San Franciscon kansainväliselle lentoasemalle saapuvia lentoja.\nPoweroutage.us-sivuston mukaan noin 90 000 asiakasta oli ilman sähköä Kaliforniassa paikallista aikaa keskiviikkona puolenpäivän aikoihin.\nLähde: Reuters",
+      "original_title": "Kaliforniassa annettiin tulvavaroituksia myrskyn takia (Yle)",
+      "file": "highfiulkomaat_2026-12-31_88f36457.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti sääilmiön vaikutuksista ja se perustuu suoraan tiedonlähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti sääilmiön vaikutuksista ja se perustuu suoraan tiedonlähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "El Niño–Southern Oscillation",
+        "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+      },
+      {
+        "title": "Los Angeles",
+        "url": "https://en.wikipedia.org/wiki/Los_Angeles"
+      },
+      {
+        "title": "Kalifornia",
+        "url": "https://en.wikipedia.org/wiki/Kalifornia"
+      },
+      {
+        "title": "Sierra Nevada",
+        "url": "https://en.wikipedia.org/wiki/Sierra_Nevada"
+      },
+      {
+        "title": "Rose Parade",
+        "url": "https://en.wikipedia.org/wiki/Rose_Parade"
+      },
+      {
+        "title": "San Francisco",
+        "url": "https://en.wikipedia.org/wiki/San_Francisco"
+      },
+      {
+        "title": "List of major power outages",
+        "url": "https://en.wikipedia.org/wiki/List_of_major_power_outages"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Los Angeles perui uudenvuodenaaton pääjuhlansa myrskyn vuoksi.",
+        "Pasadenan Tournament of Roses -kulkueen perjantain kulkue peruttiin.",
+        "Pohjois-Kalifornian hiihtokeskukset sulkivat hissinsä lumisateiden vuoksi.",
+        "Yhdysvaltain ilmailuviranomaisen mukaan puuskaiset tuulet viivästyttivät lentoja San Franciscon kansainvälisellä lentoasemalla keskiviikkona.",
+        "Poweroutage.us-sivuston mukaan noin 90 000 asiakasta oli ilman sähköä Kaliforniassa keskiviikkona puolenpäivän aikoihin."
+      ],
+      "queries": [
+        "Los Angeles New Year's Eve celebration cancelled storm",
+        "Pasadena Tournament of Roses parade cancelled Friday",
+        "Northern California ski resorts closed snowfall",
+        "FAA San Francisco airport flight delays Wednesday",
+        "Poweroutage.us California power outages Wednesday"
+      ],
+      "results": [
+        {
+          "title": "Weather Updates - Tournament of Roses",
+          "url": "https://tournamentofroses.com/weather-updates/",
+          "snippet": "4 hours ago · The 2027 Rose Parade will not take place on Friday, January 1. In consultation with our partners at the City of Pasadena, the Pasadena Fire Department and the Pasadena Police Department, and based on the most current National Weather Service forecasts, we have determined that hosting the parade that ..."
+        },
+        {
+          "title": "Rose Parade no longer taking place on Friday – NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/local/rose-parade-no-longer-taking-place-friday/3987683/",
+          "snippet": "1 day ago · Rose Parade no longer taking place on Friday, organizers announce The Rose Bowl announced the CFP Quarterfinal is scheduled to continue at 5 p.m. on Friday."
+        },
+        {
+          "title": "Rose Parade will not take place New Year’s Day as powerful ...",
+          "url": "https://ktla.com/news/local-news/rose-parade-postponed-due-to-weather/",
+          "snippet": "4 hours ago · Friday’s 138th annual Rose Parade will not take place Jan. 1 due to weather for the first time in its history as a powerful storm threatens Pasadena with heavy rain and thunderstorms. “…"
+        },
+        {
+          "title": "Tournament of Roses Parade in Pasadena, California, Canceled ...",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-30/tournament-of-roses-parade-in-pasadena-california-canceled-for-new-years-day",
+          "snippet": "1 day ago · Tournament of Roses Parade in Pasadena, California, Canceled for New Year's Day By Steve Gorman LOS ANGELES, Dec 30 (Reuters) - The 2027 Tournament of Roses Parade in Pasadena, California ..."
+        },
+        {
+          "title": "Organizers postpone New Year’s Day Rose Parade due to storm ...",
+          "url": "https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34",
+          "snippet": "4 hours ago · The New Year’s Day Rose Parade has been postponed — possibly by a day — due to a storm that is expected to bring heavy rain and dangerous winds to Southern California, organizers announced Wednesday. The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date. An update will be shared Thursday. It is ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet tukevat väittämää Tournament of Roses -kulkueen perumisesta perjantaina (1.1.) sääolosuhteiden vuoksi sekä mahdollisuutta siirtää se lauantaille.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa ei mainita vuosilukua, mutta lähteet 1 ja 4 viittaavat vuoteen **2027**. Jos artikkeli on kirjoitettu nykyhetkessä, tämä on merkittävä ristiriita tai merkki tulevaisuuteen sijoittuvasta tekstistä.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitaan laajasti sähkökatkoja, lentoasemien viivästyksiä, hiihtokeskusten sulkemisia ja evakuointeja, joista mikään ei käy ilmi annetuista lyhyistä lähdekatkelmista. Toisaalta lähteet mainitsevat, että kyseessä on kulkueen historian ensimmäinen peruminen.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä kulkueen perumisen ja syyn (myrsky) suhteen.\n5. **Yleisarvio:** Artikkeli on osittain luotettava kulkueen osalta, mutta se sisältää paljon yksityiskohtia, joita annetut lähteet eivät vahvista. Erityisesti vuosiluku 2027 lähteissä tekee artikkelin ajankohtaisuudesta epäilyttävän, ellei kyseessä ole ennuste tai virhe lähteissä. Alkuperäinen teksti vaikuttaa Reutersin uutiselta, mutta lähteet kattavat vain pienen osan sen väittämistä."
+    }
+  }
+}
