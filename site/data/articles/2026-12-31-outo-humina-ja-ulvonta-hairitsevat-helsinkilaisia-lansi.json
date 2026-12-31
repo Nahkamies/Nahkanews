@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-outo-humina-ja-ulvonta-hairitsevat-helsinkilaisia-lansi",
+  "title": "Outo humina ja ulvonta häiritsevät helsinkiläisiä Länsi-Pasilassa ja Alppilassa",
+  "summary": "Helsingin Länsi-Pasilassa ja Alppilassa on syksyn ja talven aikana havaittu voimakasta huminaa ja ulvontaa, joka kuuluu erityisesti öisin tuulisella säällä. Äänen epäillään kantautuvan Keski-Pasilaan rakenteilla olevasta 32-kerroksisesta The Node -toimistotornista, jonka ylimmät kerrokset ovat vielä avonaisia. Rakennuttaja Varman mukaan työmaalla ei ole tunnistettu huminaa, mutta rakennuttajapäällikkö Ville Häyrinen toteaa tuulen pääsevän betonirungon läpi ennen julkisivujen sulkemista ensi keväällä. Rakennus valmistuu vuonna 2028, eikä kaupunki ole saanut asiasta virallisia ilmoituksia.",
+  "created_at": "2026-12-31T09:03:25Z",
+  "date": "2026-12-31",
+  "time": "10:55",
+  "published_at": "2026-12-31T10:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_4d7e397f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "10:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292735634&src=rss",
+      "text": "HU: Hyytävä ääni piinaa helsinkiläisiä öisin\nHelsingin Länsi-Pasilassa ja Alppilassa on syksyn ja talven aikana ihmetelty outoa, voimakasta huminaa ja ulvontaa, kertoo Helsingin Uutiset.\nÄäni kuuluu erityisesti tuulisella säällä ja erottuu parhaiten öisin liikenteen hiljennyttyä.\nHavaintojen perusteella äänen epäillään kantautuvan Keski-Pasilaan rakenteilla olevasta 32-kerroksisesta The Node -toimistotornista, jonka ylimmät kerrokset ovat yhä avonaisia. Rakennuksen on määrä valmistua vuonna 2028.\nRakennuttaja Varman mukaan työmaalla ei ole tunnistettu huminaa eikä siitä ole tullut palautetta. Rakennuttajapäällikkö Ville Häyrinen kertoo Helsingin Uutisille, että tuuli pääsee kuitenkin kulkemaan ylempien kerrosten betonirungon läpi, kunnes julkisivut suljetaan ensi keväällä.\nJoulukuussa ilmiö on herättänyt keskustelua myös sosiaalisessa mediassa, mutta äänen lähdettä ei ole voitu varmistaa.\nHelsingin Uutisten mukaan kaupunki ei ole saanut asiasta ilmoituksia. Rakennusvalvonta vertaa tapausta Pohjois-Pasilan Kollikatu 5:n parkkitaloon, jonka puusäleet ovat humisseet tuulessa jo noin viisi vuotta.",
+      "original_title": "HU: Hyytävä ääni piinaa helsinkiläisiä öisin (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_4d7e397f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti havainnoista ja sisältää eri osapuolten (rakennuttaja, kaupunki) faktapohjaisia kommentteja ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti havainnoista ja sisältää eri osapuolten (rakennuttaja, kaupunki) faktapohjaisia kommentteja ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Node",
+        "url": "https://en.wikipedia.org/wiki/Node"
+      },
+      {
+        "title": "Varma",
+        "url": "https://en.wikipedia.org/wiki/Varma"
+      },
+      {
+        "title": "List of Finnish films of the 1950s",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_films_of_the_1950s"
+      },
+      {
+        "title": "Helsingin Uutiset",
+        "url": "https://en.wikipedia.org/wiki/Helsingin_Uutiset"
+      },
+      {
+        "title": "Pasila",
+        "url": "https://en.wikipedia.org/wiki/Pasila"
+      },
+      {
+        "title": "Alppila",
+        "url": "https://en.wikipedia.org/wiki/Alppila"
+      },
+      {
+        "title": "Keski-Pasila",
+        "url": "https://en.wikipedia.org/wiki/Keski-Pasila"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin Länsi-Pasilassa ja Alppilassa on raportoitu voimakasta huminaa ja ulvontaa syksyn ja talven aikana.",
+        "Äänen epäillään kantautuvan Keski-Pasilaan rakenteilla olevasta The Node -toimistotornista.",
+        "The Node -toimistornin on määrä valmistua vuonna 2028.",
+        "Rakennuttaja Varman mukaan työmaalla ei ole tunnistettu huminaa eikä siitä ole tullut palautetta.",
+        "Helsingin kaupunki ei ole saanut ilmoituksia kyseisestä äänestä."
+      ],
+      "queries": [
+        "humina ulvonta Länsi-Pasila Alppila",
+        "The Node toimistotorni Keski-Pasila melu",
+        "The Node toimistotorni valmistuminen 2028",
+        "Varman The Node työmaa meluvalitukset",
+        "Helsingin kaupunki Pasila meluilmoitukset"
+      ],
+      "results": [
+        {
+          "title": "Alppila – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Alppila",
+          "snippet": "Alueen pinta-ala on 61 hehtaaria, josta merkittävä osa on puistoa. Alppilan maamerkkejä ovat muun muassa Linnanmäen huvipuisto ja Kulttuuritalo. Alppilaa rajaavat Aleksis Kiven katu koillisessa, Sturenkatu kaakossa, Helsinginkatu etelässä sekä rautatie ja sen länsipuolinen Vauhtitie lännessä."
+        },
+        {
+          "title": "Länsi-Pasila - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Länsi-Pasila",
+          "snippet": "Länsi-Pasila (Swedish: Västra Böle) is a subdivision of Pasila, Helsinki, Finland."
+        },
+        {
+          "title": "Länsi-Pasila – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Länsi-Pasila",
+          "snippet": "Ennen nykyisten kerros- ja toimistotalojen rakentamista Länsi-Pasilan keskiosassa sijaitsi puutalokaupunginosa, jota kutsuttiin myös Puu-Pasilaksi. Se sai alkunsa, kun alueella sijainneen Bölen tilan herra Julius Wilhelm Kronqvist alkoi vuokrata tontteja asuinrakentamiseen vuonna 1895."
+        },
+        {
+          "title": "Alppila - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alppila",
+          "snippet": "The Linnanmäki amusement park and the Kulttuuritalo (House of Culture) are located in Alppila. The Alppila Church, a 1957 structure next to the amusement park, serves several different minorities, including Chinese, Estonian, and Hungarian."
+        },
+        {
+          "title": "Länsi-Pasila – entinen puutalokaupunki | Helsingin kaupunki",
+          "url": "https://historia.hel.fi/fi/alueet/keskinen/lansi-pasila-entinen-puutalokaupunki",
+          "snippet": "Vaikka moni harmitteli puutalojen poistumista alueen kaupunkikuvasta, pyrittiin Länsi-Pasilassa kuitenkin viihtyisyyteen: sitä on pidetty suorastaan Itä-Pasilan vastakohtana maaston muotoja seuraavien, pienempien korttelien ja kaarevien katujensa ansiosta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet 1, 2, 3, 4 ja 5 vahvistavat ainoastaan sen, että Alppila ja Länsi-Pasila ovat olemassa olevia alueita Helsingissä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi ristiriidassa artikkelin väitteiden kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli käsittelee ajankohtaista uutistapahtumaa (meluhaittoja), kun taas lähteet ovat yleiskuvauksia alueiden historiasta ja maantieteestä. Lähteet eivät mainitse The Node -tornia, Varmaa, Ville Häyristä tai meluvalituksia.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne tarjoavat perustietoa samoista kaupunginosista.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida tämän aineiston perusteella vahvistaa eikä kumota. Annetut lähteet ovat täysin epärelevantteja uutisen faktantarkistuksen kannalta, sillä ne eivät käsittele rakentamista tai meluhaittoja. Artikkeli vaikuttaa tyypilliseltä uutisraportilta, mutta sen faktat vaatisivat tarkistusta varsinaisista uutislähteistä (kuten Helsingin Uutiset), ei Wikipedia-artikkeleista."
+    }
+  }
+}

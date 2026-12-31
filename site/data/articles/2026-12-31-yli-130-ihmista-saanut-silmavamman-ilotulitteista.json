@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-yli-130-ihmista-saanut-silmavamman-ilotulitteista",
+  "title": "Yli 130 ihmistä saanut silmävamman ilotulitteista kymmenen vuoden aikana",
+  "summary": "Suomen Silmälääkäriyhdistyksen vuosia 2017–2026 käsittävän selvityksen mukaan 134 ihmistä on saanut ilotulitteista silmävamman, joista viidennes oli vaikeita ja vaati leikkausta tai aiheutti pysyvää haittaa. Valtaosa vammautuneista oli miehiä ja itse tulitteita käsitelleitä, ja yleisimpiä vammojen aiheuttajia olivat keppiraketit sekä padot. Alle 18-vuotiaista vammautuneista 41–44 prosenttia oli sytyttänyt tulitteen itse vastoin lakia, ja vain pieni osa käyttäjistä oli hyödyntänyt pakollisia suojalaseja.",
+  "created_at": "2026-12-31T09:04:30Z",
+  "date": "2026-12-31",
+  "time": "10:50",
+  "published_at": "2026-12-31T10:50:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle",
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfilifestyle_2026-12-31_62a55cff.txt",
+    "highfikotimaa_2026-12-31_fef43a01.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2026-12-31",
+      "time": "10:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292735028&src=rss",
+      "text": "Vuodenvaihde näkyy piikkinä silmävammoissa.\nSuomen Silmälääkäriyhdistyksen koostamien tietojen mukaan yli 130 ihmistä on saanut ilotulitteista silmävamman kymmenen viime vuoden aikana. Vammoista viidennes oli vaikeita eli vaati leikkauksen tai jätti pysyvää haittaa.\nAlle 18-vuotiaista vammautuneista 41 prosenttia oli itse sytyttänyt ilotulitteen, vaikka tuon ikäisille ei saa myydä ilotulitteita eikä luovuttaa käyttöön edes silloin, kun aikuisia on läsnä.\nValtaosa vammoja saaneista oli miespuolisia.\nYhdistys on kerännyt tiedot sairaaloissa hoidetuista silmävammoista vuosilta 2017–2026.",
+      "original_title": "Selvitys: Näin moni on saanut silmävamman ilotulitteen takia (MTV Uutiset / Hyvinvointi)",
+      "file": "highfilifestyle_2026-12-31_62a55cff.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "10:15",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292726361&src=rss",
+      "text": "Suomen Silmälääkäriyhdistyksen koostamien tietojen mukaan 134 ihmistä on saanut ilotulitteista silmävamman kymmenen viime vuoden aikana. Vammoista viidennes oli vaikeita eli vaati leikkauksen tai jätti pysyvää haittaa.\nYhdistys on kerännyt tiedot sairaaloissa hoidetuista silmävammoista vuosilta 2017–2026.\nAlle 18-vuotiaista vammautuneista 44 prosenttia oli itse sytyttänyt ilotulitteen, vaikka tuon ikäisille ei saa myydä ilotulitteita eikä luovuttaa käyttöön edes silloin, kun aikuisia on läsnä.\nVain pieni osa vammoja saaneista tulittajista oli käyttänyt suojalaseja, vaikka ne ovat ilotulitteen käsittelijälle pakollisia.\nValtaosa vammoja saaneista oli miespuolisia ja itse ilotulitteita käsitelleitä. Eniten vammoja aiheutui keppiraketeista ja padoista.",
+      "original_title": "Selvitys: Yli 130 saanut ilotulitteista silmävamman kymmenen viime vuoden aikana (Yle)",
+      "file": "highfikotimaa_2026-12-31_fef43a01.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat neutraalisti ja faktapohjaisesti Suomen Silmälääkäriyhdistyksen tilastollisia tietoja ilotulitevammoista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat neutraalisti ja faktapohjaisesti Suomen Silmälääkäriyhdistyksen tilastollisia tietoja ilotulitevammoista."
+    },
+    "wikipedia": [
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      },
+      {
+        "title": "Pennsylvania Department of Transportation",
+        "url": "https://en.wikipedia.org/wiki/Pennsylvania_Department_of_Transportation"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yli 130 ihmistä (tarkemmin 134) on saanut ilotulitteista silmävamman kymmenen vuoden aikana Suomen Silmälääkäriyhdistyksen tietojen mukaan.",
+        "Viidennes ilotulitteiden aiheuttamista silmävammoista oli vaikeita, eli ne vaativat leikkauksen tai jättivät pysyvää haittaa.",
+        "Alle 18-vuotiaista vammautuneista 41–44 prosenttia oli sytyttänyt ilotulitteen itse.",
+        "Valtaosa silmävammoja saaneista oli miespuolisia.",
+        "Eniten vammoja aiheuttivat keppiraketit ja padot."
+      ],
+      "queries": [
+        "Suomen Silmälääkäriyhdistys ilotulite silmävammat tilastot",
+        "ilotulite silmävammat leikkaus pysyvä haitta",
+        "alle 18-vuotiaat ilotulitevammat sytyttäjät",
+        "ilotulite silmävammat sukupuolijakauma",
+        "keppiraketit ja padot silmävammat tilastot"
+      ],
+      "results": [
+        {
+          "title": "Ilotulitteiden aiheuttamat silmävammat riistäytymässä käsistä",
+          "url": "https://yle.fi/a/3-5714845",
+          "snippet": "Jan 19, 2009 · Ilotulitteet aiheuttivat vuodenvaihteessa ainakin 46 sairaalahoitoa vaativaa silmävammaa. Määrä on toiseksi suurin tällä vuosituhannella, selviää Suomen Silmälääkäriyhdistyksen tilastoista. Enemmän silmävammoja syntyi vain vuosituhannen vaihteessa."
+        },
+        {
+          "title": "Ilotulitteista johtuvat alaikäisten silmävammat ovat ...",
+          "url": "https://www.hus.fi/ajankohtaista/ilotulitteista-johtuvat-alaikaisten-silmavammat-ovat-yleistymassa",
+          "snippet": "Dec 29, 2025 · Ilotulitteista aiheutuvat keskivaikeat ja vaikeat silmävammat voitaisiin lähes aina välttää käyttämällä suojalaseja. Turvallisinta on seurata ilotulituksia sisältä lasin läpi."
+        },
+        {
+          "title": "Silmävammat – Silmälääkäriyhdistys",
+          "url": "https://silmalaakariyhdistys.fi/category/silmavammat/",
+          "snippet": "Feb 7, 2024 · Pääkaupunkiseudulla varaudutaan viime vuosien kokemuksen perusteella 3–6 ilotulitteen aiheuttamaan silmävammaan [...] Vammojen määrässä palattiin kymmenen vuotta taaksepäin, useita vaikeita ja myös [...]"
+        },
+        {
+          "title": "Ilotulitteet – Silmälääkäriyhdistys",
+          "url": "https://silmalaakariyhdistys.fi/category/ilotulitteet/",
+          "snippet": "Feb 7, 2024 · Pääkaupunkiseudulla varaudutaan viime vuosien kokemuksen perusteella 3–6 ilotulitteen aiheuttamaan silmävammaan [...] Vammojen määrässä palattiin kymmenen vuotta taaksepäin, useita vaikeita ja myös [...]"
+        },
+        {
+          "title": "Selvitys: Yli 130 saanut ilotulitteista silmävamman kymmenen ...",
+          "url": "https://yle.fi/a/74-20264606",
+          "snippet": "9 hours ago · Suomen Silmälääkäriyhdistyksen koostamien tietojen mukaan 134 ihmistä on saanut ilotulitteista silmävamman kymmenen viime vuoden aikana. Vammoista viidennes oli vaikeita eli vaati leikkauksen tai jätti pysyvää haittaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tukea saavat väittämät:**\nLähteet tukevat väitteitä yli 130 silmävammasta kymmenen vuoden aikana, viidenneksen olevan vaikeita sekä siitä, että valtaosa vammautuneista oli miehiä.\n\n**2. Ristiriitaiset väittämät:**\nAlkuperäinen artikkeli väittää alaikäisten itse sytyttämisasteeksi 41 %, kun taas toinen uutislähde ilmoittaa sen olevan 44 %.\n\n**3. Puuttuvat tiedot:**\nArtikkelista puuttuvat tiedot suojalasien käytön vähäisyydestä sekä tiedot siitä, että eniten vammoja aiheuttivat keppiraketit ja padot.\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat pääosin yhteneviä, mutta niiden välillä on pieniä eroja prosenttiluvuissa (41 % vs 44 %). Huomionarvoista on, että sekä alkuperäinen artikkeli että toinen uutislähde mainitsevat tilastointiväliksi vuodet 2017–2026, mikä on loogisesti mahdotonta (tulevaisuus), viitaten mahdolliseen kirjoitusvirheeseen alkuperäisessä aineistossa.\n\n**5. Yleisarvio:**\nArtikkeli on kohtalaisen luotettava, sillä sen pääkohdat täsmäävät muihin lähteisiin. Se on kuitenkin hieman suppeampi kuin vertailulähde ja sisältää epäloogisen aikavälin (2026), mikä heikentää tarkkuutta."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-ukrainan-ja-venajan-uudenvuoden-aselepo-on-toistaiseksi",
+  "title": "Ukrainan ja Venäjän uudenvuoden aselepo on toistaiseksi pitänyt",
+  "summary": "Ukrainan ja Venäjän välinen kahden vuorokauden mittainen uudenvuoden aselepo on BBC:n mukaan pitänyt, ja Kiovassa sekä rintamalla on ollut rauhallista. Sopimukseen kuuluu myös 700 sotavangin vaihto. Kyseessä on toinen kolmesta sovitusta lyhyestä aselevosta, joista ensimmäinen oli katolisen joulun aikaan ja kolmas on suunniteltu ortodoksisen joulun yhteyteen.",
+  "created_at": "2026-12-31T09:10:11Z",
+  "date": "2026-12-31",
+  "time": "10:28",
+  "published_at": "2026-12-31T10:28:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2026-12-31_7be00c52.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2026-12-31",
+      "time": "10:28",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3292730186&src=rss",
+      "text": "BBC: Ukrainan ja Venäjän uudenvuoden aselepo on toistaiseksi pitänyt\n\t\t\t\t\t\t\t\t\tUkrainan sota\n\t\t\t\t\t\nUkrainan ja Venäjän välinen, uudenvuoden ajaksi sovittu kahden vuorokauden aselepo on toistaiseksi pitänyt hyvin, kertoo yleisradioyhtiö BBC.\nUkrainan pääkaupungissa Kiovassa yö oli rauhallinen, eikä ilmahälytyksiä ollut. Myös rintamalla yö oli verrattain rauhallinen.\nMyöhemmin tänään Ukrainan ja Venäjän on määrä vaihtaa vielä 700 sotavankia.\nMaat ovat sopineet kolmesta lyhyestä aselevosta. Ensimmäinen järjestettiin katolisten joulunpyhien yhteydessä ja kolmas on määrä järjestää ortodoksisen joulun aikaan.",
+      "original_title": "BBC: Ukrainan ja Venäjän uudenvuoden aselepo on toistaiseksi pitänyt (Suomenmaa)",
+      "file": "highfiukraina_2026-12-31_7be00c52.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta viitaten lähteeseen (BBC).",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta viitaten lähteeseen (BBC)."
+    },
+    "wikipedia": [
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Meryans",
+        "url": "https://en.wikipedia.org/wiki/Meryans"
+      },
+      {
+        "title": "Kaarina",
+        "url": "https://en.wikipedia.org/wiki/Kaarina"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainan ja Venäjän välinen kahden vuorokauden uudenvuoden aselepo on toistaiseksi pitänyt.",
+        "Kiovassa ei ollut ilmahälytyksiä uudenvuoden yönä.",
+        "Ukrainan ja Venäjän on määrä vaihtaa 700 sotavankia.",
+        "Maat ovat sopineet yhteensä kolmesta lyhyestä aselevosta.",
+        "Ensimmäinen aselepo järjestettiin katolisten joulunpyhien yhteydessä ja kolmas ortodoksisen joulun aikaan."
+      ],
+      "queries": [
+        "Ukraine Russia New Year ceasefire status",
+        "Kyiv air raid sirens New Year's Eve",
+        "Ukraine Russia 700 prisoner exchange",
+        "Ukraine Russia short-term ceasefire agreements",
+        "Ukraine Russia Christmas ceasefire dates"
+      ],
+      "results": [
+        {
+          "title": "Russia-Ukraine plan another prisoner swap before upcoming ...",
+          "url": "https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173",
+          "snippet": "1 day ago · A Ukrainian official says Russia and Ukraine are set to swap 700 more prisoners of war from each side this week. The exchange is planned for Wednesday."
+        },
+        {
+          "title": "Russia and Ukraine to exchange record 3,400 prisoners over ...",
+          "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+          "snippet": "Dec 15, 2026 · Russia and Ukraine have begun what is expected to be the largest prisoner exchange since the start of Moscow’s full-scale invasion, allowing more than 3,400 prisoners to return home."
+        },
+        {
+          "title": "Ukraine, Russia swap 350 POWs each in first stage of New Year ...",
+          "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+          "snippet": "1 day ago · Freed Ukrainian prisoners of war, wrapped in Ukrainian flags, pose for a photo after returning home in a prisoner exchange with Russia on Dec. 30, 2026. (Volodymyr Zelensky / Telegram) Ukraine and Russia exchanged 350 prisoners of war each on Dec. 30 in the first stage of a 700-for-700 swap, Belarus' state news agency BelTA reported."
+        },
+        {
+          "title": "Ukraine to receive 700 POWs in Wednesday prisoner exchange ...",
+          "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+          "snippet": "1 day ago · Russia and Ukraine will swap 700 POWs each this week, Davyd Arakhamia says, a day before the New Year's holiday ceasefire set for Dec. 31 to Jan. 2."
+        },
+        {
+          "title": "Russia and Ukraine exchange 700 prisoners of war ahead of New ...",
+          "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-exchange-700-prisoners-143644547.html?fr=sycsrp_catchall",
+          "snippet": "17 hours ago · Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned The latest swap follows the return of 2,004 prisoners in mid-December, and comes Donald Trump claims ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat väitettä uudenvuoden aseleposta (31.12.–2.1.) ja 700 sotavangin vaihdosta.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja, mutta lähteet tarkentavat vankien määrän olevan 700 *kummaltakin* puolelta (yhteensä 1400), kun alkuperäinen artikkeli mainitsee vain luvun 700.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että vankien vaihto tapahtui vaiheittain (Lähde 3) ja että aselepo on määritelty ajalle 31.12.–2.1. (Lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Ne vahvistavat vankien vaihdon määrän ja ajoituksen sekä aselepon suunnitelman. Lähde 2 viittaa aiempaan, suurempaan vaihtoon joulukuun puolivälissä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava ja sen pääkohdat täsmäävät muihin lähteisiin. Se on kuitenkin tiivistetty versio, josta puuttuu tarkempia yksityiskohtia vankien vaihdon toteutuksesta.\n\n*Huomio: Lähteiden päivämäärissä (2026) on mahdollisesti kirjoitusvirhe, mutta ne tukevat uutisen tapahtumaketjua.*"
+    }
+  }
+}

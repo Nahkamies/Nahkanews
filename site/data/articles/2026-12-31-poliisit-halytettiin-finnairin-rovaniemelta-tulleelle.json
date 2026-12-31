@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-poliisit-halytettiin-finnairin-rovaniemelta-tulleelle",
+  "title": "Poliisit hälytettiin Finnairin Rovaniemeltä tulleelle lennolle Helsinki-Vantaalle",
+  "summary": "Keskiviikkoiltana Helsinki-Vantaalle laskeutuneella Finnairin Rovaniemeltä tulleella lennolla jouduttiin turvautumaan poliisin apuun matkustajien käytöksen vuoksi. Tilanteen taustalla oli koneessa tapahtunut sairaustapaus, johon liittyen matkustajat eivät noudattaneet henkilökunnan ohjeita. Itä-Uudenmaan poliisi vahvisti tehtävän ja kertoi tilanteen selvinneen puhutuksella, eikä asiassa epäillä rikosta. Finnairin mukaan vakavat häiriötilanteet lennoilla ovat harvinaisia.",
+  "created_at": "2026-12-31T09:09:41Z",
+  "date": "2026-12-31",
+  "time": "10:30",
+  "published_at": "2026-12-31T10:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_d9302657.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "10:30",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3292729808&src=rss",
+      "text": "Poliisit vastassa Finnairin lentoa\nFinnairin lennolle jouduttiin hälyttämään keskiviikkoiltana poliisit matkustajien käytöksen vuoksi.\nPoliisit saapuivat koneeseen sen jälkeen, kun Rovaniemeltä lähtenyt lento oli laskeutunut Helsinki-Vantaalle.\nManti Väätäinen-Pereira Finnairin viestinnästä kertoo, että tilanteen taustalla oli koneessa tapahtunut sairaustapaus.\n– Tähän liittyen lennolla ei noudatettu henkilökunnan ohjeita. Juuri tämä oli syy siihen, että poliisi kutsuttiin paikalle.\nHän ei kommentoi tapausta sen tarkemmin eikä osaa kertoa, kuinka vakavasta sairaustapauksesta oli kyse.\nItä-Uudenmaan poliisi vahvistaa, että sillä oli tehtävä Helsinki-Vantaalla keskiviikkoiltana. Tilannekeskuksesta kerrotaan, että tilanne selvisi poliisin puhutuksella, eikä asiassa epäillä rikosta.\nPoliisi ei ota kantaa puhutettujen henkilöiden ikään, sukupuoleen, seurueen kokoon tai kansalaisuuteen.\nVaikka joulun ja uudenvuoden pyhät vilkastuttavat liikennettä, Finnairilla ei ole antaa tilastotietoa siitä, esiintyykö pyhäliikenteessä tavanomaista enemmän häiriötilanteita.\nVäätäinen-Pereiran mukaan yleisellä tasolla häiriökäyttäytyminen lennoilla on harvinaista, ja vakavia tapauksia sattuu vain joitain vuodessa.\n– Yleisin syy häiriökäyttäytymiselle on alkoholi, ja toinen on se, että ei noudateta henkilökunnan ohjeita.",
+      "original_title": "Tilanne Finnairin lennolla – Poliisit paikalle (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_d9302657.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta tukeutuen poliisin ja lentoyhtiön virallisiin lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta välikohtauksesta tukeutuen poliisin ja lentoyhtiön virallisiin lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnair",
+        "url": "https://en.wikipedia.org/wiki/Finnair"
+      },
+      {
+        "title": "Helsinki Airport",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Airport"
+      },
+      {
+        "title": "COVID-19 pandemic in Finland",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisit hälytettiin Finnairin Rovaniemeltä Helsinki-Vantaalle tulleelle lennolle keskiviikkoiltana.",
+        "Tilanteen taustalla oli sairaustapaus, johon liittyen lennolla ei noudatettu henkilökunnan ohjeita.",
+        "Itä-Uudenmaan poliisi vahvistaa olleen tehtävässä Helsinki-Vantaalla keskiviikkoiltana.",
+        "Tilanne selvisi poliisin puhutuksella, eikä asiassa epäillä rikosta.",
+        "Finnairin mukaan vakavia häiriökäyttäytymistapauksia sattuu yleisellä tasolla vain joitain vuodessa."
+      ],
+      "queries": [
+        "poliisi Finnair Rovaniemi Helsinki-Vantaa lento",
+        "Finnair lento Rovaniemi Helsinki-Vantaa sairaustapaus",
+        "Itä-Uudenmaan poliisi Helsinki-Vantaa keskiviikko",
+        "Finnair vakavat häiriökäyttäytymistapaukset tilastot"
+      ],
+      "results": [
+        {
+          "title": "Lennot Rovaniemi Helsinki | Finnair",
+          "url": "https://www.finnair.com/fi-fi/flights/city-to-city/rvn/hel/lennot-Rovaniemi-Helsinki",
+          "snippet": "Finnairilla lennät välillä Rovaniemi Helsinki nopeasti ja vaivattomasti. Löydä halvat lennot reitille Rovaniemi Helsinki suoraan Finnairin sivuilta edullisemmin."
+        },
+        {
+          "title": "Lennot Helsinki Rovaniemi | Finnair",
+          "url": "https://www.finnair.com/fi-fi/flights/city-to-city/hel/rvn/flyg--",
+          "snippet": "Finnairilla lennät välillä Helsinki Rovaniemi nopeasti ja vaivattomasti. Löydä halvat lennot reitille Helsinki Rovaniemi suoraan Finnairin sivuilta edullisemmin."
+        },
+        {
+          "title": "IS: Poliisi oli Kuopiosta saapunutta lentokonetta vastassa ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/9807887",
+          "snippet": "Sep 20, 2026 · Poliisi oli lauantai-iltana vastassa Kuopiosta Helsinkiin saapunutta Finnairin lentoa Helsinki-Vantaan lentoasemalla, kertoo Ilta-Sanomat."
+        },
+        {
+          "title": "Poliisi - Helsinki-Vantaan lentoasema | Finavia",
+          "url": "https://www.finavia.fi/fi/lentoasemat/helsinki-vantaa/lentoasemalla/palvelut-ja-toiminnot/poliisi",
+          "snippet": "Poliisi Lentoaseman palvelupiste palvelee ensisijaisesti lentomatkustajia, joilla on kiireellinen tarve passille. Palvelupiste sijaitsee osoitteessa Rahtitie 1 A. Kävelymatka terminaalista palvelupisteelle on noin yksi kilometri, ja matka kestää normaalilla kävelyvauhdilla noin 10-15 minuuttia."
+        },
+        {
+          "title": "Poliisi oli vastassa Finnairin konetta Helsinki-Vantaalla",
+          "url": "https://www.is.fi/kotimaa/art-2000012286152.html",
+          "snippet": "Sep 19, 2026 · Finnairin viestintäjohtaja Päivyt Tallqvist vahvistaa, että poliisi saapui kentälle konetta vastaan. Hänen mukaansa koneessa oli ollut asiakas, joka oli kieltäytynyt noudattamasta henkilökunnan ohjeita ja käyttäytynyt tavalla, jonka vuoksi poliisi kutsuttiin paikalle."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Mitään väittämistä ei saada tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteet 3 ja 5 kuvaavat eri tapausta (syyskuu 2026, lento Kuopiosta), kun taas alkuperäinen artikkeli käsittelee keskiviikkoiltana tapahtunutta lentoa Rovaniemeltä. Myös Finnairin yhteyshenkilö on eri (Päivyt Tallqvist vs. Manti Väätäinen-Pereira).\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita muita vastaavia tapauksia, mutta lähteet 3 ja 5 viittaavat toiseen poliisitehtävään Helsinki-Vantaalla.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 4 ovat yleistä informaatiota eivätkä liity uutiseen. Lähteet 3 ja 5 näyttävät käsittelevän samaa syyskuun 2026 tapahtumaa.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet eivät viittaa samaan tapahtumaan, vaan ne kuvaavat eri aikaan ja eri lähtöpaikasta saapunutta lentoa. Alkuperäinen artikkeli vaikuttaa olevan eri uutinen kuin mitä vertailulähteet tarjoavat.\n\n**Huomio:** Lähteiden 3 ja 5 päivämäärät (syyskuu 2026) ovat tulevaisuudessa, mikä viittaa virheelliseen dataan lähteissä."
+    }
+  }
+}

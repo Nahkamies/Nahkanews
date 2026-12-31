@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-lumivyory-intian-hallinnoimalla-kashmirin-alueella-jopa",
+  "title": "Lumivyöry Intian hallinnoimalla Kashmirin alueella – jopa 60 ihmistä pelätään jääneen lumen alle",
+  "summary": "Intian hallinnoimalla Kashmirin alueella on tapahtunut lumivyöry, jonka alle Gurezin kylän viranomaisten mukaan on voinut jäädä jopa 60 ihmistä. Alueella on satanut viime päivinä poikkeuksellisen paljon lunta, ja paikoin lumikerroksen paksuus on ollut 1,8–2,7 metriä. Kolmella sääasemalla on mitattu vuorokauden lumisade-ennätys 126,6 millimetriä. Jo ennen viimeisintä vyöryä lumen vuoksi on kuollut 12 ihmistä, ja lumi- sekä maanvyöryt ovat katkoneet tieyhteydet alueen pääkaupunki Srinagariin.",
+  "created_at": "2026-12-31T09:14:32Z",
+  "date": "2026-12-31",
+  "time": "10:05",
+  "published_at": "2026-12-31T10:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_5e64a04c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "10:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292722555&src=rss",
+      "text": "Intian hallinnoimalla Kashmirin alueella on tapahtunut lumivyöry, jonka alle pelätään jääneen jopa 60 ihmistä.\nAsiasta kertovat paikallisen Gurezin kylän viranomaiset.\nAlueella on satanut viime päivinä valtavasti lunta. Britannian yleisradio BBC kertoi jo kolme päivää sitten, että eräillä alueilla lunta on 1,8 – 2,7 metriä.\nKolmella sääasemalla oli mitattu vuorokauden lumisade-ennätys, jopa 126,6 milliä.\nJo tuolloin samalla seudulla oli kuollut lumen takia 12 ihmistä. Lumi- ja maanvyöryt olivat katkoneet tieyhteydet alueen pääkaupunkiin Srinagariin.\nLähde: Reuters",
+      "original_title": "Kashmirin vuoristossa valtava lumimäärä – jopa 60 ihmistä jäänyt lumivyöryyn (Yle)",
+      "file": "highfiulkomaat_2026-12-31_5e64a04c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta viitaten viranomaisiin ja uutistoimistoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta viitaten viranomaisiin ja uutistoimistoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Kashmir",
+        "url": "https://en.wikipedia.org/wiki/Kashmir"
+      },
+      {
+        "title": "BBC",
+        "url": "https://en.wikipedia.org/wiki/BBC"
+      },
+      {
+        "title": "Srinagar",
+        "url": "https://en.wikipedia.org/wiki/Srinagar"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Intian hallinnoimalla Kashmirin alueella on tapahtunut lumivyöry, jonka alle pelätään jääneen jopa 60 ihmistä.",
+        "Eräillä alueilla on satanut 1,8–2,7 metriä lunta.",
+        "Kolmella sääasemalla on mitattu vuorokauden lumisade-ennätys, jopa 126,6 millimetriä.",
+        "Alueella on kuollut lumen takia 12 ihmistä.",
+        "Lumi- ja maanvyöryt ovat katkoneet tieyhteydet pääkaupunki Srinagariin."
+      ],
+      "queries": [
+        "avalanche Kashmir Indian administration 60 missing",
+        "Kashmir snowfall 1.8-2.7 meters",
+        "Kashmir weather station 24h snowfall record",
+        "Kashmir snowfall deaths 12 people",
+        "Srinagar road closures snow landslides"
+      ],
+      "results": [
+        {
+          "title": "At least 60 trapped after avalanche hits Kashmir village | AP News",
+          "url": "https://apnews.com/article/kashmir-avalanche-gurez-village-india-ee2e7bd2c5f334c38507dff66905db9a",
+          "snippet": "At least 60 people have been trapped beneath an avalanche in a remote village in Indian-controlled Kashmir."
+        },
+        {
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "url": "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/",
+          "snippet": "Around 60 people were likely to have been killed in an avalanche in Indian Kashmir on Thursday, a top official said, as the heaviest snowfall in decades battered the Himalayan region where at ..."
+        },
+        {
+          "title": "Gurez avalanche: 28 killed, 63 missing as several houses buried under ...",
+          "url": "https://www.tribuneindia.com/news/j-k/at-least-60-feared-buried-under-avalanche-in-kashmirs-gurez-village/",
+          "snippet": "At least 60 people are feared to be trapped under an avalanche that struck a village in Gurez valley of north Kashmir, Reuters said on Wednesday."
+        },
+        {
+          "title": "At least 60 feared dead after massive avalanche strikes village in ...",
+          "url": "https://www.yahoo.com/news/world/articles/least-60-feared-dead-massive-083935028.html",
+          "snippet": "Around 60 people are feared dead after an avalanche struck a village in Indian-administered Kashmir, the region's chief minister said on Thursday."
+        },
+        {
+          "title": "Jammu & Kashmir avalanche: 28 killed, over 60 people missing in Gurez ...",
+          "url": "https://economictimes.indiatimes.com/news/india/jammu-kashmir-avalanche-28-killed-over-60-people-missing-in-gurez-rescue-efforts-underway/articleshow/137192458.cms",
+          "snippet": "ANI File photo At least 28 people have died and 63 remain missing after a massive snow avalanche struck GG Sheikh village in the Gurez area of Jammu and Kashmir's Bandipora district on Thursday, PTI reported citing officials. Rescue and relief operations are underway as authorities work to locate those missing and assess the extent of the damage."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väittämää lumivyörystä Intian hallinnoimassa Kashmirissa (Gurezin alueella) ja arviota, jonka mukaan noin 60 ihmistä jäi vyöryn alle.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei ole, mutta lähteet tarkentavat tilannetta: osa lähteistä puhuu \"pelätystä\" kuolemasta tai puuttumisesta, kun taas Lähde 5 vahvistaa 28 kuollutta ja 63 kadonneeksi.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tarkkaa kylää (GG Sheikh) tai Bandiporan piirikuntaa, jotka mainitaan Lähteessä 5. Se ei myöskään mainitse pelastustöiden olevan käynnissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä. Ne kaikki vahvistavat tapahtumapaikan ja uhrien määrän (n. 60), vaikka tarkat kuolonuhrien luvut vaihtelevat raportointivaiheen mukaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se perustuu Reutersin tietoihin ja sen keskeiset väittämät on vahvistettu useista riippumattomista lähteistä (AP, ANI, PTI). Artikkeli on maltillinen sanavalinnoissaan (\"pelätään jääneen\"), mikä vastaa lähteiden varovaisuutta."
+    }
+  }
+}

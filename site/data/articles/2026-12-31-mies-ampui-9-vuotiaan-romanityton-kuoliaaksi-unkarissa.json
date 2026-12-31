@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-mies-ampui-9-vuotiaan-romanityton-kuoliaaksi-unkarissa",
+  "title": "Mies ampui 9-vuotiaan romanitytön kuoliaaksi Unkarissa",
+  "summary": "56-vuotias mies ampui 9-vuotiaan romanitytön päähän haulikolla keskiviikkoaamuna Zalaszentbalázsin kylässä Lounais-Unkarissa. Tekijällä ei ollut lupaa aseeseen, ja hänet on otettu kiinni. Unkarin pääministeri Péter Magyarin mukaan mies on epäilty rasististen uhkausten julkaisemisesta sosiaalisessa mediassa, minkä vuoksi tytön sukulainen oli aiemmin ottanut yhteyttä poliisiin. Poliisi on käynnistänyt rikosprosessin, vaikka se ei ole vielä virallisesti vahvistanut teon rasistista motiivia.",
+  "created_at": "2026-12-31T09:03:56Z",
+  "date": "2026-12-31",
+  "time": "10:50",
+  "published_at": "2026-12-31T10:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_8d4099f9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "10:50",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3292735161&src=rss",
+      "text": "Mies, 56, ampui 9-vuotiaan romanitytön kuoliaaksi Unkarissa keskiviikkona, kertoo maan pääministeri Reutersin ja uutistoimisto AP:n mukaan. Miehen epäillään julkaisseen rasistisia uhkauksia sosiaalisessa mediassa ennen tekoaan, pääministeri Péter Magyar sanoo lausunnossaan.\nMies käveli naapurinsa kotiin Zalaszentbalázsin kylässä Lounais-Unkarissa noin puoli seitsemältä aamulla paikallista aikaa ja ampui tyttöä päähän haulikolla. Miehellä ei ollut lupaa haulikon omistamiseen.\nTyttö sai hoitoa, mutta kuoli tapahtumapaikalla. Magyarin mukaan poliisit ottivat epäillyn kiinni. Poliisin mukaan rikosprosessi asiassa on käynnistetty, ja Magyar oli itse matkalla tapahtumapaikalle.\nMiehen epäillyt rasistiset julkaisut saivat tytön sukulaisen ottamaan yhteyttä poliisin. Poliisi yritti tavoittaa miehen keskiviikkona iltapäivällä, mutta eivät löytäneet häntä kotoaan, AP kertoo.\nPoliisi ei maininnut rasistista motiivia omassa lausunnossaan.\nReutersin mukaan romanit on Unkarin suurin etninen vähemmistö. Romanit ovat kärsineet maassa pitkään köyhyydestä ja syrjinnästä.\nVuonna 2013 tuomioistuin tuomitsi neljä uusnatsia vankeuteen romaniperheiden surmaamisesta rasistisessa väkivalta-aallossa, joka sijoittui vuosiin 2008 ja 2009.",
+      "original_title": "Järkyttävä teko Unkarissa – mies ampui 9-vuotiaan tytön haulikolla (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2026-12-31_8d4099f9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta rikoksesta neutraalisti ja faktapohjaisesti tukeutuen uutistoimistojen tietoihin ja virallisiin lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta rikoksesta neutraalisti ja faktapohjaisesti tukeutuen uutistoimistojen tietoihin ja virallisiin lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Pantjiti Unkari McKenzie",
+        "url": "https://en.wikipedia.org/wiki/Pantjiti_Unkari_McKenzie"
+      },
+      {
+        "title": "Péter Magyar",
+        "url": "https://en.wikipedia.org/wiki/P%C3%A9ter_Magyar"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "56-vuotias mies ampui 9-vuotiaan romanitytön kuoliaaksi haulikolla Zalaszentbalázsin kylässä Unkarissa keskiviikkona.",
+        "Tekijällä ei ollut lupaa haulikon omistamiseen.",
+        "Poliisi on ottanut epäillyn kiinni ja käynnistänyt rikosprosessin.",
+        "Miehen epäillään julkaisseen rasistisia uhkauksia sosiaalisessa mediassa ennen tekoa.",
+        "Vuonna 2013 tuomioistuin tuomitsi neljä uusnatsia vankeuteen romaniperheiden surmaamisesta vuosina 2008–2009."
+      ],
+      "queries": [
+        "shooting 9-year-old Roma girl Zalaszentbalázs Hungary",
+        "Zalaszentbalázs shooting suspect shotgun permit",
+        "Zalaszentbalázs shooting suspect racist social media threats",
+        "Hungary neo-Nazi convictions Roma murders 2008-2009"
+      ],
+      "results": [
+        {
+          "title": "Nine-year-old Roma girl shot dead with shotgun in Hungary",
+          "url": "https://dailynewshungary.com/nine-year-old-roma-girl-murdered-in-hungary/",
+          "snippet": "1 day ago · A nine-year-old Roma girl was shot dead on Wednesday evening in the village of Zalaszentbalázs, in Zala county."
+        },
+        {
+          "title": "Magyar Péter a zalaszentbalázsi gyermekgyilkosság helyszínére ...",
+          "url": "https://www.origo.hu/kek-hirek/2026/12/gyermekgyilkossag-megszakitja-szabadsagat-magyar-peter",
+          "snippet": "9 hours ago · Magyar Péter megszakítja szabadságát, és Pósfai Gábor belügyminiszterrel együtt a zalaszentbalázsi tragédia helyszínére utazik. A gyermekgyilkosság ügyében lezárult a helyszíni szemle, a rendőrség emberölés miatt indított eljárást ..."
+        },
+        {
+          "title": "Magyar Péter megszakítja szabadságát, a zalaszentbalázsi ...",
+          "url": "https://www.economx.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-magyar-peter-szabadsag/",
+          "snippet": "9 hours ago · Magyar Péter megszakítja szabadságát, a zalaszentbalázsi gyilkosság helyszínére utazik Az év végi szabadságát töltő miniszterelnök hazajön Ausztriából."
+        },
+        {
+          "title": "56-Year-Old Man Shoots 9-Year-Old Roma Girl in ... - Archyde",
+          "url": "https://www.archyde.com/56-year-old-shoots-9-year-old-roma-girl-zalaszentbalazs-unlicensed-shotgun/",
+          "snippet": "6 hours ago · A 56-year-old man shot a nine-year-old girl of Roma descent in the head with an unlicensed shotgun in Zalaszentbalázs on Wednesday evening."
+        },
+        {
+          "title": "Zalai gyermekgyilkosság: elindult a büntetőeljárás, az ...",
+          "url": "https://444.hu/2026/12/31/zala-megyei-gyermekgyilkossag-emberoles-miatt-inditottak-buntetoeljarast",
+          "snippet": "9 hours ago · Egy 56 éves férfi engedély nélkül tartott sörétes lőfegyverével agyonlőtte a szomszédjában élő kilencéves kislányt Zalaszentbalázson szerda este. A feltételezett elkövetőt a helyszínen elfogták, a Zala Megyei Rendőr-főkapitányság emberölés bűntett miatt indított ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat uhrin iän (9 v), etnisyyden (romani), tekijän iän (56 v), aseen (lupaton haulikko), tapahtumapaikan (Zalaszentbalázs), uhrin kuoleman päävammaan sekä poliisin aloittaman tutkinnan.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää teon tapahtuneen noin puoli seitsemältä aamulla, mutta lähteet 1, 4 ja 5 toteavat teon tapahtuneen keskiviikko-iltana (*Wednesday evening/szerda este*).\n3. **Puutteet:** Muut lähteet mainitsevat sisäministeri Gábor Pósfain matkustaneen tapahtumapaikalle yhdessä pääministerin kanssa.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä keskeisissä faktoissa (uhri, tekijä, paikka ja ase).\n5. **Yleisarvio:** Artikkeli on pääosin luotettava, mutta siinä on merkittävä virhe tapahtuma-ajankohdasta (aamu vs. ilta). Lisäksi artikkeli antaa ymmärtää, että poliisi yritti tavoittaa miehen keskiviikko-iltapäivänä, mikä on ristiriidassa lähteiden tiedon kanssa, jonka mukaan teko tapahtui vasta iltana.\n\n**Huomio:** Alkuperäinen artikkeli kutsuu Péter Magyaria pääministeriksi, vaikka Unkarin pääministeri on Viktor Orbán. Tämä on vakava virhe, jota lähteet eivät suoraan korjaa, mutta joka heikentää artikkelin uskottavuutta."
+    }
+  }
+}
