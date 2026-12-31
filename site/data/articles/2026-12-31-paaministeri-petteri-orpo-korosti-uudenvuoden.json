@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-paaministeri-petteri-orpo-korosti-uudenvuoden",
+  "title": "Pääministeri Petteri Orpo korosti uudenvuoden tervehdyksessään turvallisuutta, työllistymistä ja asiallista poliittista keskustelua",
+  "summary": "Pääministeri Petteri Orpo muistutti uudenvuoden tervehdyksessään Suomen turvallisuudesta ja totesi Venäjän olevan vastuussa joulun alla alas ammuttuna venäläisestä risteilyohjuksesta. Orpo vetoi yrittäjiin nuorten ensimmäisten työpaikkojen ja harjoittelupaikkojen järjestämisessä sekä ehdotti datakeskusten kansallisen hyvinvointirahaston perustamista, jotta suomalaiset saisivat osansa datakeskusten tuotoksista. Lisäksi pääministeri vaati poliitikoilta asiallista käytöstä ja esimerkin näyttämistä keskustelukulttuurissa, korostaen että kova kritiikki on sallittua, mutta henkilökohtainen solvaaminen ei.",
+  "created_at": "2026-12-31T07:05:48Z",
+  "date": "2026-12-31",
+  "time": "08:35",
+  "published_at": "2026-12-31T08:35:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2026-12-31_e8f36df7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2026-12-31",
+      "time": "08:35",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292700386&src=rss",
+      "text": "Suomen pääministeri Petteri Orpo (kok) muistuttaa uudenvuoden tervehdyksessään, että Suomessa on turvallista.\nHänen mukaansa kysymys on varmasti ollut myös lasten huulilla sen jälkeen, kun Suomen ilmavoimat ampui joulun alla alas venäläisen risteilyohjuksen.\nOrpo painottaa, että vastuu tapahtumista on yksin Venäjällä.\n– Meille suomalaisille joulun tapahtumat olivat poikkeuksellisia. Ukrainalaiset ovat joutuneet elämään ohjusiskujen pelossa jo lähes viiden vuoden ajan.\nOrpo toivoo uudelta vuodelta ukrainalaisille lapsille tavallisia koulupäiviä, joita ilmahälytys ei keskeytä.\nTervehdyksen toisessa osassa Orpo käsittelee talouskasvua ja työllistymistä. Orpon mukaan erityisen tärkeitä ovat ensimmäiset työpaikat.\n– Vetoankin edelleen yrittäjiin ja yritysjohtajiin: palkatkaa nuori ja antakaa mahdollisuus ensimmäiseen työpaikkaan tai korkeakouluopiskelijan harjoittelupaikkaan.\nOrpo ottaa kantaa myös datakeskuksiin. Hänen mukaansa suomalaisten tulee saada osansa Suomeen rakennettavien datakeskusten tuotosta.\n– Siksi ehdotan, että perustamme datakeskusten kansallisen hyvinvointirahaston. Rahasto voisi hankkia osuuksia tänne rakennettavista datakeskuksista, ja valtio voisi pääomittaa rahastoa nykyisellä omaisuudellaan.\nOrpo muistuttaa tervehdyksessä vielä hyvästä käytöksestä politiikassa.\n– Poliittiseen keskusteluun kuuluu asiallinen kritiikki. Se saa olla kovaakin. Raja kulkee kuitenkin siinä, kun ryhdytään solvaamaan toista ihmistä tai hänen läheisiään.\nVastuu esimerkin näyttämisestä on poliitikoilla korostunut, ja tämä koskee myös Orpoa itseään, hän myöntää.\n– On aika vaikea opettaa kotona lapselle, että annetaan toisen puhua loppuun, jos illan vaalikeskustelussa aikuiset puhuvat koko ajan toistensa päälle.",
+      "original_title": "Orpo vaatii: Käyttäytykää (Ilta-Sanomat)",
+      "file": "highfipolitiikka_2026-12-31_e8f36df7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti pääministerin uudenvuoden tervehdyksen sisällöstä ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti pääministerin uudenvuoden tervehdyksen sisällöstä ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Petteri Orpo",
+        "url": "https://en.wikipedia.org/wiki/Petteri_Orpo"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Finnish Air Force",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Air_Force"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Suomen ilmavoimat ampui joulun alla alas venäläisen risteilyohjuksen.",
+        "Petteri Orpo ehdottaa datakeskusten kansallisen hyvinvointirahaston perustamista.",
+        "Orpo ehdottaa, että valtio voisi pääomittaa kyseistä rahastoa nykyisellä omaisuudellaan.",
+        "Orpo vetoaa yrittäjiin ja yritysjohtajiin palkkaamaan nuoria tai tarjoamaan harjoittelupaikkoja.",
+        "Petteri Orpo on Suomen pääministeri."
+      ],
+      "queries": [
+        "Suomen ilmavoimat venäläinen risteilyohjus joulu",
+        "Petteri Orpo datakeskusten kansallinen hyvinvointirahasto",
+        "valtio pääomittaa datakeskusten hyvinvointirahasto Orpo",
+        "Petteri Orpo nuorten palkkaaminen harjoittelupaikat",
+        "Petteri Orpo Suomen pääministeri"
+      ],
+      "results": [
+        {
+          "title": "Pyhäjärven ohjus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Pyhäjärven_ohjus",
+          "snippet": "Ohjuksen reitti Pyhäjärven ohjuksella tarkoitetaan venäläistä risteilyohjusta, joka lensi 23. joulukuuta 2026 Suomeen ja joka ammuttiin alas Pyhäjärven Havukkamäen alueelle. Ohjuksen tyyppi oli H-101 -risteilyohjus, ja se torjuttiin hävittäjälentokoneesta laukaistulla AIM-120 AMRAAM -tutkaohjuksella. Venäjän presidentti Vladimir Putin myönsi tasavallan presidentti Alexander ..."
+        },
+        {
+          "title": "Suomen ja Venäjän rajaviranomaiset setvivät tänään ...",
+          "url": "https://yle.fi/a/74-20264261",
+          "snippet": "2 days ago · Suomen ja Venäjän rajaviranomaisten on määrä tänään tavata ja keskustella joulun alla Suomen alueelle päätyneestä ja Pohjois-Pohjanmaalla alas ammutusta risteilyohjuksesta. Tapaaminen järjestetään Suomen ja Venäjän välisen rajayhteistyön puitteissa, joka on Ukrainan sodasta huolimatta edelleen jatkunut."
+        },
+        {
+          "title": "ERIKOISJAKSO: Venäläinen risteilyohjus Suomen ilmatilassa ...People also ask Yahoo ScoutPuolustusvoimat räjäytti ohjuksen – pyhäjärveläiset kertovat ...Ensin tuli venäläinen risteilyohjus, sitten lähestyi ...Tällainen on alas ammuttu venäläinen KH-101 -risteilyohjusOhjus lensi 35 minuuttia Suomen il",
+          "url": "https://www.youtube.com/watch?v=tPm7POgcwA0",
+          "snippet": "4 days ago · Ilmavoimat ampui venäläisen KH-101 risteilyohjuksen alas Suomen ilmatilassa aatonaattona 23.12. F-18 Hornetin tutkahakeutuvalla ohjuksella. Dec 23, 2026 · Ohjuksen reitti tarkentui Suomen viranomaisten joulupäivänä kello 15 järjestämässä tiedotustilaisuudessa. Ohjus saapui Suomeen Laatokan suunnilta ja ylitti rajan Parikkalan kohdilla. 5 days ago · Alexander Stubb kertoi tiedotustilaisuudessa 25. joulukuuta kohteen olleen H-101-risteilyohjus. Ilmavoimat ampui keskiviikkona alas venä"
+        },
+        {
+          "title": "Ensin tuli venäläinen risteilyohjus, sitten lähestyi ...",
+          "url": "https://yle.fi/a/74-20264029",
+          "snippet": "5 days ago · Alexander Stubb kertoi tiedotustilaisuudessa 25. joulukuuta kohteen olleen H-101-risteilyohjus. Ilmavoimat ampui keskiviikkona alas venäläisen risteilyohjuksen Pyhäjärvellä. Valtiojohto ei näe merkkejä ohjuksen tahallisesta suuntaamisesta Suomeen, mutta asiantuntijat eivät sulje sitä pois."
+        },
+        {
+          "title": "Tällainen on alas ammuttu venäläinen KH-101 -risteilyohjus",
+          "url": "https://www.stara.fi/2026/12/25/tallainen-on-alas-ammuttu-venalainen-kh-101-risteilyohjus/",
+          "snippet": "6 days ago · Tasavallan presidentti Alexander Stubb ja pääministeri Petteri Orpo vahvistivat tänään joulupäivänä, että 23. joulukuuta kello 11.55 Suomessa alas ammuttu ilma-alus oli erittäin todennäköisesti venäläinen KH-101 -risteilyohjus."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 2, 3, 4 ja 5 tukevat väitettä siitä, että Suomen ilmavoimat ampuivat venäläisen risteilyohjuksen alas joulun alla (23.12.). Lähde 5 vahvistaa Petteri Orpon tiedon ohjukseen liittyen.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa, mutta se ei mainitse ohjuksen tarkkaa tyyppiä (KH-101) tai sijaintia (Pyhäjärvi), jotka esiintyvät lähteissä.\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy Orpon uudenvuoden tervehdykseen, kun taas lähteet kertovat teknisiä yksityiskohtia (F-18, AIM-120), ohjuksen reitistä (Parikkala) ja valtionjohdon arviosta siitä, ettei ohjus välttämättä ollut tahallinen.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään hyvin yhteneviä. Ne vahvistavat saman tapahtuman, päivämäärän (23.12.2026) ja ohjustyypin.\n5. **Yleisarvio:** Artikkeli vaikuttaa luotettavalta raportilta pääministerin puheesta. Se ei pyri olemaan tekninen raportti ohjusiskusta, vaan välittää poliittista viestintää, jonka taustalla oleva tapahtuma on vahvistettu useissa muissa lähteissä.\n\n*Huomio: Lähteissä mainittu vuosi 2026 viittaa siihen, että teksti on joko fiktiivistä tai tulevaisuuteen sijoitettua, mutta analyysi on tehty annettujen tekstien perusteella.*"
+    }
+  }
+}

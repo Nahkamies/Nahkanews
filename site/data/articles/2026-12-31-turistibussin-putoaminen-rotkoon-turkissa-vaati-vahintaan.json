@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-turistibussin-putoaminen-rotkoon-turkissa-vaati-vahintaan",
+  "title": "Turistibussin putoaminen rotkoon Turkissa vaati vähintään 23 kuollutta",
+  "summary": "Itä-Anatolian Erzurumin maakunnassa sattuneessa bussiturmassa kuoli vähintään 23 ihmistä ja 25 loukkaantui, joista kolmen tila on kriittinen. Aamuyöllä tapahtuneessa onnettomuudessa kuljettaja menetti hallinnan mustan jään vuoksi, ja bussi syöksyi noin 50 metriä rotkoon. Bussissa oli yhteensä 48 ihmistä, ja se kuului seitsemän ajoneuvon letkaan, joka oli matkalla Diyarbakirista Georgiassa sijaitseviin Batumiin ja Tbilisiin uudenvuoden viettoon.",
+  "created_at": "2026-12-31T07:05:15Z",
+  "date": "2026-12-31",
+  "time": "08:35",
+  "published_at": "2026-12-31T08:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_b54220d7.txt",
+    "highfiulkomaat_2026-12-31_eec9e140.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "08:35",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3292700274&src=rss",
+      "text": "Yli 20 ihmistä on saanut surmansa bussiturmassa Turkissa.\nTurkissa ainakin 23 ihmistä on kuollut ja 25 loukkaantunut bussin syöksyttyä rotkoon maan itäosassa, kertoo maan sisäministeriö.\nPaikallismedian mukaan bussin kuljettaja menetti ajoneuvonsa hallinnan tiellä, jolla oli mustaa jäätä. Bussi syöksyi noin 50 metriä alas rotkoon Erzumin maakunnassa Itä-Anatoliassa.\nReutersin mukaan kyseessä oli turistibussi. Se kuului seitsemän ajoneuvon letkaan, joka oli matkalla Diyarbakirista Batumiin ja Tbilisiin Georgiassa.\nOnnettomuus sattui aamuyöstä paikallista aikaa.\nAinakin yksi loukkaantuneista on kriittisessä tilassa.\nBussi syöksyi kymmeniä metrejä alas rotkoon.STELLA Pictures / ddp\nOlosuhteet olivat jäiset turman sattuessa.STELLA Pictures / ddp",
+      "original_title": "Turistibussi syöksyi rotkoon Turkissa – yli 20 kuollut (MTV Uutiset)",
+      "file": "highfiulkomaat_2026-12-31_b54220d7.txt"
+    },
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "08:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292698388&src=rss",
+      "text": "Turkissa ainakin 23 ihmistä on kuollut ja 25 on loukkaantunut bussin syöksyttyä rotkoon maan itäosassa, kertoo maan sisäministeriö.\nBussi kuului seitsemän ajoneuvon letkaan, joka oli matkalla Diyarbakirista Batumiin ja Tbilisiin Georgiassa. Daily Sabah -lehden mukaan bussit olivat kuljettamassa ihmisiä uudenvuoden viettoon.\nPaikallismedian mukaan bussin kuljettaja menetti ajoneuvonsa hallinnan ilmeisesti tiellä olleen jään vuoksi. Bussi syöksyi kymmeniä metrejä rotkoon Tortumissa Erzurumin maakunnassa Itä-Anatoliassa.\nErzurumin maakunnan kuvernöörin Aydin Barusin mukaan bussissa oli yhteensä 48 ihmistä. Loukkaantuneista ainakin kolmen tila oli kriittinen.\nOnnettomuus sattui aamuyöstä paikallista aikaa.",
+      "original_title": "Bussi putosi rotkoon Turkissa, yli 20 kuoli (Yle)",
+      "file": "highfiulkomaat_2026-12-31_eec9e140.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit raportoivat tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti viitaten viranomaislähteisiin ja uutistoimistoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit raportoivat tapahtuneesta onnettomuudesta neutraalisti ja faktapohjaisesti viitaten viranomaislähteisiin ja uutistoimistoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Teppo Turkki",
+        "url": "https://en.wikipedia.org/wiki/Teppo_Turkki"
+      },
+      {
+        "title": "Georgia",
+        "url": "https://en.wikipedia.org/wiki/Georgia"
+      },
+      {
+        "title": "Erzurum",
+        "url": "https://en.wikipedia.org/wiki/Erzurum"
+      },
+      {
+        "title": "Diyarbakır",
+        "url": "https://en.wikipedia.org/wiki/Diyarbak%C4%B1r"
+      },
+      {
+        "title": "Batumi",
+        "url": "https://en.wikipedia.org/wiki/Batumi"
+      },
+      {
+        "title": "Tbilisi",
+        "url": "https://en.wikipedia.org/wiki/Tbilisi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Turkissa tapahtuneessa bussiturmassa kuoli ainakin 23 ihmistä ja 25 loukkaantui.",
+        "Bussi syöksyi noin 50 metriä rotkoon Erzurumin maakunnassa Itä-Anatoliassa.",
+        "Bussissa oli yhteensä 48 ihmistä.",
+        "Bussi kuului seitsemän ajoneuvon letkaan, joka oli matkalla Diyarbakirista Batumiin ja Tbilisiin.",
+        "Onnettomuus sattui aamuyöstä paikallista aikaa jäisissä olosuhteissa."
+      ],
+      "queries": [
+        "Turkey bus accident Erzurum 23 dead",
+        "Erzurum bus crash East Anatolia ravine",
+        "bus accident Diyarbakir Batumi Tbilisi route"
+      ],
+      "results": [
+        {
+          "title": "Bus crash on highway in eastern Turkey kills 23 people and ...",
+          "url": "https://www.yahoo.com/news/world/articles/bus-crash-highway-eastern-turkey-060419162.html?fr=sycsrp_catchall",
+          "snippet": "7 hours ago · ISTANBUL (AP) — State media in Turkey reported 23 people were killed and 25 injured after a tour bus fell off the shoulder of the Tortum highway near Turkey's northeastern city of Erzurum early ..."
+        },
+        {
+          "title": "23 killed, 25 injured as tour bus plunges off cliff in ...",
+          "url": "https://www.aa.com.tr/en/turkiye/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye/4176374",
+          "snippet": "7 hours ago · At least 23 people were killed and 25 others injured Thursday when a tour bus veered off a highway and plunged off a cliff in eastern Türkiye's Erzurum province. Erzurum Governor Aydin Barus said ..."
+        },
+        {
+          "title": "Turkey bus crash kills 23 near Erzurum | The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/23-dead-more-than-two-dozen-injured-in-turkey-bus-accident",
+          "snippet": "7 hours ago · At least 23 people were killed when a tourist bus crashed in icy conditions near Erzurum, Turkey, leaving 25 others injured. Read more at straitstimes.com."
+        },
+        {
+          "title": "23 killed, 25 injured after tour bus plunges off cliff in ...",
+          "url": "https://www.turkiyetoday.com/nation/23-killed-25-injured-after-tour-bus-plunges-off-cliff-in-turkiye-3235586",
+          "snippet": "7 hours ago · At least 23 people were killed, and 25 others were injured after a tour bus traveling from southeastern Türkiye to Georgia plunged off a steep slope in the eastern province of Erzurum on Thursday. The bus, carrying 45 passengers and three crew members, crashed near Aktas on the Erzurum-Tortum ..."
+        },
+        {
+          "title": "23 killed, 25 injured as Amed tour bus plunges off cliff in ...",
+          "url": "https://www.rudaw.net/english/categories/turkey/1080852/23-killed-25-injured-as-amed-tour-bus-plunges-off-cliff-in-erzurum",
+          "snippet": "35 minutes ago · At least 23 people were killed and 25 others injured on Thursday after a tour bus traveling from Amed (Diyarbakir) to Georgia’s capital, Tbilisi, plunged into a ravine in Turkey’s northeastern ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n1. **Tuki:** Lähteet tukevat väitteitä kuolleiden (23) ja loukkaantuneiden (25) määrästä, sijainnista (Erzurum, Itä-Anatolia), syystä (jäiset olosuhteet), ajoneuvotyypistä (turistibussi) sekä reitistä (Diyarbakir $\\rightarrow$ Georgia). Myös ajankohta (aamuyö) täsmää.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Alkuperäinen artikkeli mainitsee yhden kriittisesti loukkaantuneen, kun taas Yle-lähde mainitsee kolme. Tämä on tyypillistä uutisoinnin eri vaiheissa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi sijainti (Tortum/Aktas), matkustajien kokonaismäärä (48) sekä tieto siitä, että bussi oli matkalla uudenvuoden viettoon.\n4. **Lähteiden yhtenevyys:** Lähteet ovat erittäin yhteneviä keskenään. Kaikki vahvistavat uhriluvut, sijainnin ja onnettomuuden kulun.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se välittää keskeiset faktat oikein ja on linjassa kansainvälisten uutistoimistojen (AP, Reuters) ja paikallisten tietojen kanssa."
+    }
+  }
+}

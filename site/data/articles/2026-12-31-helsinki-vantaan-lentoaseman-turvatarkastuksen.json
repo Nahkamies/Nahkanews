@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-helsinki-vantaan-lentoaseman-turvatarkastuksen",
+  "title": "Helsinki-Vantaan lentoaseman turvatarkastuksen jonotilanteen voi tarkistaa Finavian verkkosivuilta",
+  "summary": "Finavia tarjoaa matkustajille palvelun, jonka avulla Helsinki-Vantaan turvatarkastuksen arvioidun jonotusajan voi tarkistaa etukäteen. Verkkosivuilta on saatavilla 12 tunnin ennuste, joka auttaa matkailijoita suunnittelemaan kotoa lähtöaikaa ja varautumaan mahdollisiin ruuhkiin. Finavia muistuttaa kuitenkin, että vaikka jonot olisivat lyhyet, lentoasemalle on varattava riittävästi aikaa myös lähtöselvitykseen, matkatavaroiden luovutukseen ja siirtymiseen portille lentoyhtiön suositusten mukaisesti.",
+  "created_at": "2026-12-31T07:03:42Z",
+  "date": "2026-12-31",
+  "time": "08:40",
+  "published_at": "2026-12-31T08:40:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-31_76d18294.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-31",
+      "time": "08:40",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3292701819&src=rss",
+      "text": "Tiesitkö, että Helsinki-Vantaan turvatarkastuksen jonotilanteen voi tarkistaa jo ennen kotoa lähtemistä?\nLentoasemalle ei välttämättä haluaisi saapua tuntikausia ennen lennon lähtöä, mutta toisaalta pitkät jonot ja kiire lähtöportille voivat aiheuttaa turhaa stressiä.\nHelsinki-Vantaalta lentäville on tarjolla kätevä palvelu, josta ei suinkaan jokainen matkailija ole tietoinen.\nTurvatarkastuksen arvioidun jonotusajan voi nimittäin tarkistaa jo ennen lentoasemalle saapumista.\nJonotusajoista on saatavilla 12 tunnin ennuste\nFinavian verkkosivuilta löytyy palvelu, josta voi tarkistaa Helsinki-Vantaan turvatarkastuksen jonotusaikaennusteen seuraavalle 12 tunnille.\nPalvelua kannattaa hyödyntää esimerkiksi silloin, kun suunnittelet, mihin aikaan sinun olisi hyvä lähteä kotoa kohti lentoasemaa.\nJos ennusteen perusteella turvatarkastuksessa on odotettavissa tavallista pidempiä jonoja oman lentosi lähtöpäivänä, osaat varautua niihin etukäteen.\nTurvatarkastuksen jonotusennusteeseen pääset tutustumaan Finavian verkkosivuilla.\nHuomioi myös muut lentoasemalla aikaa vievät asiat\nVaikka turvatarkastuksen ennustettu jonotusaika olisi vain muutamia minuutteja, ei lentoasemalle saapumista kannata jättää viime tinkaan.\nAikaa voi kulua myös lähtöselvitykseen, ruumaan menevien matkatavaroiden luovuttamiseen ja lähtöportille siirtymiseen.\nKannattaa aina noudattaa oman lentoyhtiön antamia suosituksia lentoasemalle saapumisesta. Lähtöselvitysten aukioloajoissa on lentoyhtiökohtaisia eroja, ja myös matkakohde vaikuttaa siihen, kuinka paljon aikaa lentoasemalle on hyvä varata.\nTurvatarkastuksen jonotusennuste on kuitenkin kätevä apuväline, jonka olemassaolo kannattaa pitää mielessä seuraavalle lomamatkalle lähtiessä.\nLähde: Finavia",
+      "original_title": "Tiesitkö, että Helsinki-Vantaan turvatarkastuksen jonotilanteen voi tarkistaa jo ennen kotoa lähtemistä? (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-31_76d18294.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen palveluohje, joka välittää Finavian tarjoamaa tietoa ilman toimittajan omaa tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen palveluohje, joka välittää Finavian tarjoamaa tietoa ilman toimittajan omaa tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsinki Airport",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Airport"
+      },
+      {
+        "title": "Finavia",
+        "url": "https://en.wikipedia.org/wiki/Finavia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsinki-Vantaan turvatarkastuksen arvioidun jonotusajan voi tarkistaa ennen lentoasemalle saapumista.",
+        "Finavian verkkosivuilla on palvelu, josta voi tarkistaa turvatarkastuksen jonotusaikaennusteen.",
+        "Jonotusajoista on saatavilla 12 tunnin ennuste."
+      ],
+      "queries": [
+        "Helsinki-Vantaa security check estimated waiting time",
+        "Finavia security check queue forecast service",
+        "Helsinki airport security queue 12 hour forecast"
+      ],
+      "results": [
+        {
+          "title": "Predicted queue time for security control | Finavia",
+          "url": "https://www.finavia.fi/en/airports/helsinki-airport/airport/predicted-queue-time",
+          "snippet": "7 hours ago · Check the estimated waiting time for security control at Helsinki Airport below."
+        },
+        {
+          "title": "HEL Wait Times Today – Helsinki Airport Security & Passport",
+          "url": "https://flightqueue.com/airport/HEL",
+          "snippet": "1 day ago · Official live HEL security and passport control waits, updated every 5 minutes. Terminal-by-terminal queues and the best time to arrive in Helsinki today."
+        },
+        {
+          "title": "Helsinki-Vantaa Airport Security Wait Times Now · Lufthaven",
+          "url": "https://lufthaven.app/tsa-wait-times/helsinki-vantaa-airport-security-wait-times",
+          "snippet": "2 days ago · Helsinki-Vantaa security right now: about 10 minutes. Each checkpoint's wait and the typical wait by hour at Helsinki-Vantaa (HEL)."
+        },
+        {
+          "title": "Helsinki Airport Security Wait Time — Queue Now",
+          "url": "https://helsinkiairport.taxi/tools/queue",
+          "snippet": "Helsinki Airport security wait time right now: the typical queue by time of day, the next 8 hours and departures. Plan when to leave for your flight."
+        },
+        {
+          "title": "Helsinki Airport Security Wait Times Today (HEL)",
+          "url": "https://flightqueue.com/helsinki-vantaa-airport-security-wait-times",
+          "snippet": "The average security wait time at Helsinki Airport (HEL) is approximately 0 minutes. During peak hours (typically 5-8 AM and 4-7 PM), wait times can be 0 minutes or longer."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tuki:** Lähteet vahvistavat, että Helsinki-Vantaan turvatarkastuksen jonotusaikoja voi tarkistaa etukäteen ja että Finavia tarjoaa tällaisen palvelun.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää ennusteen kattavan 12 tuntia. Lähde 4 mainitsee vain 8 tunnin ennusteen. Muut lähteet eivät tarkenna ennusteen kestoa, vaan keskittyvät reaaliaikaiseen tilanteeseen.\n3. **Puutteet:** Lähteet mainitsevat myös passintarkastuksen jonot (Lähde 2) sekä tarkemmat ruuhka-ajat (Lähde 5), joita alkuperäisessä artikkelissa ei mainita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä: kaikki vahvistavat jonotusajan seurannan mahdollisuuden. Ne eroavat kuitenkin siinä, tarjoavatko ne reaaliaikaista tietoa (Lähde 2) vai ennusteita (Lähde 4).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se antaa oikeaa ja hyödyllistä tietoa Finavian palvelusta ja muistuttaa järkevästi huomioimaan muutkin aikaa vievät vaiheet. Ainoa epävarmuustekijä on ennusteen tarkka kesto (12 vs 8 tuntia), mikä on vähäinen yksityiskohta."
+    }
+  }
+}

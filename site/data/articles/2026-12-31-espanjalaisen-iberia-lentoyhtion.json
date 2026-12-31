@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-espanjalaisen-iberia-lentoyhtion",
+  "title": "Espanjalaisen Iberia-lentoyhtiön matkatavarajärjestelmästä vuoti asiakkaiden henkilö- ja matkustustietoja",
+  "summary": "Espanjalainen Iberia-lentoyhtiö ilmoitti jouluaattona tietovuodosta, jossa ulkopuolinen pääsi luvatta järjestelmään, jota käytetään kadonneiden matkatavaroiden käsittelyyn. Vuotaneisiin tietoihin kuului matkustajien nimiä, sähköpostiosoitteita, puhelinnumeroita sekä matkalaukkujen toimitusosoitteita, lentoreittejä ja lippunumeroita. Yhtiön mukaan tapaus koskee vain pientä osaa asiakkaista, ja maksukorttien tiedot tai salasanat eivät paljastuneet. Iberia varoittaa asiakkaitaan tietojenkalastelusta, sillä vuotaneiden tarkkojen matkustustietojen avulla huijaukset voivat vaikuttaa uskottavilta. Yhtiö on ilmoittanut asiasta tietosuojaviranomaiselle ja tiukentanut järjestelmänsä käyttöoikeuksien valvontaa.",
+  "created_at": "2026-12-31T07:06:19Z",
+  "date": "2026-12-31",
+  "time": "08:31",
+  "published_at": "2026-12-31T08:31:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-31_da3584d8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-31",
+      "time": "08:31",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3292700454&src=rss",
+      "text": "Lentoyhtiö alkoi lähettää varoituksia jouluaattona – myös kadonneiden matkalaukkujen toimitusosoitteita vuoti\nKun matkalaukku jää lennolta, matkustaja kertoo lentoyhtiölle yleensä osoitteen, johon laukun voi tuoda sen löydyttyä. Espanjalaisen Iberian asiakkailta juuri näitä osoitteita on päätynyt ulkopuolisen tietoon.\nEuronewsin mukaan ulkopuolinen pääsi luvatta järjestelmään, jossa Iberia käsittelee kadonneita matkatavaroita koskevia ilmoituksia. Yhtiö alkoi jouluaattona lähettää sähköpostia matkustajille, joiden tietoja on saattanut paljastua.\nMyös lentoreitti ja lipun numero paljastuivat\nToimitusosoitteiden lisäksi järjestelmästä vuoti matkustajien nimiä, sähköpostiosoitteita ja puhelinnumeroita. Tietoihin sisältyi myös matkustajatunnuksia, lentolippujen numeroita, matkatavaratunnisteita sekä lentojen lähtö- ja määräpaikkoja.\nIberian mukaan tapaus koskee hyvin pientä osaa sen asiakkaista. Yhtiö ei kertonut tarkkaa lukumäärää. Sen tämänhetkisten tietojen mukaan kirjautumistiedot, salasanat ja maksukorttien tiedot säilyivät turvassa.\nOikea lipun numero voi hämätä\nIberia varoittaa matkustajia tietojenkalastelusta. Jos laukkuaan odottava saa viestin, jossa mainitaan sekä oikea lentoreitti että lipun numero, viesti voi vaikuttaa hyvinkin uskottavalta. Molemmat tiedot ovat kuitenkin voineet päätyä myös huijarin käsiin.\nYhtiö kehottaa tarkistamaan sen nimissä saapuvien viestien lähettäjän. Iberia kertoo tiukentavansa matkatavarajärjestelmän käyttöoikeuksien valvontaa ja ilmoittaneensa tapauksesta tietosuojaviranomaiselle.\nLähde · Euronews",
+      "original_title": "Lentoyhtiö alkoi lähettää varoituksia jouluaattona – myös kadonneiden matkalaukkujen toimitusosoitteita vuoti (Viikonloppu.com)",
+      "file": "highfiviihde_2026-12-31_da3584d8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tietovuodosta, joka perustuu suoraan lähteeseen ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tietovuodosta, joka perustuu suoraan lähteeseen ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Iberian Peninsula",
+        "url": "https://en.wikipedia.org/wiki/Iberian_Peninsula"
+      },
+      {
+        "title": "Euronews",
+        "url": "https://en.wikipedia.org/wiki/Euronews"
+      },
+      {
+        "title": "Pornography",
+        "url": "https://en.wikipedia.org/wiki/Pornography"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ulkopuolinen pääsi luvatta Iberia-lentoyhtiön kadonneita matkatavaroita koskevaan järjestelmään.",
+        "Vuotaneisiin tietoihin kuului matkustajien nimiä, sähköpostiosoitteita, puhelinnumeroita, toimitusosoitteita, matkustajatunnuksia, lippunumeroita, matkatavaratunnisteita sekä lentojen lähtö- ja määräpaikkoja.",
+        "Iberia alkoi lähettää varoituksia tietovuodosta asiakkaille jouluaattona.",
+        "Iberian mukaan tietovuoto koskee vain pientä osaa asiakkaista, ja kirjautumistiedot, salasanat sekä maksukorttitiedot säilyivät turvassa.",
+        "Iberia on ilmoittanut tapauksesta tietosuojaviranomaiselle."
+      ],
+      "queries": [
+        "Iberia Airlines lost luggage system data breach",
+        "Iberia Airlines data breach leaked passenger information",
+        "Iberia Airlines data breach notification December 24",
+        "Iberia Airlines data breach affected customers scope",
+        "Iberia Airlines data breach data protection authority report"
+      ],
+      "results": [
+        {
+          "title": "Iberia cyberattack exposes passenger data in lost luggage ...",
+          "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
+          "snippet": "6 days ago · The cyberattack on Iberia has exposed phone numbers, ticket numbers and baggage delivery addresses of some passengers. The airline says no passwords or payment cards were compromised."
+        },
+        {
+          "title": "Iberia Data Breach: Lost Luggage Details Exposed, What to Do",
+          "url": "https://twoscotsabroad.com/iberia-lost-luggage-data-breach/",
+          "snippet": "5 days ago · Iberia has confirmed that hackers got into the system it uses to handle lost and delayed luggage, exposing names, contact details, booking references, flight routes, bag tag numbers and delivery addresses of passengers who filed a missing bag claim."
+        },
+        {
+          "title": "Iberia discloses passenger data breach in lost-luggage system",
+          "url": "https://antigua.news/2026/12/25/iberia-cyberattack-lost-luggage-passenger-data",
+          "snippet": "6 days ago · Spanish airline Iberia has disclosed a cyberattack affecting a third-party system used to handle lost baggage, saying personal information belonging to a limited group of customers was exposed."
+        },
+        {
+          "title": "Iberia says attackers reached its lost baggage system and…",
+          "url": "https://theartofservice.com/72-hours/incidents/es-iberia-lost-baggage-system-passenger-data-2026-12",
+          "snippet": "6 days ago · Spanish airline Iberia told some passengers by email that an unauthorized party accessed the system it uses to manage claims for lost baggage. Iberia placed the intrusion on 19 December 2026 and began emailing potentially affected customers on 24 December, Christmas Eve."
+        },
+        {
+          "title": "Iberia breach exposes passenger data through its lost-luggage ...",
+          "url": "https://thenextweb.com/news/iberia-data-breach-lost-luggage-system",
+          "snippet": "4 days ago · Spanish airline Iberia has told customers that someone broke into its lost-luggage system, and that their personal data may have leaked, EFE reported on Friday. The data includes names,..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat lähes kaikkia artikkelin väitteitä: kyseessä oli Iberian matkatavarajärjestelmän tietomurto, josta vuoti nimiä, yhteystietoja, osoitteita, lippunumeroita, lentoreittejä ja matkatavaratunnisteita. Myös tieto siitä, että salasanat ja maksutiedot säilyivät turvassa sekä että varoitukset lähetettiin jouluaattona, on vahvistettu.\n2. **Ristiriidat:** Artikkelissa ei ole merkittäviä ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse, että kyseessä oli kolmannen osapuolen järjestelmä (Lähde 3) tai että murto tapahtui 19. joulukuuta (Lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat samat perustiedot tapahtumasta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä Euronewsin raportoinnista ja vastaa täysin muiden lähteiden antamaa tietoa."
+    }
+  }
+}
