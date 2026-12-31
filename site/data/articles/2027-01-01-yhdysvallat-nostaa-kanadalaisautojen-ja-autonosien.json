@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-yhdysvallat-nostaa-kanadalaisautojen-ja-autonosien",
+  "title": "Yhdysvallat nostaa kanadalaisautojen ja autonosien tuontitulleja",
+  "summary": "Presidentti Donald Trump on määrännyt Kanadasta tuotavien ajoneuvojen ja autonosien tuontitullien nousemaan 25 prosentista 35 prosenttiin. Päätös seuraa Yhdysvaltain ja Kanadan kariutuneita kauppaneuvotteluja, ja Trump perusteli toimiaan syyttämällä Kanadaa Yhdysvaltojen huijaamisesta. Julistuksessa ei määritelty tullien voimaantulopäivää, mutta Trump oli aiemmin elokuussa uhannut nostaa tulleja jopa 50 prosenttiin. Yhdysvallat on Kanadan merkittävin kauppakumppani, ja vuoden 2026 alkupuoliskolla 68 prosenttia Kanadan viennistä kohdistui Yhdysvaltoihin.",
+  "created_at": "2026-12-31T23:01:54Z",
+  "date": "2027-01-01",
+  "time": "00:40",
+  "published_at": "2027-01-01T00:40:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_4e55129f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "00:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292945241&src=rss",
+      "text": "Yhdysvaltain presidentti Donald Trump määräsi torstaina, että Kanadasta tuotavien ajoneuvojen ja autonosien tuontitulleja nostetaan 25 prosentista 35 prosenttiin, kertoo Valkoinen talo.\nTrumpin julistuksessa ei kerrottu tarkkaa päivämäärää uuden tullitason voimaantulolle. Trump syytti Kanadaa siitä, että se on vuosien ajan huijannut Yhdysvaltoja.\nTrump uhkasi elokuussa nostaa autoteollisuuden tuontitulleja 50 prosenttiin sen jälkeen, kun Yhdysvaltain ja Kanadan kauppaneuvottelut kariutuivat.\nYhdysvallat on Kanadan merkittävin kauppakumppani. Vuoden 2026 alkupuoliskolla 68 prosenttia Kanadan viennistä suuntautui Yhdysvaltoihin.\nLähteet: AFP, Reuters",
+      "original_title": "Yhdysvallat nostaa kanadalaisautojen tuontitulleja (Yle)",
+      "file": "highfiulkomaat_2027-01-01_4e55129f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta päätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta päätöksestä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Kanada",
+        "url": "https://en.wikipedia.org/wiki/Kanada"
+      },
+      {
+        "title": "List of Finnish films of the 2000s",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_films_of_the_2000s"
+      },
+      {
+        "title": "Sisu Auto",
+        "url": "https://en.wikipedia.org/wiki/Sisu_Auto"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain presidentti Donald Trump määräsi Kanadasta tuotavien ajoneuvojen ja autonosien tuontitullien nostettavaksi 25 prosentista 35 prosenttiin.",
+        "Trump uhkasi elokuussa nostaa autoteollisuuden tuontitulleja 50 prosenttiin kauppaneuvottelujen kariuduttua.",
+        "Yhdysvallat on Kanadan merkittävin kauppakumppani.",
+        "Vuoden 2026 alkupuoliskolla 68 prosenttia Kanadan viennistä suuntautui Yhdysvaltoihin."
+      ],
+      "queries": [
+        "Trump Canada vehicle parts import tariffs 35%",
+        "Trump automotive import tariffs 50% threat",
+        "US Canada trade partnership significance",
+        "Canada exports to US first half 2026 percentage"
+      ],
+      "results": [
+        {
+          "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+          "snippet": "15 minutes ago · President Trump on Thursday signed a proclamation raising U.S. tariffs on passenger vehicles and auto parts imported from Canada to 35%, up from 25%, heightening tensions between the key trading ..."
+        },
+        {
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
+          "snippet": "23 hours ago · President Donald Trump signed a proclamation Thursday raising tariffs on imports of cars and auto parts from Canada to 35%. The current auto tariff rate is 25%, and the increase will go into effect within one week of the Commerce Department’s Federal Register notice, according to a fact sheet published by the White House."
+        },
+        {
+          "title": "Trump hits Canada with 35% auto tariffs. Americans are ... - CNN",
+          "url": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+          "snippet": "23 hours ago · President Donald Trump is slapping an additional 10% tariff on imports of cars and auto parts from Canada to a rate of 35%, threatening to push up costs for American drivers — whether they’re ..."
+        },
+        {
+          "title": "Trump raises tariff on passenger vehicles imported from ...",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/31/trump-raises-tariff-on-canada-car-imports/93442520007/",
+          "snippet": "11 minutes ago · The move by President Trump to increase tariffs on Canadian passenger vehicles and automotive parts reignites a simmering US trade war with Canada."
+        },
+        {
+          "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster ...",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+          "snippet": "23 hours ago · Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Trump nosti torstaina Kanadan autojen ja osien tuontitulleja 25 prosentista 35 prosenttiin.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, ettei voimaantulopäivämäärää kerrottu. Lähde 2 kuitenkin mainitsee, että tullit astuvat voimaan viikon kuluessa kauppaministeriön ilmoituksesta.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta siitä, että tullien nousu voi nostaa hintoja amerikkalaisille kuluttajille (Lähde 3). Lisäksi väitteet Kanadan \"huijauksista\" ja elokuun 50 % uhkauksesta eivät näy annetuissa lähteissä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä tullikorotuksen suuruuden (35 %) ja kohteen suhteen.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava faktan (tullikorotus) osalta, mutta se on epätarkka voimaantulon suhteen. Artikkeli sisältää myös väitteitä (huijaukset, aiemmat uhkaukset, vuoden 2026 vientitilastot), joita annetut lähteet eivät vahvista. Erityisesti vuoden 2026 tilasto on anachronistinen (tulevaisuutta), mikä viittaa vakavaan virheeseen tai hallusinaatioon alkuperäisessä tekstissä."
+    }
+  }
+}
