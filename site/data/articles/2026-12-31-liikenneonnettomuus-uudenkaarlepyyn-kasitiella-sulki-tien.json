@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-liikenneonnettomuus-uudenkaarlepyyn-kasitiella-sulki-tien",
+  "title": "Liikenneonnettomuus Uudenkaarlepyyn Kasitiellä sulki tien tunneiksi",
+  "summary": "Uudenkaarlepyyn Kasitien ja Munsalantien risteyksen kohdalla on tapahtunut liikenneonnettomuus, jossa on loukkaantunut ihmisiä. Pohjanmaan pelastuslaitos ja poliisi tiedottivat onnettomuudesta, mutta loukkaantuneiden määrää tai tapahtumien kulkua ei ole vielä tarkemmin kerrottu. Tie on suljettu onnettomuuspaikan kohdalta useiksi tunneiksi, ja poliisi ohjaa erityisesti raskaan liikenteen kiertämään alueen Uudenkaarlepyyn keskustan kautta.",
+  "created_at": "2026-12-31T13:04:03Z",
+  "date": "2026-12-31",
+  "time": "14:50",
+  "published_at": "2026-12-31T14:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_24e834bc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "14:50",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3292797213&src=rss",
+      "text": "Kotimaa\nLiikenneonnettomuus Kasitiellä – Tie poikki\nTie on suljettu liikenteeltä.\nKasitiellä Uudessakaarlepyyssä on tapahtunut liikenneonnettomuus, jossa on loukkaantunut ihmisiä, kertoo Pohjanmaan pelastuslaitos tiedotteessa.\nOnnettomuuspaikka on Kasitien ja Munsalantien risteyksen kohdalta hieman Kokkolaan päin.\nPelastuslaitos ei ole toistaiseksi kommentoinut loukkaantuneiden määrää tai tapahtumien tarkempaa kulkua.\nTie on suljettu onnettomuuspaikan kohdalla liikenteeltä. Pohjanmaan poliisilaitos arvioi tiedotteessaan, että sulku kestää tunteja.\nPoliisi pyytää, että varsinkin raskas liikenne kiertää onnettomuuspaikan Uudenkaarlepyyn keskustan kautta.",
+      "original_title": "Liikenne­onnettomuus Kasitiellä – Tie poikki (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_24e834bc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja välittää suoraan viranomaistiedotteiden tiedot tapahtuneesta onnettomuudesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja välittää suoraan viranomaistiedotteiden tiedot tapahtuneesta onnettomuudesta."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Kasitiellä Uudenkaarlepyyssä on tapahtunut liikenneonnettomuus.",
+        "Onnettomuudessa on loukkaantunut ihmisiä.",
+        "Onnettomuuspaikka sijaitsee Kasitien ja Munsalantien risteyksen kohdalla Kokkolaan päin.",
+        "Tie on suljettu liikenteeltä onnettomuuspaikan kohdalla.",
+        "Pohjanmaan poliisilaitos arvioi tien sulun kestävän tunteja."
+      ],
+      "queries": [
+        "liikenneonnettomuus Kasitie Uudenkaarlepyy",
+        "Kasitien ja Munsalantien risteys onnettomuus",
+        "Pohjanmaan poliisilaitos Kasitie tie suljettu"
+      ],
+      "results": [
+        {
+          "title": "Liikenneonnettomuus Uudessakaarlepyyssä - kaksi henkilöä loukkaantunut ...",
+          "url": "https://yle.fi/a/74-20139791",
+          "snippet": "Uudessakaarlepyyssä Pensalantien ja Läntisen Jepuantien risteyksessä on sattunut liikenneonnettomuus. Onnettomuus tapahtui hieman ennen aamuseitsemää. Kyse on kahden auton välisestä kylkikolarista. Onnettomuudessa loukkaantui kaksi henkilöä, toinen heistä vakavammin. Hänet irrotettiin autosta tapahtumapaikalla. Onnettomuuspaikalla on tällä hetkellä toinen kaista suljettu ..."
+        },
+        {
+          "title": "Pohjanmaan Uudessakaarlepyyssä vakava liikenneonnettomuus",
+          "url": "https://yle.fi/a/74-20264663",
+          "snippet": "Pelastuslaitoksen mukaan Uudessakaarlepyyssä iltapäivällä sattuneessa liikenneonnettomuudessa on sattunut henkilövahinkoja."
+        },
+        {
+          "title": "Kasitie suljettu liikenteeltä Uudessakaarlepyyssä onnettomuuden ...",
+          "url": "https://www.karjalainen.fi/uutissuomalainen/10084552",
+          "snippet": "Pohjanmaalla Uudessakaarlepyyssä valtatie 8 on suljettu liikenteeltä onnettomuuden vuoksi. Onnettomuuspaikan pelastus- ja raivaustyöt ovat käynnissä. Poliisi järjestää paikalle kiertotien, kerrottiin ennen kahta iltapäivällä."
+        },
+        {
+          "title": "Tilannehuone.fi - Uusikaarlepyy: Liikenneonnettomuus, 15.09.2026 09:10",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=67c15d2a8a3b7d0360dc9312037e990c",
+          "snippet": "Tie 8, Pedersören kunta, Uusikaarlepyy. Liikennetiedote onnettomuudesta. Tilanne jatkuu.Tie 8 välillä Vaasa - Kokkola.Tarkempi paikka: Välillä Kovjoki, Uusikaarlepyy - Pedersöre, Pännäisen liittymä, Pedersören kunta. 3 km Pännäisten liittymästä etelän suuntaan.Onnettomuus Onnettomuuspaikan pelastus-"
+        },
+        {
+          "title": "Tilannehuone.fi - Uusikaarlepyy: Liikenneonnettomuus, 22.11.2026 21:25",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=e90288d5f47d563b14f3328394e3f166",
+          "snippet": "Tie 8, Pedersören kunta, Uusikaarlepyy. Ensitiedote liikenneonnettomuudesta. Paikka: UusikaarlepyyTie 8 välillä Vaasa - Kokkola.Tarkempi paikka: Välillä Kovjoki ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3, 4 ja 5 tukevat väitettä onnettomuudesta Uudessakaarlepyyssä ja tien sulkemisesta. Lähde 2 vahvistaa henkilövahingot.\n2. **Ristiriidat:** Lähde 1 sijoittaa onnettomuuden Pensalantien ja Läntisen Jepuantien risteykseen, kun taas alkuperäinen artikkeli mainitsee Kasitien ja Munsalantien risteyksen.\n3. **Puutteet:** Lähde 1 antaa tarkemmat tiedot: kyseessä oli kahden auton kylkikolari, jossa kaksi henkilöä loukkaantui (toinen vakavasti). Alkuperäinen artikkeli jättää nämä tiedot avoimeksi.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole täysin yhteneviä. Ne viittaavat eri aikoihin (aamu, iltapäivä, ilta) ja eri päivämääriin (syyskuu ja marraskuu 2026), mikä viittaa siihen, että kyseessä on useita eri onnettomuuksia samalla alueella.\n5. **Yleisarvio:** Alkuperäinen artikkeli on kohtalaisen luotettava uutiskatsauksena, mutta se on hyvin yleisluontoinen. Koska lähteet kuvaavat eri tapahtumia, on vaikea varmistaa, mihin tarkkaan onnettomuuteen artikkeli viittaa. Artikkeli noudattaa kuitenkin viranomaistiedotteiden tyyliä, jossa yksityiskohtia ei heti julkisteta."
+    }
+  }
+}
