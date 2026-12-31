@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto",
+  "title": "Kelan sisäiseen tietojärjestelmään tehty tietomurto paljasti työntekijöiden tietoja",
+  "summary": "Kelan sisäiseen tietojärjestelmään on tehty murto, jonka seurauksena noin 8 000 työntekijän nimiä ja sähköpostiosoitteita on voinut päätyä ulkopuolisten haltuun. Kela vahvistaa, ettei murron kohteena olleessa palvelussa ollut asiakastietoja eikä työntekijöiden salasanoja. Kela pitää tapahtunutta vakavana ja on tehnyt asiasta rikosilmoituksen sekä ilmoituksen tietosuojavaltuutetulle.",
+  "created_at": "2026-12-31T16:03:58Z",
+  "date": "2026-12-31",
+  "time": "17:36",
+  "published_at": "2026-12-31T17:36:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_3378159b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "17:36",
+      "url": "https://high.fi/rd.cfm?rid=1583&sid=3292840352&src=rss",
+      "text": "Kotimaa\n31.12.2026 15:36 ・ Päivitetty: 31.12.2026 15:36\nKelan henkilökunnan tietoja päätyi verkkovarkaille\nKela ilmoittaa, että sen sisäiseen tietojärjestelmään on tehty murto, jonka seurauksena henkilökunnan tietoja on voinut päätyä ulkopuolisten haltuun.\nKela kertoo, että tietomurron kohteena olevassa palvelussa ei ole Kelan asiakkaiden vaan ainoastaan työntekijöiden tietoja.\nMurron kohteeksi joutuneessa järjestelmässä on noin 8 000 Kelan työntekijän tiedot, muun muassa ihmisten nimiä ja sähköpostiosoitteita, muttei esimerkiksi salasanoja.\nKela sanoo pitävänsä tapahtunutta vakavana.\nKela on tehnyt tietomurrosta rikosilmoituksen ja ilmoituksen tietosuojavaltuutetulle.\nKommentit\nArtikkeleita voi kommentoida yhden vuorokauden ajan julkaisuhetkestä. Kirjoita asiallisesti ja muita kunnioittaen. Ylläpito pidättää oikeuden poistaa sopimattomat viestit ja estää kirjoittajaa kommentoimasta.",
+      "original_title": "Kelan henkilökunnan tietoja päätyi verkkovarkaille (Demokraatti.fi)",
+      "file": "highfikotimaa_2026-12-31_3378159b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportointi tapahtuneesta tietomurrosta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportointi tapahtuneesta tietomurrosta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Extortion",
+        "url": "https://en.wikipedia.org/wiki/Extortion"
+      },
+      {
+        "title": "Unstructured data",
+        "url": "https://en.wikipedia.org/wiki/Unstructured_data"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kelan sisäiseen tietojärjestelmään on tehty murto.",
+        "Tietomurron kohteena olleessa palvelussa oli vain Kelan työntekijöiden, ei asiakkaiden tietoja.",
+        "Järjestelmässä oli noin 8 000 työntekijän tiedot, kuten nimiä ja sähköpostiosoitteita.",
+        "Järjestelmästä ei päätynyt ulkopuolisten haltuun salasanoja.",
+        "Kela on tehnyt tietomurrosta rikosilmoituksen ja ilmoituksen tietosuojavaltuutetulle."
+      ],
+      "queries": [
+        "Kela tietomurto sisäinen tietojärjestelmä",
+        "Kela tietomurto työntekijöiden tiedot",
+        "Kela tietomurto 8000 työntekijää",
+        "Kela tietomurto rikosilmoitus tietosuojavaltuutettu"
+      ],
+      "results": [
+        {
+          "title": "Kelan sisäiseen järjestelmään on tehty tietomurto | Uutisia ...",
+          "url": "https://yle.fi/a/74-20264703",
+          "snippet": "16 hours ago · Kela tiedottaa, että sen sisäiseen tietojärjestelmään on tehty tietomurto. Tietomurron seurauksena henkilökunnan tietoja on vaarantunut ja niitä on voinut vuotaa ulkopuoliselle taholle. Kelan mukaan tällaisia tietoja ovat muun muassa henkilöstön nimet ja työsähköpostiosoitteet. Tietomurto koskee noin 8 000 Kelan työntekijän tietoja. – Kyseessä on nimenomaan henkilöstön ..."
+        },
+        {
+          "title": "Kelan sisäiseen tietojärjestelmään tehty tietomurto ...",
+          "url": "https://www.kela.fi/ajankohtaista/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto-henkiloston-tietoja-vaarantunut",
+          "snippet": "Kelan sisäiseen tietojärjestelmään on kohdistunut tietomurto, jonka seurauksena henkilökunnan tietoja on vaarantunut ja tietoja on voinut vuotaa ulkopuoliselle taholle. Tietomurron kohteena olevassa palvelussa ei ole Kelan asiakkaiden tietoja."
+        },
+        {
+          "title": "Kela on joutunut tietomurron kohteeksi | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/kelan-sisaiseen-jarjestelmaan-tehtiin-tietomurto/9441472",
+          "snippet": "16 hours ago · Kela on joutunut tietomurron kohteeksi. Kela ilmoittaa, että sen sisäiseen tietojärjestelmään on tehty tietomurto, jonka seurauksena henkilökunnan tietoja on vaarantunut. Tietoja on voinut vuotaa ulkopuolisille. Kela kertoo, että tietomurron kohteena olevassa palvelussa ei ole Kelan ..."
+        },
+        {
+          "title": "Kelan järjestelmään tehtiin tietomurto, tuhansien ...",
+          "url": "https://www.hs.fi/suomi/art-2000012513004.html",
+          "snippet": "16 hours ago · Kelan järjestelmään tehtiin tietomurto, tuhansien työntekijöiden tietoja voinut vuotaa Tietomurto koskee noin 8 000 Kelan työntekijää. Ulkopuoliselle taholle on voinut vuotaa muun muassa henkilöstön nimiä ja työsähköpostiosoitteita."
+        },
+        {
+          "title": "Kelalla tietomurto - Ilta-Sanomat",
+          "url": "https://www.is.fi/digitoday/art-2000012512992.html",
+          "snippet": "16 hours ago · Tietomurto koskee noin 8 000:aa kelalaista, joilta on vaarantunut muun muassa nimiä ja työsähköpostiosoitteita. – Henkilöstön muut henkilötiedot, työsuhteisiin liittyvät tiedot tai salasanat eivät ole vaarantuneet, kertoo Kela tiedotteessaan. Murron kohteena olevassa palvelussa ei ole Kelan asiakkaiden tietoja."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia artikkelin väitteitä: tietomurto tapahtui Kelan sisäisessä järjestelmässä, asiakkaiden tiedot eivät vaarantuneet, noin 8 000 työntekijän nimet ja sähköpostiosoitteet vuosivat, eikä salasanoja päätynyt varkaille.\n2. **Ristiriidat:** Artikkelin päivämäärä (31.12.2026) on ristiriidassa lähteiden kanssa, jotka viittaavat tapahtumaan \"16 tuntia sitten\". Artikkeli on joko päivätty väärin tai kyseessä on tulevaisuuteen sijoitettu virhe.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee rikosilmoituksen ja tietosuojavaltuutetun, joita ei mainita lyhyissä katkelmissa. Toisaalta Lähde 5 tarkentaa, ettei myöskään työsuhteisiin liittyviä tietoja vaarantunut.\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat samat keskeiset faktat.\n5. **Yleisarvio:** Artikkeli on sisällöllisesti erittäin luotettava ja vastaa muiden lähteiden tietoja. Ainoa merkittävä huomio on epälooginen päivämäärä, joka ei kuitenkaan vaikuta itse uutisen faktuaaliseen sisältöön."
+    }
+  }
+}

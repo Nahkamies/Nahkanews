@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-ylen-uuden-vuoden-ohjelmisto-sisaltaa-perhekonsertin-ja",
+  "title": "Ylen uuden vuoden ohjelmisto sisältää perhekonsertin ja suoran lähetyksen Kansalaistorilta",
+  "summary": "Yle juhlistaa vuoden vaihtumista ohjelmistolla, joka alkaa kello 17.10 lapsille suunnatulla Hevisauruksen konsertilla. Kello 22.35 alkaa Jasmin Belouedin ja Riku Salmisen juontama suora lähetys Helsingin Kansalaistorilta, jossa esiintyvät Ida, Ibe, Sexmane ja Linda Lampenius sekä yllätysvieraat.",
+  "created_at": "2026-12-31T16:02:51Z",
+  "date": "2026-12-31",
+  "time": "17:55",
+  "published_at": "2026-12-31T17:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_b7f49807.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "17:55",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3292845409&src=rss",
+      "text": "Näin vuosi vaihtuu Ylellä:\n- Vuoden vaihtumista juhlitaan taas Ylellä.\n- Kello 17.10 Yle esittää perheiden oman konsertin, jossa lapset ja lapsenmieliset pääsevät tanssimaan Hevisauruksen tahtiin.\n- Kello 22.35 alkaa lähetys Helsingin Kansalaistorilta. Jasmin Belouedin ja Riku Salmisen juontamaa lähetystä tähdittävät Ida, Ibe, Sexmane ja Linda Lampenius. Luvassa on myös yllätysvieraita.\n- Yle seuraa juhlahumua tässä artikkelissa.",
+      "original_title": "Juhli uuttavuotta yhdessä Ylen kanssa (Yle)",
+      "file": "highfikotimaa_2026-12-31_b7f49807.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen ohjelmatiedote, joka listaa tulevat tapahtumat ja kellonajat ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen ohjelmatiedote, joka listaa tulevat tapahtumat ja kellonajat ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Hevisaurus",
+        "url": "https://en.wikipedia.org/wiki/Hevisaurus"
+      },
+      {
+        "title": "Eurovision Song Contest 2025",
+        "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2025"
+      },
+      {
+        "title": "Wishmaster (album)",
+        "url": "https://en.wikipedia.org/wiki/Wishmaster_(album)"
+      },
+      {
+        "title": "Ida",
+        "url": "https://en.wikipedia.org/wiki/Ida"
+      },
+      {
+        "title": "Jordon Ibe",
+        "url": "https://en.wikipedia.org/wiki/Jordon_Ibe"
+      },
+      {
+        "title": "Sexmane",
+        "url": "https://en.wikipedia.org/wiki/Sexmane"
+      },
+      {
+        "title": "Linda Lampenius",
+        "url": "https://en.wikipedia.org/wiki/Linda_Lampenius"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yle esittää perheiden oman konsertin kello 17.10.",
+        "Yle esittää lähetyksen Helsingin Kansalaistorilta kello 22.35.",
+        "Jasmin Belouedi ja Riku Salminen juontavat Kansalaistorin lähetystä.",
+        "Ida, Ibe, Sexmane ja Linda Lampenius esiintyvät Kansalaistorin lähetyksessä."
+      ],
+      "queries": [
+        "Yle perheiden oma konsertti kello 17.10",
+        "Yle lähetys Helsingin Kansalaistori 22.35",
+        "Jasmin Belouedi Riku Salminen Kansalaistori juontajat",
+        "Ida Ibe Sexmane Linda Lampenius Kansalaistori esiintyjät"
+      ],
+      "results": [
+        {
+          "title": "Juhli uuttavuotta yhdessä Ylen kanssa | Uutiset | Yle",
+          "url": "https://yle.fi/a/74-20264709",
+          "snippet": "16 hours ago · Kello 17.10 Yle esittää perheiden oman konsertin, jossa lapset ja lapsenmieliset pääsevät tanssimaan Hevisauruksen tahtiin. Kello 22.35 alkaa lähetys Helsingin Kansalaistorilta. Jasmin Belouedin ja Riku Salmisen juontamaa lähetystä tähdittävät Ida, Ibe, Sexmane ja Linda Lampenius. Luvassa on myös yllätysvieraita."
+        },
+        {
+          "title": "Helsingin uusivuosi marssittaa tähtiartistit Kansalaistorin ...",
+          "url": "https://www.voice.fi/viihde/helsingin-uusivuosi-marssittaa-tahtiartistit-kansalaistorin-lavalle-tapahtumaa-voi-seurata-myos-tvsta",
+          "snippet": "1 day ago · Helsingin uusivuosi marssittaa tähtiartistit Kansalaistorin lavalle – tapahtumaa voi seurata myös tv:stä Helsingin uudenvuoden juhlassa on ohjelmaa niin lapsille kuin aikuisillekin. Tapahtumia voi seurata suorana lähetyksenä Ylen, Yle Areenan ja YleX:n välityksellä."
+        },
+        {
+          "title": "Helsingin uusivuosi | Helsingin uusivuosi 31.12.",
+          "url": "https://helsinginuusivuosi.fi/uudenvuoden_konsertti/",
+          "snippet": "Helsinki kutsuu jälleen kaupunkilaiset juhlistamaan yhdessä vuoden vaihtumista Kansalaistorille, kun lavalle nousevat Linda Lampenius, ibe, Ida ja Sexmane. Illan aluksi yleisön lämmittelee DJ Seben. Uudenvuoden puheen tapahtumassa pitää pormestari Daniel Sazonov."
+        },
+        {
+          "title": "Helsingin uudenvuosi 2026: artistit ja lähetysajat",
+          "url": "https://digijuorut.fi/helsingin-uudenvuoden-suurkonsertin-tahdet-julki-linda-lampenius-ibe-sexmane-ja-ida-lavalle/",
+          "snippet": "2 days ago · Helsingin Kansalaistorin uudenvuodenaaton ohjelma on vahvistunut. Yle tuo torstaina 31. joulukuuta 2026 järjestettävään ilmaistapahtumaan kaksi erillistä konserttia, joista ensimmäinen on suunnattu koko perheelle ja toinen myöhäisillan juhlijoille. Hevisaurus avaa juhlat alkuillasta. Myöhemmin lavalle nousevat Ida, Ibe, Sexmane ja Linda Lampenius. Suoria lähetyksiä juontavat Jasmin ..."
+        },
+        {
+          "title": "Yle | 2027 tulee, oletko valmis? Tässä Vuosi vaihtuu -illan ...",
+          "url": "https://www.instagram.com/p/DhfxirFm_o8/",
+          "snippet": "2027 tulee, oletko valmis? Tässä Vuosi vaihtuu -illan huikea artistikattaus! Uutta vuotta juhlitaan isosti Helsingin Kansalaistorilla ja Ylen kanavilla 31.12. Juhlat käynnistää lapsiperheille suunnattu Hevisauruksen konsertti, ja myöhäisillassa lavalle nousee joukko Suomen eturivin artisteja. klo 22.30 alkavan myöhäisillan shown pääesiintyjinä nähdään Sexmane, Ida, ibe ja Linda ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 1 ja 4 tukevat lähetysajat (17.10 ja 22.35), juontajat (Jasmin Beloued ja Riku Salminen), artistit (Ida, Ibe, Sexmane, Linda Lampenius) sekä Hevisauruksen konsertin.\n2. **Ristiriidat:** Lähde 5 mainitsee myöhäisillan show’n alkavan klo 22.30, kun taas alkuperäinen artikkeli ja Lähde 1 ilmoittavat ajaksi 22.35.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat muiden lähteiden maininnat DJ Sebenistä, pormestari Daniel Sazonovin puheesta sekä siitä, että lähetys on katsottavissa myös Yle Areenasta ja YleX:stä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä artistien ja tapahtumapaikan suhteen. Niissä on kuitenkin pieniä eroja alkamisajassa (22.30 vs 22.35) ja vuosiluvuissa (Lähde 4 mainitsee vuoden 2026, Lähde 5 vuoden 2027), mikä viittaa epäjohdonmukaisuuteen lähdemateriaaleissa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä se on lähes sanasta sanaan identtinen Ylen oman tiedotteen (Lähde 1) kanssa. Se on tiivistelmä, josta puuttuu vain yksityiskohtaisempia taustatietoja."
+    }
+  }
+}

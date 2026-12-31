@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T16:12:39Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:07:09Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Vuoden 2026 viimeisinä päivinä tiedon kohteena ovat olleet muun muassa Norjassa vangitun Tommy Karfin tilanne sekä Helsingin uudenvuoden juhlavalmistelut. Sairaanhoidossa influenssa- ja koronaepidemiat kuormittavat päivystyksiä laajasti eri puolilla maata. Samaan aikaan kansainvälinen politiikka on herättänyt huolta Yhdysvaltojen Kuubaan kohdistamien iskujen myötä.",
+  "intro": "Vuosi vaihtuu maailmalla ja talous-, turvallisuus- sekä kulttuuririntamilla tapahtuu merkittäviä muutoksia. Baltian yleisradiot ja Ukraina boikotoivat Wienin uudenvuodenkonserttia, kun taas Suomessa varustaudutaan uusiin lakimuutoksiin ja kiristyviin kansainvälisiin jännitteisiin. Uutisvisailussa testaustasi tietosi päivän keskeisistä tapahtumista!",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-30-norjassa-vangittu-tommy-karf-paattanyt-nalkalakkonsa",
-      "article_title": "Norjassa vangittu Tommy Karf päättänyt nälkälakkonsa",
-      "category": "Ulkomaat",
-      "question": "Kuinka paljon Tommy Karfin paino putosi hänen nälkälakkonsa aikana?",
+      "article_id": "2026-12-31-baltian-yleisradiot-boikotoivat-wienin",
+      "article_title": "Baltian yleisradiot boikotoivat Wienin uudenvuodenkonserttia venäläisen kapellimestarin vuoksi",
+      "category": "Lifestyle",
+      "question": "Mikä maa tai mitkä maat jättävät lähettämättä Wienin filharmonikkojen uudenvuodenkonsertin venäläisen kapellimestarin vuoksi?",
       "options": [
-        "57 kiloon",
-        "50 kiloon",
-        "65 kiloon",
-        "62 kiloon"
+        "Puola, Romania ja Unkari",
+        "Ruotsi, Norja ja Tanska",
+        "Saksa, Ranska ja Iso-Britannia",
+        "Viro, Latvia, Liettua ja Ukraina"
       ],
-      "answer_index": 0,
-      "explanation": "Puolustusasianajaja Gard Lierin mukaan Tommy Karfin paino putosi lakon aikana 57 kiloon."
+      "answer_index": 3,
+      "explanation": "Viron, Latvian ja Liettuan yleisradioyhtiöt sekä Ukraina päättivät jättää konsertin lähettämättä kapellimestari Tugan Sohijevin vuoksi."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-30-asiantuntija-ukrainan-sodassa-mahdollinen-ratkaisu",
-      "article_title": "Asiantuntija: Ukrainan sodassa mahdollinen ratkaisu lähestyy, mutta rauhansopimus on vielä kaukana",
-      "category": "Kotimaa",
-      "question": "Mihin aiheeseen Ukrainan sodan neuvottelut ovat edenneet asiantuntija Hanna Smithin mukaan aiemmasta sotavankien vaihdosta?",
+      "article_id": "2026-12-31-ita-suomen-poliisi-valvoo-vuodenvaihteen-juhlintaa-ja",
+      "article_title": "Itä-Suomen poliisi valvoo vuodenvaihteen juhlintaa ja yleistä järjestystä",
+      "category": "Pohjois-Savo",
+      "question": "Mihin Itä-Suomen poliisi keskittää vuodenvaihteen valvonnan pääpainon?",
       "options": [
-        "Sotakorvauksiin",
-        "Alueiden hallintaan",
-        "Meriyhteyksiin",
-        "Aseidenriisuntaan"
+        "Syrjäseutujen maastoihin",
+        "Taajamiin",
+        "Teollisuusalueille",
+        "Vain rajanäytöksiin"
       ],
       "answer_index": 1,
-      "explanation": "Professori Hanna Smith arvioi ratkaisun lähestyvän, sillä neuvottelut ovat edenneet sotavankien vaihdoista keskusteluihin alueiden hallinnasta."
+      "explanation": "Itä-Suomen poliisi valvoo vuodenvaihteen juhlintaa auto- ja jalkapartioin keskittyen erityisesti taajamiin ja yleisillä paikoilla tapahtuviin kokoontumisiin."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-30-lapinlahti-teettaa-oman-meluselvityksen-alapitkan-alueen",
-      "article_title": "Lapinlahti teettää oman meluselvityksen Alapitkän alueen suunnitelluista datakeskuksista",
-      "category": "Pohjois-Savo",
-      "question": "Mihin mennessä Lapinlahden kunnan tilaama vertaileva meluselvitys Alapitkän alueelta valmistuu?",
+      "article_id": "2026-12-31-lakimuutokset-ja-verotusmuutokset-vuoden-2027-alussa",
+      "article_title": "Lakimuutokset ja verotusmuutokset vuoden 2027 alussa",
+      "category": "Kotimaa",
+      "question": "Mihin lukemaan palkansaajan työttömyysvakuutusmaksu laskee vuoden 2027 alussa?",
       "options": [
-        "Maaliskuun loppuun mennessä",
-        "Tammikuun loppuun mennessä",
-        "Joulukuun loppuun mennessä",
-        "Helmikuun loppuun mennessä"
+        "0,89 prosenttiin",
+        "1,10 prosenttiin",
+        "0,50 prosenttiin",
+        "0,74 prosenttiin"
       ],
-      "answer_index": 1,
-      "explanation": "Lapinlahden kunta tilaa vertailevan meluselvityksen, joka valmistuu tammikuun loppuun mennessä."
+      "answer_index": 3,
+      "explanation": "Vuoden 2027 alussa astuvan muutoksen myötä työttömyysvakuutusmaksu laskee 0,89 prosentista 0,74 prosenttiin."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-30-uudenvuoden-juhla-kansalaistorilla-tuo-huippuartisteja-ja",
-      "article_title": "Uudenvuoden juhla Kansalaistorilla tuo huippuartisteja ja aiheuttaa liikennehäiriöitä Helsingin keskustassa",
-      "category": "Viihde",
-      "question": "Kuka pitää perinteisen uudenvuoden puheen Helsingin Kansalaistorin juhlassa?",
+      "article_id": "2026-12-31-suomen-perustuslain-yksityiselaman-suojaa-koskeva-pykala",
+      "article_title": "Suomen perustuslain yksityiselämän suojaa koskeva pykälä muuttuu 1. tammikuuta",
+      "category": "Politiikka",
+      "question": "Millä äänin eduskunta hyväksyi perustuslain muutoksen, joka mahdollistaa laajemmat tiedusteluoikeudet?",
       "options": [
-        "Jan Vapaavuori",
-        "Pia Pakarinen",
-        "Daniel Sazonov",
-        "Juhana Vartiainen"
+        "172–21",
+        "135–60",
+        "150–45",
+        "190–10"
       ],
-      "answer_index": 2,
-      "explanation": "Helsingin pormestari Daniel Sazonov pitää perinteisen puheen Kansalaistorin uudenvuoden juhlassa."
+      "answer_index": 0,
+      "explanation": "Eduskunta hyväksyi Suomen perustuslain 10. pykälän muutoksen äänin 172–21."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-30-tanskan-kansallismuseo-palkkasi-henkiparantajan",
-      "article_title": "Tanskan kansallismuseo palkkasi henkiparantajan karkottamaan epäiltyjä kummituksia",
+      "article_id": "2026-12-31-yhdysvaltojen-ilmaisku-havannaan-kiristaa-suhteita",
+      "article_title": "Yhdysvaltojen ilmaisku Havannaan kiristää suhteita Kuubaan ja aiheuttaa diplomaattista jännitettä",
       "category": "Ulkomaat",
-      "question": "Paljonko Tanskan kansallismuseon tilaaman henkiparantajan toimeksianto maksoi?",
+      "question": "Mitä kohdetta Yhdysvallat iski rajatulla ilmaisullaan Havannassa?",
       "options": [
-        "Noin 215 euroa",
-        "Noin 415 euroa",
-        "Noin 115 euroa",
-        "Noin 315 euroa"
+        "Presidentinpalatsia",
+        "Laivatelakkaa",
+        "Öljynjalostamoa",
+        "Kansainvälistä lentokenttää"
       ],
-      "answer_index": 0,
-      "explanation": "Tanskan kansallismuseo palkkasi henkiparantajan noin 215 euron hintaisella toimeksiannolla."
+      "answer_index": 1,
+      "explanation": "Yhdysvallat toteutti ilmaiskun Havannan laivatelakkaan tuhotakseen väitettyjä lennokki- ja torpedoarsenaaleja."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-30-big-brotherin-uusi-kausi-alkaa-asukkaat-kohtaavat-ja-pyry",
-      "article_title": "Big Brotherin uusi kausi alkaa: asukkaat kohtaavat ja Pyry Kähkönen on ohjelman ääni",
-      "category": "Viihde",
-      "question": "Kuka toimii Big Brother Suomi -ohjelman uuden kauden äänenä, jonka äänestä on koulutettu tekoälymalli?",
+      "article_id": "2026-12-31-vakava-bussionnettomuus-turkissa-vaati-vahintaan-23",
+      "article_title": "Vakava bussionnettomuus Turkissa vaati vähintään 23 kuollutta",
+      "category": "Ulkomaat",
+      "question": "Kuinka korkealta matkabussi syöksyi alas Turkin itäosassa sattuneessa turmassa?",
       "options": [
-        "Niko Saarinen",
-        "Jaajo Linnonmaa",
-        "Kimmo Vehviläinen",
-        "Pyry Kähkönen"
+        "Noin 150 metriä",
+        "Noin 100 metriä",
+        "Noin 20 metriä",
+        "Noin 50 metriä"
       ],
       "answer_index": 3,
-      "explanation": "Näyttelijä Pyry Kähkönen toimii kauden äänenä, ja hänen äänestään on koulutettu tekoälymalli tuotannon kuulutuksia varten."
+      "explanation": "Matkabussi suistui tieltä ja syöksyi 50 metrin korkeudesta alas Erzurumin maakunnassa."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-30-yhdysvaltojen-ilmaiskut-kuubaan-aiheuttavat",
-      "article_title": "Yhdysvaltojen ilmaiskut Kuubaan aiheuttavat kansainvälisen kriisin ja syventävät suurvaltojen välisiä jännitteitä",
+      "article_id": "2026-12-31-iran-varautuu-mahdollisiin-yhdysvaltojen-iskuihin-ja",
+      "article_title": "Iran varautuu mahdollisiin Yhdysvaltojen iskuihin ja öljyn hinta nousi jyrkästi",
       "category": "Ulkomaat",
-      "question": "Kuka Pohjois-Korean johtajista käytti Yhdysvaltojen Kuubaan tekemiä iskuja perusteluna ydinaseohjelmansa kiihdyttämiselle?",
+      "question": "Mihin lukemaan Brent-laatuisen öljyn hinta nousi jännitteiden seurauksena?",
       "options": [
-        "Kim Jong-un",
-        "Kim Il-sung",
-        "Kim Pyong-il",
-        "Kim Jong-il"
+        "Lähelle 90 dollaria tynnyriltä",
+        "Lähelle 60 dollaria tynnyriltä",
+        "Yli 110 dollaria tynnyriltä",
+        "Yli 70 dollaria tynnyriltä"
       ],
       "answer_index": 0,
-      "explanation": "Pohjois-Korean johtaja Kim Jong-un käytti iskuja perusteluna ydinaseohjelmansa kiihdyttämiselle."
+      "explanation": "Öljyn hinta nousi jyrkästi niin, että Brent-laatu nousi lähelle 90 dollaria tynnyriltä."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-30-influenssa-kuormittaa-jyvaskylan-sairaala-novan",
-      "article_title": "Influenssa kuormittaa Jyväskylän sairaala Novan päivystystä ja aiheuttaa vuodepaikkapulaa",
-      "category": "Keski-Suomi",
-      "question": "Mikä virustyyppeihin liittyvä tekijä on osaltaan vaikuttanut siihen, että influenssatapaukset ovat nousseet joulukuun alusta lähtien Jyväskylässä?",
+      "article_id": "2026-12-31-africa2moon-hanke-vie-afrikkalaisia",
+      "article_title": "Africa2Moon-hanke vie afrikkalaisia radioastronomialaitteita Kuuhun etsimään merkkejä älykkäästä elämästä",
+      "category": "Tiede",
+      "question": "Minne vuodeksi 2029 suunnitellun Africa2Moon-hankkeen ensimmäiset kolme radioastronomialaitetta viedään?",
       "options": [
-        "Rokotteet ovat menettäneet tehonsa täysin",
-        "Virukset ovat peräisin eläinperäisestä tartunnasta",
-        "Nykyiset virustyypit eivät ole liikkuneet muutamaan vuoteen",
-        "Virukset ovat kokonaan uusia muunnoksia"
+        "Marsin pinnalle",
+        "Kuun etelänavalle",
+        "Kiertoradalle Maan ympärille",
+        "Venus-luotaimen kyytiin"
       ],
-      "answer_index": 2,
-      "explanation": "Syynä tapausten nousuun on osittain se, että nykyiset virustyypit eivät ole liikkuneet muutamaan vuoteen."
+      "answer_index": 1,
+      "explanation": "Kiinan avaruusjärjestö CNSA vie hankkeen ensimmäiset kolme instrumenttia Kuun etelänavalle vuonna 2029."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-30-influenssa-ja-koronaepidemiat-ruuhkauttavat-paivystyksia",
-      "article_title": "Influenssa- ja koronaepidemiat ruuhkauttavat päivystyksiä useilla hyvinvointialueilla",
-      "category": "Kotimaa",
-      "question": "Kuinka monta influenssapotilasta HUS:n päivystyksissä on hoidettu viimeisen kahden viikon aikana, mikä on korkein määrä kymmeneen vuoteen?",
+      "article_id": "2026-12-31-jyvaskylan-kaupunginjohtaja-kutsuu-keskustan-toimijat",
+      "article_title": "Jyväskylän kaupunginjohtaja kutsuu keskustan toimijat koolle elvyttämään kaupungin palveluita",
+      "category": "Keski-Suomi",
+      "question": "Keitä Jyväskylän kaupunginjohtaja Timo Koivisto aikoo kutsua koolle alkuvuodesta elvyttämään keskustan palveluita?",
       "options": [
-        "Noin 1000 potilasta",
-        "Noin 500 potilasta",
-        "Noin 750 potilasta",
-        "Noin 250 potilasta"
+        "Keskustan kiinteistönomistajia",
+        "Puolueiden paikallisjohtajia",
+        "Kaikkia kaupungin työntekijöitä",
+        "Paikallisia opiskelijoita"
       ],
-      "answer_index": 1,
-      "explanation": "HUS:n päivystyksissä on hoidettu viimeisen kahden viikon aikana 500 influenssapotilasta, mikä on ennätyksellinen määrä kymmeneen vuoteen."
+      "answer_index": 0,
+      "explanation": "Kaupunginjohtaja Timo Koivisto kutsuu keskustan kiinteistönomistajat koolle alkuvuodesta vahvistaakseen yhteistyötä ja palveluiden käyttöä."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-30-ilmastomuutos-4-200-vuotta-sitten-saattoi-vaikuttaa",
-      "article_title": "Ilmastomuutos 4 200 vuotta sitten saattoi vaikuttaa uralilaisten kielten leviämiseen",
-      "category": "Tiede",
-      "question": "Mihin suuntaan kantaurali alkoi tutkijoiden mukaan levitä länteen noin 4 000 vuotta sitten?",
+      "article_id": "2026-12-31-espanjalaisen-iberia-lentoyhtion",
+      "article_title": "Espanjalaisen Iberia-lentoyhtiön matkatavarajärjestelmästä vuoti asiakkaiden henkilö- ja matkustustietoja",
+      "category": "Viihde",
+      "question": "Millä hetkellä espanjalainen Iberia-lentoyhtiö ilmoitti asiakkailleen tietovuodosta, joka koski matkatavarajärjestelmää?",
       "options": [
-        "Uralvuorten itäpuolelta",
-        "Karpaattien itäpuolelta",
-        "Alppien pohjoispuolelta",
-        "Kaukasuksen eteläpuolelta"
+        "Jouluaattona",
+        "Tapaninpäivänä",
+        "Uudenvuodenaattona",
+        "Uudenvuodenpäivänä"
       ],
       "answer_index": 0,
-      "explanation": "Tutkijoiden mukaan Uralvuorten itäpuolella syntynyt kantaurali alkoi levitä länteen noin 4 000 vuotta sitten."
+      "explanation": "Iberia-lentoyhtiö ilmoitti tietovuodosta ja alkoi lähettää varoituksia asiakkailleen jouluaattona."
     }
   ]
 }
