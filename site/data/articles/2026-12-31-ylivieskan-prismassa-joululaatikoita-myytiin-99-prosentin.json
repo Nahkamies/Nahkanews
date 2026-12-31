@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-ylivieskan-prismassa-joululaatikoita-myytiin-99-prosentin",
+  "title": "Ylivieskan Prismassa joululaatikoita myytiin 99 prosentin alennuksella",
+  "summary": "Ylivieskan Prismassa myytiin keskiviikkona Saarioisen joululaatikoita 0,01 euron hintaan, mikä vastasi 99 prosentin alennusta. Kaupan johtaja Marko Jylhän mukaan tavoitteena oli tyhjentää jouluvarastot, ja bataatti-, peruna-, porkkana- ja lanttulaatikoita myytiin yhteensä noin 300 kappaletta. Vastaavia suuria alennuksia on nähty myös muualla, kuten Raision Prismassa, jossa lanttusosetta myytiin 97 prosentin alennuksella. Kauppiaat toteavat, että joulutuotteiden liikuttaminen on joulun jälkeen haastavaa ja näin suuret alennukset tarkoittavat, ettei kaupoille jää myyntivoittoa.",
+  "created_at": "2026-12-31T08:04:33Z",
+  "date": "2026-12-31",
+  "time": "09:45",
+  "published_at": "2026-12-31T09:45:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2026-12-31_49f686f5.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2026-12-31",
+      "time": "09:45",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3292718226&src=rss",
+      "text": "Prismassa 99 prosentin alennus – ”Oli pakko ottaa yksi”\nIltalehden lukijan piti hieraista silmiään keskiviikkona Ylivieskan Prismassa, sillä Saarioisen joululaatikoilla oli uudenvuoden alla hintaa vain 0,01 euroa. Alennus oli siis hurjat 99 prosenttia.\n– Oli sitä pakko yksi ottaa, lukija kertoo.\nPrisma-johtaja Marko Jylhä kertoo torstaina, että tarkoituksena oli päästä eroon jouluvarastoista. Alennuslaatikot olivat kelvanneet ilmeisen hyvin kaupassakävijöille.\n– Ei niitä enää täällä näy, Jylhä sanoo.\nLyhyen tarkastuksen jälkeen hän osaa kertoa, että bataatti-, peruna-, porkkana- ja lanttulaatikoita myytiin keskiviikkona yhteensä noin 300 kappaletta.\nJouluruoat ovat liikkuneet pilkkahintaan muuallakin.\nIltalehti uutisoi alkuviikosta, kuinka Raisiossa sijaitsevan Prisman Myllyn myi lanttusosetta 97 prosentin alennuksella. Kaupan johtaja Eero Saurus kertoi, että alennuksista huolimatta joulutuotteita on haastavaa saada liikkumaan enää joulun jälkeen.\nHurjat alennukset tarkoittavat, ettei kaupoille jää myyntivoittoa.\n– Kyllä tuo on jo ihan kaupallisestikin hyväntekeväisyyttä. Siitä ei jää meille enää mitään, Saurus tuumi lanttusosealennuksesta.\nMyös K-ryhmällä on ollut vastaavia tarjouksia.",
+      "original_title": "Prismassa 99 prosentin alennus – ”Oli pakko ottaa yksi” (Iltalehti)",
+      "file": "highfikotimaa_2026-12-31_49f686f5.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta käyttäen lähteinä kaupan johtajia ja asiakasta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tietystä tapahtumasta käyttäen lähteinä kaupan johtajia ja asiakasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Prisma",
+        "url": "https://en.wikipedia.org/wiki/Prisma"
+      },
+      {
+        "title": "Saarioinen",
+        "url": "https://en.wikipedia.org/wiki/Saarioinen"
+      },
+      {
+        "title": "2026 WRC2 Championship",
+        "url": "https://en.wikipedia.org/wiki/2026_WRC2_Championship"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ylivieskan Prismassa Saarioisen joululaatikoiden hinta oli keskiviikkona 0,01 euroa.",
+        "Ylivieskan Prismassa myytiin keskiviikkona noin 300 kappaletta bataatti-, peruna-, porkkana- ja lanttulaatikkoja.",
+        "Raision Prisma Mylly myi lanttusosetta 97 prosentin alennuksella.",
+        "Prisma-johtaja Marko Jylhä totesi, että alennusten tarkoituksena oli päästä eroon jouluvarastoista.",
+        "K-ryhmällä on ollut vastaavia tarjouksia joulutuotteista."
+      ],
+      "queries": [
+        "Ylivieska Prisma Saarioinen joululaatikot hinta",
+        "Ylivieska Prisma joululaatikoiden myyntimäärä",
+        "Raision Prisma Mylly lanttusose alennus",
+        "Prisma Marko Jylhä joulutuotteiden alennukset",
+        "K-ryhmä joulutuotteiden alennusmyynnit"
+      ],
+      "results": [
+        {
+          "title": "Prismassa älytön alennus - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/c7b672a4-2ffc-4b4f-abcc-5486e8fd9b0d",
+          "snippet": "2 days ago · Raisiossa sijaitsevan Prisma Myllyn asiakkaat saattoivat maanantaina törmätä hämmentävään tarjoukseen. Kotimainen-merkin lanttusose oli nimittäin 97 prosentin alennuksessa. Eräs asiakas huomasi tämän, ja nosti aiheen esiin viestipalvelu X:ssä. – Nyt kannattaa lähteä Raision Prismaan ..."
+        },
+        {
+          "title": "Prisma Mylly | Yhteystiedot ja aukioloajat | Prisma.fi ...",
+          "url": "https://www.prisma.fi/myymalat/634975387",
+          "snippet": "Katso Prisma Mylly myymälän aukioloajat, yhteystiedot ja palvelut. Tervetuloa ostoksille!"
+        },
+        {
+          "title": "Prisma.fi-verkkokauppa | Etusivu",
+          "url": "https://www.prisma.fi/",
+          "snippet": "Prisman luotettavasta ja kotimaisesta verkkokaupasta tilaat helposti ja nopeasti kaikkea kotiin, vaatekaappiin, urheiluun tai pihalle. Laaja valikoima ja edulliset tuotteet!"
+        },
+        {
+          "title": "Prisma - Mylly",
+          "url": "https://www.kauppakeskusmylly.fi/liikkeet-ja-palvelut/paivittaistavarat/prisma/-/40",
+          "snippet": "Prisma on perheystävällinen hypermarket, jossa on pysyvästi edullinen hintataso ja monipuolinen valikoima. Prismassa voit hoitaa kaikki kodin hankinnat yhdellä kauppareissulla."
+        },
+        {
+          "title": "Prisma - Mylly",
+          "url": "https://www.kauppakeskusmylly.fi/sv/butiker-och-tjanster/5/prisma/-/40",
+          "snippet": "Mylly:s presentkort! Dubbeltryck för att interagera med kartan eller tryck Enter! Avvikelser!"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 1 tukee väittämää Raision Prisma Myllyn 97 prosentin alennuksesta lanttusoseelle.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja, mutta ne eivät myöskään vahvista Ylivieskan Prisman 99 prosentin alennusta tai Marko Jylhän kommentteja.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitaan K-ryhmän vastaavat tarjoukset, mutta lähteet eivät vahvista tätä. Toisaalta Lähde 1 mainitsee, että Raision tarjous tuli julki X-palvelun kautta, mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet 2–5 ovat yleisiä myymälätietoja tai mainoksia, eivätkä ne liity uutiseen. Lähde 1 on ainoa uutisartikkeli, ja se on linjassa alkuperäisen tekstin Raision koskevien kohtien kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa uskottavalta, sillä se viittaa Iltalehden uutisointiin, ja osa tiedoista (Raision tapaus) on varmistettavissa Lähde 1:stä. Ylivieskan tapaus jää kuitenkin tarkistamatta annettujen lähteiden perusteella, koska ne eivät kata kyseistä myymälää. Artikkeli on todennäköisesti luotettava, mutta vaatisi lisää paikallisia lähteitä täydelliseen varmistukseen."
+    }
+  }
+}

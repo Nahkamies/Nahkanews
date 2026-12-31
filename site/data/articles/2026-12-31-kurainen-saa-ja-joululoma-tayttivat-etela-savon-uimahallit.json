@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-kurainen-saa-ja-joululoma-tayttivat-etela-savon-uimahallit",
+  "title": "Kurainen sää ja joululoma täyttivät Etelä-Savon uimahallit",
+  "summary": "Leuto ja sateinen sää on ohjannut lapsiperheet ja isovanhemmat uimahalleihin Etelä-Savossa joulun välipäivinä. Erityisesti Mikkelin viihdeuimala Rantakeitaan, Juvan Sampola ja Savonlinnan Pikku-Saimaa ovat olleet kiireisiä, ja tapaninpäivänä Rantakeitaan oli hetkellisesti ruuhkainen. Sää vaikutti myös muihin aktiviteetteihin, sillä Tornimäen laskettelukeskus joutui sulkemaan rinteensä lämmön vuoksi, mikä lisäsi uimahallien käyttöastetta. Ruuhkasta huolimatta kaikki halukkaat mahtuivat uimaan, vaikka valvonta ja pukuhuoneiden käyttö olivat kovilla.",
+  "created_at": "2026-12-31T08:04:00Z",
+  "date": "2026-12-31",
+  "time": "09:50",
+  "published_at": "2026-12-31T09:50:00",
+  "category": "Etelä-Savo",
+  "source_names": [
+    "Etelä-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfietelasavo_2026-12-31_d7229278.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfietelasavo",
+      "date": "2026-12-31",
+      "time": "09:50",
+      "url": "https://high.fi/rd.cfm?rid=1210&sid=3292719372&src=rss",
+      "text": "Lomakausi ja kurainen sää ovat tuoneet Mikkelissä viihdeuimala Rantakeitaaseen runsaasti uimareita. Muissakin Etelä-Savon uimahalleissa on riittänyt polskijoita.\nRantakeitaan uinninvalvoja Tommi Vitikainen kertoo, että tapaninpäivänä altaissa oli todella ahdasta.\nRuuhkan aikana uinninvalvoja tuijotti jatkuvasti allasta ja uinninvalvontaan tarkoitettuja monitoreita.\n– Hetkeksikään ei pystynyt herpaantumaan.\nHän kertoo, että erityisesti vesiliukumäen käyttö vaatii valvontaa ja lasten ohjeistamista.\nVäkeä on riittänyt myös muina päivinä tällä viikolla. Kiireisinä päivinä Rantakeitaassa ovat olleet käytössä kaikki pukuhuoneet. Kaappeja on yhteensä noin 300.\nJouluna ja välipäivinä Mikkelissä on ollut leuto ja sateinen sää.\n– Kun katsoo ulos, ymmärtää, miksi lapsiperheet tai lapset ja isovanhemmat ovat uimahallissa, Rantakeitaan kassalla työskentelevä Mika Pippuri sanoo.\nLämpimän sään seurauksena esimerkiksi laskettelukeskus Tornimäki joutui sulkemaan rinteet vain muutaman aukiolopäivän jälkeen.\n– Se näkyi täällä välittömästi, koska muksuilta pitää saada energia pois, Pippuri sanoo.\nMyös Juvalla vesiliikuntakeskus Sampolasta ja Savonlinnasta uimahalli Pikku-Saimaasta kerrotaan, että joulun välipäivät ovat olleet kiireisiä.\nJokaisessa uimahallissa kaikki halukkaat ovat kuitenkin mahtuneet uimaan.",
+      "original_title": "Joululoman kurakeli täyttää Etelä-Savon uimahalleja – lapsiperheitä ja isovanhempia hetkittäin ruuhkaksi asti (Yle)",
+      "file": "highfietelasavo_2026-12-31_d7229278.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tilanteesta uimahallien ruuhkautumisesta käyttäen lähteinä henkilökunnan havaintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tilanteesta uimahallien ruuhkautumisesta käyttäen lähteinä henkilökunnan havaintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Serena Waterpark",
+        "url": "https://en.wikipedia.org/wiki/Serena_Waterpark"
+      },
+      {
+        "title": "2024 Finnish Cup",
+        "url": "https://en.wikipedia.org/wiki/2024_Finnish_Cup"
+      },
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Klaukkala",
+        "url": "https://en.wikipedia.org/wiki/Klaukkala"
+      },
+      {
+        "title": "Sammonkatu",
+        "url": "https://en.wikipedia.org/wiki/Sammonkatu"
+      },
+      {
+        "title": "Fingerpori",
+        "url": "https://en.wikipedia.org/wiki/Fingerpori"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Mikkelin Rantakeitaan viihdeuimalassa oli tapaninpäivänä erittäin ruuhkaista.",
+        "Rantakeitaan uimahallissa on yhteensä noin 300 kaappia, ja kiireisinä päivinä kaikki pukuhuoneet ovat olleet käytössä.",
+        "Mikkelissä on ollut jouluna ja välipäivinä leuto ja sateinen sää.",
+        "Tornimäen laskettelukeskus joutui sulkemaan rinteensä muutaman aukiolopäivän jälkeen lämpimän sään vuoksi.",
+        "Juvalla (vesiliikuntakeskus Sampola) ja Savonlinnassa (uimahalli Pikku-Saimaa) on ollut joulun välipäivinä kiireistä."
+      ],
+      "queries": [
+        "Mikkelin Rantakeidas viihdeuimalassa ruuhka tapaninpäivänä",
+        "Rantakeidas uimahalli kaappien määrä pukuhuoneet",
+        "Mikkeli sää joulu ja välipäivät",
+        "Tornimäen laskettelukeskus sulkeminen lämmin sää",
+        "Sampola Juvalla ja Pikku-Saimaa Savonlinnassa ruuhka välipäivät"
+      ],
+      "results": [
+        {
+          "title": "Viihdeuimala Rantakeidas – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Viihdeuimala_Rantakeidas",
+          "snippet": "Viihdeuimala Rantakeidas, entiseltä nimeltään Rantakylän urheilutalo on uimahalli ja liikuntapaikka Mikkelin Rantakylässä. Altaita on viisi, lisäksi 41 metrin vesiliukumäki, kuusi perinteistä saunaa ja kaksi höyrysaunaa. Uimahallissa on kaksi eri puolta; viihdepuoli ja kylmempi puoli harjoitteluun."
+        },
+        {
+          "title": "Viihdeuimala Rantakeidas - Mikkeli",
+          "url": "https://mikkeli.fi/kulttuuri-ja-vapaa-aika/liikunta-2/sisaliikunta/viihdeuimala-rantakeidas/",
+          "snippet": "Mikkelin kaupungin viihdeuimala Rantakeidas on koko perheen viihdeuimala, jossa voi nauttia kylpylänomaisesta tunnelmasta. Rantakeitaassa on viisi allasta, hierovat poreet, vesiliukumäki, kuusi perinteistä saunaa ja kaksi höyrysaunaa."
+        },
+        {
+          "title": "Viihdeuimala Rantakeidas, Mikkeli",
+          "url": "https://www.findmysauna.com/mikkeli/rantakeidas-mikkeli",
+          "snippet": "Mikkeli’s Rantakeidas swimming centre has six traditional Finnish saunas and two steam saunas alongside five pools, hydro massage and a water slide. Anyone can buy a swim ticket for the public opening hours."
+        },
+        {
+          "title": "Viihdeuimala Rantakeidas (@rantakeidas.mikkeli) - Instagram",
+          "url": "https://www.instagram.com/rantakeidas.mikkeli/",
+          "snippet": "62 Followers, 19 Following, 32 Posts - Viihdeuimala Rantakeidas (@rantakeidas.mikkeli) on Instagram: \"🐢 Viihdeuimala Rantakeidas 📍Kunnanmäki 3, Mikkeli Tule mukaan viihtymään ja polskimaan 💦\""
+        },
+        {
+          "title": "Viihdeuimala Rantakeidas - Visit Mikkeli",
+          "url": "https://www.visitmikkeli.fi/palvelut/viihdeuimala-rantakeidas",
+          "snippet": "Mikkelin kaupungin viihdeuimala Rantakeidas on koko perheen viihdeuimala, jossa voi nauttia kylpylänomaisesta tunnelmasta. Rantakeitaassa on viisi allasta, hierovat poreet, vesiliukumäki, kuusi perinteistä saunaa ja kaksi höyrysaunaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Rantakeidas on Mikkelissä sijaitseva viihdeuimala, jossa on vesiliukumäki.\n2. **Ristiriidassa olevat väittämät:** Lähteissä ei ole ristiriitoja, sillä ne eivät käsittele uutisartikkelin ajankohtaisia tapahtumia (sää, kävijämäärät, henkilökunnan kommentit).\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse uutisessa esiintyviä henkilöitä (Tommi Vitikainen, Mika Pippuri), pukuhuoneiden määrää, muiden uimahallien (Sampola, Pikku-Saimaa) tilannetta tai Tornimäen laskettelukeskusta.\n4. **Lähteiden yhteneväisyys:** Lähteet 1–5 ovat keskenään erittäin yhteneviä. Ne toistavat samat perustiedot Rantakeitaan altaista, saunoista ja vesiliukumäestä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa tai kumota annettujen lähteiden perusteella. Lähteet ovat staattisia esittelytekstejä, kun taas artikkeli on ajankohtainen uutinen. Artikkeli vaikuttaa tyypilliseltä paikalliselta uutiselta, mutta sen faktat (kuten sää ja ruuhkat) vaatisivat uutislähteitä, eivät uimahallin esittelysivuja.\n\n**Johtopäätös:** Lähteet vahvistavat vain uimahallin olemassaolon ja perustiedot, eivät uutisen sisältöä."
+    }
+  }
+}

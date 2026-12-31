@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-kyberturvallisuuskriisi-rajoittaa-alankomaiden",
+  "title": "Kyberturvallisuuskriisi rajoittaa Alankomaiden pankkipalveluita tekoälyavusteisten hyökkäysten vuoksi",
+  "summary": "Alankomaiden pankkisektori kamppailee laajalla kyberturvallisuuskriisillä, jossa rikolliset hyödyntävät tekoälyä ja pankkien rajapintoja asiakastunnistuksen ohittamiseen ja väärennettyjen asiakkuuksien luomiseen. Tilanteen seurauksena ASN Bank on keskeyttänyt uusien tilien ja vakuutusten avaamisen verkossa, ja pankit BNG, NIBC sekä Ayvens Bank ovat sulkeneet osia järjestelmistään ennaltaehkäisevästi. Erityisesti BNG:n häiriöt ovat vaikeuttaneet kuntien etuus- ja toimeentulotukien maksuja, mikä on pakottanut kunnat turvautumaan väliaikaisiin ratkaisuihin, kuten käteismaksuihin. Viranomaiset ja pankit vakuuttavat talletusten olevan turvassa, mutta varoittavat jatkuvasta uhkasta ja kehottavat asiakkaita tarkkailemaan poikkeavaa toimintaa.",
+  "created_at": "2026-12-31T08:06:41Z",
+  "date": "2026-12-31",
+  "time": "09:09",
+  "published_at": "2026-12-31T09:09:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2026-12-31_5504d738.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2026-12-31",
+      "time": "09:09",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3292712594&src=rss",
+      "text": "Kyberturvallisuuskriisi ravistelee Alankomaiden pankkisektoria – palvelurajoituksia ja uusia uhkia tekoälyn avulla\nJulkaistu:\nAlankomaiden pankkisektoria koettelee laaja kyberturvallisuuskriisi, joka on pakottanut useita rahoituslaitoksia rajoittamaan palvelujaan. Uusin toimenpide on kestävän kehityksen pankkina profiloituneen ASN Bankin päätös keskeyttää toistaiseksi uusien käyttö- ja säästötilien sekä vakuutusten avaaminen verkossa. Pankki perustelee ratkaisua jatkuvalla kyberrikollisuusuhalla, joka kohdistuu erityisesti yrityksiin tunkeutua sen järjestelmiin. Olemassa olevien asiakkaiden tilit, maksut, käteisnostot ja asuntolainaprosessit jatkuvat normaalisti.\nTaustalla on Alankomaiden kyberturvallisuuskeskuksen varoitus uusista hyökkäystavoista. Rikolliset hyödyntävät tekoälyä ja pankkien rajapintoja luodakseen näennäisesti laillisia asiakkuuksia ja ohittaakseen asiakastunnistuksen piilossa olevien toimintojen avulla. Hyökkäyksiä hajautetaan useisiin maihin ja IP-osoitteisiin, mikä vaikeuttaa torjuntaa.\nSamaan aikaan julkisen sektorin pankki BNG sekä NIBC ja Ayvens Bank ovat joutuneet sulkemaan osia järjestelmistään ennaltaehkäisevästi. Erityisesti BNG:n häiriöt ovat aiheuttaneet merkittäviä ongelmia, sillä lähes kaikki kunnat käyttävät sitä etuuksien ja toimeentulotukien maksamiseen. Monet kunnat ovat siirtyneet väliaikaisiin ratkaisuihin, kuten käteismaksuihin tai toisten pankkien käyttöön, jotta haavoittuvassa asemassa olevat asukkaat saisivat rahansa. Pankit ja viranomaiset korostavat, että talletukset ovat turvassa, mutta kehottaa asiakkaita tarkkailemaan poikkeavaa toimintaa ja mahdollisia huijausyrityksiä.\n- ASN Bank haalt mogelijkheid voor nieuwe klanten om rekening te openen offline om cyberdreigingen Algemeen Dagblad\n- LIVE Cyberproblemen banken | ASN Bank zet openen nieuwe rekeningen tijdelijk stop vanwege cyberdreiging De Gelderlander\n- ASN Bank zet openen nieuwe rekeningen tijdelijk stop vanwege cyberdreiging Algemeen Dagblad\n- ASN Bank stopt tijdelijk met openen van nieuwe rekeningen en verzekeringen na dreiging cybercriminaliteit De Gelderlander\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "Kyberturvallisuuskriisi ravistelee Alankomaiden pankkisektoria – palvelurajoituksia ja uusia uhkia tekoälyn avulla (Uutiskooste)",
+      "file": "highfiulkomaat_2026-12-31_5504d738.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali uutiskooste, joka raportoi faktapohjaisesti Alankomaiden pankkisektorin tilanteesta ja viranomaisten varoituksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali uutiskooste, joka raportoi faktapohjaisesti Alankomaiden pankkisektorin tilanteesta ja viranomaisten varoituksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "ASN Bank",
+        "url": "https://en.wikipedia.org/wiki/ASN_Bank"
+      },
+      {
+        "title": "BNG",
+        "url": "https://en.wikipedia.org/wiki/BNG"
+      },
+      {
+        "title": "NIBC Bank",
+        "url": "https://en.wikipedia.org/wiki/NIBC_Bank"
+      },
+      {
+        "title": "STOXX Europe 600",
+        "url": "https://en.wikipedia.org/wiki/STOXX_Europe_600"
+      },
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "ASN Bank on keskeyttänyt uusien käyttö- ja säästötilien sekä vakuutusten avaamisen verkossa.",
+        "Alankomaiden kyberturvallisuuskeskus on varoittanut rikollisista, jotka hyödyntävät tekoälyä ja pankkien rajapintoja asiakastunnistuksen ohittamiseen.",
+        "BNG, NIBC ja Ayvens Bank ovat sulkeneet osia järjestelmistään ennaltaehkäisevästi.",
+        "BNG-pankin järjestelmähäiriöt ovat vaikuttaneet kuntien etuuksien ja toimeentulotukien maksamiseen.",
+        "ASN Bankin olemassa olevien asiakkaiden tilit, maksut, käteisnostot ja asuntolainaprosessit toimivat normaalisti."
+      ],
+      "queries": [
+        "ASN Bank suspended online account opening",
+        "Netherlands cybersecurity center AI bank API fraud",
+        "BNG NIBC Ayvens Bank system shutdowns",
+        "BNG Bank system outage municipal benefit payments",
+        "ASN Bank current customer services status"
+      ],
+      "results": [
+        {
+          "title": "Three Dutch banks limit service due to cybersecurity threats",
+          "url": "https://www.reuters.com/legal/litigation/three-dutch-banks-limit-service-due-cybersecurity-threats-2026-12-29/",
+          "snippet": "2 days ago · Three medium-sized Dutch banks restricted some of their online services due to cybersecurity threats, they said on Tuesday, as a global surge in AI-powered attacks forces financial institutions to ..."
+        },
+        {
+          "title": "Police arrest two suspects in AI-powered bank fraud that cost ...",
+          "url": "https://nltimes.nl/2026/10/21/police-arrest-two-suspects-ai-powered-bank-fraud-cost-victims-eu380000",
+          "snippet": "Oct 21, 2026 · The suspects allegedly used AI-generated phone calls and a fake banking app to copy victims' bank cards remotely, allowing accomplices to withdraw thousands of euros. Victims came from across the Netherlands and ranged in age; dozens were in their twenties and thirties."
+        },
+        {
+          "title": "Dutch police: AI-voiced bank calls and an NFC card-relay app ...",
+          "url": "https://www.bankingnewsai.com/ai-incidents/dutch-banks-2026-ai-voice-helpdesk-nfc-relay-fraud",
+          "snippet": "Dec 12, 2026 · Police said Dutch banks reported the new fraud form through the Electronic Crimes Task Force in mid-September 2026, and the recordings impersonated several banks; the roughly 170 victims came from across the Netherlands."
+        },
+        {
+          "title": "Cyberdreiging voor Nederlandse financiële sector | NCSC",
+          "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector",
+          "snippet": "1 day ago · Dit is een nieuwsbericht in navolging van ons eerdere bericht over de verstoring van digitale diensten bij Nederlandse banken. We zien op basis van signalen en meldingen van partners een toename van verdachte activiteit in de financiële sector. De aanvallen zijn over het algemeen verkennend van aard: aanvallers proberen met behulp van AI-tools zoals ARTEX nieuwe klantaccounts te registreren ..."
+        },
+        {
+          "title": "Dutch Police Arrest Two Over NFC Relay Attacks That Drained ...",
+          "url": "https://www.securityweek.com/dutch-police-arrest-two-over-nfc-relay-attacks-that-drained-400000/",
+          "snippet": "Oct 26, 2026 · Two suspects were arrested in the Netherlands for stealing over $400,000 in a new type of bank helpdesk fraud."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus alkuperäisestä artikkelista:\n\n**1. Tuetut väittämät:**\nLähteet tukevat väitettä siitä, että useat Alankomaiden pankit ovat rajoittaneet palveluitaan kyberuhkien vuoksi (Lähde 1). NCSC vahvistaa, että hyökkääjät käyttävät tekoälytyökaluja (kuten ARTEX) uusien asiakastilien rekisteröintiin (Lähde 4).\n\n**2. Ristiriidat:**\nSuoria ristiriitoja ei löydy, mutta alkuperäinen artikkeli on hyvin yksityiskohtainen (mainitsee nimeltä ASN Bank, BNG, NIBC ja Ayvens), kun taas annetut lähteet 1 ja 4 ovat yleisluontoisempia.\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu maininta konkreettisista pidätyksistä ja NFC-korttien kopiointiin liittyvistä petoksista, joista lähteet 2, 3 ja 5 kertovat laajasti.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat yhteneväisiä. Lähde 1 ja 4 keskittyvät pankkijärjestelmien infrastruktuurin uhkiin, kun taas lähteet 2, 3 ja 5 käsittelevät yksittäisiin asiakkaisiin kohdistuvia tekoäly- ja NFC-huijauksia.\n\n**5. Yleisarvio:**\nArtikkeli vaikuttaa luotettavalta ja perustuu ajankohtaisiin raportteihin. Se keskittyy erityisesti pankkien operatiivisiin rajoituksiin, kun taas muut lähteet painottavat rikostutkintaa. Huomioitavaa on, että lähteissä 2, 3 ja 5 esiintyvät vuosiluvut (2026) ovat tulevaisuudesta, mikä viittaa joko virheeseen lähteissä tai simulointiin."
+    }
+  }
+}
