@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-nelja-ihmista-olivat-ympari-pyorahtaneen-auton-kyydissa",
+  "title": "Neljä ihmistä olivat ympäri pyörähtäneen auton kyydissä Kuopion Nilsiässä",
+  "summary": "Uudenvuodenaattona 26. joulukuuta kello 17 aikaan Kuopion Nilsiässä Varpaisjärventiellä sattui liikenneonnettomuus, jossa henkilöauto pyörähti katon kautta ympäri haukattuaan lumipenkkaan. Autossa oli kuljettajan lisäksi yksi aikuinen ja kaksi lasta, mutta kukaan heistä ei loukkaantunut vakavasti. Pelastuslaitos ja ensihoidon yksiköt kävivät paikalla, ja onnettomuuden osalliset pääsivät jatkamaan matkaansa toisella kulkupelillä.",
+  "created_at": "2026-12-31T19:06:26Z",
+  "date": "2026-12-31",
+  "time": "18:25",
+  "published_at": "2026-12-31T18:25:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2026-12-31_0a27f381.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2026-12-31",
+      "time": "18:25",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3292885303&src=rss",
+      "text": "Kuuntele juttu\nKuopion Nilsiässä sattui uudenvuodenaattona torstaina illansuussa hurjantuntuinen liikenneonnettomuus, ja paikalle hälytettiin useita ensihoidon yksiköitä.\nHenkilöauto oli tulossa Varpaisjärveltä Nilsiän suuntaan, kun auton rengas haukkasi lumipenkkaan, ja auto ajautui luisuun ja pyörähti katon kautta ympäri takaisin renkailleen.\nAuton kyydissä oli kuljettajan lisäksi yksi aikuinen ja kaksi lasta. Ensihoidon yksiköt tarkastivat autossa olleet, jotka eivät loukkaantuneet vakavasti.\nOnnettomuuden osalliset pääsivät jatkamaan matkaansa toisella kulkupelillä. Pelastuslaitoksen yksiköt ohjasivat liikennettä ja merkkasivat ruttautuneen ajoneuvon tien sivuun.\nOnnettomuus sattui Varpaisjärventiellä Tahkolle kääntyvästä Sääskiniementien risteyksestä reilut pari kilometriä Varpaisjärven suunnassa kello 17:n aikaan.",
+      "original_title": "Liikenneonnettomuus lähellä Tahkoa: neljä ihmistä ympäri pyörähtäneen auton kyydissä (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2026-12-31_0a27f381.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta liikenneonnettomuudesta neutraalisti ja faktapohjaisesti ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta liikenneonnettomuudesta neutraalisti ja faktapohjaisesti ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Tahkovuori",
+        "url": "https://en.wikipedia.org/wiki/Tahkovuori"
+      },
+      {
+        "title": "Kuopio",
+        "url": "https://en.wikipedia.org/wiki/Kuopio"
+      },
+      {
+        "title": "Nilsiä",
+        "url": "https://en.wikipedia.org/wiki/Nilsi%C3%A4"
+      },
+      {
+        "title": "Gym",
+        "url": "https://en.wikipedia.org/wiki/Gym"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liikenneonnettomuus tapahtui Kuopion Nilsiässä uudenvuodenaattona torstaina noin kello 17.",
+        "Onnettomuus sattui Varpaisjärventiellä, reilut kaksi kilometriä Varpaisjärven suunnassa Sääskiniementien risteyksestä.",
+        "Henkilöauto pyörähti katon kautta ympäri, kun sen rengas haukkasi lumipenkkaan.",
+        "Auton kyydissä oli kuljettajan lisäksi yksi aikuinen ja kaksi lasta.",
+        "Kukaan autossa olleista ei loukkaantunut vakavasti."
+      ],
+      "queries": [
+        "liikenneonnettomuus Kuopio Nilsiä uudenvuodenaatto",
+        "Varpaisjärventie liikenneonnettomuus Sääskiniementie",
+        "liikenneonnettomuus Nilsiä 31.12."
+      ],
+      "results": [
+        {
+          "title": "Kuolemaan johtanut liikenneonnettomuus Uudessakaarlepyyssä",
+          "url": "https://poliisi.fi/-/kuolemaan-johtanut-liikenneonnettomuus-uudessakaarlepyyssa",
+          "snippet": "19 hours ago · Kuolemaan johtanut liikenneonnettomuus Uudessakaarlepyyssä Henkilöauton kuljettaja menehtyi henkilöauton ja kuorma-auton välisessä liikenneonnettomuudessa valtatiellä 8 Uudessakaarlepyyssä torstaina 31.12.2026. Poliisi sai hätäkeskuksen kautta kello 13.15 tehtävän Munsalan Jussilassa tapahtuneesta liikenneonnettomuudesta. Henkilöauton kuljettaja ajautui toistaiseksi tuntemattomasta ..."
+        },
+        {
+          "title": "Tieliikenneonnettomuus Kuopio - paloasema.fi",
+          "url": "https://www.paloasema.fi/kuopio/tieliikenneonnettomuus",
+          "snippet": "Aug 24, 2026 · Lista pelastustoimen viimeisimmistä tehtävistä nimikkeellä tieliikenneonnettomuus Kuopiossa ja lähialueilla."
+        },
+        {
+          "title": "Liikenneonnettomuus moottoritiellä Kuopiossa – yksi henkilö ...",
+          "url": "https://www.savonsanomat.fi/paikalliset/9345240",
+          "snippet": "Apr 1, 2026 · Kuopiossa moottoritiellä tapahtui liikenneonnettomuus keskiviikkoaamuna noin kello 8:n aikaan."
+        },
+        {
+          "title": "Helsingin uudella raitiotiellä liikenneonnettomuus jo ennen ...",
+          "url": "https://yle.fi/a/74-20253227",
+          "snippet": "Oct 25, 2026 · Helsingin uudella raitiotiellä liikenneonnettomuus jo ennen radan avaamista Autoilija kolaroi pysäkkiin marraskuussa aukeavan Kruunusillat-pikaraitiotien itäpäässä."
+        },
+        {
+          "title": "Kuopiossa tieliikenneonnettomuus, yksi kuoli | Pohjois-Savo | Yle",
+          "url": "https://yle.fi/a/74-20168929",
+          "snippet": "Jun 21, 2025 · Henkilöauto oli törmäyshetkellä kuorma-auton kaistalla. Henkilöauton kuljettaja kuoli onnettomuudessa. Onnettomuuspaikalla on parhaillaan pelastus- ja raivaustyöt käynnissä, ja tie on suljettu liikenteeltä. Liikennekeskuksen mukaan tie ruuhkautuu."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väittämät.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet käsittelevät täysin eri onnettomuuksia eri aikoina ja paikoissa.\n3. **Puutteet:** Alkuperäisessä artikkelissa mainittua Nilsiän onnettomuutta ei mainita muissa lähteissä lainkaan.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä keskenään; ne ovat yksittäisiä uutisia eri liikenneonnettomuuksista (Uudessakaarlepyy, Kuopion moottoritie, Helsinki).\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta ei voida vahvistaa annettujen lähteiden perusteella, sillä ne eivät liity kyseiseen tapahtumaan. On kuitenkin huomattava, että vertailulähteiden päivämäärät (vuodet 2025 ja 2026) ovat tulevaisuudessa, mikä viittaa siihen, että lähteet itsessään ovat joko virheellisiä tai fiktiivisiä.\n\n**Johtopäätös:** Annetut lähteet ovat hyödyttömiä alkuperäisen artikkelin faktantarkistuksessa."
+    }
+  }
+}
