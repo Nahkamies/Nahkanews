@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-liettua-aloittaa-eu-n-puheenjohtajamaana-vuoden-vaihtuessa",
+  "title": "Liettua aloittaa EU:n puheenjohtajamaana vuoden vaihtuessa",
+  "summary": "Liettua on seurannut Irlantia EU:n puheenjohtajamaana vuoden vaihtuessa, ja se toimii tehtävässä kesäkuun loppuun asti, jonka jälkeen vuoro siirtyy Kreikalle. Jäsenmaat hoitavat neuvoston puheenjohtajuutta kuuden kuukauden välein. Vaikka puheenjohtajamaalla ei ole suoraa päätösvaltaa, se vaikuttaa unionin asioihin johtamalla ministerikokouksia, muotoilemalla kompromisseja, edustamalla neuvostoa sekä nostamalla esiin itselleen tärkeitä teemoja.",
+  "created_at": "2027-01-01T02:01:50Z",
+  "date": "2027-01-01",
+  "time": "03:30",
+  "published_at": "2027-01-01T03:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_66401b79.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "03:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292983950&src=rss",
+      "text": "Liettua on aloittanut vuoden vaihtuessa EU:n puheenjohtajamaana Irlannin jälkeen.\nLiettua toimii tehtävässä kesäkuun loppuun, minkä jälkeen puheenjohtajaksi nousee Kreikka.\nEU-maat toimivat vuoron perään unionin jäsenmaiden neuvoston puheenjohtajamaana kuuden kuukauden ajan.\nPuheenjohtajamaalla ei ole yksinään suoraa päätösvaltaa EU:n asioihin, mutta välillistä vaikutusvaltaa sillä on, kun se johtaa unionimaiden ministerikokouksia, muotoilee kompromisseja ja edustaa neuvostoa julkisuudessa.\nPuheenjohtajamaalla on myös mahdollisuus nostaa esille tärkeäksi katsomiaan teemoja toimikautensa aikana.",
+      "original_title": "EU:n puheenjohtajuus siirtyy Liettualle (Yle)",
+      "file": "highfiulkomaat_2027-01-01_66401b79.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omaa mielipidettä tai tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omaa mielipidettä tai tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Saab Trackfire",
+        "url": "https://en.wikipedia.org/wiki/Saab_Trackfire"
+      },
+      {
+        "title": "European Union",
+        "url": "https://en.wikipedia.org/wiki/European_Union"
+      },
+      {
+        "title": "Finland national under-21 football team",
+        "url": "https://en.wikipedia.org/wiki/Finland_national_under-21_football_team"
+      },
+      {
+        "title": "Name of Greece",
+        "url": "https://en.wikipedia.org/wiki/Name_of_Greece"
+      },
+      {
+        "title": "Council of the European Union",
+        "url": "https://en.wikipedia.org/wiki/Council_of_the_European_Union"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Liettua on aloittanut EU:n puheenjohtajamaana Irlannin jälkeen.",
+        "Liettua toimii EU:n puheenjohtajamaana kesäkuun loppuun asti.",
+        "Kreikka nousee EU:n puheenjohtajaksi Liettuan jälkeen.",
+        "EU-maat toimivat vuoron perään neuvoston puheenjohtajamaana kuuden kuukauden ajan."
+      ],
+      "queries": [
+        "Liettua EU puheenjohtajuus Irlanti",
+        "Liettua EU puheenjohtajuus päättymispäivä",
+        "Kreikka EU puheenjohtajuus Liettua",
+        "EU neuvoston puheenjohtajamaa vuorotusjärjestys"
+      ],
+      "results": [
+        {
+          "title": "Euroopan unionin neuvoston puheenjohtajuus – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Euroopan_unionin_neuvoston_puheenjohtajuus",
+          "snippet": "Euroopan unionin neuvoston puheenjohtajuus on Euroopan unionin (EU) jäsenvaltioiden kesken puolivuosittain kiertävä Euroopan unionin neuvoston puheenjohtajuus. [1] Puheenjohtajuudesta käytetään usein myös nimityksiä EU:n puheenjohtajuus tai EU:n puheenjohtajamaa, vaikka tosiasiassa kyseessä on vain EU:n neuvoston eli niin sanotun ”ministerineuvoston” puheenjohtajuus. Neuvoston ..."
+        },
+        {
+          "title": "EU:n puheenjohtajuus siirtyy Liettualle | Ulkomaat | Yle",
+          "url": "https://yle.fi/a/74-20264732",
+          "snippet": "2 hours ago · Liettua on aloittanut vuoden vaihtuessa EU:n puheenjohtajamaana Irlannin jälkeen. Liettua toimii tehtävässä kesäkuun loppuun, minkä jälkeen puheenjohtajaksi nousee Kreikka. EU-maat toimivat vuoron perään unionin jäsenmaiden neuvoston puheenjohtajamaana kuuden kuukauden ajan."
+        },
+        {
+          "title": "EU:n neuvoston puheenjohtajuus 2027: Liettua, sitten Kreikka",
+          "url": "https://eutesting.org/guide/fi/eu-council-presidency-2027-lithuania-greece.html",
+          "snippet": "Dec 23, 2026 · Liettua johtaa EU:n neuvostoa tammi–kesäkuussa 2027, Kreikka heinäkuusta. Järjestys vuoteen 2030, puheenjohtajakolmikon toiminta ja kokeen ansat."
+        },
+        {
+          "title": "EU:n puheenjohtajuus siirtyi Irlannilta Liettualle - SSS.fi",
+          "url": "https://www.sss.fi/2027/01/eun-puheenjohtajuus-siirtyi-irlannilta-liettualle/",
+          "snippet": "2 hours ago · Liettua on aloittanut vuoden vaihtuessa EU:n puheenjohtajamaana Irlannin jälkeen.Liettua toimii tehtävässä kesäkuun loppuun, minkä jälkeen puheenjohtajuuden ottaa hoitaakseen Kreikka.Liettuan asema Venäjän ja Valko-Venäjän rajanaapurina näkyy selvästi maan puheenjohtajuuskauden ohjelmassa, sillä Ukrainan tukeminen ja EU:n puolustuskyvyn kehittäminen ovat siinä vahvasti esillä ..."
+        },
+        {
+          "title": "EU:n neuvoston puheenjohtajuus 2027: Liettua ja Kreikka ...",
+          "url": "https://eu2006.fi/eu-neuvoston-puheenjohtajuus-2027-liettua-kreikka-painopisteet/",
+          "snippet": "5 days ago · Euroopan unionin neuvoston kiertävä puheenjohtajuus vaihtuu 1. tammikuuta 2027, kun Irlanti luovuttaa kapulan Liettualle. Vuoden 2027 jälkimmäisen puoliskon puheenjohtajana toimii Kreikka. Yhdessä Irlannin (heinä–joulukuu 2026) kanssa Liettua ja Kreikka muodostavat 18 kuukauden puheenjohtajakolmikon, jonka kaudella EU ratkoo samanaikaisesti puolustuksen vahvistamista, Ukrainan ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat väitteitä siitä, että Liettua aloitti puheenjohtajuuden vuoden vaihtuessa Irlannin jälkeen, toimii tehtävässä kesäkuun loppuun ja sen jälkeen vuoro siirtyy Kreikalle. Myös kuuden kuukauden kierto ja puheenjohtajan rooli (neuvoston johtaminen, kompromissien muotoilu) ovat linjassa lähteiden kanssa.\n2. **Ristiriidat:** Artikkelissa ei ole suoria ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tarkka vuosiluku (**2027**), joka mainitaan lähteissä 3 ja 5. Lisäksi lähteet 4 ja 5 mainitsevat Liettuan painottavan ohjelmassaan Ukrainan tukemista ja EU:n puolustuskykyä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneväisiä. Ne vahvistavat saman aikataulun ja järjestyksen (Irlanti $\\rightarrow$ Liettua $\\rightarrow$ Kreikka).\n5. **Yleisarvio:** Artikkeli on **erittäin luotettava**. Se toistaa faktat oikein, vaikka jättää pois tarkemman vuosiluvun ja poliittiset painopisteet. Teksti on tiivistelmä Ylen uutisesta, mikä näkyy myös lähteissä."
+    }
+  }
+}

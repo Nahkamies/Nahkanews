@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-poliisi-etsii-kadonnutta-16-vuotiasta-poikaa",
+  "title": "Poliisi etsii kadonnutta 16-vuotiasta poikaa Uudessakaupungissa",
+  "summary": "Lounais-Suomen poliisi etsii 16-vuotiasta poikaa, joka katosi Uudessakaupungissa uudenvuodenyönä puolenyön aikaan. Poika nähtiin viimeksi Ankkakujalla, josta hän poistui tuntemattomaan suuntaan. Kadonneella on mustapunaiset hiukset ja ruskeat silmät, ja hänellä oli päällään musta toppatakki, mustat collegehousut, tumma lippis sekä punamustat skeittarikengät. Poliisi pyytää ilmoittamaan havainnot hätänumeroon 112.",
+  "created_at": "2027-01-01T02:02:20Z",
+  "date": "2027-01-01",
+  "time": "03:30",
+  "published_at": "2027-01-01T03:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2027-01-01_e40a53d2.txt",
+    "highfikotimaa_2027-01-01_4d1194d9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "03:30",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3292984356&src=rss",
+      "text": "Lounais-Suomen poliisi tiedottaa etsivänsä Uudessakaupungissa kadonnutta 16-vuotiasta teinipoikaa.\nPoika katosi uudenvuodenyönä. Hänet nähtiin viimeksi Ankkakujalla, josta hän poistui tuntemattomaan suuntaan.\nKadonneella oli katoamishetkellä päällään musta toppatakki, mustat collegehousut, tumma lippis ja punamustat skeittarikengät.\nHavainnot kadonneesta tulee ilmoittaa hätänumeroon 112.",
+      "original_title": "Poliisi etsii kadonnutta teini­poikaa Uudessa­kaupungissa (Ilta-Sanomat)",
+      "file": "highfikotimaa_2027-01-01_e40a53d2.txt"
+    },
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "03:25",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3292982716&src=rss",
+      "text": "Kotimaa\nPoliisi etsii teinipoikaa Uudessakaupungissa – Pyytää apua\nPoliisi pyytää ilmoittamaan havainnot kadonneesta hätänumeroon 112.\nPoliisi etsii kadonnutta 16-vuotiasta poikaa Uudessakaupungissa.\nPoliisi sai ilmoituksen kadonneesta puolenyön aikaan uudenvuodenyönä. Hänet nähtiin viimeksi Ankkakujalla, josta hän poistui tuntemattomaan suuntaan.\nKadonnut on ruskeasilmäinen ja hänellä on mustapunaiset hiukset. Hänellä oli poistuessaan päällään musta toppatakki, mustat collegehousut, tumma lippis ja punamustat skeittarikengät.\nPoliisi pyytää ilmoittamaan havainnoista hätänumeroon 112.",
+      "original_title": "16-vuotias poika kateissa Uudessa­kaupungissa (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_4d1194d9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Tekstit ovat neutraaleja, faktapohjaisia poliisitiedotteiden välityksiä, joissa ei ole tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Tekstit ovat neutraaleja, faktapohjaisia poliisitiedotteiden välityksiä, joissa ei ole tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Uusikaupunki",
+        "url": "https://en.wikipedia.org/wiki/Uusikaupunki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lounais-Suomen poliisi etsii Uudessakaupungissa kadonnutta 16-vuotiasta poikaa.",
+        "Poika katosi uudenvuodenyönä, ja poliisi sai ilmoituksen asiasta puolenyön aikaan.",
+        "Poika nähtiin viimeksi Ankkakujalla.",
+        "Kadonneella on mustapunaiset hiukset ja ruskeat silmät.",
+        "Kadonneella oli päällään musta toppatakki, mustat collegehousut, tumma lippis ja punamustat skeittarikengät."
+      ],
+      "queries": [
+        "kadonnut 16-vuotias poika Uusikaupunki",
+        "Lounais-Suomen poliisi kadonnut poika Uusikaupunki",
+        "kadonnut poika Ankkakuja Uusikaupunki"
+      ],
+      "results": [
+        {
+          "title": "16-vuotias Elias kadonnut Uudessakaupungissa - Poliisi pyytää ...",
+          "url": "https://tilannemedia.fi/16-vuotias-elias-kadonnut-uudessakaupungissa-poliisi-pyytaa-havaintoja/",
+          "snippet": "2 hours ago · Uudessakaupungissa on kadonnut 16-vuotias poika uudenvuodenyönä. Lounais-Suomen poliisilaitos pyytää yleisöltä havaintoja kadonneesta nuoresta."
+        },
+        {
+          "title": "Asunto Oy Santtion Portti, Uusikaupunki, Ankkakuja 2",
+          "url": "https://www.etuovi.com/myytavat-asunnot/uusikaupunki/santtio/taloyhtiot/0213083-7/asunto-oy-santtion-portti-uusikaupunki",
+          "snippet": "Tutustu taloyhtiöön: Asunto Oy Santtion Portti, Uusikaupunki. Katso taloyhtiön tiedot Etuovi.comista ja löydä uusi kotisi jo tänään!"
+        },
+        {
+          "title": "53 m² Ankkakuja 8, 23500 Uusikaupunki Kerrostalo Kaksio ...",
+          "url": "https://asunnot.oikotie.fi/vuokra-asunnot/uusikaupunki/24811582",
+          "snippet": "Ankkakuja 8, Uusikaupunki Vuokra on 500 euroa/kk, sisältäen yhden hengen vesimaksun 15 eur/hlö/kk Vakuus yhden kuukauden vuokra 485 euroa Oma sähkösopimus Parvekenäkymä merelle päin Rauhallinen ympäristö Kauppa 9 min Päiväkoti 12 min Koulu 12 min Bussipysäkki 2 min Ranta lähellä HUOM! Jätä asuntohakemus klikkaamalla Vuokraa tästä -painiketta. Hakemuksen jättäminen ei sido ..."
+        },
+        {
+          "title": "Ankkakuja 6 - Santtio, Uusikaupunki | Oikotie Asunnot",
+          "url": "https://asunnot.oikotie.fi/talo/ankkakuja-6-uusikaupunki/3118640",
+          "snippet": "Ankkakuja 6, 23500, Uusikaupunki Lisää talo suosikiksi ja saat tietoa uusista ilmoituksista ja hintamuutoksista tässä kohteessa. Talolla on 0 suosikiksi merkintää."
+        },
+        {
+          "title": "Vuosaaressa kadonnut poika löytyi - Ilta-Sanomat",
+          "url": "https://www.is.fi/kotimaa/art-2000011508804.html",
+          "snippet": "Sep 21, 2025 · Vuosaaressa sunnuntaina iltapäivällä kadonnut 10-vuotias poika on löytynyt. Hän on poliisin mukaan kunnossa. Poika katosi Vuosaaren metroaseman läheisestä leikkipuistosta. Poliisi kiittää saamistaan havainnoista. Päivitys 21.9.2025 kello 19.25: Artikkelia päivitetty kauttaaltaan tiedolla siitä, että poika on nyt löytynyt."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä 16-vuotiaan pojan katoamisesta Uudessakaupungissa uudenvuodenyönä, Lounais-Suomen poliisin etsinnöistä, viimeisimmästä havainnopaikasta (Ankkakuja) sekä vaatetuksesta (musta toppatakki, collegehousut, lippis, punamustat kengät).\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat toisessa uutislähteessä mainitut tuntomerkit (ruskeat silmät, mustapunaiset hiukset) sekä tieto siitä, että ilmoitus tuli puolenyön aikaan. Lähde 1 mainitsee pojan nimen (Elias), jota alkuperäisessä artikkelissa ei ole.\n4. **Lähteiden yhtenevyys:** Uutislähteet ovat keskenään yhteneviä. Muut lähteet (2–4) ovat kiinteistöilmoituksia, jotka vain vahvistavat Ankkakujan sijainnin Uudessakaupungissa. Lähde 5 käsittelee eri tapausta Vuosaaressa eikä liity asiaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava, sillä sen tiedot täsmäävät muiden uutislähteiden kanssa. Se on vain tiivistetty versio laajemmasta tiedotteesta."
+    }
+  }
+}
