@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-iso-britanniassa-astuu-voimaan-laki-joka-kieltaa-tupakan",
+  "title": "Iso-Britanniassa astuu voimaan laki, joka kieltää tupakan myynnin nuoremmille ikäluokille",
+  "summary": "Isossa-Britanniassa astuu voimaan lakimuutos, jonka tavoitteena on kasvattaa savuttomia sukupolvia ja parantaa kansanterveyttä. Uuden säädöksen mukaan tupakkatuotteita, kasviperäisiä tupakan vastineita ja sätkäpapereita saa myydä vain henkilöille, jotka ovat täyttäneet 18 vuotta ennen 1. tammikuuta 2027. Kielto koskee myös ulkomaalaisia vierailijoita sekä tuotteiden ostamista nuorten puolesta, ja se ulottuu kaikkiin vuonna 2009 ja sen jälkeen syntyneisiin. Sähkösavukkeita ei kielletä tällä lailla, mutta niiden myynti alle 18-vuotiaille on jo kielletty. Toimenpiteillä pyritään vähentämään tupakoinnin aloittamista maassa, jossa tupakointiin liittyy NHS:n mukaan keskimäärin 205 kuolemaa päivässä.",
+  "created_at": "2027-01-01T17:07:09Z",
+  "date": "2027-01-01",
+  "time": "18:15",
+  "published_at": "2027-01-01T18:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_72d0f68d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "18:15",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293182622&src=rss",
+      "text": "Tässä maassa 18 vuotta täyttävä ei saa enää ostaa tupakkaa\nIso-Britannian tavoite kasvattaa savuttomia sukupolvia konkretisoituu perjantaina, kun syntymävuoteen sidottu lakimuutos astuu voimaan. Tupakkaa saa myydä jatkossa vain niille, jotka ovat täyttäneet 18 vuotta ennen 1. tammikuuta 2027.\nTätä nuoremmille tupakkatuotteita ei myydä edes sen jälkeen kun he ovat täysi-ikäisiä. Tämä koskee myös maassa vierailevia ulkomaalaisia.\nIso-Britannia päätti viime vuonna tiukasta linjasta, jonka mukaan vuonna 2009 syntyneille ja sitä nuoremmille ei saa myydä tupakkatuotteita, kasviperäisiä tupakan vastineita eikä sätkäpapereita. Myös tuotteiden ostaminen heidän puolestaan on rikos.\nLaki ei sisällä sähkösavukkeiden myyntikieltoa. Niitä koskevat tiukennukset, joiden mukaan ei muun muassa saa myydä tai hankkia sähkösavukkeita ja nikotiinituotteita alle 18-vuotiaille, tulivat voimaan jo vuonna 2026.\nKansallisen terveyspalvelu NHS:n tilastojen mukaan keskimäärin 205 ihmistä kuolee päivittäin tupakan takia Isossa-Britanniassa. Uudella lailla pyritään vähentämään tupakoinnin aloittamista ja kohentamaan kansanterveyttä.",
+      "original_title": "Tässä maassa 18 vuotta täyttävä ei saa enää ostaa tupakkaa (Iltalehti)",
+      "file": "highfiulkomaat_2027-01-01_72d0f68d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta lainsäädännöstä ja sen vaikutuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta lainsäädännöstä ja sen vaikutuksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Isossa-Britanniassa astuu voimaan lakimuutos, jonka mukaan tupakkaa saa myydä vain henkilöille, jotka ovat täyttäneet 18 vuotta ennen 1. tammikuuta 2027.",
+        "Myyntikielto koskee myös maassa vierailevia ulkomaalaisia.",
+        "Vuonna 2009 syntyneille ja sitä nuoremmille ei saa myydä tupakkatuotteita, kasviperäisiä tupakan vastineita eikä sätkäpapereita.",
+        "Laki ei sisällä sähkösavukkeiden myyntikieltoa.",
+        "NHS:n tilastojen mukaan Isossa-Britanniassa kuolee keskimäärin 205 ihmistä päivittäin tupakan takia."
+      ],
+      "queries": [
+        "UK tobacco sales age limit 2027",
+        "UK smoking ban foreign visitors",
+        "UK tobacco ban 2009 born and younger",
+        "UK tobacco law electronic cigarettes exemption",
+        "NHS UK smoking death statistics daily"
+      ],
+      "results": [
+        {
+          "title": "Selling tobacco, herbal smoking products and cigarette papers",
+          "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+          "snippet": "Aug 11, 2026 · Changes to age of sale rules and related regulations for tobacco and herbal smoking products and cigarette papers from 29 October 2026 and 1 January 2027."
+        },
+        {
+          "title": "UK bans sale of cigarettes and other tobacco products to ...",
+          "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+          "snippet": "12 hours ago · On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009."
+        },
+        {
+          "title": "What is the new law on tobacco - Better Health - NHS",
+          "url": "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act/",
+          "snippet": "From 1 January 2027, it is illegal for shops and other retailers in the UK to sell tobacco products to anyone born on or after 1 January 2009. This law is part of the Tobacco and Vapes Act 2026 and will help create the UK’s first smoke-free generation. This page explains what the new law means and how it may affect you."
+        },
+        {
+          "title": "Tobacco Sales Rules 2027: UK Ban and Date Explained",
+          "url": "https://whatschanging.co.uk/tobacco-sales-rules-2027/",
+          "snippet": "Sep 29, 2026 · From 1 January 2027, retailers cannot sell tobacco to anyone born on or after 1 January 2009. See products covered, penalties and UK-wide rules."
+        },
+        {
+          "title": "UK Tobacco Age Restrictions 2027 | UK Ecig Station",
+          "url": "https://ukecigstation.com/pages/tobacco-age-of-sale",
+          "snippet": "From 1 Jan 2027, tobacco can't be sold to anyone born on or after 1 Jan 2009. Which products are affected, what stays 18+ and how age checks work."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Isossa-Britanniassa kielletään tupakka, kasviperäiset vastineet ja sätkäpaperit niiltä, jotka on syntynyt 1. tammikuuta 2009 tai sen jälkeen. Tavoitteena on \"savuton sukupolvi\".\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää lakimuutoksen astuvan voimaan \"perjantaina\", mutta lähteet 1, 3, 4 ja 5 ilmoittavat voimaantulopäiväksi 1. tammikuuta 2027. Lähde 2 mainitsee perjantain, mutta se on julkaistu vasta myöhemmin. Artikkelin väite sähkösavukkeiden säädösten voimaantulosta vuonna 2026 on linjassa Tobacco and Vapes Act 2026 -lain kanssa.\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee NHS:n kuolinluvut (205/pv), joita ei mainita tiivistetyissä lähteissä. Lähteet eivät erikseen vahvista väitettä ulkomaalaisten kosketuksesta tai muiden puolesta ostamisen rikollisuudesta, vaikka ne viittaavat yleisiin myyntikieltoihin.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä syntymävuoden (2009) ja voimaantulovuoden (2027) suhteen.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava ja perustuu tosiasioihin. Suurin epäselvyys liittyy tarkkaan voimaantulopäivään (perjantai vs. 1.1.2027), mikä voi johtua julkaisuajankohdasta tai eri vaiheissa olevista säädöksistä."
+    }
+  }
+}

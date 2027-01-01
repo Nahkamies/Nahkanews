@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-kuuba-kiistaa-yhdysvaltojen-tuhoamien-droonien-olleen",
+  "title": "Kuuba kiistää Yhdysvaltojen tuhoamien droonien olleen hyökkäysaseita",
+  "summary": "Kuuban armeija ilmoitti, että Yhdysvaltojen maanantaina Havannan satamassa tuhoamat 30–50 ilma- ja meridroonia oli tarkoitettu ainoastaan puolustuskäyttöön, eivätkä ne soveltuneet hyökkäyksiin. Yhdysvallat perusteli iskua Kuuban aiheuttamalla turvallisuusuhalla, mutta toimintaa on laajasti kritisoitu kansainvälisen oikeuden vastaisena.",
+  "created_at": "2027-01-01T17:03:42Z",
+  "date": "2027-01-01",
+  "time": "18:50",
+  "published_at": "2027-01-01T18:50:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_10c6ee2b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "18:50",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293191240&src=rss",
+      "text": "Yhdysvaltain tuhoamat droonit eivät Kuuban mukaan soveltuneet höykkäskäyttöön.\nKuuban armeijan edustajan mukaan Yhdysvaltojen tuhoamat ilma- ja meridroonit oli tarkoitettu puhtaasti puolustuskäyttöön.\nYhdysvaltojen pommittamalla paikalla Havannan satamassa oli 30–50 droonia, mutta niiden teknologia ei Kuuban armeijan edustajan mukaan soveltunut hyökkäyskäyttöön.\nYhdysvallat on perustellut maanantaista iskuaan Kuuban aiheuttamalla turvallisuusuhalla. Iskua on laajalti pidetty kansainvälisen oikeuden vastaisena.\nPresidentti Donald Trumpin jakamia kuvia väitetyistä kuubalaisista drooneista.",
+      "original_title": "Kuuba: Tuhotut droonit tarkoitettu vain puolustukseen (MTV Uutiset)",
+      "file": "highfiulkomaat_2027-01-01_10c6ee2b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti eri osapuolten (Kuuba ja Yhdysvallat) näkemyksiä ja väitteitä tapahtuneesta ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti eri osapuolten (Kuuba ja Yhdysvallat) näkemyksiä ja väitteitä tapahtuneesta ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvallat pommitti Havannan satamassa sijainnutta kohdetta maanantaina.",
+        "Havannan sataman pommitetulla paikalla oli 30–50 droonia.",
+        "Kuuban armeijan edustaja väittää, että tuhoamansa ilma- ja meridroonit oli tarkoitettu vain puolustuskäyttöön.",
+        "Yhdysvallat perusteli iskua Kuuban aiheuttamalla turvallisuusuhalla.",
+        "Presidentti Donald Trump jakoi kuvia väitetyistä kuubalaisista drooneista."
+      ],
+      "queries": [
+        "USA bombing Havana harbor Monday",
+        "drones Havana harbor attack",
+        "Cuban army defense drones Havana",
+        "USA security threat Cuba strike",
+        "Donald Trump Cuban drones photos"
+      ],
+      "results": [
+        {
+          "title": "2026 United States attack on Cuba - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+          "snippet": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island. [4][5][6][7] It is the most direct military action by the US against Cuba since the failed Bay of Pigs Invasion in 1961, and received widespread international concern and ..."
+        },
+        {
+          "title": "Photos: U.S. strikes in Cuba wreck warehouses at the Port of Havana ...",
+          "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318766782.html",
+          "snippet": "The warehouses, President Donald Trump said, were used to assemble and store attack drones and missiles. U.S. F-35 fighter jets deployed precision bombs on the targets, the Pentagon announced."
+        },
+        {
+          "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
+          "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+          "snippet": "Four F-35s dropped stand-off munitions on unmanned system facilities at La Habana Naval Shipyard in Havana to destroy Cuban drone and missile facilities last night, according to U.S. officials."
+        },
+        {
+          "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+          "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+          "snippet": "The U.S. attacked a Cuban naval shipyard , President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program."
+        },
+        {
+          "title": "U.S. Strikes Cuban Drone Weapons Facility in Havana | TheDefenseWatch.com",
+          "url": "https://thedefensewatch.com/policy-strategy/us-strike-cuban-drone-weapons-facility-havana/",
+          "snippet": "The Pentagon says U.S. F-35A fighters struck a Cuban drone weapons facility at Havana port, raising questions about the alleged threat and strike results."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat Yhdysvaltojen iskun Havannan satamaan/telakalle, kohteiden liittyneen drooneihin ja ohjuksiin sekä presidentti Trumpin roolin tiedottamisessa.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää droonien olleen vain puolustuskäyttöön, kun taas lähteet 2, 4 ja 5 mainitsevat Yhdysvaltojen kuvanneen niitä hyökkäysaseiksi tai osaksi aseohjelmaa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta iskussa käytetyistä F-35-hävittäjistä sekä taustalla olleesta polttoaineblokadista ja humanitaarisesta kriisistä (Lähde 1).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä: kaikki vahvistavat iskun kohteen, ajankohdan ja liittyvät droonit/ohjukset.\n5. **Yleisarvio:** Artikkeli on osittain luotettava, mutta se on yksipuolinen. Se painottaa Kuuban armeijan näkökulmaa (puolustuskäyttö) ja jättää huomioimatta Yhdysvaltojen perustelut sekä iskun laajemman geopoliittisen kontekstin.\n\n**Huomio:** Lähteiden päivämäärä (2026) viittaa siihen, että kyseessä on fiktiivinen tai spekulatiivinen skenaario, ei historiallinen tosiasia."
+    }
+  }
+}

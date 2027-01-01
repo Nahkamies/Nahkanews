@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-yk-n-hyvaksyma-uusi-maailmankartta-korjaa-maiden",
+  "title": "YK:n hyväksymä uusi maailmankartta korjaa maiden todelliset mittasuhteet",
+  "summary": "YK:n yleiskokous päätti syyskuussa siirtyä asteittain käyttämään Equal Earth -projektiota perinteisen, vuonna 1569 kehitetyn Mercatorin karttaprojektiota korvaavana mallina. Uusi esitystapa kuvaa maat lähempänä niiden todellista kokoa, mikä saa pohjoiset alueet, kuten Suomen, näyttämään huomattavasti pienemmiltä kuin aiemmin. Muutoksen tavoitteena on purkaa kartografista kolonialismia ja antaa oikeudenmukaisempi kuva erityisesti Afrikan mantereesta, joka on perinteisissä kartoissa näyttänyt liian pieneltä. Päätöstä kannattivat 164 maata, kun taas vain Yhdysvallat äänesti sitä vastaan. Vaikka päätös ei ole oikeudellisesti sitova, sen odotetaan vaikuttavan tulevaisuudessa opetussuunnitelmiin ja teknologiaan.",
+  "created_at": "2027-01-01T17:02:42Z",
+  "date": "2027-01-01",
+  "time": "18:55",
+  "published_at": "2027-01-01T18:55:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_43f8dc87.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "18:55",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293191718&src=rss",
+      "text": "Suomi kutistui uudella maailmankartalla – Näin rajusti mittasuhteet muuttuivat\nSuomi on paljon totuttua pienemmän näköinen maailmankartassa.\nYK:n yleiskokous hyväksyi syyskuussa uuden maailmankartan, jossa maat kuvataan lähempänä niiden todellista kokoa. Uudessa maailmankartassa käytetään Equal Earth -projektiota.\nKoska Suomi sijaitsee pohjoisessa, se jää uudessa esitystavassa verrattain totuttua pienemmäksi.\n”Sähköpyörällä Lappiin”\nEräs käyttäjä nostaa esiin viestipalvelu X:ssä, että hyvä esimerkki mittasuhteiden vääristymästä on Suomen ja Espanjan välinen kokoero.\nPerinteisissä verkkokartoissa Suomi näyttää kaksi kertaa Espanjaa suuremmalta, vaikka todellisuudessa Suomi on kolmanneksen Espanjaa pienempi.\nJos julkaisu ei näy, katso se täältä.\nMyös liikemies Jari Sarasvuo huomasi Suomen pienentymisen.\n– Suomi kutistui niin paljon, että en aio enää lentää hiihtolomalle Lappiin, vaan menen sähköpyörällä, Sarasvuo letkautti tuoreeltaan syyskuussa X:ssä.\nSyy Suomen ja muiden pohjoisten alueiden kutistumiseen löytyy Mercatorin projektion tavasta vääristää mittasuhteita.\nVanha karttamalli suurentaa pohjoisia alueita ja kutistaa päiväntasaajan seutuja. Tämän vuoksi esimerkiksi Afrikka näyttää perinteisellä kartalla Grönlannin kokoiselta, vaikka maanosa on todellisuudessa 14 kertaa suurempi.\nVain USA vastusti\nYK:n yleiskokous päätti syyskuussa, että asteittain luovutaan perinteisestä, vuonna 1569 kehitetystä Mercatorin karttaprojektiosta. Sen tilalle otetaan tarkempi, vuonna 2018 kehitetty Equal Earth -kartta.\nUudistus sai yleiskokouksessa laajan tuen, sillä äänestyksessä 164 maata kannatti esitystä ja kuusi pidättäytyi äänestämästä.\nVain Yhdysvallat äänesti päätöstä vastaan pitäen sitä tarpeettomana.\nKorjataan vääristyneitä mielikuvia\nVaikka päätöslauselma ei ole oikeudellisesti sitova, sen odotetaan muuttavan tulevaisuudessa niin koulujen opetussuunnitelmia kuin arjen teknologiaakin.\nYK:n päätöslauselmassa on kyse eritoten siitä, että uudella kartalla halutaan jatkossa antaa oikeudenmukaisempi kuva maailmasta.\nTaustalla oli Afrikan unionin tukema ja Länsi-Afrikassa sijaitsevan Togon ajama kampanja. Muutoksella halutaan purkaa kartografista kolonialismia ja korjata Afrikan koosta ja merkityksestä syntyneitä vääristyneitä mielikuvia.",
+      "original_title": "Suomi kutistui uudella maailman­kartalla – Näin rajusti mittasuhteet muuttuivat (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_43f8dc87.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti YK:n päätöksestä ja selittää faktapohjaisesti karttaprojektioiden eroja ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti YK:n päätöksestä ja selittää faktapohjaisesti karttaprojektioiden eroja ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "YK:n yleiskokous hyväksyi syyskuussa uuden maailmankartan, jossa käytetään Equal Earth -projektiota.",
+        "YK:n yleiskokouksen äänestyksessä 164 maata kannatti esitystä, kuusi pidättäytyi ja Yhdysvallat äänesti vastaan.",
+        "Perinteinen Mercatorin projektio vääristää mittasuhteita suurentamalla pohjoisia alueita ja kutistamalla päiväntasaajan seutuja.",
+        "Afrikka on todellisuudessa 14 kertaa suurempi kuin Grönlanti.",
+        "Suomi on todellisuudessa kolmanneksen Espanjaa pienempi."
+      ],
+      "queries": [
+        "UN General Assembly Equal Earth projection map",
+        "UN vote Equal Earth projection 164 countries",
+        "Mercator projection size distortion northern regions",
+        "Africa vs Greenland actual size comparison",
+        "Finland vs Spain actual land area comparison"
+      ],
+      "results": [
+        {
+          "title": "Equal Earth projection - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Equal_Earth_projection",
+          "snippet": "As with other equal-area projections, the Equal Earth projection distorts shapes. Following a public campaign called \"Correct the Map\" to promote the Equal Earth projection, and a resolution by the African Union to officially adopt the projection, the United Nations General Assembly approved a resolution addressing the projection in September 2026."
+        },
+        {
+          "title": "UN votes to adopt new map that makes our world look very different - CNN",
+          "url": "https://www.cnn.com/2026/09/04/world/un-vote-new-world-map-intl-scli",
+          "snippet": "The United Nations General Assembly voted on Friday to adopt a new world map that reflects countries' true relative sizes, after African nations urged the UN to right a centuries-old wrong."
+        },
+        {
+          "title": "Mercator Cartography :The World Map UN Votes 164-1",
+          "url": "https://parametric-architecture.com/un-vote-mercator-cartography-map/",
+          "snippet": "A UN General Assembly resolution endorsed Equal Earth cartography over Mercator. Discover how this 164-1 vote changes geographic perception."
+        },
+        {
+          "title": "UN votes to adopt new world map to reflect Africa's true size",
+          "url": "https://www.bbc.com/news/articles/ce30vp55dnlo",
+          "snippet": "The Mercator projection is the map widely used across the globe but inaccurately depicts the sizes of countries and continents The UN General Assembly has voted to ..."
+        },
+        {
+          "title": "UN General Assembly endorses a new world map that shows more accurately ...",
+          "url": "https://apnews.com/article/un-africa-map-mercator-equal-earth-projection-b138fe9f76d7ff54cc7d5c9b1ddfa983",
+          "snippet": "The vote encourages governments and institutions around the world to replace the traditional Mercator map, commonly used since the 16th Century, with the Equal Earth projection that advocates and geographers say shows locations more accurately."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\nLähteet tukevat väitteitä YK:n yleiskokouksen päätöksestä siirtyä Equal Earth -projektioon Mercatorin sijaan, jotta maiden todelliset koot näkyisivät oikeammin. Myös Afrikan unionin ja Togon rooli, Mercatorin vääristelmät (pohjoisen suurentuminen) sekä äänestystulos (164 kannattajaa) ja päätöksen tavoite purkaa \"kartografista kolonialismia\" löytyvät lähteistä.\n\n**2. Ristiriidat:**\nLähde 1 mainitsee päätöksen tapahtuvan syyskuussa **2026**, kun taas artikkeli puhuu menneestä syyskuusta. Tämä viittaa siihen, että artikkeli saattaa perustua virheelliseen aikamääreeseen tai kyseessä on tulevaisuuteen sijoittuva uutinen/virhe lähteessä.\n\n**3. Puuttuvat tiedot:**\nArtikkelista puuttuu maininta siitä, että Equal Earth -projektio vääristää maiden **muotoja**, vaikka se korjaakin koot (Lähde 1).\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään hyvin yhteneviä päätöksen sisällön, syiden ja äänestystuloksen suhteen.\n\n**5. Yleisarvio:**\nArtikkeli on pääpiirteissään luotettava ja perustuu lähteiden tietoihin. Se täydentää faktat henkilökohtaisilla huomioilla (Sarasvuo, X-viestit), joita lähteet eivät käsittele. Ainoa merkittävä epäselvyys on päätöksen ajankohta."
+    }
+  }
+}

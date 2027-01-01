@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-suomi-tutkii-jouluaattona-alas-ammutun-ohjuksen-kohdetta",
+  "title": "Suomi tutkii jouluaattona alas ammutun ohjuksen kohdetta",
+  "summary": "Puolustusministeri Antti Häkkänen kertoi perjantaina, että Suomi tekee itsenäisen tutkinnan jouluaattona alas ammutusta ohjuksesta selvittääkseen sen määränpään. Häkkänen arvioi Venäjän riskinottokyvyn kasvaneen ja hybridivaikuttamisen kiihtyvän vuonna 2024, mikä lisää jännitteitä. Samalla ministeri korosti puolustuksen vahvistamisen tarvetta ja totesi presidentti Alexander Stubbin ja Vladimir Putinin välisen puhelun olleen perusteltu ja viestiltään vahva.",
+  "created_at": "2027-01-01T17:09:06Z",
+  "date": "2027-01-01",
+  "time": "18:00",
+  "published_at": "2027-01-01T18:00:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2027-01-01_d444e866.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3293180339&src=rss",
+      "text": "Puolustusministeri Antti Häkkänen (kok.) sanoo Suomeen jouluaaton aattona lentäneestä ohjuksesta, että nyt pyritään saamaan selville se, mihin ohjus oli matkalla. Suomi tekee itsenäistä tutkintaa asiasta.\nHäkkänen isännöi perjantaina perinteisen uudenvuodenpäivän vastaanoton Helsingin Säätytalolla ja vastasi ennen tilaisuutta median kysymyksiin ajankohtaisista aiheista.\nHäkkäsen mukaan Venäjä kiihdyttää tämän vuoden aikana hybridivaikuttamista.\n– Harhautuneiden lennokkien tai ohjusten määrä yleisesti kuvastaa sitä Venäjän riskinottokyvyn kasvamista ja holtittomuutta.\nPuolustuksen vahvistamisessa on Häkkäsen mukaan edettävä.\nHän sanoo, että Venäjä rakentaa asevoimiaan merkittävästi vahvemmaksi nimenomaan Ukrainan sodan jälkeiselle ajalle.\n– Valitettavasti arvioisin, että tästä alkaneesta vuodesta tulee vielä pykälän verran jännitteisempi.\nHäkkäsen mukaan presidentti Alexander Stubbin ja Venäjän presidentti Vladimir Putinin puhelulla oli paikkansa tilanteessa.\n– Meidän presidenttimme esitti selkän viestin vahvalta pohjalta, ja se [puhelu] oli hyvä käydä.\nHäkkäsen mukaan Suomi ei osta mitä tahansa tarinaa, vaan tekee itsenäisen selvityksen ja itsenäisen tutkinnan pää kylmänä.",
+      "original_title": "Antti Häkkänen alas ammutusta ohjuksesta: ”Nyt pyritään saamaan selville se, mihin ohjus oli matkalla” (Yle)",
+      "file": "highfipolitiikka_2027-01-01_d444e866.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti puolustusministerin sanomisia ja median kysymyksiin annettuja vastauksia ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti puolustusministerin sanomisia ja median kysymyksiin annettuja vastauksia ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Suomeen lensi ohjus jouluaaton aattona.",
+        "Suomi tekee itsenäistä tutkintaa ohjuksen kohteesta.",
+        "Antti Häkkänen isännöi uudenvuodenpäivän vastaanoton Helsingin Säätytalolla perjantaina.",
+        "Presidentti Alexander Stubb ja Venäjän presidentti Vladimir Putin ovat puhuneet puhelimessa.",
+        "Antti Häkkänen arvioi Venäjän kiihdyttävän hybridivaikuttamista tämän vuoden aikana."
+      ],
+      "queries": [
+        "ohjus Suomeen jouluaaton aattona",
+        "Suomen tutkinta ohjuksen kohteesta",
+        "Antti Häkkänen uudenvuodenpäivän vastaanotto Säätytalo",
+        "Alexander Stubb Vladimir Putin puhelu",
+        "Antti Häkkänen Venäjän hybridivaikuttaminen 2024"
+      ],
+      "results": [
+        {
+          "title": "KRP: Ohjuksen tekninen tutkinta jatkuu, maastossa on edelleen ...",
+          "url": "https://yle.fi/a/74-20263911/64-3-316794",
+          "snippet": "4 days ago · KRP: Ohjuksen tekninen tutkinta jatkuu, maastossa on edelleen romua Keskusrikospoliisi ja Rajavartiolaitos jatkavat Pyhäjärvelle pudotetun ohjuksen tutkimista yhdessä muiden viranomaisten kanssa. Tutkinta keskittyy nyt erityisesti ohjuksen osien tekniseen tutkintaan sekä tietojen keräämiseen ja analysointiin."
+        },
+        {
+          "title": "Puolustusvoimat räjäytti ohjuksen – tekninen tutkinta jatkuu",
+          "url": "https://www.aamulehti.fi/kotimaa/art-2000012502439.html",
+          "snippet": "Dec 25, 2026 · Puolustusvoimat räjäytti ohjuksen – tekninen tutkinta jatkuu Aatonaattona Suomeen saapunut ohjus tuli Suomeen Laatokan suunnalta, Ilmavoimien komentaja Timo Herranen sanoi. Hänen mukaansa lennonjohto Pietarista varoitti saapuvasta kohteesta jo ennen kuin se saavutti Suomen ilmatilan."
+        },
+        {
+          "title": "Puolustusvoimat räjäytti ohjuksen – pyhäjärveläiset kertovat ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012500384.html",
+          "snippet": "Dec 23, 2026 · Poliisi: Puolustusvoimat räjäytti ohjuksen Oulun poliisin mukaan Puolustusvoimat räjäytti ohjuksen suunnitellusti ja onnistuneesti. Räjäytyksestä ei aiheutunut henkilö- tai omaisuusvahinkoja. Oulun poliisilaitos johtaa tutkintaa alueella. Poliisin mukaan tekninen tutkinta jatkuu alueella. Alueen eristys ja lentokielto ovat yhä voimassa."
+        },
+        {
+          "title": "Tällainen oli epäillyn droonin tai ohjuksen reitti: Näin ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/cb6754a7-2c35-47a8-a293-57f5ee196ca3",
+          "snippet": "Dec 23, 2026 · Kotimaa Tällainen oli epäillyn droonin tai ohjuksen reitti: Näin syntyi historiallinen päätös Itärajan ylittänyt drooni tai ohjus lensi Suomen ilmatilassa 35 minuutin ajan. Ilmavoimat piti keskiviikkona tiedotustilaisuuden alasammutusta kohteesta Pohjois-Pohjanmaalla."
+        },
+        {
+          "title": "Pyhäjärvelle pudotetun ohjuksen tarkempi tekninen tutkinta on ...",
+          "url": "https://raja.fi/-/-pyhajarvelle-pudotetun-ohjuksen-tarkempi-tekninen-tutkinta-on-aloitettu",
+          "snippet": "5 days ago · Pohjois-Pohjanmaan Pyhäjärvelle pudotetun ohjuksen putoamispaikan tekninen tutkinta saatiin valmiiksi joulunpyhien aikana. Ohjuksen osat on kuljetettu tarkempiin teknisiin tutkimuksiin."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Suomeen lensi ohjus jouluaatona ja siitä on käynnissä tekninen tutkinta.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Häkkäsen puhuneen \"alas ammutusta\" ohjuksesta. Lähteet 2 ja 3 kuitenkin kertovat, että Puolustusvoimat *räjäytti* ohjuksen suunnitellusti.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat konkreettiset tiedot tapahtumapaikasta (Pyhäjärvi, Pohjois-Pohjanmaa), ohjuksen reitistä (Laatokan suunta, 35 minuutin lento) sekä siitä, että Pietarin lennonjohto varoitti kohteesta.\n4. **Lähteiden yhteneväisyys:** Lähteet 1–5 ovat keskenään yhteneviä; ne täydentävät toisiaan teknisellä tiedolla ja tapahtumien kululla.\n5. **Yleisarvio:** Artikkeli on osittain luotettava, sillä se raportoi ministerin sanomisia, mutta se on hyvin yleisluontoinen. Se jättää pois keskeiset faktat tapahtumasta ja käyttää termiä \"alas ammuttu\", mikä poikkeaa muiden lähteiden kuvauksesta suunnitellusta räjäyttämisestä. Artikkeli keskittyy poliittiseen viestintään teknisten faktojen sijaan."
+    }
+  }
+}
