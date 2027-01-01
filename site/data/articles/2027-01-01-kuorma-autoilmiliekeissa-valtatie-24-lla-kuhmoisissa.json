@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-kuorma-autoilmiliekeissa-valtatie-24-lla-kuhmoisissa",
+  "title": "Kuorma-autoilmiliekeissä valtatie 24:llä Kuhmoisissa – liikenne poikki",
+  "summary": "Valtatie 24:llä Pirkanmaan Kuhmoisissa on syttynyt kuorma-autopalo Ruolahdentien ja Harjunsalmen välisellä osuudella. Pirkanmaan pelastuslaitos suorittaa tällä hetkellä sammutustöitä, ja onnettomuuspaikalla liikenne on jouduttu katkaisemaan kokonaan. Tilanteessa ei ole tiedossa loukkaantuneita.",
+  "created_at": "2027-01-01T19:04:30Z",
+  "date": "2027-01-01",
+  "time": "20:30",
+  "published_at": "2027-01-01T20:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa",
+    "Keski-Suomi"
+  ],
+  "source_count": 2,
+  "source_files": [
+    "highfikotimaa_2027-01-01_8c2f909a.txt",
+    "highfikeskisuomi_2027-01-01_d2baa7f9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "20:30",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293212099&src=rss",
+      "text": "Kotimaa\nKuorma-auto ilmiliekeissä valtatiellä – Liikenne poikki\nTiedossa ei ole loukkaantuneita.\nKuorma-auto roihuaa ilmiliekeissä valtatie 24:lla Pirkanmaan Kuhmoisten kohdalla.\nPelastuslaitos on paikalla ja sammuttaa paloa parhaillaan. Tiedossa ei ole loukkaantuneita.\nLiikenne paikalla on poikki.",
+      "original_title": "Kuorma-auto ilmiliekeissä valtatiellä – Liikenne poikki (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_8c2f909a.txt"
+    },
+    {
+      "source": "highfikeskisuomi",
+      "date": "2027-01-01",
+      "time": "20:30",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3293212288&src=rss",
+      "text": "Kuhmoisissa valtatie 24:llä on syttynyt liikennevälinepalo.\nPirkanmaan pelastuslaitoksen mukaan kuorma-auto on roihahtanut ilmiliekkeihin. Tarkempi onnettomuuspaikka on Fintrafficin mukaan Ruolahdentien ja Harjunsalmen välillä.\nSammutustyöt ovat parhaillaan käynnissä. Onnettomuuspaikalla liikenne on jouduttu katkaisemaan kokonaan.\nTämänhetkisten tietojen mukaan tilanteesta ei ole aiheutunut loukkaantumisia.\nUutinen päivittyy.\nLadataan lomaketta...",
+      "original_title": "Kuorma-auto ilmiliekeissä Kuhmoisissa – liikenne poikki 24-tiellä (Yle)",
+      "file": "highfikeskisuomi_2027-01-01_d2baa7f9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Air traffic control",
+        "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Valtatie 24:llä Pirkanmaan Kuhmoisissa on syttynyt kuorma-autopalo.",
+        "Palo sijaitsee Ruolahdentien ja Harjunsalmen välisellä osuudella.",
+        "Pirkanmaan pelastuslaitos on paikalla suorittamassa sammutustöitä.",
+        "Liikenne on onnettomuuspaikalla katkaisettu kokonaan.",
+        "Tilanteesta ei ole raportoitu loukkaantumisia."
+      ],
+      "queries": [
+        "kuorma-autopalo Valtatie 24 Kuhmoinen",
+        "Valtatie 24 Ruolahdentie Harjunsalmi palo",
+        "Pirkanmaan pelastuslaitos Valtatie 24 Kuhmoinen"
+      ],
+      "results": [
+        {
+          "title": "Kuorma-auto ilmiliekeissä Kuhmoisissa – liikenne poikki 24 ...",
+          "url": "https://yle.fi/a/74-20264795",
+          "snippet": "19 hours ago · Kuhmoisissa valtatie 24:llä on syttynyt liikennevälinepalo. Pirkanmaan pelastuslaitoksen mukaan kuorma-auto on roihahtanut ilmiliekkeihin. Tarkempi onnettomuuspaikka on Fintrafficin mukaan Ruolahdentien ja Harjunsalmen välillä. Sammutustyöt ovat parhaillaan käynnissä. Onnettomuuspaikalla liikenne on jouduttu katkaisemaan kokonaan."
+        },
+        {
+          "title": "Kuorma-autoalustaiset henkilönostimet | VTA Tekniikka",
+          "url": "https://www.vta.fi/tuotteet/palfinger/henkilonostimet",
+          "snippet": "PALFINGER Kuorma-autoalustaiset henkilönostimet – tutustu VTA Tekniikan mallistoon, teknisiin tietoihin ja esitteisiin."
+        },
+        {
+          "title": "Polttimot 24 V kuorma-autoihin | Valeryd",
+          "url": "https://valeryd.com/fi-fi/collections/polttimot-24-v",
+          "snippet": "Varapolttimot kuorma-auton perävaunujen 24 V:n valoihin. Valitse kannan ja tehon mukaan. Liittyvät kategoriat Kuorma-auton etu- ja takavalot Kuorma-auton johdot Kuorma-auton sivuvalot Kuorma-auton takavalot Kuorma-auton äärivalot Sisävalaisimet 6 tuotetta Lajittelu Myydyimmät Osuvin Aakkosjärjestyksessä A–Ö Aakkosjärjestyksessä Ö–A Hinta pienimmästä suurimpaan Hinta ..."
+        },
+        {
+          "title": "Polttimot kuorma-autoon - Nopeat toimitukset - SC Styling",
+          "url": "https://www.scstyling.com/fi/kuorma-autot/valaistus/polttimot",
+          "snippet": "Meillä on kaikki mahdolliset polttimot sinun kuorma-autoon, osta luotettavasti ja varmasti SC Stylingiltä"
+        },
+        {
+          "title": "Valtatie 24 (vt24) kelikamerat ja ajokeli – 3 kameraa | Tieinfo",
+          "url": "https://tieinfo.fi/tiet/vt24/",
+          "snippet": "Valtatie 24 lukuina Valtatie 24 kulkee kameroiden perusteella 2 maakunnan alueella: Päijät-Häme 2 kameraa ja Pirkanmaa 1 kameraa. Kameroista 3 näyttää myös tienpinnan. Pohjoisin kamera on Tie 24 Kuhmoinen, Patavesi (Kuhmoinen). Tieosuuksien ennuste kattaa 113 kilometriä tietä, ja tiesääasemia on tien varrella 2."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tukea saavat väittämät:** Lähteet tukevat väitteitä kuorma-auton palosta valtatie 24:llä Kuhmoisissa, liikenteen katkeamisesta, pelastuslaitoksen toiminnasta sekä siitä, ettei loukkaantuneita ole tiedossa.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu tarkempi sijaintitieto (Ruolahdentien ja Harjunsalmen väli), joka mainitaan Yle-lähteessä ja Lähteessä 1.\n4. **Lähteiden yhtenevyys:** Uutislähteet (Yle ja Lähde 1) ovat täysin yhteneviä. Muut lähteet (2–5) ovat epärelevantteja mainoksia tai yleistä tie-informaatiota, eivätkä ne liity itse tapahtumaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se tiivistää uutislähteiden keskeiset faktat oikein, vaikka jättääkin pois yksityiskohtaisen sijaintitiedon."
+    }
+  }
+}

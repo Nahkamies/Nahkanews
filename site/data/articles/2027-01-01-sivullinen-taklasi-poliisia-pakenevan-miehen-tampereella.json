@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-sivullinen-taklasi-poliisia-pakenevan-miehen-tampereella",
+  "title": "Sivullinen taklasi poliisia pakenevan miehen Tampereella",
+  "summary": "Perjantaina 13.37 Tampereen Santalahden Rantatiellä tapahtunut poliisijahti päättyi, kun sivullinen lenkkeilijä taklasi poliiseja pakenevan nuoren miehen betonirakennelmaan. Tilanne sai alkunsa M-market-kaupasta, jossa mies yritti anastaa tavaraa ja käyttäytyi aggressiivisesti. Poliisi otti miehen kiinni taklauksen jälkeen, eikä hän saanut tilanteessa vammoja. Tapauksesta on tehty rikosilmoitus, mutta poliisi ei ole tarkentanut tutkittavia rikosnimikkeitä tai sitä, epäilläänkö sivullista puuttujaa rikoksista.",
+  "created_at": "2027-01-01T19:09:04Z",
+  "date": "2027-01-01",
+  "time": "20:00",
+  "published_at": "2027-01-01T20:00:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_fa34a938.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "20:00",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293205837&src=rss",
+      "text": "Poliisin jahti tallentui videolle Tampereella – Lenkkeilijältä melkoinen teko\nSivullinen pysäytti poliisia pakenevan miehen paon Tampereella perjantaina.\nTapausta seurannut silminnäkijä kertoo, että pakenija aiheutti häiriötä Rantatiellä, Santalahden asuinalueella iltapäiväyhden ja -kahden välillä.\nSilminnäkijän kuvaamalla videolla näkyy nuori mies juoksemassa poliiseja karkuun. Pako päättyy, kun sivullinen taklaa miehen päin betonirakennelmaa. Mies jää makaamaan maahan ja useampi poliisi ottaa hänet hallintaan.\nSilminnäkijän mukaan mies oli tajuissaan taklauksen jälkeen.\nTilanne sai alkunsa puoli kahden maissa Rantatien M-marketissa. Silminnäkijä ei halua kertoa nimeään, sillä asuu samassa talossa jossa kauppa sijaitsee. Hän lähti koiran kanssa lenkille puoli kahden maissa ja kuuli rapusta ääniä.\n– Kuului hirveä pauke, silminnäkijä sanoo.\nKun silminnäkijä palasi kotiin, hän jäi seuraamaan tilannetta parvekkeeltaan. Hän kuvasi videon kiinniotosta varttia vaille kaksi.\nTästä oli kyse\nSisä-Suomen poliisi vahvistaa, että poliisilla on ollut M-marketista alkunsa saanut tehtävä. Tilannekeskuksesta kerrotaan, että nuori mies yritti ilmeisesti anastaa kaupasta jotain ja käyttäytyi sen jälkeen aggressiivisesti.\nSivulliset puuttuivat miehen toimintaan.\nPoliisi otti miehen kiinni. Asiasta on kirjattu rikosilmoitus, mutta tilannekeskuksesta ei kerrota, mitä rikosnimikkeitä asiassa tutkitaan. Tilannekeskuksesta ei kerrota myöskään sitä, epäilläänkö ketään sivullista puuttujaa rikoksista.\nPoliisin kirjauksesta ei ilmene, että miehelle olisi aiheutunut vammoja tilanteessa. Tilannekeskuksesta ei kommentoida miehen ikää eikä sitä, onko hän alaikäinen.\nTilanteesta tuli useita ilmoituksia hätäkeskukseen. Poliisi sai hälytyksen paikalle kello 13.37.",
+      "original_title": "Poliisin jahti tallentui videolle Tampereella – Lenkkeilijältä melkoinen teko (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_fa34a938.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta neutraalisti, perustuen silminnäkijän kertomukseen ja poliisin vahvistamiin faktoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta neutraalisti, perustuen silminnäkijän kertomukseen ja poliisin vahvistamiin faktoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      },
+      {
+        "title": "M-Market",
+        "url": "https://en.wikipedia.org/wiki/M-Market"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sivullinen pysäytti poliisia pakenevan miehen taklaamalla tämän betonirakennelmaan Tampereella perjantaina.",
+        "Tilanne sai alkunsa Rantatien M-marketissa noin kello 13.30, ja poliisi sai hälytyksen paikalle kello 13.37.",
+        "Sisä-Suomen poliisi vahvistaa, että nuori mies yritti ilmeisesti anastaa kaupasta jotain ja käyttäytyi aggressiivisesti.",
+        "Poliisi otti miehen kiinni ja asiasta on kirjattu rikosilmoitus.",
+        "Poliisin kirjauksesta ei ilmene, että miehelle olisi aiheutunut vammoja tilanteessa."
+      ],
+      "queries": [
+        "Tampere poliisia pakeneva mies taklaus betonirakennelma",
+        "Rantatien M-market Tampere poliisihälytys perjantai",
+        "Sisä-Suomen poliisi Rantatien M-market anastus"
+      ],
+      "results": [
+        {
+          "title": "Poliisin jahti tallentui videolle Tampereella ... - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/0ead5130-a268-4464-98fa-c92ecda7d5c9",
+          "snippet": "19 hours ago · Iltalehden lukija katseli parvekkeelta, kun sivullinen keskeytti nuoren miehen pakomatkan. Poliisin mukaan mies käyttäytyi aggressiivisesti kaupassa."
+        },
+        {
+          "title": "Huumausaineet työllistävät poliisia - Poliisi",
+          "url": "https://poliisi.fi/-/huumausaineet-tyollistavat-poliisia",
+          "snippet": "Dec 12, 2026 · Huumausaineet työllistävät poliisia Poliisi törmää toistuvasti huumausaineisiin tehtävillä. Perjantain aikana poliisi takavarikoi amfetamiinia ja useita erilaisia huumaavia lääkeaineita. Poliisi sai hälytystehtävän Oulun Tuirassa olevaan huoneistoon kello 13.30 aikaan. Partio tapasi pihalta sekavan miehen. Tapahtumaa selvitettäessä partio löysi miehen hallusta yhteensä 14 ..."
+        },
+        {
+          "title": "Noin 60-vuotias mies raahautui linja-auton alla Tampereella ...",
+          "url": "https://yle.fi/a/74-20263293",
+          "snippet": "Dec 19, 2026 · Noin 60-vuotias mies raahautui linja-auton alla Tampereella – poliisi aloitti esitutkinnan tapauksesta Linja-auton mukana raahautunut mies loukkaantui vakavasti perjantai-iltana Tampereen Linnainmaalla."
+        },
+        {
+          "title": "Mies pakeni hurjalla tavalla Tampereella – esitti ...",
+          "url": "https://www.is.fi/tampereen-seutu/art-2000009064678.html",
+          "snippet": "Sep 13, 2022 · 43-vuotias mies aloitti uuden vuoden yrittämällä poliisia pakoon nelilitraisella Mersulla. Reilun 20 kilometrin ajon jälkeen poliisi hukkasi miehen hetkeksi Tullin alueen sokkeloissa. Piilottelu päättyi juoksukilpailuun parkkihallissa."
+        },
+        {
+          "title": "Mies pakeni poliisia uiden Tampereella: epäilty vastusti ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/a219e988-3a81-4a82-ac1a-8c08a775f355",
+          "snippet": "Aug 5, 2020 · Kotimaa Mies pakeni poliisia uimalla Tampereella Monta poliisipartiota ajoi takaa epäiltyä murtovarasta Tampereella tiistaina. Epäilty murtovaras päätyi pakenemaan poliisia moottoripyörällä sekä juosten ja uiden."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteistä (Lähde 1) saa tukea väitteille, että Tampereella nuori mies pakeni poliisia, sivullinen keskeytti pakomatkan ja poliisin mukaan mies käyttäytyi aggressiivisesti kaupassa.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja alkuperäisen artikkelin kanssa, sillä Lähde 1 on tiivistelmä samasta tapahtumasta.\n3. **Puutteet:** Alkuperäinen artikkeli on huomattavasti yksityiskohtaisempi kuin Lähde 1. Se sisältää tarkat kellonajat, sijainnin (Rantitie, M-market) ja kuvauksen taklauksesta, joita Lähde 1 ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet 2–5 käsittelevät täysin eri tapahtumia (huumeet Oulussa, bussionnettomuus ja vanhemmat pako-tapaukset), eivätkä ne liity aiheeseen. Vain Lähde 1 on yhtenevä alkuperäisen artikkelin kanssa.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa luotettavalta, sillä se on yksityiskohtainen ja sen keskeiset tiedot täsmäävät Iltalehden lyhyempään raporttiin (Lähde 1). Se perustuu silminnäkijän havaintoihin ja poliisin vahvistuksiin."
+    }
+  }
+}
