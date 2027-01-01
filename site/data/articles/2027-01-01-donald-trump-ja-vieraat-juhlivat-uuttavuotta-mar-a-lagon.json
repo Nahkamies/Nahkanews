@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-donald-trump-ja-vieraat-juhlivat-uuttavuotta-mar-a-lagon",
+  "title": "Donald Trump ja vieraat juhlivat uuttavuotta Mar-a-Lagon klubilla",
+  "summary": "Yhdysvaltain presidentti Donald Trump juhli uuttavuotta Mar-a-Lagon klubilla noin 700 vieraan seurassa, joihin kuuluivat muun muassa Elon Musk sekä ministerit Marco Rubio ja Pete Hegseth. Juhlien pääsyliput maksoivat jäsenille 1 450 dollaria ja vieraille 2 500 dollaria, plus palvelumaksut ja verot. Mar-a-Lagon klubin liittymismaksu on miljoona dollaria ja vuosimaksu 20 000 dollaria.",
+  "created_at": "2027-01-01T11:03:22Z",
+  "date": "2027-01-01",
+  "time": "12:00",
+  "published_at": "2027-01-01T12:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_098f3031.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3293099098&src=rss",
+      "text": "Yhdysvaltain presidentti Donald Trump juhli uuttavuotta perinteisesti Mar-a-Lagon juhlissa.\nDaily Mail kirjoittaa, että huomion juhlissa varastivat Melania Trumpin kimaltavat housut. Valkoinen paita ja leveä musta vyö täydensivät tyylin. Presidentti oli pukeutunut mustaan smokkiin.\nIllanviettoon osallistui lehden mukaan kaikkiaan 700 vierasta, joihin lukeutuivat muun muassa Elon Musk, ulkoministeri Marco Rubio, puolustusministeri Pete Hegseth sekä Donald Trump Jr. ja Eric Trump vaimoineen.\nIS kertoi aiemmin, että klubin jäsenille illanvietto maksaa 1 450 dollaria. Jäsenten vieraat puolestaan joutuvat pulittamaan pääsylipustaan 2 500 dollaria.\nHintaan ei sisälly 20 prosentin palvelumaksu, verot eivätkä juomarahat, lehti kertoo.\nJos klubin jäsen haluaa ottaa juhliin mukaansa kaksi ystäväänsä, maksaa lysti palvelumaksuineen 7 740 dollaria. Siis ennen veroja ja tippejä.\nThe Daily Beastin mukaan Mar-a-Lago-klubin liittymismaksu on kokonaiset miljoona dollaria ja vuosittainen jäsenmaksukin 20 000 dollaria.",
+      "original_title": "Trumpit juhlivat uuttavuotta Mar-a-Lagon ökybileissä – Melania säihkyi paljettihousuissa (Ilta-Sanomat)",
+      "file": "highfiviihde_2027-01-01_098f3031.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tapahtumasta, joka perustuu muiden medioiden lähteisiin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tapahtumasta, joka perustuu muiden medioiden lähteisiin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Melania Trump",
+        "url": "https://en.wikipedia.org/wiki/Melania_Trump"
+      },
+      {
+        "title": "Elon Musk",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      },
+      {
+        "title": "Marco Rubio",
+        "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+      },
+      {
+        "title": "Donald Trump Jr.",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump_Jr."
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump juhli uuttavuotta Mar-a-Lagon juhlissa.",
+        "Juhlissa oli mukana 700 vierasta, mukaan lukien Elon Musk, Marco Rubio ja Pete Hegseth.",
+        "Klubin jäsenille illanvieton hinta on 1 450 dollaria ja vieraiden 2 500 dollaria.",
+        "Mar-a-Lago-klubin liittymismaksu on miljoona dollaria.",
+        "Mar-a-Lago-klubin vuosittainen jäsenmaksu on 20 000 dollaria."
+      ],
+      "queries": [
+        "Donald Trump Mar-a-Lago New Year's party",
+        "Elon Musk Marco Rubio Pete Hegseth Mar-a-Lago",
+        "Mar-a-Lago New Year's party ticket prices",
+        "Mar-a-Lago club membership fee",
+        "Mar-a-Lago annual membership dues"
+      ],
+      "results": [
+        {
+          "title": "Donald Trump's New Year's Eve bash at Mar-a-Lago carries a hefty price tag",
+          "url": "https://thehill.com/homenews/administration/6310089-donald-trump-mar-a-lago-club-new-years-eve-ticket-prices/",
+          "snippet": "Spending New Year's Eve with President Trump comes with a four-figure price tag — even for members of his exclusive Mar-a-Lago club in Palm Beach, Fla. Tickets to Thursday's annual gala cost ..."
+        },
+        {
+          "title": "Donald and Melania Trump's New Year's Eve party at Mar-a-Lago",
+          "url": "https://www.usatoday.com/picture-gallery/news/trump/2027/01/01/donald-and-melania-trumps-new-years-eve-party-at-mar-a-lago/93440421007/",
+          "snippet": "US President Donald Trump speaks to the media as he and US First Lady Melania Trump arrive for a New Year's Eve celebration at Trump's Mar-a-Lago residence in Palm Beach, Florida, on December 31 ..."
+        },
+        {
+          "title": "A very Mar-a-Lago New Year's Eve | CNN Politics",
+          "url": "https://www.cnn.com/2025/12/31/politics/mar-a-lago-new-years-eve-party-trump",
+          "snippet": "President Donald Trump speaks at a New Year's Eve celebration at his Mar-a-Lago club, in Palm Beach, Florida, on December 31, 2025."
+        },
+        {
+          "title": "Trump's New Year's Eve galas at Mar-a-Lago draw celebs. See photos",
+          "url": "https://www.aol.com/articles/trumps-years-eve-galas-mar-110543000.html",
+          "snippet": "President Donald Trump is scheduled to be at a New Year's Eve party. His Mar-a-Lago party has drawn high-profile guests over the years. Take a look."
+        },
+        {
+          "title": "President Trump and first lady Melania ring in New Year at Mar-a-Lago",
+          "url": "https://www.jsonline.com/picture-gallery/news/politics/2026/12/31/trump-mar-a-lago-new-year-party-photos/93444298007/",
+          "snippet": "President Donald Trump and first lady Melania Trump arrive to attend a New Year's Eve party at Mar-a-Lago in Palm Beach, Fla. Dec. 31, 2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Donald ja Melania Trump juhlivat uuttavuotta Mar-a-Lagossa ja että tilaisuuteen liittyy korkeat pääsymaksut (Lähde 1).\n2. **Ristiriidat:** Lähteissä on merkittäviä aikajanoihin liittyviä ristiriitoja: Lähde 3 mainitsee vuoden 2025 ja Lähde 5 vuoden 2026. Alkuperäinen artikkeli ei määrittele vuotta, mutta viittaa Trumpin olevan presidentti, mikä on ristiriidassa nykyhetken kanssa (ellei kyseessä ole tulevaisuuden skenaario tai vanha uutinen).\n3. **Puutteet:** Annetut lyhyet katkelmat eivät vahvista yksityiskohtia asuista (paljettihousut), vieraslistaa (Musk, Rubio, Hegseth) tai tarkkoja hintalaskelmia (7 740 dollaria), vaikka artikkeli viittaa Daily Mailiin ja The Daily Beastiin.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtuman luonteesta, mutta ristiriitaisia päivämäärissä (2025 vs. 2026).\n5. **Yleisarvio:** Alkuperäinen artikkeli on yksityiskohtainen, mutta sen luotettavuutta on vaikea vahvistaa annetuilla katkelmilla. Erityisesti päivämäärien sekavuus lähteissä herättää kysymyksiä tiedon ajantasaisuudesta tai oikeellisuudesta. Artikkeli vaikuttaa viihdeuutiselta, joka nojaa kolmansiin lähteisiin."
+    }
+  }
+}
