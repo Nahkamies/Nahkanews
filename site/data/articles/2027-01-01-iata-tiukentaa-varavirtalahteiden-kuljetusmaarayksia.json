@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-iata-tiukentaa-varavirtalahteiden-kuljetusmaarayksia",
+  "title": "IATA tiukentaa varavirtalähteiden kuljetusmääräyksiä lentomatkustajille vuoden 2027 alusta",
+  "summary": "Kansainvälinen ilmakuljetusliitto IATA tiukentaa varavirtalähteiden sääntöjä vuoden 2027 alkaen tulipaloriskin vähentämiseksi. Matkustajalla saa jatkossa olla mukanaan enintään kaksi varavirtalähdettä, joiden kapasiteetti on korkeintaan 100 wattituntia, ja yli 100 wattitunnin laitteiden kuljettaminen kielletään kokonaan. Varavirtalähteet on edelleen pakattava käsimatkatavaroihin, mutta niiden lataaminen lennon aikana esimerkiksi USB-liitännästä tulee kiellettyä.",
+  "created_at": "2027-01-01T10:09:09Z",
+  "date": "2027-01-01",
+  "time": "11:00",
+  "published_at": "2027-01-01T11:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_530e6416.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "11:00",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3293085745&src=rss",
+      "text": "Lentomatkustajille uusi tiukka rajoitus – tämä aivan tavallinen esine on jatkossa kielletty\nMoni matkailija pakkaa reissuun lähtiessään laukkuunsa varavirtalähteen, jotta puhelimen akku ei pääse loppumaan kesken matkan. Vuodenvaihteessa voimaan astuva määräys tuo kuitenkin uusia rajoituksia suosittujen matkavarusteiden kuljettamiseen.\nVerkkouutiset kertoo kansainvälisen ilmakuljetusliiton IATA:n tiukentavan varavirtalähteitä koskevia määräyksiään vuoden 2027 alusta lähtien.\nJatkossa lentomatkustajalla saa olla mukanaan enintään kaksi varavirtalähdettä, joiden kapasiteetti on korkeintaan 100 wattituntia.\nLentokoneessa lataaminen kielletään\nVaravirtalähteet on edelleen pakattava käsimatkatavaroihin, sillä niiden kuljettaminen lentokoneen ruumassa on kiellettyä.\nMatkustajien on syytä huomioida myös se, ettei varavirtalähteitä saa enää ladata lennolla esimerkiksi lentokoneen USB-liitännästä.\nMyös tehokkaampien varavirtalähteiden kuljettamiseen tulee täyskielto. Aiemmin yli 100 wattitunnin varavirtalähteen kuljettaminen onnistui erityisluvalla, jatkossa sekään ei enää riitä.\nTaustalla pelottava tulipaloriski\nTiukentuneiden määräysten taustalla ovat turvallisuushuolet. Harmittomalta vaikuttava varavirtalähde saattaa nimittäin aiheuttaa lentokoneessa vakavan vaaratilanteen, mikäli sen akku vaurioituu tai ylikuumenee.\nUusilla rajoituksilla pyritään ehkäisemään akkujen aiheuttamia tulipaloja.\nLomamatkalle suuntaavien kannattaakin tarkistaa varavirtalähteidensä kapasiteetti jo kotona ennen lentokentälle lähtemistä.\nLähde: Verkkouutiset",
+      "original_title": "Lentomatkustajille uusi tiukka rajoitus – tämä aivan tavallinen esine on jatkossa kielletty (Viikonloppu.com)",
+      "file": "highfiviihde_2027-01-01_530e6416.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uusista säännöistä ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uusista säännöistä ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "International Air Transport Association",
+        "url": "https://en.wikipedia.org/wiki/International_Air_Transport_Association"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "IATA tiukentaa varavirtalähteitä koskevia määräyksiään vuoden 2027 alusta lähtien.",
+        "Matkustajalla saa olla mukanaan enintään kaksi varavirtalähdettä, joiden kapasiteetti on korkeintaan 100 wattituntia.",
+        "Varavirtalähteiden kuljettaminen lentokoneen ruumassa on kiellettyä.",
+        "Varavirtalähteiden lataaminen lennolla on kiellettyä.",
+        "Yli 100 wattitunnin varavirtalähteiden kuljettamiseen tulee täyskielto, eikä niitä saa enää kuljettaa myöskään erityisluvalla."
+      ],
+      "queries": [
+        "IATA power bank regulations 2027",
+        "IATA power bank capacity limit 100Wh",
+        "IATA power bank checked baggage rules",
+        "IATA power bank charging on flight rules",
+        "IATA ban power banks over 100Wh"
+      ],
+      "results": [
+        {
+          "title": "New power bank rules for flights in 2027: What travellers ...",
+          "url": "https://travel.yahoo.com/flights/articles/power-bank-rules-flights-2027-093935866.html;_ylt=A2RRYPQxezdrvWIAPNNXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny",
+          "snippet": "2 days ago · From 1 January 2027, air passengers will be limited to carrying just two power banks. Here’s what the new IATA rules mean and why batteries can pose risks on board."
+        },
+        {
+          "title": "Passengers and crew travelling with lithium batteries ... - IATA",
+          "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passengers_travelling_with_lithium_batteries.pdf",
+          "snippet": "This document provides guidance for airline passengers on various devices that contain lithium batteries, including power banks, small vehicles, e-cigarettes, smart luggage, baggage tags and tracking devices."
+        },
+        {
+          "title": "Changes Regarding Power Banks - IATA",
+          "url": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf",
+          "snippet": "This guidance document should be used in conjunction with the 67th edition of the IATA Dangerous Goods Regulations (DGR) and will not be effective beyond 31 December 2026. The 68th edition of the IATA DGR will come into force on 1 January 2027 and will contain the changes introduced by the addendum to the Technical Instructions. OSS/Cargo Page 1"
+        },
+        {
+          "title": "Power Bank Rules on Flights: What Changes in 2027 |…",
+          "url": "https://airportlounge.com/guides/power-bank-rules-on-flights-2027",
+          "snippet": "Dec 22, 2026 · Quick answer Pack power banks in your carry-on, never in checked bags. The international standard is two per passenger with no recharging on board. From 1 January 2027, IATA's airline rules forbid power banks over 100 Wh. Some airlines are stricter, so check your carrier, especially before long connecting trips."
+        },
+        {
+          "title": "New Power Bank Rules For Flights 2027: IATA's 100Wh Limit ...",
+          "url": "https://www.outlooktraveller.com/News/power-bank-rules-for-flights-2027-new-restrictions-from-january-1-explained",
+          "snippet": "1 day ago · New Power Bank Rules For Flights In 2027: What Is Changing? The 2027 edition of the IATA Dangerous Goods Regulations establishes a clear distinction between power banks and spare batteries, with separate allowances for each category."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tuetut väittämät:**\n*   IATA tiukentaa sääntöjä 1.1.2027 alkaen.\n*   Rajoitus: enintään kaksi varavirtalähdettä per matkustaja.\n*   Kapasiteettiraja on 100 Wh.\n*   Varavirtalähteet on pakattava käsimatkatavaroihin, ei ruumaan.\n*   Lataaminen lennolla on kielletty.\n*   Taustalla ovat litiumakkujen aiheuttamat tulipaloriskit.\n\n**2. Ristiriitaiset väittämät:**\n*   Artikkeli väittää, että määräys astuu voimaan \"vuodenvaihteessa\", mutta lähteet tarkentavat voimaanastumispäiväksi 1.1.2027.\n\n**3. Puuttuvat tiedot:**\n*   Artikkeli ei mainitse, että IATA:n säännöt ovat yleisstandardi, mutta yksittäiset lentoyhtiöt voivat soveltaa vielä tiukempia rajoituksia (Lähde 4).\n*   Lähde 5 mainitsee uuden erottelun varavirtalähteiden ja vara-akkujen välillä, mitä artikkeli ei käsittele.\n\n**4. Lähteiden yhteneväisyys:**\n*   Lähteet ovat keskenään yhteneväisiä ja tukevat toisiaan erityisesti aikataulun (2027) ja teknisten rajoitusten (100 Wh, kaksi kpl) osalta.\n\n**5. Yleisarvio:**\nArtikkeli on pääosin luotettava ja välittää keskeiset rajoitukset oikein. Suurin heikkous on epämääräinen ilmaisu \"vuodenvaihteessa\", joka voi johtaa lukijaa harhaan luulemaan rajoitusten alkavan välittömästi, vaikka kyse on vuodesta 2027."
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-presidentti-alexander-stubbin-uudenvuodenpuhe-lahetetaan",
+  "title": "Presidentti Alexander Stubbin uudenvuodenpuhe lähetetään tänään kello 12",
+  "summary": "Tasavallan presidentti Alexander Stubbin kolmas uudenvuodenpuhe lähetetään suorana tänään kello 12.00 Yle TV1:ssä, Yle Radio Suomessa, Yle Radio 1:ssä sekä Yle Areenassa. Puhe on katsottavissa myös viittomakielelle tulkattuna Yle Areenan kautta.",
+  "created_at": "2027-01-01T10:04:21Z",
+  "date": "2027-01-01",
+  "time": "11:35",
+  "published_at": "2027-01-01T11:35:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2027-01-01_9ed5cf2c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2027-01-01",
+      "time": "11:35",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3293093680&src=rss",
+      "text": "Tasavallan presidentin Alexander Stubbin kolmas uudenvuodenpuhe lähetetään suorana Yle TV1:ssä, Yle Radio Suomessa, Yle Radio 1:ssä ja Yle Areenassa tänään kello 12.00 alkaen. Voit seurata puhetta myös tämän jutun pääkuvasta.\nLähetys on katsottavissa myös viittomakielelle tulkattuna Yle Areenassa.",
+      "original_title": "Katso tästä tasavallan presidentin uudenvuodenpuhe kello 12 (Yle)",
+      "file": "highfipolitiikka_2027-01-01_9ed5cf2c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka kertoo ainoastaan puheen lähetysajankohdasta ja kanavista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka kertoo ainoastaan puheen lähetysajankohdasta ja kanavista."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tasavallan presidentti Alexander Stubbin uudenvuodenpuhe lähetetään tänään kello 12.00.",
+        "Puhe lähetetään suorana Yle TV1:ssä, Yle Radio Suomessa, Yle Radio 1:ssä ja Yle Areenassa.",
+        "Puhe on katsottavissa viittomakielelle tulkattuna Yle Areenassa."
+      ],
+      "queries": [
+        "Alexander Stubb uudenvuodenpuhe 2024",
+        "Alexander Stubb New Year's speech broadcast channels"
+      ],
+      "results": [
+        {
+          "title": "Alexander Stubb - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Stubb",
+          "snippet": "In 2023, Stubb announced his candidacy in the 2024 Finnish presidential election. He won the second round with 51.6% of the vote against former foreign minister Pekka Haavisto and took office as president in March 2024."
+        },
+        {
+          "title": "Presidentti Stubb aloitti ensimmäisen uudenvuodenpuheensa ...Alex Stubb 2024 - YouTubePeople also ask Yahoo ScoutAlexander Stubb - WikipediaAs Finns choose a new president, one thing is certain: A hard ...Katso tästä tasavallan presidentin uudenvuodenpuhe kello 12Finland’s new president Alexander St",
+          "url": "https://yle.fi/a/74-20133941",
+          "snippet": "Jan 1, 2025 · Tasavallan presidentti Alexander Stubb piti ensimmäisen uudenvuodenpuheensa. Viime vuosista poiketen puhe lähetettiin suorana. Stubbin mukaan Venäjä ei aiheuta välitöntä sodan uhkaa Suomelle. Venäjä pysyy silti suurimpana turvallisuusuhkana. Suomen tuki Ukrainalle on vankkumaton. Presidenttiehdokas Alexander Stubb haluaa olla rakentamassa avointa, turvallista ja kansainvälistä Suomea. Suomi tarvitsee nyt vahvaa ulkopoliittista otetta ja sisäisen jakautumisen... In 2023, Stubb annou"
+        },
+        {
+          "title": "Alex Stubb 2024 - YouTube",
+          "url": "https://www.youtube.com/@AlexStubb2024",
+          "snippet": "Presidenttiehdokas Alexander Stubb haluaa olla rakentamassa avointa, turvallista ja kansainvälistä Suomea. Suomi tarvitsee nyt vahvaa ulkopoliittista otetta ja sisäisen jakautumisen..."
+        },
+        {
+          "title": "Katso tästä tasavallan presidentin uudenvuodenpuhe kello 12",
+          "url": "https://yle.fi/a/74-20264685",
+          "snippet": "10 hours ago · Presidentti Alexander Stubb pitää kolmannen uudenvuodenpuheensa. Tasavallan presidentin Alexander Stubbin kolmas uudenvuodenpuhe lähetetään suorana Yle TV1:ssä, Yle Radio Suomessa, Yle Radio 1:ssä ja Yle Areenassa tänään kello 12.00 alkaen. Voit seurata puhetta myös tämän jutun pääkuvasta. Lähetys on katsottavissa myös viittomakielelle tulkattuna Yle Areenassa."
+        },
+        {
+          "title": "Finland’s new president Alexander Stubb says the Nordic ...",
+          "url": "https://apnews.com/article/finland-president-inauguration-alexander-stubb-401e71ef6f5650145c2ea7951e911303",
+          "snippet": "Finland’s new President Alexander Stubb, left, toasts with Prime Minister Petteri Orpo during Stubb’s inauguration ceremony at the Presidential Castle in Helsinki, Finland, Friday March 1, 2024."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteiden (erityisesti Lähde 4) perusteella puheen lähetyskanavat (Yle TV1, Radio Suomi, Radio 1, Areena), kellonaika (12.00) ja viittomakielitulkkaus pitävät paikkansa.\n2. **Ristiriidat:** Alkuperäinen artikkeli ja Lähde 4 väittävät puheen olevan Stubbin *kolmas*. Tämä on ristiriidassa Lähteen 2 kanssa, jossa puhutaan *ensimmäisestä* uudenvuodenpuheesta. Historiallisesti Lähde 2 on loogisempi, sillä Stubb aloitti virassaan maaliskuussa 2024 (Lähde 1 ja 5), joten tammikuussa 2025 hän pitää ensimmäistä puhettaan presidenttinä.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat puheen sisällölliset pääkohdat, kuten Venäjän turvallisuusuhka ja tuki Ukrainalle (Lähde 2).\n4. **Lähteiden yhtenevyys:** Lähteet ovat ristiriitaisia puheen numeron suhteen (ensimmäinen vs. kolmas). Muilta osin ne täydentävät toisiaan.\n5. **Yleisarvio:** Artikkeli on teknisesti tarkka lähetystietojen osalta, mutta sisältää todennäköisesti virheen puheen järjestysnumerosta. Luotettavuus on kohtalainen, mutta kriittinen lukija huomaa loogisen virheen presidentin virka-ajan ja puheiden määrän välillä."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-ilotulitteiden-aiheuttamien-silmavammojen-maara-kasvanut",
+  "title": "Ilotulitteiden aiheuttamien silmävammojen määrä kasvanut Husin alueella uudenvuoden jälkeen",
+  "summary": "Helsingin ja Uudenmaan sairaanhoitopiirissä (Hus) on todettu uudenvuoden aamukymmeneen mennessä kymmenen ilotulitteiden aiheuttamaa silmävammaa, mikä on huomattavasti enemmän kuin viime vuoden yhden tapauksen tai viiden vuoden keskiarvon neljän tapauksen. Husin ylilääkäri Tero Kivelän mukaan vammat ovat pääosin vaikeita ruhjevammoja, joista osa voi aiheuttaa pysyvää haittaa, vaikka silmien puhkeamisia ei ole raportoitu. Toisin kuin yleensä, valtaosa potilaista on täysi-ikäisiä ja vammat ovat aiheutuneet ilotulitteiden käsittelijöille itselleen; vain yksi vamma sattui sivulliselle. Huomionarvoista on, ettei yksikään tämän vuoden tapauksista ole sattunut Helsingissä, vaan potilaat ovat tulleet muualta Etelä-Suomesta.",
+  "created_at": "2027-01-01T10:07:17Z",
+  "date": "2027-01-01",
+  "time": "11:05",
+  "published_at": "2027-01-01T11:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_870e59d9.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293086687&src=rss",
+      "text": "Raju tieto uudenvuoden silmävammoista\nIlotulitteiden aiheuttamien silmävammojen määrä lisääntyi selvästi Helsingin ja Uudenmaan sairaanhoitopiirissä (Hus).\nAamukymmeneen mennessä tietoon on tullut jo kymmenen tapausta, Husin ylilääkäri, professori Tero Kivelä kertoo. Kaikkia ei vielä ole ehditty hoitaa.\nViime uutena vuotena Husissa oli aamupäivään mennessä hoidettu vain yksi ilotulitteen aiheuttama silmävamma. Viimeisen viiden vuoden aikana silmävammojen määrä on vaihdellut yhden ja kahdeksan välillä. Keskimäärin puoleen päivään mennessä tiedossa on ollut neljä potilasta, Kivelä kertoo.\nHämmästyttävää tämän vuoden silmävammoissa on se, ettei yksikään ole sattunut Helsingissä, Kivelä huomauttaa. Potilaat ovat matkanneet päivystykseen muualta Etelä-Suomesta.\n– Ei ole yhtään puhjennutta silmää, mutta on hyvin vaikeitakin ruhjevammoja, joissa on silmän sisällä verta ja kudoksia repeytynyt, Kivelä kertoo.\nOsasta voi jäädä pysyvää haittaa.\nHusin mukaan uutena vuotena silmävammoja aiheutuu usein nuorille ja lapsille. Tänä vuonna vain yksi tähän mennessä hoidetuista potilaista on alaikäinen, muut ovat täysi-ikäisiä.\nValtaosa hoidettavista käsitteli itse ilotulitetta, joka aiheutti vamman. Vain yksi vamma aiheutui sivulliselle.\nSuomen Silmälääkäriyhdistys tiedotti uudenvuodenaattona, että noin puolet viimeisen kymmenen vuoden aikana ilotulitteiden takia sattuneista silmävammoista aiheutui sivullisille tai ohikulkijoille. Tähän verrattuna tämän vuoden tilanne on hyvä, vaikka keskustelu sivullisten joutumisesta tulilinjoille on käynyt kiivaana.\nHusin silmävammatiedot kattavat vain sen sairaanhoitopiirin tiedot. Yleensä Husin tapaukset muodostavat noin kolmasosan koko Suomen tapauksista.\nKoko Suomessa tilastoitiin vuosina 2017–2026 yhteensä 134 ilotulitteen aiheuttamaa silmävammaa. Lukuun sisältyy myös alaikäisiä, jopa alle 10-vuotiaita lapsia.",
+      "original_title": "Raju tieto uudenvuoden silmävammoista (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_870e59d9.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tilanteesta tukeutuen lääkärin antamiin tietoihin ja tilastoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisesta tilanteesta tukeutuen lääkärin antamiin tietoihin ja tilastoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Acta Ophthalmologica",
+        "url": "https://en.wikipedia.org/wiki/Acta_Ophthalmologica"
+      },
+      {
+        "title": "Jan Hus",
+        "url": "https://en.wikipedia.org/wiki/Jan_Hus"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Helsingin ja Uudenmaan sairaanhoitopiirissä (Hus) on raportoitu kymmenen ilotulitteiden aiheuttamaa silmävammaa aamukymmeneen mennessä.",
+        "Viime uutena vuotena Husissa oli aamupäivään mennessä hoidettu yksi ilotulitteen aiheuttama silmävamma.",
+        "Viimeisen viiden vuoden aikana silmävammojen määrä Husissa on vaihdellut aamupäivään mennessä yhden ja kahdeksan välillä.",
+        "Tämän vuoden Husin silmävammoista vain yksi potilas on alaikäinen ja vain yksi vamma aiheutui sivulliselle.",
+        "Koko Suomessa tilastoitiin vuosina 2017–2026 yhteensä 134 ilotulitteen aiheuttamaa silmävammaa."
+      ],
+      "queries": [
+        "Hus ilotulitteiden silmävammat 2024",
+        "Hus ilotulitteiden silmävammat uusi vuosi 2023",
+        "Hus silmävammat tilastot viimeiset 5 vuotta",
+        "Hus ilotulitteiden silmävammat alaikäiset ja sivulliset",
+        "Suomen ilotulitteiden silmävammat tilastot 2017-2026"
+      ],
+      "results": [
+        {
+          "title": "Ilotulitteista johtuvat alaikäisten silmävammat ovat yleistymässä - HUS",
+          "url": "https://www.hus.fi/ajankohtaista/ilotulitteista-johtuvat-alaikaisten-silmavammat-ovat-yleistymassa",
+          "snippet": "Silmävammat ovat yleensä ruutiroiskeita, palovammoja ja ruhjevammoja. \"Kolme viime vuodenvaihteen ilotulitteiden aiheuttamista silmävammoista oli vakavia. Vaikea silmävamma on leikkaushoitoa vaativa tai se jättää pysyvästi heikentyneen näön\", Kivelä sanoo."
+        },
+        {
+          "title": "Alaikäisten ilotulitteista saadut silmävammat lisääntyneet - HUSin ...",
+          "url": "https://yle.fi/a/74-20201688",
+          "snippet": "Alaikäisten ilotulitteista saadut silmävammat lisääntyneet - HUSin silmätautien päivystys valmistautuu vammojen hoitoon Viime uutenavuotena ensimmäistä kertaa yli puolet ilotulitteista silmävammoja saaneista oli alaikäisiä. Nuorin silmävamman saanut oli kolmevuotias."
+        },
+        {
+          "title": "Silmävammat - Silmälääkäriyhdistys",
+          "url": "https://silmalaakariyhdistys.fi/category/silmavammat/",
+          "snippet": "By admin | 7.2.2024 | Ilotulitteet, Selvitykset, Silmävammat, Tiedote | 0 Comments Read More"
+        },
+        {
+          "title": "Ilotulitteista johtuvat alaikäisten silmävammat ovat yleistymässä | HUS",
+          "url": "https://www.sttinfo.fi/tiedote/71706934/ilotulitteista-johtuvat-alaikaisten-silmavammat-ovat-yleistymassa?lang=fi",
+          "snippet": "Silmävammat ovat yleensä ruutiroiskeita, palovammoja ja ruhjevammoja. \"Kolme viime vuodenvaihteen ilotulitteiden aiheuttamista silmävammoista oli vakavia. Vaikea silmävamma on leikkaushoitoa vaativa tai se jättää pysyvästi heikentyneen näön\", Kivelä sanoo."
+        },
+        {
+          "title": "Suorana HUSista: Ilotulitteet ja silmävammat - YouTube",
+          "url": "https://www.youtube.com/watch?v=PopYnzbcziI",
+          "snippet": "Suorana HUSista: Ilotulitteet ja silmävammat HUS Helsingin yliopistollinen sairaala 10.7K subscribers 9"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 4 tukevat väitettä, että vammat ovat usein ruhjevammoja ja osa niistä voi jättää pysyvää haittaa. Myös professori Tero Kivelän rooli Husissa vahvistuu.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää, että vain yksi potilaista oli alaikäinen. Lähteet 1, 2 ja 4 kuitenkin korostavat nimenomaan alaikäisten silmävammojen yleistymistä ja toteavat, että viime vuodenvaihteessa yli puolet vammautuneista oli alaikäisiä. Lisäksi artikkelin mainitsema tilastovuosi \"2017–2026\" on looginen mahdottomuus (tulevaisuus).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu lähteiden 1, 2 ja 4 maininta siitä, että nuorin vammautunut oli kolmevuotias.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2 ja 4 ovat keskenään yhteneviä ja tukevat toisiaan erityisesti alaikäisten vammojen lisääntymisen osalta.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Se sisältää vakavia ristiriitoja lähteiden kanssa koskien potilaiden ikärakennetta ja sisältää mahdottoman vuosiluvun (2026). Teksti vaikuttaa joko vanhentuneelta, väärin tulkitulta tai huonosti koostetulta."
+    }
+  }
+}
