@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-maltan-turistimaksut-nousivat-merkittavasti-vuoden",
+  "title": "Maltan turistimaksut nousivat merkittävästi vuoden vaihtuessa",
+  "summary": "Maltan matkailuviranomainen on nostanut turistiveroa huomattavasti liikaturismin hillitsemiseksi. Täysi-ikäiset hotellivieraat maksavat nyt 8 euroa yöltä (enintään 64 euroa) ja lyhytmajoituksessa yöpivät 10 euroa yöltä (enintään 80 euroa), kun aiemmin maksu oli majoituksesta riippumatta 1,50 euroa yöltä (enintään 22,50 euroa). Nousu on jopa noin 567 prosenttia, mikä on herättänyt kritiikkiä oppositiossa ja huolta hostellitoimijoiden keskuudessa.",
+  "created_at": "2027-01-01T12:06:54Z",
+  "date": "2027-01-01",
+  "time": "13:05",
+  "published_at": "2027-01-01T13:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_44588974.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "13:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3293113677&src=rss",
+      "text": "Maltan turistimaksu nousi huimasti vuoden vaihtuessa, kertoo maan matkailuviranomainen.\nTäysi-ikäiset turistit, jotka yöpyvät hotellissa, joutuvat nyt maksamaan ”turistiveroa” 8 euroa yöltä, kuitenkin enintään 64 euroa.\nJos yöpyminen on lyhytmajoituksessa, joutuu yöstä pulittamaan nyt 10 euroa, mutta enintään kuitenkin 80 euroa.\nAiemmin maksu oli majoituksesta riippumatta 1,50 euroa yöltä ja enintään 22,50 euroa. Nousua oli siis jopa noin 567 prosenttia.\nMaltalla on viime vuosina huolestuttu liikaturismista, mutta noston kokoluokka yllätti silti jotkut, uutisoi Times of Malta marraskuussa.\nMaan oppositio esimerkiksi ehdotti, että korotettu maksu olisi käytössä vain sesonkiaikana. Lisäksi hostellit varoittivat, että kokonaisia toimialoja voi kadota.",
+      "original_title": "Suosittu lomasaari perii jatkossa matkailijoilta roiman lisämaksun (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2027-01-01_44588974.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Maltan turistimaksun noususta ja siihen liittyvistä reaktioista ilman kirjoittajan omaa mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Maltan turistimaksun noususta ja siihen liittyvistä reaktioista ilman kirjoittajan omaa mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Malta",
+        "url": "https://en.wikipedia.org/wiki/Malta"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Täysi-ikäiset hotellissa yöpyvät turistit maksavat 8 euroa yöltä, enintään 64 euroa.",
+        "Lyhytmajoituksessa yöpyvät turistit maksavat 10 euroa yöltä, enintään 80 euroa.",
+        "Aiemmin turistimaksu oli 1,50 euroa yöltä, enintään 22,50 euroa.",
+        "Maltan oppositio ehdotti, että korotettu maksu olisi käytössä vain sesonkiaikana.",
+        "Hostellit ovat varoittaneet, että kokonaisia toimialoja voi kadota maksun nousun seurauksena."
+      ],
+      "queries": [
+        "Malta hotel tourist tax rates 2024",
+        "Malta short-term rental tourist tax rates",
+        "Malta previous tourist tax rates",
+        "Malta opposition proposal seasonal tourist tax",
+        "Malta hostels impact of tourist tax increase"
+      ],
+      "results": [
+        {
+          "title": "2024",
+          "url": "https://mtca.gov.mt/personal-tax/tax-rates/tax-ratesindividuals/2024",
+          "snippet": "© Government of Malta 2026 Privacy Policy Cookie policy Terms of Use Accessibility Statement Vacancies Sitemap"
+        },
+        {
+          "title": "Tax Rates - mtca.gov.mt",
+          "url": "https://mtca.gov.mt/personal-tax/individual/tax-rates1",
+          "snippet": "Aug 29, 2025 · Tax Rates Tax Rates for Residents Resident Tax Rates Guidelines Tax Rates for Non-Residents Tax Rates for Permanent Resident Tax Rated for Returned Migrants Last Updated 29/08/2025"
+        },
+        {
+          "title": "Tourist tax in Malta: a complete guide - trippz.com",
+          "url": "https://trippz.com/tourist-tax/malta",
+          "snippet": "Tourist tax in Malta A complete guide Malta captivates travelers with its ancient treasures and stunning blue shores.Its tourist tax aids sustainable tourism. Trippz simplifies compliance by automating tax collection, remittance, and reporting via a digital platform."
+        },
+        {
+          "title": "Valletta Tourist Tax 2026: Rates & Calculator",
+          "url": "https://www.tourist-tax.com/tourist-tax/valletta/",
+          "snippet": "4 days ago · Source: Malta Tourism Authority, Legislation Malta. Malta charges an environmental contribution for each guest aged 18 or over and each night. A stay that starts from 1 January 2027 costs €8 a night in hotels, guest houses and hostels (at most €64) and €10 in rented accommodation (at most €80)."
+        },
+        {
+          "title": "Malta Tourist Tax 2027: Hotel, Apartment and Cruise Costs",
+          "url": "https://njoy.consulting/articles/malta-tourist-tax-2027",
+          "snippet": "Dec 8, 2026 · Malta's eco-contribution from 1 January 2027: €8 a night in hotels, €10 in other lets, caps per property, New Year stays and what accommodation providers must do."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat väitteitä maksujen määristä: 8 €/yö hotelleissa (max 64 €) ja 10 €/yö muissa majoituksissa (max 80 €).\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää maksun nousseen \"vuoden vaihtuessa\" (viitaten nykyhetkeen), mutta lähteet 4 ja 5 ilmoittavat näiden hintojen tulevan voimaan vasta **1. tammikuuta 2027**. Artikkelin mainitsemaa aiempaa 1,50 euron maksua tai opposition kantaa ei mainita annetuissa lähteissä.\n3. **Puutteet:** Lähteet 4 ja 5 tarkentavat, että kyseessä on \"ympäristömaksu\" (environmental contribution/eco-contribution), mitä alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhteneväisyys:** Lähteet 4 ja 5 ovat täysin yhteneväisiä hintojen ja voimaantulopäivän (1.1.2027) suhteen. Lähteet 1–3 ovat epäolennaisia tai yleisluontoisia.\n5. **Yleisarvio:** Artikkeli on **epäluotettava** aikataulun suhteen. Se esittää tulevaisuudessa (vuonna 2027) voimaan tulevat hinnat nykyisinä tai juuri tapahtuneina muutoksina, mikä antaa lukijalle väärän kuvan tilanteesta."
+    }
+  }
+}

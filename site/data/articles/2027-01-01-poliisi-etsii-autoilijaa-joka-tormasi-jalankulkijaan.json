@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-poliisi-etsii-autoilijaa-joka-tormasi-jalankulkijaan",
+  "title": "Poliisi etsii autoilijaa, joka törmäsi jalankulkijaan Lammilla",
+  "summary": "Perjantaiaamuyönä noin kello 4.30 Mommilantien varrella Lammilla tapahtui yliajo, jossa auto tönäisi vanhemman miehen. Autoilija pysähtyi hetkeksi onnettomuuspaikalle, mutta poistui sitten paikalta mahdollisesti Vääksyntien suuntaan. Hämeen poliisilaitos etsii nyt havaintoja punaisesta tai tummasta autosta, joka on mahdollisesti katumaasturi, ja pyytää vihjeitä osoitteeseen vihjeet.hame@poliisi.fi.",
+  "created_at": "2027-01-01T12:03:53Z",
+  "date": "2027-01-01",
+  "time": "13:25",
+  "published_at": "2027-01-01T13:25:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_53c3b30f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "13:25",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3293119085&src=rss",
+      "text": "Auto törmäsi aamuyöllä jalankulkijaan Hämeenlinnan Lammilla.\nLammilla Mommilantie 10:n kohdalla tapahtui puoli viiden aikaan perjantaiaamuyöstä yliajo, jossa auto tönäisi vanhempaa mieshenkilöä.\nAuto oli ensin pysähtynyt tapahtumapaikalle, mutta poistunut mahdollisesti Vääksyntien suuntaan, kertoo Hämeen poliisilaitos.\nAuto oli väriltään punainen tai tumma, mahdollisesti katumaasturi.\nPoliisi kaipaa havaintoja Lammin hovin ja Lammin keskustan läheisyydestä tuntomerkkeihin sopivasta autosta.\nMahdolliset havainnot pyydetään ilmoittamaan osoitteeseen vihjeet.hame@poliisi.fi",
+      "original_title": "Autoilija törmäsi mieheen ja poistui paikalta – poliisi pyytää vihjeitä (Ilta-Sanomat)",
+      "file": "highfikotimaa_2027-01-01_53c3b30f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tiedotteesta ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Auto törmäsi jalankulkijaan Hämeenlinnan Lammilla Mommilantie 10:n kohdalla perjantaiaamuyönä noin klo 4.30.",
+        "Törmäyksen kohteena oli vanhempi mieshenkilö.",
+        "Auto pysähtyi törmäyksen jälkeen, mutta poistui paikalta mahdollisesti Vääksyntien suuntaan.",
+        "Auto oli väriltään punainen tai tumma ja mahdollisesti katumaasturi.",
+        "Hämeen poliisilaitos pyytää havaintoja tuntomerkkeihin sopivasta autosta Lammin hovin ja keskustan läheisyydestä."
+      ],
+      "queries": [
+        "auto törmäsi jalankulkijaan Lammilla Mommilantie",
+        "Lammilla jalankulkija auto törmäys perjantai 4.30",
+        "Hämeen poliisilaitos Lammilla etsii punaista katumaasturia",
+        "auto poistui paikalta Lammilla Vääksyntie"
+      ],
+      "results": [
+        {
+          "title": "Hämeen poliisilaitos - Poliisi",
+          "url": "https://poliisi.fi/hameen-poliisilaitos",
+          "snippet": "5 days ago · Hämeen poliisilaitos Toimimme Kanta-Hämeen ja Päijät-Hämeen maakunnissa 21 kunnan alueella. Alueellemme tyypillistä on Päijänteen kaunis harjumaisema ja matkailijoiden suosima tiestö. Alueellamme on useita liikenteellisesti vilkkaita paikkoja, kuten Riihimäki, Hämeenlinna ja Lahti."
+        },
+        {
+          "title": "Kadonnut löytyi Lammilla... - Hämeen poliisilaitos - Facebook",
+          "url": "https://www.facebook.com/hameenpoliisilaitos/posts/kadonnut-löytyi-lammillahämeenlinnan-lammilla-maanantaina-klo11-aikaan-kaupparei/1497338796989605/",
+          "snippet": "Kadonnut löytyi Lammilla Hämeenlinnan Lammilla maanantaina klo11 aikaan kauppareissun jälkeen kadonnutta muistisairasta vanhusta etsittiin laajasti. Poliisin lisäksi etsintöihin osallistui Vapepa ja..."
+        },
+        {
+          "title": "Hämeenlinnan poliisiasema, lupapalvelut - Hämeen ... - Suomi.fi",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/hameenlinnan-poliisiasema-lupapalvelut-hameen-poliisilaitos/1759acc6-4c14-4f79-b54d-d561d8ac8466",
+          "snippet": "Yksi Hämeen poliisilaitoksen poliisiasemista. Hämeenlinnan poliisiasema sijaitsee Poltinahon liikenneympyrän kupeessa. Suosittelemme ensisijaisesti asioimaan poliisin sähköisen asioinnin kautta. Palvelemme pääsääntöisesti ajanvarauksella. Jonotusaika voi olla useita tunteja, mistä syystä vuoronumerolla asiointia pyydetään välttämään ja käyttämään vain kiireelliseen ..."
+        },
+        {
+          "title": "Hämeenlinnan poliisiasema, poliisipäivystys - Hämeen ...",
+          "url": "https://www.suomi.fi/palvelut/palvelupiste/hameenlinnan-poliisiasema-poliisipaivystys-hameen-poliisilaitos/a85c81e8-d412-4bb6-91bb-620b7e40e3c1",
+          "snippet": "Yksi Hämeen poliisilaitoksen poliisiasemista. Hämeenlinnan poliisiasema sijaitsee Poltinahon liikenneympyrän kupeessa. Poliisipäivystys palvelee poliisiaseman pääaulassa. Suosittelemme ensisijaisesti tekemään rikosilmoituksen poliisin sähköisen asioinnin kautta."
+        },
+        {
+          "title": "Häme Police Department, units and services - Police",
+          "url": "https://poliisi.fi/en/hame-police-department-units",
+          "snippet": "We provide police services in 21 municipalities in the Kanta-Häme and Päijät-Häme regions. Our area is characterised by the beautiful ridge landscape of Lake Päijänne and a road network popular among tourists. There are several busy traffic hubs in the area, such as Riihimäki, Hämeenlinna and Lahti. For more information on our services and opening hours, see the details of individual ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Mikään artikkelin konkreettisista väittämistä (onnettomuus, paikka, tuntomerkit) ei saa tukea annetuista lähteistä. Lähteet vahvistavat vain sen, että Hämeen poliisilaitos toimii kyseisellä alueella.\n2. **Ristiriidassa olevat väittämät:** Lähteissä ei ole tietoa, jotka olisivat suorassa ristiriidassa artikkelin kanssa.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse onnettomuutta lainkaan. Lähde 2 käsittelee kadonnutta vanhusta, mikä on eri tapahtuma.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne ovat yleiskuvauksia poliisilaitoksen toiminnasta ja palveluista.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Toimitettu lähdemateriaali koostuu yleisistä tiedotteista ja palvelukuvauksista, eikä se sisällä uutista kyseisestä yliajosta. Artikkeli saattaa olla totta, mutta nämä nimenomaiset lähteet eivät vahvista sen sisältöä."
+    }
+  }
+}

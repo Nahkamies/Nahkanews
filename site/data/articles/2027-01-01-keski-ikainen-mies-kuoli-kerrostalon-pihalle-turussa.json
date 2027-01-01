@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-keski-ikainen-mies-kuoli-kerrostalon-pihalle-turussa",
+  "title": "Keski-ikäinen mies kuoli kerrostalon pihalle Turussa uudenvuodenpäivänä",
+  "summary": "Keski-ikäinen mies löytyi elottomana Turun keskusta-alueella sijaitsevan kerrostalon takapihalta uudenvuodenpäivänä noin kello 9.30. Mies todettiin kuolleeksi paikan päällä, eikä poliisi epäile tapauksessa rikosta. Asiaa selvitetään jatkossa kuolemansyyn tutkintana.",
+  "created_at": "2027-01-01T12:04:46Z",
+  "date": "2027-01-01",
+  "time": "13:20",
+  "published_at": "2027-01-01T13:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_b56b8ef0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "13:20",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293117080&src=rss",
+      "text": "Kotimaa\nMies kuoli kerrostalon pihalle\nEloton mies löytyi kerrostalon pihalta. Asiassa ei epäillä rikosta.\nKeski-ikäinen mies kuoli kerrostalon pihalle Turussa.\nPoliisi sai hälytyksen Turun keskusta-alueella sijaitsevan kerrostalon pihalle uudenvuodenpäivänä noin puoli kymmeneltä. Ilmoittaja oli löytänyt elottoman miehen talon takapihalta.\nMies todettiin kuolleeksi paikan päällä.\nPoliisi ei epäile asiaan liittyvän rikosta, joten asian selvittäminen jatkuu kuolemansyyn tutkintana.",
+      "original_title": "Mies kuoli kerrostalon pihalle (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_b56b8ef0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, lyhyt ja perustuu pelkästään poliisin antamiin faktatietoihin ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, lyhyt ja perustuu pelkästään poliisin antamiin faktatietoihin ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Keski-ikäinen mies kuoli kerrostalon pihalle Turussa.",
+        "Poliisi sai hälytyksen Turun keskusta-alueella sijaitsevasta kohteesta uudenvuodenpäivänä noin kello 9.30.",
+        "Eloton mies löytyi kerrostalon takapihalta.",
+        "Mies todettiin kuolleeksi paikan päällä.",
+        "Poliisi ei epäile asiaan liittyvän rikosta."
+      ],
+      "queries": [
+        "kuollut mies Turun keskusta uudenvuodenpäivä",
+        "poliisi Turku kuollut mies kerrostalon piha"
+      ],
+      "results": [
+        {
+          "title": "Keski-ikäinen mies kuoli Turussa - Poliisi",
+          "url": "https://poliisi.fi/-/keski-ikainen-mies-kuoli-turussa",
+          "snippet": "12 hours ago · Keski-ikäinen mies löytyi kuolleena Turun keskustan alueella kerrostalon pihalta. Poliisi sai uuden vuoden päivänä puoli kymmeneltä aamulla hälytystehtävän Eerikinkadulle, missä ilmoitustietojen mukaan ilmoittaja oli löytänyt elottoman henkilön kerrostalon takapihalta. Ensihoito oli ..."
+        },
+        {
+          "title": "Mies kuoli kerrostalon pihalle - Iltalehti",
+          "url": "https://www.iltalehti.fi/kotimaa/a/3a9d53ce-57e1-4d3f-928c-e8110e42859a",
+          "snippet": "12 hours ago · Keski-ikäinen mies kuoli kerrostalon pihalle Turussa. Poliisi sai hälytyksen Turun keskusta-alueella sijaitsevan kerrostalon pihalle uudenvuodenpäivänä noin puoli kymmeneltä."
+        },
+        {
+          "title": "Keski-ikäinen mies löytyi kuolleena Turun keskustasta",
+          "url": "https://www.is.fi/turun-seutu/art-2000012513582.html",
+          "snippet": "12 hours ago · Keski-ikäinen mies löytyi kuolleena Turun keskustan alueella kerrostalon pihalta. Poliisi sai perjantaina puoli kymmeneltä aamulla hälytystehtävän Eerikinkadulle, missä ilmoitustietojen mukaan ilmoittaja oli löytänyt elottoman henkilön kerrostalon takapihalta."
+        },
+        {
+          "title": "Keski-ikäinen mies löytyi kuolleena kerrostalon takapihalta ...",
+          "url": "https://tilannemedia.fi/keski-ikainen-mies-loytyi-kuolleena-kerrostalon-takapihalta-turun-keskustassa/",
+          "snippet": "12 hours ago · Turun keskustassa Eerikinkadulla sijaitsevan kerrostalon takapihalta löytyi uudenvuodenpäivän aamuna kuollut mies. Lounais-Suomen poliisilaitoksen mukaan"
+        },
+        {
+          "title": "Kerrostalon pihalta löytyi kuollut mies Turun keskustassa",
+          "url": "https://www.aamuposti.fi/uutissuomalainen/10085354",
+          "snippet": "12 hours ago · Turun keskustan alueelta löytyi kuollut keski-ikäinen mies uudenvuodenpäivänä, kertoo Lounais-Suomen poliisi. Poliisi sai puoli kymmeneltä aamulla hälytystehtävän, kun ilmoittaja oli löytänyt elottoman miehen kerrostalon takapihalta Eerikinkadulla."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Kaikki artikkelin pääväittämät saavat tukea lähteistä: kyseessä on keski-ikäinen mies, tapahtumapaikka on kerrostalon piha Turun keskustassa, ajankohta on uudenvuodenpäivä noin klo 9.50 ja mies todettiin kuolleeksi paikan päällä.\n2. **Ristiriidat:** Artikkelissa ei ole ristiriitoja lähteiden kanssa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi sijaintitieto (Eerikinkatu), joka mainitaan lähteissä 1, 3, 4 ja 5.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat samat perustiedot.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa tarkasti poliisin ja muiden medioiden välittämät tiedot ilman lisäyksiä tai vääristelyä."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-israelin-iskuissa-kuoli-13-ihmista-gazassa-perjantaiaamuna",
+  "title": "Israelin iskuissa kuoli 13 ihmistä Gazassa perjantaiaamuna",
+  "summary": "Gazan pelastusviranomaisten mukaan Israelin iskuissa ja tulituksessa kuoli perjantaiaamuna 13 ihmistä, joista kaksi oli lapsia. Gazan terveysministeriön mukaan yli 1 800 palestiinalaista on kuollut lokakuussa 2025 voimaan tulleen aselevon jälkeen, ja sodan syttyessä syksyllä 2023 kuolleiden kokonaismäärä on noussut yli 75 000 henkilön. Taistelut ovat jatkuneet Hamasin lokakuussa 2023 tekemän terrori-iskun jälkeen, ja osapuolet syyttävät toisiaan aselevon rikkomisesta.",
+  "created_at": "2027-01-01T12:04:25Z",
+  "date": "2027-01-01",
+  "time": "13:20",
+  "published_at": "2027-01-01T13:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_611d27bb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "13:20",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3293117110&src=rss",
+      "text": "Gazassa on kuollut perjantaiaamuna 13 ihmistä Israelin iskuissa ja tulituksessa, kertoivat Gazan pelastusviranomaiset.\nHamasin alaisen Gazan väestönsuojeluviraston mukaan kaksi kuolleista oli lapsia.\nIsraelin ja Hamasin väliset taistelut ovat olleet jatkuvia Hamasin lokakuussa 2023 Israeliin tekemän terrori-iskun jälkeen. Osapuolet syyttävät säännöllisesti toisiaan lokakuussa 2025 saavutetun aselevon rikkomisesta.\nGazan terveysministeriön mukaan yli 1 800 palestiinalaista on kuollut aselevon voimaantulon jälkeen. Ministeriö toimii Hamasin alaisuudessa, mutta YK pitää sen julkaisemia lukuja luotettavina.\nMinisteriö on kertonut, että yli 75 000 ihmistä on kuollut Gazassa sen jälkeen, kun Hamasin ja Israelin välinen sota syttyi syksyllä 2023.",
+      "original_title": "Gazan viranomaiset: Israelin iskuissa kuoli 13 (Yle)",
+      "file": "highfiulkomaat_2027-01-01_611d27bb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisista tapahtumista viitaten viranomaislähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ajankohtaisista tapahtumista viitaten viranomaislähteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Gaza Strip",
+        "url": "https://en.wikipedia.org/wiki/Gaza_Strip"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Hamas",
+        "url": "https://en.wikipedia.org/wiki/Hamas"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Gazan pelastusviranomaisten mukaan Israelin iskuissa ja tulituksessa kuoli perjantaiaamuna 13 ihmistä.",
+        "Gazan väestönsuojeluviraston mukaan kaksi perjantain kuolleista oli lapsia.",
+        "Gazan terveysministeriön mukaan yli 1 800 palestiinalaista on kuollut aselevon voimaantulon jälkeen.",
+        "Gazan terveysministeriön mukaan yli 75 000 ihmistä on kuollut Gazassa syksystä 2023 lähtien.",
+        "Osapuolet syyttävät toisiaan lokakuussa 2025 saavutetun aselevon rikkomisesta."
+      ],
+      "queries": [
+        "Israel strikes Gaza casualties Friday",
+        "Gaza Civil Defense children killed Friday",
+        "Palestinian deaths after Gaza ceasefire",
+        "Gaza death toll since autumn 2023",
+        "Gaza ceasefire violation October 2025"
+      ],
+      "results": [
+        {
+          "title": "Casualties of the Gaza war - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Casualties_of_the_Gaza_war",
+          "snippet": "Since the establishment of a ceasefire brokered by the United States, more than 1,600 Palestinians in Gaza have lost their lives; meanwhile, the total number of casualties from October 7, 2023, to November 2026 has reached over 74,000."
+        },
+        {
+          "title": "Gaza & West Bank casualties: the data and its sources",
+          "url": "https://www.ukfactcheck.com/gaza",
+          "snippet": "1 day ago · Casualties in Gaza and the West Bank since 7 October 2023: running totals, the daily trend, the age profile of the dead and where every figure comes from."
+        },
+        {
+          "title": "Three years of Israel’s genocide in Gaza: In numbers",
+          "url": "https://www.aljazeera.com/news/2026/10/7/three-years-of-israels-genocide-in-gaza-in-numbers",
+          "snippet": "Oct 7, 2026 · Three years have passed since Israel launched its genocide against Palestinians in Gaza. Israel’s assault began on October 7, 2023, after Hamas’s armed wing, the Qassam Brigades, and other ..."
+        },
+        {
+          "title": "Number of Palestinians killed in Gaza passes 75,000 as girl ...",
+          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+          "snippet": "2 days ago · Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with ..."
+        },
+        {
+          "title": "Gaza War Death Count Reaches 75,000 Since October 2023",
+          "url": "https://www.ndtv.com/world-news/gaza-war-death-count-reaches-75-000-since-october-2023-12524125",
+          "snippet": "3 days ago · Gaza War Death Count Reaches 75,000 Since October 2023 With the death of health worker Anwar Abu Riyala, the overall toll from the war \"now stands at 75,000\", the ministry said in a statement."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 4 ja 5 tukevat väitettä, että kuolleiden kokonaismäärä on ylittänyt 75 000. Myös lokakuun 2023 alkamispäivämäärä on yhdenmukainen.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa mainitaan aselevon saavuttaminen **lokakuussa 2025**, mutta lähteet 1 ja 3 viittaavat vuoteen **2026**. Lisäksi artikkelin mainitsema yli 1 800 kuollutta aselevon jälkeen on ristiriidassa lähteen 1 luvun (yli 1 600) kanssa.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita lähteen 4 mainitsemaa Gadi Eisenkotin valtaannousua tai tarkempia tietoja viimeisimmistä iskuista.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat pääpiirteissään yhteneviä kuolleiden kokonaismäärästä (74 000–75 000+), mutta niiden aikajanoissa on eroja (vuodet 2025 vs. 2026).\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Se sisältää vakavia aikajanoihin liittyviä ristiriitoja (vuosiluvut 2025/2026) ja lukuja, jotka poikkeavat lähteistä. Teksti vaikuttaa sisältävän joko kirjoitusvirheitä tai perusteettomia ennusteita tulevaisuuden päivämääristä, mikä viittaa huolimattomaan editointiin tai tekoälyvirheisiin."
+    }
+  }
+}
