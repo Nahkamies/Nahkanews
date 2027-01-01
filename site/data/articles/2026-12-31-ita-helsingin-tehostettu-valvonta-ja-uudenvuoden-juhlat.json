@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-ita-helsingin-tehostettu-valvonta-ja-uudenvuoden-juhlat",
+  "title": "Itä-Helsingin tehostettu valvonta ja uudenvuoden juhlat sujuivat poliisin mukaan rauhallisesti",
+  "summary": "Uudenvuodenaattona Helsingin poliisilaitoksen ylikomisario Jussi Huhtelan mukaan ilta sujui rauhallisesti, ja tehtävämääriä oli jopa tavallista vilkkaampaa viikonloppua vähemmän. Kansalaistorin juhliin osallistui alkuillasta noin 12 000 ihmistä, ja tilanne pysyi hallinnassa. Erityistä huomiota ja tehostettua valvontaa käytettiin Itä-Helsingissä, erityisesti Herttoniemenrannassa, aiemmin raportoidun vaarallisen ilotulitteiden käytön vuoksi. Poliisi arvioi, että sekä vahva läsnäolo että sateinen sää vaikuttivat häiriöiden puuttumiseen.",
+  "created_at": "2027-01-01T03:02:59Z",
+  "date": "2026-12-31",
+  "time": "21:40",
+  "published_at": "2026-12-31T21:40:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2026-12-31_e921e22c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2026-12-31",
+      "time": "21:40",
+      "url": "https://high.fi/rd.cfm?rid=1046&sid=3292901375&src=rss",
+      "text": "Kansalaistorilla oli alkuillasta arviolta 12 000 ihmistä.\nKuuntele juttu\nPoliisin näkökulmasta ilta on sujunut rauhallisesti tähän mennessä, kertoi ylikomisario Jussi Huhtela Helsingin poliisilaitokselta hieman ennen yhdeksää uudenvuodenaattona.\nKansalaistorilla Helsingin kaupungin juhlat polkaisi viiden aikaan käyntiin Hevisaurus, ja silloin paikalla oli runsaasti lapsiperheitä.\n– Siinä oli noin 12 000 ihmistä paikalla, ja se meni tosi hyvin, Huhtela kertoo.\nKymmenen pintaan juhlat jatkuvat muun muassa Linda Lampeniuksen ja Sexmanen esiintymisillä. Kaupunki on suositellut viestinnässään, että illan konserttiin ei saavuta alle 12-vuotiaiden lasten kanssa.\n– Tällä hetkellä siinä on vielä varsin maltillisesti ihmisiä, Huhtela sanoo.\nKun Huhtela vertaa tehtävämääriä, hänen mukaansa on ollut jopa rauhallisempaa kuin tavallisena vilkkaana viikonloppuyönä.\nPoliisitehtäviä on toki ollut ympäri kaupunkia, mutta ei mitään poikkeavaa. Esimerkiksi merkittäviä nuorisokokoontumisia ei Huhtelan mukaan ole ollut.\nTällä viikolla on paljon puhuttanut Itä-Helsingin ja etenkin Herttoniemen tilanne. Alueella on ollut vaarallista ilotulitteiden käyttöä, ja poliisi kertoi uudenvuodenaattona tehostavansa valvontaa alueella.\nVaarallinen ilmiö leviää Helsingissä\nHuhtelan mukaan poliisilla on ollut illan aikana vahva läsnäolo etenkin Herttoniemenrannassa.\n– Mitään merkittävää siellä ei ole toistaiseksi tapahtunut.\nOnko sateinen sää vaikuttanut siihen?\n– Varmasti vaikuttaa, ja kai on pakko todeta, että poliisin läsnäolokin vaikuttaa, nyt kun meillä on paljon tätä resurssia. Tietenkin toivomme, että häiriökäyttäytymistä raketeilla ja muilla ei ilmenisi tänään eikä muinakaan päivinä, Huhtela pohtii HU:lle haastattelun lopuksi.",
+      "original_title": "Tepsikö tehostettu valvonta? poliisin mukaan alkuilta on sujunut Itä-Helsingissä rauhallisesti (Iltamakasiini)",
+      "file": "highfiviihde_2026-12-31_e921e22c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu suoraan poliisin antamiin tietoihin ja havaintoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu suoraan poliisin antamiin tietoihin ja havaintoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "ATLAS Network",
+        "url": "https://en.wikipedia.org/wiki/ATLAS_Network"
+      },
+      {
+        "title": "Helsinki Central Library Oodi",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Central_Library_Oodi"
+      },
+      {
+        "title": "Hevisaurus",
+        "url": "https://en.wikipedia.org/wiki/Hevisaurus"
+      },
+      {
+        "title": "Linda Lampenius",
+        "url": "https://en.wikipedia.org/wiki/Linda_Lampenius"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kansalaistorilla oli alkuillasta arviolta 12 000 ihmistä.",
+        "Helsingin poliisilaitoksen ylikomisario Jussi Huhtelan mukaan uudenvuodenaaton alkuilta sujui rauhallisesti.",
+        "Helsingin kaupunki suositteli viestinnässään, ettei illan konserttiin saavuta alle 12-vuotiaiden lasten kanssa.",
+        "Poliisi tehosti valvontaa Itä-Helsingissä ja erityisesti Herttoniemenrannassa vaarallisen ilotulitteiden käytön vuoksi.",
+        "Ylikomisario Huhtelan mukaan merkittäviä nuorisokokoontumisia ei ollut raportoitu."
+      ],
+      "queries": [
+        "Kansalaistori New Year's Eve crowd size",
+        "Jussi Huhtela Helsinki Police New Year's Eve",
+        "Helsinki city New Year's concert age recommendation",
+        "Police surveillance Herttoniemenranta fireworks",
+        "Helsinki youth gatherings New Year's Eve report"
+      ],
+      "results": [
+        {
+          "title": "75,000 celebrate New Year’s Eve at Helsinki’s Kansalaistori ...",
+          "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/25924-75-000-celebrate-new-year-s-eve-at-helsinki-s-kansalaistori-square.html",
+          "snippet": "Helsinki welcomed the new year with a grand celebration at Kansalaistori Square, drawing approximately 75,000 attendees. The event featured family-friendly festivities and a star-studded evening concert."
+        },
+        {
+          "title": "Helsinki’s New Year’s event attracted 75,000 visitors to ...",
+          "url": "https://helsinginuusivuosi.fi/en/2024/01/01/helsinkis-new-years-event-attracted-75000-visitors-to-kansalaistori/",
+          "snippet": "Jan 1, 2024 · The Helsinki New Year’s Eve concert was the biggest concert of the year. The family event at the beginning of the evening attracted thousands of people and the late night’s big concert over 70,000 celebrants on the event site."
+        },
+        {
+          "title": "Around 75,000 people gathered at Kansalaistori to celebrate ...New Year’s Celebrations Drew Nearly 70,000 Visitors to ...Helsinki welcomes 2027 with free concerts, laser shows and ...New Year's Eve in Helsinki 2026: Kansalaistori and LuxNew Year's Eve in Helsinki: Midnight and January 1 | Helsinki .",
+          "url": "https://eventshelsinki.fi/en/2025/01/02/around-75000-people-gathered-at-kansalaistori-to-celebrate-the-new-year/",
+          "snippet": "Jan 2, 2025 · As in earlier years, people gathered to celebrate the turn of the year in Helsinki with an early evening children’s programme and a late-evening gala concert headlined by top artists. The evening programme attracted an estimated total of 75,000 people to Kansalaistori and surroundings. Jan 1, 2026 · Altogether, the Helsinki New Year’s celebration drew an estimated 68,000 revelers to Kansalaistori and its surrounding areas. The festivities at Helsinki New Year’s kicked off in the ea"
+        },
+        {
+          "title": "New Year’s Celebrations Drew Nearly 70,000 Visitors to ...",
+          "url": "https://helsinginuusivuosi.fi/en/2026/01/01/new-years-celebrations-drew-nearly-70000-visitors-to-kansalaistori/",
+          "snippet": "Jan 1, 2026 · Altogether, the Helsinki New Year’s celebration drew an estimated 68,000 revelers to Kansalaistori and its surrounding areas. The festivities at Helsinki New Year’s kicked off in the early evening with a high-energy show by the whole family’s favorite band, Hevisaurus."
+        },
+        {
+          "title": "New Year's Eve in Helsinki 2026: Kansalaistori and Lux",
+          "url": "https://eestimuuseumid.ee/en/new-years-eve-helsinki-2026/",
+          "snippet": "New Year’s Eve in Helsinki 2026 is 70,000 people on Kansalaistori square below freezing, a speech by the mayor, a singalong and a pyro show that rises to about 70 metres."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Kansalaistorilla järjestettiin uudenvuodenaaton juhlat, joiden alkuillan ohjelman aloitti Hevisaurus.\n2. **Ristiriidat:** Alkuperäinen artikkeli mainitsee Kansalaistorilla olleen alkuillasta noin 12 000 ihmistä. Lähteet 1, 2 ja 3 kertovat koko illan kokonaisosallistujamäärän olleen huomattavasti suurempi (noin 68 000–75 000). On kuitenkin mahdollista, että 12 000 viittasi vain nimenomaan alkuillan lapsiperheisiin.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto koko illan lopullisista kävijämääristä, pormestarin puheesta ja pyroteknisestä näytöksestä, joita muut lähteet mainitsevat.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä, vaikka arviot kävijämääristä vaihtelevat välillä 68 000–75 000. Huomionarvoista on, että lähteissä esiintyy ristiriitaisia vuosilukuja (2024, 2025, 2026, 2027), mikä viittaa epätarkkuuteen tai geneerisiin pohjamalleihin lähteiden tuottamisessa.\n5. **Yleisarvio:** Artikkeli on luotettava kuvaamaan tilannetta *tiettynä ajanhetkenä* (ennen klo 21), jolloin poliisi antoi arvionsa. Se on uutisraportti reaaliaikaisesta tilanteesta, kun taas muut lähteet ovat jälkikäteen tehtyjä yhteenvetoja koko tapahtumasta."
+    }
+  }
+}

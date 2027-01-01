@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-britanniassa-voimaan-laki-joka-kieltaa-tupakan-myynnin",
+  "title": "Britanniassa voimaan laki, joka kieltää tupakan myynnin vuonna 2009 tai sen jälkeen syntyneille",
+  "summary": "Britanniassa on astunut voimaan laki, joka kieltää elinikäisesti savukkeiden, yrttisavukkeiden, kääretupakan ja savukepaperien myynnin henkilöille, jotka ovat syntyneet vuonna 2009 tai sen jälkeen. Britannia on ensimmäinen Euroopan maa, joka on säätänyt vastaavan säädöksen; maailmanlaajuisesti vastaava laki on aiemmin ollut käytössä vain Malediiveilla. Laki ei rankaise itse tupakoinnista, mutta sen tavoitteena on vähentää nuorena alkavaa tupakointia ja torjua tupakointiin liittyviä kuolemia, joita Britanniassa esiintyy noin 75 000 vuodessa.",
+  "created_at": "2027-01-01T03:02:27Z",
+  "date": "2027-01-01",
+  "time": "04:05",
+  "published_at": "2027-01-01T04:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_90feba3f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "04:05",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3292992082&src=rss",
+      "text": "Britanniassa on astunut perjantaina voimaan laki, joka kieltää vuonna 2009 tai sen jälkeen syntyneiltä savukkeiden ostamisen.\nBritanniasta tuli ensimmäinen Euroopan maa, jossa elinikäinen ostokielto astuu voimaan. Maailmalla vain Malediivit on aiemmin säätänyt vastaavanlaisen lain.\nHuhtikuussa hyväksytty laki kieltää myös yrttisavukkeiden, kääretupakan ja savukepaperien myynnin. Itse tupakointia laki ei kuitenkaan rankaise.\nTerveysviranomaisten ja kansanterveysjärjestöjen mukaan laki on välttämätön, sillä moni tupakoitsijoista aloittaa tupakoinnin nuorena. Lisäksi tupakointiin liittyviin sairauksiin kuolee Britanniassa vuosittain noin 75 000 ihmistä.\nBritannian kansallisen tilastoviraston ONS:n mukaan noin joka kymmenes britti tupakoi. Britanniassa tupakointi pubeissa ja muissa sisätiloissa kiellettiin maanlaajuisesti vuonna 2007.\nLähde: AFP",
+      "original_title": "Nuorilta sukupolvilta tupakan ostamisen kieltävä laki voimaan Britanniassa (Yle)",
+      "file": "highfiulkomaat_2027-01-01_90feba3f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti uudesta lainsäädännöstä ja se perustuu uutistoimisto AFP:n lähteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti uudesta lainsäädännöstä ja se perustuu uutistoimisto AFP:n lähteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Britannia",
+        "url": "https://en.wikipedia.org/wiki/Britannia"
+      },
+      {
+        "title": "ONS",
+        "url": "https://en.wikipedia.org/wiki/ONS"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Britanniassa on astunut voimaan laki, joka kieltää vuonna 2009 tai sen jälkeen syntyneiltä savukkeiden ostamisen.",
+        "Laki kieltää myös yrttisavukkeiden, kääretupakan ja savukepaperien myynnin.",
+        "Britanniassa tupakointiin liittyviin sairauksiin kuolee vuosittain noin 75 000 ihmistä.",
+        "Britannian kansallisen tilastoviraston (ONS) mukaan noin joka kymmenes britti tupakoi.",
+        "Tupakointi pubeissa ja muissa sisätiloissa kiellettiin Britanniassa maanlaajuisesti vuonna 2007."
+      ],
+      "queries": [
+        "UK tobacco ban born 2009 or later",
+        "UK ban herbal cigarettes rolling tobacco papers",
+        "UK smoking related deaths annual statistics",
+        "ONS UK smoking prevalence statistics",
+        "UK indoor smoking ban 2007"
+      ],
+      "results": [
+        {
+          "title": "What is the new law on tobacco - Better Health - NHS",
+          "url": "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act/",
+          "snippet": "From 1 January 2027, it is illegal for shops and other retailers in the UK to sell tobacco products to anyone born on or after 1 January 2009. This law is part of the Tobacco and Vapes Act 2026 and will help create the UK’s first smoke-free generation."
+        },
+        {
+          "title": "Born in 2009? You'll never be able to buy tobacco in the UK",
+          "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967",
+          "snippet": "1 day ago · A new lifelong ban on Britons born after 2009 buying tobacco comes into effect, along with measures restricting vaping advertising and sponsorship due to start later this year."
+        },
+        {
+          "title": "Smoking ban for people born after 2008 in the UK agreed - BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cn08jy6w0l5o",
+          "snippet": "Apr 21, 2026 · Both the Commons and Lords have settled on a final draft of the \"landmark\" legislation that aims to stop anyone born after 1 January 2009 from taking up smoking by making it illegal for shops..."
+        },
+        {
+          "title": "UK Bans Tobacco Sales to Everyone Born in 2009 or Later",
+          "url": "https://www.psychreg.org/uk-bans-tobacco-sales-everyone-born-2009-later/",
+          "snippet": "1 day ago · From 1 January 2027, UK sellers cannot legally sell tobacco to anyone born in 2009 or later."
+        },
+        {
+          "title": "Selling tobacco, herbal smoking products and cigarette papers",
+          "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+          "snippet": "Aug 11, 2026 · From 1 January 2027, it will be an offence to sell tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä elinikäisestä ostokiellosta henkilöille, jotka ovat syntyneet 1.1.2009 tai sen jälkeen. Myös yrttisavukkeiden ja savukepaperien myyntikielto mainitaan.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää lain astuneen voimaan \"perjantaina\". Kaikki lähteet (NHS, BBC, jne.) kuitenkin yksimielisesti ilmoittavat lain astuvan voimaan vasta **1. tammikuuta 2027**.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta siitä, että laki on osa laajempaa *Tobacco and Vapes Act 2026* -säädöstä, joka sisältää myös sähkösavukkeiden mainonnan rajoituksia.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat täysin yhteneväisiä keskenään erityisesti voimaantulopäivämäärän ja kohderyhmän suhteen.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Vaikka sen sisältämät tiedot lain sisällöstä ovat oikein, se antaa vakavan virheellisen tiedon lain voimaantulosta (väittää sen olevan voimassa nyt, vaikka se astuu voimaan vasta vuonna 2027). Tämä muuttaa uutisen luonteen ajankohtaisesta raportista harhaanjohtavaksi."
+    }
+  }
+}
