@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-presidentti-alexander-stubb-sijoittui-the-telegraphin-2",
+  "title": "Presidentti Alexander Stubb sijoittui The Telegraphin vuoden 2026 maailmanjohtajalistalla viidenneksi",
+  "summary": "Suomen presidentti Alexander Stubb on noussut brittilehti The Telegraphin vuoden 2026 ”Vuoden maailmanjohtaja” -listalle, sijoittuen asiantuntijaraadin arviossa sijalle viisi ja yleisöäänestyksessä sijalle kuusi. Arvioinnissa painotettiin kotimaan muutosta, kansainvälistä vaikutusvaltaa ja johtajuusominaisuuksia yli sadan ehdokkaan joukosta. Stubb sijoittui listalla korkeammalle kuin Yhdysvaltain presidentti Donald Trump, joka jäi asiantuntijoiden viiden kärjen ulkopuolelle ja sijoittui yleisön listalla yhdeksänneksi. Asiantuntijaraadin ykköseksi valittiin Japanin pääministeri Sanae Takaichi ja yleisön suosikiksi Ukrainan presidentti Volodymyr Zelenskyi.",
+  "created_at": "2027-01-01T21:03:42Z",
+  "date": "2027-01-01",
+  "time": "22:35",
+  "published_at": "2027-01-01T22:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_7d1b35ad.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "22:35",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3293239741&src=rss",
+      "text": "Suomen tasavallan presidentti Alexander Stubb on päässyt brittilehti The Telegraphin vuoden 2026 ”Vuoden maailmanjohtaja” -listalle.\nStubb on asiantuntijaraadin listalla sijalla viisi, yleisön listalla sijalla kuusi.\nListalle oli ehdotettu yli sataa johtajaa ympäri maailman ja yleisö antoi yli 7 000 ääntä.\nListalla olevia johtajia arvioitiin kotimaan muutoksen, kansainvälisen vaikutusvallan ja johtajuusominaisuuksien perusteella. Arvioinnissa jätettiin poliittiset näkemykset huomioimatta.\nEhdokkaiden joukossa oli myös Yhdysvaltain presidentti Donald Trump, mutta hän ei ansainnut asiantuntijaraadin mielestä paikkaa viiden kärjen joukossa. Yleisön listalla Trump oli sijalla yhdeksän.\nAsiantuntijaraadin valitsema vuoden 2026 maailmanjohtaja on Japanin pääministeri Sanae Takaichi.\nYleisön valinta ykköseksi puolestaan oli Ukrainan presidentti Volodymyr Zelenskyi.",
+      "original_title": "Brittilehti: Stubb voitti Trumpin (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2027-01-01_7d1b35ad.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti brittilehden julkaisemasta listauksesta ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti brittilehden julkaisemasta listauksesta ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Alexander Stubb",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Alexander Stubb on The Telegraphin vuoden 2026 ”Vuoden maailmanjohtaja” -listalla sijalla viisi asiantuntijaraadin ja sijalla kuusi yleisön valinnoissa.",
+        "Listalle oli ehdotettu yli sataa johtajaa, ja yleisö antoi yli 7 000 ääntä.",
+        "Donald Trump oli yleisön listalla sijalla yhdeksän, eikä hän sijoittunut asiantuntijaraadin viiden kärkeen.",
+        "Asiantuntijaraadin valitsema vuoden 2026 maailmanjohtaja on Japanin pääministeri Sanae Takaichi.",
+        "Yleisön valitsema vuoden 2026 maailmanjohtaja on Ukrainan presidentti Volodymyr Zelenskyi."
+      ],
+      "queries": [
+        "The Telegraph World Leader 2026 rankings",
+        "Alexander Stubb The Telegraph World Leader 2026",
+        "Sanae Takaichi World Leader 2026 expert panel",
+        "Volodymyr Zelenskyi World Leader 2026 public vote",
+        "Donald Trump The Telegraph World Leader 2026 ranking"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
