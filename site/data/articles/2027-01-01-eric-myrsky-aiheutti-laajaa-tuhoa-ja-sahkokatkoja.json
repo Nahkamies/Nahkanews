@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-eric-myrsky-aiheutti-laajaa-tuhoa-ja-sahkokatkoja",
+  "title": "Eric-myrsky aiheutti laajaa tuhoa ja sähkökatkoja Ranskassa ja Britanniassa",
+  "summary": "Perjantaina Ranskaa ja Britanniaa piinannut Eric-myrsky katkaisi sähköt noin 400 000 kotitaloudelta Ranskassa ja aiheutti voimakkaita tuulia, rankkasateita sekä lumisateita. Ranskassa myrsky iski erityisesti pohjoisosaan ja Bretagneen, mikä johti junaliikenteen keskeytyksiin, lentoviivästyksiin sekä tulva- ja lumivyöryvaroituksiin. Britanniassa lumi tukki teitä ja häiritsi junaliikennettä Walesissa ja Englannissa. Myrskyn odotetaan siirtyvän Keski-Euroopan kautta pohjoiseen, ja sen heikentynyt jälki saapuu Suomeen sunnuntaina tuoden lumisateita maan etelä- ja keskiosiin.",
+  "created_at": "2027-01-01T18:02:10Z",
+  "date": "2027-01-01",
+  "time": "19:55",
+  "published_at": "2027-01-01T19:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_2650a25e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "19:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3293204796&src=rss",
+      "text": "Eric-myrsky on katkaissut sähköt noin 400 000 kotitaloudelta Ranskassa perjantaina. Myrsky on kulkenut maan halki itään ja tuonut mukanaan voimakkaita tuulia, rankkasateita ja lunta sekä häiritsi liikennettä.\nTuuli on puhaltanut paikoin myrkylukemissa.\nPahiten myrsky koetteli maan pohjoisosaa, etenkin luoteessa sijaitsevaa Bretagnea, kertoo uutistoimisto Reuters.\nRanskan rautatieyhtiö SNCF keskeytti varotoimena junaliikenteen laajoilla alueilla Länsi- ja Pohjois-Ranskassa. Myös lentoliikenteessä on ollut viivästyksiä.\nRanskan ilmatieteen laitos Météo-France varoitti tulvista Lounais-Ranskassa ja antoi alueelle korkeimman tason varoituksen. Sen mukaan runsas lumisade lisäsi lumivyöryjen vaaraa Alpeilla.\nMyrsky on tuntunut myös Britanniassa. Britannian ilmatieteen laitos Met Office antoi keltaisen lumivaroituksen osiin Walesia ja Englantia. Lumi on tukkinut teitä ja häirinnyt junaliikennettä. Viranomaiset kehottivat ihmisiä välttämään tarpeetonta matkustamista.\nMétéo-Francen mukaan Etelä-Englannista ja Englannin kanaalilta saapuneen myrskyn odotetaan siirtyvän illalla kohti Keski-Eurooppaa. Tuulen odotetaan samalla heikkenevän.\nYlen meteorologi Aleksi Lohtander sanoo, että Eric-myrskyn häntä tuntuu Suomessakin sunnuntaina, mutta paljon heikentyneenä.\nMyrsky liikkuu ensin itään ja kääntyy sitten meille pohjoiseen.\n– Sateita tulee maan etelä- ja keskiosissa pitkälti lumena mutta etelärannikon lähellä vetenä, Lohtander sanoo.",
+      "original_title": "Eric-myrsky piinannut Ranskaa ja Britanniaa: sähköt poikki sadoilta tuhansilta (Yle)",
+      "file": "highfiulkomaat_2027-01-01_2650a25e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti sääilmiön vaikutuksista ja se perustuu viranomaistietoihin sekä asiantuntijan toteamuksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti sääilmiön vaikutuksista ja se perustuu viranomaistietoihin sekä asiantuntijan toteamuksiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Climate of Finland",
+        "url": "https://en.wikipedia.org/wiki/Climate_of_Finland"
+      },
+      {
+        "title": "Britannia",
+        "url": "https://en.wikipedia.org/wiki/Britannia"
+      },
+      {
+        "title": "Météo-France",
+        "url": "https://en.wikipedia.org/wiki/M%C3%A9t%C3%A9o-France"
+      },
+      {
+        "title": "Met Office",
+        "url": "https://en.wikipedia.org/wiki/Met_Office"
+      },
+      {
+        "title": "Korean name",
+        "url": "https://en.wikipedia.org/wiki/Korean_name"
+      },
+      {
+        "title": "Bad Boys (2003 film)",
+        "url": "https://en.wikipedia.org/wiki/Bad_Boys_(2003_film)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Eric-myrsky katkaisee sähköt noin 400 000 kotitaloudelta Ranskassa perjantaina.",
+        "Ranskan rautatieyhtiö SNCF keskeytti junaliikenteen laajoilla alueilla Länsi- ja Pohjois-Ranskassa.",
+        "Météo-France antoi korkeimman tason tulvavaroituksen Lounais-Ranskaan.",
+        "Britannian ilmatieteen laitos Met Office antoi keltaisen lumivaroituksen osiin Walesia ja Englantia.",
+        "Eric-myrskyn vaikutukset tuntuvat Suomessa sunnuntaina."
+      ],
+      "queries": [
+        "Storm Eric France power outages",
+        "SNCF train cancellations Storm Eric",
+        "Météo-France flood warning Southwest France",
+        "Met Office snow warning Wales England",
+        "Storm Eric Finland impact date"
+      ],
+      "results": [
+        {
+          "title": "Storm Éric hits France, disrupting holiday travel | AP News",
+          "url": "https://apnews.com/article/storm-eric-france-traveling-disruptions-82bd918d4b1ea3d48fbde3b9c8cbe663",
+          "snippet": "PARIS (AP) — Storm Éric swept into France on Friday, disrupting New Year's Day travel as forecasters warned of strong winds, heavy rain and snow, prompting train traffic suspension and power cuts in western and northern parts of the country."
+        },
+        {
+          "title": "Storm Eric hit France: 50,000 homes were left without electricity ...",
+          "url": "https://informat.ro/en/international/storm-eric-hits-france-50000-homes-without-power-154450",
+          "snippet": "Storm Eric hit much of France on Friday, January 1, 2027, causing power outages, severe disruption to rail traffic and flood risks. Approximately 50,000 homes were left without electricity, while wind gusts exceeded 130 km/h in the northwest of the country."
+        },
+        {
+          "title": "Storm Eric Leaves 400,000 Customers Without Power in France ... - UrduPoint",
+          "url": "https://www.urdupoint.com/en/pakistan/storm-eric-power-outages-france-2325097.html",
+          "snippet": "Enedis says 400,000 customers in France were without power by 3 p.m. Friday as Storm Eric moved east, up from 52,000 at 11 a.m."
+        },
+        {
+          "title": "Storm Eric Cuts Power to Hundreds of Thousands in France",
+          "url": "https://monitor-the-situation.com/western-europe/storm-eric-cuts-power-to-228ef27e",
+          "snippet": "France: Storm Eric causes widespread power outages and transport disruption across France, affecting hundreds of thousands of residents."
+        },
+        {
+          "title": "Storm Éric cuts power to 400,000 French households, halts trains - Quartz",
+          "url": "https://qz.com/storm-eric-france-power-outages-train-disruptions-010127",
+          "snippet": "Storm Éric cut power to about 400,000 households and disrupted trains in France Rail operators suspended services in western and northern France, and Météo-France issued alerts for about two ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä myrskyn kulusta, sähkökatkoista (400 000 kotitaloutta), junaliikenteen keskeytyksistä Länsi- ja Pohjois-Ranskassa sekä voimakkaista tuulista ja sateista.\n2. **Ristiriidat:** Lähde 2 mainitsee sähkökatkojen koskeneen 50 000 kotitaloutta, kun taas alkuperäinen artikkeli ja lähteet 3 sekä 5 puhuvat 400 000:sta. Lähde 3 selittää tämän ajallisella erolla (katkot lisääntyivät päivän mittaan).\n3. **Puutteet:** Alkuperäisessä artikkelissa mainitut Britannian tilanne, Alppien lumivyöryvaara ja Ylen meteorologin ennuste Suomeen eivät esiinny annetuissa lyhyissä lähdekatkelmissa, mutta ne eivät myöskään ole ristiriidassa niiden kanssa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä myrskyn vaikutuksista Ranskassa. Sähkökatkojen määrässä on vaihtelua, mikä johtuu todennäköisesti raportointihetkestä.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen keskeiset faktat Ranskan tilanteesta (sähköt, liikenne, sää) vahvistuvat useista riippumattomista lähteistä. Britanniasta ja Suomesta kertovat osiot ovat todennäköisesti peräisin alkuperäisestä Yle-uutisesta, jota muut katkelmat eivät kata."
+    }
+  }
+}
