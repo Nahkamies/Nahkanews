@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-turistimaksut-nousevat-barcelonassa-ja-bilbaossa-vuonna",
+  "title": "Turistimaksut nousevat Barcelonassa ja Bilbaossa vuonna 2027",
+  "summary": "Espanjan suosituissa kohteissa korotetaan matkailijoilta perittäviä maksuja vuonna 2027. Huhtikuusta alkaen Barcelonan kaupungin perimä lisämaksu nousee kuuteen euroon henkilöltä yötä kohden, ja yhdessä Katalonian alueellisen veron kanssa viiden tähden hotellin yöpyjän kokonaiskustannus voi nousta 13 euroon ennen alv:ia. Lisäksi Bilbaossa otetaan tammikuussa 2027 käyttöön uusi turistivero, joka voi lomahuoneistoissa olla jopa 6,50 euroa yöltä. Korotukset voivat kasvattaa esimerkiksi kahden aikuisen viikon lomakuluja merkittävästi.",
+  "created_at": "2027-01-01T07:07:43Z",
+  "date": "2027-01-01",
+  "time": "08:19",
+  "published_at": "2027-01-01T08:19:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_f19922b4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "08:19",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3293048888&src=rss",
+      "text": "Espanjan matkaa suunnitteleville ikävä yllätys – suositussa kaupungissa turistimaksut nousevat jälleen\nJos suunnitelmissasi on matkustaa Espanjaan vuonna 2027, kannattaa lomabudjettia laskiessa huomioida myös mahdolliset turistiverot.\nUseissa Euroopan suosituissa lomakohteissa matkailijoilta perittäviä maksuja korotetaan vuoden 2027 aikana, eikä Espanja ole tässä poikkeus.\nEuronewsin mukaan turistiverot nousevat jälleen suositussa Barcelonassa, minkä lisäksi myös muualla Kataloniassa yöpyvät matkailijat joutuvat varautumaan aiempaa suurempiin maksuihin.\nViikon lomalla turistiveroista voi kertyä melkoinen summa\nHuhtikuusta 2027 alkaen Barcelonan kaupungin perimä turistiveron lisämaksu nousee kuuteen euroon henkilöltä yötä kohden.\nKyseessä ei kuitenkaan ole ainoa matkailijoilta perittävä turistivero, sillä kaupungin oman maksun lisäksi matkailijat maksavat Katalonian alueellista turistiveroa. Myös alueellisia veromaksuja korotetaan.\nKorotusten myötä viiden tähden hotellissa yöpyvä matkailija joutuu maksamaan turistiveroja yhteensä 13 euroa yöltä ennen arvonlisäveroa.\nKahden aikuisen viikon mittaisella lomamatkalla pelkistä turistiveroista kertyy tällöin maksettavaa 182 euroa ennen arvonlisäveroa.\nMyös Bilbaossa otetaan käyttöön turistivero\nBarcelona ei ole ainoa espanjalainen kaupunki, jossa matkailijoita odottavat uudet maksut vuonna 2027.\nPohjois-Espanjassa sijaitsevassa Bilbaossa otetaan tammikuussa käyttöön uusi turistivero. Lomahuoneistoissa yöpyviltä matkailijoilta perittävä maksu voi olla jopa 6,50 euroa yöltä.\nMajoituksia vertaillessa kannattaakin kiinnittää huomiota siihen, sisältyvätkö turistiverot ilmoitettuun hintaan vai tulevatko ne vielä majoituksen hinnan päälle. Etenkin pidemmällä lomamatkalla pieneltäkin tuntuva yökohtainen maksu voi kasvattaa lomakuluja huomattavasti.\nLähde: Euronews",
+      "original_title": "Espanjan matkaa suunnitteleville ikävä yllätys – suositussa kaupungissa turistimaksut nousevat jälleen (Viikonloppu.com)",
+      "file": "highfiviihde_2027-01-01_f19922b4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti välittää neutraalisti faktatietoa tulevista veronkorotuksista ja niiden vaikutuksista matkustajien kustannuksiin ilman kirjoittajan omaa mielipidettä tai tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti välittää neutraalisti faktatietoa tulevista veronkorotuksista ja niiden vaikutuksista matkustajien kustannuksiin ilman kirjoittajan omaa mielipidettä tai tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Eviva España",
+        "url": "https://en.wikipedia.org/wiki/Eviva_Espa%C3%B1a"
+      },
+      {
+        "title": "Barcelona",
+        "url": "https://en.wikipedia.org/wiki/Barcelona"
+      },
+      {
+        "title": "Katalonia",
+        "url": "https://en.wikipedia.org/wiki/Katalonia"
+      },
+      {
+        "title": "Bilbao",
+        "url": "https://en.wikipedia.org/wiki/Bilbao"
+      },
+      {
+        "title": "Euronews",
+        "url": "https://en.wikipedia.org/wiki/Euronews"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Barcelonan kaupungin perimä turistiveron lisämaksu nousee huhtikuusta 2027 alkaen kuuteen euroon henkilöltä yötä kohden.",
+        "Katalonian alueellisia turistiveromaksuja korotetaan vuonna 2027.",
+        "Viiden tähden hotellissa yöpyvä matkailija maksaa korotusten myötä turistiveroja yhteensä 13 euroa yöltä ennen alv:ia.",
+        "Bilbaossa otetaan tammikuussa 2027 käyttöön uusi turistivero.",
+        "Bilbaon lomahuoneistoissa yöpyviltä perittävä maksu voi olla jopa 6,50 euroa yöltä."
+      ],
+      "queries": [
+        "Barcelona tourist tax increase April 2027",
+        "Catalonia regional tourist tax increase 2027",
+        "Barcelona 5 star hotel tourist tax 2027",
+        "Bilbao new tourist tax January 2027",
+        "Bilbao holiday apartment tourist tax 2027"
+      ],
+      "results": [
+        {
+          "title": "Spain and UK Tourist Tax Increases 2027: New Rates and Guide",
+          "url": "https://www.nomadlawyer.org/spain-uk-tourist-tax-increases-2027-hotels-holiday-rentals-barcelona-cardiff-scotland",
+          "snippet": "Travelers planning European vacations will face significantly higher accommodation costs in 2027 as regional governments across Spain and the United Kingdom implement sweeping new tourist taxes and steep municipal surcharges. From new hotel tier levies in the Basque Country and rate hikes across Catalonia and Barcelona to fixed nightly charges in Cardiff and percentage-based visitor taxes ..."
+        },
+        {
+          "title": "The Parliament of Catalonia passes an increase of the tourist tax ...",
+          "url": "https://ajuntament.barcelona.cat/turisme/en/latest-news/news/the-parliament-of-catalonia-passes-an-increase-of-the-tourist-tax-1607097",
+          "snippet": "Following the Parliament's passage of the legislation, the tourist tax in Barcelona will double this year and will gradually increase across the rest of Catalonia, reaching twice the current rate by 2027. Visitors staying overnight in any tourist accommodation in the Catalan capital from 1 April will pay the new rate."
+        },
+        {
+          "title": "United Kingdom Moves With Spain in Increasing Tourist Taxes for 2027 as ...",
+          "url": "https://www.travelandtourworld.com/news/article/tsxb5syjduzl/",
+          "snippet": "Catalonia's tourist tax is scheduled to increase from April 2027, affecting several accommodation categories across the region. The revised regional rates will place higher charges on luxury accommodation, while lower rates will continue to apply to campsites, youth hostels and other budget establishments."
+        },
+        {
+          "title": "Costa Brava tourist tax in 2026 and 2027: rates and rules",
+          "url": "https://quality-renting.com/knowledge-base/costa-brava-tourist-tax-2026-2027/",
+          "snippet": "The Catalan tourist tax for a tourist-use dwelling outside Barcelona is €1.75 per person per day from 1 April 2026 to 31 March 2027 and €2.50 from 1 April 2027."
+        },
+        {
+          "title": "The PSC, ERC and Comuns agree to increase the tourist tax in Catalonia",
+          "url": "https://en.ara.cat/economy/the-psc-erc-and-comuns-agree-to-increase-the-tourist-tax-in-catalonia_1_5616820.html",
+          "snippet": "Rates and Surcharges The portion of the tourist tax collected by the Catalan government will increase from €3.50 to €7 for tourists staying in five-star hotels in Barcelona. In the rest of Catalonia, a phased approach has been agreed upon: from April 1, 2026, to March 31, 2027, the increase will be 50%, rising from €3 to €4.50 per night in five-star hotels, and from April 1, 2027, it ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus artikkelista:\n\n**1. Tuetut väittämät:**\n* Turistiverojen nousu Barcelonassa ja Kataloniassa vuonna 2027 (Lähteet 1, 2, 3, 5).\n* Korotusten alkamisajankohta huhtikuussa 2027 (Lähteet 2, 3, 4, 5).\n* Viiden tähden hotellien korkeammat maksut (Lähteet 3, 5).\n* Katalonian alueellisen veron ja kaupungin oman maksun rinnakkaisuus (Lähde 5).\n\n**2. Ristiriidat:**\n* **Bilbao:** Alkuperäinen artikkeli väittää Bilbaossa otettavan käyttöön uusi vero tammikuussa 2027. Lähteet mainitsevat vain uudet \"hotellitasomaksut\" Baskimaassa (Lähde 1), mutta eivät vahvista tammikuun alkamispäivää tai 6,50 euron summaa.\n\n**3. Puuttuvat tiedot:**\n* Artikkeli ei mainitse, että veron nousu on porrastettu (Lähde 5) tai että budjettimajoituksille (leirintäalueet, nuorisohotellit) sovelletaan matalampia maksuja (Lähde 3). Myöskään Yhdistyneen kuningaskunnan vastaavista korotuksista ei mainita (Lähteet 1, 3).\n\n**4. Lähteiden yhtenevyys:**\n* Lähteet ovat keskenään yhteneviä ja tukevat toisiaan erityisesti Katalonian ja Barcelonan veronkorotusten aikataulun ja periaatteiden suhteen.\n\n**5. Yleisarvio:**\n* Artikkeli on **pääosin luotettava** koskien Kataloniaa ja Barcelonaa. Bilbaota koskevat yksityiskohdat jäävät lähteiden perusteella vahvistamatta, mikä heikentää artikkelin tarkkuutta kyseisessä kohdassa. Laskelmat perustuvat lähteiden mainitsemiin yksikköhintoihin."
+    }
+  }
+}

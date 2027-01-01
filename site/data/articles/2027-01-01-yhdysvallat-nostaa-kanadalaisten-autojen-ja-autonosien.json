@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-yhdysvallat-nostaa-kanadalaisten-autojen-ja-autonosien",
+  "title": "Yhdysvallat nostaa kanadalaisten autojen ja autonosien tuontitulleja",
+  "summary": "Presidentti Donald Trumpin hallinto aikoo nostaa kanadalaisista autoista ja niiden osista perittävät tuontitullit 25 prosentista 35 prosenttiin. Valkoinen talo ei ole vielä ilmoittanut muutosten voimaantulopäivää. Kanadan pääministeri Mark Carney on arvostellut päätöstä perusteettomaksi ja vakuuttanut maan ryhtyvän toimiin, mikäli uudet maksut astuvat voimaan. Toimenpide on osa Trumpin Yhdysvaltain autoteollisuutta suosivaa tullipolitiikkaa.",
+  "created_at": "2027-01-01T07:02:07Z",
+  "date": "2027-01-01",
+  "time": "08:55",
+  "published_at": "2027-01-01T08:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_bb0802a8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "08:55",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293057074&src=rss",
+      "text": "Yhdysvaltain presidentti Donald Trumpin hallinto aikoo kiristää kanadalaisten autojen ja niiden osien tuontitulleja.\nValkoinen talo kertoo tiedotteessa, että Trumpin hallinto aikoo nostaa tuontitullit aiemmasta 25 prosentista 35 prosenttiin. Muutosten voimaantulolle ei ole vielä annettu tarkkaa päivämäärää.\nKanadan pääministeri Mark Carney arvostelee tullitoimenpiteitä perusteettomina ja sanoo Kanadan ryhtyvän asianmukaisiin toimiin, jos uudet maksut otetaan käyttöön.\nTrump on sekoittanut maailmanmarkkinoita tullipolitiikallaan ja tehnyt muun muassa useita yhdysvaltalaista autoteollisuutta suosivia päätöksiä.",
+      "original_title": "Yhdysvallat kiristää kanadalaisautojen tuontitulleja (MTV Uutiset)",
+      "file": "highfiulkomaat_2027-01-01_bb0802a8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti hallituksen päätöksestä sekä osapuolten reaktioista ilman kirjoittajan omaa mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti hallituksen päätöksestä sekä osapuolten reaktioista ilman kirjoittajan omaa mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Mark Carney",
+        "url": "https://en.wikipedia.org/wiki/Mark_Carney"
+      },
+      {
+        "title": "List of Finnish films of the 2000s",
+        "url": "https://en.wikipedia.org/wiki/List_of_Finnish_films_of_the_2000s"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Kanada",
+        "url": "https://en.wikipedia.org/wiki/Kanada"
+      },
+      {
+        "title": "Sisu Auto",
+        "url": "https://en.wikipedia.org/wiki/Sisu_Auto"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain hallinto aikoo kiristää kanadalaisten autojen ja niiden osien tuontitulleja.",
+        "Valkoinen talo aikoo nostaa kyseiset tuontitullit 25 prosentista 35 prosenttiin.",
+        "Muutosten voimaantulopäivämäärää ei ole vielä annettu.",
+        "Kanadan pääministeri Mark Carney arvostelee tullitoimenpiteitä perusteettomina.",
+        "Kanadan pääministeri on ilmoittanut Kanadan ryhtyvän toimiin, jos uudet maksut otetaan käyttöön."
+      ],
+      "queries": [
+        "USA Canada auto parts import tariffs",
+        "White House Canada car tariffs 25 to 35 percent",
+        "Mark Carney Canada response US tariffs"
+      ],
+      "results": [
+        {
+          "title": "The U.S. now has 35% tariffs on Canadian vehicles and auto ...",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "snippet": "8 hours ago · The U.S. now has 35% tariffs on Canadian vehicles and auto parts What the latest tariffs on Canadian imports will mean for the American car industry."
+        },
+        {
+          "title": "US Import Duty on Auto Parts from Canada (2026)",
+          "url": "https://ustariffrates.com/import/auto-parts/from/canada",
+          "snippet": "Jul 24, 2026 · US duty rates, HTS codes, and tariff context for auto parts imported from Canada. What is the US import duty on auto parts from Canada? Auto Parts imported into the United States from Canada must be classified under the correct HTS code before the US duty rate can be confirmed."
+        },
+        {
+          "title": "Trump raises tariffs on passenger vehicles imported from ...",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/31/trump-raises-tariff-on-canada-car-imports/93442520007/",
+          "snippet": "8 hours ago · The move by President Trump to increase tariffs on Canadian passenger vehicles and automotive parts reignites a simmering US trade war with Canada."
+        },
+        {
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "snippet": "4 hours ago · Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, but stopping ..."
+        },
+        {
+          "title": "Trump announces 50% tariffs on Canadian auto and steel ...",
+          "url": "https://www.cbsnews.com/news/trump-canadian-automotive-steel-tariffs/",
+          "snippet": "Aug 25, 2026 · President Trump said in a social media post on Monday that the U.S. will impose a 50% tariff on all Canadian automotive and steel imports, effective Jan. 1, 2027, after trade talks..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1, 3 ja 4 tukevat väitettä, että Trumpin hallinto on nostanut kanadalaisten autojen ja osien tullit 25 prosentista 35 prosenttiin.\n2. **Ristiriidat:** Alkuperäinen artikkeli nimeää Kanadan pääministeriksi **Mark Carney’n**, mikä on virheellistä (Kanadan pääministeri on Justin Trudeau). Lisäksi artikkeli sanoo, ettei voimaantulopäivämäärää ole annettu, kun taas lähteet 1 ja 4 viittaavat tullien olevan jo voimassa.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta \"kauppasodasta\" (lähteet 3 ja 4) sekä uudempi tieto mahdollisista 50 % tulleista vuonna 2027 (lähde 5).\n4. **Lähteiden yhtenevyys:** Lähteet 1, 3 ja 4 ovat yhteneviä (35 % tulli). Lähde 5 tuo esiin uudemman/eri tason (50 %) ja lähde 2 on yleisluontoinen opas.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Vaikka tullien nosto 35 prosenttiin pitää paikkansa, vakava virhe Kanadan pääministerin nimessä ja epätarkkuus voimaantulosta viittaavat huolimattomaan työhön tai virheelliseen tiedonlähteeseen."
+    }
+  }
+}

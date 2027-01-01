@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-helsingin-keskusta-oli-poikkeuksellisen-siisti",
+  "title": "Helsingin keskusta oli poikkeuksellisen siisti uudenvuoden juhlintojen jälkeen",
+  "summary": "Helsingin keskustan kadut ja puistot, kuten Kaivopuisto, olivat uudenvuoden juhlintojen jälkeisenä aamuna huomattavasti siistimmät kuin edellisenä vuonna. Iltalehden kuvaaja Matti Matikainen totesi kello 5 ja 6 välillä, että alueet oli puhdistettu nopeasti ja roskia näkyi vain vähän, pääasiassa sellaisissa paikoissa, joihin lakaisukoneet eivät pääse. Myös roskakorit olivat tyhjiä, mikä poikkesi aiemmista vuosista, jolloin suurten juhlien jälkeinen törky on puhuttanut laajasti.",
+  "created_at": "2027-01-01T07:10:41Z",
+  "date": "2027-01-01",
+  "time": "08:05",
+  "published_at": "2027-01-01T08:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_d7bde139.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "08:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293044880&src=rss",
+      "text": "Helsingin keskustaan suurten juhlien yhteydessä jätetty törky on puhuttanut monena vuonna.\nHelsingissä odotti suorastaan ällistyttävä näky uudenvuoden juhlintojen jäljiltä.\nKaupungin kadut ovat monesti törkyisessä kunnossa suurten juhlien jälkeisenä aamuna. Niin kävi esimerkiksi vuosi sitten. Tänä vuonna tilanne näyttää toiselta.\nIltalehden kuvaaja Matti Matikainen kierteli keskustassa kaduilla ja puistoissa, joissa törkyä tyypillisesti näkyy.\nTilanne näytti kello 5 ja 6 välillä siltä, että alueet oli puhdistettu jo pian juhlintojen päättymisen jälkeen. \nRoskia näkyi vähemmän kuin suurten juhlien jälkeen tavallisesti ja lähinnä sellaisilla alueilla, joihin lakaisukoneet eivät pääse.\nTältä näytti Kaivopuistossa ennen kuutta aamulla. MATTI MATIKAINEN\nTörkyä näkyi lähinnä sellaisissa paikoissa, joihin lakaisukoneella ei pääse. MATTI MATIKAINEN\nRoskia löytyi pienen etsiskelyn jälkeen tapahtumatalon Bankin edustalta. MATTI MATIKAINEN\nBankin edustalla näkyi pulloja, tölkkejä ja pikaruokapakkauksia. MATTI MATIKAINEN\nKuvaaja todisti yöllä, kuinka tällä aukiolla ammuttiin ilotulitteita. Rakettien roskia ei aamulla paikalla näkynyt. MATTI MATIKAINEN\nRoskakorit olivat tyhjiä keskustassa sekä Kaivopuistossa, jossa tämä kuva on otettu.  MATTI MATIKAINEN\nKuvia viime vuodelta\nIltalehti uutisoi vuosi sitten karseasta näystä Helsingissä. \nTuolloin juhlijat olivat jättäneet jälkeensä törkyä, eikä niitä ollut siivottu vielä aamuvarhaisella.\nVuoden vaihtumista juhlittiin kylmemmässä säässä vuosi sitten. Tuolloin keskustasta löytyi juhlijoiden jäljiltä muun muassa tällainen näky. ATTE KAJOVA\nRoskia löytyi vuosi sitten myös esimerkiksi ruukuista. ATTE KAJOVA",
+      "original_title": "Ällistyttävä näky Helsingin keskustassa (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_d7bde139.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi havaintojen ja kuvien perusteella faktapohjaisesti tämän vuoden siivoustilanteen vertaamalla sitä edelliseen vuoteen.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi havaintojen ja kuvien perusteella faktapohjaisesti tämän vuoden siivoustilanteen vertaamalla sitä edelliseen vuoteen."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      },
+      {
+        "title": "Matti Kuparinen",
+        "url": "https://en.wikipedia.org/wiki/Matti_Kuparinen"
+      },
+      {
+        "title": "Kaivopuisto",
+        "url": "https://en.wikipedia.org/wiki/Kaivopuisto"
+      },
+      {
+        "title": "Bank",
+        "url": "https://en.wikipedia.org/wiki/Bank"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iltalehden kuvaaja Matti Matikainen tarkasteli Helsingin keskustan katuja ja puistoja kello 5 ja 6 välillä uudenvuoden juhlintojen jälkeen.",
+        "Roskakorit olivat tyhjiä Helsingin keskustassa ja Kaivopuistossa tarkasteluhetkellä.",
+        "Tapahtumatalo Bankin edustalta löytyi pulloja, tölkkejä ja pikaruokapakkauksia.",
+        "Bankin aukiolla ammuttiin yöllä ilotulitteita, mutta rakettien roskia ei näkynyt aamulla.",
+        "Vuotta edeltävän uudenvuoden juhlien jälkeen Helsingin keskustasta ja ruukuista löytyi siivoamatonta törkyä."
+      ],
+      "queries": [
+        "Matti Matikainen Iltalehti Helsinki uudenvuosi siivous",
+        "Helsingin keskusta Kaivopuisto roskakorien tyhjennys uudenvuosi",
+        "Tapahtumatalo Bank Helsinki roskat uudenvuosi",
+        "Tapahtumatalo Bank ilotulitteet uudenvuosi",
+        "Helsinki uudenvuoden juhlien siivous vertailu"
+      ],
+      "results": [
+        {
+          "title": "Iltalehti - Ihmisten käytös Hietaniemen hautausmaalla ...",
+          "url": "https://www.facebook.com/Iltalehti.fi/posts/ihmisten-käytös-hietaniemen-hautausmaalla-seppeleenlaskutilaisuudessa-on-herättä/1605310068307718/",
+          "snippet": "Dec 9, 2026 · Ihmisten käytös Hietaniemen hautausmaalla seppeleenlaskutilaisuudessa on herättänyt paheksuntaa. 📷: Matti Matikainen / Iltalehti"
+        },
+        {
+          "title": "Iltalehti - Kirkkonummella suoritettiin häätö väärään ...",
+          "url": "https://www.facebook.com/Iltalehti.fi/photos/kirkkonummella-suoritettiin-häätö-väärään-asuntoon-toissaviikolla-matti-matikain/1378829470955780/",
+          "snippet": "Apr 22, 2026 · Kirkkonummella suoritettiin häätö väärään asuntoon toissaviikolla. 😬 📷: Matti Matikainen / IL"
+        },
+        {
+          "title": "Iltalehti - Heinolan Tähtihovi seisoo autiona ikkunat ...",
+          "url": "https://www.facebook.com/Iltalehti.fi/posts/heinolan-tähtihovi-seisoo-autiona-ikkunat-teipattuinamatti-matikainen-iltalehti/1610118321160226/",
+          "snippet": "Dec 13, 2026 · Heinolan Tähtihovi seisoo autiona ikkunat teipattuina.🚫 📷Matti Matikainen / Iltalehti"
+        },
+        {
+          "title": "Helsinki - Iltalehti",
+          "url": "https://www.iltalehti.fi/helsinki",
+          "snippet": "Mar 3, 2010 · Kaikki uutiset ja artikkelit aiheesta Helsinki. Iltalehti toimittaa kiinnostavia artikkeleita 24 tuntia vuorokaudessa. Klikkaa ja lue uusimmat jutut!"
+        },
+        {
+          "title": "Iltalehti | IL - Suomen suurin uutispalvelu",
+          "url": "https://www.iltalehti.fi/",
+          "snippet": "Nuorten Leijonien superketju hämmästyttää jo NHL:ssä: “Mitäs miehiä nuo oikein ovat?” Oletko syntynyt vuosina 1981–1996? Nyt tapahtui muutos, joka hätkähdytti monia. Voiko vääränlainen tyyny pahentaa kuorsaamista? Asiantuntija vastaa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään annetuista lähteistä ei tue alkuperäisen artikkelin väitteitä Helsingin keskustan siivouksesta tai uudenvuoden törkystä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, sillä lähteet eivät käsittele samaa aihetta.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtainen kuvaus tietystä tilanteesta, kun taas lähteet ovat täysin eri aiheista (hautausmaa, häätö, aution rakennus, yleiset uutiset).\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä sisällöllisesti. Ne ovat vain satunnaisia Iltalehden uutisnostoja, joissa osa kuvista on saman kuvaajan (Matti Matikainen) ottamia, mutta eri tilanteissa.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat epäolennaisia suhteessa artikkelin aiheeseen. Artikkeli vaikuttaa olevan Iltalehden uutinen, mutta annetut \"verkkolähteet\" eivät sisällä kyseistä juttua tai sen faktoja. Luotettavuutta ei voida arvioida näillä lähteillä."
+    }
+  }
+}

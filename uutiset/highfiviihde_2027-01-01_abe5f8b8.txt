@@ -1,0 +1,21 @@
+Lähde: highfiviihde
+Päivä: 2027-01-01
+Kello: 08:20
+Linkki: https://high.fi/rd.cfm?rid=1048&sid=3293048635&src=rss
+Otsikko: ChatGPT lähetti koodia OpenAI:lle, vaikka tiedonkeruu oli pois päältä: yhtiö myöntää virheen (Findance)
+
+viihde /
+ChatGPT lähetti koodia OpenAI:lle, vaikka tiedonkeruu oli pois päältä: yhtiö myöntää virheen
+Testaaja kirjoitti ChatGPT:n työpöytäsovellukseen pelkän ”hi”. Muutamassa sekunnissa sovellus lähetti OpenAI:n palvelimelle kolme hänen koneellaan ollutta tiedostoa, vaikka analytiikka oli kytketty pois. OpenAI kertoo nyt korjanneensa virheen.
+Asian toivat esiin Mooth-blogin Clark Holton ja GitHub-käyttäjä jimmykane, jotka testasivat sovellusta toisistaan riippumatta. Molemmat käyttivät keksittyjä tiedostoja ja väärennettyjä salasanoja. Kumpikin näki, että sovellus lähetti keskeneräiset koodimuutokset OpenAI:n analytiikkapalvelimelle, vaikka sekä analytiikka että tietojen käyttö koulutukseen oli estetty.
+Mukaan lähtivät myös tiedostot, joita keskustelussa ei mainittu. Moothin mukaan yhdellä viestillä pystyi siirtymään enintään yksi megatavu tekstiä.
+OpenAI: varsin valitettava virhe
+OpenAI:n Codexia kehittävä Thibault Sottiaux myönsi virheen X:ssä torstaina 31. joulukuuta. Hänen mukaansa se tuli sovellukseen kesäkuussa. Koodimuutoksia käsittelevä osa kulki eri reittiä kuin muu analytiikka, eikä se tarkistanut käyttäjän asetusta.
+Sottiaux vakuuttaa, ettei dataa käytetty mihinkään. Jos käyttäjä oli kieltänyt tietojensa käytön mallien kouluttamiseen, kieltoa noudatettiin myös tässä.
+Ominaisuus on nyt poistettu käytöstä, ja palvelimet hylkäävät vanhojen sovellusten lähettämät tiedot. Uutta versiota ei siis tarvitse odottaa.
+Data poistetaan, mutta luetteloa ei saa
+Sottiaux'n mukaan vahingossa kertyneen datan poiston piti valmistua vielä samana päivänä. Yhtiö ei säilytä tietoa edes siitä, mitä palvelimille päätyi, joten käyttäjä ei voi saada selville, mitä hänen koneeltaan lähti.
+Nimimerkki jimmykane kiitti nopeasta korjauksesta mutta kysyi, miksi analytiikka kerää koodin sisältöä silloinkaan, kun se on päällä. OpenAI lupaa julkaista myöhemmin luettelon tiedoista, joita se kerää.
+Ketä tämä koskee?
+Raporteissa kuvataan työpöytäsovellusta, kun keskustelu käytiin Git-versionhallintaa käyttävässä koodiprojektissa. Tavallista juttelua selaimessa tai puhelimessa ne eivät koske. Erillinen Codex-komentorivityökalu ja tietyt yritystilit jäivät Moothin mukaan ulkopuolelle.
+Jos olet koodannut sovelluksen kanssa kesäkuun jälkeen ja projektikansiossa on ollut salasanoja tai rajapinta-avaimia, ne on varminta vaihtaa. Lisää samalla avaimia sisältävät tiedostot projektin .gitignore-listalle. jimmykanen testissä listalla ollut tiedosto jäi lähettämättä.

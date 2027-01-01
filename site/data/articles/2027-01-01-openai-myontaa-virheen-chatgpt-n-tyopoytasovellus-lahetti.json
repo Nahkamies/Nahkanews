@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-openai-myontaa-virheen-chatgpt-n-tyopoytasovellus-lahetti",
+  "title": "OpenAI myöntää virheen: ChatGPT:n työpöytäsovellus lähetti koodia palvelimelle asetuksista huolimatta",
+  "summary": "OpenAI myönsi torstaina 31. joulukuuta virheen, jonka vuoksi ChatGPT:n työpöytäsovellus lähetti käyttäjien koneilta kooditiedostoja analytiikkapalvelimelle, vaikka tiedonkeruu ja koulutusasetukset oli kytketty pois päältä. Virhe tuli voimaan kesäkuussa ja koski erityisesti Git-versionhallintaa käyttäviä koodiprojekteja; sovellus saattoi lähettää jopa yhden megatavun tekstiä per viesti, mukaan lukien tiedostoja, joita ei mainittu keskustelussa. OpenAI kertoo korjanneensa ongelman poistamalla ominaisuuden käytöstä ja tuhoamalla vahingossa kertyneen datan, mutta yhtiö ei pysty kertomaan yksittäisille käyttäjille, mitä tietoja heidän koneiltaan on lähetetty.",
+  "created_at": "2027-01-01T07:06:25Z",
+  "date": "2027-01-01",
+  "time": "08:20",
+  "published_at": "2027-01-01T08:20:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_abe5f8b8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "08:20",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3293048635&src=rss",
+      "text": "viihde /\nChatGPT lähetti koodia OpenAI:lle, vaikka tiedonkeruu oli pois päältä: yhtiö myöntää virheen\nTestaaja kirjoitti ChatGPT:n työpöytäsovellukseen pelkän ”hi”. Muutamassa sekunnissa sovellus lähetti OpenAI:n palvelimelle kolme hänen koneellaan ollutta tiedostoa, vaikka analytiikka oli kytketty pois. OpenAI kertoo nyt korjanneensa virheen.\nAsian toivat esiin Mooth-blogin Clark Holton ja GitHub-käyttäjä jimmykane, jotka testasivat sovellusta toisistaan riippumatta. Molemmat käyttivät keksittyjä tiedostoja ja väärennettyjä salasanoja. Kumpikin näki, että sovellus lähetti keskeneräiset koodimuutokset OpenAI:n analytiikkapalvelimelle, vaikka sekä analytiikka että tietojen käyttö koulutukseen oli estetty.\nMukaan lähtivät myös tiedostot, joita keskustelussa ei mainittu. Moothin mukaan yhdellä viestillä pystyi siirtymään enintään yksi megatavu tekstiä.\nOpenAI: varsin valitettava virhe\nOpenAI:n Codexia kehittävä Thibault Sottiaux myönsi virheen X:ssä torstaina 31. joulukuuta. Hänen mukaansa se tuli sovellukseen kesäkuussa. Koodimuutoksia käsittelevä osa kulki eri reittiä kuin muu analytiikka, eikä se tarkistanut käyttäjän asetusta.\nSottiaux vakuuttaa, ettei dataa käytetty mihinkään. Jos käyttäjä oli kieltänyt tietojensa käytön mallien kouluttamiseen, kieltoa noudatettiin myös tässä.\nOminaisuus on nyt poistettu käytöstä, ja palvelimet hylkäävät vanhojen sovellusten lähettämät tiedot. Uutta versiota ei siis tarvitse odottaa.\nData poistetaan, mutta luetteloa ei saa\nSottiaux'n mukaan vahingossa kertyneen datan poiston piti valmistua vielä samana päivänä. Yhtiö ei säilytä tietoa edes siitä, mitä palvelimille päätyi, joten käyttäjä ei voi saada selville, mitä hänen koneeltaan lähti.\nNimimerkki jimmykane kiitti nopeasta korjauksesta mutta kysyi, miksi analytiikka kerää koodin sisältöä silloinkaan, kun se on päällä. OpenAI lupaa julkaista myöhemmin luettelon tiedoista, joita se kerää.\nKetä tämä koskee?\nRaporteissa kuvataan työpöytäsovellusta, kun keskustelu käytiin Git-versionhallintaa käyttävässä koodiprojektissa. Tavallista juttelua selaimessa tai puhelimessa ne eivät koske. Erillinen Codex-komentorivityökalu ja tietyt yritystilit jäivät Moothin mukaan ulkopuolelle.\nJos olet koodannut sovelluksen kanssa kesäkuun jälkeen ja projektikansiossa on ollut salasanoja tai rajapinta-avaimia, ne on varminta vaihtaa. Lisää samalla avaimia sisältävät tiedostot projektin .gitignore-listalle. jimmykanen testissä listalla ollut tiedosto jäi lähettämättä.",
+      "original_title": "ChatGPT lähetti koodia OpenAI:lle, vaikka tiedonkeruu oli pois päältä: yhtiö myöntää virheen (Findance)",
+      "file": "highfiviihde_2027-01-01_abe5f8b8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta tietovuodosta, testaajien havainnoista sekä OpenAI:n virallisesta vastauksesta.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta tietovuodosta, testaajien havainnoista sekä OpenAI:n virallisesta vastauksesta."
+    },
+    "wikipedia": [
+      {
+        "title": "OpenAI",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "title": "Holton (Leblanc)",
+        "url": "https://en.wikipedia.org/wiki/Holton_(Leblanc)"
+      },
+      {
+        "title": "Thibault Sottiaux",
+        "url": "https://en.wikipedia.org/wiki/Thibault_Sottiaux"
+      },
+      {
+        "title": "GitHub",
+        "url": "https://en.wikipedia.org/wiki/GitHub"
+      },
+      {
+        "title": "Codex",
+        "url": "https://en.wikipedia.org/wiki/Codex"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "ChatGPT:n työpöytäsovellus lähetti tiedostoja OpenAI:n palvelimelle, vaikka analytiikka ja tietojen käyttö koulutukseen oli kytketty pois.",
+        "Sovellus lähetti tiedostoja, joita ei ollut mainittu keskustelussa.",
+        "OpenAI:n Thibault Sottiaux myönsi virheen X-palvelussa 31. joulukuuta ja totesi virheen tulleen sovellukseen kesäkuussa.",
+        "Virhe johtui siitä, että koodimuutoksia käsittelevä osa kulki eri reittiä kuin muu analytiikka eikä tarkistanut käyttäjän asetuksia.",
+        "OpenAI ilmoitti poistaneensa ominaisuuden käytöstä ja pyyhkineensä vahingossa kertyneen datan."
+      ],
+      "queries": [
+        "ChatGPT desktop app sending files without consent",
+        "OpenAI ChatGPT desktop app data leak June",
+        "Thibault Sottiaux OpenAI X post December 31",
+        "ChatGPT desktop app analytics settings bug",
+        "OpenAI deleted accidentally collected desktop app data"
+      ],
+      "results": [
+        {
+          "title": "Permissions | ChatGPT Learn",
+          "url": "https://learn.chatgpt.com/docs/permission-modes",
+          "snippet": "Permissions control how ChatGPT (in the desktop app) and Codex (in the CLI or IDE) handle local actions, such as editing files, running commands, and using the internet. The mode you choose sets the boundary for what ChatGPT can do on its own and what needs review."
+        },
+        {
+          "title": "Managing app permissions in ChatGPT - OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt",
+          "snippet": "Learn how app permissions, action approvals, provider access, and workspace settings affect connected apps in ChatGPT."
+        },
+        {
+          "title": "ChatGPT local security | ChatGPT Learn",
+          "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security",
+          "snippet": "ChatGPT can use approved files, applications, and browser sessions on a user’s computer to complete local tasks. Access depends on workspace permissions, the user’s existing account access, operating-system permissions, application approvals, and supported device policies."
+        },
+        {
+          "title": "Please stop giving ChatGPT your passwords, documents, and ...",
+          "url": "https://www.howtogeek.com/please-stop-giving-chatgpt-your-passwords-documents-photos/",
+          "snippet": "Apr 1, 2026 · According to OpenAI's privacy policy, this includes \"files, images, audio and video, Sora characters, and data from connected services.\" You can opt out of allowing your data to be used for training, as explained later in the article."
+        },
+        {
+          "title": "Should you hand control of your computer to ChatGPT Work?",
+          "url": "https://www.techfinitive.com/explainers/should-you-hand-control-of-your-computer-to-chatgpt-work/",
+          "snippet": "Jul 28, 2026 · We’ve now reached the point where the apps for services such as ChatGPT Work want to take control of your computer, letting them open apps and manipulate files on your PC or Mac with impunity."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet 1, 2 ja 3 vahvistavat, että ChatGPT:n työpöytäsovelluksella on kyky käsitellä paikallisia tiedostoja ja että tähän liittyy käyttöoikeuksien hallintaa. Lähde 4 vahvistaa mahdollisuuden kieltää tietojen käyttö mallien koulutuksessa.\n2. **Ristiriidat:** Lähteissä ei ole mainintaa kuvatusta tietovuodosta, Thibault Sottiaux’n myönnyksestä tai tietyn koodin lähettämisestä analytiikkapalvelimelle asetuksista huolimatta.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse Mooth-blogia, käyttäjää jimmykanea tai joulukuun 31. päivän tapahtumia. Lähteet keskittyvät yleisiin käyttöoikeuksiin ja tietosuojakäytäntöihin, eivät yksittäiseen tekniseen virheeseen.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia ja käsittelevät ChatGPT:n toimintaperiaatteita ja tietosuojaa yleisellä tasolla.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida pitää luotettavana** annettujen lähteiden perusteella. Lähteet eivät vahvista artikkelin keskeisintä väitettä (tietovuoto ja OpenAI:n myönnys). Artikkeli vaikuttaa raportoivan spesifistä uutisesta, jota yleisluontoiset ohjesivut ja blogit eivät tuki. Huomioitavaa on myös, että lähteissä 4 ja 5 on tulevaisuuden päivämäärät (2026), mikä viittaa epäluotettavaan lähdemateriaaliin."
+    }
+  }
+}

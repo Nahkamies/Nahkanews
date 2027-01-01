@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-kanadan-viranomaiset-varoittavat-korttihuijauksista-ja",
+  "title": "Kanadan viranomaiset varoittavat korttihuijauksista ja antavat ohjeita käteisen nostamiseen lomalla",
+  "summary": "Kanadan hallituksen Espanjaa koskevassa matkustustiedotteessa varoitetaan maksukorttitietojen varastamisesta käteisautomaattien avulla. Turvallisuuden takaamiseksi suositellaan käyttämään pankkien tai muiden liikkeiden sisätiloissa sijaitsevia automaatteja ja tarkistamaan kortinlukijan kunto ennen käyttöä, sillä huijarit voivat asentaa lukijoihin tiedonkeruulaitteita. Lisäksi kehotetaan suojaamaan tunnusluvun näppäily kädellä, seuraamaan tilitapahtumia säännöllisesti matkan aikana ja olemaan tarkkana kortin käytöstä ravintoloissa ja kaupoissa. Mahdollisista epäilyttävistä veloituksista tulee ilmoittaa välittömästi pankille.",
+  "created_at": "2027-01-01T07:08:12Z",
+  "date": "2027-01-01",
+  "time": "08:19",
+  "published_at": "2027-01-01T08:19:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_7737e3b7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "08:19",
+      "url": "https://high.fi/rd.cfm?rid=1054&sid=3293048887&src=rss",
+      "text": "Ei ole yhdentekevää, mistä automaatista nostat lomalla käteistä – tässä syy\nOnko sinullakin tapana nostaa käteistä vasta lomakohteeseen saavuttuasi?\nVaikka käteisautomaatteja löytyy suosituista lomakohteista lähes joka kadunkulmasta, kannattaa automaatin valintaan kiinnittää hieman huomiota.\nKanadan viranomaiset muistuttavat Espanjaa koskevassa matkustustiedotteessaan maksukortteihin ja käteisautomaatteihin liittyvistä huijauksista.\nJo sillä, mistä automaatista päättää nostaa käteistä, voi olla merkitystä omien maksukorttitietojen turvallisuuden kannalta.\nSuosi pankkien sisätiloissa sijaitsevia automaatteja\nKanadan viranomaiset suosittelevat käyttämään julkisilla paikoilla tai pankkien ja muiden liikkeiden sisätiloissa sijaitsevia käteisautomaatteja.\nEnnen kortin syöttämistä automaattiin kannattaa myös vilkaista, miltä automaatin kortinlukija näyttää.\nJos kortinlukijassa on jotakin poikkeavaa tai epäilyttävää, kannattaa suosiolla etsiä toinen automaatti.\nHuijarit voivat käyttää kortinlukijaan asennettuja ylimääräisiä laitteita maksukorttitietojen varastamiseen.\nMuista myös suojata näppäimistö toisella kädelläsi aina tunnuslukua näppäillessäsi, vaikka automaatin välittömässä läheisyydessä ei näyttäisi olevan muita ihmisiä.\nSeuraa tilitapahtumia myös lomamatkan aikana\nOman pankkitilin tapahtumia kannattaa vilkaista säännöllisesti myös lomalla, eikä vasta kotiin palattua.\nNäin mahdolliset asiattomat veloitukset huomaa nopeammin.\nKannattaa olla tarkkana myös silloin, kun maksat kortilla ravintolassa tai kaupassa. Kiinnitä erityistä huomiota siihen, mitä maksukortillesi tapahtuu, jos annat sen toisen henkilön käsiin maksamista varten.\nJos huomaat tililläsi veloituksia, joita et tunnista, ota mahdollisimman pian yhteyttä pankkiisi.\nLähde: Kanadan hallituksen Espanjaa koskeva matkustustiedote",
+      "original_title": "Ei ole yhdentekevää, mistä automaatista nostat lomalla käteistä – tässä syy (Viikonloppu.com)",
+      "file": "highfiviihde_2027-01-01_7737e3b7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka välittää Kanadan viranomaisten antamia käytännön turvaohjeita matkustajille.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka välittää Kanadan viranomaisten antamia käytännön turvaohjeita matkustajille."
+    },
+    "wikipedia": [
+      {
+        "title": "Kanada",
+        "url": "https://en.wikipedia.org/wiki/Kanada"
+      },
+      {
+        "title": "Eviva España",
+        "url": "https://en.wikipedia.org/wiki/Eviva_Espa%C3%B1a"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kanadan viranomaiset muistuttavat Espanjaa koskevassa matkustustiedotteessaan maksukortteihin ja käteisautomaatteihin liittyvistä huijauksista.",
+        "Kanadan viranomaiset suosittelevat käyttämään julkisilla paikoilla tai pankkien ja muiden liikkeiden sisätiloissa sijaitsevia käteisautomaatteja.",
+        "Huijarit voivat käyttää kortinlukijaan asennettuja ylimääräisiä laitteita maksukorttitietojen varastamiseen."
+      ],
+      "queries": [
+        "Canada travel advisory Spain ATM scams",
+        "Canada government Spain payment card fraud",
+        "safe ATM usage Spain travel recommendations",
+        "ATM skimming devices payment card theft"
+      ],
+      "results": [
+        {
+          "title": "Spain travel advice",
+          "url": "https://travel.gc.ca/destinations/spain",
+          "snippet": "Dec 17, 2026 · Unsolicited emails offering enticing business or financial opportunities are most likely fraudulent. These emails may involve the following scenarios: Never send funds to an unknown individual. Don’t travel to Spain to obtain restitution after losing money to a scam."
+        },
+        {
+          "title": "Travel advice and advisories for Spain",
+          "url": "https://travel.gc.ca/destinations/spain?keepThis=true&TB_iframe=true&height=650&width=850&caption=Country+Advice+and+Advisories+updated+in+the+last+24+hours",
+          "snippet": "If you’re travelling to Spain to meet someone you’ve otherwise only met online, you may be the victim of a scam. Be wary of attempts at fraud by persons who profess friendship or romantic interest over the internet."
+        },
+        {
+          "title": "Canada Travel Advisory Spain 2026 - nomadlawyer.org",
+          "url": "https://www.nomadlawyer.org/canadian-travel-advisory-update-for-spain-warns-of-violent-crime-and-dangerous-water-activities",
+          "snippet": "Jul 10, 2026 · Canada warns travelers to Spain about violent crime, dangerous water activities, and the 2026 ETIAS mandate. Stay updated on safety and entry requirements."
+        },
+        {
+          "title": "Canadian Government Updates Travel Advisory To Spain Amid ...",
+          "url": "https://www.thetravel.com/canada-updates-travel-advisory-spain/",
+          "snippet": "Jun 24, 2025 · The government of Canada just updated its travel advisory for one of the most touristic countries in Europe: Spain. Every year, hundreds of thousands of tourists travel to this country to see world-renowned cities such as Madrid and Barcelona."
+        },
+        {
+          "title": "Canada Issues High Level Travel Advisory On Investment Scams",
+          "url": "https://www.nomadlawyer.org/spain-aligns-with-united-kingdom-and-more-countries-as-canada-issues-high-level-travel-advisory-on-investment-scams-and-",
+          "snippet": "Sep 17, 2026 · [Ottawa, October 2024] — The Government of Canada has issued a high-level travel advisory for citizens visiting Spain and the United Kingdom, citing elevated risks of terrorism, sophisticated financial fraud, and organized petty crime."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin yksityiskohtaisia ohjeita käteisautomaattien käytöstä, kortinlukijoiden tarkistamisesta tai PIN-koodin suojaamisesta. Lähde 5 mainitsee yleisesti \"hienostuneen talouspetosten\" (sophisticated financial fraud) riskin Espanjassa.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, mutta artikkelin väite siitä, että Kanadan viranomaiset suosittelevat nimenomaan pankkien sisätiloissa sijaitsevia automaatteja, ei löydy lähteistä.\n3. **Puuttuva tieto:** Lähteet painottavat muita riskejä, kuten verkkohuijauksia, romanssihuijauksia (Lähde 1 ja 2), väkivaltaista rikollisuutta, vaarallisia vesiaktiviteetteja (Lähde 3) sekä terrorismia (Lähde 5).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki käsittelevät Kanadan hallituksen Espanjaa koskevia matkustustiedotteita ja turvallisuusvaroituksia.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Se esittää hyvin yksityiskohtaisia käytännön ohjeita, joita ei löydy toimitetuista lähteistä. Artikkeli vaikuttaa tulkitsevan yleisen \"talouspetos\"-varoituksen liian spesifisti tai perustuvan tietoihin, joita ei ole annetuissa lähteissä vahvistettu."
+    }
+  }
+}
