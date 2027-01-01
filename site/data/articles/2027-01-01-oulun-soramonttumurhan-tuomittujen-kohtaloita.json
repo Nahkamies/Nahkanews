@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-oulun-soramonttumurhan-tuomittujen-kohtaloita",
+  "title": "Oulun soramonttumurhan tuomittujen kohtaloita vankilatuomioiden jälkeen",
+  "summary": "Iltalehti on selvittänyt, mitä Oulun soramonttumurhaan tuomituille kuuluu nykyään. Järkyttävässä rikoksessa pikkuveli ampui veljensä soramontussa, ja yhteensä kolme henkilöä sai tuomion tapaukseen liittyen. Artikkelin mukaan kaksi kolmesta tuomitusta on palannut rikolliselle tielle vapautumisensa jälkeen.",
+  "created_at": "2027-01-01T20:06:45Z",
+  "date": "2027-01-01",
+  "time": "21:05",
+  "published_at": "2027-01-01T21:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_bbaa22f3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "21:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293219852&src=rss",
+      "text": "Kotimaa\nMurhaan pakottaneiden kohtalo\nPikkuveli selitti veljelleen, että hänellä ei ole muuta vaihtoehtoa kuin ampua – karmea murha järkytti Suomea. Selvitimme, mitä Oulun soramonttumurhasta tuomituille kuuluu nykyään. Kaksi kolmesta tuomion saaneesta on ehtinyt palata rikolliselle tielle vankilasta päästyään.",
+      "original_title": "Pikkuveli selitti veljelleen, että ei ole muuta vaihtoehtoa kuin ampua hänet soramonttuun – Veli ymmärsi asian (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_bbaa22f3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ole pelkkä uutisraportti, vaan se taustoittaa tapausta ja tarkastelee tuomittujen nykyistä tilannetta ja elämänkaarta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ole pelkkä uutisraportti, vaan se taustoittaa tapausta ja tarkastelee tuomittujen nykyistä tilannetta ja elämänkaarta."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Oulun soramonttumurhasta tuomittiin kolme henkilöä.",
+        "Murhassa käytettiin ampuma-asetta.",
+        "Kaksi kolmesta tuomitusta on palannut rikolliselle tielle vankilasta päästyään."
+      ],
+      "queries": [
+        "Oulun soramonttumurha tuomiot",
+        "Oulun soramonttumurha ase",
+        "Oulun soramonttumurha tuomitut uusintarikollisuus"
+      ],
+      "results": [
+        {
+          "title": "Oulun soramonttumurha - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Oulun_soramonttumurha",
+          "snippet": "Oulun poliisilaitos, 2019. Esitutkintapöytäkirja 5770/R/1521/19. Oulun poliisilaitos, 2019. Soramonttumurha syyteharkintaan Oulussa Poliisi. 28.5.2019. Viitattu 21.3.2026. Mies pakotettiin teloittamaan veljensä soramontulla Oulussa - pakottajien tuomiot pysyivät korkeimmassa oikeudessa Iltalehti. 17.12.2021. Viitattu 21.3.2026."
+        },
+        {
+          "title": "Oulun soramonttusurmasta lopullinen tuomio: murhatuomiot kahdelle ...",
+          "url": "https://yle.fi/a/3-12235886",
+          "snippet": "Oulun soramonttusurmasta lopullinen tuomio: murhatuomiot kahdelle - tuomitut painostivat miestä ampumaan veljensä ja kätkivät ruumiin Korkein oikeus on tuominnut kaksi henkilöä Oulun soramonttusurmasta, toisen yllytyksestä ja toisen avunannosta murhaan. KKO piti voimassa hovioikeuden tuomion."
+        },
+        {
+          "title": "Oulun soramonttusurma: KKO:lta tuomiot yllytyksestä ja avunannosta ...",
+          "url": "https://www.sttinfo.fi/tiedote/69927884/oulun-soramonttusurma-kkolta-tuomiot-yllytyksesta-ja-avunannosta-murhaan",
+          "snippet": "Korkein oikeus (KKO) on tuominnut kaksi henkilöä Oulun soramonttusurmasta, toisen yllytyksestä ja toisen avunannosta murhaan."
+        },
+        {
+          "title": "Oulun soramonttusurmasta tuomio: Surmaajalle 5 vuotta, kahdelle muulle ...",
+          "url": "https://yle.fi/a/3-10863313",
+          "snippet": "Oulun soramonttusurmasta tuomio: Surmaajalle 5 vuotta, kahdelle muulle syytetylle vielä pidemmät tuomiot Henkirikoksen uhria etsiittiin kuukausien ajan Oulun seudulta. Lopulta ruumis löydettiin soramontun läheisyydestä Kiimingin Alakylästä."
+        },
+        {
+          "title": "Oulun soramonttusurman tuomio pysyi ennallaan - yllyttäjä ja avun ...",
+          "url": "https://www.is.fi/oulun-seutu/art-2000008481943.html",
+          "snippet": "Oulun soramonttusurman tuomio pysyi ennallaan - yllyttäjä ja avunantaja voitiin tuomita murhasta, vaikka veljensä ampunut syyllistyi vain surmaan Korkeimman oikeuden (KKO) mukaan toisin kuin päätekijä eli veljensä ampunut mies, yllyttäjä ja avunantaja eivät toimineet painostuksen alaisina."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat tapahtumapaikan (Oulun soramonttu), rikoksen luonteen (veljen ampuminen) sekä sen, että kolme henkilöä tuomittiin.\n2. **Ristiriidat:** Alkuperäinen artikkeli antaa ymmärtää, että pikkuveli teki päätöksen ja selitti asian veljelleen. Lähteet 2, 4 ja 5 kuitenkin korostavat, että surmaaja **pakotettiin** ja **painostettiin** ampumaan veljensä muiden toimesta.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse tuomioiden tarkkaa jakautumista (yllytys, avunanto ja surma) eikä sitä, että ruumista etsittiin kuukausia (Lähde 4). Se keskittyy tuomittujen nykyiseen elämään, mitä muut lähteet eivät käsittele.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä rikoksen kulun ja oikeudenkäynnin lopputuloksen suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain harhaanjohtava**. Se vääristää surmaajan roolia esittämällä asian \"selittämisenä\" ja valintana, vaikka oikeudellinen fakta on, että kyseessä oli pakottaminen. Artikkelin painopiste on seurauksissa, mutta lähtöasetelma on ristiriidassa oikeuden lähteiden kanssa."
+    }
+  }
+}

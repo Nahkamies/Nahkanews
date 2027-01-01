@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-lumisateet-ja-pakkaset-saapuvat-etela-suomeen-tammikuun",
+  "title": "Lumisateet ja pakkaset saapuvat Etelä-Suomeen tammikuun aikana",
+  "summary": "Forecan ennusteen mukaan sää kääntyy talvisempaan suuntaan reilun viikon päästä, jolloin Helsingissä voi sataa lauantaina jopa seitsemän senttiä lunta. Meteorologi Joanna Rinteen mukaan lumisateet heikentävät ajokeliä merkittävästi, sillä monet ovat tottuneet lumettomaan asfalttiin epätyypillisen lämpimän sään vuoksi. Tammikuun edetessä lämpötilojen ennustetaan painuvan pakkaselle koko maassa, kun taas tähän asti vain Lapissa on ollut pakkasta.",
+  "created_at": "2027-01-01T20:06:21Z",
+  "date": "2027-01-01",
+  "time": "21:10",
+  "published_at": "2027-01-01T21:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_edba8b9d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "21:10",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3293221277&src=rss",
+      "text": "Vuosi on alkanut sateisessa säässä. Käännös lumisempaan suuntaan on kuitenkin edessä tämän hetkisten ennusteiden mukaan. Forecan 10:n päivän ennusteen mukaan reilun viikon päästä lauantaina Helsingissä voisi sataa vuorokauden aikana jopa seitsemän senttiä lunta.\nLunta pitäisi tulla muuallakin Forecan päivystävän meteorologin Joanna Rinteen mukaan.\n– Vielä ei pysty sanomaan tarkkoja paikkoja ja ajoituksia, koska tilanne voi vielä elää, Rinne sanoo.\nJos lunta sataa useita senttejä, vaikuttaa se Rinteen mukaan selvästi ajokeliin.\n– Missä tahansa lunta sataakin, heikentää se ajokeliä, Rinne sanoo.\nHänen mukaansa nyt monet ovat tottuneet lumettomaan asfalttikeliin ja yhtäkkiä satava lumi voi aiheuttaa erilaisia yllätyksiä.\nPlussan puolella oleva sää on epätyypillistä vuodenaikaan nähden. Lauantaina esimerkiksi Helsingissä on Rinteen mukaan mitattu yli viiden asteen lämpötiloja ja Turussa 4,7 asteen lämpötiloja.\n– Lappi on ollut ainoa osa maata, jossa on ollut pakkasta, Rinne kertoo.\nTammikuun aikana aivan etelää myöten sää näyttäisi kääntyvän talvisempaan suuntaan.\n– Ensi viikkoa seuraavalla viikolla voi olla, että koko maassa lämpötilat painuvat pakkaselle, Rinne ennustaa.",
+      "original_title": "Lumikaaos lauantaina (Ilta-Sanomat)",
+      "file": "highfikotimaa_2027-01-01_edba8b9d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen sääennuste, joka perustuu meteorologin antamiin tietoihin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Foreca",
+        "url": "https://en.wikipedia.org/wiki/Foreca"
+      },
+      {
+        "title": "Date A Live",
+        "url": "https://en.wikipedia.org/wiki/Date_A_Live"
+      },
+      {
+        "title": "Helsinki",
+        "url": "https://en.wikipedia.org/wiki/Helsinki"
+      },
+      {
+        "title": "Turku",
+        "url": "https://en.wikipedia.org/wiki/Turku"
+      },
+      {
+        "title": "Lapland (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Lapland_(Finland)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Forecan 10 päivän ennusteen mukaan Helsingissä voi sataa lauantaina jopa seitsemän senttiä lunta.",
+        "Helsingissä on mitattu yli viiden asteen lämpötiloja.",
+        "Turussa on mitattu 4,7 asteen lämpötiloja.",
+        "Lappi on ollut ainoa osa maata, jossa on ollut pakkasta.",
+        "Lämpötilat voivat painua pakkaselle koko maassa ensi viikkoa seuraavalla viikolla."
+      ],
+      "queries": [
+        "Forecan Helsinki lumiennuste lauantai",
+        "Helsingin nykyinen lämpötila",
+        "Turun nykyinen lämpötila",
+        "Lapin lämpötilat pakkasella",
+        "Suomen lämpötilaennuste ensi viikkoa seuraavalla viikolla"
+      ],
+      "results": [
+        {
+          "title": "Täsmäsää Helsinki - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Helsinki",
+          "snippet": "Täsmäsää Helsinki. Paikkakuntakohtainen täsmäsää, tutkakuvat, havainnot, sade-ennusteet ja paljon muuta säätietoa Suomeen ja ulkomaille."
+        },
+        {
+          "title": "Helsinki, Uusimaa, Suomi: Kolmen päivän sääennuste | AccuWeather",
+          "url": "https://www.accuweather.com/fi/fi/helsinki/133328/weather-forecast/133328",
+          "snippet": "Helsinki, Uusimaa, Suomi Weather Forecast, with current conditions, wind, air quality, and what to expect for the next 3 days."
+        },
+        {
+          "title": "Hourly - Helsinki-Vantaa, Vantaa, FI - Foreca.com",
+          "url": "https://www.foreca.com/409200053/Helsinki-Vantaa-Vantaa-Finland/hourly",
+          "snippet": "Accurate hourly weather forecast for Helsinki-Vantaa, Vantaa, FI including all the relevant parameters like temperature, feels like temperature, wind and gusts, chance of precipitation, and much more from Foreca."
+        },
+        {
+          "title": "Hourly - Helsinki-Tallinn, FI - Foreca.com",
+          "url": "https://www.foreca.com/910000021/Helsinki-Tallinn-Finland/hourly",
+          "snippet": "Accurate hourly weather forecast for Helsinki-Tallinn, FI including all the relevant parameters like temperature, feels like temperature, wind and gusts, chance of precipitation, and much more from Foreca."
+        },
+        {
+          "title": "Sää Helsinki - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/paikallissaa",
+          "snippet": "Sää helsinki - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki:** Mikään artikkelin konkreettisista väittämistä (lumimäärät, lämpötilat tai meteorologin sitaatit) ei saa tukea annetuista lähteistä.\n2. **Ristiriidat:** Lähteet eivät sisällä tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä ne eivät tarjoa varsinaista säädataa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtainen, kun taas lähteet ovat vain yleisiä linkityksiä sääpalveluiden etusivuille tai hakutuloksia. Lähteistä puuttuu kaikki artikkelissa mainittu ennustetieto ja asiantuntijalausunto.\n4. **Yhtenevyys:** Lähteet ovat yhteneviä siinä mielessä, että ne kaikki viittaavat sääpalveluihin (Foreca, AccuWeather, Ilmatieteen laitos), mutta ne eivät tarjoa vertailukelpoista sisältöä.\n5. **Yleisarvio:** Alkuperäisen artikkelin luotettavuutta **ei voida vahvistaa** annettujen lähteiden perusteella. Lähteet ovat vain palveluiden pääsivuja, eivätkä ne sisällä artikkelissa mainittuja ennusteita tai meteorologi Joanna Rinteen kommentteja. Artikkeli vaikuttaa uutiselta, mutta annetut verkkolähteet eivät toimi sen faktapohjana."
+    }
+  }
+}

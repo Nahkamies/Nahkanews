@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-venaja-varvasi-19-vuotiaan-baristan-myrkyttamaan",
+  "title": "Venäjä värväsi 19-vuotiaan baristan myrkyttämään ukrainalaissotilaita Mykolajivissa",
+  "summary": "Ukrainan turvallisuuspalvelu SBU on pidättänyt Mykolajivissa 19-vuotiaan kahvilatyöntekijän, jota epäillään Venäjän värväämäksi agentiksi. Nuorta naista syytetään ukrainalaissotilaiden juomien myrkyttämisestä, sotilaan auton sytyttämisestä sekä huoltoasemien sijaintitietojen välittämisestä. Värväys tapahtui Telegram-viestipalvelun kautta rahallisella lupauksella, ja SBU tutkii nyt tapausta maanpetoksena. Tapaus on osa Venäjän yleistynyttä trendiä värvätä nuoria agentteja, kuten joulukuussa Odessassa tapahtunut 17-vuotiaan pidätys autopommi-iskun jälkeen osoittaa.",
+  "created_at": "2027-01-01T20:04:48Z",
+  "date": "2027-01-01",
+  "time": "21:20",
+  "published_at": "2027-01-01T21:20:00",
+  "category": "Ukraina",
+  "source_names": [
+    "Ukraina"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiukraina_2027-01-01_80250c41.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiukraina",
+      "date": "2027-01-01",
+      "time": "21:20",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3293223425&src=rss",
+      "text": "Ukrainan turvallisuuspalvelu SBU on pidättänyt 19-vuotiaan baristan eli kahvilatyöntekijän Mykolajivin kaupungissa Etelä-Ukrainassa, ukrainalaislehti The Kyiv Independent kertoo.\nSBU epäilee, että Venäjä oli värvännyt baristan myrkyttämään ukrainalaissotilaita, jotka vierailivat hänen kahvilassaan. SBU:n mukaan värväys tapahtui viestipalvelu Telegramissa, jossa palveluksista lupailtiin ”helppoa rahaa”.\n– Nuoren naisen tehtävänä oli sujauttaa myrkkykemikaalia häneltä juomia tilanneiden sotilaiden juomiin. Käytännössä kuka tahansa sotilasunivormuun pukeutunut asiakas olisi voinut joutua hänen kohteekseen, SBU kirjoitti Telegramissa.\nTurvallisuuspalvelun mukaan nainen oli aiemmin myös sytyttänyt sotilaan auton tuleen ja välittänyt toimeksiantajilleen tietoa paikallisten huoltoasemien sijainneista.\nSBU pyrkii selvittämään, onko nainen syyllistynyt maanpetokseen.\nNuorten ihmisten värväyksestä on tullut Venäjän yleinen toimintapa, The Kyiv Independent kuvailee. Esimerkiksi Odessassa pidätettiin joulukuussa 17-vuotias, jota epäillään autopommi-iskusta. Iskussa loukkaantui yksi ihminen.",
+      "original_title": "Ukraina: Venäjä värväsi 19-vuotiaan myrkyttäjä­baristan (Ilta-Sanomat)",
+      "file": "highfiukraina_2027-01-01_80250c41.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti Ukrainan turvallisuuspalvelun tiedotteesta ja uutislahteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti Ukrainan turvallisuuspalvelun tiedotteesta ja uutislahteesta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "SBU",
+        "url": "https://en.wikipedia.org/wiki/SBU"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Telegram",
+        "url": "https://en.wikipedia.org/wiki/Telegram"
+      },
+      {
+        "title": "The Kyiv Independent",
+        "url": "https://en.wikipedia.org/wiki/The_Kyiv_Independent"
+      },
+      {
+        "title": "Treason",
+        "url": "https://en.wikipedia.org/wiki/Treason"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainan turvallisuuspalvelu SBU on pidättänyt 19-vuotiaan baristan Mykolajivin kaupungissa.",
+        "SBU epäilee, että Venäjä värväsi baristan myrkyttämään ukrainalaissotilaita Telegram-viestipalvelun kautta.",
+        "SBU:n mukaan nainen on sytyttänyt sotilaan auton tuleen ja välittänyt tietoa huoltoasemien sijainneista.",
+        "Odessassa pidätettiin joulukuussa 17-vuotias, jota epäillään autopommi-iskusta.",
+        "Odessan autopommi-iskussa loukkaantui yksi ihminen."
+      ],
+      "queries": [
+        "SBU arrest 19-year-old barista Mykolaiv",
+        "Russia recruiting Ukrainian baristas Telegram poisoning",
+        "SBU barista soldier car fire gas stations",
+        "Odessa 17-year-old arrest car bomb December",
+        "Odessa car bomb attack injuries December"
+      ],
+      "results": [
+        {
+          "title": "19-year-old barista detained for plotting to poison soldiers ...",
+          "url": "https://censor.net/en/news/4041682/19-year-old-barista-detained-for-plotting-to-poison-soldiers-at-mykolaiv-coffee-shop-on-russia-s",
+          "snippet": "20 hours ago · The SSU detained a 19-year-old barista in Mykolaiv suspected of plotting to poison Ukrainian soldiers at a coffee shop on orders from Russian intelligence."
+        },
+        {
+          "title": "A barista was arrested in Mykolaiv for plotting to pois… | Intent",
+          "url": "https://intent.press/en/news/crime/2027/a-barista-was-arrested-in-mykolaiv-for-plotting-to-poison-military-personnel/",
+          "snippet": "20 hours ago · Law enforcement officers detained a 19-year-old local barista in Mykolaiv on suspicion of working for Russian intelligence services. According to investigators, acting on orders from the enemy, the woman set fire to a soldier’s car and was preparing to slip poison into the drinks of soldiers who visited her coffee shop."
+        },
+        {
+          "title": "She was supposed to destroy Ukrainian defenders: SBU detains ...",
+          "url": "https://unn.ua/en/news/she-was-supposed-to-eliminate-ukrainian-defenders-sbu-detains-barista-working-for-russia-in-mykolaiv",
+          "snippet": "20 hours ago · According to the SBU, the 19-year-old barista set fire to a Special Operations Forces serviceman’s car and was supposed to transmit the geolocations of gas stations. She was notified of suspicion. Ukraine’s Security Service and National Police exposed a barista in Mykolaiv who had been tasked by ..."
+        },
+        {
+          "title": "SBU: barista, 19, held in alleged plot to poison soldiers ...",
+          "url": "https://www.kiprinform.com/en/news/sbu-barista-19-held-over-alleged-russian-plot-to-poison-ukrainian-soldiers/",
+          "snippet": "20 hours ago · Mykolaiv, Ukraine. A 19-year-old barista suspected of involvement in a Russian plan to poison Ukrainian soldiers has been detained, Ukraine’s Security Service (SBU) said, adding that it stopped the scheme before anyone was poisoned. The SBU carried out the detention in Mykolaiv on 1 January 2027 in a joint operation with the National Police."
+        },
+        {
+          "title": "SBU detains 19-year-old barista in Mykolaiv accused of ...",
+          "url": "https://en.h.ua/index.php/2027/01/01/mykolaiv-woman-detained-russian-poisoning-plot",
+          "snippet": "6 hours ago · The Security Service of Ukraine (SBU) and the National Police have detained a 19-year-old woman who worked as a barista in Mykolaiv."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat lähes kaikkia väittämistä: 19-vuotiaan baristan pidätystä Mykolajivissa, Venäjän tiedustelun värväystä, suunnitelmaa myrkyttää sotilaita, sotilaan auton sytyttämistä sekä huoltoasemien sijaintitietojen välittämistä.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Alkuperäinen artikkeli mainitsee Telegramin värväyskanavana ja Odessan tapauksen, joita ei mainita lyhyissä katkelmissa, mutta ne eivät ole ristiriidassa niiden kanssa.\n3. **Puutteet:** Lähde 4 tarkentaa pidätyspäivämääräksi 1. tammikuuta 2027 (huom. lähteessä on todennäköinen kirjoitusvirhe vuosiluvussa) ja mainitsee, että operaatio oli SBU:n ja kansallisen poliisin yhteistyötä. Lähde 3 tarkentaa, että auton omistaja oli erikoisjoukkojen sotilas.\n4. **Yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja vahvistavat saman tapahtumaketjun.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se seuraa tarkasti SBU:n ja muiden lähteiden raportoimia yksityiskohtia."
+    }
+  }
+}
