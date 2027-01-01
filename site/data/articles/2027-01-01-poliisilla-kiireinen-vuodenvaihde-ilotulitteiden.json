@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-poliisilla-kiireinen-vuodenvaihde-ilotulitteiden",
+  "title": "Poliisilla kiireinen vuodenvaihde ilotulitteiden vaarallisen käytön ja järjestyshäiriöiden vuoksi",
+  "summary": "Helsingin poliisilla oli vuodenvaihteen aikana noin 460 tehtävää, joista merkittävä osa liittyi ilotulitteiden varomattomaan käyttöön, päihteisiin ja pahoinpitelyihin. Erityisen huolestuttavana ilmiönä raportoitiin nuorten ampumat raketit ihmisiä ja autoja kohti, mikä aiheutti häiriöitä myös Pirkanmaalla (125 tehtävää) ja Keski-Suomessa (84 tehtävää). Oulun poliisilaitoksen alueella ohjeiden vastainen käyttö johti useisiin hälytyksiin ja sakkoihin, ja Sotkamossa ilotulite vaurioitti tyhjää henkilöautoa. Vakavilta henkilövahingoilta kuitenkin vältyttiin.",
+  "created_at": "2027-01-01T08:08:17Z",
+  "date": "2027-01-01",
+  "time": "09:10",
+  "published_at": "2027-01-01T09:10:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_b5b1b2ee.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "09:10",
+      "url": "https://high.fi/rd.cfm?rid=1462&sid=3293061490&src=rss",
+      "text": "Poliisilla oli Helsingissä uuden vuoden aattona ja yönä yhteensä noin 460 tehtävää. Uudenvuoden illan aikana poliisia työllistivät erityisesti ilotulitteisiin liittyvät tehtävät, kun niitä käytettiin varomattomasti ja vaarallisesti.\nPoliisi kohdisti valvontaa erityisesti Itä-Helsingin alueille, joissa ilotulitteita ampuvat naamioituneet nuoret aiheuttivat häiriötä jo ennen uudenvuoden aattoa.\nPaikalla puututtiin sekä alaikäisten luvattomaan ilotulitteiden käsittelyyn että päihteiden käyttöön. Tilanne Herttoniemessä rauhoittui illan aikana poliisin tehtyä alueella näkyvää valvontaa.\nIlotulitteisiin liittyvien tehtävien lisäksi poliisia ovat työllistäneet pääasiassapäihtyneet henkilöt, järjestyshäiriöt ja pahoinpitelyt, kerrotaan tiedotteessa Helsingin Poliisilaitokselta.\nUutena, huolestuttavana ilmiönä aikaisempiin vuosiin verrattuna nuoriso ampui raketteja ihmisiä ja autoja kohti. Vakavilta vahingoilta kuitenkin vältyttiin, tiedottaa Lounais-Suomen poliisi.\nPirkanmaalla ilotulitteisiin ja niiden vaaralliseen käyttöön liittyviä tehtäviä poliisilla oli kello 03 mennessä 125 kpl. Keski-Suomessa 84 kpl. Hätäkeskukseen tulleiden ilmoitusten mukaan nuoret henkilöt ampuivat ilotulitteita toisiaan, muita ihmisiä, ajoneuvoja tai kiinteistöjä kohti, tiedottaa Sisä-Suomen poliisilaitos.\nOulun poliisilaitos kertoo, että ilotulitteiden ohjeiden vastainen käyttö aiheutti ympäri poliisilaitoksen aluetta lukuisia hälytystehtäviä. Poliisi kirjoitti aiheesta kuusi kappaletta sakkoja eri puolilla poliisilaitoksen aluetta. Sotkamossa henkilöautoon sisälle laitettu ilotulite vaurioitti auton sisätiloja räjähtäessään. Autossa ei ollut tuolla hetkellä ketään sisällä.",
+      "original_title": "Poliisilla kiireinen vuodenvaihde – vakavia ongelmia ilotulitteiden kanssa (Hymy)",
+      "file": "highfiviihde_2027-01-01_b5b1b2ee.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu poliisilaitosten tiedotteisiin ja tilastoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu poliisilaitosten tiedotteisiin ja tilastoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "List of serial killers by country",
+        "url": "https://en.wikipedia.org/wiki/List_of_serial_killers_by_country"
+      },
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Poliisilla oli Helsingissä uuden vuoden aattona ja yönä yhteensä noin 460 tehtävää.",
+        "Pirkanmaalla oli kello 03 mennessä 125 ilotulitteisiin ja niiden vaaralliseen käyttöön liittyvää tehtävää.",
+        "Keski-Suomessa oli 84 ilotulitteisiin ja niiden vaaralliseen käyttöön liittyvää tehtävää.",
+        "Oulun poliisilaitos kirjoitti ilotulitteiden ohjeiden vastaisesta käytöstä kuusi sakkoa.",
+        "Sotkamossa henkilöautoon sisälle laitettu ilotulite vaurioitti auton sisätiloja räjähtäessään."
+      ],
+      "queries": [
+        "Helsinki police New Year's Eve tasks 2023 2024",
+        "Pirkanmaa fireworks dangerous use police reports",
+        "Keski-Suomi fireworks dangerous use police reports",
+        "Oulu police fireworks fines",
+        "Sotkamo car interior fireworks explosion"
+      ],
+      "results": [
+        {
+          "title": "Helsinki mayor’s proposed fireworks ban gains cross-party ...",
+          "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29660-helsinki-mayor-s-proposed-fireworks-ban-gains-cross-party-support.html",
+          "snippet": "1 day ago · Helsinki Police said on Tuesday that officers responded to more than 50 incidents involving dangerous or disruptive fireworks use in two days. Reports included fireworks being directed at vehicles and buildings in residential areas. Add Helsinki Times as a preferred source on Google (opens Google in a new tab)"
+        },
+        {
+          "title": "Helsinki mayor calls for fireworks ban after wave of ...",
+          "url": "https://www.verkkouutiset.fi/a/en/helsinki-mayor-calls-for-fireworks-ban-after-wave-of-dangerous-incidents/",
+          "snippet": "2 days ago · Helsinki mayor calls for fireworks ban after wave of dangerous incidents Police are stepping up enforcement ahead of New Year's Eve as young people have been firing fireworks at cars, buildings and even passers-by."
+        },
+        {
+          "title": "Report firework - Police",
+          "url": "https://poliisi.fi/en/report-firework",
+          "snippet": "The police must be notified of a fireworks display even if it was arranged in connection with some other public event. The police can impose conditions and restrictions on the display if these are considered necessary for public safety and the safe handling of fireworks."
+        },
+        {
+          "title": "Helsinki Police to maintain a visible presence to ensure ...",
+          "url": "https://poliisi.fi/en/-/helsinki-police-to-maintain-a-visible-presence-to-ensure-public-order-and-safety-on-new-year-s-eve",
+          "snippet": "2 days ago · The police will pay particular attention to the safe use of fireworks and, if necessary, intervene in dangerous activities. Helsinki Police Department will patrol throughout the city over the New Year period, from 31 December 2026 to 1 January 2027. The police will also maintain a visible presence ..."
+        },
+        {
+          "title": "Responsible use of fireworks urged on New Year Eve",
+          "url": "https://www.dailyfinland.fi/culture/53044/Responsible-use-of-fireworks-urged-on-New-Year-Eve",
+          "snippet": "1 day ago · DF File Photo. The Helsinki Police Department is maintaining public order and safety in Helsinki on New Year’s Eve with particular attention to the safe use of fireworks, said Police in a press release on Wednesday. The police will pay particular attention to the use of fireworks and will intervene in dangerous activities, if necessary."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1, 2 ja 4 tukevat väitteitä vaarallisesta ilotulitteiden käytöstä, nuorten ampumisesta autoja ja ihmisiä kohti sekä poliisin näkyvästä valvonnasta Helsingissä.\n2. **Ristiriidat:** Artikkelin ja lähteiden välillä on merkittävä ristiriita tehtävien määrässä: artikkeli väittää Helsingissä olleen noin 460 tehtävää, kun taas Lähde 1 mainitsee yli 50 ilotulitteisiin liittyvää tapausta. Lisäksi Lähde 4 viittaa vuoteen 2026/2027, mikä viittaa mahdolliseen päiväysvirheeseen lähteessä tai artikkelin ajankohtaisuuden puutteeseen.\n3. **Puutteet:** Lähteet eivät vahvista artikkelin yksityiskohtaisia lukuja Pirkanmaalta (125 tehtävää), Keski-Suomesta (84 tehtävää) tai Sotkamon autotapahtumaa. Ne keskittyvät pääasiassa Helsinkiin ja pormestarin ehdotukseen ilotulitteiden kiellosta.\n4. **Lähteiden yhtenevyys:** Lähteet 1, 2, 4 ja 5 ovat keskenään yhteneviä ja keskittyvät Helsingin tilanteeseen ja turvallisuuteen. Lähde 3 on yleisohje, joka ei liity uutisaiheeseen.\n5. **Yleisarvio:** Artikkeli on vain osittain luotettava. Se sisältää paljon yksityiskohtaisia tietoja ja lukuja, joita annetut lähteet eivät vahvista. Artikkelin tiedot vaikuttavat peräisin olevan poliisin tiedotteista, mutta annetut verkkolähteet ovat liian suppeita sen täydelliseen varmentamiseen."
+    }
+  }
+}

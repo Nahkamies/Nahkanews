@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-traktori-peruutti-henkiloauton-kylkeen-lapinlahdella",
+  "title": "Traktori peruutti henkilöauton kylkeen Lapinlahdella perjantaiaamuna",
+  "summary": "Perjantaina hieman ennen kello 9.00 traktorinkuljettaja peruutti henkilöauton kylkeen siirtyessään linja-autopysäkiltä tielle Lapinlahdella Matin ja Liisan aseman kohdalla. Henkilöauton nopeus oli törmäyshetkellä noin 50–60 km/h, ja auto vaurioitui niin pahasti, että se jouduttiin hinaamaan pois paikalta. Onnettomuudessa ei sattunut henkilövahinkoja, mutta se aiheutti pientä liikennehaittaa. Pohjois-Savon pelastuslaitoksen palomestari Antti Korhonen muistutti samalla sohjoisista teistä ja malttia liikenteessä.",
+  "created_at": "2027-01-01T08:09:56Z",
+  "date": "2027-01-01",
+  "time": "07:55",
+  "published_at": "2027-01-01T07:55:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-01_c355ea6b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-01",
+      "time": "07:55",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3293072080&src=rss",
+      "text": "Kuuntele juttu\nTraktorin kuljettaja peruutti Lapinlahdella Matin ja Liisan aseman kohdalla henkilöauton kylkeen siirtyessään tielle linja-autopysäkiltä. Törmäys tapahtui perjantaina hieman ennen kello yhdeksää aamulla.\nHenkilövahinkoja ei sattunut, mutta henkilöauto vaurioitui ja se jouduttiin hinaamaan pois paikalta. Pohjois-Savon pelastuslaitoksen päivystävän palomestarin Antti Korhosen mukaan tilanne aiheutti pientä liikennehaittaa.\nHenkilöauton nopeus oli törmäyshetkellä noin 50–60 kilometriä tunnissa.\nLiikenteessä ei ole tapahtunut viime yön tai aamun aikana muita merkittäviä onnettomuuksia. Korhonen kuitenkin muistuttaa yleisellä tasolla, että liikenteessä tarvitaan malttia, koska tiet ovat sohjossa.\nKorhonen kertoo, että uusivuosi on näkynyt pelastuslaitokselle lähinnä kytevien ilotulitteiden sammutustehtävinä. Ilotulijätteitä on heitelty huolimattomasti esimerkiksi roskakoreihin.",
+      "original_title": "Traktorikuski peruutti henkilöauton kylkeen Lapinlahdella huoltoaseman vieressä (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2027-01-01_c355ea6b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti liikenneonnettomuudesta, joka perustuu pelastuslaitoksen antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti liikenneonnettomuudesta, joka perustuu pelastuslaitoksen antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Matti Nykänen",
+        "url": "https://en.wikipedia.org/wiki/Matti_Nyk%C3%A4nen"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Traktorin kuljettaja peruutti henkilöauton kylkeen Lapinlahdella Matin ja Liisan aseman kohdalla.",
+        "Törmäys tapahtui perjantaina hieman ennen kello yhdeksää aamulla.",
+        "Henkilöauto vaurioitui ja se jouduttiin hinaamaan pois paikalta, mutta henkilövahinkoja ei sattunut.",
+        "Henkilöauton nopeus oli törmäyshetkellä noin 50–60 kilometriä tunnissa.",
+        "Pohjois-Savon pelastuslaitoksen päivystävä palomestari Antti Korhonen vahvisti tilanteen aiheuttaneen pientä liikennehaittaa."
+      ],
+      "queries": [
+        "traktorionnettomuus Lapinlahti Matin ja Liisan asema",
+        "Pohjois-Savon pelastuslaitos Antti Korhonen Lapinlahti onnettomuus"
+      ],
+      "results": [
+        {
+          "title": "Yhteystiedot | Pohjois-Savon pelastuslaitos - Pelastustoimi",
+          "url": "https://pelastustoimi.fi/pohjois-savo/yhteystiedot",
+          "snippet": "Dec 12, 2026 · Pohjois-Savon pelastuslaitoksen Iisalmen, Kuopion, Siilinjärven ja Varkauden pelastusasemilla on ympärivuorokautinen 24/7 miehitys kiireellisiin pelastustehtäviin. Muutoin henkilöstö palvelee virka-aikana. Pelastuslaitoksen info palvelee ma-pe klo 8.00-14.00 sähköisesti ja puhelimitse."
+        },
+        {
+          "title": "Etusivu | Pohjois-Savon pelastuslaitos - Pelastustoimi",
+          "url": "https://pelastustoimi.fi/pohjois-savo/",
+          "snippet": "Dec 12, 2026 · Pelastustoimen alueeseen kuuluvat Pohjois-Savon seutukunnat, joita ovat Ylä-Savon, Koillis-Savon, Kuopion, Sisä-Savon ja Varkauden seutukunta. Pohjois-Savon pelastuslaitos aloitti toimintansa vuoden 2004 alusta. Pelastuslaitoksen tehtävänä on vastata toimialueellaan pelastuslaissa ja sitä koskevassa asetuksessa alueelliselle pelastustoimelle määrätyistä tehtävistä."
+        },
+        {
+          "title": "Pilkkimies löytyi kotoa – ”Nämä ovat näitä ihmeellisiä juttuja”Kartonkitehtaan räjähdyksessä katto lensi toisen päälle ...Henkilöauto suistui kyljelleen ojaan Varpaisjärventiellä ...Antti Korhonen - Sotapolku.fiVideos",
+          "url": "https://www.is.fi/kotimaa/art-2000006017566.html",
+          "snippet": "Feb 28, 2019 · – Nämä ovat näitä ihmeellisiä juttuja, sanoo päivystävä palomestari Antti Korhonen Pohjois-Savon pelastuslaitokselta. Eikä vaikuta kovin tuskastuneelta, vaikka syytä voisi olla. Aamu valkeni torstaina nykyisin Lapinlahteen kuuluvan Varpaisjärven Jokijärvellä, pienellä lammella ... Nov 4, 2024 · Pohjois-Savon pelastuslaitos sai Kuopion Selluntielle hälytyksen räjähdyksestä tai sortumasta kello 12 aikaan. Onnettomuus sattui Mondi Powerfluten kartonkitehtaalla. Tehtaan massasäiliössä"
+        },
+        {
+          "title": "Antti Korhonen - Sotapolku.fi",
+          "url": "https://www.sotapolku.fi/henkilot/korhonen_antti_1914-08-20_lapinlahti/",
+          "snippet": "Syntymäaika: 20.08.1914, kotikunta: Lapinlahti"
+        },
+        {
+          "title": "Koulun katolla syttyi tulipalo Lapinlahdella – ”Näytti aika ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012044548.html",
+          "snippet": "May 30, 2026 · Matin ja Liisan koulun katolla Lapinlahdella syttyi lauantaina aamupäivällä tulipalo. – Todennäköisesti on ammuttu ilotulitusraketti tai muuta sinne katolle, päivystävä palomestari Antti Korhonen Pohjois-Savon pelastuslaitokselta kertoo. Korhonen kertoo, että ilotulite oli sytyttänyt ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Pohjois-Savon pelastuslaitoksella on päivystävä palomestari nimeltä Antti Korhonen (Lähde 3 ja 5) ja että Lapinlahdella on \"Matin ja Liisan\" niminen kohde (Lähde 5).\n2. **Ristiriidat:** Lähteissä ei ole mainintaa kyseisestä traktorionnettomuudesta, ajonopeuksista tai uusivuoden ilotulitejätteistä.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse onnettomuuden tarkkaa päivämäärää (vain \"perjantai\"), eikä lähteet tarjoa lisätietoja tapahtumasta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kuvaavat pelastuslaitoksen toimintaa ja mainitsevat Antti Korhosen eri tehtävissä. Lähde 4 viittaa eri henkilöön (syntynyt 1914), mikä on tyypillistä nimihomojen kohdalla.\n5. **Yleisarvio:** Artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet vahvistavat vain henkilön ja paikan olemassaolon, mutta eivät itse uutisen sisältöä. Artikkeli vaikuttaa tyypilliseltä paikalliselta uutiselta, mutta ilman varsinaista onnettomuusraporttia sen luotettavuutta ei voida todentaa.\n\n**Huomio:** Lähteiden päivämäärät (vuodet 2026) ovat tulevaisuudessa, mikä viittaa virheelliseen metadataan tai kokeelliseen dataan."
+    }
+  }
+}
