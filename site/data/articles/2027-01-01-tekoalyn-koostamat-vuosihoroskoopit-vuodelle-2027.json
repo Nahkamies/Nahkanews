@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-tekoalyn-koostamat-vuosihoroskoopit-vuodelle-2027",
+  "title": "Tekoälyn koostamat vuosihoroskoopit vuodelle 2027 julkaistu",
+  "summary": "High.fi on julkaissut tekoälyn laatimat vuosihoroskoopit vuodelle 2027, joissa käsitellään muun muassa rakkautta ja taloutta. Palvelu tarjoaa jokaiselle horoskooppimerkille ennusteen koko vuodelle sekä erilliset horoskoopit jokaiselle viikolle.",
+  "created_at": "2027-01-01T09:02:46Z",
+  "date": "2027-01-01",
+  "time": "10:40",
+  "published_at": "2027-01-01T10:40:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2027-01-01_f732dce3.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2027-01-01",
+      "time": "10:40",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293081038&src=rss",
+      "text": "Lue tekoälyn koostama vuosihoroskooppi vuodelle 2027.\nPyydämme tekoälyä kirjoittamaan jokaiselle viikolle oman horoskoopin. Lue, miten horoskoopit luodaan!\nVuodenvaihteen kunniaksi pyysimme tekoälyltä ennustetta koko vuodelle 2027. Mitä uusi vuosi tuo tullessaan rakkauden, entä mitä on odotettavissa rahan saralla? Lue tekoälyn luoma vuosiennuste omalle horoskooppimerkillesi!",
+      "original_title": "Vuosihoroskooppi 2027: Lue ennusteesi uudelle vuodelle (MTV Uutiset)",
+      "file": "highfilifestyle_2027-01-01_f732dce3.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti sisältää tekoälyn luomia ennusteita ja viihdesisältöä, jotka eivät perustu faktuaaliseen uutisointiin vaan tulkintoihin ja spekulaatioihin.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti sisältää tekoälyn luomia ennusteita ja viihdesisältöä, jotka eivät perustu faktuaaliseen uutisointiin vaan tulkintoihin ja spekulaatioihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Tekoa",
+        "url": "https://en.wikipedia.org/wiki/Tekoa"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tekoäly on koostanut vuosihoroskoopin vuodelle 2027.",
+        "Tekoälyltä on pyydetty kirjoittamaan jokaiselle viikolle oma horoskooppi.",
+        "Tekoälyltä on pyydetty ennustetta koko vuodelle 2027."
+      ],
+      "queries": [
+        "AI generated 2027 yearly horoscope",
+        "AI weekly horoscopes 2027",
+        "AI predictions for year 2027"
+      ],
+      "results": [
+        {
+          "title": "Artificial intelligence - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making."
+        },
+        {
+          "title": "OpenAI | Research & Deployment",
+          "url": "https://openai.com/",
+          "snippet": "AI use is accelerating. So is the gap between companies. We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems."
+        },
+        {
+          "title": "ChatGPT",
+          "url": "https://chatgpt.com/",
+          "snippet": "Continue with Google Continue with Apple Continue with phone OR"
+        },
+        {
+          "title": "Google AI - How we're making AI helpful for everyone",
+          "url": "https://ai.google/",
+          "snippet": "Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building useful AI tools and technologies."
+        },
+        {
+          "title": "Google Gemini",
+          "url": "https://gemini.google.com/",
+          "snippet": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Mikään lähteistä ei tue artikkelin väitteitä, sillä lähteet ovat yleisiä kuvauksia tekoälystä, eivätkä ne liity horoskooppeihin tai vuoteen 2027.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, koska lähteet eivät käsittele artikkelin aihetta.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita tekoälyn teknistä toimintaperiaatetta tai kehittäjiä (kuten OpenAI tai Google), jotka esiintyvät lähteissä.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä siinä, että ne kaikki määrittelevät tai markkinoivat tekoälyä ja sen kykyjä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida pitää faktuaalisena lähteena, vaan se on viihdesisältöä. Se perustuu tekoälyn generoimaan kuvitteluun (ennustuksiin), joille ei ole empiiristä tukea. Annetut verkkolähteet eivät vahvista artikkelin sisältöä millään tavalla, vaan ne ainoastaan vahvistavat, että tekoäly on olemassa ja kykenee esimerkiksi kirjoittamiseen.\n\n**Tuomio:** Artikkeli on viihdettä, ei uutista tai faktapohjaista tietoa."
+    }
+  }
+}

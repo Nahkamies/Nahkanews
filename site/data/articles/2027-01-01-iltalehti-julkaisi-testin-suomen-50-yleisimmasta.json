@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-iltalehti-julkaisi-testin-suomen-50-yleisimmasta",
+  "title": "Iltalehti julkaisi testin Suomen 50 yleisimmästä sukunimestä",
+  "summary": "Iltalehti on julkaissut tietovisan, jossa testataan lukijoiden tuntemusta Suomen yleisimmistä sukunimistä. Testissä on tarkoitus nimetä Digi- ja väestötietoviraston tilastojen perusteella 50 yleisintä sukunimeä 15 minuutin aikarajassa. Yli 25 oikeasta vastauksesta saa nimineron tittelin ja yli 40 oikein tekee testaajasta suurmestarin.",
+  "created_at": "2027-01-01T09:06:05Z",
+  "date": "2027-01-01",
+  "time": "10:05",
+  "published_at": "2027-01-01T10:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_5f1225ef.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "10:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293072279&src=rss",
+      "text": "Kotimaa\nÄärimmäinen sukunimitesti: 15 minuuttia aikaa – Yli 40 oikein tekee sinusta mestarin\nNyt testataan nimigurujen tietämys toden teolla.\nSuomessa on suuri määrä erilaisia sukunimiä, mutta muutamat erottuvat määrällään selvästi muista.\nTässä testissä tehtävänäsi on keksiä Suomen 50 yleisintä sukunimeä. Määrät on kerätty Digi- ja väestötietoviraston nimipalvelusta.\nAikaa sinulla testin tekemiseen on 15 minuuttia. Olet todellinen niminero, jos saat yli puolet oikein. Yli 40 pisteellä olet tämän alan varsinainen suurmestari.\nOnnea yritykseen!\nLisää Iltalehden visoja löydät täältä.",
+      "original_title": "Äärimmäinen sukunimitesti: 15 minuuttia aikaa – Yli 40 oikein tekee sinusta mestarin (Iltalehti)",
+      "file": "highfikotimaa_2027-01-01_5f1225ef.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on viihdesisältö eli tietovisa, joka perustuu neutraaliin tilastotietoon ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on viihdesisältö eli tietovisa, joka perustuu neutraaliin tilastotietoon ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Muhammad (name)",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_(name)"
+      },
+      {
+        "title": "Iltalehti",
+        "url": "https://en.wikipedia.org/wiki/Iltalehti"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Testissä on tarkoitus keksiä Suomen 50 yleisintä sukunimeä.",
+        "Testin vastausten perusteena olevat määrät on kerätty Digi- ja väestötietoviraston nimipalvelusta.",
+        "Testin tekemiseen on varattu 15 minuuttia aikaa.",
+        "Yli 40 oikeasta vastauksesta tulee \"suurmestari\".",
+        "Testi on Iltalehden julkaisema."
+      ],
+      "queries": [
+        "Iltalehti Suomen 50 yleisintä sukunimeä testi",
+        "Digi- ja väestötietovirasto nimipalvelu sukunimet",
+        "Iltalehti sukunimet testi suurmestari"
+      ],
+      "results": [
+        {
+          "title": "DIGI. Ține pasul cu tine.",
+          "url": "https://www.digi.ro/",
+          "snippet": "DIGI Romania, compania lider pe piata serviciilor de televiziune si de internet din Romania. Furnizeaza si telefonie fixa si mobila. Calitate la preturi accesibile. Cele mai mici preturi pentru TV, internet, telefonie fixa si mobila. Cele mai ieftine pachete de servicii."
+        },
+        {
+          "title": "Digi Live - live TV Digi24 si Digi locale, TV online | Digi24",
+          "url": "https://www.digi24.ro/live/digi24",
+          "snippet": "Dec 24, 2026 · Transmisiune live TV a canalului Digi24 si canalele Digi locale. Ai acces la live streaming al programelor tale preferate de știri. Bucura-te oricând de Digi live prin TV online."
+        },
+        {
+          "title": "IIoT Devices and Services for M2M Networking | Digi International",
+          "url": "https://www.digi.com/",
+          "snippet": "Digi International reduces complexity at scale by delivering integrated, end-to-end solutions that unify hardware, software, and services across its diverse product portfolio."
+        },
+        {
+          "title": "Digi-Key Electronics - Electronic Parts and Components",
+          "url": "https://www.digikey.com/",
+          "snippet": "Join DigiKey at SPS 2026 in Nuremberg, November 24–26, and discover innovative products and solutions from leading suppliers driving the future of industrial automation."
+        },
+        {
+          "title": "CelcomDigi | Malaysia's Widest and Fastest Network",
+          "url": "https://www.celcomdigi.com/",
+          "snippet": "Keep your connection intact with CelcomDigi's Postpaid, Prepaid, and Broadband plans, offering high-speed Internet on Malaysia's most extensive 5G Network."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukea saavat väittämät:** Mikään alkuperäisen artikkelin väittämistä ei saa tukea annetuista lähteistä.\n2. **Ristiriidassa olevat väittämät:** Lähteet eivät sisällä tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, mutta ne eivät käsittele aihetta lainkaan.\n3. **Puuttuvat tiedot:** Lähteet eivät mainitse suomalaisia sukunimiä, Iltalehteä tai Digi- ja väestötietovirastoa.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siinä mielessä, että ne kaikki liittyvät \"Digi\"-nimisiin yrityksiin tai palveluihin (Romania, Malesia, elektroniikka, IoT), mutta ne eivät liity toisiinsa toiminnallisesti.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida todentaa annettujen lähteiden perusteella. Lähteet ovat täysin epäolennaisia (irrelevantteja), sillä ne käsittelevät kansainvälisiä teknologiayrityksiä, kun taas artikkeli käsittelee suomalaista tietovisaa.\n\n**Huomio:** Hakukone on todennäköisesti hakenut tuloksia sanalla \"Digi\", jolloin se on löytänyt kansainvälisiä yrityksiä Digi- ja väestötietoviraston sijaan."
+    }
+  }
+}

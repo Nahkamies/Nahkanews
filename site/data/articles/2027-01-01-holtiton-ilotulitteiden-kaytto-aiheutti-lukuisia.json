@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-holtiton-ilotulitteiden-kaytto-aiheutti-lukuisia",
+  "title": "Holtiton ilotulitteiden käyttö aiheutti lukuisia vaaratilanteita Keski-Suomessa uudenvuodenyönä",
+  "summary": "Sisä-Suomen poliisi käsitteli uudenvuodenyönä aamukolmeen mennessä 84 ilotulitteiden vaaralliseen käyttöön liittyvää tehtävää, joissa nuoret ampuivat raketteja ihmisiä, autoja ja rakennuksia kohti. Poliisi puuttui tilanteisiin ohjeistuksilla, sakoilla ja rikosilmoituksilla, mutta vakavia henkilö- tai omaisuusvahinkoja ei raportoitu. Lisäksi Keski-Suomen pelastuslaitos hoiti seitsemän ilotulitteiden aiheuttamaa pientä tulipaloa, ja poliisia työllistivät yön aikana myös kahdeksan pahoinpitelyä sekä viisi rattijuopumusta.",
+  "created_at": "2027-01-01T09:07:36Z",
+  "date": "2027-01-01",
+  "time": "10:00",
+  "published_at": "2027-01-01T10:00:00",
+  "category": "Keski-Suomi",
+  "source_names": [
+    "Keski-Suomi"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikeskisuomi_2027-01-01_db213ada.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikeskisuomi",
+      "date": "2027-01-01",
+      "time": "10:00",
+      "url": "https://high.fi/rd.cfm?rid=1173&sid=3293071586&src=rss",
+      "text": "Uutiset eri puolilta Suomea ovat kertoneet holtittomasta ilotulitteiden käytöstä vuodenvaihteessa.\nMyös Sisä-Suomen poliisin alueella hätäkeskus sai viime yönä runsaasti ilmoituksia, joiden mukaan nuoret ampuivat ilotulitteita toisiaan tai muita ihmisiä kohti.\nRakettien kohteena olivat myös autot ja rakennukset.\nSisä-Suomen poliisi kertoo, että sillä oli aamukolmeen mennessä Keski-Suomessa 84 ilotulitteiden vaaralliseen käyttöön liittyvää tehtävää.\nYön aikana poliisi puuttui vaaratilanteisiin joko ohjeistamalla, sakottamalla tai kirjaamalla tapauksista rikosilmoituksia.\nSisä-Suomen poliisin tietoon ei tullut kuitenkaan vakavia henkilö- tai omaisuusvahinkoja.\nKeski-Suomessa poliisia työllistivät vuodenvaihteessa myös pahoinpitelyt ja rattijuopumukset.\nVirkavallan tietoon tuli kahdeksan pahoinpitelyä, ja viisi rattijuopumusta johti rikosilmoitukseen.\nIlotulitteista aiheutui yön aikana myös muutamia pieniä tulipaloja.\nKeski-Suomen pelastuslaitoksella oli seitsemän tehtävää, jotka liittyivät savuaviin tai palaviin roska-astioihin.\nUutinen päivittyy",
+      "original_title": "Holtiton rakettien räjäyttely aiheutti vaaratilanteita Keski-Suomessa uudenvuodenyönä (Yle)",
+      "file": "highfikeskisuomi_2027-01-01_db213ada.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu poliisin ja pelastuslaitoksen antamiin lukuihin ja tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu poliisin ja pelastuslaitoksen antamiin lukuihin ja tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Michael Maria Penttilä",
+        "url": "https://en.wikipedia.org/wiki/Michael_Maria_Penttil%C3%A4"
+      },
+      {
+        "title": "Firecracker",
+        "url": "https://en.wikipedia.org/wiki/Firecracker"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Sisä-Suomen poliisilla oli aamukolmeen mennessä 84 ilotulitteiden vaaralliseen käyttöön liittyvää tehtävää Keski-Suomessa.",
+        "Virkavallan tietoon tuli kahdeksan pahoinpitelyä vuodenvaihteessa Keski-Suomessa.",
+        "Viisi rattijuopumusta johti rikosilmoitukseen Keski-Suomessa.",
+        "Keski-Suomen pelastuslaitoksella oli seitsemän tehtävää, jotka liittyivät savuaviin tai palaviin roska-astioihin.",
+        "Sisä-Suomen poliisin tietoon ei tullut vakavia henkilö- tai omaisuusvahinkoja ilotulitteiden käytöstä."
+      ],
+      "queries": [
+        "Sisä-Suomen poliisi ilotulitteiden vaarallinen käyttö Keski-Suomi",
+        "Keski-Suomi pahoinpitelyt vuodenvaihteessa",
+        "Keski-Suomi rattijuopumukset vuodenvaihteessa",
+        "Keski-Suomen pelastuslaitos palavat roska-astiat",
+        "Sisä-Suomen poliisi ilotulitteiden vahingot Keski-Suomi"
+      ],
+      "results": [
+        {
+          "title": "List of most-visited websites - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_most-visited_websites",
+          "snippet": "As of November 2026, Google Search is the world's most visited website, followed by YouTube, Facebook, Instagram, and ChatGPT. This list and its two reference data sources, Similarweb and Semrush, do not account for app traffic, which constitutes the largest share of overall internet traffic."
+        },
+        {
+          "title": "Top 100 Most Visited Websites Worldwide (November 2026) -...",
+          "url": "https://www.similarweb.com/blog/research/market-research/most-visited-websites/",
+          "snippet": "Dec 13, 2026 · Using Similarweb’s web traffic data, I analyzed the most popular websites in the world in November 2026 to show what drove the biggest changes in behavior and where global attention concentrated."
+        },
+        {
+          "title": "Top Websites Ranking - Most Visited Websites In The World -...",
+          "url": "https://www.similarweb.com/top-websites/",
+          "snippet": "Dec 1, 2026 · Answer: youtube.com is the 2nd most visited website in the world in November 2026. Question: What are the top 5 most popular websites in the world? Answer: The top 5 most popular websites in the world in November 2026 are: 1. google.com 2. youtube.com 3. facebook.com 4. instagram.com 5. chatgpt.com."
+        },
+        {
+          "title": "Top 100 most visited websites in the world (August 2026)",
+          "url": "https://searchengineland.com/guide/most-popular-websites",
+          "snippet": "Sep 22, 2026 · According to the latest data from Semrush’s Traffic Analytics tool, the 100 most visited sites range from search engines and social media to e-commerce and news. The table below ranks the web’s..."
+        },
+        {
+          "title": "The Top 10 Most Popular Sites on the Web (2026) - Lifewire",
+          "url": "https://www.lifewire.com/most-popular-sites-3483140",
+          "snippet": "Jan 9, 2026 · This list of the most visited sites in the world, updated for 2026, is gathered from an industry ranking list and includes well-known sites like Google and Facebook."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki lähteistä:** Yksikään annetuista lähteistä ei tue alkuperäisen artikkelin väittämistä.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä ne käsittelevät täysin eri aihetta.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu kaikki lähteissä mainittu tieto maailman vierailluimmista verkkosivustoista (kuten Google, YouTube ja Facebook).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki käsittelevät vuoden 2026 suosituimpia verkkosivustoja ja nimeävät samat kärkisivustot.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida todentaa annettujen lähteiden perusteella, koska lähteet eivät liity uutiseen. Lähteet käsittelevät internet-liikennettä, kun taas artikkeli käsittelee poliisi- ja pelastustoimintaa Keski-Suomessa. Tämän vuoksi lähteet ovat täysin irrelevantteja artikkelin faktantarkistukseen."
+    }
+  }
+}

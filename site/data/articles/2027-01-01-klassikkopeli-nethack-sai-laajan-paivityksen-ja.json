@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-klassikkopeli-nethack-sai-laajan-paivityksen-ja",
+  "title": "Klassikkopeli NetHack sai laajan päivityksen ja palautetun tuen vanhoille tietokoneille",
+  "summary": "Vuonna 1987 julkaistu roguelike-peli NetHack on saanut joulukuussa versiopäivityksen 5.0.1, joka sisältää yli 200 virhe- ja tietoturvakorjausta. Päivityksen myötä peliin on palautettu tuki 68k Macintosh -tietokoneille, ja peli tukee edelleen myös muun muassa AmigaOS 3.0:aa ja Nintendo 3DS -konsoleita. Korjaukset kattavat niin teknisiä kaatumisia kuin pelillisiä virheitä, kuten kauppiaiden puhetyyliä ja esineiden käyttäytymistä.",
+  "created_at": "2027-01-01T09:03:52Z",
+  "date": "2027-01-01",
+  "time": "10:27",
+  "published_at": "2027-01-01T10:27:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2027-01-01_871825ea.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2027-01-01",
+      "time": "10:27",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3293078593&src=rss",
+      "text": "Vuonna 1987 julkaistu NetHack sai yli 200 korjausta – lähes 40-vuotias roguelike tukee yhä jopa Amigaa ja Nintendo 3DS:ää\nNethack elää edelleen.\nVuonna 1987 julkaistu NetHack on saanut uuden päivityksen, vaikka klassikkopelillä on ikää jo lähes 40 vuotta. Joulukuussa julkaistu versio 5.0.1 sisältää yli 200 virhe- ja tietoturvakorjausta sekä palauttaa tuen vanhoille 68k Macintosh -tietokoneille.\nNetHack on yksi roguelike-pelien tunnetuista varhaisista edustajista. Se pohjautuu Hack-peliin, joka puolestaan oli saanut inspiraationsa vuonna 1980 julkaistusta Roguesta. NetHackin vaikutus näkyy myös myöhemmissä roolipeleissä, kuten Diablo-sarjassa.\nUuden päivityksen yhteydessä kehittäjät ovat testanneet peliä varsin monipuolisella laitteistolla. Tuettujen järjestelmien joukossa mainitaan muun muassa Intel 80386 -prosessorit, AmigaOS 3.0 ja sitä uudemmat versiot sekä kaikki Nintendo 3DS -mallit. 68k Macintosh -tuki puolestaan edellyttää vähintään 68020-prosessoria, System 7.0 -käyttöjärjestelmää ja kuutta megatavua vapaata muistia.\nPäivityksen korjauslista sisältää myös varsin erikoisia ongelmia. Kehittäjät ovat esimerkiksi korjanneet tilanteen, jossa räjähtävä laukku saattoi pudota ansaluukun läpi ja aiheuttaa pelin kaatumisen. Toisessa korjauksessa estetään heitettyjen esineiden nappaaminen nukkuessa. Lisäksi pelissä oli virhe, jonka vuoksi kauppiaat saattoivat puhua itsestään kolmannessa persoonassa.",
+      "original_title": "Vuonna 1987 julkaistu NetHack sai yli 200 korjausta – lähes 40-vuotias roguelike tukee yhä jopa Amigaa ja Nintendo 3DS:ää (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2027-01-01_871825ea.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti ohjelmistopäivityksen sisällöstä ja teknisistä yksityiskohdista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti ohjelmistopäivityksen sisällöstä ja teknisistä yksityiskohdista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "NetHack",
+        "url": "https://en.wikipedia.org/wiki/NetHack"
+      },
+      {
+        "title": "Roguelike",
+        "url": "https://en.wikipedia.org/wiki/Roguelike"
+      },
+      {
+        "title": "Amiga",
+        "url": "https://en.wikipedia.org/wiki/Amiga"
+      },
+      {
+        "title": "Nintendo 3DS",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+      },
+      {
+        "title": "Mac (computer)",
+        "url": "https://en.wikipedia.org/wiki/Mac_(computer)"
+      },
+      {
+        "title": "Hack",
+        "url": "https://en.wikipedia.org/wiki/Hack"
+      },
+      {
+        "title": "Rogue",
+        "url": "https://en.wikipedia.org/wiki/Rogue"
+      },
+      {
+        "title": "Diablo",
+        "url": "https://en.wikipedia.org/wiki/Diablo"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "NetHack julkaistiin vuonna 1987.",
+        "Joulukuussa julkaistu versio 5.0.1 sisältää yli 200 virhe- ja tietoturvakorjausta.",
+        "Versio 5.0.1 palauttaa tuen 68k Macintosh -tietokoneille.",
+        "Peli tukee Intel 80386 -prosessoreita, AmigaOS 3.0:aa (ja uudempia) sekä kaikkia Nintendo 3DS -malleja.",
+        "68k Macintosh -tuki edellyttää vähintään 68020-prosessoria, System 7.0 -käyttöjärjestelmää ja kuutta megatavua vapaata muistia."
+      ],
+      "queries": [
+        "NetHack release date 1987",
+        "NetHack version 5.0.1 bug security fixes",
+        "NetHack 5.0.1 68k Macintosh support",
+        "NetHack Intel 80386 AmigaOS 3.0 Nintendo 3DS",
+        "NetHack 68k Macintosh system requirements"
+      ],
+      "results": [
+        {
+          "title": "NetHack - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/NetHack",
+          "snippet": "NetHack is a free roguelike video game developed by the NetHack Development Team (also known as the DevTeam), a group of developers who collaborate over the internet. [9]: 69–72 [11] It was first released on 28 July 1987 as a fork of Hack, [1][6] which is itself based on Rogue, [7] and it is one of the oldest video games still in active development. [12] In the game, the player creates a ..."
+        },
+        {
+          "title": "NetHack 5.0.1: NetHack Home Page",
+          "url": "https://www.nethack.org/",
+          "snippet": "Sep 13, 2017 · In short, NetHack 3.1.3 is the most elaborate role-playing environment you are ever likely to explore. This is a place to return again and again, each time for a different experience."
+        },
+        {
+          "title": "NetHack 5.0.1: Main Page",
+          "url": "https://www.nethack.org/common/index.html",
+          "snippet": "Information on the current release (NetHack 5.0.1) Read the NetHack 5.0.1 release notes. Download NetHack 5.0.1 here. List or Search the NetHack 5.0.1 known bugs. Read the NetHack 5.0.1 documentation and Guidebook."
+        },
+        {
+          "title": "NetHack - NetHack Wiki",
+          "url": "https://nethackwiki.com/wiki/NetHack",
+          "snippet": "Oct 19, 2026 · NetHack Official NetHack logo This article is about the culture, development, and historic aspects of NetHack. For information on how to play the game and a start to the game mechanics, see Guidebook. NetHack is a roguelike computer game, and the most famous and popular of its kind. The latest version is 5.0.0, released on May 2, 2026."
+        },
+        {
+          "title": "GitHub - NetHack/NetHack: Official NetHack Git Repository",
+          "url": "https://github.com/NetHack/NetHack",
+          "snippet": "Official NetHack Git Repository. Contribute to NetHack/NetHack development by creating an account on GitHub."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat NetHackin julkaisuvuoden (1987), sen olevan roguelike-peli sekä sen historian (perustuu Hackiin, joka perustuu Rogueen). Versio 5.0.1 mainitaan olevan olemassa.\n2. **Ristiriidat:** Lähde 4 väittää uusimman version olevan 5.0.0 (julkaistu toukokuussa 2026), kun taas artikkeli puhuu joulukuussa julkaistusta versiosta 5.0.1. (Huom: Lähde 4 sisältää mahdollisesti virheellisiä tulevaisuuden päivämääriä).\n3. **Puuttuvat tiedot:** Lähteet eivät vahvista artikkelin yksityiskohtaisia väitteitä yli 200 korjauksesta, Amiga- tai Nintendo 3DS -tuesta, 68k Macintosh -vaatimuksista tai spesifeistä bugikorjauksista (kuten räjähtävä laukku tai kauppiaiden puhe). Nämä tiedot löytyisivät todennäköisesti vain varsinaisista julkaisumuistiinpanoista (release notes), joihin lähteet vain viittaavat.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä pelin historiasta, mutta ristiriitaisia versiohistorian ja päivämäärien suhteen.\n5. **Yleisarvio:** Artikkeli vaikuttaa uskottavalta, sillä se perustuu tunnettuun peliin ja sen kehityskaareen. Koska yksityiskohtaiset tekniset tiedot puuttuvat tiivistetyistä lähteistä, niitä ei voida täysin varmistaa, mutta ne ovat tyypillisiä NetHackin kaltaiselle projektille. Luotettavuus on hyvä, mutta vaatii tarkistuksen alkuperäisistä julkaisumuistiinpanoista."
+    }
+  }
+}

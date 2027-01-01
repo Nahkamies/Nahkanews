@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-donald-trump-ja-melania-juhlistivat-uutta-vuotta-mar-a",
+  "title": "Donald Trump ja Melania juhlistivat uutta vuotta Mar-a-Lagossa",
+  "summary": "Yhdysvaltain presidentti Donald Trump ja hänen vaimonsa Melania osallistuivat uudenvuodenaattona perinteisiin juhliin Mar-a-Lagossa, jossa oli noin 700 vierasta. Juhlien osallistujien joukossa olivat muun muassa Elon Musk, Trumpin pojat perheineen, Vanilla Ice sekä ministerit Marco Rubio ja Peter Hegseth. Huomio kiinnittyi erityisesti Melania Trumpin hopeisiin housuihin ja presidentin kehuiin Mar-a-Lagon tanssiaissalista. Juhlien osallistumismaksu oli korkea: jäsenet maksoivat lipustaan 1450 dollaria ja vieraat 2500 dollaria, ja palvelumaksujen sekä muiden kulujen jälkeen kokonaiskustannukset nousivat jopa 9000 dollariin.",
+  "created_at": "2027-01-01T09:02:23Z",
+  "date": "2027-01-01",
+  "time": "10:55",
+  "published_at": "2027-01-01T10:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_0d28de54.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "10:55",
+      "url": "https://high.fi/rd.cfm?rid=980&sid=3293084034&src=rss",
+      "text": "Trump ilmestyi Mar-a-Lagon bailuihin – Melania-vaimon asu käänsi päitä\nYhdysvaltain presidentin Donald Trumpin perinteiset Mar-a-Lagon uudenvuodenpirskeet järjestettiin jälleen eilen uudenvuodenaattona. Trumpit saapuivat punaisella matolle peräkanaa, presidentti hieman Melania-vaimoa ennen.\nJuhlatuulella ollut Trump kehuskeli paikalla parveileville toimittajille Mar-a-Lagon tanssiaissalia, jota hän kehui maailman toiseksi kauneimmaksi.\n– Tiedättehän, mikä on kaunein? Presidentti heitti, viitaten remontoitavaan Valkoisen talon tanssiaissaliin.\nTrumpin retostelujen sijaan huomio kuitenkin väistämättä kiinnittyi hänen vierellään vaiti seisovaan, tyylikkääseen Melania Trumpiin. Yhdysvaltojen ykkösnaisella oli yllään valkoinen paita, musta vyöosio ja säkenöivät hopeiset housut. Daily Mailin mukaan Melanian housut varastivat parin sisääntulossa show’n.\nTyylivalinta erosi hieman viime vuodesta, jolloin Melania Trump pukeutui vartaloa nuolevaan hopeiseen bilemekkoon Mar-a-Lagon kekkereihin. Siihen nähden tämän vuoden asu noudatti hillitympää linjaa, joskin se käänsi silti katseita.\nPresidenttiparin juhlissa oli noin 700 vierasta, mukaan lukien Elon Musk sekä Trumpin poika Donald Trump Jr sekä Bettina-puoliso, ja Eric Trump puolisonsa Laran kanssa.\nMyös takavuosien räppäri Vanilla Ice oli kutsuttuna juhliin, samoin kantritähti Lee Greenwood.\nTrump vietti lehtitietojen mukaan juhlissa aikaa ulkoministeri Marco Rubion ja puolustusministeri Peter Hegsethin seurassa.\nIltalehti kertoi jo aiemmin, että juhlavierailla tuli olla syvä lompakko, sillä Mar-a-Lagon jäsenien täytyi pulittaa lipustaan 1450 dollaria. Jäsenten vieraille hintalappu oli vielä korkeampi, 2500 dollaria.\nNäiden päälle tulivat vielä 20 prosentin palvelumaksu, juomarahat ja verot, joiden jälkeen osallistuminen oli jo 9000 dollarin luokkaa.",
+      "original_title": "Trump ilmestyi Mar-a-Lagon bailuihin – Melania-vaimon asu käänsi päitä (Iltalehti)",
+      "file": "highfiviihde_2027-01-01_0d28de54.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi faktapohjaisesti tapahtumasta, sen osallistujista ja yksityiskohdista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi faktapohjaisesti tapahtumasta, sen osallistujista ja yksityiskohdista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Melania Trump",
+        "url": "https://en.wikipedia.org/wiki/Melania_Trump"
+      },
+      {
+        "title": "Mar-a-Lago",
+        "url": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+      },
+      {
+        "title": "Elon Musk",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      },
+      {
+        "title": "Donald Trump Jr.",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump_Jr."
+      },
+      {
+        "title": "Vanilla Ice",
+        "url": "https://en.wikipedia.org/wiki/Vanilla_Ice"
+      },
+      {
+        "title": "Marco Rubio",
+        "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+      },
+      {
+        "title": "Pete Hegseth",
+        "url": "https://en.wikipedia.org/wiki/Pete_Hegseth"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Donald Trump järjesti uudenvuodenaaton juhlat Mar-a-Lagossa.",
+        "Juhlissa oli noin 700 vierasta, mukaan lukien Elon Musk, Donald Trump Jr, Eric Trump, Vanilla Ice ja Lee Greenwood.",
+        "Donald Trump vietti juhlissa aikaa Marco Rubion ja Peter Hegsethin seurassa.",
+        "Mar-a-Lagon jäsenet maksoivat lipustaan 1450 dollaria ja jäsenten vieraat 2500 dollaria.",
+        "Melania Trumpilla oli yllään valkoinen paita, musta vyöosio ja hopeiset housut."
+      ],
+      "queries": [
+        "Donald Trump Mar-a-Lago New Year's Eve party",
+        "Donald Trump New Year's Eve guest list",
+        "Donald Trump Marco Rubio Peter Hegseth Mar-a-Lago",
+        "Mar-a-Lago New Year's Eve ticket prices",
+        "Melania Trump outfit Mar-a-Lago New Year's Eve"
+      ],
+      "results": [
+        {
+          "title": "A very Mar-a-Lago New Year's Eve | CNN Politics",
+          "url": "https://www.cnn.com/2025/12/31/politics/mar-a-lago-new-years-eve-party-trump",
+          "snippet": "President Donald Trump speaks at a New Year's Eve celebration at his Mar-a-Lago club, in Palm Beach, Florida, on December 31, 2025."
+        },
+        {
+          "title": "Donald and Melania Trump's New Year's Eve party at Mar-a-Lago",
+          "url": "https://www.usatoday.com/picture-gallery/news/trump/2027/01/01/donald-and-melania-trumps-new-years-eve-party-at-mar-a-lago/93440421007/",
+          "snippet": "US President Donald Trump speaks to the media as he and US First Lady Melania Trump arrive for a New Year's Eve celebration at Trump's Mar-a-Lago residence in Palm Beach, Florida, on December 31 ..."
+        },
+        {
+          "title": "Trump's New Year's Eve galas at Mar-a-Lago draw celebs. See photos",
+          "url": "https://www.aol.com/articles/trumps-years-eve-galas-mar-110543000.html",
+          "snippet": "President Donald Trump is scheduled to be at a New Year's Eve party. His Mar-a-Lago party has drawn high-profile guests over the years. Take a look."
+        },
+        {
+          "title": "Inside Mar-a-Lago's NYE party, where members drop thousands to be in ...",
+          "url": "https://nypost.com/2026/12/29/us-news/inside-mar-a-lagos-nye-party-where-members-drop-thousands-to-be-in-the-same-room-as-trump/",
+          "snippet": "Inside the New Year's Eve Party, from an Instagram post by Maye Musk, hosted by US President Donald Trump at his Mar-a-Lago residence in Palm Beach, Florida, on December 31, 2025."
+        },
+        {
+          "title": "President Trump and first lady Melania ring in New Year at Mar-a-Lago",
+          "url": "https://www.detroitnews.com/picture-gallery/news/politics/2026/12/31/trump-mar-a-lago-new-year-party-photos/93444298007/",
+          "snippet": "President Donald Trump and first lady Melania Trump arrive to attend a New Year's Eve party at Mar-a-Lago in Palm Beach, Fla. Dec. 31, 2026."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet vahvistavat, että Donald ja Melania Trump järjestivät uudenvuoden juhlat Mar-a-Lagossa 31. joulukuuta ja että tilaisuudessa oli korkean profiilin vieraita sekä kalliit pääsyliput (lähteet 1, 2, 4).\n2. **Ristiriidat:** Lähteissä on merkittäviä ristiriitoja päivämäärissä: Lähde 1 ja 4 mainitsevat vuoden 2025, kun taas Lähde 5 mainitsee vuoden 2026. Alkuperäinen artikkeli ei määrittele vuotta, mikä tekee sen ajankohtaisuuden varmistamisesta mahdotonta.\n3. **Puutokset:** Lähteet eivät vahvista artikkelin yksityiskohtia Melanian asusta, Trumpin sitaatteja tanssiaissalista, tarkkaa vierasmäärää (700) tai nimettyjä vieraita (kuten Vanilla Ice tai Marco Rubio). Nämä tiedot puuttuvat annetuista katkelmista.\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtuman luonteesta, mutta ristiriitaisia vuosiluvun suhteen (2025 vs. 2026).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **osittain luotettava**. Se kuvaa tapahtuman yleislinjan oikein, mutta sisältää paljon yksityiskohtia, joita annetut lähteet eivät vahvista. Lisäksi lähteiden sekavat vuosiluvut viittaavat mahdolliseen virheeseen lähdemateriaalissa tai artikkelin aikajänteessä."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-ilta-sanomat-tarjoaa-englannin-kielen-ymmartamista",
+  "title": "Ilta-Sanomat tarjoaa englannin kielen ymmärtämistä testaavan äänitestin",
+  "summary": "Ilta-Sanomat on julkaissut lyhyen kielitestin, jolla lukijat voivat kokeilla englannin kielen kuullun ymmärtämistään. Testi koostuu viidestä enintään 35 sekunnin mittaisesta ääniraidasta, joiden perusteella vastaaja valitsee oikean vaihtoehdon annettuun kysymykseen.",
+  "created_at": "2027-01-01T09:05:40Z",
+  "date": "2027-01-01",
+  "time": "10:05",
+  "published_at": "2027-01-01T10:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_e9102dc0.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "10:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3293072883&src=rss",
+      "text": "Moni osaa englantia tavalla tai toisella – tai haluaisi oppia sitä lisää. Nyt voit treenata sitä, ymmärrätkö vierasta kieltä, kun sitä puhutaan sinulle.\nTässä jutussa on 5 lyhyttä ääniraitaa ja niiden alla yksi kysymys vaihtoehtoineen. Tekstikatkelmat ovat vain korkeintaan 35 sekunnin mittaisia, joten testin tekemisessä ei mene paljon aikaa.",
+      "original_title": "Tajuatko vitsiä, kun se kerrotaan sinulle englanniksi? Tee uusi kielitesti (Ilta-Sanomat)",
+      "file": "highfikotimaa_2027-01-01_e9102dc0.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja informatiivinen tiedote kielitestin saatavuudesta ilman mielipiteitä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja informatiivinen tiedote kielitestin saatavuudesta ilman mielipiteitä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      },
+      {
+        "title": "Finnish language",
+        "url": "https://en.wikipedia.org/wiki/Finnish_language"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Artikkelissa on viisi lyhyttä ääniraitaa.",
+        "Jokaisen ääniraidan alla on yksi kysymys vaihtoehtoineen.",
+        "Tekstikatkelmat ovat korkeintaan 35 sekunnin mittaisia."
+      ],
+      "queries": [
+        "article five short audio tracks questions",
+        "audio track listening comprehension 35 seconds",
+        "listening test five audio clips multiple choice"
+      ],
+      "results": [
+        {
+          "title": "Article (grammar) - Wikipedia",
+          "url": "https://en.m.wikipedia.org/wiki/Article_(grammar)",
+          "snippet": "Articles combine with nouns to form noun phrases, and typically specify the grammatical definiteness of the noun phrase. In English, the and a (rendered as an when followed by a vowel sound) are the definite and indefinite articles respectively."
+        },
+        {
+          "title": "Contemporary, Mid Century & Modern Furniture | Article",
+          "url": "https://www.article.com/",
+          "snippet": "Browse Article's stylish catalog of contemporary, mid century & modern furniture from world renowned designers at accessible prices. Shop now!"
+        },
+        {
+          "title": "Shop Furniture Online | Article",
+          "url": "https://www.article.com/shop",
+          "snippet": "Shop article.com for high quality furniture at incredible prices for your Dining, Living and Bedroom."
+        },
+        {
+          "title": "ARTICLE | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/article",
+          "snippet": "The sentence ' Paris is the capital city of France' uses the definite article. With French nouns, like 'la maison', it's important to learn the article that goes with the noun."
+        },
+        {
+          "title": "Best Articles: Over 100 Interesting Articles to Read - James...",
+          "url": "https://jamesclear.com/articles",
+          "snippet": "Looking for the best articles to read? Browse this list of interesting articles and essays on topics like health, happiness, productivity and more."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään lähteistä ei tue alkuperäisen artikkelin väittämiä.\n2. **Ristiriidat:** Suoria ristiriitoja ei ole, mutta lähteet eivät käsittele englannin kielen kuuntelutestia.\n3. **Puutteet:** Alkuperäisessä artikkelissa puhutaan kielitestistä, kun taas lähteet käsittelevät kieliopillisia artikkeleita (Lähde 1, 4), huonekaluliikettä nimeltä Article (Lähde 2, 3) tai yleisiä artikkeleita luettavaksi (Lähde 5).\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä; ne käsittelevät täysin eri aiheita, jotka vain jakavat saman sanan (\"article\") eri merkityksissä.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet ovat epäolennaisia, sillä ne on löydetty todennäköisesti pelkän avainsanan \"article\" perusteella, eivätkä ne liity Ilta-Sanomien kielitestiin. Alkuperäinen teksti vaikuttaa mainokselta tai linkitykseltä, mutta annetut verkkolähteet eivät tarjoa sille faktapohjaa."
+    }
+  }
+}

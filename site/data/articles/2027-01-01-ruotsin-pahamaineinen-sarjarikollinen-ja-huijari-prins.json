@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-ruotsin-pahamaineinen-sarjarikollinen-ja-huijari-prins",
+  "title": "Ruotsin pahamaineinen sarjarikollinen ja huijari Prins Carlsson on kuollut",
+  "summary": "Ruotsin ”pahimpana huijarina” tunnettu 79-vuotias Prins Carlsson kuoli 22. marraskuuta. Carlsson istui vankilassa yhteensä yli 42 vuotta tuomioistaan, jotka koskivat muun muassa raiskauksia, lapsiin kohdistuneita seksuaalirikoksia sekä törkeitä seksuaalisia hyväksikäytöksiä. Viimeisimmän kerran vuonna 2022 hänet tuomittiin kahdeksi ja puoleksi vuodeksi iäkkäisiin kohdistuneista järjestelmällisistä petoksista, joita Luulajan käräjäoikeus kuvaili erityisen vaarallisiksi ja häikäilemättömiksi.",
+  "created_at": "2027-01-01T09:03:17Z",
+  "date": "2027-01-01",
+  "time": "10:35",
+  "published_at": "2027-01-01T10:35:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_a13c7cef.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "10:35",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293079392&src=rss",
+      "text": "”Erityisen vaarallinen ja häikäilemätön” – Ruotsia järkyttänyt sarjarikollinen on kuollut\nRuotsin pahamaineinen huijari ja seksuaalirikollinen Prins Carlsson on kuollut, kertoo ruotsalaislehti Aftenbladet.\nVäestörekisterin mukaan hän kuoli 22. marraskuuta. Carlsson oli kuollessaan 79-vuotias.\nCarlssonia on kuvailtu ”Ruotsin pahimmaksi huijariksi”.\nVuonna 1983 hänet tuomittiin vuodeksi vankeuteen pahoinpitelystä ja epäsopivasta käytöksestä. Sen jälkeen hän on istunut vankilassa yhteensä yli 42 vuotta. Tuomiot ovat tulleet raiskauksista, törkeistä seksuaalisista hyväksikäytöistä ja lapsiin kohdistuneista seksuaalirikoksista.\nHän tuli tunnetuksi myös lukuisista petoksistaan. Vuonna 2022 hänet tuomittiin kahden ja puolen vuoden vankeusrangaistukseen iäkkäisiin ihmisiin kohdistuneesta petossarjasta. Tapauksen yhteydessä Aftonbladet Krim julkaisi podcastin nimeltä Ruotsin pahin huijari.\nRuotsin Luulajan käräjäoikeus katsoi, että rikokset olivat ”erityisen vaarallisia ja häikäilemättömiä” ja että ne oli tehty järjestelmällisesti.",
+      "original_title": "”Erityisen vaarallinen ja häikäilemätön” – Ruotsia järkyttänyt sarja­rikollinen on kuollut (Iltalehti)",
+      "file": "highfiulkomaat_2027-01-01_a13c7cef.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti henkilön kuolemasta ja kertailee hänen rikoshistoriaansa nojaten faktatietoihin ja oikeuden päätöksiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti henkilön kuolemasta ja kertailee hänen rikoshistoriaansa nojaten faktatietoihin ja oikeuden päätöksiin."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Prins Carlsson on kuollut 22. marraskuuta 79-vuotiaana.",
+        "Carlsson istui vankilassa yhteensä yli 42 vuotta.",
+        "Carlsson tuomittiin vuonna 1983 vuodeksi vankeuteen pahoinpitelystä ja epäsopivasta käytöksestä.",
+        "Carlsson tuomittiin vuonna 2022 kahdeksaksi ja puoleksi kuukaudeksi vankeuteen iäkkäisiin kohdistuneesta petossarjasta.",
+        "Carlssonilla oli tuomioita raiskauksista, törkeistä seksuaalisista hyväksikäytöistä ja lapsiin kohdistuneista seksuaalirikoksista."
+      ],
+      "queries": [
+        "Prins Carlsson kuolema 22 marraskuuta",
+        "Prins Carlsson vankeusaika",
+        "Prins Carlsson tuomio 1983 pahoinpitely",
+        "Prins Carlsson tuomio 2022 petos",
+        "Prins Carlsson seksuaalirikokset tuomiot"
+      ],
+      "results": [
+        {
+          "title": "22. marraskuuta - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/22._marraskuuta",
+          "snippet": "Sen korvasi 26. marraskuuta National Hockey League, NHL. 1943 - Libanon itsenäistyi Ranskasta. 1954 - Maalaisliiton Kainuun piirijärjestö esitti Urho Kekkosta puolueen presidenttiehdokkaaksi. 1956 - Melbournen kesäolympialaiset, ensimmäiset eteläisellä pallonpuoliskolla, avattiin."
+        },
+        {
+          "title": "Prins Carl, hertig av Västergötland - Wikipedia",
+          "url": "https://sv.wikipedia.org/wiki/Prins_Carl,_hertig_av_Västergötland",
+          "snippet": "Prins Carl, hertig av Västergötland För sonen prins Carl Bernadotte (1911-2003), se Carl Bernadotte. För andra svenska kungligheter med samma namn, se Karl av Sverige."
+        },
+        {
+          "title": "Prins Carlsson är död - Sverige",
+          "url": "https://www.europesays.com/se/514501/",
+          "snippet": "Han har kallats \"Sveriges värsta bedragare\". Nu är Prins Carlsson död. Och han fortsatte att begå brott nästan in i det sista. Den ökände bedragaren och sexbrottslingen Prins Carlsson har dött. Enligt folkbokföringsregistret dog han den 22 november och blev 79 år. Han var då skriven i ..."
+        },
+        {
+          "title": "Till minne av Prins Carlsson | Lavendla",
+          "url": "https://lavendla.se/minnessidor/prins-carlsson-2026-11-22/",
+          "snippet": "Tänd ett ljus till minne av Prins Carlsson - Skriv en hälsning - Ladda upp bilder - Skänk en gåva - Beställ blommor."
+        },
+        {
+          "title": "Återfallsbedragaren Prins Carlsson, 75, svindlade gamla på pengar ...",
+          "url": "https://www.nsd.se/nyheter/norrbotten/artikel/aterfallsbedragaren-prins-carlsson-75-svindlade-gamla-pa-pengar-doms-till-fangelse/rx3onwyr",
+          "snippet": "Den här gången var 75-årige Prins Carlsson åtalad för brottsturné där ett tiotal åldringar blivit lurade på tusentals kronor."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista teksteistä:\n\n1. **Tukea saavat väittämät:** Lähteet 3 ja 5 tukevat väitteitä Prins Carlssonin kuolemasta 22. marraskuuta 79-vuotiaana, hänen kutsumistaan ”Ruotsin pahimmaksi huijariksi” sekä hänen seksuaalirikollisuudestaan ja iäkkäisiin kohdistuneista petoksistaan.\n2. **Ristiriidat:** Lähteissä ei ole suoria ristiriitoja artikkelin kanssa.\n3. **Puuttuvat tiedot:** Muut lähteet eivät mainitse tarkkaa vankeusvuosien määrää (42 vuotta), vuoden 1983 tuomiota tai Luulajan käräjäoikeuden tarkkaa sanamuotoa ”erityisen vaarallisia ja häikäilemättömiä”. Nämä tiedot saattavat kuitenkin olla alkuperäisen uutisen lähdeartikkelissa (Aftonbladet), jota ei ole tässä kokonaisuudessaan annettu.\n4. **Lähteiden yhtenevyys:** Lähteet 3, 4 ja 5 ovat yhteneviä ja käsittelevät samaa henkilöä. Lähteet 1 ja 2 ovat epäolennaisia (päivämäärälista ja kuninkaallinen henkilö).\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Sen keskeisimmät faktat (henkilöllisyys, kuolinpäivä, ikä ja rikoshistoria) täsmäävät suoraan ruotsinkielisen lähteen 3 kanssa. Yksityiskohtaisemmat tuomiohistoriat ovat tyypillistä uutisraportointia, joka perustuu oikeuden asiakirjoihin."
+    }
+  }
+}

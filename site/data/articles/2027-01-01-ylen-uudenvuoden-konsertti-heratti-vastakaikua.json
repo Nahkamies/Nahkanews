@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-ylen-uudenvuoden-konsertti-heratti-vastakaikua",
+  "title": "Ylen uudenvuoden konsertti herätti vastakaikua sosiaalisessa mediassa",
+  "summary": "Uudenvuodenaattona suorana lähetetty Ylen Vuosi vaihtuu 2026 -konsertti kirvoitti Jodel-sovelluksessa ristiriitaisia mielipiteitä, erityisesti artistikattauksen räppipainotteisuudesta. Sexmane, Ibe, Ida ja Linda Lampenius esiintyivät lähetyksessä, ja osa katsojista kritisoi esitysten laimeutta ja artistivalintoja, kun taas toiset kiittivät ohjelmaa. Lisäksi Sexmanen lavalla tapahtunut tupakanpoltto herätti voimakasta kritiikkiä mauttomuutena ja huonona mallina nuorille katsojille.",
+  "created_at": "2027-01-01T09:07:07Z",
+  "date": "2027-01-01",
+  "time": "10:00",
+  "published_at": "2027-01-01T10:00:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_09ad3526.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "10:00",
+      "url": "https://high.fi/rd.cfm?rid=975&sid=3293072019&src=rss",
+      "text": "Ylen Vuosi vaihtuu 2026 -konsertti esitettiin suorana lähetyksenä televisiosta uudenvuodenaattona.\nLähetyksessä esiintyivät Sexmane, Ibe, Ida ja Linda Lampenius. Anonyymissä keskustelusovellus Jodelissa on hämmästelty artistikattausta ja räppipainotteisuutta. Mielipiteet jakautuvat, sillä osa kertoi pitävänsä artisteista.\n– Miks nää esiintyjät on näin mitäänsanomattomia? Noita Sexmanen ja Iben biisejä ei edes erottanut toisistaan.\n– Missä kohtaa oli Sexmane? Luulin, että Ibe veti puolen tunnin keikan.\n– Ei hemmetti, Hevisaurus oli illan paras artisti.\n– Suomiräpillä on varmaan omat kuuntelijansa, mut bileitä ne räppääjät ei saa pystyyn. Tuntuu aina, et ihan kuka vaan noista ibeistä, sexmaneista, turisteista tulee näihin uv-bileisiin tai vaikka UMK-finaaliin, niin fiilis laskee heti.\n– Mä rakastan näiden em. musiikkia. Bileet heti pystyssä kotisohvallakin. T. N 51, eräs puolustaa.\n– Täälläkin yks 45 mamma joraili olkkaris ihan täysiä.\n– Huomaa tuolla yleisöstäkin, joka täynnä nuoria, että parempi meno heti kun on laulua eikä räppiä.\n– Okei, saisi olla ehkä vähän menevämpää ja positiivisempaa meininkiä.\n– No, ei paljon laimeammaksi tätä show’ta saisi. Pitäisiköhän jo lopettaa.\nOsa oli mielissään ”vanhasta kunnon musiikista”.\n– Meikämummo tykkää, kun tuli tämmöstä vanhaa kunnon musiikkia niiden ibejen ja muiden jälkeen, en ymmärrä niitä.\n– Tämä oli oikein hyvä setti.\n– Mä en ole mummoa nähnytkään, mutta mun mielestä Linda oli tyylikäs lopetus ja pidin itse kyllä esityksestä.\nSamassa lähetyksessä huomiota herätti Sexmanen tupakanpoltto, josta myös IS uutisoi.\n– Artisti vetää röökiä lavalla Ylen suorassa lähetyksessä, yksi totesi Jodelissa.\n– Hyvää mallia näyttää näille pikkusille, jotka ottavat heti mallia, toinen viittasi artistin nuoriin faneihin.\n– Aika mautonta, kolmas kirjoitti.\n– Poltti tupakkaa ja oli vielä mellakoitsijat tuolla, muuan kommentoija mainitsi Sexmanen tanssiryhmästä Pino-kappaleen aikana.\n– Kamala esitys, viides kertoi mielipiteensä.",
+      "original_title": "Ylen uudenvuoden konsertti kirvoitti kipakkaa palautetta somessa – ”Pitäisiköhän jo lopettaa” (Ilta-Sanomat)",
+      "file": "highfiviihde_2027-01-01_09ad3526.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti sosiaalisessa mediassa esiintyneistä reaktioista ja tapahtumista ilman toimittajan omaa mielipidettä tai tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti sosiaalisessa mediassa esiintyneistä reaktioista ja tapahtumista ilman toimittajan omaa mielipidettä tai tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Yle",
+        "url": "https://en.wikipedia.org/wiki/Yle"
+      },
+      {
+        "title": "Sexmane",
+        "url": "https://en.wikipedia.org/wiki/Sexmane"
+      },
+      {
+        "title": "Jordon Ibe",
+        "url": "https://en.wikipedia.org/wiki/Jordon_Ibe"
+      },
+      {
+        "title": "Ida",
+        "url": "https://en.wikipedia.org/wiki/Ida"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ylen Vuosi vaihtuu 2026 -konsertti esitettiin suorana lähetyksenä televisiosta uudenvuodenaattona.",
+        "Konsertissa esiintyivät Sexmane, Ibe, Ida ja Linda Lampenius.",
+        "Jodel-sovelluksessa on esitetty kritiikkiä artistikattausta ja räppipainotteisuutta kohtaan.",
+        "Sexmane poltti tupakkaa lavalla suoran lähetyksen aikana.",
+        "Ilta-Sanomat on uutisoinut Sexmanen tupakanpoltosta lähetyksessä."
+      ],
+      "queries": [
+        "Ylen Vuosi vaihtuu 2026 konsertti",
+        "Sexmane Ibe Ida Linda Lampenius konsertti",
+        "Jodel kritiikki Vuosi vaihtuu 2026 artistit",
+        "Sexmane tupakointi suora lähetys",
+        "Ilta-Sanomat Sexmane tupakointi lähetys"
+      ],
+      "results": [
+        {
+          "title": "Vuosi vaihtuu perheille 2026 - Yle Areena",
+          "url": "https://areena.yle.fi/1-78796200",
+          "snippet": "Uudenvuoden juhlinnan käynnistää perheiden oma konsertti, jossa lapset ja lapsenmieliset pääsevät tanssimaan Hevisauruksen tahtiin. Juhlakonsertin kruunaa perheen pienemmillekin juhlijoille sopiva pyronäytös."
+        },
+        {
+          "title": "Vuosi vaihtuu 2026 esiintyjät - Lampenius, ibe, Ida, Sexmane",
+          "url": "https://viihdetänään.fi/vuosi-vaihtuu-2026/",
+          "snippet": "Juuri nyt Vuosi vaihtuu Kansalaistorilla - Linda Lampenius, Ida, ibe ja Sexmane esiintyvät Ylen suorassa lähetyksessä Kansalaistorilla 31.12. esiintyvät Linda Lampenius, ibe, Ida, Sexmane ja Hevisaurus. Yle TV1 näyttää konsertin noin klo 22.35-00.15. Aikataulu, juontajat."
+        },
+        {
+          "title": "Vuosi vaihtuu 2026 ohjelmatiedot - Telsu.fi",
+          "url": "https://www.telsu.fi/vuosi-vaihtuu-2026",
+          "snippet": "Vuosi vaihtuu 2026 Uudenvuodenpäivänä pe 1.1.: Illallinen yhdelle klo 11.00 Yle TV1 · Presidentin uudenvuodenpuhe klo 12.00 Yle TV1 · Uudenvuoden konsertti Wienistä klo 12.30 Yle TV1 Kaikki uudenvuoden ohjelmat › 2 aiempaa lähetystä | ei tulevia"
+        },
+        {
+          "title": "Vuosi vaihtuu: Oulu2026",
+          "url": "https://oulu2026.eu/ohjelma/vuosivaihtuu/",
+          "snippet": "Räjähtävää energiaa, tähtiartisteja, säihkettä ja iloa! Nauti ainutlaatuisesta show'sta Ouluhallissa ja Ylen kanavilla 31.12.2025! Liput myy Lippu.fi"
+        },
+        {
+          "title": "Ylen uudenvuoden konsertin artisteja ihmetellään somessa - \"Fiilis ...",
+          "url": "https://www.is.fi/viihde/art-2000012513365.html",
+          "snippet": "Ylen Vuosi vaihtuu 2026 -konsertti esitettiin suorana lähetyksenä televisiosta uudenvuodenaattona. Lähetyksessä esiintyivät Sexmane, Ibe, Ida ja Linda Lampenius. Anonyymissä keskustelusovellus Jodelissa on hämmästelty artistikattausta ja räppipainotteisuutta. Mielipiteet jakautuvat, sillä osa kertoi pitävänsä artisteista."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:**\nLähteet 2 ja 5 tukevat väitteitä konsertin esittämisestä suorana lähetyksenä uudenvuodenaattona sekä esiintyjistä (Sexmane, Ibe, Ida ja Linda Lampenius). Lähde 5 vahvistaa Jodel-keskustelut artistikattauksesta ja räppipainotteisuudesta.\n\n**2. Ristiriidat:**\nEi suoria ristiriitoja, mutta artikkeli ei mainitse Hevisaurusta esiintyjänä, vaikka lähteet 1 ja 2 tekevät niin (artikkelin Jodel-lainauksissa Hevisaurukseen kuitenkin viitataan).\n\n**3. Puuttuvat tiedot:**\nArtikkelista puuttuu tieto konsertin sijainnista (Kansalaistori/Ouluhalli), tarkasta lähetysajasta (klo 22.35–00.15) sekä pyrotekniikasta. Sexmanen tupakanpolttoa tai IS-uutista ei mainita muissa lähteissä.\n\n**4. Lähteiden yhtenevyys:**\nLähteet ovat pääosin yhteneviä esiintyjien ja ajankohdan suhteen. Lähde 4 viittaa Ouluhalliin, kun taas Lähde 2 mainitsee Kansalaistorin, mikä voi viitata eri tapahtumiin tai eri lähetyspaikkoihin samassa kokonaisuudessa.\n\n**5. Yleisarvio:**\nArtikkeli on kohtalaisen luotettava perusasioissa (esiintyjät, lähetysajankohta). Se keskittyy kuitenkin sosiaalisen median mielipiteisiin ja yksityiskohtiin (tupakointi), joita ei voi varmistaa annetuista lähteistä. Artikkeli vaikuttaa olevan kooste Jodel-kommenteista ja IS-uutisesta."
+    }
+  }
+}
