@@ -1,159 +1,159 @@
 {
   "version": 1,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T16:07:09Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:06:31Z",
   "config_hash": "07ff8a0f38e83080",
-  "intro": "Vuosi vaihtuu maailmalla ja talous-, turvallisuus- sekä kulttuuririntamilla tapahtuu merkittäviä muutoksia. Baltian yleisradiot ja Ukraina boikotoivat Wienin uudenvuodenkonserttia, kun taas Suomessa varustaudutaan uusiin lakimuutoksiin ja kiristyviin kansainvälisiin jännitteisiin. Uutisvisailussa testaustasi tietosi päivän keskeisistä tapahtumista!",
+  "intro": "Uudenvuoden vaihde työllisti viranomaisia runsaasti ilotulitteiden vaarallisen käytön vuoksi eri puolilla Suomea ja maailmaa. Digimaailmassa OpenAI joutui myöntämään ChatGPT-sovelluksen virheen, ja poliittisella kentällä Yhdysvaltain kongressi on siirtymässä demokraattien haltuun.",
   "questions": [
     {
       "id": "q1",
-      "article_id": "2026-12-31-baltian-yleisradiot-boikotoivat-wienin",
-      "article_title": "Baltian yleisradiot boikotoivat Wienin uudenvuodenkonserttia venäläisen kapellimestarin vuoksi",
-      "category": "Lifestyle",
-      "question": "Mikä maa tai mitkä maat jättävät lähettämättä Wienin filharmonikkojen uudenvuodenkonsertin venäläisen kapellimestarin vuoksi?",
+      "article_id": "2027-01-01-vuodenvaihde-tyollisti-helsingin-poliisia-noin-460",
+      "article_title": "Vuodenvaihde työllisti Helsingin poliisia noin 460 tehtävällä ja Herttoniemessä takavarikoitiin satoja raketteja",
+      "category": "Viihde",
+      "question": "Kuinka monta tehtävää Helsingin poliisilla oli uudenvuodenaattona ja -yönä?",
       "options": [
-        "Puola, Romania ja Unkari",
-        "Ruotsi, Norja ja Tanska",
-        "Saksa, Ranska ja Iso-Britannia",
-        "Viro, Latvia, Liettua ja Ukraina"
+        "Noin 460 tehtävää",
+        "Noin 660 tehtävää",
+        "Noin 860 tehtävää",
+        "Noin 260 tehtävää"
       ],
-      "answer_index": 3,
-      "explanation": "Viron, Latvian ja Liettuan yleisradioyhtiöt sekä Ukraina päättivät jättää konsertin lähettämättä kapellimestari Tugan Sohijevin vuoksi."
+      "answer_index": 0,
+      "explanation": "Helsingin poliisilla oli uudenvuodenaattona ja -yönä yhteensä noin 460 tehtävää."
     },
     {
       "id": "q2",
-      "article_id": "2026-12-31-ita-suomen-poliisi-valvoo-vuodenvaihteen-juhlintaa-ja",
-      "article_title": "Itä-Suomen poliisi valvoo vuodenvaihteen juhlintaa ja yleistä järjestystä",
-      "category": "Pohjois-Savo",
-      "question": "Mihin Itä-Suomen poliisi keskittää vuodenvaihteen valvonnan pääpainon?",
+      "article_id": "2027-01-01-openai-myontaa-virheen-chatgpt-n-tyopoytasovellus-lahetti",
+      "article_title": "OpenAI myöntää virheen: ChatGPT:n työpöytäsovellus lähetti koodia palvelimelle asetuksista huolimatta",
+      "category": "Viihde",
+      "question": "Milloin OpenAI myönsi ChatGPT:n työpöytäsovelluksen virheen, joka lähetti kooditiedostoja palvelimelle?",
       "options": [
-        "Syrjäseutujen maastoihin",
-        "Taajamiin",
-        "Teollisuusalueille",
-        "Vain rajanäytöksiin"
+        "Keskiviikkona 30. joulukuuta",
+        "Sunnuntaina 3. tammikuuta",
+        "Perjantaina 1. tammikuuta",
+        "Torstaina 31. joulukuuta"
       ],
-      "answer_index": 1,
-      "explanation": "Itä-Suomen poliisi valvoo vuodenvaihteen juhlintaa auto- ja jalkapartioin keskittyen erityisesti taajamiin ja yleisillä paikoilla tapahtuviin kokoontumisiin."
+      "answer_index": 3,
+      "explanation": "OpenAI myönsi virheen torstaina 31. joulukuuta julkaistussa tiedossa."
     },
     {
       "id": "q3",
-      "article_id": "2026-12-31-lakimuutokset-ja-verotusmuutokset-vuoden-2027-alussa",
-      "article_title": "Lakimuutokset ja verotusmuutokset vuoden 2027 alussa",
-      "category": "Kotimaa",
-      "question": "Mihin lukemaan palkansaajan työttömyysvakuutusmaksu laskee vuoden 2027 alussa?",
+      "article_id": "2027-01-01-pohjois-savon-poliisilla-kiireinen-uudenvuodenyo-177",
+      "article_title": "Pohjois-Savon poliisilla kiireinen uudenvuodenyö: 177 tehtävää ja useita kiinniottoja",
+      "category": "Pohjois-Savo",
+      "question": "Kuinka monta tehtävää Itä-Suomen poliisilla oli pelkästään Pohjois-Savossa uudenvuodenyönä?",
       "options": [
-        "0,89 prosenttiin",
-        "1,10 prosenttiin",
-        "0,50 prosenttiin",
-        "0,74 prosenttiin"
+        "353",
+        "77",
+        "253",
+        "177"
       ],
       "answer_index": 3,
-      "explanation": "Vuoden 2027 alussa astuvan muutoksen myötä työttömyysvakuutusmaksu laskee 0,89 prosentista 0,74 prosenttiin."
+      "explanation": "Pohjois-Savossa poliisilla oli uudenvuodenyönä 177 tehtävää osana Itä-Suomen poliisin laajempaa tehtävämäärää."
     },
     {
       "id": "q4",
-      "article_id": "2026-12-31-suomen-perustuslain-yksityiselaman-suojaa-koskeva-pykala",
-      "article_title": "Suomen perustuslain yksityiselämän suojaa koskeva pykälä muuttuu 1. tammikuuta",
-      "category": "Politiikka",
-      "question": "Millä äänin eduskunta hyväksyi perustuslain muutoksen, joka mahdollistaa laajemmat tiedusteluoikeudet?",
+      "article_id": "2027-01-01-venajan-ja-ukrainan-valinen-uudenvuoden-tulitauko-paattyi",
+      "article_title": "Venäjän ja Ukrainan välinen uudenvuoden tulitauko päättyi lukuisiin rikkomuksiin",
+      "category": "Ukraina",
+      "question": "Kuinka monta kertaa Venäjä rikkoi Ukrainan asevoimien mukaan kaksipäiväistä uudenvuoden tulitaukoa?",
       "options": [
-        "172–21",
-        "135–60",
-        "150–45",
-        "190–10"
+        "Lähes 6 000 kertaa",
+        "Lähes 2 000 kertaa",
+        "Lähes 8 000 kertaa",
+        "Lähes 4 000 kertaa"
       ],
       "answer_index": 0,
-      "explanation": "Eduskunta hyväksyi Suomen perustuslain 10. pykälän muutoksen äänin 172–21."
+      "explanation": "Ukrainan asevoimien pääesikunnan mukaan Venäjä rikkoi tulitaukoa lähes 6 000 kertaa."
     },
     {
       "id": "q5",
-      "article_id": "2026-12-31-yhdysvaltojen-ilmaisku-havannaan-kiristaa-suhteita",
-      "article_title": "Yhdysvaltojen ilmaisku Havannaan kiristää suhteita Kuubaan ja aiheuttaa diplomaattista jännitettä",
+      "article_id": "2027-01-01-usa-n-kongressi-siirtyy-demokraattien-hallintaan-3",
+      "article_title": "USA:n kongressi siirtyy demokraattien hallintaan 3. tammikuuta",
       "category": "Ulkomaat",
-      "question": "Mitä kohdetta Yhdysvallat iski rajatulla ilmaisullaan Havannassa?",
+      "question": "Minkä niminen Yhdysvaltain kongressi kokoontuu sunnuntaina 3. tammikuuta?",
       "options": [
-        "Presidentinpalatsia",
-        "Laivatelakkaa",
-        "Öljynjalostamoa",
-        "Kansainvälistä lentokenttää"
+        "120. kongressi",
+        "119. kongressi",
+        "121. kongressi",
+        "118. kongressi"
       ],
-      "answer_index": 1,
-      "explanation": "Yhdysvallat toteutti ilmaiskun Havannan laivatelakkaan tuhotakseen väitettyjä lennokki- ja torpedoarsenaaleja."
+      "answer_index": 0,
+      "explanation": "Yhdysvaltain 120. kongressi kokoontuu sunnuntaina 3. tammikuuta demokraattien ottaessa sen hallintaansa."
     },
     {
       "id": "q6",
-      "article_id": "2026-12-31-vakava-bussionnettomuus-turkissa-vaati-vahintaan-23",
-      "article_title": "Vakava bussionnettomuus Turkissa vaati vähintään 23 kuollutta",
-      "category": "Ulkomaat",
-      "question": "Kuinka korkealta matkabussi syöksyi alas Turkin itäosassa sattuneessa turmassa?",
+      "article_id": "2027-01-01-ilotulitteet-aiheuttivat-vuodenvaihteessa-12-silmavammaa",
+      "article_title": "Ilotulitteet aiheuttivat vuodenvaihteessa 12 silmävammaa, joista suurin osa Husin alueella",
+      "category": "Kotimaa",
+      "question": "Kuinka monta silmävammaa ilotulitteet aiheuttivat vuodenvaihteessa koko Suomessa?",
       "options": [
-        "Noin 150 metriä",
-        "Noin 100 metriä",
-        "Noin 20 metriä",
-        "Noin 50 metriä"
+        "Yhteensä 24 silmävammaa",
+        "Yhteensä 6 silmävammaa",
+        "Yhteensä 18 silmävammaa",
+        "Yhteensä 12 silmävammaa"
       ],
       "answer_index": 3,
-      "explanation": "Matkabussi suistui tieltä ja syöksyi 50 metrin korkeudesta alas Erzurumin maakunnassa."
+      "explanation": "Vuodenvaihteessa ilotulitteet aiheuttivat Suomessa yhteensä 12 silmävammaa, joista suurin osa oli Husin alueella."
     },
     {
       "id": "q7",
-      "article_id": "2026-12-31-iran-varautuu-mahdollisiin-yhdysvaltojen-iskuihin-ja",
-      "article_title": "Iran varautuu mahdollisiin Yhdysvaltojen iskuihin ja öljyn hinta nousi jyrkästi",
-      "category": "Ulkomaat",
-      "question": "Mihin lukemaan Brent-laatuisen öljyn hinta nousi jännitteiden seurauksena?",
+      "article_id": "2027-01-01-poliisi-poisti-yli-sadan-ihmisen-herttoniemen",
+      "article_title": "Poliisi poisti yli sadan ihmisen Herttoniemen rakettikaaoksesta uudenvuodenaattona",
+      "category": "Kotimaa",
+      "question": "Kuinka monta ihmistä poliisi poisti Helsingin Herttoniemestä uudenvuodenaattona?",
       "options": [
-        "Lähelle 90 dollaria tynnyriltä",
-        "Lähelle 60 dollaria tynnyriltä",
-        "Yli 110 dollaria tynnyriltä",
-        "Yli 70 dollaria tynnyriltä"
+        "Noin 80 ihmistä",
+        "Noin 50 ihmistä",
+        "Noin 125 ihmistä",
+        "Noin 200 ihmistä"
       ],
-      "answer_index": 0,
-      "explanation": "Öljyn hinta nousi jyrkästi niin, että Brent-laatu nousi lähelle 90 dollaria tynnyriltä."
+      "answer_index": 2,
+      "explanation": "Helsingin poliisi poisti Herttoniemen rakettikaaoksen alueelta noin 125 ihmistä."
     },
     {
       "id": "q8",
-      "article_id": "2026-12-31-africa2moon-hanke-vie-afrikkalaisia",
-      "article_title": "Africa2Moon-hanke vie afrikkalaisia radioastronomialaitteita Kuuhun etsimään merkkejä älykkäästä elämästä",
+      "article_id": "2027-01-01-liikaunisuus-ja-hypersomnia-voivat-kertoa",
+      "article_title": "Liikaunisuus ja hypersomnia voivat kertoa terveysongelmista",
       "category": "Tiede",
-      "question": "Minne vuodeksi 2029 suunnitellun Africa2Moon-hankkeen ensimmäiset kolme radioastronomialaitetta viedään?",
+      "question": "Mikä seuraavista on Käypä hoito -suositusten mukainen uniaikatavoite 18–64-vuotiaille aikuisille?",
       "options": [
-        "Marsin pinnalle",
-        "Kuun etelänavalle",
-        "Kiertoradalle Maan ympärille",
-        "Venus-luotaimen kyytiin"
+        "10–12 tuntia yössä",
+        "9–11 tuntia yössä",
+        "7–9 tuntia yössä",
+        "5–6 tuntia yössä"
       ],
-      "answer_index": 1,
-      "explanation": "Kiinan avaruusjärjestö CNSA vie hankkeen ensimmäiset kolme instrumenttia Kuun etelänavalle vuonna 2029."
+      "answer_index": 2,
+      "explanation": "Käypä hoito -suositusten mukaan 18–64-vuotiaiden tulisi nukkua 7–9 tuntia yössä."
     },
     {
       "id": "q9",
-      "article_id": "2026-12-31-jyvaskylan-kaupunginjohtaja-kutsuu-keskustan-toimijat",
-      "article_title": "Jyväskylän kaupunginjohtaja kutsuu keskustan toimijat koolle elvyttämään kaupungin palveluita",
-      "category": "Keski-Suomi",
-      "question": "Keitä Jyväskylän kaupunginjohtaja Timo Koivisto aikoo kutsua koolle alkuvuodesta elvyttämään keskustan palveluita?",
+      "article_id": "2027-01-01-kaksi-kuollutta-ilotuliteonnettomuuksissa-saksassa-ja",
+      "article_title": "Kaksi kuollutta ilotuliteonnettomuuksissa Saksassa ja Hollannissa",
+      "category": "Ulkomaat",
+      "question": "Kuinka paljon ilotulitteita takavarikoitiin Groningenissa matkailijoilta, jotka olivat ostaneet niitä Saksasta?",
       "options": [
-        "Keskustan kiinteistönomistajia",
-        "Puolueiden paikallisjohtajia",
-        "Kaikkia kaupungin työntekijöitä",
-        "Paikallisia opiskelijoita"
+        "Yli 600 kiloa",
+        "Yli 100 kiloa",
+        "Yli 1 000 kiloa",
+        "Yli 300 kiloa"
       ],
       "answer_index": 0,
-      "explanation": "Kaupunginjohtaja Timo Koivisto kutsuu keskustan kiinteistönomistajat koolle alkuvuodesta vahvistaakseen yhteistyötä ja palveluiden käyttöä."
+      "explanation": "Groningenissa viranomaiset takavarikkoivat matkailijoilta yli 600 kiloa räjähteitä."
     },
     {
       "id": "q10",
-      "article_id": "2026-12-31-espanjalaisen-iberia-lentoyhtion",
-      "article_title": "Espanjalaisen Iberia-lentoyhtiön matkatavarajärjestelmästä vuoti asiakkaiden henkilö- ja matkustustietoja",
-      "category": "Viihde",
-      "question": "Millä hetkellä espanjalainen Iberia-lentoyhtiö ilmoitti asiakkailleen tietovuodosta, joka koski matkatavarajärjestelmää?",
+      "article_id": "2027-01-01-suomalaiset-eivat-usko-putinin-selitysta-suomeen",
+      "article_title": "Suomalaiset eivät usko Putinin selitystä Suomeen lentäneestä ohjuksesta",
+      "category": "Politiikka",
+      "question": "Kuinka suuri osuus suomalaisista ei uskonut Venäjän presidentti Vladimir Putinin selitystä Suomeen lentäneestä ohjuksesta?",
       "options": [
-        "Jouluaattona",
-        "Tapaninpäivänä",
-        "Uudenvuodenaattona",
-        "Uudenvuodenpäivänä"
+        "Noin 38 prosenttia",
+        "Noin 68 prosenttia",
+        "Noin 84 prosenttia",
+        "Noin 52 prosenttia"
       ],
-      "answer_index": 0,
-      "explanation": "Iberia-lentoyhtiö ilmoitti tietovuodosta ja alkoi lähettää varoituksia asiakkailleen jouluaattona."
+      "answer_index": 1,
+      "explanation": "Ilta-Sanomien ja Taloustutkimuksen kyselyn mukaan 68 prosenttia suomalaisista ei uskonut Putinin selitystä."
     }
   ]
 }

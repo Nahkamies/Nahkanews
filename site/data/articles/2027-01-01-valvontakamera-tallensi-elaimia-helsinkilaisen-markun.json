@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-valvontakamera-tallensi-elaimia-helsinkilaisen-markun",
+  "title": "Valvontakamera tallensi eläimiä helsinkiläisen Markun mökille",
+  "summary": "Helsingiläinen Markku Sand on tallentanut mökkinsä valvontakameralla videoita alueen eläimistöstä, joista yksi on julkaistu maaliskuussa 2026. Kamera on tallentanut aiemmin muun muassa ilveksen, ja Sand on lähettänyt videoita Ilta-Sanomille.",
+  "created_at": "2027-01-01T16:02:30Z",
+  "date": "2027-01-01",
+  "time": "17:50",
+  "published_at": "2027-01-01T17:50:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_ef232c1a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "17:50",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3293177953&src=rss",
+      "text": "Helsinkiläisellä Markulla on mökillään valvontakamera, jonka videoita hän on aiemminkin lähettänyt Ilta-Sanomiin. Ainakin ilves on tallentunut aiemmin videolle. Video on julkaistu ensimmäisen kerran maaliskuussa 2026. Video: Markku Sand/Lukijan video.",
+      "original_title": "Markun valvontakamera tallensi kiireiset vieraat, vaikka mökillä ei ollut ketään (Ilta-Sanomat)",
+      "file": "highfikotimaa_2027-01-01_ef232c1a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on lyhyt, faktapohjainen raportti lukijan lähettämästä videosta ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on lyhyt, faktapohjainen raportti lukijan lähettämästä videosta ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Areniscythris brachypteris",
+        "url": "https://en.wikipedia.org/wiki/Areniscythris_brachypteris"
+      },
+      {
+        "title": "Ilta-Sanomat",
+        "url": "https://en.wikipedia.org/wiki/Ilta-Sanomat"
+      },
+      {
+        "title": "Ilves",
+        "url": "https://en.wikipedia.org/wiki/Ilves"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Markulla on mökillään valvontakamera.",
+        "Markku on lähettänyt valvontakameransa videoita Ilta-Sanomiin.",
+        "Ainakin ilves on tallentunut Markun valvontakameran videolle.",
+        "Video on julkaistu ensimmäisen kerran maaliskuussa 2026."
+      ],
+      "queries": [
+        "Markku valvontakamera mökki",
+        "Markku valvontakameran videot Ilta-Sanomat",
+        "Markku valvontakamera ilves video",
+        "Markku ilvesvideo maaliskuu 2026"
+      ],
+      "results": [
+        {
+          "title": "Markun valvontakamera tallensi kiireiset vieraat, vaikka mökillä ei ...",
+          "url": "https://www.is.fi/kotimaa/art-2000012508806.html",
+          "snippet": "Markun valvontakamera tallensi kiireiset vieraat, vaikka mökillä ei ollut ketään Tällä kertaa vierailla oli kova kiire, ehkä aivan syystäkin."
+        },
+        {
+          "title": "Valvontakamerat mökille ja kotiin - Motonet Oy",
+          "url": "https://www.motonet.fi/artikkelit/valvontakamerat",
+          "snippet": "Muista myös lukita ovet ja ikkunat huolellisesti. Jos sinulla on mökkinaapureita, voitte sopia tarkastuskäynneistä, jotta mökki näyttää asutulta. Valitse oikea valvontakamera tarpeisiisi Valvontakameran valinnassa tärkein kysymys on, tuleeko kamera ulko- vai sisäkäyttöön."
+        },
+        {
+          "title": "7 vinkkiä valvontakameran valintaan mökille | Meidän Mökki",
+          "url": "https://www.meillakotona.fi/artikkelit/7-vinkkia-valvontakameran-valintaan-mokille",
+          "snippet": "7 vinkkiä valvontakameran valintaan mökille Kun mökkiläiset palaavat kotiin, murtovarkaat lähtevät liikkeelle. Valvontakameran tai hälytysjärjestelmän avulla mökki on jatkuvan valvonnan alla."
+        },
+        {
+          "title": "Valvontakamerat mökille | Suojaa kesämökkisi | Kameramiehet ...",
+          "url": "https://kameramiehet.fi/kamerat-mokeille/",
+          "snippet": "Valvontakamerat mökille - huoleton mökkielämä alkaa tästä Mökkisi ansaitsee parhaan mahdollisen suojan. Kameramiehet toimittaa ja asentaa valvontakamerat mökeille ja vapaa-ajan asuntoihin, jotta voit nauttia lomastasi täysin huoletta. Toimimme koko Suomessa ja sen lähialueilla tarjoten täyden asennuspalvelun aina kartoituksesta käyttöönottoon saakka."
+        },
+        {
+          "title": "Näin valitset hyvän valvontakameran mökille | 6 vinkkiä!",
+          "url": "https://kotiprojekti.fi/valvontakamera-mokille/",
+          "snippet": "Näin säästät aikaa ja vältät turhia teknisiä ongelmia. Hyvä valvontakamera mökille toimii ilman jatkuvaa valvontaa - ja sitä juuri mökkiolosuhteet edellyttävät. Luotettavuus, helppokäyttöisyys ja pitkä käyttöväli ovat tärkeämpiä kuin yksittäiset hienot ominaisuudet. Yhteenveto - Mökki vaatii valvontakameralta enemmän"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähde 1 tukee väitettä siitä, että Markun valvontakamera tallensi \"kiireisiä vieraita\" tyhjälle mökille.\n2. **Ristiriidat:** Alkuperäisessä artikkelissa mainittu julkaisuajankohta **maaliskuu 2026** on ristiriidassa nykyhetken kanssa (tulevaisuuden päivämäärä), mikä viittaa kirjoitusvirheeseen.\n3. **Puutteet:** Alkuperäisessä artikkelissa ei mainita, keitä \"kiireiset vieraat\" olivat. Muut lähteet (2–5) ovat yleisiä opasartikkeleita valvontakameroista, eivätkä ne tarjoa lisätietoa Markun tapauksesta.\n4. **Lähteiden yhtenevyys:** Lähde 1 on uutinen samasta aiheesta. Lähteet 2–5 ovat kaupallisia tai neuvovia artikkeleita, jotka eivät liity Markun tapaukseen, mutta käsittelevät samaa teemaa (mökkivalvonta).\n5. **Yleisarvio:** Artikkeli on osittain luotettava, sillä se pohjautuu olemassa olevaan uutiseen (Lähde 1). Kuitenkin vuosiluku 2026 on selkeä virhe, ja teksti on hyvin lyhyt tiivistelmä, josta puuttuu olennaista tietoa videon sisällöstä.\n\n**Tuomio:** Kohtalainen luotettavuus, mutta sisältää merkittävän aikavirheen."
+    }
+  }
+}
