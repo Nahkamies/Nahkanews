@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-venaja-ja-ukraina-raportoivat-vastakkaisista",
+  "title": "Venäjä ja Ukraina raportoivat vastakkaisista tulitaukorikkomuksista uudenvuoden juhlan aikana",
+  "summary": "Venäjän ja Ukrainan välinen uudenvuoden aselepo päättyy tänään kello 23. Ukraina väittää Venäjän rikkoneen tulitaukoa yli 5 700 kertaa, joista noin 4 700 oli drooni-iskuja, ja raportoi kuudesta kuolleesta sekä 15 haavoittuneesta siviilistä. Venäjän puolustusministeriö puolestaan kiistää rikkomukset ja väittää Ukrainan rikkoneen tulitaukoa 4 007 kertaa. Seuraava aselepo on määrä pitää ortodoksisen joulun eli loppiaisen aikaan.",
+  "created_at": "2027-01-01T14:09:42Z",
+  "date": "2027-01-01",
+  "time": "12:00",
+  "published_at": "2027-01-01T12:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_feead11f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "12:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293098894&src=rss",
+      "text": "Tulitauko päättyy tänään kello 23.\nVenäjän uudenvuoden tulitaukorikkomukset ovat surmanneet kuusi siviiliä, väittää Ukrainan armeija. Viidentoista väitetään haavoittuneen.\nKaikkiaan Ukraina oli kirjannut uudenvuodenpäivän aamukahdeksaan mennessä runsaat 5 700 aseleporikkomusta. Niistä noin 4 700 oli ollut drooni-iskuja.\nVenäjän puolustusministeriön mukaan Venäjä on noudattanut tulitaukoa. Sen sijaan Venäjä oli puolestaan laskenut, että Ukraina olisi rikkonut tulitaukoa 4 007 kertaa, kertoi Interfax aamupäivällä.\nVenäjän ja Ukrainan välinen tämänkertainen aselepo on sovittu päättyväksi tänään kello 23.\nSeuraava aselepo on määrä pitää loppiaisen aikaan eli silloin, kun Venäjällä juhlitaan ortodoksisen perinteen mukaista joulua.",
+      "original_title": "Ukraina: Venäjä rikkonut tulitaukoa 5 700 kertaa, Venäjä: Ukraina rikkonut 4 007 kertaa (MTV Uutiset)",
+      "file": "highfiulkomaat_2027-01-01_feead11f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti molempien osapuolten esittämiä lukumääriä ja faktatietoja tulitauon kestosta ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti molempien osapuolten esittämiä lukumääriä ja faktatietoja tulitauon kestosta ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Ukraine",
+        "url": "https://en.wikipedia.org/wiki/Ukraine"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "List of equipment of the Finnish Army",
+        "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Finnish_Army"
+      },
+      {
+        "title": "Pohjanmaa-class corvette",
+        "url": "https://en.wikipedia.org/wiki/Pohjanmaa-class_corvette"
+      },
+      {
+        "title": "Interfax",
+        "url": "https://en.wikipedia.org/wiki/Interfax"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ukrainan armeijan mukaan Venäjän tulitaukorikkomukset ovat surmanneet kuusi siviiliä ja haavoittaneet 15 henkilöä.",
+        "Ukrainan mukaan tulitaukoa on rikottu uudenvuodenpäivän aamukahdeksaan mennessä yli 5 700 kertaa, joista noin 4 700 oli drooni-iskuja.",
+        "Venäjän puolustusministeriön mukaan Ukraina on rikkonut tulitaukoa 4 007 kertaa.",
+        "Venäjän puolustusministeriön mukaan Venäjä on noudattanut tulitaukoa.",
+        "Nykyinen aselepo päättyy kello 23 ja seuraava aselepo on määrä pitää ortodoksisen joulun aikaan."
+      ],
+      "queries": [
+        "Russian ceasefire violations civilian casualties Ukraine",
+        "Ukraine Russia ceasefire violations drone strikes New Year",
+        "Russian Ministry of Defense Ukraine ceasefire violations",
+        "Russia ceasefire compliance claims Ministry of Defense",
+        "Ukraine Russia ceasefire schedule Orthodox Christmas"
+      ],
+      "results": [
+        {
+          "title": "Russia-Ukraine Truce: Kyiv Reports 3,940 Violations and 14 Civilian ...",
+          "url": "https://www.ibtimes.co.uk/ukraine-reports-russian-ceasefire-violations-new-year-truce-1842265",
+          "snippet": "Ukraine's General Staff reported 3,940 alleged Russian ceasefire violations during the first 21 hours of a New Year truce, with three civilians killed and 11 injured."
+        },
+        {
+          "title": "Russia kills six in violation of ceasefire, Ukraine says",
+          "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+          "snippet": "Ukraine says Russia kills six in ceasefire violation as New Year truce comes under attack Read more at straitstimes.com."
+        },
+        {
+          "title": "Civilians killed and wounded as Russia and Ukraine trade ceasefire ...",
+          "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-b2d225c16d8643a3b0d788f915843cb0",
+          "snippet": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides."
+        },
+        {
+          "title": "3 Civilians Killed as Ukraine Reports 3,940 Russian Ceasefire Violations",
+          "url": "https://www.kyivpost.com/post/94306",
+          "snippet": "3 Civilians Killed as Ukraine Reports 3,940 Russian Ceasefire Violations In brief: Russia violated the New Year ceasefire 3,940 times between its start at 11:01 p.m. Kyiv time on Dec. 30 and 8 p.m. on Dec. 31, Ukraine's General Staff said, adding that three civilians were killed and at least 11 wounded. Although Moscow refrained from launching missiles, aerial bombs or large-scale drone ..."
+        },
+        {
+          "title": "Protection of Civilians in Armed Conflict — October 2026",
+          "url": "https://ukraine.un.org/en/326512-protection-civilians-armed-conflict-—-october-2026",
+          "snippet": "Civilian casualties in Kherson region, including Kherson city (6 killed; 105 injured), were lower in October than in previous months. This may be partly linked to the temporary localised cease-fire in the Oleshky area. [¹] The verified figures include 12 civilians killed and 18 injured in territory of Ukraine occupied by the Russian Federation."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 2 tukee väitettä kuuden siviilin kuolemasta. Lähde 3 vahvistaa molempien osapuolten syyttäneen toisiaan tulitaukorikkomuksista.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Ukrainan kirjanneen 5 700 rikkomusta, kun taas lähteet 1 ja 4 ilmoittavat luvuksi 3 940. Myös haavoittuneiden määrä vaihtelee (artikkelissa 15, lähteissä 11).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tarkempi aikajänne rikkomuksille (lähteet 1 ja 4 mainitsevat tarkat kellonajat) sekä tieto siitä, että Venäjä vältti suurten ohjusten ja pommien käytön (lähde 4).\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 4 ovat täysin yhteneväisiä lukujen suhteen. Lähde 2 on yleisluontoisempi, ja lähde 5 käsittelee eri ajankohtaa (lokakuu 2026), joten se ei ole relevantti tämän tapauksen kannalta.\n5. **Yleisarvio:** Artikkeli on **osittain epäluotettava**. Vaikka se tavoittaa tilanteen yleislinjan, sen numeeriset tiedot (rikkomusten määrä) poikkeavat merkittävästi useimmista lähteistä. Lisäksi artikkelin lähde näyttää olevan RSS-syötteen kautta kulkeva uutinen, mikä voi altistaa virheille."
+    }
+  }
+}

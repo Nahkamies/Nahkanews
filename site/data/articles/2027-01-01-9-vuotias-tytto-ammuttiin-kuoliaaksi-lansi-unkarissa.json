@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-9-vuotias-tytto-ammuttiin-kuoliaaksi-lansi-unkarissa",
+  "title": "9-vuotias tyttö ammuttiin kuoliaaksi Länsi-Unkarissa rasististen uhkausten jälkeen",
+  "summary": "56-vuotias mies ampui keskiviikkoiltana 9-vuotiaan tytön kuoliaaksi laittomalla aseella tytön kotona Länsi-Unkarissa. Uhri kuului romaniyhteisöön, ja epäiltyä miestä syytetään sosiaalisessa mediassa julkaistuista rasistisista uhkauksista, joista perhe oli tehnyt ilmoituksen poliisille jo edellisenä päivänä. Mies otettiin kiinni paikan päällä, ja hänen kotoaan takavarikoitiin neljä laitonta asetta sekä runsaasti ammuksia. Unkarin pääministeri Peter Magyar ja presidentti Andras Baka ovat reagoineet tekoon ja vierailleet kylässä, ja Budapestissa järjestetään perjantaina kynttilämuistotilaisuus.",
+  "created_at": "2027-01-01T14:06:47Z",
+  "date": "2027-01-01",
+  "time": "15:00",
+  "published_at": "2027-01-01T15:00:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_bf165794.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "15:00",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293140580&src=rss",
+      "text": "Unkarin pääministeri Peter Magyar kutsuu 9-vuotiaan tytön kuolemaan johtanutta tekoa koko kansan tragediaksi.\nUnkarissa 9-vuotiaan tytön kuolemaan johtanut ampuminen on järkyttänyt laajalti. Mies ampui pienen tytön kuoliaaksi tämän kotona Länsi-Unkarissa.\nPoliisin mukaan 56-vuotias mies meni keskiviikkoiltana naapurinsa taloon ja ampui tytön kuoliaaksi laittomalla asella. Tytön kerrotaan maanneen vanhempiensa välissä katsomassa televisiota.\nPerhe kuului romaniyhteisöön. Romanit on Unkarin suurin etninen vähemmistö, joka on kärsinyt pitkään köyhyydestä ja syrjinnästä.\nMiehen epäillään julkaisseen rasistisia uhkauksia sosiaalisessa mediassa.\nBlikk-lehden mukaan isä piti miestä aloillaan poliisin saapumiseen asti. Mies otettiin kiinni paikan päällä.\nPoliisi on takavarikoinut miehen kodista ainakin neljä laitonta asetta sekä valtavan määrän ammuksia.\nMaan johto reagoi heti\nUnkarin pääministeri Peter Magyar kuvailee tekoa ”käsittämättömäksi” ja kaikkia unkarilaisia koskettavaksi tragediaksi.\nMagyar keskeytti hiihtolomansa Itävallassa ja ajoi kylään. Hänen mukaansa perhe teki poliisille ilmoituksen jo surmaa edeltävänä päivänä sosiaalisessa mediassa julkaistuista ”vihaviesteistä”, joiden lähettäjä oli todennäköisesti epäilty.\nMyös Unkarin presidentti Andras Baka vieraili kylässä torstaiaamuna ja esitti surunvalittelunsa vanhemmille henkilökohtaisesti.\nPerjantaina Budapestissa järjestetään kynttilämuistotilaisuus parlamenttitalon edessä.",
+      "original_title": "Rasistisia uhkauksia ladellut mies ampui 9-vuotiaan tytön kuoliaaksi – teko järkyttää Unkarissa (MTV Uutiset)",
+      "file": "highfiulkomaat_2027-01-01_bf165794.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta rikokksesta ja virallisten tahojen reaktioista neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta rikokksesta ja virallisten tahojen reaktioista neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Péter Magyar",
+        "url": "https://en.wikipedia.org/wiki/P%C3%A9ter_Magyar"
+      },
+      {
+        "title": "András Baka",
+        "url": "https://en.wikipedia.org/wiki/Andr%C3%A1s_Baka"
+      },
+      {
+        "title": "Pantjiti Unkari McKenzie",
+        "url": "https://en.wikipedia.org/wiki/Pantjiti_Unkari_McKenzie"
+      },
+      {
+        "title": "Museum of Art Collections",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_Art_Collections"
+      },
+      {
+        "title": "Blikk",
+        "url": "https://en.wikipedia.org/wiki/Blikk"
+      },
+      {
+        "title": "Budapest",
+        "url": "https://en.wikipedia.org/wiki/Budapest"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "56-vuotias mies ampui 9-vuotiaan tytön kuoliaaksi laittomalla aseella tytön kotona Länsi-Unkarissa keskiviikkoiltana.",
+        "Uhri kuului romaniyhteisöön.",
+        "Poliisi takavarikoi epäillyn kodista vähintään neljä laitonta asetta ja suuren määrän ammuksia.",
+        "Epäilty on julkaissut rasistisia uhkauksia sosiaalisessa mediassa.",
+        "Perhe oli tehnyt poliisille ilmoituksen vihaviesteistä jo surmaa edeltävänä päivänä."
+      ],
+      "queries": [
+        "56-vuotias mies ampui 9-vuotiaan tytön Länsi-Unkari",
+        "Länsi-Unkari 9-vuotiaan tytön murha romaniyhteisö",
+        "Unkari poliisi takavarikoi neljä laitonta asetta",
+        "Unkari rasistiset uhkaukset sosiaalisessa mediassa murha",
+        "Unkari vihaviestien ilmoitus poliisille ennen murhaa"
+      ],
+      "results": [
+        {
+          "title": "Unkarissa järjetön väkivallan teko – mies ampui naapurinsa ...",
+          "url": "https://yle.fi/a/74-20264680",
+          "snippet": "1 day ago · Unkarissa on uudenvuodenaattona järkyttänyt 9-vuotiaan romanitytön raaka murha. 56-vuotias mies ampui eilen keskiviikkona naapurissa asuneen tytön hengiltä länsi-Unkarin Zalaszentbalázsin kylässä. Tyttö makasi tekoaikaan kotonaan vanhempiensa välissä katsomassa televisiota."
+        },
+        {
+          "title": "Rasistisia uhkauksia ladellut mies ampui 9-vuotiaan tytön ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/rasistisia-uhkauksia-ladellut-mies-ampui-9-vuotiaan-tyton-kuoliaaksi-teko-jarkyttaa-unkarissa/9441680",
+          "snippet": "14 hours ago · Unkarissa 9-vuotiaan tytön kuolemaan johtanut ampuminen on järkyttänyt laajalti. Mies ampui pienen tytön kuoliaaksi tämän kotona Länsi-Unkarissa. Poliisin mukaan 56-vuotias mies meni keskiviikkoiltana naapurinsa taloon ja ampui tytön kuoliaaksi laittomalla asella. Tytön kerrotaan maanneen vanhempiensa välissä katsomassa televisiota."
+        },
+        {
+          "title": "Unkari | Mies ampui 9-vuotiaan naapurintytön kuoliaaksi - HS.fi",
+          "url": "https://www.hs.fi/maailma/art-2000012513191.html",
+          "snippet": "1 day ago · Mies ampui 9-vuotiaan naapurintytön kuoliaaksi 56-vuotiaan miehen epäillään ampuneen 9-vuotiaan romanitytön Lounais-Unkarissa Zalaszentbalázsin kylässä. Pääministeri Péter Magyar on vaatinut selvitystä teon mahdollisesta rasistisesta motiivista. Romanit ovat Unkarin suurin vähemmistö."
+        },
+        {
+          "title": "Mies ampui 9-vuotiaan naapurintytön Unkarissa – poliisi ...",
+          "url": "https://www.is.fi/ulkomaat/art-2000012513427.html",
+          "snippet": "14 hours ago · Unkarin poliisi tutkii 9-vuotiaan romanitytön ampumisen mahdollista rasistista motiivia, kertoo maan pääministeri Péter Magyar uutistoimisto AP:n mukaan. 56-vuotias mies käveli naapurinsa kotiin ja ampui epäillysti tyttöä päähän haulikolla keskiviikkona illalla Zalaszentbalázsin kylässä Lounais-Unkarissa."
+        },
+        {
+          "title": "Karmea teko Unkarissa - Mies ampui 9-vuotiaan tytön",
+          "url": "https://www.iltalehti.fi/ulkomaat/a/7edec444-fed3-4c70-9d6d-81734ead2ef9",
+          "snippet": "17 hours ago · Unkaria on järkyttänyt uudenvuodenaattona karmea tapaus, jossa mies ampui kuoliaaksi 9-vuotiaan tytön tämän vanhempien edessä, kertoo uutistoimisto Reuters. Tekijä on 56-vuotias mies, joka Unkarin pääministerin Peter Magyarin mukaan oli kävellyt sisään perheen kotiin ja ampunut ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tukea saavat väittämät:**\nLähteet tukevat tapahtuman ydintä: 56-vuotias mies ampui 9-vuotiaan romanitytön kuoliaaksi tämän kotona Länsi/Lounais-Unkarissa (Zalaszentbalázs) keskiviikkona. Tyttö oli vanhempiensa välissä katsomassa televisiota. Pääministeri Péter Magyar on reagoinut tapaukseen ja rasistinen motiivi on tutkinnan kohteena.\n\n**2. Ristiriidat:**\nArtikkelissa ei ole suoria ristiriitoja lähteiden kanssa, mutta se sisältää yksityiskohtia (kuten presidentti András Bakan vierailu, kynttilämuistotilaisuus ja takavarikoidut aseet), joita annetut katkelmat eivät vahvista tai kumoa.\n\n**3. Puuttuvat tiedot:**\nAlkuperäisestä artikkelista puuttuu tarkka paikkakunta (Zalaszentbalázs) ja tieto siitä, että teko tapahtui uudenvuodenaattona. Lähde 4 mainitsee tarkemmin, että tyttö ammuttiin päähän haulikolla.\n\n**4. Lähteiden yhteneväisyys:**\nLähteet ovat keskenään hyvin yhteneviä perusfaktojen (ikä, roolit, sijainti, motiivin epäily) suhteen.\n\n**5. Yleisarvio:**\nArtikkeli on **luotettava**. Se seuraa muiden lähteiden antamaa faktalinjaa. Se on yksityiskohtaisempi kuin katkelmat, mutta tiedot vaikuttavat johdonmukaisilta ja ne on viitattu tunnettuihin lähteisiin (kuten Blikk)."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-gta-6-pelaajat-epailevat-majoituspalvelun-poistamista",
+  "title": "GTA 6 -pelaajat epäilevät majoituspalvelun poistamista pelistä",
+  "summary": "GTA 6 -pelaajat uskovat Rockstarin poistaneen pelistä ominaisuuden, jonka avulla päähenkilöt Jason ja Lucia olisivat voineet vuokrata majapaikkoja Leonidan osavaltiosta. Epäilyt perustuvat pelimaailmasta löytyneeseen CribCrash-nimiseen Airbnb-parodiaan ja sisustettuihin huoneistoihin, joissa ei kuitenkaan voi yöpyä. Tällä hetkellä ajan kuluttaminen vaatii palaamista kotiin, mikä on haastavaa syrjäisillä alueilla. Osa yhteisöstä arvelee kuitenkin, että kyseiset kohteet on varattu myöhemmin julkaistavaan GTA Onlineen tukikohdiksi.",
+  "created_at": "2027-01-01T14:03:57Z",
+  "date": "2027-01-01",
+  "time": "15:44",
+  "published_at": "2027-01-01T15:44:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2027-01-01_2d7fc3ba.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2027-01-01",
+      "time": "15:44",
+      "url": "https://high.fi/rd.cfm?rid=995&sid=3293150384&src=rss",
+      "text": "GTA 6:ssa olisi voinut olla oma ”Airbnb”\nRockstar saattoi suunnitella GTA 6:een pelin omaa versiota Airbnb:stä.\nGTA 6 -pelaajat epäilevät Dexerton mukaan Rockstarin poistaneen pelistä ominaisuuden, jonka avulla Jason ja Lucia olisivat voineet vuokrata majapaikkoja eri puolilta Leonidan osavaltiota. Epäilykset heräsivät, kun pelaajat löysivät pelimaailmasta CribCrash-nimisen palvelun, joka vaikuttaa olevan parodia Airbnb:stä.\nYksi löydetyistä kohteista sijaitsee Little Cubassa. Rakennuksissa on sisustettuja huoneistoja ja sänkyjä, mutta niissä ei voi kuitenkaan yöpyä. Redditissä julkaistussa, sittemmin poistetussa keskustelussa pelaaja arveli, että kohteet olisivat alun perin toimineet vuokrattavina asumuksina, joihin voisi pysähtyä nukkumaan matkan varrella.\nTällä hetkellä pelissä ajan kuluttaminen ja nukkuminen edellyttävät palaamista aktiiviseen senhetkiseen kotiin. Tämä voi olla hankalaa etenkin syrjäisemmillä alueilla liikuttaessa. Monet pelaajat ovatkin toivoneet mahdollisuutta hyödyntää pelissä jo valmiiksi esiintyviä hotelleja ja motelleja.\nKaikki eivät kuitenkaan usko CribCrashin liittyvän poistettuun yksinpelisisältöön. Osa pelaajista arvelee, että kohteet saattavat olla tarkoitettu GTA Onlineen, jossa niistä voisi myöhemmin tulla vuokrattavia tai ostettavia tukikohtia.",
+      "original_title": "GTA 6:ssa olisi voinut olla oma ”Airbnb” (Muropaketti / Pelit)",
+      "file": "highfilifestyle_2027-01-01_2d7fc3ba.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti pelaajayhteisön havainnoista ja spekulaatioista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti pelaajayhteisön havainnoista ja spekulaatioista ilman kirjoittajan omaa mielipidettä tai syvällistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Grand Theft Auto VI",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+      },
+      {
+        "title": "Rockstar Games",
+        "url": "https://en.wikipedia.org/wiki/Rockstar_Games"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pelimaailmasta on löytynyt CribCrash-niminen palvelu, joka vaikuttaa Airbnb-parodialta.",
+        "Little Cubassa on rakennuksia, joissa on sisustettuja huoneistoja ja sänkyjä, mutta joissa ei voi yöpyä.",
+        "Pelissä ajan kuluttaminen ja nukkuminen edellyttävät tällä hetkellä palaamista aktiiviseen kotiin.",
+        "Redditissä on julkaistu (ja myöhemmin poistettu) keskustelu, jossa pelaaja arveli CribCrash-kohteiden olleen alun perin vuokrattavia asumuksia.",
+        "Osa pelaajista arvelee, että CribCrash-kohteet on tarkoitettu GTA Onlineen."
+      ],
+      "queries": [
+        "CribCrash service game",
+        "Little Cuba non-stayable furnished apartments",
+        "game sleep mechanic active home requirement",
+        "Reddit CribCrash rentable housing discussion",
+        "CribCrash GTA Online theory"
+      ],
+      "results": [
+        {
+          "title": "Players discover hidden GTA 6 CribCrash Airbnb safehouses ...",
+          "url": "https://khelnow.com/gaming/gta-6-cribcrash-airbnb-safehouses-202612",
+          "snippet": "3 days ago · CribCrash is a fictional Airbnb-style service discovered in GTA 6. Several enterable and fully furnished properties carrying the name have been found across the map."
+        },
+        {
+          "title": "GTA 6 May Have Cut a Safehouse Rental Feature - Game Rant",
+          "url": "https://gamerant.com/gta-6-cut-safehouse-rental-feature/",
+          "snippet": "3 days ago · In a recent post on Reddit, LastLightthe24 shared a screenshot of what appears to be GTA 6 ’s very own parody of Airbnb, aptly named CribCrash."
+        },
+        {
+          "title": "GTA 6 Has an Airbnb-Style Service Called CribCrash, but ...",
+          "url": "https://vgtimes.com/gaming-news/178903-gta-6-has-furnished-cribcrash-homes-but-players-cant-rent-them.html",
+          "snippet": "Players have discovered several properties branded CribCrash in Grand Theft Auto 6, raising questions about a possible house-rental feature. The locations appear to be fully furnished and even contain beds, but there is currently no way to rent them."
+        },
+        {
+          "title": "GTA 6 players think Airbnb feature was scrapped after finding ...",
+          "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+          "snippet": "4 days ago · For now, there’s no evidence confirming that a room rental system was actually removed. CribCrash could simply be another example of Rockstar poking fun at a real-world business."
+        },
+        {
+          "title": "GTA 6 Players Discover Abandoned Airbnb-Style ... - Beebom",
+          "url": "https://beebom.com/gta-6-players-discover-abandoned-airbnb-style-locations/",
+          "snippet": "4 days ago · GTA 6 players have discovered fully furnished Cribcrash properties across Leonida, sparking speculation about an unused Airbnb-style feature."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n**1. Tuetut väittämät:** Lähteet tukevat väitteitä CribCrash-nimisestä Airbnb-parodiasta, täysin kalustetuista huoneistoista Leonidan alueella sekä pelaajien spekulaatioita mahdollisesta poistetusta vuokrausominaisuudesta.\n\n**2. Ristiriidat:** Merkittävin ristiriita on artikkelin perusasetelma: se kirjoittaa GTA 6:sta ikään kuin peli olisi jo julkaistu ja pelattavissa (\"pelaajat löysivät\", \"tällä hetkellä pelissä...\"). Kaikki lähteet viittaavat kuitenkin vuotoihin tai spekulaatioihin, eikä peli ole vielä julkaistu.\n\n**3. Puuttuvat tiedot:** Alkuperäinen artikkeli ei mainitse, ettei todisteita ominaisuuden poistamisesta ole (Lähde 4), vaan esittää asian vahvemmin faktana.\n\n**4. Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kaikki raportoivat pelaajien löytämistä viitteistä ja siitä seuraavasta spekulaatiosta.\n\n**5. Yleisarvio:** Artikkeli on **erittäin epäluotettava**. Se esittää spekulaatiot ja vuodot tosiasioina ja antaa ymmärtää, että peli on jo julkaistu ja pelattavissa, mikä on täysin virheellistä. Artikkeli on kirjoitettu harhaanjohtavalla tavalla."
+    }
+  }
+}
