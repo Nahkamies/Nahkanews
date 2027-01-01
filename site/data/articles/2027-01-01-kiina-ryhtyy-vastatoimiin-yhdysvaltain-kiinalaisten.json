@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-kiina-ryhtyy-vastatoimiin-yhdysvaltain-kiinalaisten",
+  "title": "Kiina ryhtyy vastatoimiin Yhdysvaltain kiinalaisten autojen myyntikielon jälkeen",
+  "summary": "Yhdysvaltain presidentti Donald Trump on allekirjoittanut lain, joka kieltää kiinalaisten autojen myynnin maassa vähintään vuoteen 2042 saakka. Kiinan kauppaministeriö on vastustanut päätöstä jyrkästi ja ilmoittanut aikovansa ryhtyä päättäväisiin vastatoimiin suvereniteettinsa, turvallisuutensa ja kehityksensä turvaamiseksi. Tarkempia tietoja vastatoimista Kiina kertoo myöhemmin.",
+  "created_at": "2027-01-01T05:02:36Z",
+  "date": "2027-01-01",
+  "time": "06:40",
+  "published_at": "2027-01-01T06:40:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2027-01-01_9caf5c2e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2027-01-01",
+      "time": "06:40",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3293026502&src=rss",
+      "text": "Kiina aikoo ryhtyä vastatoimiin Yhdysvaltain lakia vastaan, joka kieltää kiinalaisten autojen myynnin. Asiasta kertoi Kiinan kauppaministeriön tiedottaja.\nYhdysvaltain presidentti Donald Trump allekirjoitti tällä viikolla lain, joka kieltää kiinalaisten autojen myynnin ainakin vuoteen 2042 saakka.\nKiina sanoo vastustavansa lakia jyrkästi ja aikovansa ryhtyä päättäväisesti vastatoimiin turvatakseen maan suvereniteetin, turvallisuuden ja kehityksen.\nKiinan kauppaministeriön tiedottajan mukaan maa kertoo vastatoimista aikanaan.\nLähde: Reuters",
+      "original_title": "USA:n autokielto: Kiina ryhtyy vastatoimiin (Yle)",
+      "file": "highfipolitiikka_2027-01-01_9caf5c2e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi suoraan tapahtuneesta sekä virallisista kannanotoista ilman tulkintaa tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi suoraan tapahtuneesta sekä virallisista kannanotoista ilman tulkintaa tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Marla Sokoloff",
+        "url": "https://en.wikipedia.org/wiki/Marla_Sokoloff"
+      },
+      {
+        "title": "Arctic Security Cutter program",
+        "url": "https://en.wikipedia.org/wiki/Arctic_Security_Cutter_program"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvaltain presidentti Donald Trump allekirjoitti lain, joka kieltää kiinalaisten autojen myynnin ainakin vuoteen 2042 saakka.",
+        "Kiina aikoo ryhtyä vastatoimiin Yhdysvaltain kyseistä lakia vastaan.",
+        "Kiinan kauppaministeriön tiedottaja on vahvistanut Kiinan aikeet ryhtyä vastatoimiin."
+      ],
+      "queries": [
+        "Donald Trump law ban Chinese cars 2042",
+        "China response US ban Chinese cars",
+        "China Ministry of Commerce US car ban response"
+      ],
+      "results": [
+        {
+          "title": "Chinese car ban: Trump signs bill to banish cheap vehicles ...",
+          "url": "https://www.usatoday.com/story/cars/technology/2026/12/31/trump-signs-chinese-car-ban/93435987007/",
+          "snippet": "4 hours ago · President Trump signed a bipartisan bill banning the sale of Chinese cars and connected vehicle technologies in the U.S. until 2042. Supporters of the ban cite concerns over national security ..."
+        },
+        {
+          "title": "Trump signs bill banning Chinese automobiles from US | AP News",
+          "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+          "snippet": "15 hours ago · President Donald Trump has signed a bill into law that will ban Chinese vehicles from the United States for at least 15 years."
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042Trump signs legislation banning Chinese cars through 2042Congress passes Chinese car ban through 2042, sends bill to TrumpTrump Signs Bill Banning Chinese Cars From the U.S. for Next ...Trump signs law banning Chinese cars from US for ",
+          "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/",
+          "snippet": "2 hours ago · President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after US lawmakers sounded the alarm on national security and job concerns, a White House official ... 12 hours ago · President Trump signed a bill Wednesday that would ban Chinese cars through at least 2042, after receiving bipartisan support in Congress to help the U.S. auto industry and protect national securit… Dec 17, 2026 · Lawmakers in the House of Representatives voted Thursday,"
+        },
+        {
+          "title": "Trump signs legislation banning Chinese cars through 2042Congress passes Chinese car ban through 2042, sends bill to TrumpTrump Signs Bill Banning Chinese Cars From the U.S. for Next ...Trump signs law banning Chinese cars from US for 15 years ...",
+          "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+          "snippet": "12 hours ago · President Trump signed a bill Wednesday that would ban Chinese cars through at least 2042, after receiving bipartisan support in Congress to help the U.S. auto industry and protect national securit… Dec 17, 2026 · Lawmakers in the House of Representatives voted Thursday, Dec. 17, to ban the sale of cheap Chinese cars in the United States for 15 years, sending the measure to President Donald Trump... 18 hours ago · President Trump on Wednesday signed legislation to ban the import, "
+        },
+        {
+          "title": "Congress passes Chinese car ban through 2042, sends bill to Trump",
+          "url": "https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/",
+          "snippet": "Dec 17, 2026 · Lawmakers in the House of Representatives voted Thursday, Dec. 17, to ban the sale of cheap Chinese cars in the United States for 15 years, sending the measure to President Donald Trump..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että presidentti Trump on allekirjoittanut lain, joka kieltää kiinalaisten autojen myynnin Yhdysvalloissa vähintään vuoteen 2042 asti.\n2. **Ristiriidat:** Mitään suoria ristiriitoja ei löytynyt.\n3. **Puutteet:** Alkuperäinen artikkeli ei mainitse kiellon taustalla olevia syitä, kuten kansallista turvallisuutta, tietoturvaa (connected vehicle technologies) tai Yhdysvaltain autoteollisuuden suojelemista, joita kaikki muut lähteet korostavat. Myöskään lain bipartisan-luonnetta (molemmat puolueet tukivat) ei mainita.\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään erittäin yhteneviä. Ne vahvistavat kaikki kiellon keston (15 vuotta / vuoteen 2042) ja Trumpin allekirjoituksen.\n5. **Yleisarvio:** Alkuperäinen artikkeli on luotettava perusfaktojen osalta, mutta se on hyvin tiivistetty. Se keskittyy Kiinan reaktioon, kun taas muut lähteet painottavat Yhdysvaltain sisäisiä perusteluja. Huomioitavaa on, että lähteissä mainittu päivämäärä (joulukuu 2026) viittaa tulevaisuuteen, mikä voi viitata joko simulointiin tai virheeseen lähdemateriaalissa, mutta artikkelien välisessä vertailussa tiedot täsmäävät."
+    }
+  }
+}

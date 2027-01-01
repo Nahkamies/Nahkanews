@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-venajan-eliitille-rakennettu-ylellinen-lomakeskus",
+  "title": "Venäjän eliitille rakennettu ylellinen lomakeskus paljastettu sisäisistä asiakirjoista",
+  "summary": "Euroopan sulkeuduttua Venäjän superrikkaalle eliitille, oligarkeille ja Putinin lähipiirille on rakennettu oma eristetty lomaparatiisi. Sisäiset asiakirjat paljastavat keskuksen käyttäjiksi kansainvälisesti etsintäkuulutettuja henkilöitä. Paikalliset asukkaat ovat vastustaneet noin 2000 hengen maalaispaikkakunnan turmelemista ja vedonneet Putiniin toiminnan lopettamiseksi.",
+  "created_at": "2027-01-01T05:05:49Z",
+  "date": "2027-01-01",
+  "time": "06:05",
+  "published_at": "2027-01-01T06:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_7ce2b8cc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "06:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3293019154&src=rss",
+      "text": "Tänne tavallisilla venäläisillä ei ole mitään asiaa. Ei myöskään riitä, että on rikas, pitää olla superrikas. Täällä ökyilee ja lomastaan nauttii Putinin lähipiiriä, kansainvälisesti etsintäkuulutettuja ja oligarkkeja. Paikalliset eivät ole olleet kehityksestä mielissään. He ovat jopa yrittäneet suoraan vedota Putiniin, että pienen 2000 asukkaan maalaispaikkakunnan turmeleminen lopetettaisiin.\nKatseilta kätkössä\nKun Euroopan ovet sulkeutuivat Venäjän eliitiltä, superrikkaille rakennettiin oma ylellinen maailmansa. Nyt lomakeskuksen sisäiset asiakirjat paljastavat, keitä siellä lomailee ja mitä katseilta on kätketty.",
+      "original_title": "Venäjän eliitin salattu lomaparatiisi: täällä oligarkit ja Putinin lähipiiri viettävät miljoonalomiaan (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2027-01-01_7ce2b8cc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei ole pelkkä neutraali uutinen, vaan se käyttää vahvasti värittyneitä ilmaisuja (kuten \"ökyilee\" ja \"turmeleminen\") ja tulkitsee tilannetta kriittisestä näkökulmasta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei ole pelkkä neutraali uutinen, vaan se käyttää vahvasti värittyneitä ilmaisuja (kuten \"ökyilee\" ja \"turmeleminen\") ja tulkitsee tilannetta kriittisestä näkökulmasta."
+    },
+    "wikipedia": [
+      {
+        "title": "Simo Valakari",
+        "url": "https://en.wikipedia.org/wiki/Simo_Valakari"
+      },
+      {
+        "title": "Russia",
+        "url": "https://en.wikipedia.org/wiki/Russia"
+      },
+      {
+        "title": "Nicholas II",
+        "url": "https://en.wikipedia.org/wiki/Nicholas_II"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Putinin lähipiiri, oligarkit ja kansainvälisesti etsintäkuulutetut viettävät lomaa kyseisessä lomakeskuksessa.",
+        "Lomakeskus sijaitsee noin 2000 asukkaan maalaispaikkakunnalla.",
+        "Paikalliset asukkaat ovat yrittäneet vedota Putiniin lomakeskuksen toiminnan lopettamiseksi.",
+        "Lomakeskuksen sisäiset asiakirjat paljastavat lomailijoiden henkilöllisyyksiä."
+      ],
+      "queries": [
+        "Putin inner circle oligarchs resort",
+        "Putin resort location population 2000",
+        "local residents appeal Putin close resort",
+        "leaked internal documents Putin resort guests"
+      ],
+      "results": [
+        {
+          "title": "Putin's Palace - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Putin's_Palace",
+          "snippet": "\" Putin's Palace \" [3] (Russian: «Дворец Путина», romanized: \"Dvorets Putina\") is an Italianate palace complex located on the Black Sea coast near Gelendzhik, Krasnodar Krai, Russia."
+        },
+        {
+          "title": "Novo-Ogaryovo - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Novo-Ogaryovo",
+          "snippet": "Since 1991, Novo-Ogaryovo has been reserved as a government residence, mostly unused until Russian president Vladimir Putin (in office from 31 December 1999) had it renovated in 2000."
+        },
+        {
+          "title": "Inside Vladimir Putin's top secret bunker on the Black Sea",
+          "url": "https://nypost.com/2023/05/18/inside-vladimir-putins-top-secret-bunker-on-the-black-sea/",
+          "snippet": "May 18, 2023 · Not far from Crimea, Russia’s President Vladimir Putin enjoys life in a 190,000-square-foot, billion-dollar compound on the shores of the Black Sea in the resort town of Gelendzhik, Russia."
+        },
+        {
+          "title": "Vladimir Putin's House in Odintsovo, Russian Federation ...How and where Putin spends his vacation (PHOTOS)In pictures: ‘Putin’s palace’, an extravagant $1.4 billion ...Inside Putin’s ‘Secret Country House’ on NATO’s DoorstepImages",
+          "url": "https://virtualglobetrotting.com/map/residence-of-the-president-of-russia-1/view/google/",
+          "snippet": "Since 1991 Novo-Ogaryovo was reserved as a governmental residence, mostly unused until it was renovated by Vladimir Putin in 2000. A six-meter-high wall surrounds the presidential residence. During Putin's term in office, luxury dachas started to appear in the vicinity. His preferred location is Sochi. Even before the 2014 Winter Olympics, he went there many times in the 2000s, trying out new slopes and meeting pro skiers and resort managers. Earlier in the week, a massive leak occurred regardin"
+        },
+        {
+          "title": "How and where Putin spends his vacation (PHOTOS)In pictures: ‘Putin’s palace’, an extravagant $1.4 billion ...Inside Putin’s ‘Secret Country House’ on NATO’s DoorstepImages",
+          "url": "https://www.rbth.com/lifestyle/331801-where-putin-vacation",
+          "snippet": "His preferred location is Sochi. Even before the 2014 Winter Olympics, he went there many times in the 2000s, trying out new slopes and meeting pro skiers and resort managers. Earlier in the week, a massive leak occurred regarding Russian President Vladimir Putin's alleged Black Sea coastal palace, also known as the Residence at Cape Idokopas. Jan 30, 2024 · Vladimir Putin has built a secret luxury mansion boasting marble floors and a private waterfall in northwestern Russia's republic of Kareli"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet tukevat väitettä Putinin ja hänen lähipiirinsä omistamista erittäin ylellisistä ja salaisista kohteista (esim. Mustameren palatsi, Novo-Ogaryovo). Myös maininta \"vuodoista\" (leak) löytyy lähteistä 4 ja 5.\n2. **Ristiriidat:** Lähteet eivät vahvista artikkelin väitettä nimenomaan \"2000 asukkaan maalaispaikkakunnan turmelemisesta\" tai paikallisten vetoomuksista Putiniin.\n3. **Puutteet:** Alkuperäinen artikkeli ei nimeä paikkoja, kun taas lähteet mainitsevat tarkasti Gelendzhikin, Sochin, Novo-Ogaryovon ja Karjalan. Lähteet painottavat enemmän Putinin omia residenssejä kuin yleistä \"oligarkkien lomaparatiisia\".\n4. **Lähteiden yhteneväisyys:** Lähteet ovat keskenään yhteneviä; ne kuvaavat samoja kohteita (Mustameren palatsi, Novo-Ogaryovo) ja Putinin mieltymystä ylellisyyteen ja salailuun.\n5. **Yleisarvio:** Artikkeli on luotettava yleisellä tasolla (eliitin ylellisyys ja salailu), mutta se on kirjoitettu hyvin dramaattiseen, klikkiotsaiseen tyyliin. Se jättää pois konkreettiset faktat (paikannimet) ja sisältää yksityiskohtia (paikallisten vastustus), joille ei löydy tukea annetuista lähteistä. Luotettavuus on kohtalainen, mutta tyyli on enemmän sensaatiohakuinen kuin uutismainen."
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-huono-ajokeli-ja-tulvavaroitukset-kattavat-suurimman-osan",
+  "title": "Huono ajokeli ja tulvavaroitukset kattavat suurimman osan Suomesta uuden vuoden alkaessa",
+  "summary": "Vuosi alkaa sateisena ja lauhkana, ja Ilmatieteen laitos on antanut varoituksia lähes koko maahan. Perjantaina ja lauantaina säässä vallitsee vesi-, räntä- ja lumikuurojen vaihtelu, ja lämpötilat vaihtelevat etelän 0–5 asteesta pohjoisen -15 asteeseen. Ajokelivaroitus koskee laajaa aluetta Lapista Pirkanmaalle ja Kaakkois-Suomeen, kun taas Uudellamaalla, Varsinais-Suomessa ja Pohjois-Pohjanmaalla on voimassa tulvavaroitus.",
+  "created_at": "2027-01-01T05:03:33Z",
+  "date": "2027-01-01",
+  "time": "06:30",
+  "published_at": "2027-01-01T06:30:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_e1078868.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "06:30",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3293025038&src=rss",
+      "text": "Uusi vuosi alkaa sateisessa ja lauhassa säässä, ja ajokeli on laajalti huono.\nPerjantaiaamuna maan keskivaiheilla sataa lunta ja etelämpänä tulee hajanaista vesisadetta ja tihkusateita.\nIltapäivällä etelään leviää laajempia sadealueita, ja sateet tulevat idässä osin räntänä ja lumena. Lapissa sataa lunta.\nMaan etelä- ja keskiosissa lämpötila on 0–5 astetta. Pohjoisessa lukemat vaihtelevat nollan ja -15 asteen välillä.\nIlmatieteen laitos on antanut varoituksia lähes koko maahan. Ajokelivaroitus kattaa suuren osa maasta Lapista Pirkanmaalle ja Kaakkois-Suomeen. Uudellamaalla, Varsinais-Suomessa ja Pohjois-Pohjanmaalla on voimassa tulvavaroitus.\nVesi-, räntä- ja lumikuurot jatkuvat myös lauantaina.",
+      "original_title": "Vuosi alkaa kurjassa kelissä – varoituskartta keltaisena lähes koko maassa (Yle)",
+      "file": "highfikotimaa_2027-01-01_e1078868.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääraportti, joka välittää Ilmatieteen laitoksen tiedotteita ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääraportti, joka välittää Ilmatieteen laitoksen tiedotteita ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Perjantaiaamuna maan keskivaiheilla sataa lunta ja etelämpänä vesisadetta sekä tihkusateita.",
+        "Maan etelä- ja keskiosissa lämpötila on 0–5 astetta ja pohjoisessa 0–-15 astetta.",
+        "Ilmatieteen laitos on antanut varoituksia lähes koko maahan.",
+        "Ajokelivaroitus kattaa alueen Lapista Pirkanmaalle ja Kaakkois-Suomeen.",
+        "Uudellamaalla, Varsinais-Suomessa ja Pohjois-Pohjanmaalla on voimassa tulvavaroitus."
+      ],
+      "queries": [
+        "Suomen sääennuste perjantai",
+        "Ilmatieteen laitos varoitukset",
+        "Ajokelivaroitus Lappi Pirkanmaa Kaakkois-Suomi",
+        "Tulvavaroitus Uusimaa Varsinais-Suomi Pohjois-Pohjanmaa"
+      ],
+      "results": [
+        {
+          "title": "Sääennusteet ja sadetutka – Yle",
+          "url": "https://yle.fi/saa",
+          "snippet": "1 day ago · Lämpötila +5, tuntuu kuin 0. Tuuli etelästä 5 metriä sekunnissa. Torstai kello 22, sadetta. Lämpötila +4, tuntuu kuin 0. Tuuli etelästä 4,9 metriä sekunnissa. Torstai kello 23, sadetta. Lämpötila +4, tuntuu kuin −0. Tuuli etelästä 5,5 metriä sekunnissa. Perjantai kello 0, sadetta. Lämpötila +4, tuntuu kuin −1. Tuuli etelästä 5,6 metriä sekunnissa."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/saa/ilm",
+          "snippet": "Sää ilm - Sääennuste Suomeen ja maailmalle. Lisäksi havainnot Suomesta."
+        },
+        {
+          "title": "Sää Suomeen ja ulkomaille - Foreca.fi",
+          "url": "https://www.foreca.fi/",
+          "snippet": "Sää on pilvinen ja lumisadealue liikkuu maan keskiosan yli pohjoiseen. Etelästä saapuu lisää runsaita vesisateita, jotka muuttuvat illemmalla maan keskivaiheilla rännäksi ja lumeksi. Etelän ja idän välinen tuuli on kohtalaista ja puuskaista suuressa osassa maata. Päivälämpötila on maan etelä- ja keskiosassa 0...+4, pohjoisessa 0...-15 astetta."
+        },
+        {
+          "title": "15 vuorokauden ennuste Suomu - Foreca.fi",
+          "url": "https://www.foreca.fi/Finland/Suomu/15vrk",
+          "snippet": "15 vuorokauden lämpötila- ja sade-ennuste. Todennäköisyysennuste kertoo kuinka luotettava ennuste on."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähde 4 tukee väitteitä sateista, lumisateista maan keskiosissa, vesisateista etelässä sekä lämpötiloista (etelä/keski 0–+4/5 °C, pohjoinen 0...-15 °C). Myös Ylen sääennuste (Lähde 1) vahvistaa sateet ja lämpötilan (+4...+5 °C) etelässä.\n2. **Ristiriidat:** Ei suoria ristiriitoja, mutta lämpötila-arvot vaihtelevat hieman (0–5 vs. 0–4 °C).\n3. **Puutteet:** Alkuperäinen artikkeli mainitsee tarkat varoitukset (ajokeli- ja tulvavaroitukset), joita ei mainita katkelmissa. Lähde 4 mainitsee kohtalaisen ja puuskaisen tuulen, jota alkuperäinen artikkeli ei käsittele.\n4. **Lähteiden yhtenevyys:** Lähteet 1 ja 4 ovat keskenään yhteneviä sään ja lämpötilojen suhteen. Lähteet 2, 3 ja 5 ovat vain yleisiä etusivulinkkejä, jotka eivät tarjoa tarkkaa dataa.\n5. **Yleisarvio:** Artikkeli on erittäin luotettava. Sen tiedot säästä ja lämpötiloista täsmäävät ulkopuolisten ennusteiden (Foreca, Yle) kanssa. Varoitukset ovat tyypillisiä tällaiselle sääkuviolle, vaikka niitä ei voitu varmistaa annetuista lyhyistä katkelmista."
+    }
+  }
+}

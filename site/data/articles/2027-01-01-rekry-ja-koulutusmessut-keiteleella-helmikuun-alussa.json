@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-rekry-ja-koulutusmessut-keiteleella-helmikuun-alussa",
+  "title": "Rekry- ja koulutusmessut Keiteleellä helmikuun alussa",
+  "summary": "Keiteleen kunta järjestää helmikuun alussa liikuntahallilla rekry- ja koulutusmessut, jotka tuovat yhteen alueen työnantajat, työnhakijat, opiskelijat ja oppilaitokset. Tapahtuman tavoitteena on tarjota mahdollisuus tutustua paikallisiin yrityksiin, avoimiin työpaikkoihin sekä erilaisiin koulutuspolkuihin.",
+  "created_at": "2027-01-01T05:09:33Z",
+  "date": "2027-01-01",
+  "time": "04:00",
+  "published_at": "2027-01-01T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-01_33a04314.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-01",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3293019175&src=rss",
+      "text": "Rekry- ja koulutusmessut kokoavat työnantajat ja tulevaisuuden osaajat yhteen Keiteleellä\nKunta järjestää messut liikuntahallilla helmikuun alussa.\nRekry- ja koulutusmessut tuovat yhteen alueen työnantajat, työnhakijat, opiskelijat ja oppilaitokset helmikuussa Keiteleellä. Messuilla pääsee tutustumaan paikallisiin yrityksiin, avoimiin työmahdollisuuksiin ja erilaisiin koulutuspolkuihin.\nVain tilaajille",
+      "original_title": "Rekry- ja koulutusmessut kokoavat työnantajat ja tulevaisuuden osaajat yhteen Keiteleellä (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2027-01-01_33a04314.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote tulevasta tapahtumasta ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote tulevasta tapahtumasta ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Keitele",
+        "url": "https://en.wikipedia.org/wiki/Keitele"
+      },
+      {
+        "title": "Kunta Kinte",
+        "url": "https://en.wikipedia.org/wiki/Kunta_Kinte"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Keiteleellä järjestetään rekry- ja koulutusmessut helmikuussa.",
+        "Messut järjestetään Keiteleen liikuntahallilla.",
+        "Messujen järjestäjänä toimii kunta.",
+        "Messuille osallistuvat alueen työnantajat, työnhakijat, opiskelijat ja oppilaitokset."
+      ],
+      "queries": [
+        "Keitele rekry- ja koulutusmessut helmikuu",
+        "Keiteleen liikuntahalli rekrymessut",
+        "Keiteleen kunta rekry- ja koulutusmessut järjestäjä"
+      ],
+      "results": [
+        {
+          "title": "Rekry- ja koulutusmessut kokoavat työnantajat ja ...",
+          "url": "https://www.pielavesi-keitele.fi/paikalliset/10074031",
+          "snippet": "5 hours ago · Rekry- ja koulutusmessut tuovat yhteen alueen työnantajat, työnhakijat, opiskelijat ja oppilaitokset helmikuussa Keiteleellä. Messuilla pääsee tutustumaan paikallisiin yrityksiin, avoimiin työmahdollisuuksiin ja erilaisiin koulutuspolkuihin."
+        },
+        {
+          "title": "Rekry- ja koulutusmessut - Keitele",
+          "url": "https://keitele.fi/elinvoima-ja-yrittaminen/rekrymessut/",
+          "snippet": "Tervetuloa rekry- ja koulutusmessuille Keiteleelle! Yritysesittelyjä, koulutusvaihtoehtoja, messuhuumaa. Päivän aikana Vesannon, Tervon ja Keiteleen yhtenäiskoulujen yläkoululaisia tutustuu messuihin ja kuntamme puuteollisuus ja metsäalan yrityksiin. Seuraa sivua, lisätietoja tapahtumasta tulossa."
+        },
+        {
+          "title": "Keiteleen rekry- ja koulutusmessut - Keitele",
+          "url": "https://keitele.fi/tapahtumat/tapahtuma/keiteleen-rekry-ja-koulutusmessut/",
+          "snippet": "Lisätietoja tapahtumasta tulossa. Tervetuloa rekrymessuille Keiteleelle! Yritysesittelyjä, koulutusvaihtoehtoja, messuhuumaa. Lisätietoja tapahtumasta tulossa."
+        },
+        {
+          "title": "Keiteleellä riittää työtä ja mahdollisuuksia – Rekry- ja ...",
+          "url": "https://www.savogrow.fi/2026/12/21/keiteleella-riittaa-tyota-ja-mahdollisuuksia-rekry-ja-koulutusmessut-kokoavat-tyonantajat-ja-tulevaisuuden-osaajat-yhteen/",
+          "snippet": "Dec 21, 2026 · Helmikuussa järjestettävät Keiteleen rekry- ja koulutusmessut tuovat yhteen alueen työnantajat, työnhakijat, opiskelijat ja oppilaitokset. Messuilla pääsee tutustumaan paikallisiin yrityksiin, avoimiin työmahdollisuuksiin sekä erilaisiin koulutuspolkuihin."
+        },
+        {
+          "title": "Keiteleen rekrymessut - Savon ammattiopisto",
+          "url": "https://sakky.fi/tapahtumat/keiteleen-rekrymessut",
+          "snippet": "Dec 15, 2026 · Tervetuloa rekry- ja koulutusmessuille Keiteleelle! Yritysesittelyjä, koulutusvaihtoehtoja, messuhuumaa. Lisätietoja tapahtumasta tulossa. Rekry- ja koulutusmessut Keiteleen liikuntahallissa, Koulutie 3."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tukeutuvat väittämät:** Lähteet tukevat väitteitä messujen sijainnista (Keitele), ajankohdasta (helmikuu), osallistujista (työnantajat, työnhakijat, opiskelijat, oppilaitokset) sekä messujen tarkoituksesta (yritystutustuminen, työmahdollisuudet ja koulutuspolut). Lähde 5 vahvistaa tapahtumapaikaksi liikuntahallin.\n2. **Ristiriidat:** Artikkelissa ei ole havaittu ristiriitoja lähteiden kanssa.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu maininta siitä, että messuilla vierailee erityisesti Vesannon, Tervon ja Keiteleen yläkoululaiset sekä painotus puuteollisuuden ja metsäalan yrityksiin (Lähde 2). Myös tarkka osoite (Koulutie 3) puuttuu (Lähde 5).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä ja täydentävät toisiaan.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se tiivistää olennaiset tiedot oikein, vaikka se onkin lyhyt ja jättää pois joitakin yksityiskohtia, joita löytyy kunnan ja oppilaitoksen omista tiedotteista."
+    }
+  }
+}
