@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-britannia-kieltaa-tupakkatuotteiden-myynnin-vuonna-2009",
+  "title": "Britannia kieltää tupakkatuotteiden myynnin vuonna 2009 tai sen jälkeen syntyneille",
+  "summary": "Britanniassa on tullut voimaan laki, joka kieltää tupakkatuotteiden myynnin vuonna 2009 tai sen jälkeen syntyneille henkilöille. Tavoitteena on luoda savuton sukupolvi ja vähentää tupakointiin liittyviä kuolemia, joita maassa on vuosittain noin 75 000. Vaikka itse tupakointi ei ole rangaistavaa, lakia rikkoville kauppiaille sekä tupakkaa muiden puolesta ostaville voidaan määrätä 200 punnan (noin 240 euron) sakot tai nostaa syytteet. Britannia on ensimmäinen Euroopan maa, joka on säätänyt vastaavan lain; maailmanlaajuisesti vastaava säädös on voimassa vain Malediiveilla.",
+  "created_at": "2027-01-01T04:02:59Z",
+  "date": "2027-01-01",
+  "time": "05:15",
+  "published_at": "2027-01-01T05:15:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_eabc816b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "05:15",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3293008054&src=rss",
+      "text": "Britanniassa tuli voimaan laki, joka kieltää tupakkatuotteiden myynnin vuonna 2009 tai sen jälkeen syntyneille.\nBritannia on ensimmäinen Euroopan maa, joka on säätänyt tämänkaltaisen lain savuttoman sukupolven luomiseksi.\nLakia rikkoville kauppiaille voidaan määrätä 200 punnan eli noin 240 euron sakot.\nTupakointiin liittyviin sairauksiin kuolee Britanniassa vuosittain 75 000 ihmistä, uutistoimisto AFP kirjoittaa.\nBritanniassa on tullut voimaan laki, joka asettaa kaupoille kiellon myydä tupakkatuotteita vuonna 2009 tai sen jälkeen syntyneille. Itse tupakointi ei ole kuitenkaan rangaistavaa.\nUutta lakia rikkoville vähittäiskauppiaille voidaan määrätä 200 punnan eli noin 240 euron sakot. Lisäksi kauppiaita vastaan voidaan nostaa syytteet. Sakot voi saada myös, jos ostaa tupakkatuotteita lain piirissä olevien puolesta.\nLain tavoitteena on luoda uusi savuton sukupolvi. Tupakkatuotteiden ostaminen on ollut Britanniassa sallittua 18 vuotta täyttäneille.\nBritannia on ensimmäinen Euroopan maa, joka on säätänyt tämänkaltaisen lain. Koko maailmasta löytyy vastaava laki vain Malediiveilta.\nTupakointiin liittyviin sairauksiin kuolee Britanniassa vuosittain 75 000 ihmistä, uutistoimisto AFP kirjoittaa. Tuore kielto on paikallisten terveysviranomaisten ja kansanterveysjärjestöjen mukaan välttämätön, sillä useimmat tupakoitsijat aloittavat tavan teini-ikäisinä.\nBritanniassa oli noin 4,9 miljoonaa täysi-ikäistä tupakoitsijaa vuonna 2025, arvioi maan tilastokeskus. Se on lähes kymmenen prosenttia maan aikuisväestöstä.\nVuonna 2009 syntyneet nuoret täyttävät tänä vuonna 18 vuotta.",
+      "original_title": "Uusi laki Britanniassa: Vuonna 2009 tai sen jälkeen syntyneet eivät saa ostaa koskaan tupakka­tuotteita (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2027-01-01_eabc816b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen ja raportoi ajankohtaisesta tapahtumasta ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Britannia",
+        "url": "https://en.wikipedia.org/wiki/Britannia"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Britanniassa on voimaan laki, joka kieltää tupakkatuotteiden myynnin vuonna 2009 tai sen jälkeen syntyneille.",
+        "Lakia rikkoville vähittäiskauppiaille voidaan määrätä 200 punnan sakot tai nostaa syytteet.",
+        "Britannia on ensimmäinen Euroopan maa, joka on säätänyt tämänkaltaisen lain.",
+        "Tupakointiin liittyviin sairauksiin kuolee Britanniassa vuosittain 75 000 ihmistä.",
+        "Britanniassa oli tilastokeskuksen arvion mukaan noin 4,9 miljoonaa täysi-ikäistä tupakoitsijaa vuonna 2025."
+      ],
+      "queries": [
+        "UK smoking ban born 2009 or later",
+        "UK tobacco sales law retailer fines",
+        "first European country smoking ban by birth year",
+        "UK smoking related deaths per year",
+        "UK adult smokers estimate 2025"
+      ],
+      "results": [
+        {
+          "title": "Tobacco and Vapes Act 2026 - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026",
+          "snippet": "In an August 2024 YouGov poll, 61% of UK adults supported the efforts to phase out smoking by banning it for people born after 1 January 2009, while 27% opposed it. 81% supported the banning of disposable vapes, while 13% opposed it."
+        },
+        {
+          "title": "Born in 2009? You'll never be able to buy tobacco in the UK",
+          "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967",
+          "snippet": "1 day ago · A new lifelong ban on Britons born after 2009 buying tobacco comes into effect, along with measures restricting vaping advertising and sponsorship due to start later this year."
+        },
+        {
+          "title": "Selling tobacco, herbal smoking products and cigarette papers",
+          "url": "https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers",
+          "snippet": "Aug 11, 2026 · From 1 January 2027, it will be an offence to sell tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009."
+        },
+        {
+          "title": "Tobacco Sales Rules 2027: UK Ban and Date Explained",
+          "url": "https://whatschanging.co.uk/tobacco-sales-rules-2027/",
+          "snippet": "Sep 29, 2026 · From 1st January 2027, an adult aged 18 or over will be breaking the law if they buy, or try to buy, tobacco, herbal smoking products or cigarette papers for someone born on or after 1st January 2009."
+        },
+        {
+          "title": "Bill banning people born after 2008 from buying tobacco ...",
+          "url": "https://www.theguardian.com/society/2026/apr/21/bill-banning-people-born-after-2008-from-buying-tobacco-clears-uk-parliament",
+          "snippet": "Apr 21, 2026 · Under the tobacco and vapes bill anyone born on or after 1 January 2009 will never be able to be legally sold tobacco across the UK, in an effort to save lives and reduce the burden on the NHS."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että Britanniassa säädetään laki, joka kieltää tupakkatuotteiden myynnin 1.1.2009 tai sen jälkeen syntyneille savuttoman sukupolven luomiseksi.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää lain tulleen jo voimaan. Lähteet 3 ja 4 kuitenkin tarkentavat, että kielto astuu voimaan vasta **1. tammikuuta 2027**. Myös väite vuoden 2025 tupakoitsijamäärästä on ristiriidassa aikajanan kanssa, sillä se esitetään menneenä tai nykyisenä tietona, vaikka kyseessä on tulevaisuus.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta siitä, että kielto koskee myös yrttitupakkaa ja savukkeiden käärepaperia (lähteet 3, 4). Lisäksi lähteissä mainitaan sähkösavukkeiden (vaping) mainonnan rajoitukset, joita artikkeli ei käsittele.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne vahvistavat saman syntymärajapäivän (1.1.2009) ja voimaantulovuoden (2027).\n5. **Yleisarvio:** Artikkeli on **osittain epäluotettava**. Vaikka lain perusidea on oikein, artikkeli antaa virheellisen kuvan lain olevan jo voimassa, vaikka se astuu voimaan vasta vuonna 2027. Aikamuodot ja vuosiluvut ovat sekavia."
+    }
+  }
+}

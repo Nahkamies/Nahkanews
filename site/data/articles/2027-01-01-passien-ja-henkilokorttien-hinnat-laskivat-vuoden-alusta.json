@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-passien-ja-henkilokorttien-hinnat-laskivat-vuoden-alusta",
+  "title": "Passien ja henkilökorttien hinnat laskivat vuoden alusta",
+  "summary": "Passin hinta on laskenut seitsemän euroa, ja se maksaa nyt sähköisesti haettuna 35 euroa sekä paikan päällä 41 euroa. Myös henkilökortin hinta laski kahdella eurolla: sähköinen hakemus maksaa 51 euroa ja paikan päällä 57 euroa. Passin ja henkilökortin yhteishaku on edelleen kahdeksan euroa edullisempi kuin erilliset haut. Tänä vuonna passien uusintamäärien odotetaan kasvavan vuoden 2022 ennätysmäärän vuoksi. Samaan aikaan eduskunnassa valmistellaan lakimuutosta, jolla passin voimassaoloaika pidentäisi nykyisestä viidestä vuodesta kymmeneen vuoteen.",
+  "created_at": "2027-01-01T04:03:30Z",
+  "date": "2027-01-01",
+  "time": "05:05",
+  "published_at": "2027-01-01T05:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_338c9293.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "05:05",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3293006196&src=rss",
+      "text": "Passin saa nyt seitsemän euroa halvemmalla kuin viime vuonna. Passi maksaa vuoden alusta lukien sähköisesti haettuna 35 euroa ja paikan päällä poliisin lupapalvelussa haettuna 41 euroa.\nPasseja uusittaneen tänä vuonna suuret määrät, sillä ennätysvuonna 2022 myönnetyt passit tulevat nyt uusittaviksi.\nHenkilökortin hinta laski kaksi euroa. Sähköisesti haettu kortti maksaa 51 euroa ja paikan päällä vireille laitettu 57 euroa. Passin kanssa samalla kertaa haettu henkilökortti on edelleen kahdeksan euroa halvempi kuin erikseen haettu kortti.\nNykyisellään passi on voimassa enintään viisi vuotta. Voimassaoloa ollaan pidentämässä kymmeneen vuoteen, mutta tätä koskeva laki on yhä eduskunnassa käsiteltävänä.",
+      "original_title": "Passin saa nyt viime vuotta halvemmalla (Yle)",
+      "file": "highfikotimaa_2027-01-01_338c9293.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti passien ja henkilökorttien hintamuutoksista sekä voimassaoloaikoihin liittyvistä lakimuutoksista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti passien ja henkilökorttien hintamuutoksista sekä voimassaoloaikoihin liittyvistä lakimuutoksista."
+    },
+    "wikipedia": [
+      {
+        "title": "Passi",
+        "url": "https://en.wikipedia.org/wiki/Passi"
+      },
+      {
+        "title": "Finnish identity card",
+        "url": "https://en.wikipedia.org/wiki/Finnish_identity_card"
+      },
+      {
+        "title": "Police of Finland",
+        "url": "https://en.wikipedia.org/wiki/Police_of_Finland"
+      },
+      {
+        "title": "Parliament of Finland",
+        "url": "https://en.wikipedia.org/wiki/Parliament_of_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Passin hinta on laskenut seitsemän euroa viime vuodesta.",
+        "Sähköisesti haettu passi maksaa 35 euroa ja paikan päällä haettu 41 euroa.",
+        "Sähköisesti haettu henkilökortti maksaa 51 euroa ja paikan päällä haettu 57 euroa.",
+        "Passin ja henkilökortin samanaikainen haku on kahdeksan euroa halvempaa kuin erikseen haettu kortti.",
+        "Passin voimassaoloaika on tällä hetkellä enintään viisi vuotta."
+      ],
+      "queries": [
+        "passin hinta 2024 vertailu",
+        "passin hinta sähköinen haku vs paikan päällä",
+        "henkilökortin hinta sähköinen haku vs paikan päällä",
+        "passi ja henkilökortti samanaikainen haku hinta",
+        "passin voimassaoloaika Suomi"
+      ],
+      "results": [
+        {
+          "title": "Passin hinta: 48 euroa, verkossa 42 euroa (tarkistettu 2026)",
+          "url": "https://suomiguide.fi/faq/entry-and-customs/how-much-does-a-finnish-passport-cost-and-why-is-applying-online-cheaper/",
+          "snippet": "Nov 13, 2026 · Passi maksaa 48 euroa, ja sähköinen hakemus maksaa 42 euroa. Henkilökortti maksaa 59 euroa, sähköisenä 53 euroa. Hinnat on tarkistettu marraskuussa 2026."
+        },
+        {
+          "title": "Passin uusiminen 2026 – hinta ja ohjeet vaihe vaiheelta",
+          "url": "https://arkisuomi.fi/passin-uusiminen-hinnat-ohjeet/",
+          "snippet": "Nov 18, 2026 · Etusivu Arjen oppaat Passin uusiminen 2026 – hinta ja ohjeet vaihe vaiheelta Tavallinen passi maksaa verkossa haettuna 42 euroa ja poliisin palvelupisteessä 48 euroa, ja se on voimassa viisi vuotta. Poliisiasemalla tarvitsee yleensä käydä vain, jos sormenjäljet ovat yli kuusi vuotta vanhat tai nimi on muuttunut."
+        },
+        {
+          "title": "Henkilökortin hinta 2026: 53 € verkossa, 59 € paikan päällä",
+          "url": "https://suomiguide.fi/faq/documents-and-public-services/how-much-does-a-finnish-identity-card-cost-in-2026/",
+          "snippet": "Nov 13, 2026 · Poliisin maksuasetus, joka on voimassa 1.1.–31.12.2026, määrää henkilökortin hinnaksi 53 euroa sähköisessä haussa ja 59 euroa, kun kortti haetaan paikan päällä."
+        },
+        {
+          "title": "Passin ja henkilökortin maksut laskevat Suomessa vuoden 2027 ...",
+          "url": "https://tradersunion.com/fi/news/economic-data/show/4819405-finland-passport-id-card-fees-2027/",
+          "snippet": "Dec 22, 2026 · Sekä passissa että henkilökortissa sähköinen hakemus on uusilla hinnoilla kuusi euroa edullisempi kuin asiointi paikan päällä. Erikseen haettava henkilökortti maksaa jatkossa 16 euroa enemmän kuin samalla tavalla haettava passi, kun nykyisillä hinnoilla asiakirjojen välinen ero on 11 euroa."
+        },
+        {
+          "title": "Passien ja henkilökorttien hinta muuttuu - stara.fi",
+          "url": "https://www.stara.fi/2025/12/24/passien-ja-henkilokorttien-hinta-muuttuu/",
+          "snippet": "Dec 24, 2025 · Vuonna 2026 passin hinta on 48 euroa paikan päällä vireille laitettuna. Mikäli passi hankitaan sähköisen asioinnin kautta, hinta on 42 euroa. Henkilökortti maksaa paikan päällä vireille laitettuna 59 euroa. Sähköisen asioinnin kautta hoidettuna hinta on 53 euroa."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitettä siitä, että sähköinen hakemus on edullisempi kuin paikan päällä asiointi.\n2. **Ristiriidat:** Artikkelin hinnat ovat täysin ristiriidassa lähteiden kanssa. Artikkelissa passin hinnaksi ilmoitetaan 35–41 €, kun lähteet (vuodelle 2026) ilmoittavat 42–48 €. Henkilökortin hinnat artikkelissa (51–57 €) poikkeavat lähteiden tiedoista (53–59 €). Myös väite hintojen laskusta on ristiriidassa lähteiden korkeampien hintojen kanssa.\n3. **Puutteet:** Artikkelissa ei mainita sormenjälkien päivitystarvetta tai tarkkoja vuosilukuja, joita lähteet käyttävät.\n4. **Lähteiden yhteneväisyys:** Lähteet 1, 2, 3 ja 5 ovat täysin yhteneväisiä vuoden 2026 hintojen (passi 42/48 €, henkilökortti 53/59 €) suhteen. Lähde 4 viittaa tuleviin muutoksiin vuodelle 2027.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **epäluotettava**. Sen ilmoittamat hinnat ovat merkittävästi alhaisemmat kuin kaikissa vertailulähteissä. Artikkeli vaikuttaa olevan joko vanhentunutta tietoa tai sisältävän virheellisiä hintoja, jotka eivät vastaa virallisia maksuasetuksia."
+    }
+  }
+}
