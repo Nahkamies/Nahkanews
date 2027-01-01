@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-ilotulitteet-aiheuttivat-vuodenvaihteessa-12-silmavammaa",
+  "title": "Ilotulitteet aiheuttivat vuodenvaihteessa 12 silmävammaa, joista suurin osa Husin alueella",
+  "summary": "Vuodenvaihteessa ilotulitteet aiheuttivat koko Suomessa yhteensä 12 silmävammaa, joista kymmenen todettiin Husin alueella Etelä-Suomessa. Husin alueen vammautuneiden määrä oli poikkeuksellisen korkea verrattuna 2020-luvun aiempiin vuosiin. Vammautuneet olivat pääasiassa aikuisia miehiä, mutta mukana oli myös kaksi alaikäistä; kukaan heistä ei käyttänyt suojalaseja. Syinä vammoihin olivat muun muassa ilotulitteiden kaatuminen tai odotettua nopeampi räjähdys. Muista yliopistollisista sairaaloista Turussa hoidettiin yksi vakava leikkausta vaatinut vamma ja Kuopiossa yksi lievä vamma, kun taas Tampereella ja Oulussa ei raportoitu sairaalahoitoa vaatineita tapauksia.",
+  "created_at": "2027-01-01T13:09:59Z",
+  "date": "2027-01-01",
+  "time": "13:08",
+  "published_at": "2027-01-01T13:08:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_d50996f7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "13:08",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3293134331&src=rss",
+      "text": "Husin alueella poikkeuksellisen paljon silmävammoja ilotulitteista – koko maassa 12\nIlotulitteista aiheutui vuodenvaihteessa ainakin 12 silmävammaa, kerrotaan STT:lle yliopistollisista sairaaloista.\nHusin alueella Etelä-Suomessa vammoja oli todettu puoleenpäivään mennessä uudenvuodenpäivänä enemmän kuin vuosikausiin, yhteensä kymmenen. Aiemmin 2020-luvulla vastaavana aikana on hoidettu enintään kuutta ilotulitevammaa, sanotaan Husin tiedotteessa.\nYksi vammautui pääkaupunkiseudulla ja loput eri puolilla Etelä-Suomea Hangosta Lappeenrantaan, eli kukaan ei vammautunut Helsingissä. Alueella vammautuneista yksi oli alle alle 18-vuotias nuori ja toinen alle 15-vuotias. Loput olivat eri-ikäisiä aikuisia miehiä. Neljä aikuisista sai vammoja molempiin silmiinsä.\nKukaan vammautuneista ei ollut käyttänyt suojalaseja.\n– Nämä kaksi, sukupuoli ja suojalasien käyttämättömyys, toistuvat joka vuosi, silmätautien ylilääkäri Tero Kivelä Husista kuvaili STT:lle uudenvuodenpäivänä.\nKolmessa tapauksessa ilotulite kaatui ja kolmessa tulite räjähti odottamattoman nopeasti sytyttämisen jälkeen.\nTurun yliopistollisessa sairaalassa hoidettiin yhtä vakavaa silmävammaa, joka vaati leikkaushoitoa.\nKuopion yliopistollisen sairaalan alueella oli tiedossa yksi lievä silmävamma, kun taas Tampereen tai Oulun yliopistollisen sairaalan alueilla ilotulitteet eivät olleet aiheuttaneet sairaalahoitoa vaatineita silmävammoja.",
+      "original_title": "Husin alueella poikkeuksellisen paljon silmävammoja ilotulitteista – koko maassa 12 (Suomenmaa)",
+      "file": "highfikotimaa_2027-01-01_d50996f7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu sairaaloiden tilastoihin ja virallisiin tiedotteisiin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu sairaaloiden tilastoihin ja virallisiin tiedotteisiin."
+    },
+    "wikipedia": [
+      {
+        "title": "Jan Hus",
+        "url": "https://en.wikipedia.org/wiki/Jan_Hus"
+      },
+      {
+        "title": "STT",
+        "url": "https://en.wikipedia.org/wiki/STT"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Ilotulitteista aiheutui vuodenvaihteessa koko maassa vähintään 12 silmävammaa.",
+        "Husin alueella todettiin uudenvuodenpäivän puoleenpäivään mennessä kymmenen silmävammaa.",
+        "Husin alueella vammautuneista kaksi oli alaikäisiä (yksi alle 18-vuotias ja yksi alle 15-vuotias) ja loput aikuisia miehiä.",
+        "Kukaan vammautuneista ei ollut käyttänyt suojalaseja.",
+        "Turun yliopistollisessa sairaalassa hoidettiin yksi vakava, leikkaushoitoa vaatinut silmävamma."
+      ],
+      "queries": [
+        "ilotulitteet silmävammat Suomi vuodenvaihteessa",
+        "HUS silmävammat uudenvuodenpäivä",
+        "Turun yliopistollinen sairaala ilotulite silmävamma leikkaus"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

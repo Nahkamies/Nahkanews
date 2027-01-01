@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-pielavesi-keitele-julkaisi-kuvakoosteen-tammikuun-2026",
+  "title": "Pielavesi-Keitele julkaisi kuvakoosteen tammikuun 2026 tapahtumista",
+  "summary": "Pielavesi-Keitele-lehti on julkaissut kuvakoosteen tammikuun 2026 uutisista kertoen, mitä alueella tapahtui vuosi sitten. Yksi nosto koosteen joukossa on Pielaveden vuoden ensimmäisten vauvojen, identtisten kaksosten, syntymä 5. tammikuuta 2026. Koko artikkeli on saatavilla lehden tilaajille.",
+  "created_at": "2027-01-01T13:10:13Z",
+  "date": "2027-01-01",
+  "time": "12:30",
+  "published_at": "2027-01-01T12:30:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-01_6580d9b7.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-01",
+      "time": "12:30",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3293134862&src=rss",
+      "text": "Mitä tapahtui tammikuussa vuosi sitten? – Katso kuvakooste tammikuun 2026 jutuista Pielaveden vuoden ensimmäiset vauvat, identtiset kaksoset, syntyivät 5. tammikuuta 2026. Elisa Nuutinen Elisa Nuutinen Tänään 14:30 Tammikuu näytti Keiteleellä ja Pielavedellä vuosi sitten tällaiselta. Kuvapoiminnat ovat Pielavesi-Keiteleen jutuista viime tammikuussa. Vain tilaajille Haluatko lukea koko jutun? Tee tilaus ja lue juttuja rajattomasti. Tilaa nyt",
+      "original_title": "Mitä tapahtui tammikuussa vuosi sitten? – Katso kuvakooste tammikuun 2026 jutuista (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2027-01-01_6580d9b7.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Artikkeli on neutraali kooste aiemmin julkaistuista uutisaiheista ja faktoista ilman mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Artikkeli on neutraali kooste aiemmin julkaistuista uutisaiheista ja faktoista ilman mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Pielavesi",
+        "url": "https://en.wikipedia.org/wiki/Pielavesi"
+      },
+      {
+        "title": "Lake Keitele",
+        "url": "https://en.wikipedia.org/wiki/Lake_Keitele"
+      },
+      {
+        "title": "Kultainen kypärä",
+        "url": "https://en.wikipedia.org/wiki/Kultainen_kyp%C3%A4r%C3%A4"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Pielaveden vuoden ensimmäiset vauvat syntyivät 5. tammikuuta 2026.",
+        "Pielaveden vuoden ensimmäiset vauvat olivat identtiset kaksoset."
+      ],
+      "queries": [
+        "Pielavesi ensimmäiset vauvat 5. tammikuuta 2026",
+        "Pielavesi identtiset kaksoset tammikuu 2026"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}

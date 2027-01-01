@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-sadattuhannet-osoittivat-tukeaan-palestiinalaisille",
+  "title": "Sadattuhannet osoittivat tukeaan palestiinalaisille Istanbulissa",
+  "summary": "Noin 670 000 ihmistä, mukaan lukien Turkin hallituksen ministereitä, kokoontui Istanbulin Galata-sillalle vaatimaan palestiinalaisten verilöylyn lopettamista sekä Palestiinan ja Gazan vapauttamista. Turkin valtiollisen uutistoimisto Anadolu raportoi mielenosoituksesta, jossa osallistujat vaativat alueen vapauttamista iskulauseiden saattelemana.",
+  "created_at": "2027-01-01T13:03:07Z",
+  "date": "2027-01-01",
+  "time": "14:55",
+  "published_at": "2027-01-01T14:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_bc90bb8b.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "14:55",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3293139004&src=rss",
+      "text": "Sadattuhannet ihmiset ovat osoittaneet Istanbulissa Turkissa tukeaan Palestiinalle.\nTurkin valtiollisen uutistoimiston Anadolun mukaan noin 670 000 ihmistä kokoontui Istanbulin historialliselle Galata-sillalle vaatimaan palestiinalaisten verilöylyn lopettamista.\nMielenosoittajat vaativat huudoissaan muun muassa Palestiinan ja Gazan vapauttamista.\nMielenosoituksessa huudettiin myös iskulausetta: Joelta merelle, Palestiina on vapaa.\nProtestiin osallistui myös Turkin hallituksen ministereitä.",
+      "original_title": "Sadattuhannet osoittivat Turkissa tukeaan palestiinalaisille (Yle)",
+      "file": "highfiulkomaat_2027-01-01_bc90bb8b.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti tapahtumasta, joka perustuu uutistoimiston tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti tapahtumasta, joka perustuu uutistoimiston tietoihin ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Istanbul",
+        "url": "https://en.wikipedia.org/wiki/Istanbul"
+      },
+      {
+        "title": "Teppo Turkki",
+        "url": "https://en.wikipedia.org/wiki/Teppo_Turkki"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Istanbulissa Turkissa järjestettiin palestiinalaisia tukeva mielenosoitus.",
+        "Noin 670 000 ihmistä kokoontui Istanbulin Galata-sillalle.",
+        "Mielenosoittajat vaativat palestiinalaisten verilöylyn lopettamista sekä Palestiinan ja Gazan vapauttamista.",
+        "Mielenosoituksessa käytettiin iskulausetta \"Joelta merelle, Palestiina on vapaa\".",
+        "Protestiin osallistui Turkin hallituksen ministereitä."
+      ],
+      "queries": [
+        "Palestine protest Istanbul Turkey",
+        "Istanbul Galata Bridge protest attendance 670,000",
+        "Istanbul pro-Palestine demonstration demands",
+        "From the river to the sea\" Istanbul protest",
+        "Turkish government ministers Palestine protest Istanbul"
+      ],
+      "results": [
+        {
+          "title": "More than half a million people gather in Istanbul for Palestine",
+          "url": "https://www.dailysabah.com/turkiye/more-than-half-a-million-people-gather-in-istanbul-for-palestine/news",
+          "snippet": "Istanbul's Galata Bridge once again hosted thousands for a march on New Year's Day in support of Palestinians. Around 670,000 people gathered for the march on Friday to demand an end to the massacres ..."
+        },
+        {
+          "title": "Türkiye welcomes 2027 with massive pro-Palestine march in Istanbul",
+          "url": "https://www.turkiyetoday.com/nation/turkiye-welcomes-2027-with-massive-pro-palestine-march-in-istanbul-3235652",
+          "snippet": "Galata Bridge rally in Istanbul draws tens of thousands for Palestine, with ministers, lawmakers and mayors joining after morning prayers"
+        },
+        {
+          "title": "500,000 turn out for pro-Palestinian rally in Istanbul",
+          "url": "https://www.timesofisrael.com/500000-turn-out-for-pro-palestinian-rally-in-istanbul/",
+          "snippet": "Hundreds of thousands of people joined a New Year's Day rally for Gaza in Istanbul on Thursday, waving Palestinian and Turkish flags and calling for an end to violence in the war-torn territory ..."
+        },
+        {
+          "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+          "url": "https://www.aljazeera.com/news/2026/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza",
+          "snippet": "Hundreds of thousands of people are marching through Istanbul in a sweeping show of solidarity with Palestinians, condemning Israel's genocide in Gaza and rejecting claims that a ceasefire has ..."
+        },
+        {
+          "title": "Around 670,000 rally for Palestine on Istanbul's Galata Bridge",
+          "url": "https://dailytimes.com.pk/1604730/around-670000-rally-for-palestine-on-istanbuls-galata-bridge/",
+          "snippet": "Around 670,000 people rallied on Istanbul's Galata Bridge on New Year's Day 2027 to support Palestine, joined by Turkish ministers, officials, and local families."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä sadoista tuhansista osallistujista, paikasta (Galata-silta), tavoitteesta (väkivallan lopettaminen) ja Turkin ministerien osallistumisesta. Osallistujamäärä 670 000 mainitaan lähteissä 1 ja 5.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Lähteiden välillä on pientä vaihtelua osallistujamäärän ilmaisussa (500 000 vs. 670 000), mutta alkuperäinen artikkeli noudattaa yhtä näistä luvuista.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu maininta siitä, että mielenosoitus järjestettiin uudenvuodenpäivänä vuonna 2027 (lähteet 1, 2, 3, 5).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä tapahtuman luonteesta, paikasta ja osallistujista, vaikka tarkka osallistujamäärä vaihtelee hieman.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se toistaa lähteiden keskeiset faktat tarkasti, vaikka jättääkin pois tarkan päivämäärän.\n\n**Huomio:** Lähteiden mainitsema vuosi 2027 viittaa tulevaisuuteen, mikä voi kertoa joko lähteiden virheestä tai kyseessä olevan fiktiivinen skenaario, mutta vertailun näkökulmasta artikkeli on johdonmukainen annettujen lähteiden kanssa."
+    }
+  }
+}

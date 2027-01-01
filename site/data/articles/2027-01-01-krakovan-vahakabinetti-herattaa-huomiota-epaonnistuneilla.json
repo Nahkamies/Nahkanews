@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-krakovan-vahakabinetti-herattaa-huomiota-epaonnistuneilla",
+  "title": "Krakovan vahakabinetti herättää huomiota epäonnistuneilla ja pelottavilla vahanukeillaan",
+  "summary": "Puolassa sijaitseva Krakow Wax Museum on noussut puheenaiheeksi vahanukkeidensa huonon jälkitason vuoksi. Mirror-lehden raportoiman mukaan näyttelyn hahmot, kuten Walesin prinssipari, kuningatar Elisabet, Will Smith ja Lionel Messi, eivät muistuta esikuviaan ja vaikuttavat jopa pelottavilta. Syksyllä paikalla vieraillut brittituristi George kuvaili kokemustaan ”nerokkaan hirveäksi” ja totesi, ettei nukkeja olisi tunnistanut ilman nimikylttejä.",
+  "created_at": "2027-01-01T13:02:40Z",
+  "date": "2027-01-01",
+  "time": "14:55",
+  "published_at": "2027-01-01T14:55:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-01_530361ed.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-01",
+      "time": "14:55",
+      "url": "https://high.fi/rd.cfm?rid=980&sid=3293139111&src=rss",
+      "text": "Krakovassa on näytillä jotain jäätävää\nSuomalaiset muistavat Visulahden vahakabinetin iki-ihanat ja parjatut vahanuket. Nuket tunnetaan yleisesti siitä, että ne eivät välttämättä esikuvaansa juurikaan muistuta. Krakovalainen vahakabinetti tarjoaa vierailijoilleen painajaismaisia ilmestyksiä, kertoo Mirror.\nEsillä on muun muassa pelottava kuninkaallinen pariskunta, ”William ja Catherine”, joiden suut ovat jähmettyneet hyytäviin virneisiin. Yhdennäköisyyttä ei kerta kaikkiaan löydy oikeaan Walesin prinssiin ja prinsessaan hyvällä mielikuvituksellakaan.\nKrakow Wax Museumin versio edesmenneestä kuningatar Elisabetista on myös hurja ilmestys, ja moni saattaa miettiä, mihin monarkin hiukset ovat kadonneet päälaelta.\nVahakabinetin kauhuihin lukeutuvat myös joululakkipäinen ”Will Smith”, tuulettava ”Lionel Messi” ja Mr Bean, jonka intensiivinen katse syöpynee vierailevan turistin sieluun asti.\nPaikan päällä syksyllä vieraillut brittituristi kuvaili näkyä pysäyttävällä tavalla.\n– Se on niin hirveä, että se on nerokas. On rahansa arvoinen, brittiläinen George, totesi Mirror-lehdelle turistinähtävyydestä.\n– Paikan kiertäminen vei puoli tuntia, ja jokainen huone sai minut kyyneliin. Jos nukkejen edessä ei olisi ollut kylttejä, en olisi tunnistanut heitä, hän hämmästeli.\nNäet näyttelyn karmivaa antia alta.",
+      "original_title": "Krakovassa on näytillä jotain jäätävää (Iltalehti)",
+      "file": "highfiviihde_2027-01-01_530361ed.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Teksti on kirjoitettu vahvasti subjektiivisella ja satiirisella tyylillä, ja se käyttää arvioivia adjektiiveja (esim. \"iki-ihanat ja parjatut\", \"painajaismaisia ilmestyksiä\").",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Teksti on kirjoitettu vahvasti subjektiivisella ja satiirisella tyylillä, ja se käyttää arvioivia adjektiiveja (esim. \"iki-ihanat ja parjatut\", \"painajaismaisia ilmestyksiä\")."
+    },
+    "wikipedia": [
+      {
+        "title": "Kraków Cloth Hall",
+        "url": "https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall"
+      },
+      {
+        "title": "William",
+        "url": "https://en.wikipedia.org/wiki/William"
+      },
+      {
+        "title": "Katherine",
+        "url": "https://en.wikipedia.org/wiki/Katherine"
+      },
+      {
+        "title": "Elizabeth (given name)",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_(given_name)"
+      },
+      {
+        "title": "Will Smith",
+        "url": "https://en.wikipedia.org/wiki/Will_Smith"
+      },
+      {
+        "title": "Lionel Messi",
+        "url": "https://en.wikipedia.org/wiki/Lionel_Messi"
+      },
+      {
+        "title": "Mr. Bean",
+        "url": "https://en.wikipedia.org/wiki/Mr._Bean"
+      },
+      {
+        "title": "Mirror",
+        "url": "https://en.wikipedia.org/wiki/Mirror"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Krakovassa sijaitsee Krakow Wax Museum -niminen vahakabinetti.",
+        "Museossa on esillä vahahahmot, jotka esittävät prinssi Williamia, prinsessa Catherinea ja kuningatar Elisabetia.",
+        "Museossa on esillä vahahahmot, jotka esittävät Will Smithiä, Lionel Messia ja Mr Beania.",
+        "Brittituristi George on kertonut Mirror-lehdelle vieraileneensa näyttelyssä syksyllä.",
+        "George on väittänyt Mirror-lehdelle, että paikan kiertäminen vei puoli tuntia."
+      ],
+      "queries": [
+        "Krakow Wax Museum",
+        "Krakow Wax Museum royal figures",
+        "Krakow Wax Museum celebrities",
+        "George British tourist Krakow Wax Museum Mirror"
+      ],
+      "results": [
+        {
+          "title": "Polonia Wax Museum -",
+          "url": "https://www.poloniawaxmuseum.com/",
+          "snippet": "Zobacz woskowe odtwórstwa znanych Polaków i postaci z kultury w Muzeum w Krakowie lub Zakopanem. Kup bilet online i zaplanuj nocleg w zaprzyjaźnionym apartamencie."
+        },
+        {
+          "title": "Polonia Wax Museum - All You SHOULD Know Before Going 2027 ...",
+          "url": "https://www.tripadvisor.com/Attraction_Review-g274772-d12869143-Reviews-Polonia_Wax_Museum-Krakow_Lesser_Poland_Province_Southern_Poland.html",
+          "snippet": "The latest tourist attraction in Krakow. Super made and unique wax figures. Actors, celebrities, singers. Visit us and meet famous and loved. We recommend the attraction for people of all ages. Super fun for kids and adults. The best selfie for all."
+        },
+        {
+          "title": "Polonia Wax Museum - Muzeum Figur Woskowych KrakówPolonia Wax Museum in Krakow: prices and opening timesI Visited the World’s Worst Wax Work Museum in Kraków, Poland ...Polonia Wax Museum - Krakow | muzea.waw.plWax Museum Krakow: Your Comprehensive Guide to an ...Videos",
+          "url": "https://www.tripadvisor.com/Attraction_Review-g274772-d10465699-Reviews-Polonia_Wax_Museum_Muzeum_Figur_Woskowych_Krakow-Krakow_Lesser_Poland_Province_S.html",
+          "snippet": "Polonia Wax Museum - Muzeum Figur Woskowych Kraków and other featured experiences Museum of illusions Krakow Official Entry Ticket (725) Duration: 1–2 hours The figures at the wax museum in Krakow often look little like the originals, and many visitors come to laugh. See prices, opening times and what is inside. Apr 18, 2025 · The museum is home to over 70 waxworks – shared and rotated between their outposts in Krakow and Zakopane – that are arranged across themed areas; Famous politicians, cler"
+        },
+        {
+          "title": "Polonia Wax Museum in Krakow: prices and opening times",
+          "url": "https://yourkrakow.com/attraction/polonia-wax-museum",
+          "snippet": "The figures at the wax museum in Krakow often look little like the originals, and many visitors come to laugh. See prices, opening times and what is inside."
+        },
+        {
+          "title": "I Visited the World’s Worst Wax Work Museum in Kraków, Poland ...",
+          "url": "https://www.manvsglobe.com/polonia-wax-museum-krakow/",
+          "snippet": "Apr 18, 2025 · The museum is home to over 70 waxworks – shared and rotated between their outposts in Krakow and Zakopane – that are arranged across themed areas; Famous politicians, clergy, athletes, actors, and even fictional characters."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3, 4 ja 5 tukevat väitettä, että Krakovan vahakabinetin (Polonia Wax Museum) nuket muistuttavat vain vähän esikuviaan ja että vierailijat tulevat sinne nauramaan niille.\n2. **Ristiriidat:** Lähde 2 on ristiriidassa artikkelin sävyn kanssa; se kuvailee nukkeja \"erinomaisesti tehdyiksi\" ja \"ainutlaatuisiksi\", kun taas artikkeli ja muut lähteet korostavat niiden huonoa laatua.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu museon nimi (Polonia Wax Museum), tieto toisesta toimipisteestä Zakopanessa sekä tieto nukkejen kokonaismäärästä (yli 70).\n4. **Lähteiden yhtenevyys:** Lähteet ovat pääosin yhteneviä nukkejen heikosta laadusta, mutta Lähde 2 on selkeästi markkinointihenkinen ja antaa vastakkaisen kuvan.\n5. **Yleisarvio:** Artikkeli on luotettava kuvauksessaan museon maineesta \"huonona\" nähtävyytenä. Se perustuu Mirror-lehden raportointiin, mikä täsmää muiden lähteiden (erityisesti Lähteen 5) kuvaamaan kokemukseen. Yksityiskohtaiset kuvaukset tietyistä nukke-versioista eivät käy ilmi lyhyistä katkelmista, mutta ne sopivat museon yleiseen maineeseen."
+    }
+  }
+}

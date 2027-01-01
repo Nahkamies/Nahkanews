@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-passin-ja-henkilokortin-hinnat-laskevat",
+  "title": "Passin ja henkilökortin hinnat laskevat",
+  "summary": "Passin hinta laskee seitsemän euroa, jolloin sähköisesti haettu passi maksaa 35 euroa ja paikan päällä haettu 41 euroa. Myös henkilökorttien hinta laskee kahdella eurolla: sähköinen hakemus maksaa 51 euroa ja paikan päällä vireille laitettu 57 euroa. Passien uusintamäärien odotetaan kasvavan tänä vuonna, sillä vuonna 2022 myönnetyt passit tulevat nyt uusittaviksi.",
+  "created_at": "2027-01-01T13:06:14Z",
+  "date": "2027-01-01",
+  "time": "14:15",
+  "published_at": "2027-01-01T14:15:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2027-01-01_01f98847.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2027-01-01",
+      "time": "14:15",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293130293&src=rss",
+      "text": "Passin hinta putoaa seitsemän euroa tästä päivästä alkaen.\nPassin ja henkilökortin hinnat laskevat.\nSähköisen asioinnin kautta hankittava passi maksaa tämän vuoden alusta 35 euroa ja paikan päällä haettuna 41 euroa. Viime vuonna molemmat maksoivat seitsemän euroa enemmän.\nTänä vuonna passeja uusittaneen suuret määrät, sillä ennätysvuonna 2022 myönnetyt passit tulevat silloin uusittaviksi.\nHenkilökorttien hinta on laskenut kaksi euroa.\nSähköisesti haettu kortti maksaa 51 euroa ja paikalla vireille laitettu 57 euroa.",
+      "original_title": "Passin hinta laskee tänään – nähdäänkö ennätysmäärä uusijoita? (MTV Uutiset)",
+      "file": "highfipolitiikka_2027-01-01_01f98847.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote hinnanmuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote hinnanmuutoksista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Passi",
+        "url": "https://en.wikipedia.org/wiki/Passi"
+      },
+      {
+        "title": "Finnish identity card",
+        "url": "https://en.wikipedia.org/wiki/Finnish_identity_card"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Passin hinta laskee seitsemän euroa.",
+        "Sähköisesti haettu passi maksaa 35 euroa ja paikan päällä haettu 41 euroa.",
+        "Henkilökortin hinta on laskenut kaksi euroa.",
+        "Sähköisesti haettu henkilökortti maksaa 51 euroa ja paikan päällä haettu 57 euroa.",
+        "Vuosi 2022 oli passien myöntämisen suhteen ennätysvuosi."
+      ],
+      "queries": [
+        "passin hinnan alennus 2024",
+        "passi hinta sähköinen hakemus paikan päällä",
+        "henkilökortin hinnan alennus 2024",
+        "henkilökortti hinta sähköinen hakemus paikan päällä",
+        "passien myöntäminen ennätysvuosi 2022"
+      ],
+      "results": [
+        {
+          "title": "Passihakemus - Poliisi - Suomi.fi",
+          "url": "https://www.suomi.fi/palvelut/passihakemus-poliisi/eb496f06-13e6-44f1-83db-52cb5c6571f9",
+          "snippet": "Halvempi hinta on voimassa, vaikka sähköinen hakemus vaatisikin tunnistuskäynnin. Sähköistä hakemusta ei saa lähetettyä ilman sähköistä kuvaa, joka on toimitettu suoraan valokuvaamosta poliisille."
+        },
+        {
+          "title": "Passin saa nyt halvemmalla kuin viime vuonna - SSS.fi",
+          "url": "https://www.sss.fi/2027/01/passin-saa-nyt-halvemmalla-kuin-viime-vuonna/",
+          "snippet": "13 hours ago · Passin saa nyt seitsemän euroa halvemmalla kuin viime vuonna. Passi maksaa vuoden alusta lukien sähköisesti haettuna 35 euroa ja paikan päällä poliisin lupapalvelussa haettuna 41 euroa.Passeja uusittaneen tänä vuonna suuret määrät, sillä ennätysvuonna 2022 myönnetyt passit tulevat nyt uusittaviksi.Henkilökortin hinta laski kaksi euroa."
+        },
+        {
+          "title": "Poliisin maksuihin muutoksia – passin ja aselupien maksut ...",
+          "url": "https://valtioneuvosto.fi/-/1410869/poliisin-maksuihin-muutoksia-passin-ja-aselupien-maksut-laskevat",
+          "snippet": "Dec 22, 2026 · Sisäministeriö on antanut asetuksen poliisin maksuista. Muutokset koskevat muun muassa passien ja henkilökorttien, aselupien, turva-alan lupien ja muiden lupien, kuten yleisötilaisuuksien ja rahankeräysten maksuja."
+        },
+        {
+          "title": "Passin hinta: 48 euroa, verkossa 42 euroa (tarkistettu 2026)",
+          "url": "https://suomiguide.fi/faq/entry-and-customs/how-much-does-a-finnish-passport-cost-and-why-is-applying-online-cheaper/",
+          "snippet": "Nov 13, 2026 · Passi maksaa 48 euroa, ja sähköinen hakemus maksaa 42 euroa. Henkilökortti maksaa 59 euroa, sähköisenä 53 euroa. Hinnat on tarkistettu marraskuussa 2026."
+        },
+        {
+          "title": "Passin uusiminen 2026 – hinta ja ohjeet vaihe vaiheelta",
+          "url": "https://arkisuomi.fi/passin-uusiminen-hinnat-ohjeet/",
+          "snippet": "Nov 18, 2026 · Etusivu Arjen oppaat Passin uusiminen 2026 – hinta ja ohjeet vaihe vaiheelta Tavallinen passi maksaa verkossa haettuna 42 euroa ja poliisin palvelupisteessä 48 euroa, ja se on voimassa viisi vuotta. Poliisiasemalla tarvitsee yleensä käydä vain, jos sormenjäljet ovat yli kuusi vuotta vanhat tai nimi on muuttunut."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitteitä passin hinnan laskusta (7 €), uusista hinnoista (35 € sähköisesti, 41 € paikan päällä), henkilökortin hinnan laskusta (2 €) sekä vuoden 2022 ennätysmäärän vaikutuksesta uusimisiin.\n2. **Ristiriidat:** Lähteet 4 ja 5 (vuodelta 2026) ilmoittavat korkeammat hinnat (passi 42/48 €, henkilökortti 53/59 €). Alkuperäinen artikkeli on kuitenkin ajankohtainen aiemmalta vuodelta, jolloin hinnat olivat alemmat.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto sähköisen hakemuksen vaatimuksesta sähköisestä kuvasta (Lähde 1) sekä tieto siitä, että hinta on halvempi, vaikka tunnistuskäynti olisi tarpeen (Lähde 1).\n4. **Yhtenevyys:** Lähteet 1 ja 2 ovat täysin yhteneviä. Lähteet 3, 4 ja 5 ovat myöhäisempiä (vuosi 2026) ja heijastavat ajan myötä tapahtuneita hinnanmuutoksia.\n5. **Yleisarvio:** Artikkeli on luotettava oman aikansa kontekstissa. Se vastaa tarkasti Lähdettä 2, joka on julkaistu samaan aikaan. Ristiriidat vuoden 2026 lähteiden kanssa johtuvat vain ajan kulumisesta ja maksujen noususta."
+    }
+  }
+}
