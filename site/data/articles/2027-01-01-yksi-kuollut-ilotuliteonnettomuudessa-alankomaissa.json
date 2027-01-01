@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-yksi-kuollut-ilotuliteonnettomuudessa-alankomaissa",
+  "title": "Yksi kuollut ilotuliteonnettomuudessa Alankomaissa uudenvuoden juhlien aikana",
+  "summary": "Alankomaissa yksi ihminen on kuollut ilotuliteonnettomuudessa, vaikka maassa on syksystä 2026 voimassa ollut laki, joka kieltää yksityishenkilöiden ilotulitteiden myynnin, hallussapidon ja ampumisen. Yleisradioyhtiö NOSin mukaan kieltoa rikottiin laajalti, mutta raketteja ammuttiin vähemmän kuin aiemmin. Poliisi takavarikoi useilta paikkakunnilta laittomia ilotulitteita ja itse tehtyjä räjähteitä, mukaan lukien 162 kiloa materiaalia Katwijkissa sijaitsevasta varastosta.",
+  "created_at": "2027-01-01T06:04:15Z",
+  "date": "2027-01-01",
+  "time": "07:30",
+  "published_at": "2027-01-01T07:30:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-01_f9204c10.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-01",
+      "time": "07:30",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3293037445&src=rss",
+      "text": "Alankomaissa yksi ihminen on kuollut ilotuliteonnettomuudessa. Maan yleisradioyhtiön NOSin mukaan tuoretta ilotulituskieltoa on rikottu laajalti, mutta raketteja ammuttiin yleisesti vähemmän kuin aiempina vuosina, jolloin kielto ei ollut vielä voimassa.\nAlankomaat on kieltänyt ilotulitteiden myynnin, hallussapidon ja ampumisen yksityishenkilöiltä koko maassa. Uusi laki tuli voimaan syksyllä 2026.\nMaan yleisradioyhtiön mukaan laittomia ilotulitteita ja itse tehtyjä räjähteitä löytyi useilta paikkakunnilta uudenvuoden alla. Poliisi muun muassa takavarikoi 162 kiloa ilotulitteita Katwijkissa sijaitsevan talon varastosta.",
+      "original_title": "Yksi kuoli ilotuliteonnettomuudessa Alankomaissa (Yle)",
+      "file": "highfiulkomaat_2027-01-01_f9204c10.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti tapahtumista ja perustuu suoraan lähteeseen (NOS).",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti tapahtumista ja perustuu suoraan lähteeseen (NOS)."
+    },
+    "wikipedia": [
+      {
+        "title": "Nits (band)",
+        "url": "https://en.wikipedia.org/wiki/Nits_(band)"
+      },
+      {
+        "title": "NOS",
+        "url": "https://en.wikipedia.org/wiki/NOS"
+      },
+      {
+        "title": "Katwijk",
+        "url": "https://en.wikipedia.org/wiki/Katwijk"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Alankomaissa yksi ihminen on kuollut ilotuliteonnettomuudessa.",
+        "Alankomaat on kieltänyt ilotulitteiden myynnin, hallussapidon ja ampumisen yksityishenkilöiltä koko maassa.",
+        "Uusi ilotulitelaki tuli voimaan syksyllä 2026.",
+        "Laittomia ilotulitteita ja itse tehtyjä räjähteitä löytyi useilta paikkakunnilta uudenvuoden alla.",
+        "Poliisi takavarikoi 162 kiloa ilotulitteita Katwijkissa sijaitsevan talon varastosta."
+      ],
+      "queries": [
+        "Netherlands fireworks accident death",
+        "Netherlands fireworks ban private individuals",
+        "Netherlands fireworks law 2026",
+        "Netherlands illegal fireworks seizures New Year",
+        "Katwijk fireworks seizure 162 kg"
+      ],
+      "results": [
+        {
+          "title": "Enschede fireworks disaster - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Enschede_fireworks_disaster",
+          "snippet": "The Enschede fireworks disaster was a catastrophic fireworks explosion on 13 May 2000 in Enschede, Netherlands. [2] The explosion killed 23 people, [a] including four firefighters, and injured 950 others. [3][4] A total of 400 homes were destroyed and 1,500 buildings damaged."
+        },
+        {
+          "title": "Man, 24, rushed to hospital after serious fireworks accident ...",
+          "url": "https://nltimes.nl/2026/12/31/man-24-rushed-hospital-serious-fireworks-accident-drenthe",
+          "snippet": "1 day ago · A 24-year-old man was seriously injured on New Year's Eve, Thursday afternoon, in a fireworks accident at a residential property on Kerkweg in the Drenthe village of Pesse, near Hoogeveen. He was rushed to a hospital for emergency treatment."
+        },
+        {
+          "title": "Firecrackers from Germany: Fatal New Year’s Eve accident ...",
+          "url": "https://www.europesays.com/3481718/",
+          "snippet": "6 hours ago · A fatal incident occurs. Despite a nationwide ban on firecrackers, many Dutch people set off fireworks on New Year’s Eve. There were injuries and a 40-year-old man was killed. The “tragic accident” occurred not far from the border with Lower Saxony in the town of Oldenzaal, the police said."
+        },
+        {
+          "title": "Netherlands: one dead from fireworks | Demócrata",
+          "url": "https://www.democrata.es/en/international/a-40-year-old-man-dies-from-a-pyrotechnic-accident-on-new-year-s-eve-in-the-netherlands/",
+          "snippet": "6 hours ago · A 40-year-old man dies from a pyrotechnic accident on New Year's Eve in the Netherlands The Police are investigating the causes of the incident that occurred in Oldenzaal, near the German border."
+        },
+        {
+          "title": "One dead as Dutch revellers set off fireworks despite ban - Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/one-dead-dutch-revellers-set-234826202.html?fr=sycsrp_catchall",
+          "snippet": "6 hours ago · Many people in the Netherlands set off fireworks on New Year's Eve despite a nationwide ban. Injuries were reported and a 40-year-old man was killed in what police described as a \"tragic accident ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3, 4 ja 5 tukevat väitettä yhdestä kuolleesta, yleisestä ilotulituskielosta ja siitä, että kieltoa rikottiin laajasti uudenvuodenaattona.\n2. **Ristiriidat:** Artikkeli väittää lain tulleen voimaan syksyllä **2026**, mikä on mahdotonta, sillä tapahtumat sijoittuvat nykyhetkeen/menneisyyteen. Kyseessä on selkeä kirjoitusvirhe.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuvat kuolleen henkilön ikä (40 vuotta) ja onnettomuuspaikka (Oldenzaal), jotka mainitaan lähteissä 3 ja 4. Myöskään Katwijkissa tapahtuneista takavarikoinnista ei löydy vahvistusta annetuista lähteistä.\n4. **Lähteiden yhtenevyys:** Lähteet 3, 4 ja 5 ovat täysin yhteneviä. Lähde 1 käsittelee vuoden 2000 historiallista onnettomuutta ja Lähde 2 eri onnettomuutta (loukkaantuminen), joten ne eivät liity suoraan tämän vuoden kuolemantapaukseen.\n5. **Yleisarvio:** Artikkeli on pääpiirteissään luotettava uutistapahtumien osalta, mutta sisältää vakavan vuosilukuvirheen (2026) ja antaa yksityiskohtia (Katwijk), joita ei voida näiden lähteiden perusteella varmistaa."
+    }
+  }
+}

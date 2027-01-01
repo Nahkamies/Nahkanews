@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-poliisi-takavarikoi-satoja-ilotulitteita-ja-kirjasi",
+  "title": "Poliisi takavarikoi satoja ilotulitteita ja kirjasi lukuisia häiriöitä uudenvuodenyönä",
+  "summary": "Helsingin poliisi takavarikoi alaikäisiltä yli 400 rakettia, joista suurin osa eli yli 300 kappaleen kätkö löytyi Herttoniemen kerrostalon kellarista. Uudenvuodenyönä raketteja ammuttiin varomattomasti ihmisiä, autoja, rakennuksia sekä poliiseja kohti erityisesti Helsingin keskustassa ja Itä-Helsingissä, johtaen muun muassa 15 sakkoon Herttoniemessä. Myös Pirkanmaan ja Keski-Suomen alueilla tehtiin 209 ilmoitusta ilotulitehäiriöistä ja Sotkamossa auto vaurioitui sisällä räjähtäneestä ilotulitteesta. Helsingin poliisilla oli yhteensä noin 460 tehtävää, mutta merkittäviä henkilö- tai omaisuusvahinkoja ei raportoitu.",
+  "created_at": "2027-01-01T06:07:23Z",
+  "date": "2027-01-01",
+  "time": "07:05",
+  "published_at": "2027-01-01T07:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-01_0fd1189c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-01",
+      "time": "07:05",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3293032793&src=rss",
+      "text": "Ilotulitteiden vaarallinen räiskintä työllisti Helsingin poliisia uudenvuodeniltana.\nRaketteja ammuttiin ihmisiä, autoja ja rakennuksia kohti. Muutamissa paikoissa raketteja ammuttiin myös poliisia ja poliisiautoja päin, Helsingin poliisilaitos kertoo.\nPoliisin mukaan ilotulitteita ammuskeltiin varomattomasti Helsingin ydinkeskustassa, esimerkiksi Narinkkatorilla ja Töölönlahden puistossa.\nPoliisi teki illan aikana tehostettua valvontaa etenkin Itä-Helsingissä, jossa naamioituneet nuoret olivat aiheuttaneet häiriöitä ilotulitteilla jo ennen uudenvuodenaattoa. Myös Yle oli paikalla Herttoniemessä, jossa raketteja ammuttiin talojen sisäpihoilla ja kohti ihmisiä. Poliisi tyhjensi Herttoniemessä puisto- ja piha-alueita.\nPoliisin mukaan alaikäisiltä takavarikoitiin yli 400 rakettia. Isoin yksittäinen takavarikko tehtiin Herttoniemessä, jossa kerrostalon kellaritiloista löytyi yli 300 raketin kätkö.\nViime yön aikana poliisi kirjoitti Herttoniemessä noin 15 sakkoa, joista suurin osa liittyi räjähdesäännösten rikkomiseen.\nKaikkiaan Helsingin poliisilla oli uudenvuodenillan ja -yön aikana noin 460 tehtävää, joihin lukeutui muun muassa järjestyshäiriöitä ja pahoinpitelyitä. Poliisin tiedossa ei ole tapauksia, joissa olisi syntynyt merkittäviä henkilö- tai omaisuusvahinkoja.\nSisä-Suomessa yli 200 ilotuliteilmoitusta, Sotkamossa räjäytettiin auton sisällä\nIlotulitteisiin liittyviä vaaratilanteita oli myös muualla Suomessa.\nPirkanmaan ja Keski-Suomen alueilla raketteihin liittyvistä häiriöistä tehtiin poliisille yhteensä 209 ilmoitusta. Aamukolmeen mennessä tehtäviä oli kertynyt Pirkanmaalla 125 ja Keski-Suomessa 84, Sisä-Suomen poliisilaitos kertoo.\nMyös näillä alueilla nuoret ampuivat raketeilla toisiaan, muita ihmisiä, ajoneuvoja ja kiinteistöjä kohti. Osassa tapauksista poliisi kirjoitti sakkoja ja kirjasi rikosilmoituksia.\nVakavilta henkilö- tai omaisuusvahingoilta on poliisin tietojen mukaan vältytty.\nHoltitonta ilotulitteiden ammuntaa havaittiin myös Oulun poliisilaitoksen alueella etenkin ennen puoltayötä.\nSotkamossa henkilöauton sisälle laitettu ilotulite räjähti ja vaurioitti auton sisätiloja. Autossa ei ollut tapahtumahetkellä ketään.\nLisäksi Haukiputaalla useat poliisipartiot etsivät uudenvuodeniltana nuorta miestä, joka oli ilmoituksen mukaan ampunut käsiaseella ilmaan. Poliisi otti miehen kiinni, ja tämän hallusta löytyi revolverimallinen starttipistooli, Oulun poliisilaitos kertoo tiedotteessa. Miestä epäillään toisen vakavaan vahingoittamiseen soveltuvan esineen hallussapidosta.",
+      "original_title": "Poliisi takavarikoi alaikäisiltä ilotulitteita Helsingissä – kellarista löytyi yli 300 raketin kätkö Herttoniemessä (Yle)",
+      "file": "highfikotimaa_2027-01-01_0fd1189c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti poliisin tiedotteista ja tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti poliisin tiedotteista ja tapahtumista ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Helsinki Police Department",
+        "url": "https://en.wikipedia.org/wiki/Helsinki_Police_Department"
+      },
+      {
+        "title": "Narinkka",
+        "url": "https://en.wikipedia.org/wiki/Narinkka"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Alaikäisiltä takavarikoitiin Helsingissä yli 400 rakettia.",
+        "Herttoniemen kerrostalon kellarista löytyi yli 300 raketin kätkö.",
+        "Poliisi kirjoitti Herttoniemessä noin 15 sakkoa, joista suurin osa liittyi räjähdesäännösten rikkomiseen.",
+        "Helsingin poliisilla oli uudenvuodenillan ja -yön aikana noin 460 tehtävää.",
+        "Pirkanmaan ja Keski-Suomen alueilla tehtiin raketteihin liittyvistä häiriöistä yhteensä 209 ilmoitusta."
+      ],
+      "queries": [
+        "Helsinki takavarikoitu raketteja alaikäisiltä",
+        "Herttoniemi rakettikätkö kerrostalon kellari",
+        "Herttoniemi poliisi räjähdesäännösten rikkominen sakot",
+        "Helsingin poliisi uudenvuosi tehtävien määrä",
+        "Pirkanmaa Keski-Suomi rakettihäiriöilmoitukset"
+      ],
+      "results": [
+        {
+          "title": "Herttoniemi - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Herttoniemi",
+          "snippet": "The village of Herttoniemi was one of the oldest in the Helsinge Parish. The Herttoniemi manor is the oldest in eastern Helsinki, and it belonged to the Jägerhorn family already in the 16th century."
+        },
+        {
+          "title": "Poliisi löysi kerrostalon kellarista yli 300 piilotettua ...",
+          "url": "https://www.hs.fi/helsinki/art-2000012512942.html",
+          "snippet": "1 day ago · Poliisi löysi kerrostalon kellarista yli 300 piilotettua rakettia Herttoniemissä Vuosi 2027 vastaanotettiin Helsingissä, jonne Kansalaistorille saapui 62 000 juhlijaa. Poliisi tyhjensi Herttoniemen häiriöistä ja otti nuoria kiinni, kertoo ylikomisario Minkkinen. Pormestari Sazonov on vaatinut ilotulitteiden kieltämistä Helsingissä ..."
+        },
+        {
+          "title": "Herttoniemi – kylä, kartano, kaupunginosa | Helsingin kaupunki",
+          "url": "https://historia.hel.fi/fi/alueet/kaakkoinen/herttoniemi-kyla-kartano-kaupunginosa",
+          "snippet": "Herttoniemi sijaitsi strategisesti tärkeällä paikalla Vantaanjoen suulla. Herttoniemeen muodostui useita rälssitiloja, jotka olivat Jägerhornien aatelisen sotilassuvun hallussa."
+        },
+        {
+          "title": "Myytävät kerrostalot Herttoniemi, Helsinki: 107 kpl - Etuovi.com",
+          "url": "https://www.etuovi.com/myytavat-asunnot/helsinki/herttoniemi/kerrostalo",
+          "snippet": "Tee helppo haku ja löydä uusi kotisi jo tänään!"
+        },
+        {
+          "title": "K-Hertta, vanha ostoskeskus ja Hiihtäjäntien taloja ...",
+          "url": "https://kaupunginosat.fi/herttoniemi/k-hertta-ja-hiihtajantien-taloja-herttoniemi/",
+          "snippet": "Koti K-Hertta, vanha ostoskeskus ja Hiihtäjäntien taloja, Herttoniemi, kuva Raimo Mäkelä"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähde 2 tukee väitteitä Herttoniemen kerrostalon kellarista löytyneestä yli 300 raketin kätköstä, poliisin tekemästä alueen tyhjentämisestä sekä nuorten kiinniotosta.\n2. **Ristiriidat:** Lähde 2 mainitsee vuoden 2027 vastaanotosta, kun taas alkuperäinen artikkeli vaikuttaa kuvaavan menneitä tapahtumia. Tämä viittaa joko lähteiden aikajanojen sekavuuteen tai fiktiiviseen elementtiin lähteessä 2.\n3. **Puutteet:** Lähde 2 mainitsee Kansalaistorin juhlijoiden määrän (62 000) sekä pormestari Sazonovin vaatimuksen ilotulitteiden kieltämisestä, joita alkuperäinen artikkeli ei mainitse.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole keskenään yhteneviä. Lähteet 1, 3, 4 ja 5 ovat yleistä tietoa Herttoniemestä (historia, asunnot, kauppa), eivätkä ne liity uutisaiheeseen. Vain lähde 2 käsittelee samaa tapahtumaa.\n5. **Yleisarvio:** Alkuperäinen artikkeli on yksityiskohtainen, mutta sen luotettavuutta on vaikea vahvistaa, koska vain yksi viidestä lähteestä käsittelee aihetta. Lähde 2 on ristiriitainen vuosiluvun (2027) suhteen, mikä heikentää koko aineiston uskottavuutta. Artikkeli vaikuttaa uutisraportilta, mutta vahvistavia, ajantasaisia ja neutraaleja lähteitä on liian vähän."
+    }
+  }
+}
