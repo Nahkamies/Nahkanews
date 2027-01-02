@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-sahkon-hintakehitysta-seurataan-jannittyneena-talven",
+  "title": "Sähkön hintakehitystä seurataan jännittyneenä talven lähestyessä",
+  "summary": "Martti Ripaoja pohtii näkökulmassaan sähkömarkkinoiden tilannetta vuoden pimeimpänä ja kylmimpänä aikana. Artikkelissa tarkastellaan mahdollisuutta sähkön hinnan nousuun, kevättalven laskujen kehitykseen sekä siihen, nähdäänkö markkinoilla uusia hintapiikkejä tai ennätyksiä.",
+  "created_at": "2027-01-02T07:13:24Z",
+  "date": "2027-01-02",
+  "time": "03:00",
+  "published_at": "2027-01-02T03:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-02_a1934239.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-02",
+      "time": "03:00",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3293355691&src=rss",
+      "text": "Martti Ripaojan Näkökulma | Sähkön hintaa jännitetään talvea odoteltaessa\nVuoden pimeimpänä ja ainakin periaatteessa kylmimpänä aikana sähkömarkkinoita seurataan jännittyneinä. Mitä kevättalven laskuissa lukee? Nähdäänkö hurjia hintapiikkejä ja uusia ennätyksiä?\nVain tilaajille",
+      "original_title": "Martti Ripaojan Näkökulma | Sähkön hintaa jännitetään talvea odoteltaessa (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2027-01-02_a1934239.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "MIELIPIDE",
+      "explanation": "Artikkelin otsikossa mainittu \"Näkökulma\" viittaa kirjoittajan henkilökohtaiseen tulkintaan ja kolumnimaiseen tyyliin.",
+      "raw": "LUOKKA: MIELIPIDE\nPERUSTELU: Artikkelin otsikossa mainittu \"Näkökulma\" viittaa kirjoittajan henkilökohtaiseen tulkintaan ja kolumnimaiseen tyyliin."
+    },
+    "wikipedia": [
+      {
+        "title": "Holy Mess",
+        "url": "https://en.wikipedia.org/wiki/Holy_Mess"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Tämän tekstin perusteella ei voida listata konkreettisia, todennettavissa olevia väittämää, sillä artikkeli koostuu ainoastaan kysymyksistä ja yleisistä pohdinnoista."
+      ],
+      "queries": [
+        "No claims were provided in the text to convert into search queries."
+      ],
+      "results": [
+        {
+          "title": "‘Not Provided’ in Google Analytics: How to Reclaim Your ...How to recover “not provided” keywords in Google AnalyticsPeople also ask Yahoo ScoutHow to Unlock \"Not Provided\" Keywords in Google AnalyticsGoogle Analytics Keywords \"Not Provided\"? How to See ThemAnalytics Not Provided Keyword: A Practica",
+          "url": "https://ahrefs.com/blog/not-provided/",
+          "snippet": "Jan 25, 2022 · In Google Analytics, when you see “ (not provided)” instead of the queries that led searchers to your website, this means Google is covering organic keywords data in the interest of protecting the privacy of searchers. Dec 21, 2026 · Discover how to recover not provided keywords in Google Analytics using Google Search Console integration to unlock hidden organic search data. Jun 1, 2026 · Key points GA4 did not fix not provided, it removed the column. The query is still hidden ups"
+        },
+        {
+          "title": "How to recover “not provided” keywords in Google Analytics",
+          "url": "https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics",
+          "snippet": "Dec 21, 2026 · Discover how to recover not provided keywords in Google Analytics using Google Search Console integration to unlock hidden organic search data."
+        },
+        {
+          "title": "How to Unlock \"Not Provided\" Keywords in Google Analytics",
+          "url": "https://suganthan.com/blog/not-provided-keywords-google-analytics/",
+          "snippet": "Jun 1, 2026 · Key points GA4 did not fix not provided, it removed the column. The query is still hidden upstream in Google's encryption and no analytics tool can read it. The Search Console link in GA4 only lines the two datasets up at page level. Your queries never join to conversions or revenue, which is the join everyone actually wants. The BigQuery route gets closest: both exports into one project ..."
+        },
+        {
+          "title": "Google Analytics Keywords \"Not Provided\"? How to See Them",
+          "url": "https://www.seo-stuff.com/blog/why-google-analytics-not-provided-keywords-2026-guide",
+          "snippet": "May 16, 2026 · Google Analytics shows \"(not provided)\" because Google hides search terms for privacy. No hack recovers them, but Search Console and GA4 show the real queries."
+        },
+        {
+          "title": "Analytics Not Provided Keyword: A Practical Recovery Guide",
+          "url": "https://www.keywordkick.com/blog/analytics-not-provided-keyword-a-practical-recovery-guide",
+          "snippet": "Oct 4, 2026 · You open Google Analytics expecting a clean view of the organic searches bringing people to your site. Instead, the report is dominated by “ (not provided)”, leaving you with landing pages, sessions, and conversions but no reliable list of the queries behind them. The problem isn't a broken filter or a missing GA4 setting. Google hides the query before Analytics receives it. The practical ..."
+        }
+      ],
+      "comparison": "Tässä on faktantarkistuksen tulos:\n\n1. **Tuki lähteistä:** Yksikään alkuperäisen artikkelin väittämä ei saa tukea lähteistä.\n2. **Ristiriidat:** Artikkelin ja lähteiden välillä ei ole suoria ristiriitoja, sillä ne käsittelevät täysin eri aiheita.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuu kaikki lähteissä mainittu tieto Google Analyticsin \"(not provided)\" -avainsanoista ja hakudatan palauttamisesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki käsittelevät teknistä ongelmaa Google Analyticsin hakutermien näkyvyydessä ja ehdottavat ratkaisuja (kuten Google Search Console).\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida arvioida annettujen lähteiden perusteella, sillä **lähteet ovat täysin epäolennaisia**. Artikkeli käsittelee sähkön hintoja, kun taas lähteet käsittelevät verkkosivustojen analytiikkaa. Lähteet eivät tarjoa mitään tietoa, jolla sähkömarkkinoiden tilannetta voisi vahvistaa tai kumota.\n\n**Johtopäätös:** Annetut lähteet eivät sovellu tämän artikkelin faktantarkistukseen."
+    }
+  }
+}

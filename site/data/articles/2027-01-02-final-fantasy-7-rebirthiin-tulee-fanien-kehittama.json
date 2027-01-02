@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-final-fantasy-7-rebirthiin-tulee-fanien-kehittama",
+  "title": "Final Fantasy 7 Rebirthiin tulee fanien kehittämä yhdeksän pelaajan co-op-modi",
+  "summary": "Skotlantilainen YouTube-tuottaja Claymore kehittää epävirallista moninpelimodia Final Fantasy 7 Rebirthin PC-versioon, ja sen beta-versio julkaistaan tulevaisuudessa NexusMods-palvelussa. Modi mahdollistaa jopa yhdeksän pelaajan yhteispelin, jossa isäntäpelaajan tallennustiedosto synkronoi etenemisen kaikille osallistujille. Modin ominaisuuksiin kuuluvat jaettu Materia, pelaajakeskeiset tiimihyökkäykset sekä pelaajamäärän mukaan skaalautuvat pomotaistelut, ja pelattavissa ovat myös hahmot kuten Zack ja Sephiroth. Vaikka osa minipeleistä on vielä työn alla, beta julkaistaan heti kun versio on vakaa; tarkkaa julkaisupäivää ei ole vielä ilmoitettu.",
+  "created_at": "2027-01-02T07:13:04Z",
+  "date": "2027-01-02",
+  "time": "07:00",
+  "published_at": "2027-01-02T07:00:00",
+  "category": "Lifestyle",
+  "source_names": [
+    "Lifestyle"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfilifestyle_2027-01-02_6f034c90.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfilifestyle",
+      "date": "2027-01-02",
+      "time": "07:00",
+      "url": "https://high.fi/rd.cfm?rid=1051&sid=3293361404&src=rss",
+      "text": "Fanien tekemä modi mahdollistaa jopa yhdeksän pelaajan yhteisen matkan Final Fantasy 7 Rebirthissa PC:llä, beta-versio on tulossa NexusModsiin eikä julkaisupäivää ole asetettu.\nProjektin takana on Claymore, skotlantilainen youtube-tuottaja, joka on mainostanut sen pitkän kantaman yhteyttä pelaajiin eri puolilla maailmaa. Kyseessä on epävirallinen luomus, ei Square Enixin ominaisuus. Tiedot tulivat julkisuuteen Pirat_Nation-tilin X-julkaisussa 30. joulukuuta 20 minuutin pelikuvan ohella, ja TheGamer uutisoi projektista samana päivänä.\nMiten tallennustiedoston jakava co-op toimii\nJulkaisussa mainitaan julkiset ja yksityiset pelit, vaihtoehto aloittaa uudella tallennustiedostolla tai jatkaa olemassa olevaa moditonta peliä sekä isäntäpelaajan jakama tallennustiedosto, joka pitää etenemisen synkronoituna kaikille istunnossa mukana oleville. Pelaajat voivat sitten hajaantua tutkimaan ja taistelemaan yksin tai ryhmissä.\nModi lupaa myös jaetun Materian, tiimihyökkäyksiä, jotka on rakennettu pelaajien eikä NPC-hahmojen ympärille, sekä pomoja, jotka skaalautuvat niitä vastassa olevien pelaajien määrään. Zackin, Sephirothin ja Cait Sithin kaltaisia hahmoja voi pelata.\nRebirth on rakennettu Unreal Engine 4:llä, ja remake-trilogian ympärillä on jo vahva PC-modifikointiyhteisö pelin korjauksista visuaalisiin uudistuksiin.\nBeta kun versio on vakaa\nCo-op-minipelit kuten Chocobo Racing ja Gold Saucer ovat yhä työn alla, eikä modi ole vielä julkisesti saatavilla. Betaversio ladataan Claymoren NexusMods-sivulle, kun versio on vakautunut; päivämäärää ei ole kerrottu.\nFinal Fantasy 7 Rebirth julkaistiin PlayStation 5:llä 29. helmikuuta 2024 ja saapui Windowsille Steamissa 23. tammikuuta 2025. Modi on tarkoitettu vain Windows-versiolle.",
+      "original_title": "Yhdeksän pelaajan co-op-modi Final Fantasy 7 Rebirthiin siirtyy betaan (Gamereactor / Pelit)",
+      "file": "highfilifestyle_2027-01-02_6f034c90.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti uudesta pelimodista, sen ominaisuuksista ja julkaisutavoista ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti uudesta pelimodista, sen ominaisuuksista ja julkaisutavoista ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Final Fantasy VII Rebirth",
+        "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth"
+      },
+      {
+        "title": "Claymore",
+        "url": "https://en.wikipedia.org/wiki/Claymore"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Fanien tekemä modi mahdollistaa jopa yhdeksän pelaajan co-op-pelaamisen Final Fantasy 7 Rebirthin PC-versiossa.",
+        "Projektin takana on skotlantilainen youtube-tuottaja Claymore.",
+        "Tiedot modista julkaistiin Pirat_Nation-tilin X-julkaisussa 30. joulukuuta.",
+        "Modin beta-versio julkaistaan NexusMods-palvelussa, mutta julkaisupäivää ei ole asetettu.",
+        "Final Fantasy 7 Rebirth julkaistiin PlayStation 5:llä 29. helmikuuta 2024 ja Windowsille 23. tammikuuta 2025."
+      ],
+      "queries": [
+        "Final Fantasy 7 Rebirth PC co-op mod",
+        "Claymore YouTuber Final Fantasy 7 Rebirth mod",
+        "Pirat_Nation X post Final Fantasy 7 Rebirth",
+        "Final Fantasy 7 Rebirth co-op mod NexusMods",
+        "Final Fantasy 7 Rebirth PC release date"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
