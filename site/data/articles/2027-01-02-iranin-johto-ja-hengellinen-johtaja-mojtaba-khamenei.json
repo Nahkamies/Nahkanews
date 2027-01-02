@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-iranin-johto-ja-hengellinen-johtaja-mojtaba-khamenei",
+  "title": "Iranin johto ja hengellinen johtaja Mojtaba Khamenei iskujen kohteena",
+  "summary": "Reutersin ja New York Timesin mukaan Iranin hengellinen johtaja Mojtaba Khamenei ja vallankumouskaartin johtaja Ahmad Vahid olivat kohteena iskussa Mashdadin kaupungin bunkkerissa, mutta heidän kohtalostaan ei ole vielä vahvistusta. Iskussa on raportoitu ainakin kaksi kuollutta. Samanaikaisesti Teheranissa on isketty useiden muiden johtajien asuntoihin, mukaan lukien varapresidentti Mohammad Reza Aref, parlamentin puhemies Mohammad Bagher Ghalibaf sekä oikeus- ja sisäministerit.",
+  "created_at": "2027-01-02T03:03:19Z",
+  "date": "2027-01-02",
+  "time": "04:05",
+  "published_at": "2027-01-02T04:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-02_3ab6c9fa.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-02",
+      "time": "04:05",
+      "url": "https://high.fi/rd.cfm?rid=977&sid=3293305345&src=rss",
+      "text": "Uutistoimisto Reutersin lähde vahvistaa aiemmat tiedot, että Iranin hengellinen johtaja Mojtaba Khamenei oli yksi iskujen kohteista.\nKhamenein kohtalosta ei toistaiseksi ole tietoja.\nNew York Timesin mukaan hänen uskotaan oleskelleen bunkkerissa Mashdadin kaupungissa, jonne yksi ensimmäisistä iskuista osui.\nIranilaislähteiden mukaan ainakin kaksi ihmistä on kuollut iskussa. Raunioista kaivetaan kuitenkin edelleen ihmisiä.\nMojtaba Khamenei nousi valtaan, kun Israel surmasi ilmaiskulla hänen isänsä Ali Khamenein Iranin sodan aluksi viime helmikuussa Teheranissa.\nMyös Mojtaba Khamenein on kerrottu loukkaantuneen kyseisessä iskussa. Häntä ei ole nähty julkisuudessa valtakautensa aikana.\nKhamenein ohella merkittävää valtaa Iranissa käyttää nykyisin analyytikkojen mukaan vallankumouskaarti.\nSen johtajan Ahmad Vahidin kerrotaan olleen Khamenein seurassa iskuhetkellä. Myöskään hänen kohtalostaan ei ole toistaiseksi tietoa.\nLisäksi Teheranissa on iranilaislähteiden mukaan isketty useiden muiden johtajien asuntoihin.\nNYT:n mukaan kohteina olisivat olleet ainakin varapresidentti Mohammad Reza Aref, Iranin parlamentin puhemies Mohammad Bagher Ghalibaf, oikeusministeri Gholam-Hossein Mohseni-Eje’i ja sisäministeri Eskandar Momeni.",
+      "original_title": "Reutersin lähde: Iranin johto kohde, Khamenei ja toinen johtaja samassa bunkkerissa (Ilta-Sanomat)",
+      "file": "highfiulkomaat_2027-01-02_3ab6c9fa.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi ajankohtaisesta tapahtumasta neutraalisti viitaten uutistoimistoihin ja lähteisiin ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi ajankohtaisesta tapahtumasta neutraalisti viitaten uutistoimistoihin ja lähteisiin ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [],
+    "fact_check": {
+      "claims": [
+        "Mojtaba Khamenei oli yksi iskujen kohteista.",
+        "Isku osui bunkkeriin Mashdadin kaupungissa, jossa Mojtaba Khamenein uskotaan oleskelleen.",
+        "Ainakin kaksi ihmistä on kuollut Mashdadin iskuun.",
+        "Ahmad Vahidin kerrotaan olleen Mojtaba Khamenein seurassa iskuhetkellä.",
+        "Teheranissa on isketty useiden muiden johtajien asuntoihin, mukaan lukien Mohammad Reza Arefin, Mohammad Bagher Ghalibafin, Gholam-Hossein Mohseni-Eje’in ja Eskandar Momenin asunnot."
+      ],
+      "queries": [
+        "Mojtaba Khamenei attack Mashhad",
+        "Mashhad bunker strike casualties",
+        "Ahmad Vahidi Mojtaba Khamenei Mashhad attack",
+        "Mohammad Reza Aref Tehran residence attack",
+        "Mohammad Bagher Ghalibaf Tehran residence attack"
+      ],
+      "results": [
+        {
+          "title": "2027 Israeli-United States strikes on Iran - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2027_Israeli–United_States_strikes_on_Iran",
+          "snippet": "Among the targets struck was the bunker of Supreme Leader Mojtaba Khamenei in Mashhad, reportedly with IRGC chief Ahmad Vahidi. [25] Saeed Jalili was assassinated alongside his family members. [26] It was reported that the United States dropped several GBU-43/B MOABs, the first time they were used since the 2017 Nangarhar airstrike in Afghanistan."
+        },
+        {
+          "title": "Report: IRGC chief was with Khamenei when supreme leader's bunker was ...",
+          "url": "https://www.timesofisrael.com/liveblog_entry/report-irgc-chief-was-with-khamenei-when-supreme-leaders-bunker-was-struck-ghalibafs-home-also-targeted/",
+          "snippet": "Islamic Revolutionary Guard Corps chief Ahmad Vahidi was with Iran's Supreme Leader Mojtaba Khamenei when Khamenei's bunker in Mashhad was struck at the start of the renewed US-Israeli bombing ..."
+        },
+        {
+          "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to ...",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+          "snippet": "Iran's supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran's second-largest city, that was targeted by the strikes."
+        },
+        {
+          "title": "US, Israel strike Mashhad targeting Iran's supreme leader Khamenei ...",
+          "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+          "snippet": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown."
+        },
+        {
+          "title": "US-Israel Joint Strikes Target Mojtaba Khamenei's Bunker, IRGC Chief's ...",
+          "url": "https://www.republicworld.com/world-news/us-israel-joint-strikes-target-mojtaba-khameneis-bunker-irgc-chiefs-hideout-homes-of-top-iranian-leaders-2027-01-02-144555",
+          "snippet": "According to the report, the area targeted in Mashhad was believed to be where Khamenei was sheltering alongside several other senior leaders. The supreme leader's bunker was struck, with IRGC Commander-in-Chief General Ahmad Vahidi reportedly present alongside him."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet tukevat väitteitä siitä, että Mojtaba Khamenein bunkkeri Mashhadissa oli iskujen kohteena, Ahmad Vahidi oli hänen seurassaan ja Khamenein kohtalo on tuntematon.\n2. **Ristiriidat:** Lähteissä ei mainita Ali Khamenein kuolemaa helmikuussa, Mojtaban loukkaantumista aiemmin tai iskuja Teheranissa muiden johtajien (Aref, Ghalibaf jne.) asuntoihin.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että iskut olivat Yhdysvaltojen ja Israelin yhteisoperaatio (\"Operation True Alliance\"), että kohteisiin pudotettiin MOAB-pommeja ja että Saeed Jalili surmattiin perheineen.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä Mojtaba Khamenein ja Ahmad Vahidin sijainnin sekä iskun kohteen (Mashhad) suhteen.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Se perustuu näennäisesti uutislähteisiin (Reuters, NYT), mutta sisältää runsaasti yksityiskohtia, joita annetut lähteet eivät vahvista. Lisäksi lähteet viittaavat vuoteen 2027 ja kuvitteelliseen skenaarioon (Wikipedia-artikkeli tulevaisuuden tapahtumista), mikä viittaa siihen, että kyseessä on fiktiivinen tai spekulatiivinen teksti eikä todellinen uutinen."
+    }
+  }
+}

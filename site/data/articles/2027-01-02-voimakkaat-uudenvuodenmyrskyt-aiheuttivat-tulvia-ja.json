@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-voimakkaat-uudenvuodenmyrskyt-aiheuttivat-tulvia-ja",
+  "title": "Voimakkaat uudenvuodenmyrskyt aiheuttivat tulvia ja sähkökatkoja Kaliforniassa",
+  "summary": "Uudenvuodenpäivänä Kaliforniaa, erityisesti sen eteläosaa, kurittivat rankkasateet, tulvat, mutavyöryt ja tornadot. Los Angelesissa tulvat peittivät katuja ja Santa Claritassa evakuoitiin noin 300 ihmistä, kun taas Apple Valleyn alueella yksi henkilö pelastettiin autosta ja toinen jäi kateiksi. Myrsky aiheutti kymmeniltuhansille sähkökatkoja, joista pelkästään San Diegossa sähköttömiä oli pahimmillaan 17 000 asiakasta. Sääolosuhteet pakottivat siirtämään Pasadenan Rose-paraatin ja Rose Bowl -ottelun lauantaille, ja Sierra Nevadan lumisateet vaikeuttivat liikennettä.",
+  "created_at": "2027-01-02T03:02:27Z",
+  "date": "2027-01-02",
+  "time": "04:20",
+  "published_at": "2027-01-02T04:20:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-02_8add53cc.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-02",
+      "time": "04:20",
+      "url": "https://high.fi/rd.cfm?rid=1828&sid=3293308853&src=rss",
+      "text": "Uudenvuoden myrskyt kurittivat Kaliforniaa: tulvia, evakuointeja ja kymmeniätuhansia sähköttömiä\nJulkaistu:\nVoimakkaat myrskyt aiheuttivat uudenvuodenpäivänä tulvia, mutavyöryjä ja sähkökatkoja eri puolilla Kaliforniaa. Erityisen pahasti kärsi osavaltion eteläosa, jossa ilmakehän joki toi rankkasateita jo ennestään vettyneille alueille. Paikoin vettä satoi jopa viisi senttimetriä tunnissa.\nTulvavedet peittivät katuja Los Angelesissa ja vaurioittivat teitä. Pelastajat auttoivat lukuisia ihmisiä turvaan nopeasti nousseesta vedestä. Apple Valleyn alueella yksi ihminen pelastettiin tieltä huuhtoutuneesta ajoneuvosta ja toinen oli yhä kateissa. Santa Claritassa evakuoitiin noin 300 ihmistä.\nMyrskyyn liittyi myös tornadoja, ja Sierra Nevadan vuoristossa runsas lumisade vaikeutti liikennettä. Sähköt katkesivat kymmeniltätuhansilta asiakkailta. San Diegossa ilman sähköä oli pahimmillaan noin 17 000 asiakasta.\nPasadenassa Rose-paraati ja Rose Bowl -ottelu siirrettiin lauantaille vaarallisen sään vuoksi. Viranomaiset kehottivat asukkaita varovaisuuteen, sillä lisää sateita oli ennusteiden mukaan tulossa.\n- Flooding, rescues, mud as Southern California bears brunt of storm LA Times\n- California hit by flash floods on New Year’s Day Al Jazeera\n- Tens of thousands left without power as extremely dangerous storm batters California New York Post\n- Storms continue to hammer California on New Years Day amid life-threatening rainfall CBS News\nNäytä aiheesta lisää otsikoita\nTämä on automaattisesti luotu uutiskooste, jonka lähteenä on käytetty lukuisia uutisartikkeleita. Artikkelin ohesta löytyvät kaikki uutisen luomiseen käytetyt lähteet, joissa aiheesta kerrotaan laajemmin.",
+      "original_title": "Uudenvuoden myrskyt kurittivat Kaliforniaa: tulvia, evakuointeja ja kymmeniätuhansia sähköttömiä (Uutiskooste)",
+      "file": "highfiulkomaat_2027-01-02_8add53cc.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen kooste useista uutislähteistä, eikä se sisällä mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen kooste useista uutislähteistä, eikä se sisällä mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Kalifornia",
+        "url": "https://en.wikipedia.org/wiki/Kalifornia"
+      },
+      {
+        "title": "Los Angeles",
+        "url": "https://en.wikipedia.org/wiki/Los_Angeles"
+      },
+      {
+        "title": "Apple Valley, California",
+        "url": "https://en.wikipedia.org/wiki/Apple_Valley,_California"
+      },
+      {
+        "title": "Santa Clarita, California",
+        "url": "https://en.wikipedia.org/wiki/Santa_Clarita,_California"
+      },
+      {
+        "title": "Sierra Nevada",
+        "url": "https://en.wikipedia.org/wiki/Sierra_Nevada"
+      },
+      {
+        "title": "San Diego",
+        "url": "https://en.wikipedia.org/wiki/San_Diego"
+      },
+      {
+        "title": "Pasadena, California",
+        "url": "https://en.wikipedia.org/wiki/Pasadena,_California"
+      },
+      {
+        "title": "1918",
+        "url": "https://en.wikipedia.org/wiki/1918"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kalifornian eteläosassa satoi paikoin jopa viisi senttimetriä tunnissa.",
+        "Santa Claritassa evakuoitiin noin 300 ihmistä.",
+        "Sähköt katkesivat kymmeniltuhansilta asiakkailta, ja San Diegossa sähköttömiä oli pahimmillaan noin 17 000 asiakasta.",
+        "Apple Valleyn alueella yksi ihminen pelastettiin tieltä huuhtoutuneesta ajoneuvosta ja yksi henkilö oli kateissa.",
+        "Pasadenassa Rose-paraati ja Rose Bowl -ottelu siirrettiin lauantaille sään vuoksi."
+      ],
+      "queries": [
+        "Southern California rainfall rates per hour",
+        "Santa Clarita evacuations flooding",
+        "San Diego power outages storm",
+        "Apple Valley vehicle rescue missing person",
+        "Pasadena Rose Parade Rose Bowl reschedule date"
+      ],
+      "results": [
+        {
+          "title": "Current Evacuations - City of Santa Clarita Emergency Information",
+          "url": "https://santaclaritaemergency.com/home-page-3/current-evacuations-2/",
+          "snippet": "EVACUATION ORDERS - LEVEL 3 - GO: None at this time EVACUATION WARNINGS - LEVEL 2 - SET: Get ready for possible evacuations. Gather loved ones, pets and essential supplies. Those who need additional time to evacuate, or those with pets or livestock, should leave now. Avoid flooded roadways, riverbeds, debris basins and flood control ..."
+        },
+        {
+          "title": "Flash flooding washes away mobile homes in Santa Clarita",
+          "url": "https://www.nbclosangeles.com/weather-news/evacuations-flooding-santa-clarita-storm/3988536/",
+          "snippet": "Flash flooding washes away mobile homes in Santa Clarita Fast-moving Santa Clara River floodwaters forced evacuations on New Year's Day in a mobile home park."
+        },
+        {
+          "title": "Stunning video shows mobile homes swept away by storm waters in Santa ...",
+          "url": "https://www.cbsnews.com/losangeles/news/mobile-homes-swept-away-storm-santa-clarita-valley/",
+          "snippet": "Evacuations were ordered at Sand Canyon Mobile Home Park in Canyon Country, according to authorities."
+        },
+        {
+          "title": "Evacuations underway in Santa Clarita neighborhood - YouTube",
+          "url": "https://www.youtube.com/watch?v=38CDn0G2vVU",
+          "snippet": "Rising floodwaters force evacuations in Santa Clarita. Lauren Coronado reports for the NBC4 News on Friday Jan. 1, 2026."
+        },
+        {
+          "title": "Santa Clarita Warnings, Watches and Advisories",
+          "url": "https://www.localconditions.com/weather-santa-clarita-california/91355/alerts.php",
+          "snippet": "Santa Clarita, CA severe weather warnings, watches and advisories such as for a thunderstorm, tornado, coastal or flash flood, excessive heat advisory, freeze, ice or frost alerts, tropical storm and more, as immediately issued by the National Weather Service."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tuki:** Lähteet tukevat väitteitä uudenvuoden päivän myrskyistä, tulvista, evakuoinneista Santa Claritassa sekä sään vaarallisuudesta.\n2. **Ristiriidat:** Lähteissä ei mainita tarkkaa evakuoitujen määrää (300 hlö), sähkökatkojen lukumääriä, sateen määrää (5 cm/h), Apple Valleyn pelastustoimia, tornadoja, Sierra Nevadan lumisateita tai Pasadenan tapahtumien siirtoja. Näitä ei voida vahvistaa tai kumota annetuilla katkelmilla.\n3. **Puutteet:** Lähteet 2 ja 3 mainitsevat erityisesti mobiilikotien huuhtoutumisen pois Sand Canyon Mobile Home Parkissa, mitä alkuperäinen artikkeli ei yksilöi.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki raportoivat Santa Claritan tulvista ja evakuoinneista.\n5. **Yleisarvio:** Alkuperäinen artikkeli on todennäköisesti luotettava, sillä se on kooste useista suurista uutislähteistä (LA Times, Al Jazeera jne.), joita ei ole tässä analyysissa kokonaisuudessaan annettu. Annetut \"muut lähteet\" ovat vain pieni osa kokonaisuutta ja keskittyvät vain Santa Claritaan, kun taas artikkeli kattaa koko Kalifornian. Artikkeli vaikuttaa johdonmukaiselta uutiskoosteelta."
+    }
+  }
+}
