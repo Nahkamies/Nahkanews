@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-raskaasti-varustautunut-poliisiyksikko-teki-kiinniotton",
+  "title": "Raskaasti varustautunut poliisiyksikkö teki kiinniotton Riihimäellä lauantaiaamuna",
+  "summary": "Hämeen poliisi reagoi lauantaiaamuna noin kello 10.10 tulleeseen hälytykseen Peltosaaressa sijaitsevassa kerrostalossa. Rynnäkkövarusteisiin ja aseisiin varustautuneet poliisit suorittivat kiinnioton ja vei talosta pois yhden henkilön sekä esineistöä noin kello 12.30. Poliisi ei ole vielä kommentoinut operaation tarkempaa syytä, mutta naapurustossa asuvat kuvailevat kyseistä rappua ajoittain levottomaksi.",
+  "created_at": "2027-01-02T12:07:07Z",
+  "date": "2027-01-02",
+  "time": "13:10",
+  "published_at": "2027-01-02T13:10:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-02_9bd4600e.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-02",
+      "time": "13:10",
+      "url": "https://high.fi/rd.cfm?rid=978&sid=3293409517&src=rss",
+      "text": "Eetu palasi kaupasta ja kohtasi hurjan näyn kotitalollaan: ”Osalla näkyi aseet”\nVuoden ensimmäinen viikonloppu alkoi riihimäkeläisessä kerrostalossa erikoisissa merkeissä, kun raskaasti varustautuneet poliisit saapuivat paikalle.\nRiihimäkeläinen Eetu oli palaamassa kotiinsa kaupasta, kun huomasi poliisien menevän naapurirappuun.\n– Heillä oli rynnäkkövarusteet päällä ja osalla näkyi aseet, Eetu kuvailee näkyä.\nHänen mukaansa poliisit toivat kerrostalosta pian ulos jotain ”kättä pidempää” sekä yhden kiinniotetun ihmisen.\nKello oli noin 12.30.\nHämeen poliisista kerrotaan, että poliisi sai hälytyksen Peltosaaressa sijaitsevalle kerrostalolle kymmenen jälkeen lauantaiaamuna. Poliisi ei toistaiseksi kommentoi, mistä tilanteessa oli kyse.\nVuoden päivät kerrostalossa asunut Eetu kertoo, että erityisesti naapurirappu on ollut ajoittain levoton.\n– Kuuluu välillä älämölöä ja huutoa. Pari viikkoa sitten paikalla oli viimeksi poliisit, Eetu muistelee.",
+      "original_title": "Eetu palasi kaupasta ja kohtasi hurjan näyn kotitalollaan: ”Osalla näkyi aseet” (Iltalehti)",
+      "file": "highfikotimaa_2027-01-02_9bd4600e.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneesta poliisitoimenpiteestä neutraalisti, perustuen silminnäkijän havaintoihin ja poliisin vahvistamaan tietoon.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneesta poliisitoimenpiteestä neutraalisti, perustuen silminnäkijän havaintoihin ja poliisin vahvistamaan tietoon."
+    },
+    "wikipedia": [
+      {
+        "title": "Eetu",
+        "url": "https://en.wikipedia.org/wiki/Eetu"
+      },
+      {
+        "title": "612 march",
+        "url": "https://en.wikipedia.org/wiki/612_march"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Raskaasti varustautuneet poliisit saapuivat kerrostalolle Riihimäellä.",
+        "Poliisit ottivat tilanteessa yhden ihmisen kiinni ja toi ulos esineen, jota kuvailtiin \"kättä pidemmäksi\".",
+        "Hämeen poliisi sai hälytyksen Peltosaaressa sijaitsevalle kerrostalolle lauantaiaamuna kello 10.10.",
+        "Tapahtumaan liittyvä havainto tehtiin noin kello 12.30.",
+        "Kyseisessä kohteessa on ollut poliiseja myös noin kaksi viikkoa aiemmin."
+      ],
+      "queries": [
+        "poliisioperaatio Riihimäki Peltosaari",
+        "poliisi kiinniotto Riihimäki Peltosaari",
+        "Hämeen poliisi Riihimäki Peltosaari lauantai 10.10"
+      ],
+      "results": [
+        {
+          "title": "Peltosaari – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Peltosaari",
+          "snippet": "Peltosaari on Riihimäen 20. kaupunginosa. [2] Se sijaitsee Vantaanjoen varrella, rautatieaseman, matkakeskuksen sekä muiden keskustan palveluiden lähellä. Kaupunginosan rakentaminen aloitettiin vuonna 1973. [3] Rakennuskanta on suurimmaksi osaksi kerrostaloja. Kadut on nimetty pääasiassa avaruusaiheisesti, esimerkiksi Telluskatu, Jupiterinkatu, Linnunradankatu ja Merkuriuksenkuja. Suurin ..."
+        },
+        {
+          "title": "Riihimäen Peltosaaressa poliisioperaatio | MTV UutisetPeltosaari - RiihimäkiPeople also ask Yahoo ScoutVideosPeltosaari - RiihimäkiRiihimäki: Käynnissä suuri poliisioperaatio - IltalehtiPoliisioperaatio ihmetytti Riihimäellä - IltalehtiPoliisilla oli tiistaina iltapäivällä mittava operaatio ...Pelto",
+          "url": "https://www.mtvuutiset.fi/artikkeli/riihimaella-kaynnissa-iso-poliisioperaatio/8995810",
+          "snippet": "Aug 25, 2024 · Riihimäen Peltosaaressa on ollut häiriökäyttäytymiseen liittyvä poliisioperaatio, joka on nyt ohi. Hämeen poliisi kertoi alkuillasta hätäkeskuksen saaneen tänään sunnuntaina kello 16 jälkeen ilmoituksia miehestä, joka käyttäytyi uhkaavasti ja heitti tavaroita ulos kerrostaloasunnon ikkunasta. Mar 17, 2026 · Peltosaari 29.10.2026 Tiedotteet Vaikuta ja tutustu Talousarvio Kaupunginjohtajan talousarvioehdotus vuodelle 2027: tulos 3,3 miljoonaa alijäämäinen – talouden tasapainottamist"
+        },
+        {
+          "title": "Peltosaari - Riihimäki",
+          "url": "https://www.riihimaki.fi/avainsana/peltosaari/",
+          "snippet": "Mar 17, 2026 · Peltosaari 29.10.2026 Tiedotteet Vaikuta ja tutustu Talousarvio Kaupunginjohtajan talousarvioehdotus vuodelle 2027: tulos 3,3 miljoonaa alijäämäinen – talouden tasapainottamista jatkettava"
+        },
+        {
+          "title": "Peltosaari - Riihimäki",
+          "url": "https://www.riihimaki.fi/en/avainsana/peltosaari/",
+          "snippet": "Peltosaari park complex plan on display 27.5.2025 News Living in Riihimäki Peltosaari Published over a year ago Residents interested in the co-development of Peltosaari are invited to a workshop 3.2.2025 News Living in Riihimäki Peltosaari Published over a year ago Agricultural plots for rent 17.12.2024 News Inquiry Published over 2 years ago"
+        },
+        {
+          "title": "Poliisioperaatio ihmetytti Riihimäellä - Iltalehti",
+          "url": "https://www.iltalehti.fi/uutiset/a/2015080620141182",
+          "snippet": "Aug 6, 2015 · Riihimäellä Peltosaaressa oli tänään poliisioperaatio, joka herätti paikallisten huomion."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat, että Riihimäen Peltosaaressa on sijainnut kerrostaloja ja että alueella on tapahtunut poliisioperaatioita (Lähteet 1, 2 ja 5).\n2. **Ristiriidat:** Lähteet eivät vahvista artikkelin kuvaamaa tiettyä tapahtumaa (vuoden ensimmäinen viikonloppu, kello 12.30, rynnäkkövarusteet). Lähde 2 kuvaa eri operaatiota (sunnuntai klo 16 jälkeen, tavaroiden heittelyä ikkunasta).\n3. **Puuttuva tieto:** Lähteet eivät mainitse \"Eetua\" tai hänen havaintojaan aseista ja kiinniotetusta henkilöstä.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä siltä osin, että ne kuvaavat Peltosaaren maantiedettä ja mainitsevat alueella olleen useita eri poliisioperaatioita eri aikoina (2015, 2024).\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähteet viittaavat eri tapahtumiin tai yleiseen aluekuvaukseen. Artikkeli vaikuttaa olevan yksittäinen uutisraportti, jolle ei löydy tukea näistä nimenomaisista katkelmista. Luotettavuus on tässä vertailussa heikko, koska faktat (aika, kulku) eivät kohtaa."
+    }
+  }
+}
