@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-yhdysvallat-ja-israel-ovat-tehneet-iskuja-useisiin",
+  "title": "Yhdysvallat ja Israel ovat tehneet iskuja useisiin kohteisiin Iranissa",
+  "summary": "Yhdysvallat ja Israel ovat iskeneet useisiin kohteisiin Iranissa, minkä presidentti Donald Trump ja Israelin asevoimat ovat vahvistaneet. Iranilaismediat raportoivat räjähdyksistä useissa kaupungeissa, muun muassa pääkaupunki Teheranissa sekä Mashhadissa ja Isfahanissa. Samalla Israelin asevoimat ovat varoittaneet maata lähestyvistä ohjuksista ja vahvistaneet torjuntajärjestelmiensä olevan toiminnassa.",
+  "created_at": "2027-01-02T00:02:20Z",
+  "date": "2027-01-02",
+  "time": "01:45",
+  "published_at": "2027-01-02T01:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-02_a3bd6db4.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-02",
+      "time": "01:45",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293278610&src=rss",
+      "text": "Iranilaismediat ovat raportoineet räjähdyksistä ympäri Irania. Yhdysvallat vahvistaa hyökkäyksen.\nIranilaismediat ovat raportoineet räjähdyksistä monissa kaupungeissa ympäri Irania.\nIranin virallisen uutistoimiston Irnan mukaan räjähdyksiä on kuultu muun muassa pääkaupunki Teheranissa sekä toiseksi suurimmassa kaupungissa Mashhadissa maan koillisosassa.\nIranilaiskanava Iribin mukaan myös Iranin keskiosassa sijaitsevassa maan kolmanneksi suurimmassa kaupungissa Isfahanissa on kuulunut räjähdyksiä.\nLue myös: Trump hehkutti menestystä Iranissa – Iran esitteli droonitehtaitaan televisiossa\nYhdysvaltalaismediat kertoivat aiemmin tällä viikolla, että Yhdysvaltain presidentti Donald Trump harkitsee uusia iskuja Iraniin.\nNyt Yhdysvallat ja Israel ovat iskeneet useisiin kohteisiin Iranissa, kertovat yhdysvaltalaismediat New York Times ja Axios virkamieslähteidensä pohjalta.\nTrump vahvistaa asian Truth Social -viestipalvelussaan.\nIsraelin asevoimat on vahvistanut tekevänsä iskuja Iraniin yhdessä Yhdysvaltojen kanssa. Se varoittaa Iranin suunnasta Israelia lähestyvistä ohjuksista.\nAsevoimien mukaan torjuntajärjestelmät ovat toiminnassa.",
+      "original_title": "Yhdysvallat ja Israel kertovat tehneensä iskuja Iraniin (MTV Uutiset)",
+      "file": "highfiulkomaat_2027-01-02_a3bd6db4.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu suoriin vahvistuksiin ja uutistoimistojen tiedotteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu suoriin vahvistuksiin ja uutistoimistojen tiedotteisiin ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "The New York Times",
+        "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+      },
+      {
+        "title": "Axios",
+        "url": "https://en.wikipedia.org/wiki/Axios"
+      },
+      {
+        "title": "Truth Social",
+        "url": "https://en.wikipedia.org/wiki/Truth_Social"
+      },
+      {
+        "title": "Tehran",
+        "url": "https://en.wikipedia.org/wiki/Tehran"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Iranilaiset mediat (Irna ja Irib) ovat raportoineet räjähdyksistä Teheranissa, Mashhadissa ja Isfahanissa.",
+        "Yhdysvallat ja Israel ovat iskeneet useisiin kohteisiin Iranissa.",
+        "Donald Trump on vahvistanut iskujen tapahtuneen Truth Social -viestipalvelussa.",
+        "Israelin asevoimat ovat vahvistaneet tehneensä iskuja Iraniin yhdessä Yhdysvaltojen kanssa.",
+        "Israelin asevoimat ovat varoittaneet Iranin suunnasta tulevista ohjuksista ja ilmoittaneet torjuntajärjestelmien olevan toiminnassa."
+      ],
+      "queries": [
+        "explosions Tehran Mashhad Isfahan Irna Irib",
+        "US Israel strikes Iran targets",
+        "Donald Trump Truth Social Iran strikes",
+        "IDF US joint strikes Iran",
+        "IDF missile warnings Iran interceptors"
+      ],
+      "results": [
+        {
+          "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "snippet": "1 day ago · Explosions have been heard in several Iranian cities, including the capital, Tehran, as tensions between Iran and the United States rise. Iran’s Fars news agency reported late on Friday three ..."
+        },
+        {
+          "title": "Explosions Heard in Tehran, Isfahan and Karaj, According to ...",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/explosions-heard-in-tehran-isfahan-and-karaj-according-to-iran-state-media-XKA45UIRiEJkbZ8LiH8N",
+          "snippet": "33 minutes ago · Three explosions were also heard in Mashhad in northeastern Iran, IRIB said. The Iranian broadcaster showed footage of a blast on a building inside the city and ambulances rushing to the scene."
+        },
+        {
+          "title": "Iranian state media reports explosions in Tehran and other ...",
+          "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+          "snippet": "46 minutes ago · CAIRO (AP) — Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the U.S. and Iran have ratcheted up. The extent of the ..."
+        },
+        {
+          "title": "Explosions reported in several Iranian cities - UPDATED",
+          "url": "https://en.apa.az/asia/explosions-reported-in-irans-mashhad-545657",
+          "snippet": "2 minutes ago · Explosions have occurred in several Iranian cities, including the capital Tehran, Iran’s state broadcaster (IRIB) reports. According to the broadcaster’s correspondent, three explosions occurred in the Javadiyeh district of Mashhad in northeastern Iran."
+        },
+        {
+          "title": "Live Updates: Explosions Rock Iran in New Wave of U.S. and ...",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+          "snippet": "9 minutes ago · Iran’s official news agency, IRNA, reported that the sounds of three explosions were heard in Iran’s second-largest city, Mashhad, after midnight local time."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n**1. Tuetut väittämät:** Lähteet tukevat väitteitä räjähdyksistä useissa Iranin kaupungeissa, mukaan lukien Teheran, Mashhad ja Isfahan. Myös Irnan ja Iribin raportointi näistä tapahtumista vahvistuu.\n\n**2. Ristiriidat/Vahvistamattomat väittämät:** Lähteet **eivät vahvista** väitteitä siitä, että Yhdysvallat tai Israel olisivat virallisesti myöntäneet iskut, eikä mainintaa Trumpin Truth Social -viesteistä tai Israelin asevoimien tiedotteista löydy lähteistä. Lähteet puhuvat vain \"nousevista jännitteistä\".\n\n**3. Puuttuvat tiedot:** Lähteet mainitsevat tarkemmin räjähdysten määrän (kolme Mashhadissa) ja mainitsevat Karajin kaupungin, jota alkuperäinen artikkeli ei mainitse.\n\n**4. Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; kaikki raportoivat Iranin valtionmedian tiedoista räjähdyksistä eri kaupungeissa.\n\n**5. Yleisarvio:** Alkuperäinen artikkeli on **osittain epäluotettava**. Vaikka räjähdykset on vahvistettu, artikkelin väittämät Yhdysvaltojen ja Israelin virallisista myönnytyksistä sekä Trumpin viesteistä eivät saa tukea annetuista lähteistä. Artikkeli tekee hyppäyksen raportoiduista räjähdyksistä suoraan vahvistettuihin iskuihin, mikä ei käy ilmi lähteistä."
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-yhdysvallat-ja-israel-tekivat-yhteisoperaation-ja-iskivat",
+  "title": "Yhdysvallat ja Israel tekivät yhteisoperaation ja iskivät Iraniin",
+  "summary": "Yhdysvaltain presidentti Donald Trump vahvisti Truth Social -palvelussa, että Yhdysvallat on toteuttanut Iraniin ohjus-, ilma- ja drooni-iskun. Israelin asevoimat vahvistivat operaation olleen yhteinen hanke maiden välillä. Trump kritisoi edeltäjiään toimettomuudesta ja varoitti, että Iranin kohteet tuhotaan täysin, mikäli maa hyökkää alueellista energiainfrastruktuuria vastaan.",
+  "created_at": "2027-01-02T00:01:50Z",
+  "date": "2027-01-02",
+  "time": "01:45",
+  "published_at": "2027-01-02T01:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-02_ee9142b6.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-02",
+      "time": "01:45",
+      "url": "https://high.fi/rd.cfm?rid=1009&sid=3293279224&src=rss",
+      "text": "Yhdysvallat on tehnyt Iraniin ohjus-, ilma- ja drooni-iskun. Asian vahvistaa Yhdysvaltain presidentti Donald Trump Truth Social -viestialustallaan.\nTrumpin mukaan aiemmat presidentit olisivat voineet tehdä iskun jo kauan sitten, mutta kenelläkään ei ollut siihen rohkeutta tai tahtoa.\nTrump varoitti, että jos Iran hyökkää alueellista energiainfrastruktuuria vastaan, Iranin kohteet ”tuhotaan samanaikaisesti täysin”.\nIsraelin asevoimat vahvisti aloittaneensa yhteisoperaation Yhdysvaltojen kanssa Irania vastaan.\nYle seuraa Lähi-idän tilannetta tässä artikkelissa.",
+      "original_title": "Trump vahvistaa: Yhdysvallat iski Iraniin (Yle)",
+      "file": "highfiulkomaat_2027-01-02_ee9142b6.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta iskusta ja virallisista vahvistuksista ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti tapahtuneesta iskusta ja virallisista vahvistuksista ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Truth Social",
+        "url": "https://en.wikipedia.org/wiki/Truth_Social"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "Robin Tihi",
+        "url": "https://en.wikipedia.org/wiki/Robin_Tihi"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvallat on tehnyt Iraniin ohjus-, ilma- ja drooni-iskun.",
+        "Donald Trump on vahvistanut iskun Truth Social -viestialustallaan.",
+        "Donald Trump on varoittanut tuhoavansa Iranin kohteet, jos Iran hyökkää alueellista energiainfrastruktuuria vastaan.",
+        "Israelin asevoimat ovat vahvistaneet aloittaneensa yhteisoperaation Yhdysvaltojen kanssa Irania vastaan."
+      ],
+      "queries": [
+        "US missile air drone strike Iran",
+        "Donald Trump Truth Social Iran strike",
+        "Trump warning Iran energy infrastructure attacks",
+        "Israel US joint military operation Iran"
+      ],
+      "results": [
+        {
+          "title": "United Arab Emirates in the 2026 Iran war - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates_in_the_2026_Iran_war",
+          "snippet": "At around 12:53 p.m. on 28 February 2026, following the coordinated 2026 United States–Israeli strikes on Iran, the Islamic Republic of Iran launched a multiday series of missile and drone airstrikes on the United Arab Emirates."
+        },
+        {
+          "title": "US military completes latest strikes against Iran, while ...",
+          "url": "https://apnews.com/article/iran-us-strikes-ad84a64884aedbbd1e5914182bb3cd8d",
+          "snippet": "The U.S. military hit targets in Iran on Tuesday and Tehran fired missiles and drones at various sites across the region as hostilities flare once again in an intermittent war that has lasted more than six months."
+        },
+        {
+          "title": "US confirms first combat use of LUCAS one-way attack drone in ...",
+          "url": "https://www.militarytimes.com/news/your-military/2026/02/28/us-confirms-first-combat-use-of-lucas-one-way-attack-drone-in-iran-strikes/",
+          "snippet": "Feb 28, 2026 · U.S. Central Command officials have confirmed that airstrikes launched on Iran on Saturday involved the first combat use of the U.S. military’s new autonomous kamikaze drone."
+        },
+        {
+          "title": "Here's the Weapons the US Used to Attack Iran, Fend Off ...",
+          "url": "https://www.businessinsider.com/us-weapons-used-to-attack-iran-fend-off-retaliation-2026-2",
+          "snippet": "Feb 28, 2026 · The US military has been using a mix of missiles and drones to strike Iran and has relied on its top air defenses to protect its Middle East bases from retaliation, a US official told..."
+        },
+        {
+          "title": "Iran targeted US air defenses then hit aircraft and buildings ...",
+          "url": "https://apnews.com/article/iran-war-us-base-damage-trump-26e0f05e01d6f56ff46f7c1a14384f7c",
+          "snippet": "The AP found that, through August, more than 115 drone or missile strikes claimed by Iran or Iranian-backed militias damaged or destroyed structures on 26 military bases and other sites with U.S. equipment."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat Yhdysvaltojen tehneen ohjus-, ilma- ja drooni-iskuja Iraniin (Lähteet 1, 2, 3, 4) sekä yhteisoperaation Israelin kanssa (Lähde 1).\n2. **Ristiriidat:** Alkuperäinen artikkeli viittaa Donald Trumpin olevan tällä hetkellä presidentti ja viestivän Truth Socialissa. Lähteet kuitenkin sijoittavat tapahtumat vuoteen 2026, jolloin Trump ei välttämättä ole virassa tai tilanne on osa kuvitteellista/tulevaisuuden skenaariota (Wikipedia-lähde viittaa \"2026 Iran war\" -artikkeliin).\n3. **Puutteet:** Lähteissä mainitaan Iranin vastaiskut Arabiemiirikuntiin (Lähde 1) ja Yhdysvaltojen tukikohtiin (Lähde 5) sekä uuden LUCAS-itsemurhadroonin ensimmäinen käyttö (Lähde 3).\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä siitä, että Yhdysvallat ja Israel ovat iskeneet Iraniin ja Iran on vastannut iskuilla.\n5. **Yleisarvio:** Artikkeli on **erittäin epäluotettava**. Se yhdistää nykyhetken poliittiset henkilöt (Trump) lähteisiin, jotka kuvaavat tapahtumia vuodelta 2026. Kyseessä vaikuttaa olevan joko harhaanjohtava uutinen, joka perustuu fiktiiviseen Wikipedia-artikkeliin, tai vakava ajallinen sekaannus."
+    }
+  }
+}

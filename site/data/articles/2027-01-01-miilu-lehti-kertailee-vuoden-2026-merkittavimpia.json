@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-miilu-lehti-kertailee-vuoden-2026-merkittavimpia",
+  "title": "Miilu-lehti kertailee vuoden 2026 merkittävimpiä tapahtumia kuvagallerian muodossa",
+  "summary": "Miilu-lehti on julkaissut tilaajilleen suunnatun katsauksen vuoden 2026 tapahtumista, joita julkaisu on uutisoinut. Kokoelma sisältää kuvia ja tietoa muun muassa maakuntajuhlista, tv-sarjatuotannoista, paikallispolitiikasta sekä kulttuuriretkistä.",
+  "created_at": "2027-01-02T00:02:33Z",
+  "date": "2027-01-01",
+  "time": "23:00",
+  "published_at": "2027-01-01T23:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-01_616dacfb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-01",
+      "time": "23:00",
+      "url": "https://high.fi/rd.cfm?rid=1236&sid=3293269348&src=rss",
+      "text": "Katso kuvat | Maakuntajuhlia, tv-sarjaa, paikallispolitiikkaa, kulttuuriretkiä – Eli mitä kaikkea tapahtuikaan vuonna 2026!\nVuonna 2026 tapahtumien kirjo oli taas moninainen. Tähän on kerätty pieni katsaus Miilun uutisoimista vuoden tapahtumista.\nVain tilaajille",
+      "original_title": "Katso kuvat | Maakuntajuhlia, tv-sarjaa, paikallispolitiikkaa, kulttuuriretkiä – Eli mitä kaikkea tapahtuikaan vuonna 2026! (Miilu)",
+      "file": "highfipohjoissavo_2027-01-01_616dacfb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Kyseessä on neutraali kooste- ja kuvagalleriavuoden tapahtumista ilman näkyvää mielipiteellistä tulkintaa.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Kyseessä on neutraali kooste- ja kuvagalleriavuoden tapahtumista ilman näkyvää mielipiteellistä tulkintaa."
+    },
+    "wikipedia": [
+      {
+        "title": "Joulupuu on rakennettu",
+        "url": "https://en.wikipedia.org/wiki/Joulupuu_on_rakennettu"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Artikkeli ei sisällä konkreettisia, todennettavissa olevia väittämää, vaan se on kuvagallerian johdanto ja yhteenveto Miilun uutisoinnista."
+      ],
+      "queries": [
+        "Miilu uutisointi kuvagalleria"
+      ],
+      "results": [],
+      "comparison": "Vertailua ei voitu tehdä (ei vaihtoehtoisia lähteitä)."
+    }
+  }
+}
