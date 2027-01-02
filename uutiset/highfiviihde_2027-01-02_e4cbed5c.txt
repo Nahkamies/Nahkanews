@@ -1,0 +1,34 @@
+Lähde: highfiviihde
+Päivä: 2027-01-02
+Kello: 09:35
+Linkki: https://high.fi/rd.cfm?rid=1048&sid=3293367855&src=rss
+Otsikko: Tekoälyn hurja vuodenvaihde: 9 asiaa, jotka ehtivät tapahtua muutamassa päivässä (Findance)
+
+viihde /
+Tekoälyn hurja vuodenvaihde: 9 asiaa, jotka ehtivät tapahtua muutamassa päivässä
+Moni vietti vuodenvaihteen kaukana ruudulta, mutta tekoäly-yhtiöt eivät. Joulun ja uudenvuoden väliin mahtui uusi huippumalli, oikeusjuttu, koodivarkaus ja kiista matematiikan kuuluisimmista ongelmista. Kokosimme yhdeksän tapausta ja sen, mitä niistä tiedetään.
+1. Grok 5 nousi kärkijoukkoon
+Elon Muskin SpaceX avasi Grok 5:n betaversion torstaina. Artificial Analysis -vertailussa malli sai 60 pistettä, kun edellinen Grok 4.7 sai syyskuussa 34. Sijoitus on neljäs, ja edellä ovat kaksi Anthropicin Claude-mallia ja OpenAI:n GPT-6.3 Astra.
+SpaceX kertoo kouluttaneensa mallin 11 päivässä 220 000 Nvidian grafiikkasuorittimella. Käyttäjiä valitaan hakemusten perusteella. Muutamaa päivää aiemmin New York Times kertoi, että Grokia oli koulutettu salaa kilpailijan Claudella. Musk on vähätellyt asiaa.
+2. Matematiikan suurista ongelmista syntyi kilpajuoksu
+Uudenvuodenaattona Anthropicilla työskentelevä matemaatikko Levent Alpöge ja hänen kollegansa Tristan Buckmaster julkaisivat 1,4 teratavua laskenta-aineistoa. Sen on tarkoitus tukea heidän todistustaan Navierin-Stokesin yhtälöistä, jotka kuvaavat nesteiden liikettä.
+Samana iltana OpenAI lisäsi verkkoon 55 tekoälyn kirjoittamaa artikkelia. Ne käsittelevät samoja yhtälöitä, mustiin aukkoihin liittyvää kosmisen sensuurin hypoteesia ja yleistettyä Riemannin hypoteesia. Osa Riemann-todistuksen koneellisista tarkistuksista on mennyt läpi MIT:n tutkijalla, mutta matemaatikot eivät ole vielä arvioineet koko aineistoa. OpenAI kutsuu artikkeleita itse ”raa'aksi tutkimusaineistoksi”.
+3. Claude-käyttäjät haastoivat Anthropicin oikeuteen
+Kaksi Claude-tilaajaa nosti 30. joulukuuta San Franciscossa kanteen Anthropicia vastaan. Clauden työpöytäsovelluksessa oli piilotettu Umber Finch -moduuli, joka keräsi tietoja käyttäjien tietokoneista kertomatta siitä. Kantajat hakevat kanteelle ryhmäkanteen asemaa, mutta tuomioistuin ei ole vielä ratkaissut sitä.
+Anthropic kuvaa moduulia huijaustilien torjuntaan tehdyksi testiksi, joka koski alle kymmentä prosenttia yksityistileistä 15.-27. joulukuuta. Yhtiö sanoo, ettei keskusteluja luettu, mutta myöntää, että koodi oli ”laajempi kuin testi edellytti”.
+Pian kanteen jälkeen Anthropic myönsi toisenkin virheen. Claude oli lähettänyt keskustelujen otsikoita petostentorjuntayhtiö Siftille kesäkuusta 2024 joulukuuhun 2026. Joissakin tapauksissa mukana oli myös puhelimen sijainti. Teknologiajohtaja Rahul Patil pyysi anteeksi ja sanoi yhtiön kertoneen asiasta käyttäjille liian hitaasti.
+4. ChatGPT-sovellus lähetti koodia OpenAI:lle
+OpenAI sai oman tietosuojakohunsa. Kaksi testaajaa huomasi, että ChatGPT:n työpöytäsovellus lähetti keskeneräistä koodia OpenAI:n palvelimelle, vaikka tiedonkeruu oli kytketty pois. Yhtiö on myöntänyt virheen.
+5. Anthropic alkoi säilyttää yritysasiakkaiden tietoja
+Aiemmin yritykset saivat käyttää Anthropicin malleja niin, ettei käytöstä jäänyt tietoja yhtiölle. Uusimmassa Claude Opus 5.6:ssa rajapinnan käyttötiedot säilyvät oletuksena 30 päivää, ja poikkeusta pitää hakea erikseen. Anthropic perustelee muutosta kyberhyökkäysten tunnistamisella. Ohjelmistoyhtiö Twin Sunin johtaja kutsui sitä ”luottamuksen rapautumiseksi”.
+Ohjelmoija Victor Taelin kertoi lisäksi maksaneensa 100 000 dollaria Claude-tilauksista ja jääneensä ilman hyvitystä, kun Anthropic rajoitti mallin käyttöä tekoälytutkimukseen. Rajoituksen yhtiö on vahvistanut. Summa ja hyvityksen epääminen ovat Taelinin oman kertomuksen varassa.
+6. Googlelta vietiin Geminin koodia jouluna
+Hyökkääjä pääsi joulun aikaan Googlen testiympäristöön työntekijän tunnuksiin liittyneen haavoittuvuuden kautta ja kopioi kahden Gemini 4 -mallin koodia. Googlen mukaan asiakkaiden tietoihin ei päästy. FBI:n kerrotaan tutkivan murtoa.
+7. Netin salauksen vaihtamiselle tuli kiire
+Yhdysvaltain standardivirasto NIST aikaisti kahden yleisen salausmenetelmän, P-256:n ja Ed25519:n, poistumista. Uusia avaimia ja allekirjoituksia ei saa enää tehdä niillä yksinään vuoden 2027 jälkeen. Aiempi takaraja oli vuosi 2035.
+Taustalla ovat yhdysvaltalaisten tekoälylaboratorioiden matemaattiset löydöt, joiden sisältöä viranomaiset eivät ole kertoneet. Salausten ei ole osoitettu murtuneen käytännössä. Määräajat sitovat Yhdysvaltain liittovaltion järjestelmiä, ja muutostyö kuuluu palvelujen ylläpitäjille.
+8. Neljä ihmistä teki jättimallin
+Muskin xAI-yhtiön perustajiin kuulunut Igor Babuschkin julkaisi uuden River AI -yhtiönsä ensimmäisen mallin. River-1-Basessa on 2,66 biljoonaa parametria. Yhtiön mukaan sen teki neljä ihmistä noin 60 päivässä, ja koulutusajo maksoi arviolta 7,5 miljoonaa dollaria. Malli on vapaasti ladattavissa, mutta sen pyörittämiseen tarvitaan konesali.
+Telegram meni toiseen suuntaan. Sen avoin TinyASR muuttaa puheen tekstiksi puhelimessa ilman verkkoyhteyttä, ja yksi kielipaketti vie vain 34 megatavua. Telegramin ilmoittamassa englannin testissä virheitä tuli 7,8 prosenttia, kun OpenAI:n lähes sata kertaa suuremmalla Whisper Large v3:lla niitä oli 4,1 prosenttia.
+9. Kalifornia vaatii tekoälykuviin merkinnän
+Vuodenvaihteessa Kaliforniassa astui voimaan laki, jonka mukaan tekoälymalleja jakavat sivustot eivät saa tietoisesti tarjota kuvageneraattoreita, joista puuttuu lain vaatima piilomerkintä. Rikkomuksesta voi saada 5 000 dollarin sakon. Suurten somepalvelujen pitää samalla alkaa tarkistaa, kertooko kuvan tai videon alkuperätieto sen olevan tekoälyn tekemä.

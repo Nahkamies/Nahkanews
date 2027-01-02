@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-yhdysvaltain-demokraatit-pyrkivat-estamaan-presidentti",
+  "title": "Yhdysvaltain demokraatit pyrkivät estämään presidentti Trumpin sotatoimet Iranissa",
+  "summary": "Kongressin demokraattijohtajat Hakeem Jeffries ja Chuck Schumer aikovat käyttää kaikkia lainsäädännöllisiä ja perustuslaillisia keinoja estääkseen presidentti Donald Trumpia jatkamasta sotatoimia Iranissa. Päätös syntyi Yhdysvaltojen ja Israelin toteuttamien uusien iskujen jälkeen, jotka aiheuttivat räjähdyksiä muun muassa Teheranissa. Demokraatit, joilla on enemmistö sekä edustajainhuoneessa että senaatissa, vievät sitovaa lainsäädäntöä sodan lopettamiseksi eteenpäin ensi viikon alussa. Tilannetta ovat kommentoineet myös Britannia, joka on vetänyt lähetystönsä henkilöstön pois turvallisuussyistä, sekä Saudi-Arabia, joka on vaatinut sotatoimien lopettamista.",
+  "created_at": "2027-01-02T08:11:05Z",
+  "date": "2027-01-02",
+  "time": "05:45",
+  "published_at": "2027-01-02T05:45:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-02_b644859c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-02",
+      "time": "05:45",
+      "url": "https://high.fi/rd.cfm?rid=1259&sid=3293371449&src=rss",
+      "text": "Kongressin demokraattijohtajat: Aiomme estää Trumpia jatkamasta sotatoimia Iranissa\nYhdysvalloissa kongressin demokraattijohtajat sanovat aikovansa estää maan presidenttiä Donald Trumpia jatkamasta sotatoimia Iranissa. He esittivät kommenttinsa Suomen aikaa varhain lauantaina sen jälkeen, kun Yhdysvallat ja Israel olivat kertoneet tehneensä uusia iskuja Iraniin.\nEdustajainhuoneen demokraattijohtajan Hakeem Jeffriesin mukaan demokraatit vievät edustajainhuoneessa heti ensi viikon alussa eteenpäin sitovaa lainsäädäntöä, joka päättäisi sodan Iranissa.\n– Käytämme kaikki käytössä olevat keinot päättääksemme tämän loputtoman sodan, joka on nostanut yhdysvaltalaisten arjen kustannukset pilviin, Jeffries sanoi X-viestipalvelussa.\nSenaatin demokraattijohtaja Chuck Schumer taas sanoi, että demokraatit käyttävät senaatissa kaikkia perustuslain mahdollistamia toimia Trumpin hillitsemiseksi.\n– Presidentti Trump on jälleen kiihdyttänyt sotaa, jonka aloittamiseen hänellä ei ollut mitään oikeutta, eikä hänellä ole aavistustakaan siitä, miten lopettaa se, Schumer sanoi viestipalvelu X:ssä.\nSunnuntaina aloittavassa uudessa kongressissa demokraateilla on enemmistö sekä edustajainhuoneessa että senaatissa.\nBritannian pääministeri Andy Burnham oli kehottanut Yhdysvaltoja välttämään sotatoimia Iranissa ja harkitsemaan diplomatiaa, kun hän keskusteli perjantaina puhelimessa presidentti Trumpin kanssa.\nAsiasta kertoo Britannian pääministerin kanslia tiedotteessaan.\nBritannia kertoi jo perjantaina vetäneensä pois maan Iranin-lähetystön henkilöstön turvallisuustilanteen vuoksi.\nViime kuukausina tilanne Iranissa on ollut verrattain rauhallinen, mutta Yhdysvallat ja Israel aloittivat uudet iskut varhain lauantaina. Iranilaismediat ovat raportoineet räjähdyksistä muun muassa pääkaupunki Teheranissa sekä muissa suurkaupungeissa.\nSaudi-Arabia kertoi maan ulkoministeriön julkaisemassa lausunnossa varhain lauantaina, että Saudi-Arabia on erittäin huolissaan Yhdysvaltojen ja Iranin sotatoimien kiihtymisestä ja vaati niille päätöstä.",
+      "original_title": "Kongressin demokraattijohtajat: Aiomme estää Trumpia jatkamasta sotatoimia Iranissa (Suomenmaa)",
+      "file": "highfiulkomaat_2027-01-02_b644859c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti ja faktapohjaisesti poliitikkojen julkisista kannanotoista ja tapahtumien kulusta ilman toimittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti ja faktapohjaisesti poliitikkojen julkisista kannanotoista ja tapahtumien kulusta ilman toimittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Donald Trump",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+      },
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kongressin demokraattijohtajat aikovat estää presidentti Donald Trumpia jatkamasta sotatoimia Iranissa.",
+        "Edustajainhuoneen demokraattijohtaja Hakeem Jeffries aikoo viedä edustajainhuoneessa eteenpäin sitovaa lainsäädäntöä sodan päättämiseksi.",
+        "Demokraateilla on enemmistö sekä edustajainhuoneessa että senaatissa sunnuntaina aloittavassa uudessa kongressissa.",
+        "Britannian pääministeri Andy Burnham kehotti presidentti Trumpia välttämään sotatoimia ja harkitsemaan diplomatiaa perjantain puhelussa.",
+        "Britannia on vetänyt pois Iranin-lähetystönsä henkilöstön turvallisuustilanteen vuoksi."
+      ],
+      "queries": [
+        "Democrats block Trump Iran military actions",
+        "Hakeem Jeffries legislation end Iran war",
+        "US Congress party majority January 2025",
+        "Andy Burnham Donald Trump Iran diplomacy call",
+        "UK withdraws embassy staff Iran security"
+      ],
+      "results": [
+        {
+          "title": "Democrats preparing resolutions to halt Trump in Iran, Cuba ...",
+          "url": "https://apnews.com/article/democrats-congress-trump-iran-strikes-ee915efaebf05114470a206e7ac2956d",
+          "snippet": "5 hours ago · President Donald Trump’s decision to renew U.S. military strikes on Iran has drawn swift condemnation from Democrats taking control of Congress."
+        },
+        {
+          "title": "Democrats want to force Trump to end the Iran war when they ...",
+          "url": "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/",
+          "snippet": "Nov 20, 2026 · With Democrats set to take decisive House and Senate majorities, some members want to pressure the Trump administration to end the Iran war. The exact plan is not clear."
+        },
+        {
+          "title": "Five Democrats Kill War Powers Resolution to Rein in Trump on ...",
+          "url": "https://newrepublic.com/post/207425/every-democrat-killed-war-powers-resolution-trump-iran",
+          "snippet": "Mar 5, 2026 · The House voted 219–212 against a war powers resolution Thursday, refusing to place limits on President Trump’s powers as he continues his war on Iran alongside Israel."
+        },
+        {
+          "title": "The Democrats Who Voted Against the War Powers Resolution - TIME",
+          "url": "https://time.com/7382846/democrats-who-voted-against-war-powers-resolution-iran-conflict-trump/",
+          "snippet": "Mar 6, 2026 · Four Democrats split from the rest of their party to vote down the War Powers Resolution which would have halted President Donald Trump from continuing strikes against Iran without first gaining ..."
+        },
+        {
+          "title": "Who are the Dems giving tacit green light to Iran attack and ...",
+          "url": "https://responsiblestatecraft.org/democrats-trump-war-iran/",
+          "snippet": "Feb 25, 2026 · A Tuesday story from journalist Aida Chavez’s substack Capital and Empire says top Democrats have worked to block consideration of legislation that would force members to go on record regarding potential military action against Iran."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1 ja 2 tukevat väitettä, että demokraatit suunnittelivat Trumpin sotatoimien estämistä Iranissa ja että heillä oli enemmistö kongressissa.\n2. **Ristiriidat:** Alkuperäinen artikkeli antaa ymmärtää, että demokraatit pystyisivät estämään sodan. Lähteet 3 ja 4 kuitenkin osoittavat, että sotaan liittyvä päätöslauselma (War Powers Resolution) hylättiin maaliskuussa 2026, koska osa demokraateista äänesti sitä vastaan.\n3. **Puutokset:** Alkuperäisestä artikkelista puuttuu tieto siitä, että demokraattien sisäinen yksimielisyys mureni ja osa heistä antoi Trumpille \"hiljaisen hyväksynnän\" jatkaa toimia (Lähde 5).\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään johdonmukaisia: ne kuvaavat prosessia suunnittelusta (marraskuu) yritykseen ja lopulta epäonnistuneeseen äänestykseen (maaliskuu).\n5. **Yleisarvio:** Alkuperäinen artikkeli on **puutteellinen ja harhaanjohtava**. Se on kirjoitettu tilanteessa, jossa demokraatit vasta suunnittelivat toimia, mutta se jättää kertomatta myöhemmistä tapahtumista, joissa suunnitelmat epäonnistuivat. Lisäksi artikkelissa mainittu \"Britannian pääministeri Andy Burnham\" on faktavirhe, sillä Burnham ei ole Britannian pääministeri."
+    }
+  }
+}

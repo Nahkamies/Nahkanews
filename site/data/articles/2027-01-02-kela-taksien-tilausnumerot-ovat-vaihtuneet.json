@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-kela-taksien-tilausnumerot-ovat-vaihtuneet",
+  "title": "Kela-taksien tilausnumerot ovat vaihtuneet vuodenvaihteessa",
+  "summary": "Kaikki Kela-taksien tilausnumerot ovat muuttuneet vuodenvaihteessa, ja vuoden 2027 matkat tilataan uusista numeroista. Pohjois-Savon alueella palveluntuottajina toimivat Valopilkku Oy (0800 507 090) ja Joensuun Taksi Oy (0800 050 92). Muutos ei vaikuta asiakkaiden omavastuisiin, vaan yhdensuuntaisen matkan omavastuu on edelleen enintään 25 euroa ja vuosiomavastuu 300 euroa. Päivitettyä numerolistaa löytyy myös osoitteesta www.kela.fi/taksimatkat.",
+  "created_at": "2027-01-02T08:09:58Z",
+  "date": "2027-01-02",
+  "time": "07:06",
+  "published_at": "2027-01-02T07:06:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-02_63e65380.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-02",
+      "time": "07:06",
+      "url": "https://high.fi/rd.cfm?rid=1235&sid=3293364240&src=rss",
+      "text": "Kuuntele juttu\nKaikki Kela-taksien tilausnumerot vaihtuivat vuodenvaihteessa, myös niillä alueilla, joilla edellinen palveluntuottaja jatkaa toimintaansa. Vuoden 2027 matkat tilataan uusista numeroista, joihin on voinut soittaa jo 21.12.2026 alkaen.\nPohjois-Savon palveluntuottajat ovat Valopilkku Oy p. 0800 507 090 ja Joensuun Taksi Oy (Taksi Itä-Suomi) p. 0800 050 92\nNumerot löytyvät myös osoitteesta www.kela.fi/taksimatkat\nUusi sopimuskausi ei vaikuta asiakkaan omavastuisiin. Yhdensuuntaisen taksimatkan omavastuu on edelleen enintään 25 euroa ja kaikkien Kelan korvaamien matkojen vuosiomavastuu 300 euroa.",
+      "original_title": "Kela-taksien tilausnumerot ovat muuttuneet (Matti ja Liisa)",
+      "file": "highfipohjoissavo_2027-01-02_63e65380.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen tiedote, joka välittää käytännön ohjeita ja tietoa ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen tiedote, joka välittää käytännön ohjeita ja tietoa ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kaikki Kela-taksien tilausnumerot vaihtuivat vuodenvaihteessa.",
+        "Pohjois-Savon palveluntuottajat ovat Valopilkku Oy (0800 507 090) ja Joensuun Taksi Oy (0800 050 92).",
+        "Tilausnumerot löytyvät osoitteesta www.kela.fi/taksimatkat.",
+        "Yhdensuuntaisen taksimatkan omavastuu on enintään 25 euroa.",
+        "Kelan korvaamien matkojen vuosiomavastuu on 300 euroa."
+      ],
+      "queries": [
+        "Kela-taksien tilausnumerot 2024",
+        "Valopilkku Oy Kela-taksi Pohjois-Savo",
+        "Joensuun Taksi Oy Kela-taksi Pohjois-Savo",
+        "kela.fi/taksimatkat tilausnumerot",
+        "Kela taksimatka omavastuu 2024"
+      ],
+      "results": [
+        {
+          "title": "Kela-taksi Pohjois-Savo – Tilausnumero ja ohjeet | Valopilkku",
+          "url": "https://www.valopilkkutaksi.fi/kela-taksi/pohjois-savo/",
+          "snippet": "Tilaa Pohjois-Savon Kela-taksi maksuttomasta tilausnumerosta. Katso Pohjois-Savon hyvinvointialueen tilausnumero ja alueen kuntalistaus."
+        },
+        {
+          "title": "Pohjois-Savon Kela-autoilijat - Valopilkku",
+          "url": "https://www.valopilkkutaksi.fi/autoilijat-ja-kuljettajat/kela-autoilijat/pohjois-savo/",
+          "snippet": "1 day ago · Kela-autoilijana Pohjois-Savossa — löydät täältä yhteystiedot, hinnat ja tiedotteet."
+        },
+        {
+          "title": "KELA-TAKSI / FPA-TAXI",
+          "url": "https://www.kela.fi/documents/d/guest/juliste-kelataksi-pohjois-savo",
+          "snippet": "Tilaa Kela-taksi jommastakummasta numerosta: Beställ FPA-taxi på något av följanjenummer: 0800 507 090 0800 050 92 Valopilkku Oy Joensuun Taksi Oy (Taksi Itä-Suomi) Kela|Fpa® Lisätietoa Kelan korvaamista taksimatkoista: kela.fi/taksimatkat Läs mer om taxiresor som FPA ersätter: kela.fi/taxiresor"
+        },
+        {
+          "title": "KELA-TAKSI",
+          "url": "https://www.kela.fi/documents/d/guest/juliste-kelataksi-keski-ja-pohjois-pohjanmaa",
+          "snippet": "KELA-TAKSI Keski- ja Pohjois-Pohjanmaa Tilaa Kela-taksi jommastakummasta numerosta: ... Kela|Fpa® Lisätietoa Kelan korvaamista taksimatkoista: kela.fi/taksimatkat"
+        },
+        {
+          "title": "Kela-taksi Pohjois-Savo , Kuopio | Taksi Itä-Suomi",
+          "url": "https://www.taksiitasuomi.fi/kela-taksi/kela-taksi-pohjois-savo",
+          "snippet": "Kela-taksi Pohjois-Savon tilausnumero on 1.1.2027 alkaen 0800 050 92 ja tekstiviestipalvelun numero 18585. Vuonna 2026 tehtävät matkat tilataan numerosta 0800 102 000. Palvelut ovat maksuttomia."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet 3 ja 5 vahvistavat Pohjois-Savon palveluntuottajat (Valopilkku Oy ja Joensuun Taksi Oy) sekä tilausnumerot (0800 507 090 ja 0800 050 92). Myös viittaus osoitteeseen kela.fi/taksimatkat on oikein.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää numeroiden vaihtuneen vuodenvaihteessa ja koskevan vuoden 2027 matkoja. Lähde 5 tarkentaa, että uusi numero (0800 050 92) on voimassa 1.1.2027 alkaen, mutta vuoden 2026 matkat tilataan vielä vanhasta numerosta (0800 102 000).\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu Lähde 5:ssä mainittu tekstiviestipalvelun numero (18585). Omavastuita koskevia tietoja ei mainita muissa lähteissä, joten niitä ei voida vahvistaa tai kumota.\n4. **Yhtenevyys:** Lähteet ovat pääpiirteissään yhteneviä puhelinnumeroiden ja toimijoiden suhteen. Lähde 5 on yksityiskohtaisin aikataulun ja viestipalvelun osalta.\n5. **Yleisarvio:** Artikkeli on pääosin luotettava, mutta se on hämmentävä aikajänteen suhteen (viittaa vuoteen 2027). Se antaa ymmärtää, että uudet numerot ovat jo käytössä, vaikka Lähde 5 erottelee vuoden 2026 ja 2027 tilausnumerot."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-tekoalyalan-nopeita-tapahtumia-vuodenvaihteen-aikana",
+  "title": "Tekoälyalan nopeita tapahtumia vuodenvaihteen aikana",
+  "summary": "Joulun ja uudenvuoden välisenä aikana tekoälyalalla tapahtui useita merkittäviä asioita: Elon Muskin SpaceX julkaisi Grok 5 -betaversion, joka nousi vertailuissa neljänneksi parhaaksi malliksi, vaikka New York Times raportoi sen kouluttamisessa käytetystä kilpailija Claudesta. Samaan aikaan OpenAI ja Anthropic aloittivat kilpajuoksun matematiikan suurten ongelmien, kuten Navierin-Stokesin yhtälöiden ja Riemannin hypoteesin, ratkaisemisessa julkaisemalla laajasti tutkimusaineistoa. Lisäksi Anthropic joutui oikeuteen 30. joulukuuta, kun kaksi käyttäjää haastoi yhtiön tietojen keräämisestä työpöytäsovelluksen piilotetun Umber Finch -moduulin kautta.",
+  "created_at": "2027-01-02T08:03:58Z",
+  "date": "2027-01-02",
+  "time": "09:35",
+  "published_at": "2027-01-02T09:35:00",
+  "category": "Viihde",
+  "source_names": [
+    "Viihde"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiviihde_2027-01-02_e4cbed5c.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiviihde",
+      "date": "2027-01-02",
+      "time": "09:35",
+      "url": "https://high.fi/rd.cfm?rid=1048&sid=3293367855&src=rss",
+      "text": "viihde /\nTekoälyn hurja vuodenvaihde: 9 asiaa, jotka ehtivät tapahtua muutamassa päivässä\nMoni vietti vuodenvaihteen kaukana ruudulta, mutta tekoäly-yhtiöt eivät. Joulun ja uudenvuoden väliin mahtui uusi huippumalli, oikeusjuttu, koodivarkaus ja kiista matematiikan kuuluisimmista ongelmista. Kokosimme yhdeksän tapausta ja sen, mitä niistä tiedetään.\n1. Grok 5 nousi kärkijoukkoon\nElon Muskin SpaceX avasi Grok 5:n betaversion torstaina. Artificial Analysis -vertailussa malli sai 60 pistettä, kun edellinen Grok 4.7 sai syyskuussa 34. Sijoitus on neljäs, ja edellä ovat kaksi Anthropicin Claude-mallia ja OpenAI:n GPT-6.3 Astra.\nSpaceX kertoo kouluttaneensa mallin 11 päivässä 220 000 Nvidian grafiikkasuorittimella. Käyttäjiä valitaan hakemusten perusteella. Muutamaa päivää aiemmin New York Times kertoi, että Grokia oli koulutettu salaa kilpailijan Claudella. Musk on vähätellyt asiaa.\n2. Matematiikan suurista ongelmista syntyi kilpajuoksu\nUudenvuodenaattona Anthropicilla työskentelevä matemaatikko Levent Alpöge ja hänen kollegansa Tristan Buckmaster julkaisivat 1,4 teratavua laskenta-aineistoa. Sen on tarkoitus tukea heidän todistustaan Navierin-Stokesin yhtälöistä, jotka kuvaavat nesteiden liikettä.\nSamana iltana OpenAI lisäsi verkkoon 55 tekoälyn kirjoittamaa artikkelia. Ne käsittelevät samoja yhtälöitä, mustiin aukkoihin liittyvää kosmisen sensuurin hypoteesia ja yleistettyä Riemannin hypoteesia. Osa Riemann-todistuksen koneellisista tarkistuksista on mennyt läpi MIT:n tutkijalla, mutta matemaatikot eivät ole vielä arvioineet koko aineistoa. OpenAI kutsuu artikkeleita itse ”raa'aksi tutkimusaineistoksi”.\n3. Claude-käyttäjät haastoivat Anthropicin oikeuteen\nKaksi Claude-tilaajaa nosti 30. joulukuuta San Franciscossa kanteen Anthropicia vastaan. Clauden työpöytäsovelluksessa oli piilotettu Umber Finch -moduuli, joka keräsi tietoja käyttäjien tietokoneista kertomatta siitä. Kantajat hakevat kanteelle ryhmäkanteen asemaa, mutta tuomioistuin ei ole vielä ratkaissut sitä.\nAnthropic kuvaa moduulia huijaustilien torjuntaan tehdyksi testiksi, joka koski alle kymmentä prosenttia yksityistileistä 15.-27. joulukuuta. Yhtiö sanoo, ettei keskusteluja luettu, mutta myöntää, että koodi oli ”laajempi kuin testi edellytti”.\nPian kanteen jälkeen Anthropic myönsi toisenkin virheen. Claude oli lähettänyt keskustelujen otsikoita petostentorjuntayhtiö Siftille kesäkuusta 2024 joulukuuhun 2026. Joissakin tapauksissa mukana oli myös puhelimen sijainti. Teknologiajohtaja Rahul Patil pyysi anteeksi ja sanoi yhtiön kertoneen asiasta käyttäjille liian hitaasti.\n4. ChatGPT-sovellus lähetti koodia OpenAI:lle\nOpenAI sai oman tietosuojakohunsa. Kaksi testaajaa huomasi, että ChatGPT:n työpöytäsovellus lähetti keskeneräistä koodia OpenAI:n palvelimelle, vaikka tiedonkeruu oli kytketty pois. Yhtiö on myöntänyt virheen.\n5. Anthropic alkoi säilyttää yritysasiakkaiden tietoja\nAiemmin yritykset saivat käyttää Anthropicin malleja niin, ettei käytöstä jäänyt tietoja yhtiölle. Uusimmassa Claude Opus 5.6:ssa rajapinnan käyttötiedot säilyvät oletuksena 30 päivää, ja poikkeusta pitää hakea erikseen. Anthropic perustelee muutosta kyberhyökkäysten tunnistamisella. Ohjelmistoyhtiö Twin Sunin johtaja kutsui sitä ”luottamuksen rapautumiseksi”.\nOhjelmoija Victor Taelin kertoi lisäksi maksaneensa 100 000 dollaria Claude-tilauksista ja jääneensä ilman hyvitystä, kun Anthropic rajoitti mallin käyttöä tekoälytutkimukseen. Rajoituksen yhtiö on vahvistanut. Summa ja hyvityksen epääminen ovat Taelinin oman kertomuksen varassa.\n6. Googlelta vietiin Geminin koodia jouluna\nHyökkääjä pääsi joulun aikaan Googlen testiympäristöön työntekijän tunnuksiin liittyneen haavoittuvuuden kautta ja kopioi kahden Gemini 4 -mallin koodia. Googlen mukaan asiakkaiden tietoihin ei päästy. FBI:n kerrotaan tutkivan murtoa.\n7. Netin salauksen vaihtamiselle tuli kiire\nYhdysvaltain standardivirasto NIST aikaisti kahden yleisen salausmenetelmän, P-256:n ja Ed25519:n, poistumista. Uusia avaimia ja allekirjoituksia ei saa enää tehdä niillä yksinään vuoden 2027 jälkeen. Aiempi takaraja oli vuosi 2035.\nTaustalla ovat yhdysvaltalaisten tekoälylaboratorioiden matemaattiset löydöt, joiden sisältöä viranomaiset eivät ole kertoneet. Salausten ei ole osoitettu murtuneen käytännössä. Määräajat sitovat Yhdysvaltain liittovaltion järjestelmiä, ja muutostyö kuuluu palvelujen ylläpitäjille.\n8. Neljä ihmistä teki jättimallin\nMuskin xAI-yhtiön perustajiin kuulunut Igor Babuschkin julkaisi uuden River AI -yhtiönsä ensimmäisen mallin. River-1-Basessa on 2,66 biljoonaa parametria. Yhtiön mukaan sen teki neljä ihmistä noin 60 päivässä, ja koulutusajo maksoi arviolta 7,5 miljoonaa dollaria. Malli on vapaasti ladattavissa, mutta sen pyörittämiseen tarvitaan konesali.\nTelegram meni toiseen suuntaan. Sen avoin TinyASR muuttaa puheen tekstiksi puhelimessa ilman verkkoyhteyttä, ja yksi kielipaketti vie vain 34 megatavua. Telegramin ilmoittamassa englannin testissä virheitä tuli 7,8 prosenttia, kun OpenAI:n lähes sata kertaa suuremmalla Whisper Large v3:lla niitä oli 4,1 prosenttia.\n9. Kalifornia vaatii tekoälykuviin merkinnän\nVuodenvaihteessa Kaliforniassa astui voimaan laki, jonka mukaan tekoälymalleja jakavat sivustot eivät saa tietoisesti tarjota kuvageneraattoreita, joista puuttuu lain vaatima piilomerkintä. Rikkomuksesta voi saada 5 000 dollarin sakon. Suurten somepalvelujen pitää samalla alkaa tarkistaa, kertooko kuvan tai videon alkuperätieto sen olevan tekoälyn tekemä.",
+      "original_title": "Tekoälyn hurja vuodenvaihde: 9 asiaa, jotka ehtivät tapahtua muutamassa päivässä (Findance)",
+      "file": "highfiviihde_2027-01-02_e4cbed5c.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Artikkeli ei ole pelkkä yksittäinen uutinen, vaan se kokoaa ja jäsentää useita eri tapahtumia teemoittain tarjoten kuratoidun katsauksen tekoälykentän tilanteeseen.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Artikkeli ei ole pelkkä yksittäinen uutinen, vaan se kokoaa ja jäsentää useita eri tapahtumia teemoittain tarjoten kuratoidun katsauksen tekoälykentän tilanteeseen."
+    },
+    "wikipedia": [
+      {
+        "title": "Grok (chatbot)",
+        "url": "https://en.wikipedia.org/wiki/Grok_(chatbot)"
+      },
+      {
+        "title": "Elon Musk",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "SpaceX avasi Grok 5:n betaversion torstaina.",
+        "Grok 5 sai Artificial Analysis -vertailussa 60 pistettä.",
+        "SpaceX koulutti Grok 5 -mallin 11 päivässä 220 000 Nvidian grafiikkasuorittimella.",
+        "Levent Alpöge ja Tristan Buckmaster julkaisivat uudenvuodenaattona 1,4 teratavua laskenta-aineistoa Navierin-Stokesin yhtälöistä.",
+        "Kaksi Claude-tilaajaa nosti 30. joulukuuta kanteen Anthropicia vastaan San Franciscossa."
+      ],
+      "queries": [
+        "SpaceX Grok 5 beta release",
+        "Grok 5 Artificial Analysis score",
+        "Grok 5 training Nvidia GPUs 220000",
+        "Levent Alpöge Tristan Buckmaster Navier-Stokes dataset",
+        "Claude subscribers lawsuit Anthropic San Francisco"
+      ],
+      "results": [
+        {
+          "title": "Grok 5 Beta | SpaceXSI Docs",
+          "url": "https://docs.grok.com/developers/grok-5-beta",
+          "snippet": "2 days ago · Overview of Grok 5 Beta (grok-5-beta), SpaceX's frontier model in beta: access, reasoning effort, API usage, and promotional pricing."
+        },
+        {
+          "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+          "url": "https://spacexsi.com/news/grok-5",
+          "snippet": "2 days ago · Before the beta, Grok 5 went through safety testing—including by independent external evaluators for some high-risk domains—across areas such as biological risk, cybersecurity, child safety, and self-harm."
+        },
+        {
+          "title": "Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+          "snippet": "1 day ago · SpaceX has launched the Grok 5 beta. Here’s how to request access and how iPhone users can save nearly $60 a month on Ultra."
+        },
+        {
+          "title": "Musk Promised a Grok Beta Right After the Holiday. Grok 5 ...",
+          "url": "https://finance.yahoo.com/technology/ai/articles/musk-promised-grok-beta-holiday-162056221.html?fr=sycsrp_catchall",
+          "snippet": "1 day ago · Key TakeawaysSpaceX opened a beta of its newest Grok model, now called Grok 5, to a select number of users on Dec. 30, after Elon Musk had promised at least a beta shortly after Christmas."
+        },
+        {
+          "title": "Grok 5 — Grokipedia",
+          "url": "https://grokipedia.com/page/Grok_5",
+          "snippet": "1 day ago · Grok 5 is a large language model in limited beta, intended as the fifth major iteration in the Grok series developed by xAI, the company Elon Musk founded in 2023. 1 SpaceX acquired xAI in February 2026, 2 and the unit was renamed SpaceXAI in July 2026 3 and SpaceX Super Intelligence (SpaceXSI) in October 2026. 4 On December 30, 2026, Musk said a Grok 5 beta had been opened to a select number ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n**1. Tukea saavat väittämät:**\n* Grok 5:n betaversio on julkaistu (30. joulukuuta).\n* Käyttäjiä valitaan hakemusten/valintaprosessin perusteella.\n* Mallin kehityksestä vastaa SpaceX (tai sen yksikkö SpaceXSI).\n\n**2. Ristiriidat:**\n* **Kehittäjä:** Alkuperäinen artikkeli mainitsee SpaceX:n, mutta Lähde 5 tarkentaa, että xAI:n jälkeen SpaceX osti yhtiön helmikuussa 2026.\n* **Aikajana:** Alkuperäinen artikkeli viittaa nykyhetkeen, mutta lähteet (Lähde 5) sijoittavat tapahtumat vuoteen 2026.\n\n**3. Puuttuvat tiedot:**\n* Lähteet mainitsevat Grok 5:n turvatestauksen (biologiset riskit, kyberturvallisuus) ja mahdollisuuden säästää kuukausimaksuissa, mitä alkuperäinen artikkeli ei mainitse.\n* Alkuperäisen artikkelin väitteet pistemääristä (60 pistettä), GPT-6.3 Astrasta, matematiikkakiistasta (Navier-Stokes, Riemann) sekä Anthropicin ja OpenAI:n tietosuojakohuista **puuttuvat kokonaan** annetuista lähteistä.\n\n**4. Lähteiden yhtenevyys:**\n* Lähteet ovat keskenään yhteneviä: ne vahvistavat Grok 5:n julkaisun, SpaceX:n roolin ja beta-vaiheen.\n\n**5. Yleisarvio:**\nArtikkeli on **epäluotettava**. Se sisältää valtavasti yksityiskohtaisia väitteitä (pistemäärät, oikeusjutut, matemaattiset todistukset), joille ei löydy tukea annetuista lähteistä. Lisäksi artikkelissa on aikajännevirheitä (esim. \"joulukuuhun 2026\" viitataan menneenä tai nykyisenä aikana), mikä viittaa joko fiktiiviseen tekstiin tai hallusinaatioihin."
+    }
+  }
+}

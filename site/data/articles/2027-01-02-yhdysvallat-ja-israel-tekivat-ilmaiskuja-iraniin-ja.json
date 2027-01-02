@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-yhdysvallat-ja-israel-tekivat-ilmaiskuja-iraniin-ja",
+  "title": "Yhdysvallat ja Israel tekivät ilmaiskuja Iraniin ja käyttivät MOAB-pommia",
+  "summary": "Yhdysvallat ja Israel iskivät perjantain ja lauantain välisenä yönä Iranin sotilaskohteisiin, ja Yhdysvallat käytti iskuissa voimakkainta tavanomaista pommiaan, GBU-43-pommia eli \"Kaikkien pommien äitiä\" (MOAB). Noin 10 tonnia painava pommi pudotettiin Persianlahdella sijaitsevalle Farsin saarelle, ja sen räjähdysvoima vastaa noin 11 tonnia TNT:tä. Pommia käytettiin viimeksi vuonna 2017 Isisin tunneliverkostoa vastaan Afganistanissa. Iskuja pidetään merkittävänä sotilaallisena eskalaationa tilanteessa, jossa Yhdysvallat vaatii Irania luopumaan ydinaseiden kehittämisestä.",
+  "created_at": "2027-01-02T08:07:03Z",
+  "date": "2027-01-02",
+  "time": "09:05",
+  "published_at": "2027-01-02T09:05:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-02_3ba4111a.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-02",
+      "time": "09:05",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293361911&src=rss",
+      "text": "Yhdysvallat käytti tuhoisinta tavanomaista pommiaan.\nYhdysvallat ja Israel on ovat iskeneet perjantain ja lauantain välisenä yönä Iraniin. Maat kertovat suorittaneensa ilmaiskuja Iranin erinäisiin sotilaskohteisiin.\nYhdysvallat on käyttänyt iskuissa myös sen voimakkainta tavanomaista pommia. Yhdysvallat julkaisi videon, jossa \"Kaikkien pommien äidiksi\" (Mother of All Bombs, MOAB) kutsuttu pommi pudotetaan Persianlahdella sijaitsevalle Iranin Farsin saarelle.\nVideo näyttää, kuinka saarella tapahtuu valtava räjähdys.\nIskussa käytettyä pommia on käytetty viimeksi 13. huhtikuuta 2017, jolloin Yhdysvallat pyrki tuhoamaan terroristijärjestö Isisin tunneliverkoston Itä-Afganistanissa. Tällöinkin pommin käytöstä päätti presidentti Donald Trump.\nVIralliselta nimeltään GBU-43-niminen pommi painaa noin 10 tonnia. Sen varsinainen räjähdysvoima vastaa noin 11 tonnia TNT-räjähdettä. Sen tuhovoimaisuus perustuu valtavaan paineaaltoon, joka pystyy murskaamaan isojakin rakennuksia. Pommi ei aiheuta radioaktiivista laskeumaa.\nTuoreita iskuja pidetään merkittävänä sotilaallisena eskalaationa Iranissa. Yhydsvallat on vaatinut Irania luopumaan ydinaseen kehittämisestä. Iranin mukaan sillä ei ole pyrkimyksiä kehittää ydinaseita maassa.",
+      "original_title": "Vavahduttava näky: Yhdysvallat pudotti tuhoisimman pomminsa pienelle Iranin saarelle (MTV Uutiset)",
+      "file": "highfiulkomaat_2027-01-02_3ba4111a.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi tapahtuneista ilmaiskuista ja pommin teknisistä tiedoista neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi tapahtuneista ilmaiskuista ja pommin teknisistä tiedoista neutraalisti ja faktapohjaisesti ilman kirjoittajan omia mielipiteitä tai tulkintoja."
+    },
+    "wikipedia": [
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Yhdysvallat ja Israel iskivät perjantain ja lauantain välisenä yönä Iranin sotilaskohteisiin.",
+        "Yhdysvallat pudotti GBU-43-pommin (MOAB) Persianlahdella sijaitsevalle Iranin Farsin saarelle.",
+        "Yhdysvallat julkaisi videon, jossa kyseinen pommi pudotetaan ja saarella tapahtuu räjähdys.",
+        "GBU-43-pommia käytettiin edellisen kerran 13. huhtikuuta 2017 Itä-Afganistanissa.",
+        "GBU-43-pommi painaa noin 10 tonnia ja sen räjähdysvoima vastaa noin 11 tonnia TNT:tä."
+      ],
+      "queries": [
+        "US Israel strikes Iran military targets",
+        "US GBU-43 MOAB strike Fars Island Iran",
+        "US video GBU-43 bomb Fars Island",
+        "GBU-43 MOAB Afghanistan April 13 2017",
+        "GBU-43 MOAB weight explosive yield TNT"
+      ],
+      "results": [
+        {
+          "title": "DVIDS - Video - U.S. Forces Drop GBU-43 Massive Ordnance Air Blast ...",
+          "url": "https://www.dvidshub.net/video/1034786/us-forces-drop-gbu-43-massive-ordnance-air-blast-munition-iranian-island",
+          "snippet": "During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary ..."
+        },
+        {
+          "title": "Video Shows US 'Mother of All Bombs' Strike on Iran: What Is the GBU-43?",
+          "url": "https://www.newsweek.com/video-shows-us-mother-of-all-bombs-strike-on-iran-what-is-the-gbu-43-12912543",
+          "snippet": "U.S. Central Command (CENTCOM) released video Friday showing a 21,600-pound GBU-43 bomb—nicknamed the \"Mother of All Bombs\"—striking an Iranian island during the opening hour of a joint U ..."
+        },
+        {
+          "title": "US drops GBU-43 bomb on Iranian island during Operation Epic Fur",
+          "url": "https://www.foxnews.com/video/6410394959112",
+          "snippet": "U.S. forces targeted the Islamic Revolutionary Guard Corps' presence on an Iranian island used to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz. (Credit: CENTCOM)"
+        },
+        {
+          "title": "WATCH: US Drops 'Mother Of All Bombs' On Iranian Island | GBU-43 MOAB ...",
+          "url": "https://m.youtube.com/watch?v=V01saG9prwM",
+          "snippet": "The United States has dropped the massive GBU-43 Massive Ordnance Air Blast (MOAB), popularly known as the 'Mother of All Bombs', on an Iranian island used by the Islamic Revolutionary Guard Corps ..."
+        },
+        {
+          "title": "One Bomb, One Island: US Drops GBU-43 on Iranian Territory",
+          "url": "https://www.youtube.com/shorts/XAtHT6bCqqU",
+          "snippet": "The US has dropped the GBU-43 \"mother of all bombs\" on an Iranian island, Reuters reports, with night-vision video of the strike."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Lähteet vahvistavat, että Yhdysvallat pudotti GBU-43-pommin (MOAB, \"Kaikkien pommien äiti\") Iranin saarelle. CENTCOM julkaisi iskusta videon.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää Israelin osallistuneen iskuihin, mutta lähteet mainitsevat vain Yhdysvaltojen joukot ja operaation \"Epic Fury\". Artikkelin maininta \"Farsin saaresta\" ei saa tukea lähteistä; ne puhuvat vain \"iranilaisesta saaresta\".\n3. **Puutteet:** Lähteet tarkentavat, että kohteena oli Islamilaisen vallankumouskaartin (IRGC) tukikohta, jota käytettiin alueelliseen uhkailuun ja Hormuzinsalmen meriliikenteen häiritsemiseen.\n4. **Yhtenevyys:** Lähteet ovat keskenään yhteneviä: kaikki vahvistavat MOAB-pommin käytön Iranin saarella ja CENTCOMin videon.\n5. **Yleisarvio:** Artikkeli on **osittain luotettava**. Perusfakta pommin käytöstä ja sen teknisistä tiedoista pitää, mutta artikkeli sisältää spekulatiivisia tai vahvistamattomia lisäyksiä (Israel, Farsin saari) ja yhdistää iskun laajempaan poliittiseen kontekstiin (ydinaseet), jota lähteet eivät käsittele. Tekstissä on myös kirjoitusvirheitä (\"Yhydsvallat\")."
+    }
+  }
+}
