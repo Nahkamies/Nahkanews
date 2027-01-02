@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-mtv-n-kysely-keskustan-piiripaattajien-tyytyvaisyys",
+  "title": "MTV:n kysely: Keskustan piiripäättäjien tyytyväisyys oppositiopolitiikkaan ja Antti Kaikkoseen on laskenut",
+  "summary": "MTV Uutisten kyselyn mukaan Keskustan piirihallitusten jäsenten tyytyväisyys puolueen oppositiopolitiikkaan on vähentynyt vuodesta sitten, ja yli kolmasosa vastaajista ei anna sille hyvää arvosanaa. Myös puheenjohtaja Antti Kaikkosen saama vahva tuki on laantunut: vuosi sitten kaksi kolmasosaa piti hänen suoriutumistaan erittäin hyvänä, nyt vasta yksi kolmasosa. Uudenmaan piirin puheenjohtaja Matti Korkiakoski kritisoi puolueen toimintaa ja Kaikkosen tyyliä liian varovaiseksi, toivoen rohkeampia kokonaisuuksia. Lisäksi kysely paljasti, että joka kolmannelle vastaajalle hallitusyhteistyö perussuomalaisten kanssa on mahdoton ajatus.",
+  "created_at": "2027-01-02T05:04:01Z",
+  "date": "2027-01-02",
+  "time": "06:20",
+  "published_at": "2027-01-02T06:20:00",
+  "category": "Politiikka",
+  "source_names": [
+    "Politiikka"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipolitiikka_2027-01-02_e85f6857.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipolitiikka",
+      "date": "2027-01-02",
+      "time": "06:20",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293331485&src=rss",
+      "text": "Suurin ylistys puheenjohtaja Antti Kaikkosta kohtaan on laantunut. Asia käy ilmi MTV Uutisten kyselystä. Hallitus perussuomalaisten kanssa on mahdoton ajatus joka kolmannelle vastaajalle.\nKeskustan piirihallitusten jäsenten tyytyväisyys puolueen oppositiopolitiikkaan on vähentymään päin.\nEnemmistö vastaajista on MTV Uutisten kyselyssä yhä melko tyytyväisiä keskustan oppositiopolitiikkaan. Luvut ovat kuitenkin heikommat kuin samassa kyselyssä vuosi sitten.\nYli kolmasosa vastaajista ei anna keskustalle oppositiopolitiikasta hyvää arvosanaa. Jotkut puolueen omasta väestä ajattelevat keskustan onnistuneen melko huonosti.\nAntti Kaikkonen on toiminut keskustan puheenjohtajana vuodesta 2024.\nHänellä on yhä piiripäättäjien laaja tuki, mutta suurimmat ylistyslaulut ovat hiljenemään päin.\nVuosi sitten kaksi kolmasosaa katsoi Kaikkosen suoriutuneen keskustan puheenjohtajana erittäin hyvin. Nyt näin ajattelee yksi kolmasosa.\n\"En anna kiitettävää arvosanaa\"\nKeskustan Uudenmaan piirin puheenjohtaja Matti Korkiakoski sanoo suoraan: keskusta on hänen mielestään suoriutunut oppositiossa huonosti.\n– Isot asiat eivät ole olleet meillä riittävän paljon esillä, Korkiakoski toteaa.\nPuolueen puheenjohtaja, yhtä lailla uusimaalainen Antti Kaikkonen ei ole suoriutunut aivan toiveiden mukaisesti.\n– En anna kiitettävää arvosanaa. Hän tekee omalla tyylillään ja hyvä niin, että tekee, mutta [haluaisin] sielläkin samalla tavalla rohkeampia, isompia kokonaisuuksia ulos, Korkiakoski linjaa.",
+      "original_title": "MTV:n kysely: Keskustan sisällä tyytymättömyyttä omiin – nämä puolueet eivät kelpaa hallituskumppaneiksi (MTV Uutiset)",
+      "file": "highfipolitiikka_2027-01-02_e85f6857.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti raportoi neutraalisti MTV Uutisten kyselyn tuloksia ja lainaa lähteitä ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti raportoi neutraalisti MTV Uutisten kyselyn tuloksia ja lainaa lähteitä ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Antti Kaikkonen",
+        "url": "https://en.wikipedia.org/wiki/Antti_Kaikkonen"
+      },
+      {
+        "title": "Centre Party (Finland)",
+        "url": "https://en.wikipedia.org/wiki/Centre_Party_(Finland)"
+      },
+      {
+        "title": "MTV3",
+        "url": "https://en.wikipedia.org/wiki/MTV3"
+      },
+      {
+        "title": "Finns Party",
+        "url": "https://en.wikipedia.org/wiki/Finns_Party"
+      },
+      {
+        "title": "Shadows in Paradise (1986 film)",
+        "url": "https://en.wikipedia.org/wiki/Shadows_in_Paradise_(1986_film)"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "MTV Uutisten kyselyn mukaan joka kolmas vastaaja pitää hallitusta perussuomalaisten kanssa mahdottomana.",
+        "Keskustan piirihallitusten jäsenten tyytyväisyys puolueen oppositiopolitiikkaan on vähentynyt vuodesta sitten.",
+        "Yli kolmasosa vastaajista ei anna keskustalle hyvää arvosanaa oppositiopolitiikasta.",
+        "Vuosi sitten kaksi kolmasosaa vastaajista katsoi Antti Kaikkosen suoriutuneen puheenjohtajana erittäin hyvin, nyt näin ajattelee yksi kolmasosa.",
+        "Keskustan Uudenmaan piirin puheenjohtaja Matti Korkiakoski toteaa keskustan suoriutuneen oppositiossa huonosti."
+      ],
+      "queries": [
+        "MTV Uutiset kysely hallitus perussuomalaiset",
+        "Keskusta piirihallitukset tyytyväisyys oppositiopolitiikka",
+        "Keskusta oppositiopolitiikka arvosanat kysely",
+        "Antti Kaikkonen puheenjohtaja tyytyväisyys kysely",
+        "Matti Korkiakoski Keskusta Uudenmaa oppositio"
+      ],
+      "results": [
+        {
+          "title": "Perussuomalaiset vähiten suosittu isoista puolueista | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/artikkeli/mtv-n-kysely-perussuomalaiset-vahiten-suosittu-hallituskumppani-suurten-puolueiden-keskuudessa/9277298",
+          "snippet": "0:56 MTV:n kysely: Perussuomalaiset vähiten suosittu hallituskumppani suurten puolueiden keskuudessa. Julkaistu 11.01.2026 18:57 Antonia Berg Eduskunnan viiden suurimman puolueen piiripäättäjät kertoivat mieluisimmista tulevista hallituskumppaneistaan MTV Uutisten teettämässä kyselyssä ..."
+        },
+        {
+          "title": "MTV:n kysely: Perussuomalaiset vähiten suosittu hallituskumppani ...",
+          "url": "https://www.mtvuutiset.fi/videot/video/prog21050449",
+          "snippet": "MTV:n kysely: Perussuomalaiset vähiten suosittu hallituskumppani suurten puolueiden keskuudessa."
+        },
+        {
+          "title": "Perussuomalaiset | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/aihe/perussuomalaiset/7050582",
+          "snippet": "Tuoreimmat uutiset ja ajankohtaiset artikkelit aiheesta Perussuomalaiset. Klikkaa MTV Uutisten sivuilla ja lue uusimmat kirjoitukset!"
+        },
+        {
+          "title": "Orpon hallitus | MTV Uutiset",
+          "url": "https://www.mtvuutiset.fi/aihe/orpon-hallitus/8723014",
+          "snippet": "Pääministeri Petteri Orpon (kok.) hallitus on Suomen tasavallan 77. hallitus, joka aloitti toimintansa 20. kesäkuuta 2023. Orpon hallituksen muodostavat kokoomus, perussuomalaiset, ruotsalainen kansanpuolue ja kristillisdemokraatit."
+        },
+        {
+          "title": "MT: Suomalaiset toivovat seuraavasta hallituksesta sinipunamultaa | MTV ...",
+          "url": "https://www.mtvuutiset.fi/artikkeli/mt-kysely-tallaista-hallituspohjaa-suomalaiset-toivovat-seuraavaksi/9153584",
+          "snippet": "Kannatukseensa nähden vähän mainintoja sai perussuomalaiset. Suomalaiset toivovat seuraavasta hallituksesta sinipunamultaa eli SDP:n, keskustan ja kokoomuksen muodostamaa hallituspohjaa. Asia selviää Maaseudun Tulevaisuuden (MT) teettämästä kyselystä, jossa kysyttiin, minkä kolmen ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun artikkelin ja lähteiden perusteella:\n\n1. **Tuki:** Lähteet 1 ja 2 vahvistavat, että MTV on tehnyt kyselyn hallituskumppaneista ja että Perussuomalaiset ovat vähiten suosittu vaihtoehto suurten puolueiden keskuudessa.\n2. **Ristiriidat:** Artikkeli väittää Antti Kaikkosen toimineen puheenjohtajana vuodesta 2024, mutta lähteissä ei mainita tätä. Lisäksi artikkeli viittaa tulevaisuuden hallituskumppaneihin, vaikka Lähde 4 toteaa Orpon ja Perussuomalaisten hallituksen olevan jo toiminnassa (aloittanut 2023).\n3. **Puutteet:** Alkuperäinen artikkeli keskittyy Keskustan sisäiseen tyytymättömyyteen ja Matti Korkiakosken kommentteihin, joita ei mainita lainkaan muissa lähteissä. Lähteet 1 ja 2 taas laajentavat kyselyn koskemaan kaikkia viittä suurinta puoluetta, ei vain Keskustaa.\n4. **Lähteiden yhteneväisyys:** Lähteet 1 ja 2 ovat täysin yhteneväisiä. Lähde 5 on eri kyselyyn (MT) perustuva, mutta tukee yleistä näkemystä Perussuomalaisten vähäisestä suosiosta tietyissä ryhmissä.\n5. **Yleisarvio:** Artikkeli on **epäluotettava**. Se sisältää yksityiskohtaista tietoa (kuten nimettyjä henkilöitä ja prosentteja), joita ei voida vahvistaa annetuista lähteistä. Lisäksi aikajänne on sekava: se viittaa vuoteen 2024 ja 2026, mutta puhuu oppositiopolitiikasta tavalla, joka ei sovi nykyiseen hallitustilanteeseen."
+    }
+  }
+}

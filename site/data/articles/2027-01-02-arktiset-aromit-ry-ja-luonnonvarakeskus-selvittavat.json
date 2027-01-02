@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-arktiset-aromit-ry-ja-luonnonvarakeskus-selvittavat",
+  "title": "Arktiset Aromit ry ja Luonnonvarakeskus selvittävät suomalaisten marjastustottumuksia kyselyllä",
+  "summary": "Arktiset Aromit ry ja Luonnonvarakeskus (Luke) keräävät tietoa luonnonmarjojen poiminnan muutoksista ja marjastustottumuksista Suomessa. Kyselyllä pyritään selvittämään, miten viimeisin poimintakausi, nousseet hinnat ja myyntikanavien lisääntyminen ovat vaikuttaneet marjastukseen sekä miten luonnonmarja-alaa tulisi jatkossa kehittää.",
+  "created_at": "2027-01-02T05:07:30Z",
+  "date": "2027-01-02",
+  "time": "04:00",
+  "published_at": "2027-01-02T04:00:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-02_8aaf4c7d.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-02",
+      "time": "04:00",
+      "url": "https://high.fi/rd.cfm?rid=1239&sid=3293328209&src=rss",
+      "text": "Arktiset Aromit ry ja Luonnonvarakeskus keräävät tietoa marjastustottumuksista\nArktiset Aromit ry ja Luonnonvarakeskus (Luke) keräävät parhaillaan tietoa marjastustottumuksista ja luonnonmarjojen poiminnan muutoksista Suomessa. Kyselyllä selvitetään erityisesti, miten kuluneen vuoden poimintakausi, kohonneet hinnat ja lisääntyneet myyntikanavat ovat vaikuttaneet marjastukseen. Miten muutokset näkyivät? Miten luonnonmarja-alaa tulisi kehittää?\nVain tilaajille",
+      "original_title": "Arktiset Aromit ry ja Luonnonvarakeskus keräävät tietoa marjastustottumuksista (Pitäjäläinen)",
+      "file": "highfipohjoissavo_2027-01-02_8aaf4c7d.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen tiedote, joka kertoo käynnissä olevasta tiedonkeruusta ilman kirjoittajan omaa tulkintaa tai mielipidettä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen tiedote, joka kertoo käynnissä olevasta tiedonkeruusta ilman kirjoittajan omaa tulkintaa tai mielipidettä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finland",
+        "url": "https://en.wikipedia.org/wiki/Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Arktiset Aromit ry ja Luonnonvarakeskus (Luke) keräävät tietoa marjastustottumuksista ja luonnonmarjojen poiminnan muutoksista Suomessa.",
+        "Tiedonkeruu tapahtuu kyselyn avulla.",
+        "Kyselyllä selvitetään kuluneen vuoden poimintakauden vaikutuksia marjastukseen.",
+        "Kyselyllä selvitetään kohonneiden hintojen vaikutuksia marjastukseen.",
+        "Kyselyllä selvitetään lisääntyneiden myyntikanavien vaikutuksia marjastukseen."
+      ],
+      "queries": [
+        "Arktiset Aromit ry Luke marjastustutkimus",
+        "Arktiset Aromit Luke marjastuskysely",
+        "Suomen luonnonmarjojen poiminnan muutokset",
+        "hintojen vaikutus marjastukseen Suomessa",
+        "marjojen myyntikanavien vaikutus poimintaan"
+      ],
+      "results": [
+        {
+          "title": "Etusivu - Arktiset Aromit Ry",
+          "url": "https://www.arktisetaromit.fi/",
+          "snippet": "Arktiset Aromit Ry Arktiset Aromit ry on luonnontuotealan (luonnonmarjat, -sienet, -yrtit ja erikoisluonnontuotteet) valtakunnallinen toimialajärjestö, joka toiminnallaan edistää luonnontuotteiden talteenottoa, jatkojalostusta ja käyttöä sekä parantaa tuotteiden laatua."
+        },
+        {
+          "title": "Miten suomalaiset marjastavat? Vastaa kyselyyn! - luke.fi",
+          "url": "https://www.luke.fi/fi/uutiset/miten-suomalaiset-marjastavat-vastaa-kyselyyn",
+          "snippet": "Luonnonvarakeskus (Luke) ja Arktiset Aromit ry keräävät nettikyselyllä tietoa luonnonmarjojen poiminnan nykytilasta Suomessa. Kysely on hyvin ajankohtainen, sillä edellisestä kattavasta tutkimuksesta on aikaa jo yli 10 vuotta."
+        },
+        {
+          "title": "Miten marjastit - vastaa kyselyyn! - Arktiset Aromit Ry",
+          "url": "https://www.arktisetaromit.fi/tiedotteet/miten-marjastit-vastaa-kyselyyn/",
+          "snippet": "Miten marjastit vuonna 2026 - vastaa ja vaikuta! Arktiset Aromit ry ja Luonnonvarakeskus (Luke) keräävät parhaillaan tietoa marjastustottumuksista ja luonnonmarjojen poiminnan muutoksista Suomessa. Kyselyllä selvitetään erityisesti, miten kuluneen vuoden poimintakausi, kohonneet hinnat ja lisääntyneet myyntikanavat ovat vaikuttaneet marjastukseen. Miten muutokset näkyivät? Miten ..."
+        },
+        {
+          "title": "Miten marjastit vuonna 2026? Vastaa ja vaikuta! - luke.fi",
+          "url": "https://www.luke.fi/fi/uutiset/miten-marjastit-vuonna-2026-vastaa-ja-vaikuta",
+          "snippet": "Arktiset Aromit ry ja Luonnonvarakeskus (Luke) keräävät parhaillaan tietoa marjastustottumuksista ja luonnonmarjojen poiminnan muutoksista Suomessa. Kyselyllä selvitetään erityisesti, miten kuluneen vuoden poimintakausi, kohonneet hinnat ja lisääntyneet myyntikanavat ovat vaikuttaneet marjastukseen."
+        },
+        {
+          "title": "Miten marjastit vuonna 2026? Vastaa ja vaikuta! Arktiset Aromit ry ja ...",
+          "url": "https://www.facebook.com/arktisetaromit/videos/-miten-marjastit-vuonna-2026-vastaa-ja-vaikutaarktiset-aromit-ry-ja-luonnonvarak/1193933673017814/",
+          "snippet": "Arktiset Aromit ry ja Luonnonvarakeskus (Luke) keräävät parhaillaan tietoa marjastustottumuksista ja luonnonmarjojen poiminnan muutoksista Suomessa. Kyselyllä selvitetään erityisesti, miten kuluneen vuoden poimintakausi, kohonneet hinnat ja lisääntyneet myyntikanavat ovat vaikuttaneet marjastukseen. Miten muutokset näkyivät?"
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Lähteet 2–5 tukevat täysin väittämää siitä, että Arktiset Aromit ry ja Luonnonvarakeskus (Luke) keräävät tietoa marjastustottumuksista, poiminnan muutoksista, hintojen vaikutuksista ja myyntikanavista.\n2. **Ristiriidat:** Ei merkittäviä ristiriitoja. Huomionarvoista on kuitenkin lähteiden 3–5 mainitsema vuosiluku 2026, mikä viittaa joko tulevaisuuteen tai kirjoitusvirheeseen alkuperäisissä lähteissä.\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu tieto siitä, että edellisestä kattavasta tutkimuksesta on kulunut yli 10 vuotta (Lähde 2).\n4. **Yhtenevyys:** Lähteet ovat erittäin yhteneviä. Ne toistavat lähes sanasta sanaan saman kuvauksen kyselyn tarkoituksesta.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä virallisista tiedotteista, ja sen sisältö vastaa täysin muiden lähteiden tietoja."
+    }
+  }
+}

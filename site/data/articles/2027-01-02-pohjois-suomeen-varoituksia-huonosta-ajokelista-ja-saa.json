@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-pohjois-suomeen-varoituksia-huonosta-ajokelista-ja-saa",
+  "title": "Pohjois-Suomeen varoituksia huonosta ajokelistä ja sää jatkuu epävakaisena viikonloppuna",
+  "summary": "Lauantaina lumisadealue liikkuu kohti pohjoista, minkä vuoksi Ilmatieteen laitos on varoittanut huonosta ajokelistä Pohjois-Suomessa, jossa lämpötila laskee alimmillaan seitsemän asteeseen pakkasta. Länsi- ja Keski-Suomessa esiintyy vesi-, räntä- ja lumikuuroja, ja lämpötilat pysyvät nollan ja kolmen asteen välillä. Sunnuntaina etelästä saapuvat myrskyn rippeet tuovat sateita maan etelä- ja keskiosiin, kun taas pohjoisessa on pilvipoutaista. Maanantaina sateet heikkenevät ja etelärannikolla on mahdollisuus auringonpaisteelle.",
+  "created_at": "2027-01-02T05:04:31Z",
+  "date": "2027-01-02",
+  "time": "06:20",
+  "published_at": "2027-01-02T06:20:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-02_f907c95f.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-02",
+      "time": "06:20",
+      "url": "https://high.fi/rd.cfm?rid=1008&sid=3293331498&src=rss",
+      "text": "Tänään lauantaina lumisadealue liikkuu kohti pohjoista.\nAjokeli voi olla monin paikoin huono maan pohjoisosassa. Ilmatieteen laitos on varoittanut huonosta ajokelistä Pohjois-Suomea.\nLänsi- ja Keski-Suomessa liikkuu vesi-, räntä- ja lumikuuroja.\nLämpötila on maan etelä- ja keskiosassa monin paikoin nollan ja kolmen asteen välillä. Pohjoisessa on alimmillaan seitsemän astetta pakkasta.\nSunnuntaina etelästä saapuu Länsi- ja Keski-Euroopassa vaikuttaneet myrskyn rippeet. Sateita tulee maan etelä- ja keskiosissa.\nEtelässä sateen olomuoto vaihtelee. Maan keskiosassa sataa lunta. Pohjoisessa päivä on laajalti pilvipoutainen.\nMaanantaina sateet heikkenevät. Etelärannikolla on mahdollisuus auringonpaisteelle.",
+      "original_title": "Sää jatkuu pilvisenä ja epävakaisena: huonosta ajokelistä varoituksia pohjoiseen (Yle)",
+      "file": "highfikotimaa_2027-01-02_f907c95f.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa Ilmatieteen laitoksen varoituksista ja sääolosuhteista ilman tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen sääennuste, joka välittää tietoa Ilmatieteen laitoksen varoituksista ja sääolosuhteista ilman tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Finnish Meteorological Institute",
+        "url": "https://en.wikipedia.org/wiki/Finnish_Meteorological_Institute"
+      },
+      {
+        "title": "2004 Kolmonen – Finnish League Division 3",
+        "url": "https://en.wikipedia.org/wiki/2004_Kolmonen_%E2%80%93_Finnish_League_Division_3"
+      },
+      {
+        "title": "Länsi-Suomi",
+        "url": "https://en.wikipedia.org/wiki/L%C3%A4nsi-Suomi"
+      },
+      {
+        "title": "Central Finland",
+        "url": "https://en.wikipedia.org/wiki/Central_Finland"
+      },
+      {
+        "title": "Gösta Sundqvist",
+        "url": "https://en.wikipedia.org/wiki/G%C3%B6sta_Sundqvist"
+      },
+      {
+        "title": "Jouko Lindstedt",
+        "url": "https://en.wikipedia.org/wiki/Jouko_Lindstedt"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Lumisadealue liikkuu lauantaina kohti pohjoista.",
+        "Ilmatieteen laitos on varoittanut huonosta ajokelistä Pohjois-Suomessa.",
+        "Lämpötila on maan etelä- ja keskiosassa nollan ja kolmen asteen välillä ja pohjoisessa alimmillaan seitsemän astetta pakkasta.",
+        "Sunnuntaina etelästä saapuvat Länsi- ja Keski-Euroopassa vaikuttaneen myrskyn rippeet.",
+        "Maanantaina sateet heikkenevät."
+      ],
+      "queries": [
+        "Lumisade Pohjois-Suomi lauantai",
+        "Ilmatieteen laitos ajokelivaroitus Pohjois-Suomi",
+        "Suomen lämpötilat lauantai",
+        "myrskyn rippeet Suomi sunnuntai",
+        "sääennuste Suomi maanantai"
+      ],
+      "results": [
+        {
+          "title": "Varoitukset ja turvallisuus (testiversio) - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/varoitukset-latest",
+          "snippet": "Ilmatieteen laitoksen varoitukset maa- ja merialueilla auttavat ennakoimaan sääolosuhteita ja parantamaan turvallisuutta."
+        },
+        {
+          "title": "Varoitukset ja turvallisuus - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/varoitukset",
+          "snippet": "Karttakuva näyttää voimassaolevat varoitukset maa- ja merialueilla seuraavan viiden vuorokauden ajalle. Annetut varoitukset ovat voimassa maakunnittain."
+        },
+        {
+          "title": "Liikennesää - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/liikennesaa",
+          "snippet": "Tietoa liikennesäätä koskevista varoituksista. Talvikauden aikana liikennesää-palvelu kertoo ajo-oloista Suomen pääteillä."
+        },
+        {
+          "title": "Etusivu - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/",
+          "snippet": "Ajankohtainen sääennuste, voimassaolevat varoitukset ja mennyt sää. Tutkimustietoa ilmastosta, merestä ja avaruudesta."
+        },
+        {
+          "title": "Varoitukset huomenna - Ilmatieteen laitos",
+          "url": "https://www.ilmatieteenlaitos.fi/varoitukset-huomenna",
+          "snippet": "Karttakuva näyttää voimassaolevat varoitukset maa- ja merialueilla seuraavan viiden vuorokauden ajalle. Annetut varoitukset ovat voimassa maakunnittain."
+        }
+      ],
+      "comparison": "Tässä faktantarkistuksen tulokset:\n\n1. **Tuki:** Mikään artikkelin konkreettisista sääväittämistä (lämpötilat, sateet, alueelliset ennusteet) ei saa tukea lähteistä. Lähteet vahvistavat ainoastaan sen, että Ilmatieteen laitos *julkistaa* varoituksia ja ennusteita.\n2. **Ristiriidat:** Lähteissä ei ole tietoa, joka olisi suorassa ristiriidassa artikkelin kanssa, sillä lähteet eivät sisällä varsinaista säädataa.\n3. **Puutteet:** Alkuperäinen artikkeli on yksityiskohtainen ennuste, kun taas lähteet ovat vain yleiskuvauksia Ilmatieteen laitoksen palveluista ja työkaluista.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään yhteneviä; ne kaikki kuvaavat Ilmatieteen laitoksen tarjoamia palveluita ja varoitusjärjestelmiä.\n5. **Yleisarvio:** Alkuperäistä artikkelia **ei voida todentaa** annettujen lähteiden perusteella. Lähteet ovat vain palvelukuvauksia, eivätkä ne sisällä artikkelissa mainittuja säähavaintoja tai ennusteita. Artikkeli vaikuttaa olevan uutisraportti, mutta tarjotut lähteet eivät ole sille faktapohjaa, vaan ainoastaan viittauksia siihen organisaatioon, joka tuottaa tiedon."
+    }
+  }
+}
