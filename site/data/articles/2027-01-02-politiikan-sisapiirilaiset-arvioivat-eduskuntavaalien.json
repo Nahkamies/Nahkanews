@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-politiikan-sisapiirilaiset-arvioivat-eduskuntavaalien",
+  "title": "Politiikan sisäpiiriläiset arvioivat eduskuntavaalien loppukirin ja puolueiden mahdollisuuksia",
+  "summary": "Viestintätoimisto Rud Pedersenin hallituksen puheenjohtaja Esa Suominen, Sitran neuvonantaja Taru Tujunen ja vaikuttaja Matti Putkonen arvioivat eduskuntavaalien tilannetta. Asiantuntijoiden mukaan kolmen suurimman puolueen tulokset tulevat mahtumaan kahden prosenttiyksikön sisään, eikä lopullisesta maaliintulojärjestyksestä voida vielä olla varmoja. Arvioissa pohditaan erityisesti Kokoomuksen, Perussuomalaisten ja SDP:n sijoituksia sekä Keskustan ja Vasemmistoliiton mahdollisuuksia.",
+  "created_at": "2027-01-02T11:05:56Z",
+  "date": "2027-01-02",
+  "time": "12:05",
+  "published_at": "2027-01-02T12:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-02_294835eb.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-02",
+      "time": "12:05",
+      "url": "https://high.fi/rd.cfm?rid=976&sid=3293396785&src=rss",
+      "text": "Kuka tulee ykkösenä maaliin, ohittaako perussuomalaiset kokoomuksen ja vasemmistoliitto keskustan? Kompuroiko Sdp loppumetreillä? Politiikan sisäpiiriläiset antavat nyt arvionsa siitä, miltä eduskuntavaalien tiukka loppukiri tulee näyttämään.\nKolmen suurimman puolueen tulos eduskuntavaaleissa tulee mahtumaan kahden prosenttiyksikön sisään, eikä maaliintulojärjestyksestä voida olla vielä läheskään varmoja.\nNäin arvioivat viestintätoimisto Rud Pedersen Public Affairsin hallituksen puheenjohtaja, Sdp-taustainen Esa Suominen, Sitran vanhempi neuvonantaja, kokoomuksen entinen puoluesihteeri Taru Tujunen sekä perussuomalainen politiikan vaikuttaja Matti Putkonen.",
+      "original_title": "Miten käy vaaleissa? Sisäpiiriläiset sanovat suorat sanat puolueista (Ilta-Sanomat)",
+      "file": "highfikotimaa_2027-01-02_294835eb.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "ANALYYSI",
+      "explanation": "Teksti ei tyydy vain raportoimaan faktoja, vaan se perustuu asiantuntijoiden ja sisäpiiriläisten tulkintoihin sekä arvioihin tulevasta vaalituloksesta.",
+      "raw": "LUOKKA: ANALYYSI\nPERUSTELU: Teksti ei tyydy vain raportoimaan faktoja, vaan se perustuu asiantuntijoiden ja sisäpiiriläisten tulkintoihin sekä arvioihin tulevasta vaalituloksesta."
+    },
+    "wikipedia": [
+      {
+        "title": "Finns Party",
+        "url": "https://en.wikipedia.org/wiki/Finns_Party"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Kolmen suurimman puolueen tulos eduskuntavaaleissa tulee mahtumaan kahden prosenttiyksikön sisään.",
+        "Esa Suominen on viestintätoimisto Rud Pedersen Public Affairsin hallituksen puheenjohtaja ja Sdp-taustainen.",
+        "Taru Tujunen on Sitran vanhempi neuvonantaja ja kokoomuksen entinen puoluesihteeri.",
+        "Matti Putkonen on perussuomalainen politiikan vaikuttaja."
+      ],
+      "queries": [
+        "Suomen eduskuntavaalit kolmen suurimman puolueen tulos",
+        "Esa Suominen Rud Pedersen Public Affairs",
+        "Taru Tujunen Sitra kokoomus",
+        "Matti Putkonen perussuomalaiset"
+      ],
+      "results": [
+        {
+          "title": "Taru Tujunen – Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Taru_Tujunen",
+          "snippet": "Taru Tujunen toimi kokoomuksen puoluesihteerinä vuosina 2006–2014. Hän toimi Jyrki Kataisen apulaisena puolueen johtamisessa puoluetoimistossa. Hänet laskettiin aikanaan Suomen politiikan vaikutus- valtaisimpiin taustavaikuttajiin."
+        },
+        {
+          "title": "Taru Tujunen - Sitra",
+          "url": "https://www.sitra.fi/ihmiset/taru-tujunen/",
+          "snippet": "Vanhempi neuvonantaja, Strategia ja yhteiskuntasuhteet taru.tujunen@sitra.fi"
+        },
+        {
+          "title": "Taru Tujunen - HAUS",
+          "url": "https://haus.fi/kouluttajat/taru-tujunen-2/",
+          "snippet": "Taru Tujunen on kokenut ammattijohtaja, joka taitaa politiikan kiemurat, ymmärtää yhteiskunnallista ajattelua ja uskoo lujasti, että kommunikaatio on maailman vahvin muutostyökalu. Kokoomuksen entinen puoluesihteeri, Ellun Kanojen ex-toimari ja nykyään mm. Sitrassa vanhempana neuvonantajana."
+        },
+        {
+          "title": "Taru Tujunen Kokoomuksen eurovaalistartista - YouTube",
+          "url": "https://www.youtube.com/watch?v=DJWCAik7yTU",
+          "snippet": "Oct 12, 2013 · Kokoomuksen puoluesihteeri Taru Tujunen on innoissaan kokoomusjoukkueen ensimmäisestä eurovaaliehdokkaiden nimityskierroksesta. Lisää nimiä on luvassa helmikuussa."
+        },
+        {
+          "title": "Kokoomus kiertueelle - Tujunen valmis jatkamaan puoluesihteerinä",
+          "url": "https://www.is.fi/kotimaa/art-2000000751052.html",
+          "snippet": "May 5, 2014 · Kokoomus käy puheenjohtajakiertueen pääosin jo ennen eurovaaleja. Puoluesihteeri Taru Tujunen (kok) on valmis jatkamaan tehtävissään."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetun aineiston perusteella:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat Taru Tujusen henkilötiedot: hän on kokoomuksen entinen puoluesihteeri ja nykyinen Sitran vanhempi neuvonantaja.\n2. **Ristiriidat:** Lähteissä ei ole ristiriitoja artikkelin kanssa, mutta ne eivät myöskään vahvista artikkelin poliittisia ennusteita tai muiden henkilöiden (Esa Suominen, Matti Putkonen) rooleja.\n3. **Puuttuvat tiedot:** Lähteet keskittyvät vain Taru Tujuseen. Ne eivät mainitse vaalien ennusteita, Rud Pedersen Public Affairsia tai muita artikkelissa mainittuja asiantuntijoita.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään täysin yhteneviä Taru Tujusen uran ja nykyisen tehtävän suhteen.\n5. **Yleisarvio:** Alkuperäinen artikkeli vaikuttaa henkilötietojen osalta luotettavalta (Tujunen), mutta sen varsinaista sisältöä – vaalien ennusteita ja muiden asiantuntijoiden väitteitä – ei voida tämän aineiston perusteella vahvistaa tai kumota. Artikkeli on luonteeltaan mielipidepohjainen analyysi, ei uutinen faktoista.\n\n**Huomio:** Alkuperäinen teksti on lyhyt esittely (ingressi) pidemmälle juttuun, jota ei ole annettu tarkistettavaksi."
+    }
+  }
+}
