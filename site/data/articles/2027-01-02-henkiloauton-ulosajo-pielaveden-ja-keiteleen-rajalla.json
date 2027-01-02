@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-henkiloauton-ulosajo-pielaveden-ja-keiteleen-rajalla",
+  "title": "Henkilöauton ulosajo Pielaveden ja Keiteleen rajalla aiheutti liikennehaittaa lauantaina",
+  "summary": "Lauantaiaamuna kello 9.00 Keiteleentiellä Pielaveden ja Keiteleen rajalla tapahtui henkilöauton ulosajo, jonka syynä oli todennäköisesti loskainen kelisää. Autossa olleet kolme henkilöä selvisivät onnettomuudesta vammoitta. Pohjois-Savon pelastuslaitos ohjasi onnettomuuspaikalla liikennettä, ja toinen ajokaista oli suljettuna. Ryhmänjohtaja Tuomas Karhunen arvioi kello 10.00 liikennehaitan jatkuvan vielä noin puolen tunnin ajan.",
+  "created_at": "2027-01-02T09:06:00Z",
+  "date": "2027-01-02",
+  "time": "07:59",
+  "published_at": "2027-01-02T07:59:00",
+  "category": "Pohjois-Savo",
+  "source_names": [
+    "Pohjois-Savo"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfipohjoissavo_2027-01-02_226614e8.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfipohjoissavo",
+      "date": "2027-01-02",
+      "time": "07:59",
+      "url": "https://high.fi/rd.cfm?rid=1238&sid=3293376117&src=rss",
+      "text": "Kuuntele juttu\nPielaveden ja Keiteleen rajalla Keiteleentiellä tapahtui henkilöauton ulosajo yhdeksän aikaan lauantaiaamuna.\nAuton kyydissä olleet kolme henkilöä pääsivät itse ulos ajoneuvosta ja selvisivät ilman vammoja.\nToinen ajokaista on suljettu ja Pohjois-Savon pelastuslaitos ohjaa liikennettä onnettomuuspaikalla. Ryhmänjohtaja Tuomas Karhunen arvioi kymmeneltä, että liikennehaitta jatkuu vielä noin puolen tunnin ajan. Tiellä on 80 kilometrin tuntinopeusrajoitus.\nKarhusen mukaan loskaisella kelillä oli osuutta asiaan.\nUutista päivitetty 2.1. klo 10.07. ryhmänjohtajan kommenteilla.",
+      "original_title": "Henkilöauton ulosajo Pielavedellä aiheuttaa liikennehaittaa (Pielavesi-Keitele)",
+      "file": "highfipohjoissavo_2027-01-02_226614e8.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta, joka perustuu pelastuslaitoksen antamiin tietoihin.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali, faktapohjainen raportti liikenneonnettomuudesta, joka perustuu pelastuslaitoksen antamiin tietoihin."
+    },
+    "wikipedia": [
+      {
+        "title": "Pielavesi",
+        "url": "https://en.wikipedia.org/wiki/Pielavesi"
+      },
+      {
+        "title": "Lake Keitele",
+        "url": "https://en.wikipedia.org/wiki/Lake_Keitele"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Henkilöauton ulosajo tapahtui Pielaveden ja Keiteleen rajalla Keiteleentiellä lauantaiaamuna kello 9.",
+        "Auton kyydissä olleet kolme henkilöä selvisivät onnettomuudesta ilman vammoja.",
+        "Pohjois-Savon pelastuslaitos ohjaa liikennettä onnettomuuspaikalla, jossa toinen ajokaista on suljettu.",
+        "Ryhmänjohtaja Tuomas Karhunen arvioi kello 10, että liikennehaitta jatkuu vielä noin puolen tunnin ajan.",
+        "Ryhmänjohtaja Karhusen mukaan loskaisella kelillä oli osuutta onnettomuuteen."
+      ],
+      "queries": [
+        "auto-onnettomuus Keiteleentie Pielavesi Keitele",
+        "Pohjois-Savon pelastuslaitos Keiteleentie liikennehaitta",
+        "Tuomas Karhunen Pohjois-Savon pelastuslaitos"
+      ],
+      "results": [
+        {
+          "title": "Auto-onnettomuus - Wikipedia",
+          "url": "https://fi.wikipedia.org/wiki/Auto-onnettomuus",
+          "snippet": "Auto-onnettomuus eli kolari on törmäys, jossa osallisina on auto ja mikä tahansa muu objekti; muut ajoneuvot, puhelinpylväät, rakennukset ja puut. Joskus auto-onnettomuudella viitataan myös onnettomuuteen, jossa auto osuu ihmiseen tai eläimeen."
+        },
+        {
+          "title": "Onnettomuustapaus | Pielavesi-Keitele",
+          "url": "https://www.pielavesi-keitele.fi/aihe/Onnettomuustapaus",
+          "snippet": "Onnettomuustapaus - täältä löydät kaikki aiheeseen liittyvät juttumme."
+        },
+        {
+          "title": "Tilannehuone.fi - Auto suistui tieltä Pielavedellä, kuljettaja ...",
+          "url": "https://www.tilannehuone.fi/tehtava.php?hash=5de1cbbedc3b4e983036ae0249194369",
+          "snippet": "Auto ajautui tieltä metsään Kiuruvedentiellä. Autossa oli yksi henkilö. Pelastuslaitos joutui avaamaan ajoneuvon kyljen saadakseen kuljettajan ulos. Ensihoito vei kuljettajan sairaalaanTilannehuone.fi, Pohjois-Savon pelastuslaitos, Pielavesi-Keitele, Savon SanomatTie 561, Pielavesi. Liikennetiedote"
+        },
+        {
+          "title": "Viimeisimmät hälytykset Pielavesi - onnettomuudet tänään",
+          "url": "https://halytyslista.fi/?sijainti=Pielavesi",
+          "snippet": "Onnettomuudet Pielavesi tänään: liikenneonnettomuudet ja kolarit, tulipalot, pelastustehtävät ja säävaroitukset - viimeisimmät hälytykset 24/7."
+        },
+        {
+          "title": "Tilannehuone Pielavesi - Viimeisimmät hälytykset - Paloasema.fi",
+          "url": "https://www.paloasema.fi/pielavesi",
+          "snippet": "klo 10:12 Keitele: rakennuspalo, keskisuuri 12.04.2026 klo 17:37 Pielavesi: rakennuspalo, keskisuuri 05.04.2026 klo 12:32 Pielavesi: maastopalo, keskisuuri 04.04.2026 klo 13:09 Pielavesi: eläimen pelastaminen 31.03.2026 klo 17:48 Pielavesi onnettomuus nyt Ei hälytyksiä edellisen 8 tunnin aikana. Tietoa ja ohjeita"
+        }
+      ],
+      "comparison": "Tässä faktantarkistus annetuista lähteistä:\n\n1. **Tukea saavat väittämät:** Mikään konkreettinen väite (aika, paikka, henkilömäärä) ei saa tukea muista lähteistä. Lähde 2 ja 4 viittaavat vain yleisesti onnettomuuksiin Pielavedellä.\n2. **Ristiriidassa olevat väittämät:** Lähde 3 kuvaa eri onnettomuutta: se tapahtui Kiuruvedentiellä, autossa oli vain yksi henkilö, ja kuljettaja jouduttiin leikkaamaan ulos ja viemään sairaalaan. Alkuperäisessä artikkelissa kolme henkilöä selvisi vammatta.\n3. **Puuttuvat tiedot:** Muut lähteet eivät mainitse ryhmänjohtaja Tuomas Karhusta, Keiteleintietä tai sääolosuhteita.\n4. **Lähteiden yhtenevyys:** Lähteet eivät ole yhteneviä. Lähde 1 on yleinen määritelmä, lähteet 2 ja 4 ovat hakemistosivuja, ja lähteet 3 ja 5 kertovat eri tapahtumista.\n5. **Yleisarvio:** Alkuperäistä artikkelia ei voida vahvistaa annettujen lähteiden perusteella. Lähde 3 viittaa todennäköisesti eri onnettomuuteen. Koska alkuperäinen artikkeli on yksityiskohtainen ja viittaa nimettyyn viranomaiseen, se on itsessään uskottava uutinen, mutta annetut vertailulähteet ovat joko liian yleisiä tai kuvaavat eri tilannetta."
+    }
+  }
+}
