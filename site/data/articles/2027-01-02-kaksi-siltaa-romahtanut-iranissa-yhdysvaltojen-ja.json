@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-kaksi-siltaa-romahtanut-iranissa-yhdysvaltojen-ja",
+  "title": "Kaksi siltaa romahtanut Iranissa Yhdysvaltojen ja Israelin ilmaiskujen seurauksena",
+  "summary": "Iranissa sijaitseva noin 1700 metriä pitkä Urmiajärven ylittävä silta sekä toinen silta Luoteis-Iranissa ovat romahtaneet osittain. Tapahtumat ajoittuvat Yhdysvaltojen ja Israelin aloittamiin ilmaiskuihin, ja seurauksena Tabrizin ja Urmian kaupunkien välinen valtatieyhteys on katkennut. Lauantaina kuvattu silminnäkijävideo vahvistaa sortuman, vaikka satelliittikuvien mukaan silta oli vielä perjantaina ehjä. Vaurioiden syytä ei ole toistaiseksi vahvistettu riippumattomasti.",
+  "created_at": "2027-01-02T10:02:42Z",
+  "date": "2027-01-02",
+  "time": "11:55",
+  "published_at": "2027-01-02T11:55:00",
+  "category": "Ulkomaat",
+  "source_names": [
+    "Ulkomaat"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfiulkomaat_2027-01-02_67f042fe.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfiulkomaat",
+      "date": "2027-01-02",
+      "time": "11:55",
+      "url": "https://high.fi/rd.cfm?rid=991&sid=3293395076&src=rss",
+      "text": "Video näyttää että yhteys järven yli on katkennut.\nIranissa sijaitsevan Urmiajärven ylittävä noin 1700 metriä pitkä silta on romahtanut osittain sen jälkeen, kun Yhdysvallat ja Israel aloittivat uudelleen ilmaiskut eri puolilla maata.\nMyös toinen Luoteis-Iranissa sijaitseva silta on romahtanut, kertoo uutistoimisto AFP Iranin valtiolliseen televisioon viitaten.\nViranomaisten mukaan iskujen seurauksena Tabrizin ja Urmian kaupunkien välinen valtatieyhteys on katkennut.\nLauantaina kuvatulla silminnäkijävideolla näkyy, kuinka osa sillasta on sortunut järveen. Videon jakanut uutistoimisto Reuters kertoo, että vielä perjantaina otetuissa satelliittikuvissa sillan on kerrottu olevan ehjä.\nVaurioitumisen syytä ei ole toistaiseksi vahvistettu riippumattomasti.",
+      "original_title": "Video paljastaa: Merkittävä silta romahti Iranissa (MTV Uutiset)",
+      "file": "highfiulkomaat_2027-01-02_67f042fe.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on neutraali ja faktapohjainen raportti, joka perustuu uutistoimistojen tietoihin ja silminnäkijävideoon ilman kirjoittajan omia tulkintoja tai mielipiteitä.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on neutraali ja faktapohjainen raportti, joka perustuu uutistoimistojen tietoihin ja silminnäkijävideoon ilman kirjoittajan omia tulkintoja tai mielipiteitä."
+    },
+    "wikipedia": [
+      {
+        "title": "Iran",
+        "url": "https://en.wikipedia.org/wiki/Iran"
+      },
+      {
+        "title": "Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F%2FA-18E%2FF_Super_Hornet"
+      },
+      {
+        "title": "Israel",
+        "url": "https://en.wikipedia.org/wiki/Israel"
+      },
+      {
+        "title": "AFP",
+        "url": "https://en.wikipedia.org/wiki/AFP"
+      },
+      {
+        "title": "Reuters",
+        "url": "https://en.wikipedia.org/wiki/Reuters"
+      },
+      {
+        "title": "Tabriz",
+        "url": "https://en.wikipedia.org/wiki/Tabriz"
+      },
+      {
+        "title": "Urmia",
+        "url": "https://en.wikipedia.org/wiki/Urmia"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Urmiajärven ylittävä noin 1700 metriä pitkä silta Iranissa on romahtanut osittain.",
+        "Toinen silta Luoteis-Iranissa on romahtanut.",
+        "Valtatieyhteys Tabrizin ja Urmian kaupunkien välillä on katkennut.",
+        "Silminnäkijävideo on kuvattu lauantaina, ja Reutersin mukaan silta oli ehjä perjantain satelliittikuvissa.",
+        "Yhdysvallat ja Israel ovat aloittaneet uudelleen ilmaiskut eri puolilla Irania."
+      ],
+      "queries": [
+        "Urmia Lake bridge collapse Iran",
+        "Northwest Iran bridge collapse",
+        "Tabriz Urmia highway closure",
+        "Urmia Lake bridge satellite imagery Reuters",
+        "US Israel airstrikes Iran"
+      ],
+      "results": [
+        {
+          "title": "Urmia Lake Bridge - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Urmia_Lake_Bridge",
+          "snippet": "The Urmia Lake Bridge (Persian: پل دریاچه ارومیه) or Shahid Kalantari Causeway (Persian: میان گذر شهید کلانتری) was a road bridge in northern Iran. It is the largest and longest bridge in Iran, and crosses Lake Urmia, connecting the provinces of East Azerbaijan and West Azerbaijan. The project was completed in November 2008 under the administration of Mahmoud ..."
+        },
+        {
+          "title": "Bridge in western Iran partially collapses as the U.S. and ...",
+          "url": "https://www.thehindu.com/videos/shorts/bridge-in-western-iran-partially-collapses-as-the-us-and-israel-launch-attacks/article71883019.ece",
+          "snippet": "1 hour ago · Eyewitness footage from January 2 shows a collapsed section of a bridge crossing Lake Urmia in western Iran amid renewed US-Israeli airstrikes."
+        },
+        {
+          "title": "Highway linking Iranian cities Urmia and Tabriz cut after US ...",
+          "url": "https://www.timesofisrael.com/liveblog_entry/highway-linking-iranian-cities-urmia-and-tabriz-cut-after-us-israeli-strikes-destroy-two-bridges-report/",
+          "snippet": "10 hours ago · TEHRAN, Iran — Iranian state television says that a highway linking the northwestern cities of Urmia and Tabriz had been cut after US and Israeli attacks destroyed two bridges."
+        },
+        {
+          "title": "US Iran War News: Bridge Across Lake Urmia In Western Iran ...US and Israeli Attacks Destroy Two Bridges in Iran, Closing ...Strikes destroy two bridges on Tabriz-Urmia route, police sayIran’s lakes are vanishing: Satellite images show a deepening ...",
+          "url": "https://www.youtube.com/watch?v=IY-Nff6J_Ug",
+          "snippet": "A bridge crossing Lake Urmia in western Iran has partially collapsed following renewed airstrikes by the United States and Israel. Eyewitness footage verifie... 10 hours ago · Bridge over Lake Urmia, 2010 file photoPhoto: courtesy Hamed Sarhangi, Wikimedia Commons, CC BY 3.0 Iranian traffic police said the highway linking Tabriz and Urmia was closed after attacks destroyed two bridges in the country’s northwest. Traffic cut off at Shahid Kalantari and Aji Chay bridges ... 10 hours ago · Two brid"
+        },
+        {
+          "title": "US and Israeli Attacks Destroy Two Bridges in Iran, Closing ...",
+          "url": "https://www.urdupoint.com/en/world/iran-attacks-destroy-two-bridges-tabriz-urmia-highway-2325307.html",
+          "snippet": "10 hours ago · Bridge over Lake Urmia, 2010 file photoPhoto: courtesy Hamed Sarhangi, Wikimedia Commons, CC BY 3.0 Iranian traffic police said the highway linking Tabriz and Urmia was closed after attacks destroyed two bridges in the country’s northwest. Traffic cut off at Shahid Kalantari and Aji Chay bridges ..."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tukea saavat väittämät:** Lähteet vahvistavat Urmiajärven sillan osittaisen romahtamisen, Yhdysvaltojen ja Israelin ilmaiskut, Tabrizin ja Urmian välisen valtatieyhteyden katkeamisen sekä toisen sillan romahtamisen Luoteis-Iranissa. Myös silminnäkijävideon olemassaolo mainitaan.\n2. **Ristiriidat:** Merkittäviä ristiriitoja ei löydy. Alkuperäinen artikkeli mainitsee sillan pituudeksi noin 1700 metriä, mitä lähteet eivät suoraan vahvista tai kumoa, mutta Wikipedia kuvailee sitä Iranin pisimmäksi sillaksi.\n3. **Puuttuvat tiedot:** Alkuperäisestä artikkelista puuttuvat romhtuneiden siltojen nimet (Shahid Kalantari ja Aji Chay), jotka mainitaan lähteissä 4 ja 5.\n4. **Lähteiden yhtenevyys:** Lähteet ovat keskenään erittäin yhteneviä ja tukevat samaa tapahtumakulkua.\n5. **Yleisarvio:** Alkuperäinen artikkeli on erittäin luotettava. Se on tiivistelmä uutistoimistojen (Reuters, AFP) ja viranomaistietojen raportoinnista, ja sen keskeiset väittämät on vahvistettu useista riippumattomista lähteistä."
+    }
+  }
+}

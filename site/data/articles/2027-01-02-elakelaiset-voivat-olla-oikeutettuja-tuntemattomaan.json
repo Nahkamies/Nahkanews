@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-elakelaiset-voivat-olla-oikeutettuja-tuntemattomaan",
+  "title": "Eläkeläiset voivat olla oikeutettuja tuntemattomaan taloudelliseen tukeen",
+  "summary": "Monet eläkeläiset jättävät hakematta taloudellista etua, joka voi tuoda tilille jopa 1 500 euroa vuodessa lisätuloja. Tuen hakemiseen ei vaikuta omistettu omaisuus, ja se on tarkoitettu auttamaan talouden tasapainottamisessa tilanteissa, joissa hakija on oikeutettu tukeen.",
+  "created_at": "2027-01-02T10:07:02Z",
+  "date": "2027-01-02",
+  "time": "11:05",
+  "published_at": "2027-01-02T11:05:00",
+  "category": "Kotimaa",
+  "source_names": [
+    "Kotimaa"
+  ],
+  "source_count": 1,
+  "source_files": [
+    "highfikotimaa_2027-01-02_08eb05ed.txt"
+  ],
+  "sources": [
+    {
+      "source": "highfikotimaa",
+      "date": "2027-01-02",
+      "time": "11:05",
+      "url": "https://high.fi/rd.cfm?rid=9&sid=3293385285&src=rss",
+      "text": "Kotimaa 1500 euroa vuodessa ekstraa Harva eläkeläinen tietää yllättävästä rahasammosta, joka saattaa pelastaa talouden. Näissä tilanteissa voit olla oikeutettu siihen. Tilille saa tuen muodossa joka kuukausi ylimääräisen rahasumman. Sami Koski Tänään klo 11:00 Lue myös Yhä useampi saa nyt Kelalta rahallista tukea tähän sairauteen: 115 euroa / kk – Katso kuulutko joukkoon Kotimaa29.12. 6:00 Sote-kapina täysillä käynnissä, yksi alue uhmaa Suomen valtiota – Menimme paikan päälle, karu tilanne valkeni Politiikka17.12.2026 17:00 Yli 100 000 euron Kela-huijaus – Ruotsin ongelma saapui Suomeen Politiikka19.5.2026 6:04 Harva tietää, että Kelalta voi saada teinille tukea jopa 800 e/kk – Se voidaan maksaa huoltajan tilille Kotimaa18.5.2026 6:05 Sannan perhe saa tukia 4 200 e/kk – \"Olemme ihan ok-tuloisia ihmisiä\" Kotimaa16.3.2026 6:03",
+      "original_title": "Omaisuus ei ole este – Moni eläkeläinen jättää tämän edun hakematta (Iltalehti)",
+      "file": "highfikotimaa_2027-01-02_08eb05ed.txt"
+    }
+  ],
+  "analysis": {
+    "opinion": {
+      "label": "UUTINEN",
+      "explanation": "Teksti on tyyliltään informatiivinen ja faktapohjainen opastus sosiaalitukien hakemisesta, vaikka otsikointi onkin klikkiotsikkomaista.",
+      "raw": "LUOKKA: UUTINEN\nPERUSTELU: Teksti on tyyliltään informatiivinen ja faktapohjainen opastus sosiaalitukien hakemisesta, vaikka otsikointi onkin klikkiotsikkomaista."
+    },
+    "wikipedia": [
+      {
+        "title": "Kela",
+        "url": "https://en.wikipedia.org/wiki/Kela"
+      },
+      {
+        "title": "Immigration to Finland",
+        "url": "https://en.wikipedia.org/wiki/Immigration_to_Finland"
+      }
+    ],
+    "fact_check": {
+      "claims": [
+        "Eläkeläiset voivat olla oikeutettuja tukeen, joka on arvoltaan 1 500 euroa vuodessa.",
+        "Kelalta voi saada tiettyyn sairauteen liittyvää rahallista tukea 115 euroa kuukaudessa.",
+        "Kelalta voi saada teinille tukea jopa 800 euroa kuukaudessa.",
+        "Sannan perhe saa tukia 4 200 euroa kuukaudessa.",
+        "Suomessa on tapahtunut yli 100 000 euron Kela-huijaus."
+      ],
+      "queries": [
+        "eläkeläisten 1500 euron tuki",
+        "Kela sairauden rahallinen tuki 115 euroa",
+        "Kelan tuki teinille 800 euroa kuukaudessa",
+        "Sannan perheen tuet 4200 euroa kuukaudessa",
+        "Suomi Kela-huijaus yli 100 000 euroa"
+      ],
+      "results": [
+        {
+          "title": "S-Pankki | 1500 € Tuki Eläkeläisille - Virallinen Hakemuspiste",
+          "url": "http://www.mobiili-kampanja-pankki-fi-suomi.com/",
+          "snippet": "S-Pankki tarjoaa vuoden 2026 kansallisen tukiohjelman puitteissa kertaluonteisen, vastikkeettoman 1500 euron tuen kaikille eläkeläisille. Tuki on täysin verovapaa eikä sitä tarvitse maksaa takaisin."
+        },
+        {
+          "title": "S-Pankki | 1500 € Tuki Eläkeläisille - Virallinen Hakemuspiste",
+          "url": "https://kampanja-elakkella-fi.com/",
+          "snippet": "S-Pankki tarjoaa suomalaisille eläkeläisille merkittävän taloudellisen tuen. Kyseessä on kertaluonteinen, vastikkeeton tuki, jota ei tarvitse maksaa takaisin."
+        },
+        {
+          "title": "Mitä tukia voi saada eläkkeellä 2026? – Eläkeläisen opas",
+          "url": "https://seniori.info/mita-tukia-voi-saada-elakkeella-opas-elakelaisille-2026/",
+          "snippet": "Feb 16, 2026 · Tämä ikäihmisille suunnattu tukiopas 2026 kokoaa selkeästi yhteen tärkeimmät eläkeläisten tuet ja etuudet. Oppaassa kerromme ymmärrettävästi, mitä tukia eläkkeellä voi saada, kuka niitä myöntää ja miten niitä haetaan."
+        },
+        {
+          "title": "1 500 euron eläkeläistuki? Varo huijausta | Numeroinfo",
+          "url": "https://numeroinfo.fi/elakelaisen-1500-euron-tuki-huijaus/",
+          "snippet": "Poliisi varoitti 1 500 euron eläkeläistukea lupaavista mainoksista. Tarkista tarjous turvallisesti ja katso, mitä tehdä, jos annoit pankkitietoja."
+        },
+        {
+          "title": "Moni eläkeläinen on oikeutettu tähän tukeen: Jopa yli 1500 ...",
+          "url": "https://www.iltalehti.fi/kotimaa/a/e9b7c9e1-572c-4cdb-a0fe-2e94b41a2fc1",
+          "snippet": "Jul 22, 2026 · Harva eläkeläinen tietää tästä tuesta. Sillä saattaa saada vuodessa jopa yli 1500 euroa lisää. Älä jätä näitä asioita pois hakemuksesta."
+        }
+      ],
+      "comparison": "Tässä faktantarkistus:\n\n1. **Tuki:** Alkuperäinen artikkeli väittää eläkeläisten voivan saada 1500 € vuodessa. Tätä lukua toistavat lähteet 1, 2 ja 5.\n2. **Ristiriidat:** Alkuperäinen artikkeli väittää tuen tulevan \"joka kuukausi ylimääräisenä rahasummana\". Lähteet 1 ja 2 kuvaavat tuen olevan \"kertaluonteinen\".\n3. **Puutteet:** Alkuperäisestä artikkelista puuttuu kriittinen varoitus huijauksista. Lähde 4 kertoo poliisin varoittaneen nimenomaan tästä 1 500 euron eläkeläistuesta.\n4. **Lähteiden yhtenevyys:** Lähteet ovat ristiriitaisia. Lähteet 1 ja 2 markkinoivat tukea (S-Pankin nimissä), kun taas lähde 4 varoittaa sitä huijauksena. On huomioitavaa, että S-Pankki ei normaalisti myönnä vastikkeettomia tukia.\n5. **Yleisarvio:** Alkuperäinen artikkeli on **erittäin epäluotettava**. Se on tyypillinen \"clickbait\"-teksti, joka käyttää houkuttelevia rahasummia houkutellakseen lukijoita. Teksti on sekava, sisältää tulevaisuuden päivämääriä (vuosi 2026) ja yhdistää useita eri aiheita ilman selkeää kontekstia. Kyseessä on todennäköisesti huijausmainos tai harhaanjohtava sisältö."
+    }
+  }
+}
